@@ -284,6 +284,7 @@
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-defense.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-screener.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-figure-gallery.html",
     "https://uminomae.github.io/project-design-theory/reader/state-figure-stable.html",
     "https://uminomae.github.io/project-design-theory/reader/state-figure.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html",
@@ -4024,7 +4025,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -4058,7 +4059,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -13079,6 +13080,7 @@
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-defense.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-screener.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-figure-gallery.html",
     "https://uminomae.github.io/project-design-theory/reader/state-figure-stable.html",
     "https://uminomae.github.io/project-design-theory/reader/state-figure.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html",
@@ -13343,7 +13345,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.034",
+   "version": "1.035",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -18470,6 +18472,7 @@
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-defense.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-screener.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-figure-gallery.html",
     "https://uminomae.github.io/project-design-theory/reader/state-figure-stable.html",
     "https://uminomae.github.io/project-design-theory/reader/state-figure.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html",
@@ -18824,6 +18827,7 @@
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-defense.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-screener.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-figure-gallery.html",
     "https://uminomae.github.io/project-design-theory/reader/state-figure-stable.html",
     "https://uminomae.github.io/project-design-theory/reader/state-figure.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html",
@@ -19817,6 +19821,29 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/state-figure-gallery.html",
+   "path": "pd/reader/state-figure-gallery.html",
+   "title": "心の状態遷移ギャラリー — 漫画・アニメのあらすじを図にした例 | Project Design",
+   "lang": "ja",
+   "knowledgeType": "other",
+   "knowledgePlace": "bin",
+   "authorship": "claude-request",
+   "ditaType": "reference",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-figure.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/state-figure-stable.html",
    "path": "pd/reader/state-figure-stable.html",
    "title": "心の状態遷移を描く（安定版） | Project Design",
@@ -19848,7 +19875,7 @@
    "authorship": "claude-request",
    "ditaType": "task",
    "status": "beta",
-   "version": "1.033",
+   "version": "1.034",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide-en.html",
@@ -20317,7 +20344,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.028",
+   "version": "1.029",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",

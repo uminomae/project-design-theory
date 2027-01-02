@@ -9,7 +9,7 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="st-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude has put together pjdhiro's view, and explains, from two signals, what people cut the world with, that is, what guides their choice of what to pick up as important.</p>
 <p>Question: what do people cut the world with?</p>
-<p>Answer for now: they may be cutting it by anticipating two values: whether they can stay alive (survival) and whether they can stay connected (trust).</p>
+<p>Answer for now: the signals that rise into consciousness may be of two kinds, those to do with staying alive (survival) and those to do with staying connected with people (trust), and the two may always come out mixed. On this view, people choose what to pick up as important from these two signals.</p>
 <p>Outline: the page starts from the point that how the world is cut depends on the receiver, and goes on to how the two are woven into each other, the values that do not fit on symbols, the signals that well up from inside the body, how this view can be of use, and what is not yet known.</p>
 </div>
 
@@ -20,7 +20,7 @@ date: 2026-12-29
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>From what they have received through eyes and ears, people choose what to pick up as important. pjdhiro sees two directions in that way of choosing, survival and trust.</p>
 <p>The two are easier to see when written apart, but they are not cut off from each other. Within a single feeling, they are mistaken for each other and woven into each other.</p>
-<p>On the research side, no division along exactly these two lines could be found. The two values are placed as something to be checked.</p>
+<p>On the research side, no division along exactly these two lines could be found. The view that there are two kinds of signals is placed as something to be checked.</p>
 </div>
 
 <details><summary>Key points — definition, this page's viewpoint, degree of certainty</summary>
@@ -29,9 +29,9 @@ date: 2026-12-29
 
 | Item | Content |
 |---|---|
-| This page's definition | A name used for the conjecture that people may be cutting the world by anticipating two values: whether they can stay alive (survival) and whether they can stay connected (trust) |
+| This page's definition | A name used for the hypothesis that the signals that rise into consciousness may be of two kinds, those to do with staying alive (survival) and those to do with staying connected with people (trust), and that the two may always come out mixed |
 | This page's viewpoint | It looks at the side that receives, not at the side of what has been cut out |
-| Degree of certainty | This is pjdhiro's conjecture. "Signals of survival and trust" is a name of convenience |
+| Degree of certainty | This is pjdhiro's hypothesis. "Signals of survival and trust" is a name of convenience |
 
 </div>
 
@@ -41,7 +41,7 @@ date: 2026-12-29
 
 <!--OPEN-->
 
-<a id="st-definition"></a>**"Signals of survival and trust" is a name of convenience for two values that people may be anticipating when they cut the world: whether they can stay alive (survival) and whether they can stay connected (trust).**
+<a id="st-definition"></a>**"Signals of survival and trust" is a name of convenience used for the hypothesis that the signals that rise into consciousness may be of two kinds, those to do with staying alive (survival) and those to do with staying connected with people (trust), and that the two may always come out mixed.**
 
 The broad meaning of the word signal is in "[What Is a Signal?](signal-en.html)".
 
@@ -67,11 +67,11 @@ The signals of survival have to do with keeping the physical body alive. Bodily 
 
 The signals of trust have to do with attachment, belonging, trust and intersubjectivity. Intersubjectivity is a word for experience and meaning being shared between people. This page also asks how consciousness arises within the relations between people.
 
-On the side of intersubjectivity, there is research that writes about the interaction of two people on the level of the body. It is written that the interaction gives rise to patterns that cannot be attributed to either one alone (Fuchs and De Jaegher 2009, Froese and Fuchs 2012). This is at the stage of theory and models, and there is also criticism of how it is read. In recent years, more research has measured how the brain and bodily activity of two people interacting comes into step. Whether coming into step makes up the experience of interaction, or is a by-product of having seen and heard the same thing, is not settled (Czeszumski et al. 2022, Holroyd 2022).
+On the side of intersubjectivity, there is research that writes about the interaction of two people on the level of the body. It is written that the interaction gives rise to meanings and patterns that cannot necessarily be attributed to either one alone (Fuchs and De Jaegher 2009, Froese and Fuchs 2012). This is at the stage of theory and models, and there is also criticism of how it is read. In recent years, studies measuring how the brain activity of two people comes into step during cooperative tasks have been reviewed together (Czeszumski et al. 2022). Whether this coming into step helps the interaction along, or is a by-product of having seen and heard the same things and moved in the same way, is not settled (Holroyd 2022).
 
 "Signals of survival and trust" is a name of convenience. Strictly speaking, pjdhiro sees them as perhaps the survival signals of fight and flight, and mental signals of pleasure and displeasure such as trust and disgust.
 
-On the research side, no division along exactly these two lines could be found. There is something close. It is research that places, beside the motive to protect the bodily self, a system for protecting oneself among people, concerned with evaluation by others and status (Dickerson and Kemeny 2004). This research also writes that the two use the same bodily response.
+On the research side, no division along exactly these two lines could be found. There is something close. It is research that places, beside the motive to protect the bodily self, a system for protecting oneself among people, concerned with evaluation by others and status (Dickerson and Kemeny 2004). This research notes that threats to physical safety can raise the hormone cortisol, and proposes that the system protecting the self among others is supported by the same response. There is also a counterargument: being watched strengthened not only cortisol but also heart rate and other responses in the same way, so the response may not be specific to one system (Bosch et al. 2009). In another experiment, cortisol did not rise even in a task that was evaluated (Craw et al. 2021).
 
 Some research writes that disgust began as a function that protects the body by avoiding pathogens (Curtis et al. 2011). It can also be read as an example in which something placed on the side of the mental signals has grown from the side that protects the body.
 
@@ -143,9 +143,9 @@ When irritation or anxiety wells up, people look for the person or event that ca
 
 The experimenter who came in asked, "What did you do? What keys did you press?" and told them that the task had to be started over from the beginning. The experimenter behaved the same way toward everyone.
 
-Before the dull task, the students had written about how a person in a photograph felt; some wrote about an angry or sad person, and others about a person described as neutral. Among those who had not been led to think about emotion, the hungry students reported more intense displeasure, such as hate, and rated the experimenter as more "judgmental" (the authors themselves treat this result on the ratings as preliminary). Among those who had first written about an angry or sad person, no such difference due to hunger appeared.
+Before the dull task, the students had written about how a person in a photograph felt; some wrote about an angry or sad person, and others about a person described as neutral. Among those who had not been led to think about emotion, the hungry students reported more intense displeasure, such as hate, and rated the experimenter as more "judgmental" (the authors themselves treat this result on the ratings as preliminary). Among those who had first written about an angry or sad person, no such difference due to hunger appeared. When anger alone was asked about, there was no clear difference.
 
-The same direction has been measured within the home, too. For three weeks, 107 married couples measured their blood glucose every night before going to bed and stuck pins into a doll standing in for their spouse, according to how angry they were that day; the lower the blood glucose on a night, the more pins they stuck in.
+The same direction has been measured within the home, too. For three weeks, 107 married couples measured their blood glucose every night before going to bed and stuck pins into a doll standing in for their spouse, according to how angry they were that day; the lower the blood glucose on a night, the more pins they stuck in. The study did not ask whether they felt hungry; it shows only that blood glucose and the number of pins moved together.
 
 What was measured was the state of the body, not what the partner had done; part of the source of the irritation may have been hunger, a signal from inside the body. What feeling a signal from inside the body is, and toward whom, is read on the spot, and can also be misread.
 
@@ -171,7 +171,7 @@ The body is always receiving its internal state, such as heartbeat, breathing an
 
 Some research holds that much of the sense of the inside of the body is made of prediction (Barrett and Simmons 2015, Seth 2013). The brain predicts the state of the body ahead of time, moment by moment, and corrects that prediction with the signals arriving from the body. In this view, what stands out as a signal is the gap between the prediction and what was received.
 
-Not every gap rises into consciousness. The research writes that gaps from prediction may also be ignored (Barrett and Simmons 2015). The working framework of "What Is Consciousness" also holds that many gaps are absorbed without being noticed, and only some are sent further on.
+Not every gap rises into consciousness. Some research writes that when signals from the body become noisier, gaps from prediction may also be ignored (Barrett and Simmons 2015; this is part of a hypothesis about how depression begins). The working framework of "What Is Consciousness" also holds that many gaps are absorbed without being noticed, and only some are sent further on.
 
 It is also written that the sense of the inside of the body is usually experienced as a rough feeling, roughly whether it is pleasant or unpleasant, calm or aroused (Barrett 2017). That is, it arrives as a vague feeling before becoming words. The same research holds that the same inner bodily sensation can have many causes, and that the brain makes emotions by sorting out sensations case by case with the concepts it has learned (Barrett 2017). The example at the head of the chapter, in which the discomfort of hunger is felt as irritation at a family member, is close to this view.
 
@@ -288,6 +288,8 @@ The chapters of the text were moved from the public text of "[What Is Consciousn
 <details><summary>Sources</summary>
 
 - Dickerson, S. S., & Kemeny, M. E. (2004). Acute stressors and cortisol responses: A theoretical integration and synthesis of laboratory research. *Psychological Bulletin*, 130(3), 355–391. [DOI 10.1037/0033-2909.130.3.355](https://doi.org/10.1037/0033-2909.130.3.355)
+- Bosch, J. A., de Geus, E. J. C., Carroll, D., et al. (2009). A general enhancement of autonomic and cortisol responses during social evaluative threat. *Psychosomatic Medicine*, 71(8), 877–885. [DOI 10.1097/PSY.0b013e3181baef05](https://doi.org/10.1097/PSY.0b013e3181baef05)
+- Craw, O. A., Smith, M. A., & Wetherell, M. A. (2021). Manipulating levels of socially evaluative threat and the impact on anticipatory stress reactivity. *Frontiers in Psychology*, 12, 622030. [DOI 10.3389/fpsyg.2021.622030](https://doi.org/10.3389/fpsyg.2021.622030)
 - Fuchs, T., & De Jaegher, H. (2009). Enactive intersubjectivity: Participatory sense-making and mutual incorporation. *Phenomenology and the Cognitive Sciences*, 8(4), 465–486. [DOI 10.1007/s11097-009-9136-4](https://doi.org/10.1007/s11097-009-9136-4)
 - Curtis, V., de Barra, M., & Aunger, R. (2011). Disgust as an adaptive system for disease avoidance behaviour. *Philosophical Transactions of the Royal Society B*, 366(1563), 389–401. [DOI 10.1098/rstb.2010.0117](https://doi.org/10.1098/rstb.2010.0117)
 - Froese, T., & Fuchs, T. (2012). The extended body: a case study in the neurophenomenology of social interaction. *Phenomenology and the Cognitive Sciences*, 11(2), 205–235. [DOI 10.1007/s11097-012-9254-2](https://doi.org/10.1007/s11097-012-9254-2)

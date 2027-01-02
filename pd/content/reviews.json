@@ -591,6 +591,50 @@
         "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
+    "consciousness-hypothesis.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.026",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "意識の記録との照らし合わせ（引いた研究の文だけ）"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "ff3a3f2367488e3d75ff0a69e5a76c0f0c9d4776",
+        "version": "1.027",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "神経現象学の方法の記録との照らし合わせ（引いた研究の文だけ）"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "ff3a3f2367488e3d75ff0a69e5a76c0f0c9d4776",
+        "version": "1.027",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "関係と信頼の記録との照らし合わせ（引いた研究の文だけ）"
+      }
+    ],
+    "consciousness.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.023",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "意識の記録との照らし合わせ（引いた研究の文だけ）"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "bfdeee963f98bd4e24a376cde95393e4d1d2de26",
+        "version": "1.024",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "意識とメタ意識の記録との照らし合わせ（引いた研究の文だけ）"
+      }
+    ],
     "creation-definition-en.html": [
       {
         "kind": "ai",
@@ -3939,6 +3983,32 @@
         "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
         "version": "d51e29264",
         "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "survival-trust-signals.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "918032f4b52f451511de77cb130a777c13c3ae89",
+        "version": "1.025",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "内受容と情動の記録との照らし合わせ（引いた研究の文だけ）"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "b34ff7334fcdb5bb05fa4183d71018eee32307c1",
+        "version": "1.025",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "信号の分け方の記録との照らし合わせ（引いた研究の文だけ）"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "2bc15c8b3e89e40ae4354789c4d14071e4bf95ef",
+        "version": "1.026",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "間主観性の信号の記録との照らし合わせ（引いた研究の文だけ）"
       }
     ],
     "susumekata-en.html": [
