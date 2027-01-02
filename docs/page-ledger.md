@@ -398,8 +398,8 @@
 | `comprehension-debt-en.html` | Will AI Settle the Comprehension Debt Built Up over Time? | = | Under construction | × | - | - | 1.287 | ○ |
 | `comprehension-debt-term-en.html` | What Is Comprehension Debt? | = | Under construction | × | - | - | 1.077 | ○ |
 | `conflict-en.html` | What Is Conflict? | = | Under construction | × | - | - | 1.023 | ○ |
-| `consciousness-en.html` | Definition of Consciousness | = | Under construction | × | - | - | 1.024 | 6 行 |
-| `consciousness-hypothesis-en.html` | Hypotheses on What Lies Between Mind and Body | = | Under construction | × | - | - | 1.027 | 7 行 |
+| `consciousness-en.html` | Definition of Consciousness | ≠ | Under construction | × | - | - | 1.024 | 6 行 |
+| `consciousness-hypothesis-en.html` | Hypotheses on What Lies Between Mind and Body | ≠ | Under construction | × | - | - | 1.027 | 7 行 |
 | `creation-definition-en.html` | Definitions of Creation | = | Under construction | × | - | - | 1.027 | ○ |
 | `creation-definition-five-stages-en.html` | Connecting Definitions of Creation to the Five Stages of Creation | = | Under construction | × | - | - | 1.011 | ○ |
 | `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | = | Updated over time (beta) | ○ | 12-26 | - | 1.055 | ○ |
@@ -446,7 +446,7 @@
 | `forgiveness-salvation-en.html` | What Are Forgiveness and Salvation? | = | Under construction | × | - | - | 1.051 | ○ |
 | `fundamental-theorem-of-algebra-analogy-en.html` | Thinking About Structural Similarity from the Fundamental Theorem of Algebra | = | Under construction | × | - | - | 1.046 | ○ |
 | `fundamental-theorem-of-algebra-en.html` | What Is the Fundamental Theorem of Algebra? | = | Under construction | × | - | - | 1.041 | ○ |
-| `glossary-en.html` | Contents: Glossary | = | Under construction | × | - | - | 1.103 | ○ |
+| `glossary-en.html` | Contents: Glossary | ≠ | Under construction | × | - | - | 1.103 | ○ |
 | `good-self-destruction-en.html` | The Self-Destruction of the Good | = | Under construction | × | - | - | 1.046 | ○ |
 | `gravity-love-en.html` | Isn't love like gravity? — A center that does not move, where nothing is, that cannot be seen from itself, and yet turns everything | = | Under construction | × | - | - | - | ○ |
 | `gravity-well-en.html` | What Is a Gravity Well | = | Under construction | × | - | - | 1.067 | ○ |
@@ -526,7 +526,7 @@
 | `method-frameworks-en.html` | When and How to Use the Analytical Frameworks of Management Studies | = | Under construction | × | - | - | 1.031 | ○ |
 | `method-stages-en.html` | Designing the Way Forward from Members' Developmental Stages | = | Under construction | × | - | - | 1.064 | ○ |
 | `middle-voice-en.html` | What Is the Middle Voice? | = | Under construction | × | - | - | 1.048 | ○ |
-| `mind-in-thinking-en.html` | Is Thinking Influenced by the Mind? | = | Under construction | × | - | - | 1.034 | 3 行 |
+| `mind-in-thinking-en.html` | Is Thinking Influenced by the Mind? | ≠ | Under construction | × | - | - | 1.034 | 3 行 |
 | `mind-state-words-en.html` | How Words Are Misread by State of Mind | = | Under construction | × | - | - | 1.061 | ○ |
 | `mintzberg-schools-en.html` | Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation | = | Under construction | × | - | - | 1.047 | ○ |
 | `naive-tdd-en.html` | How to Practice “Naive Test-Driven Development” | = | Under construction | × | - | - | 1.005 | ○ |
