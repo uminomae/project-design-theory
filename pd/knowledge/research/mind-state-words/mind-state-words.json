@@ -20790,6 +20790,104 @@
           "uni-emo-2"
         ]
       }
+    },
+    {
+      "id": "creative-mind-self-protective",
+      "word": "creative-mind",
+      "stage": "self-protective",
+      "text": "「支え」は、弱みを知られて、付け込まれる入口に聞こえるのかもしれない。「急いで決めない」は、目の前の機会を逃すことに聞こえるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-2",
+          "sp-rules"
+        ]
+      },
+      "example": "「手伝おうか」と言われて、困っていることは隠したまま断る"
+    },
+    {
+      "id": "creative-mind-conformist",
+      "word": "creative-mind",
+      "stage": "conformist",
+      "text": "「支え」は、仲間に受け入れられていることに聞こえるのかもしれない。「急いで決めない」は、どうすればよいかを教えてもらえないことに聞こえるのかもしれない。「出てきたものを迎える」は、波風を立てるかもしれないものを受け入れることに聞こえるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-oth-4",
+          "conf-instr",
+          "conf-lead",
+          "conf-boat"
+        ]
+      },
+      "example": "「決まったら教えてください」と、上の人の返事を待つ"
+    },
+    {
+      "id": "creative-mind-expert",
+      "word": "creative-mind",
+      "stage": "expert",
+      "text": "「支え」は、自分のやり方を裏付けてくれる専門の知識や仲間に聞こえるのかもしれない。「急いで決めない」は、答えを知らないと認めることに聞こえるのかもしれない。「出てきたものを迎える」は、正しいかどうかを確かめて、直すことに聞こえるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-auth",
+          "ex-oth-4",
+          "ex-right"
+        ]
+      },
+      "example": "案が浮かぶと、手本と照らして粗を直し始める"
+    },
+    {
+      "id": "creative-mind-achiever",
+      "word": "creative-mind",
+      "stage": "achiever",
+      "text": "「支え」は、目標に近づくのに役立つ意見に聞こえるのかもしれない。「急いで決めない」は、前へ進めず、思いどおりにできなくなることに聞こえるのかもしれない。「出てきたものを迎える」は、良い結果を受け取ることに聞こえるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-trust",
+          "ach-fear-2",
+          "ach-result"
+        ]
+      },
+      "example": "「何が分かれば決められますか」と聞いて、調べる計画を立てる"
+    },
+    {
+      "id": "creative-mind-pluralist",
+      "word": "creative-mind",
+      "stage": "pluralist",
+      "text": "個人主義の形の人には、「支え」は、自分でいられる余地と試す時間に、「急いで決めない」は、いま起きていることを見守ることに聞こえるのかもしれない。「出てきたものを迎える」は、どれも等しく大事にすることに聞こえて、一つを選ぶこととは結びつきにくいのかもしれない",
+      "basis": {
+        "items": [
+          "pl-room",
+          "pl-process",
+          "pl-rules"
+        ]
+      },
+      "example": "浮かんだ案のどれにも良さを見つけて、一つに絞ることをためらう"
+    },
+    {
+      "id": "creative-mind-strategist",
+      "word": "creative-mind",
+      "stage": "strategist",
+      "text": "「支え」は、思いやってくれる人と、厳しいことを言ってくれる人の両方に聞こえるのかもしれない。「急いで決めない」は、矛盾や解けない問いを抱えておくことに聞こえるのかもしれない。「出てきたものを迎える」は、夢や空想にも考えを広げさせることに聞こえるのかもしれない",
+      "basis": {
+        "items": [
+          "st-oth-4",
+          "st-paradox",
+          "st-creative"
+        ]
+      },
+      "example": "夢で見た場面を書き留めて、案と並べて眺める"
+    },
+    {
+      "id": "creative-mind-construct-aware",
+      "word": "creative-mind",
+      "stage": "construct-aware",
+      "text": "「支え」は、分かってくれる人がほとんどいないかもしれない、というおそれに触れる言葉に聞こえるのかもしれない。「急いで決めない」は、行き渡った分からなさの中にいることに聞こえて、人によっては、そこに生きる力を見るのかもしれない。「出てきたものを迎える」は、考えや気持ちが来ては去るのを、動かそうとせずに見届けることに聞こえるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-oth-2",
+          "ca-uncert",
+          "ca-self-1"
+        ]
+      },
+      "example": "浮かんでは消える案を、追いかけずに眺める"
     }
   ],
   "tables": {
@@ -34117,6 +34215,62 @@
       ],
       "kind": "test",
       "compact": true
+    },
+    {
+      "id": "creative-mind",
+      "page": "creative-mind",
+      "lang": "ja",
+      "term": "創造的心理",
+      "yomi": "そうぞうてきしんり",
+      "title": "「創造的心理」の受け取られ方",
+      "summary": false,
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「創造的心理」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、弱みや評価の受け取り方、不確かさ、おそれの記述を拾い、見出しと頁で並べたものです。見出しは Claude が付けました。原典は、創造的心理という語の受け取られ方を書いていません。推測の列は、このページの定義を「支え」「急いで決めない」「出てきたものを迎える」に分け、同じ行の根拠を当てた Claude の推測です。根拠が見つからない所は書いていません（自己保護の「出てきたものを迎える」）。例も、作ったものです。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "多元の段階のうち、「支え」と「急いで決めない」の根拠は、原典が個人主義の形の人について書いた記述です。原典は、この段階の明るい面として、想像や遊ぶような探索が自由になることも挙げています（p.56）。",
+        "順応の段階について、原典は、不確かさは本人の存在を脅かすので、まだ意識に上らない、とも書いています。著者は、「まだ〜ない」という書き方に西洋の偏りが表れている、とも断っています（p.31）。",
+        "見出しは、その頁の記述の一つから付けたものです。専門家の「支え」は、学位や専門書が自分のやり方を守る支えになるという記述（p.37）、戦略家の「支え」は、思いやりと厳しさの両方が要るという記述（p.68）から推測しました。",
+        "衝動の段階とユニティブの段階は、並べていません。",
+        "著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでも、だれが創れるかを分けるものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "creative-mind-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "creative-mind-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "creative-mind-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "creative-mind-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "creative-mind-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "creative-mind-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "creative-mind-construct-aware",
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
+        }
+      ],
+      "kind": "test",
+      "compact": true,
+      "lines": true
     }
   ]
 }
