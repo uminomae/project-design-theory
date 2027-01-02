@@ -21,7 +21,7 @@
 | ページ | 状態 | 検索 | main | SEO |
 |---|---|---|---|---|
 | HOME `pd/index.html` | - | ○ | = | 12-25 |
-| 創造の探索 `cs/index.html` | - | ○ | = | 12-03 |
+| 創造の探索 `cs/index.html` | - | ○ | ≠ | 12-03 |
 | 欠損駆動思考 `ks/index.html` | - | ○ | = | 12-16 |
 | 意識とは `as/index.html` | - | ○ | = | 12-16 |
 
@@ -39,17 +39,17 @@
 | `ai-use-2months.html` | AI で判断を言葉にする — AI協働の構想：二か月やってみたら | 1.043 | = | 随時更新中（ベータ版） | ○ | 1.038・01-01（+5） | - | - | 01-01・1.028（+16） | - | ○ |
 | `asis-tobe-loops.html` | プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか | 1.057 | 1.055 | 随時更新中（ベータ版） | ○ | 1.054・01-02（+3） | - | - | 12-26・1.029（+29） | 12-30・1.040（+17） | ○ |
 | `business-words.html` | Love駆動開発：事業の言葉を、心の言葉につなぐ | 1.054 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+15） | 1.039→1.053・01-01（+1） | - | 12-16・1.010（+44） | - | ○ |
-| `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.037 | = | 随時更新中（ベータ版） | ○ | 1.036・01-01（+1） | - | - | 12-22・1.010（+28） | 12-30・1.035（+2） | ○ |
-| `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.057 | 1.055 | 随時更新中（ベータ版） | ○ | 1.033・12-25（+24） | 1.032→1.054・01-01（+3） | - | 12-22・1.006（+52） | 12-29・1.051（+6） | ○ |
+| `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.038 | 1.037 | 随時更新中（ベータ版） | ○ | 1.036・01-01（+2） | - | - | 12-22・1.010（+29） | 12-30・1.035（+3） | 1 行 |
+| `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.058 | 1.055 | 随時更新中（ベータ版） | ○ | 1.033・12-25（+25） | 1.032→1.054・01-01（+4） | - | 12-22・1.006（+53） | 12-29・1.051（+7） | 2 行 |
 | `decision-guide.html` | 意思決定のやり方 — 決める前から決めたあとまでの、六つの動き | 1.018 | = | 随時更新中（ベータ版） | ○ | 1.017・01-01（+1） | - | - | 12-26・1.006（+13） | 12-30・1.011（+7） | ○ |
 | `good-intentions.html` | 私は、良くしようとして、壊していないか — 良かれと思ってしたことが、裏目に出るとき | 1.004 | = | 随時更新中（ベータ版） | ○ | 1.003・01-01（+1） | - | - | 12-29・1.003（+2） | - | - |
 | `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.037 | = | 随時更新中（ベータ版） | ○ | 1.026・12-25（+11） | 1.026→1.035・01-01（+2） | - | 12-21・1.002（+36） | - | ○ |
-| `ldd-creation.html` | Love駆動開発：創造は、どんな形をしているのか | 1.041 | 1.038 | 随時更新中（ベータ版） | ○ | 1.027・12-25（+14） | 1.027→1.037・01-01（+4） | - | 12-16・1.008（+33） | - | ○ |
+| `ldd-creation.html` | Love駆動開発：創造は、どんな形をしているのか | 1.042 | 1.038 | 随時更新中（ベータ版） | ○ | 1.027・12-25（+15） | 1.027→1.037・01-01（+5） | - | 12-16・1.008（+34） | - | 1 行 |
 | `ldd-physics.html` | Love駆動開発：物理と、構造はどこまで似ているか | 1.035 | 1.034 | 随時更新中（ベータ版） | ○ | 1.028・12-25（+7） | - | - | 12-16・1.010（+25） | - | 1 行 |
 | `ldd-unconscious.html` | Love駆動開発：信頼や愛の感じは、どこから来るのか | 1.034 | = | 随時更新中（ベータ版） | ○ | 1.027・12-25（+7） | 1.027→1.033・01-01（+1） | - | 12-16・1.008（+26） | - | ○ |
 | `ldd-viewpoints.html` | Love駆動開発：五つの視点で見る | 1.053 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+14） | 1.039→1.052・01-01（+1） | - | 12-16・1.014（+39） | - | ○ |
 | `love-driven-dev-refs.html` | Love駆動開発の出典の目次 | 1.035 | = | 随時更新中（ベータ版） | ○ | 1.030・12-25（+5） | - | - | 12-16・1.008（+27） | - | ○ |
-| `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.479 | 1.475 | 随時更新中（ベータ版） | ○ | 1.474・01-02（+5） | - | - | 12-14・1.378（+101） | 12-29・1.464（+15） | 1 行 |
+| `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.480 | 1.475 | 随時更新中（ベータ版） | ○ | 1.474・01-02（+6） | - | - | 12-14・1.378（+102） | 12-29・1.464（+16） | 1 行 |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.050 | = | 随時更新中（ベータ版） | ○ | 1.049・01-02（+1） | 1.006→1.015・12-14（+35） | - | 12-13・1.015（+35） | 12-30・1.047（+3） | ○ |
 | `metadesign-names.html` | メタデザインを、名前で読み分ける — AI の時代に、だれが何をデザインするのか | 1.014 | = | 随時更新中（ベータ版） | ○ | 1.012・01-01（+2） | - | - | 12-26・1.006（+9） | 12-30・1.009（+5） | ○ |
 | `metadesign.html` | メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする | 1.031 | 1.029 | 随時更新中（ベータ版） | ○ | 1.028・01-02（+3） | - | - | 12-26・1.004（+28） | 12-29・1.015（+16） | ○ |
@@ -197,7 +197,7 @@
 | `kousou.html` | 構想とは | 1.101 | 1.099 | 随時更新中（ベータ版） | × | 1.091・12-30（+10） | - | - | - | 12-29・1.088（+13） | 1 行 |
 | `lack.html` | 欠けとは | 1.027 | = | 工事中 | × | - | - | - | - | - | ○ |
 | `ldd-compare.html` | Love駆動開発：ほかの人の論と、どこが違って見えるか | 1.005 | = | 工事中 | × | - | - | - | - | - | ○ |
-| `ldd-development.html` | Love駆動開発：開発という語を、この論につなぐ | 1.013 | = | 工事中 | × | - | - | - | - | - | ○ |
+| `ldd-development.html` | Love駆動開発：開発という語を、この論につなぐ | 1.014 | 1.013 | 工事中 | × | - | - | - | - | - | 1 行 |
 | `ldd-drivers.html` | Love駆動開発：経営学の駆動源を、この論につなぐ | 1.010 | = | 工事中 | × | - | - | - | - | - | ○ |
 | `ldd-input.html` | Love駆動開発：入力を整える | 1.038 | = | 工事中 | × | - | - | - | - | - | ○ |
 | `ldd-love.html` | Love駆動開発：Love と呼びたいもの | 1.028 | 1.025 | 工事中 | × | - | - | - | - | - | 1 行 |
@@ -243,7 +243,7 @@
 | `project-management.html` | プロジェクトマネジメントとは | 1.047 | 1.044 | 工事中 | × | 1.003・12-12（+44） | - | - | - | 12-28・1.037（+10） | 1 行 |
 | `project-pattern-adapter.html` | プロジェクトのデザインパターン：アダプター | 1.014 | = | 工事中 | × | - | - | - | - | 12-29・1.012（+2） | ○ |
 | `project-pattern-facade.html` | プロジェクトのデザインパターン：ファサード | 1.027 | = | 工事中 | × | - | - | - | - | 12-30・1.025（+2） | ○ |
-| `project-pattern-state-howto.html` | プロジェクトのデザインパターン：ステート | 1.010 | = | 工事中 | × | - | - | 1.001・12-30（+9） | - | - | ○ |
+| `project-pattern-state-howto.html` | プロジェクトのデザインパターン：ステート | 1.011 | 1.010 | 工事中 | × | - | - | 1.001・12-30（+10） | - | - | 1 行 |
 | `project-tdd.html` | テスト駆動開発を、「素朴なテスト駆動開発」につなぐ | 1.025 | = | 工事中 | × | 1.012・12-28（+13） | - | - | - | - | ○ |
 | `project.html` | プロジェクトとは | 1.043 | = | 工事中 | × | 1.005・12-12（+38） | - | - | - | 12-29・1.035（+8） | ○ |
 | `protected-holes.html` | 恐れの種類とは | 1.062 | = | 工事中 | × | 1.050・12-25（+12） | - | - | - | 12-29・1.058（+4） | ○ |
@@ -404,9 +404,9 @@
 | `consciousness-hypothesis-en.html` | Hypotheses on What Lies Between Mind and Body | = | Under construction | × | - | - | 1.031 | ○ |
 | `creation-definition-en.html` | Definitions of Creation | = | Under construction | × | - | - | 1.027 | ○ |
 | `creation-definition-five-stages-en.html` | Connecting Definitions of Creation to the Five Stages of Creation | = | Under construction | × | - | - | 1.011 | ○ |
-| `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | = | Updated over time (beta) | ○ | 12-26 | - | 1.055 | ○ |
+| `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | ≠ | Updated over time (beta) | ○ | 12-26 | - | 1.055 | 2 行 |
 | `creation-framework-patterns-en.html` | Using the Current State Analysis Framework for Creation: Design Patterns for Information | = | Under construction | × | - | - | 1.003 | ○ |
-| `creation-framework-use-en.html` | How to Use the Current State Analysis Framework for Creation: Seeing What Is Happening Now, and Where, in Three Steps | = | Updated over time (beta) | ○ | 12-26 | - | 1.037 | ○ |
+| `creation-framework-use-en.html` | How to Use the Current State Analysis Framework for Creation: Seeing What Is Happening Now, and Where, in Three Steps | ≠ | Updated over time (beta) | ○ | 12-26 | - | 1.037 | 1 行 |
 | `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 | - | 1.087 | ○ |
 | `debt-en.html` | What Is Debt? | = | Under construction | × | - | - | 1.063 | ○ |
 | `debt-shapes-en.html` | Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt | = | Under construction | × | - | - | 1.019 | ○ |
@@ -421,7 +421,7 @@
 | `design-rules-en.html` | Contents: The Method of Project Design | = | Under construction | × | - | - | 1.027 | ○ |
 | `design-words-en.html` | Contents: Which Design Word to Use When | = | Under construction | × | - | - | 1.008 | ○ |
 | `development-en.html` | What Is Development? | = | Under construction | × | - | - | 1.023 | ○ |
-| `developmental-stages-en.html` | What Are Developmental Stages? | = | Under construction | × | - | - | 1.123 | ○ |
+| `developmental-stages-en.html` | What Are Developmental Stages? | ≠ | Under construction | × | - | - | 1.123 | ○ |
 | `dita-en.html` | What Is DITA? | = | Under construction | × | - | - | 1.043 | ○ |
 | `effectuation-en.html` | What Is Effectuation? | = | Under construction | × | - | - | 1.046 | ○ |
 | `einstein-rosen-bridge-en.html` | What Is an Einstein–Rosen Bridge? | = | Under construction | × | - | - | 1.041 | ○ |
@@ -476,7 +476,7 @@
 | `interpersonal-abilities-en.html` | Connecting Research on Abilities for Relating to People with Interpersonal Skills | = | Under construction | × | - | - | 1.055 | ○ |
 | `interpersonal-skills-en.html` | Contents: Interpersonal Skills | = | Under construction | × | - | - | 1.071 | ○ |
 | `interpretation-en.html` | What Is Interpretation? | = | Under construction | × | - | - | 1.023 | ○ |
-| `intrinsic-motivation-en.html` | What Is Intrinsic Motivation? | = | Under construction | × | - | - | 1.076 | 1 行 |
+| `intrinsic-motivation-en.html` | What Is Intrinsic Motivation? | ≠ | Under construction | × | - | - | 1.076 | 1 行 |
 | `intrinsic-motivation-misreadings-en.html` | Connecting Misreadings of Intrinsic Motivation to the Drive of Lack | = | Under construction | × | - | - | 1.037 | ○ |
 | `judgment-ai-era-en.html` | Judgment in the Age of AI | = | Under construction | × | - | - | 1.003 | ○ |
 | `judgment-en.html` | What Is Judgment? | = | Under construction | × | - | - | 1.016 | ○ |
@@ -494,8 +494,8 @@
 | `lack-en.html` | What Is Lack? | = | Under construction | × | - | - | 1.026 | ○ |
 | `ldd-compare-en.html` | Love-Driven Development: Where It Looks Different from Other People's Theories | = | Under construction | × | - | - | 1.005 | ○ |
 | `ldd-concept-en.html` | Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | = | Under construction | × | - | - | 1.037 | ○ |
-| `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | = | Updated over time (beta) | ○ | 12-16 | - | 1.038 | ○ |
-| `ldd-development-en.html` | Love-Driven Development: Connecting the Word “Development” to This Theory | = | Under construction | × | - | - | 1.013 | ○ |
+| `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | ≠ | Updated over time (beta) | ○ | 12-16 | - | 1.038 | 1 行 |
+| `ldd-development-en.html` | Love-Driven Development: Connecting the Word “Development” to This Theory | ≠ | Under construction | × | - | - | 1.013 | 1 行 |
 | `ldd-drivers-en.html` | Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory | = | Under construction | × | - | - | 1.010 | ○ |
 | `ldd-input-en.html` | Love-Driven Development: Arranging the Input | = | Under construction | × | - | - | 1.038 | ○ |
 | `ldd-love-en.html` | Love-Driven Development: What I Want to Call Love | = | Under construction | × | - | - | 1.025 | 1 行 |
@@ -550,7 +550,7 @@
 | `project-management-en.html` | What Is Project Management? | = | Under construction | × | - | - | 1.044 | 1 行 |
 | `project-pattern-adapter-en.html` | A Design Pattern for Projects: Adapter | = | Under construction | × | - | - | 1.014 | ○ |
 | `project-pattern-facade-en.html` | A Design Pattern for Projects: Facade | = | Under construction | × | - | - | 1.027 | ○ |
-| `project-pattern-state-howto-en.html` | A Design Pattern for Projects: State | = | Under construction | × | - | - | 1.009 | ○ |
+| `project-pattern-state-howto-en.html` | A Design Pattern for Projects: State | ≠ | Under construction | × | - | - | 1.009 | 1 行 |
 | `project-tdd-en.html` | Connecting Test-Driven Development to “Naive Test-Driven Development” | = | Under construction | × | - | - | 1.025 | ○ |
 | `project-word-misreadings-en.html` | Where Do Project Words Get Misread? | = | Updated over time (beta) | × | - | - | 1.011 | ○ |
 | `protected-holes-en.html` | What Are the Kinds of Fear? | = | Under construction | × | - | - | 1.062 | ○ |
