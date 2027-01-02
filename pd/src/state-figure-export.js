@@ -1,12 +1,13 @@
 /**
  * 描いた値を、ほかの道具に渡すファイルの文字にする（2027-01-01・#304）。値は変えず、並べ替えるだけ。
- * toCsv：一行目が場面、一列目が行の名の表。Smaply・UXPressia の「Excel/CSV から取り込む」の形に合わせる。
+ * toXlsx・toCsv：一行目が場面、一列目が行の名の表。中身は同じ。Smaply・UXPressia の「Excel から取り込む」の形に合わせる。
  * どちらも一マスを一枚の札にするので、一マスには一つのことだけを入れ、空の行は出さない（2027-01-02）。
  * toCjml：xCJML（CJML v2.0 の XML）。CJML Editor が読む形。v3 のデータ形式は、2027-01-01 には公開の準備中だった。
  * 形式の調べと、落ちるものは pd/knowledge/research/cjml-state/README.md の「書き出し」にある。
  */
-import { PROPS, PLAN, nameOf, touchesOf, hasAccept, quoted } from './state-figure.js';
+import { PROPS, PLAN, nameOf, touchesOf, hasAccept, quoted, cell as valueOf, pairText } from './state-figure.js';
 import { isOff } from './state-figure-touch.js';
+import { xlsx, xml } from './state-figure-xlsx.js';
 
 const join = (a, mark = '。') => (Array.isArray(a) ? a : [a]).filter(Boolean).join(mark);
 const who = (d, t) => ({ 相手: d.相手, 本人: d.人, ほか: 'ほかの者' })[t.から];
@@ -16,10 +17,10 @@ const said = t => (t?.言葉?.trim() ? quoted(t.言葉) : '');
 /** 表計算が式として読まないよう、式の印で始まる字の前に ' を置く */
 const cell = v => `"${String(v ?? '').replace(/^(?=[=+\-@\t\r])/, "'").replaceAll('"', '""')}"`;
 
-export function toCsv(d) {
+function rowsOf(d) {
   const S = d.場面, most = Math.max(0, ...S.map(s => s.接点?.length ?? 0));
   const moves = S.map((_, i) => d.矢印[i]);
-  const rows = [
+  return [
     ['場面', ...S.map(s => s.名)],
     ['場面の様子', ...S.map(s => s.添え)],
     // 本人の言葉は行を分ける。接点の後ろに続けると、始めた側が言ったように読めるため
@@ -28,18 +29,21 @@ export function toCsv(d) {
       [`接点 ${k + 1}：${d.人}の言葉`, ...S.map(s => said(s.接点?.[k]))],
     ]).flat(),
     ['心の状態', ...S.map(nameOf)],
-    ...PROPS.map(p => [p, ...S.map(s => join(s[p]))]),
-    ...(hasAccept(d) ? [['受容の深さ', ...S.map(s => join(s.受容 ?? ''))]] : []),
+    ...PROPS.map(p => [p, ...S.map(s => valueOf(s, p))]),
+    ...(hasAccept(d) ? [['受容の深さ', ...S.map(s => (s.受容 ? pairText(s.受容) : ''))]] : []),
     ['次の場面へ：したこと', ...moves.map(m => (m?.能動 ? join(m.能動) : ''))],
     ['次の場面へ：なったこと', ...moves.map(m => (m ? join(m.なる) : ''))],
-    ...PROPS.map(p => [`変わっている瞬間：${p}`, ...moves.map(m => (m?.動き === '変わっている' && m.値 ? join(m.値[p]) : ''))]),
+    ...PROPS.map(p => [`変わっている瞬間：${p}`, ...moves.map(m => (m?.動き === '変わっている' && m.値 ? valueOf(m.値, p) : ''))]),
     ['目標', ...S.map((_, i) => (i === 0 ? d.目標.はじめ : d.目標.あと && i === d.目標.変わる場面 - 1 ? d.目標.あと : ''))],
     ...[['人', d.人], ['問い', d.問い], ['時間の幅', d.幅]].map(([name, v]) => [name, ...S.map((_, i) => (i === 0 ? v : ''))]),
   ].filter((r, i) => i === 0 || r.slice(1).some(v => String(v ?? '').trim()));
-  return `\uFEFF${rows.map(r => r.map(cell).join(',')).join('\r\n')}\r\n`;   // 頭の印（BOM）は、Excel で字が化けないため
 }
 
-const xml = s => String(s ?? '').replace(/[^\t\n\r\u0020-\uD7FF\uE000-\uFFFD\u{10000}-\u{10FFFF}]/gu, '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+export const toXlsx = d => xlsx(rowsOf(d), '心の状態遷移');
+export function toCsv(d) {
+  return `\uFEFF${rowsOf(d).map(r => r.map(cell).join(',')).join('\r\n')}\r\n`;   // 頭の印（BOM）は、Excel で字が化けないため
+}
+
 const CHANNEL = { 電話: 'telephone', メール: 'email', 手紙: 'letter', 声: 'faceToFace' };   // ほかの形は、形式に当たる名が無い
 
 /** 本人の言葉をやりとりの中身（message）に入れるのは、本人が始めた、動作でないやりとりだけ。

@@ -218,11 +218,11 @@ function stateBall(x, y, name, r) {
   return ball(x, y, ballRows(name, 3), open ? { r, color: MID, fill: WHITE, dash: '6 5' } : { r });
 }
 /** 表に書く値。見分けた言葉を先に、本文の様子を後ろに置く */
-function cell(v, p) {
+export function cell(v, p) {
   if (!(p in LEVELS)) return v[p];
   return pairText(v[p]);
 }
-function pairText([level, note = '']) {
+export function pairText([level, note = '']) {
   return !note || note === level ? level : note.startsWith(level) ? note : `${level}。${note}`;
 }
 

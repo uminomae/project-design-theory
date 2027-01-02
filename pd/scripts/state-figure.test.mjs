@@ -12,7 +12,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { PROPS, LEVELS, ACCEPT, MAX_SCENES, MAX_TOUCH, MOST_TOUCH, tidy, FROM, PLAN, CREDIT, judge, nameOf, check, draw, drawNarrow, hasTouch, touchesOf, overlap, wrap, widthOf, missingQuotes } from '../src/state-figure.js';
 import { drawTouch } from '../src/state-figure-touch.js';
-import { toCsv, toCjml } from '../src/state-figure-export.js';
+import { toCsv, toXlsx, toCjml } from '../src/state-figure-export.js';
 
 const at = p => new URL(`../${p}`, import.meta.url);
 const read = p => readFile(at(p), 'utf8');
@@ -253,6 +253,7 @@ test('ページの「ほかの道具へ渡す」のとおり、表は 1 行目�
     const row = k => rows.find(r => r[0] === k);
     assert.deepEqual(['人', '問い', '時間の幅'].map(k => row(k)[1]), [d.人, d.問い, d.幅]);
     d.矢印.forEach((m, i) => PROPS.forEach(p => assert.equal(Boolean(row(`変わっている瞬間：${p}`)?.[i + 1]), m.動き === '変わっている', p)));
+    assert.ok(!rows.flat().some(v => /^(強い|尽きる|中くらい)。\1/.test(v)), d.人);   // 値の言葉を、図と同じに、重ねて書かない
     // 一マスに一つのこと。本人の言葉は接点と別の行に置き、空の行は出さない。行の数は UXPressia の上限（500 未満）に収まる
     d.場面.forEach((s, i) => s.接点.forEach((t, k) => {
       assert.ok(!row(`接点 ${k + 1}`)[i + 1].includes('」') || t.名.includes('」'), t.名);
@@ -262,6 +263,22 @@ test('ページの「ほかの道具へ渡す」のとおり、表は 1 行目�
     const names = all(/phaseID="([^"]+)"/g);
     assert.ok(new Set(names).size === d.場面.length && all(/phaseIDref="([^"]+)"/g).every(r => names.includes(r)));
   }
+});
+
+test('Excel の表は、ZIP として開け、CSV と同じマスを持つ', async () => {
+  const code = `import sys,zipfile,io,json,re,xml.etree.ElementTree as E
+z=zipfile.ZipFile(io.BytesIO(sys.stdin.buffer.read())); assert z.testzip() is None
+n={'m':'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
+w=[''.join(t.text or '' for t in s.iter('{%s}t'%n['m'])) for s in E.fromstring(z.read('xl/sharedStrings.xml')).findall('m:si',n)]
+[E.fromstring(z.read(f)) for f in z.namelist()]
+print(json.dumps({c.get('r'):w[int(c.find('m:v',n).text)] for c in E.fromstring(z.read('xl/worksheets/sheet1.xml')).iter('{%s}c'%n['m'])}))`;
+  const open = d => JSON.parse(execFileSync('python3', ['-I', '-c', code], { input: toXlsx(d), encoding: 'utf8' }));
+  for (const d of [melos, frieren, mitsui, ryouri]) {
+    const rows = toCsv(d).slice(1).trimEnd().split('\r\n').map(r => r.slice(1, -1).split('","'));
+    assert.deepEqual(open(d), Object.fromEntries(rows.flatMap((r, y) => r.map((v, x) => [`${'ABCDEFG'[x]}${y + 1}`, v])).filter(([, v]) => v)), d.人);
+  }
+  const odd = open(story([scene('=A&<b>"\u0001', '中くらい', '迫る'), scene('二', '中くらい', '迫る')], [fall()]));
+  assert.equal(odd.B1, '=A&<b>"');   // 字のマスなので、式にならず、印の前に ' も要らない
 });
 
 test('書き出しは、字に印が混ざっても壊れず、接点が足りなければ CJML を出さない', () => {
@@ -382,6 +399,7 @@ test('受容の深さは、添えるだけで、五つの値・状態の名前�
     assert.ok(texts(f(d)).includes('受容') && joined(f(d)).includes('悲しみと共にいる'));
     assert.ok(!texts(f(plainD)).includes('受容'));
   }
+  assert.ok(toCsv(d).includes('感情が動いている・腹に落ちている。悲しみと共にいる'));
   assert.ok(toCsv(d).includes('受容の深さ') && !toCsv(plainD).includes('受容の深さ'));
   for (const bad of [['受け入れた', ''], ['否認・現実逃避・読めない', ''], '否認']) {
     const b = structuredClone(d); b.場面[0].受容 = bad;
