@@ -49,17 +49,17 @@ def switch(who):
 
 
 def cases(w):
-    """現実の場面の例（作った話）。図のどの場面に当たるかは、場面の名で示す。状態の名は、図を描くときに JS が足す"""
+    """現実の場面の例（作った話）。図のどの場面に当たるかは、場面の名で示す。状態の名は付けない（値から付けた名前は線引きで替わるので、大きな図の目印だけに置く）"""
     e = html.escape
     scenes = w["読み"]["場面"]
     return [
         f'<li><p class="sg-at"><b>{e(x["場"])}</b>'
-        + " → ".join(f'<span data-scene="{n}">{e(scenes[n - 1]["名"])}</span>' for n in x["場面"])
+        + " → ".join(f'<span>{e(scenes[n - 1]["名"])}</span>' for n in x["場面"])
         + f'</p><p>{e(x["文"])}</p></li>' for x in w.get("例", [])]
 
 
 def card(name, w):
-    """前に出すのは、小さな図・状態の移り方・例の一件め。残りの例と参照は「詳細を開く」に畳む"""
+    """前に出すのは、小さな図と例の一件め。残りの例と参照は「詳細を開く」に畳む"""
     e = html.escape
     d = w["読み"]
     pub, year = made(w)
@@ -69,7 +69,6 @@ def card(name, w):
     return (f'<article class="sg-card" id="{name}" data-src="../content/state-gallery/{name}.json" data-yomi="{e(w["よみ"])}" data-pub="{e(pub)}" data-year="{year}" data-for="{" ".join(w.get("向き", [OTHER]))}">\n'
             f'<div class="sg-top"><div class="sg-fig"></div>\n'
             f'<header><h2>{e(w["作品"])}</h2><p class="sg-who">{e(d["人"])}</p><p class="sg-made">{e(pub)}・{year}年</p><p class="sg-range">{e(w["範囲"])}の内容に触れます</p></header></div>\n'
-            f'<p class="sg-states"></p>\n'
             + (f'<p class="sg-cap">{CAP}</p>\n{ul(items[:1])}' if items else "")
             + f'<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>\n{ul(items[1:])}'
             f'<div class="sg-src"><b>参照</b><ul>{links}</ul></div></details>\n'

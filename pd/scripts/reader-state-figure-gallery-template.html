@@ -11,10 +11,10 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「心の状態遷移ギャラリー」のページです（工事中）。アプリ「心の状態遷移を描く」（state-figure.html）で、漫画・アニメのあらすじを図にした例を、作品ごとに並べる。
+この文書は「心の状態遷移ギャラリー」のページです（工事中）。漫画・アニメのあらすじを、五つの値の帯の図にした例を、作品ごとに並べる。値の意味は、アプリ「心の状態遷移を描く」（state-figure.html）と同じ。
   しくみ：カードの題・何話まで・参照は HTML にある。図の値（JSON）は content/state-gallery/<id>.json にあり、画面に近づいたカードだけ描く。
   注意：公開のあらすじだけから Claude が読んだ簡易判定で、正解でも、作品の解説でも、診断でもない。「読めない」は、あらすじに手がかりが無いという意味。
-  開発の区分：② 道具（アプリの例）。直すのは、作品ごとの読みとカードの並べ方。五つの値の意味は state-loop.html（① 見方）、図の描き方は state-figure.html と同じコードに合わせる。
+  開発の区分：② 道具（アプリの例）。直すのは、作品ごとの読みとカードの並べ方。五つの値の意味は state-loop.html（① 見方）、図の描き方は src/state-band.js（五つの値の帯）。
   全体の地図は docs/state-transition-map.md。
   文責は Claude。
   ============================================================================
@@ -45,14 +45,14 @@
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/state-figure-gallery.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
-    <meta name="description" content="漫画・アニメのあらすじを Claude が読み、登場人物の心の状態の移り変わりを、アプリ「心の状態遷移を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの簡易判定で、正解ではありません。">
+    <meta name="description" content="漫画・アニメのあらすじを Claude が読み、登場人物の心の動きを、場面ごとの五つの値（恐れ・囚われ・耐性・圧・支え）の帯の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの簡易判定で、正解ではありません。">
     <meta property="og:title" content="心の状態遷移ギャラリー — 漫画・アニメのあらすじを図にした例">
-    <meta property="og:description" content="漫画・アニメのあらすじを Claude が読み、登場人物の心の状態の移り変わりを、アプリ「心の状態遷移を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの簡易判定で、正解ではありません。">
+    <meta property="og:description" content="漫画・アニメのあらすじを Claude が読み、登場人物の心の動きを、場面ごとの五つの値（恐れ・囚われ・耐性・圧・支え）の帯の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの簡易判定で、正解ではありません。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/state-figure-gallery.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:title" content="心の状態遷移ギャラリー — 漫画・アニメのあらすじを図にした例">
-    <meta name="twitter:description" content="漫画・アニメのあらすじを Claude が読み、登場人物の心の状態の移り変わりを、アプリ「心の状態遷移を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの簡易判定で、正解ではありません。">
+    <meta name="twitter:description" content="漫画・アニメのあらすじを Claude が読み、登場人物の心の動きを、場面ごとの五つの値（恐れ・囚われ・耐性・圧・支え）の帯の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの簡易判定で、正解ではありません。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2027-01-02">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -71,7 +71,7 @@
         {
           "@type": "Article",
           "headline": "心の状態遷移ギャラリー — 漫画・アニメのあらすじを図にした例",
-          "description": "漫画・アニメのあらすじを Claude が読み、登場人物の心の状態の移り変わりを、アプリ「心の状態遷移を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの簡易判定で、正解ではありません。",
+          "description": "漫画・アニメのあらすじを Claude が読み、登場人物の心の動きを、場面ごとの五つの値（恐れ・囚われ・耐性・圧・支え）の帯の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの簡易判定で、正解ではありません。",
           "keywords": "心の状態遷移, 恐れと囚われの状態遷移モデル, 漫画, アニメ, あらすじ, 図, 出力の例, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/state-figure-gallery.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/state-figure-gallery.html",
@@ -96,7 +96,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「心の状態遷移ギャラリー」のページです（工事中）。漫画・アニメのあらすじを Claude が読み、登場人物の心の状態の移り変わりを、アプリ「心の状態遷移を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの簡易判定で、正解ではありません。作品に付けた「似た心の動き、身近な場面では」は、図と同じ形で状態が移る場面を Claude が作った例で、実話でも、読者への診断でもありません。言葉の意味は state-loop.html、図を描くアプリは state-figure.html にあります。</p>
+        <p>これは「心の状態遷移ギャラリー」のページです（工事中）。漫画・アニメのあらすじを Claude が読み、登場人物の心の動きを、場面ごとの五つの値（恐れ・囚われ・耐性・圧・支え）の帯の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの簡易判定で、正解ではありません。作品に付けた「似た心の動き、身近な場面では」は、図の場面と似た動きを Claude が作った例で、実話でも、読者への診断でもありません。言葉の意味は state-loop.html、同じ五つの値で図を描くアプリは state-figure.html にあります。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <!-- 画面はアプリの続きの形。説明と帯は i の窓（#sg-help）に入れる（2027-01-02） -->
@@ -106,11 +106,11 @@
                 <h1>心の状態遷移ギャラリー</h1>
                 <svg class="sg-wip" viewBox="0 0 24 24" role="img" aria-label="工事中"><title>工事中</title><path d="M12 3L22 20H2ZM12 9V14M12 17V17.500"/></svg>
                 <button class="sf-i" id="sg-info" type="button" aria-label="見方と説明" title="見方と説明" hidden><i aria-hidden="true">i</i></button>
-                <p class="sf-sub">漫画・アニメのあらすじを、アプリ「<a href="state-figure.html">心の状態遷移を描く</a>」で図にした例</p>
+                <p class="sf-sub">漫画・アニメのあらすじを、「<a href="state-figure.html">心の状態遷移を描く</a>」と同じ五つの値で、帯の図にした例</p>
                 <p class="sf-sub sf-sub-note">文章からの簡易判定で、正解ではありません。</p>
             </header>
             <noscript><p class="sg-note">図は、JavaScript が動くときに出ます。</p></noscript>
-            <!-- 開発の区分 ② 例：カードの中身は research/state-figure/gallery/*.json、図の描き方はアプリと同じ src/state-figure.js -->
+            <!-- 開発の区分 ② 例：カードの中身は research/state-figure/gallery/*.json、図の描き方は src/state-band.js -->
 <!--STATE-GALLERY-BAR-->
             <div class="sg-list">
 <!--STATE-GALLERY-->

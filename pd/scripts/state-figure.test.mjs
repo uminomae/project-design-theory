@@ -12,6 +12,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { PROPS, LEVELS, ACCEPT, MAX_SCENES, MAX_TOUCH, MOST_TOUCH, tidy, FROM, PLAN, CREDIT, judge, nameOf, check, draw, drawNarrow, hasTouch, touchesOf, overlap, wrap, widthOf, missingQuotes } from '../src/state-figure.js';
 import { drawTouch } from '../src/state-figure-touch.js';
+import { checkBand, drawBand, meanOf, nearName } from '../src/state-band.js';
 import { toCsv, toXlsx, toCjml } from '../src/state-figure-export.js';
 
 const at = p => new URL(`../${p}`, import.meta.url);
@@ -413,12 +414,28 @@ test('受容の深さは、添えるだけで、五つの値・状態の名前�
   for (const f of ['ask-figure-link.txt', 'ask-touch-link.txt']) assert.ok((await read(`${DIR}${f}`)).includes('"受容"'), f);
 });
 
+test('帯の図は、二回以上読めない値を「読めない」にし、形の違う値を断る', async () => {
+  const { 読み: d } = await json(`${DIR}gallery/frieren.json`);
+  assert.equal(meanOf([null, [1, 2], null]), null);
+  assert.deepEqual(meanOf([[1, 3], null, [3, 5]]), [2, 4]);
+  const near = structuredClone(d);
+  Object.assign(near.五つの幅[0], { 囚われ: [[7, 8], [1, 2], [1, 2]], 耐性: [[5, 5], [5, 5], [5, 5]], 圧: [[6, 6], [6, 6], [6, 6]] });
+  assert.equal(nearName(near, 0), '揺れているか守っている');
+  for (const bad of [[[5, 3], null, null], [[0, 11], null, null], [[1, 2]], [[1.5, 2], null, null]]) {
+    const b = structuredClone(d); b.五つの幅[0].圧 = bad;
+    assert.equal(checkBand(b).length, 1);
+  }
+});
+
 test('ギャラリーの読みは、どれも検査と字数と接点の数を通り、参照のページと選んだ理由を持つ', async () => {
   const files = (await readdir(at(`${DIR}gallery/`))).filter(f => f.endsWith('.json'));
   assert.ok(files.length);
   for (const f of files) {
     const { よみ, 原作, 向き = [], 参照, 選んだ理由, 範囲, 例 = [], 読み: d } = await json(`${DIR}gallery/${f}`);
     assert.deepEqual(check(d), [], f);
+    assert.deepEqual(checkBand(d), [], f);
+    d.五つの幅.forEach((s, i) => PROPS.forEach(p => assert.equal(Boolean(meanOf(s[p])), Boolean(s.根拠[p]), `${f} ${i + 1} ${p}：根拠`)));
+    for (const svg of [drawBand(d, 340), drawBand(d, 1000), drawBand(d, 1000, { mini: true })]) assert.ok(!/NaN|undefined/.test(svg), f);
     assert.deepEqual(tidy(structuredClone(d)).notes, [], f);
     assert.equal(overlap(d), 0, f);
     assert.ok(touchesOf(d).length <= MOST_TOUCH, f);

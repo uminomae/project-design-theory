@@ -42,7 +42,16 @@ body.reader-flow .sg-card h2 { margin: 0; padding: 0; border: 0; font: 500 var(-
 .sg-open > svg { display: block; width: 100%; height: auto; max-height: 100%; }
 .sg-plus { position: absolute; right: 2px; bottom: 2px; display: grid; place-items: center; width: 24px; height: 24px; background: var(--sf-act); border-radius: var(--sf-r); }
 .sg-plus svg { width: 14px; height: 14px; fill: none; stroke: var(--sf-paper); stroke-width: 2.5; }
-.sg-states { font: 500 var(--sf-fs-text)/1.6 var(--sans); color: var(--sf-ink); text-wrap: pretty; }
+/* 大きな図。帯の図を一行の字が読める大きさで置き、根拠の表を下に畳む */
+#sg-zoomfig { overflow: auto; padding: var(--sf-3) 0; }
+#sg-zoomfig svg { width: 100%; max-width: 1000px; height: auto; margin: 0 auto; }
+.sg-zoomcap { max-width: 1000px; margin: 0 auto var(--sf-3); font: 500 var(--sf-fs-ui)/1.5 var(--sans); color: var(--sf-ink); }
+.sg-why { box-sizing: border-box; width: 100%; max-width: 1000px; margin: var(--sf-3) auto 0; }
+.sg-why summary { min-height: var(--sf-tap); font: 500 var(--sf-fs-text)/var(--sf-tap) var(--sans); color: var(--sf-act); cursor: pointer; }
+.sg-why table { width: 100%; margin: 0 0 var(--sf-4); border-collapse: collapse; font: 400 var(--sf-fs-text)/1.6 var(--sans); color: var(--sf-ink); }
+.sg-why caption { padding: var(--sf-2) 0; font-weight: 500; text-align: left; }
+.sg-why th, .sg-why td { padding: var(--sf-2); font-weight: 400; text-align: left; vertical-align: top; border-top: 1px solid var(--sf-line); }
+.sg-why th { width: 5em; white-space: nowrap; } .sg-why td:nth-child(2) { width: 5.5em; white-space: nowrap; }
 .sg-cases { display: grid; gap: var(--sf-2); margin: 0; padding: 0; list-style: none; }
 .sg-cases li { padding: var(--sf-3); background: var(--sf-pale); border-radius: var(--sf-r); }
 body.reader-flow .sg-cases li p { margin: 0; font: 400 var(--sf-fs-text)/1.7 var(--sans); color: var(--sf-ink); }
