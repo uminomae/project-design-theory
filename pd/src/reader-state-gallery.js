@@ -1,4 +1,5 @@
 // reader-state-gallery.js — 「心の状態遷移を描く」のギャラリーの動き（2027-01-02・#304）。
+// 開発の区分：② 道具の、例のページの動き（docs/state-transition-map.md）。
 // カードが画面に近づいたら、その作品の値（content/state-gallery/<id>.json）だけを読み、アプリと同じ図の部品で描く。HTML は pd/scripts/state_gallery_markup.py が組む。
 import { check, drawNarrow, hasTouch, draw, nameOf } from './state-figure.js';
 import { drawTouch } from './state-figure-touch.js';

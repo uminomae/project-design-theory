@@ -14,6 +14,8 @@
 この文書は「心の状態遷移ギャラリー」のページです（工事中）。アプリ「心の状態遷移を描く」（state-figure.html）で、漫画・アニメのあらすじを図にした例を、作品ごとに並べる。
   しくみ：カードの題・何話まで・参照は HTML にある。図の値（JSON）は content/state-gallery/<id>.json にあり、画面に近づいたカードだけ描く。
   注意：公開のあらすじだけから Claude が読んだ簡易判定で、正解でも、作品の解説でも、診断でもない。「読めない」は、あらすじに手がかりが無いという意味。
+  開発の区分：② 道具（アプリの例）。直すのは、作品ごとの読みとカードの並べ方。五つの値の意味は state-loop.html（① 見方）、図の描き方は state-figure.html と同じコードに合わせる。
+  全体の地図は docs/state-transition-map.md。
   文責は Claude。
   ============================================================================
 -->
@@ -108,6 +110,7 @@
                 <p class="sf-sub sf-sub-note">文章からの簡易判定で、正解ではありません。</p>
             </header>
             <noscript><p class="sg-note">図は、JavaScript が動くときに出ます。</p></noscript>
+            <!-- 開発の区分 ② 例：カードの中身は research/state-figure/gallery/*.json、図の描き方はアプリと同じ src/state-figure.js -->
 <!--STATE-GALLERY-BAR-->
             <div class="sg-list">
 <!--STATE-GALLERY-->

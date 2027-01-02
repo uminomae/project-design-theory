@@ -79,19 +79,19 @@
 <text class="uml-link__name" x="558.0" y="1083" font-size="19" text-anchor="start" fill="#0f172a">目標 = そのとき、目指しているもの。途中で変わることもある</text>
 </a>
 <line x1="540.0" y1="1144" x2="1140.0" y2="1144" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#恐れと囚われの状態遷移モデルを一旦どう定義するか" aria-label="メソッド「心の動きを見る」の章へ"><title>メソッド「心の動きを見る」の章へ</title>
+<a class="uml-link" href="#やり方" aria-label="メソッド「心の動きを見る」の章へ"><title>メソッド「心の動きを見る」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="1151" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="1185" font-size="19" text-anchor="start" fill="#0f172a">心の動きを見る()</text>
 </a>
-<a class="uml-link" href="#恐れと囚われの状態遷移モデルを一旦どう定義するか" aria-label="メソッド「心の動きを図に描く」の章へ"><title>メソッド「心の動きを図に描く」の章へ</title>
+<a class="uml-link" href="#やり方" aria-label="メソッド「心の動きを図に描く」の章へ"><title>メソッド「心の動きを図に描く」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="1207" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="1241" font-size="19" text-anchor="start" fill="#0f172a">心の動きを図に描く()</text>
 </a>
-<a class="uml-link" href="#恐れと囚われの状態遷移モデルを一旦どう定義するか" aria-label="メソッド「心の状態遷移を加えたカスタマージャーニーマップを作る」の章へ"><title>メソッド「心の状態遷移を加えたカスタマージャーニーマップを作る」の章へ</title>
+<a class="uml-link" href="#やり方" aria-label="メソッド「心の状態遷移を加えたカスタマージャーニーマップを作る」の章へ"><title>メソッド「心の状態遷移を加えたカスタマージャーニーマップを作る」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="1263" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="1297" font-size="19" text-anchor="start" fill="#0f172a">心の状態遷移を加えたカスタマージャーニーマップを作る()</text>
 </a>
-<a class="uml-link" href="#恐れと囚われの状態遷移モデルを一旦どう定義するか" aria-label="メソッド「遷移する」の章へ"><title>メソッド「遷移する」の章へ</title>
+<a class="uml-link" href="#falling" aria-label="メソッド「遷移する」の章へ"><title>メソッド「遷移する」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="1319" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="1353" font-size="19" text-anchor="start" fill="#0f172a">遷移する()</text>
 </a>

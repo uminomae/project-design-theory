@@ -13,6 +13,8 @@
   ============================================================================
 この文書は「カスタマージャーニーとは」のページです。カスタマージャーニーという語を定義する概念ページ（工事中）。お客さんが商品やサービスと関わっていく道のりを、お客さんの側から、時間の順に見たもの。言われ方・来歴・見えにくくなること・似た語との違いを並べ、種類は、先行の論が分けたもの（リーほかの買い物の 12 の型など）を並べる。描き方への案内も置く。
   標準ライブラリの概念ページ（2027-01-02）。出典は、Claude が公開の本文の当たる所を確かめた。
+  開発の区分：③ つなぎ先（カスタマージャーニー）。世の中の語の定義だけを書き、このサイトの心の見方（① state-loop.html）やアプリ（② state-figure.html）の都合を混ぜない。
+  全体の地図は docs/state-transition-map.md。
   文責は Claude。
   ============================================================================
 -->
@@ -51,7 +53,7 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/customer-journey.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「カスタマージャーニー」のクラスの箱。性質の名は、目標・始まりと終わり・段階・接点・顧客の感情の状態・一緒に進む人。働きの名は、カスタマージャーニーを作る・カスタマージャーニーマップを作る">
+    <meta property="og:image:alt" content="「カスタマージャーニー」のクラスの箱。性質の名は、目標・始まりと終わり・一緒に進む人・段階・接点・顧客の感情の状態。働きの名は、カスタマージャーニーを作る・カスタマージャーニーマップを作る">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/customer-journey.png">
     <meta name="twitter:title" content="カスタマージャーニーとは">
@@ -112,7 +114,7 @@
                 注記：「創造の5段階にあてはめると」の章は、まだ工事中です。プロパティの名と、段階ごとの受け取られ方は仮です。
             </div>
             <header class="reader-hero">
-                <h1>カスタマージャーニーとは <span class="reader-version" data-reader-version="1.005" title="版。直すたびに 0.001 上がります">ver. 1.005</span></h1>
+                <h1>カスタマージャーニーとは <span class="reader-version" data-reader-version="1.006" title="版。直すたびに 0.001 上がります">ver. 1.006</span></h1>
                 <p class="reader-subtitle">お客さんの道のりを、お客さんの側から、時間の順に見る</p>
             </header>
             <article class="reader-article prose-block">
@@ -123,7 +125,7 @@
 <p>骨格：一旦の定義から、言われ方・来歴・似た語との違いへ進み、先行の論が挙げた種類を並べます。描き方は「<a href="#cj-howto">やり方</a>」にあります。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/customer-journey.png" width="1200" height="630" alt="「カスタマージャーニー」のクラスの箱。性質の名は、目標・始まりと終わり・段階・接点・顧客の感情の状態・一緒に進む人。働きの名は、カスタマージャーニーを作る・カスタマージャーニーマップを作る" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/customer-journey.png" width="1200" height="630" alt="「カスタマージャーニー」のクラスの箱。性質の名は、目標・始まりと終わり・一緒に進む人・段階・接点・顧客の感情の状態。働きの名は、カスタマージャーニーを作る・カスタマージャーニーマップを作る" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>「カスタマージャーニーを描こう」と決まっても、買うまでを描く人と、使い終えるまでを描く人がいるかもしれません。この語は何を指し、どんな種類があるのでしょうか。</p>
@@ -139,7 +141,7 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「カスタマージャーニー」</li>
-<li>性質（属性）：「目標」「始まりと終わり」「段階」「接点」「顧客の感情の状態」「一緒に進む人」</li>
+<li>性質（属性）：「目標」「始まりと終わり」「一緒に進む人」「段階」「接点」「顧客の感情の状態」</li>
 <li>メソッド：「カスタマージャーニーを作る」「カスタマージャーニーマップを作る」</li>
 <li>区別するもの：「顧客体験」「サービスブループリント」</li>
 <li>制約：「よくある一つの道のりを、全員の道のりと読まない」</li>
@@ -154,9 +156,9 @@
 <p class="fig-title"><b>カスタマージャーニーのクラス図</b> <a class="info-i" href="#fig-customer-journey-definition-props" aria-label="カスタマージャーニーのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-customer-journey-definition" data-zoom data-zoom-title="カスタマージャーニーのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1271" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「カスタマージャーニー」のクラスがあります。性質は、「目標」（買う目当てがある・買う目当てがない・途中で変わる）、「始まりと終わり」（はっきりしている・開いている）、「段階」（道のりの区切り）、「接点」（お客さんと、会社やサービスが触れ合う所）、「顧客の感情の状態」（カスタマージャーニーマップに入れるもの。多くは、気持ちの上がり下がりの線で描く）、「一緒に進む人」（一人で進む・ほかの人と進む・人に任せる）です。メソッドは、「カスタマージャーニーを作る」（お客さんにとって、こうなるとよいという道のりを考え、組み立てる）、「カスタマージャーニーマップを作る」（お客さんに聞き、様子を見て、いまの道のりを調べ、一枚の図にまとめる）です。下位の組「買い物の道のりの型（リーほか）」に、「定番の道のり」「必要に迫られた道のり」「機会に乗る道のり」「娯楽の道のり」「習慣の道のり」「一緒に決める道のり」「衝動の道のり」「贈り物の道のり」「気晴らしの道のり」「学ぶ道のり」「人のつながりの道のり」「任せる道のり」が並びます。下位の組「始まりと終わり（フェルスタとクヴァーレ）」に、「終わりのある道のり」「開いた道のり」が並びます。区別の線が、「顧客体験」（お客さんの中で起きる反応。道のりは、それを形づくる過程）、「サービスブループリント」（お客さんから見えない、裏側の仕事まで描く）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「よくある一つの道のりを、全員の道のりと読まない」。未完成の印が、プロパティの欄（確認待ち）に付いています。">
-<rect width="1440" height="1271" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="599" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1295" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「カスタマージャーニー」のクラスがあります。性質は、「目標」（買う目当てがある・買う目当てがない・途中で変わる）、「始まりと終わり」（はっきりしている・開いている）、「段階」（道のりの区切り）、「接点」（お客さんと、会社やサービスが触れ合う所）、「顧客の感情の状態」（カスタマージャーニーマップに入れるもの。多くは、気持ちの上がり下がりの線で描く）、「一緒に進む人」（一人で進む・ほかの人と進む・人に任せる）です。メソッドは、「カスタマージャーニーを作る」（お客さんにとって、こうなるとよいという道のりを考え、組み立てる）、「カスタマージャーニーマップを作る」（お客さんに聞き、様子を見て、いまの道のりを調べ、一枚の図にまとめる）です。下位の組「買い物の道のりの型（リーほか）」に、「定番の道のり」「必要に迫られた道のり」「機会に乗る道のり」「娯楽の道のり」「習慣の道のり」「一緒に決める道のり」「衝動の道のり」「贈り物の道のり」「気晴らしの道のり」「学ぶ道のり」「人のつながりの道のり」「任せる道のり」が並びます。下位の組「始まりと終わり（フェルスタとクヴァーレ）」に、「終わりのある道のり」「開いた道のり」が並びます。区別の線が、「顧客体験」（お客さんの中で起きる反応。道のりは、それを形づくる過程）、「サービスブループリント」（お客さんから見えない、裏側の仕事まで描く）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「よくある一つの道のりを、全員の道のりと読まない」。未完成の印が、プロパティの欄（確認待ち）に付いています。">
+<rect width="1440" height="1295" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="623" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">カスタマージャーニー</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -164,41 +166,42 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<rect x="541.5" y="548" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="572" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
-<a class="uml-link" href="#カスタマージャーニーを一旦どう定義するか" aria-label="性質「目標」の章へ"><title>性質「目標」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">目標 = 買う目当てがある・買う目当てがない・途中で変わる</text>
+<rect x="541.5" y="572" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="596" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="性質「目標」の章へ"><title>性質「目標」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">目標 = 何を目指しているか。目当てが無いことも、</text>
+<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">途中で変わることもある</text>
 </a>
-<a class="uml-link" href="#カスタマージャーニーを一旦どう定義するか" aria-label="性質「始まりと終わり」の章へ"><title>性質「始まりと終わり」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">始まりと終わり = はっきりしている・開いている</text>
+<a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="性質「始まりと終わり」の章へ"><title>性質「始まりと終わり」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="265" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">始まりと終わり = はっきりしている・開いている</text>
 </a>
-<a class="uml-link" href="#段階によってどう受け取られるか" aria-label="性質「段階」の章へ"><title>性質「段階」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">段階 = 道のりの区切り</text>
+<a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="性質「一緒に進む人」の章へ"><title>性質「一緒に進む人」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="321" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">一緒に進む人 = 一人で進む・ほかの人と進む・人に任せる</text>
 </a>
-<a class="uml-link" href="#カスタマージャーニーを一旦どう定義するか" aria-label="性質「接点」の章へ"><title>性質「接点」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="353" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">接点 = お客さんと、会社やサービスが触れ合う所</text>
+<a class="uml-link" href="#道のりは何でできているか" aria-label="性質「段階」の章へ"><title>性質「段階」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="377" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">段階 = 道のりの区切り</text>
 </a>
-<a class="uml-link" href="#カスタマージャーニーを一旦どう定義するか" aria-label="性質「顧客の感情の状態」の章へ"><title>性質「顧客の感情の状態」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="409" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">顧客の感情の状態 = カスタマージャーニーマップに入れるもの。</text>
-<text class="uml-link__name" x="558.0" y="467" font-size="19" text-anchor="start" fill="#0f172a">多くは、気持ちの上がり下がりの線で描く</text>
+<a class="uml-link" href="#道のりは何でできているか" aria-label="性質「接点」の章へ"><title>性質「接点」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="433" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="467" font-size="19" text-anchor="start" fill="#0f172a">接点 = お客さんと、会社やサービスが触れ合う所</text>
 </a>
-<a class="uml-link" href="#カスタマージャーニーを一旦どう定義するか" aria-label="性質「一緒に進む人」の章へ"><title>性質「一緒に進む人」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="489" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="523" font-size="19" text-anchor="start" fill="#0f172a">一緒に進む人 = 一人で進む・ほかの人と進む・人に任せる</text>
+<a class="uml-link" href="#道のりは何でできているか" aria-label="性質「顧客の感情の状態」の章へ"><title>性質「顧客の感情の状態」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="489" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="523" font-size="19" text-anchor="start" fill="#0f172a">顧客の感情の状態 = カスタマージャーニーマップに入れるもの。</text>
+<text class="uml-link__name" x="558.0" y="547" font-size="19" text-anchor="start" fill="#0f172a">多くは、気持ちの上がり下がりの線で描く</text>
 </a>
-<line x1="540.0" y1="584" x2="1140.0" y2="584" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="540.0" y1="608" x2="1140.0" y2="608" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#やり方" aria-label="メソッド「カスタマージャーニーを作る」の章へ"><title>メソッド「カスタマージャーニーを作る」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="591" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="625" font-size="19" text-anchor="start" fill="#0f172a">カスタマージャーニーを作る()</text>
+<rect class="uml-link__hit" x="546.0" y="615" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="649" font-size="19" text-anchor="start" fill="#0f172a">カスタマージャーニーを作る()</text>
 </a>
 <a class="uml-link" href="#やり方" aria-label="メソッド「カスタマージャーニーマップを作る」の章へ"><title>メソッド「カスタマージャーニーマップを作る」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="647" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="681" font-size="19" text-anchor="start" fill="#0f172a">カスタマージャーニーマップを作る()</text>
+<rect class="uml-link__hit" x="546.0" y="671" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="705" font-size="19" text-anchor="start" fill="#0f172a">カスタマージャーニーマップを作る()</text>
 </a>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">顧客体験</text>
@@ -221,89 +224,89 @@
 <text class="uml-link__name" x="1307.0" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,128 1179.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,128 L1179.0,136.0 L1179.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,745 840.0,725.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,709 L848.0,725.0 L832.0,725.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="737" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 買い物の道のりの型（リーほか）</text>
-<line x1="12" y1="745" x2="1275.0" y2="745" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="745" x2="405.0" y2="779" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,769 840.0,749.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,733 L848.0,749.0 L832.0,749.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="761" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 買い物の道のりの型（リーほか）</text>
+<line x1="12" y1="769" x2="1275.0" y2="769" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="769" x2="405.0" y2="803" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="「定番の道のり」の章へ"><title>「定番の道のり」の章へ</title>
-<rect x="275.0" y="779" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="814" font-size="17" text-anchor="middle" fill="#0f172a">定番の道のり</text>
+<rect x="275.0" y="803" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="838" font-size="17" text-anchor="middle" fill="#0f172a">定番の道のり</text>
 </a>
-<line x1="695.0" y1="745" x2="695.0" y2="779" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="769" x2="695.0" y2="803" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="「必要に迫られた道のり」の章へ"><title>「必要に迫られた道のり」の章へ</title>
-<rect x="565.0" y="779" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="814" font-size="17" text-anchor="middle" fill="#0f172a">必要に迫られた道のり</text>
+<rect x="565.0" y="803" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="838" font-size="17" text-anchor="middle" fill="#0f172a">必要に迫られた道のり</text>
 </a>
-<line x1="985.0" y1="745" x2="985.0" y2="779" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="769" x2="985.0" y2="803" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="「機会に乗る道のり」の章へ"><title>「機会に乗る道のり」の章へ</title>
-<rect x="855.0" y="779" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="814" font-size="17" text-anchor="middle" fill="#0f172a">機会に乗る道のり</text>
+<rect x="855.0" y="803" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="838" font-size="17" text-anchor="middle" fill="#0f172a">機会に乗る道のり</text>
 </a>
-<line x1="1275.0" y1="745" x2="1275.0" y2="779" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="769" x2="1275.0" y2="803" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="「娯楽の道のり」の章へ"><title>「娯楽の道のり」の章へ</title>
-<rect x="1145.0" y="779" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="814" font-size="17" text-anchor="middle" fill="#0f172a">娯楽の道のり</text>
+<rect x="1145.0" y="803" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="838" font-size="17" text-anchor="middle" fill="#0f172a">娯楽の道のり</text>
 </a>
-<line x1="12" y1="845" x2="1275.0" y2="845" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="745" x2="12" y2="845" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="845" x2="405.0" y2="879" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="869" x2="1275.0" y2="869" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="769" x2="12" y2="869" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="869" x2="405.0" y2="903" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="「習慣の道のり」の章へ"><title>「習慣の道のり」の章へ</title>
-<rect x="275.0" y="879" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="914" font-size="17" text-anchor="middle" fill="#0f172a">習慣の道のり</text>
+<rect x="275.0" y="903" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="938" font-size="17" text-anchor="middle" fill="#0f172a">習慣の道のり</text>
 </a>
-<line x1="695.0" y1="845" x2="695.0" y2="879" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="869" x2="695.0" y2="903" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="「一緒に決める道のり」の章へ"><title>「一緒に決める道のり」の章へ</title>
-<rect x="565.0" y="879" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="914" font-size="17" text-anchor="middle" fill="#0f172a">一緒に決める道のり</text>
+<rect x="565.0" y="903" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="938" font-size="17" text-anchor="middle" fill="#0f172a">一緒に決める道のり</text>
 </a>
-<line x1="985.0" y1="845" x2="985.0" y2="879" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="869" x2="985.0" y2="903" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="「衝動の道のり」の章へ"><title>「衝動の道のり」の章へ</title>
-<rect x="855.0" y="879" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="914" font-size="17" text-anchor="middle" fill="#0f172a">衝動の道のり</text>
+<rect x="855.0" y="903" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="938" font-size="17" text-anchor="middle" fill="#0f172a">衝動の道のり</text>
 </a>
-<line x1="1275.0" y1="845" x2="1275.0" y2="879" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="869" x2="1275.0" y2="903" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="「贈り物の道のり」の章へ"><title>「贈り物の道のり」の章へ</title>
-<rect x="1145.0" y="879" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="914" font-size="17" text-anchor="middle" fill="#0f172a">贈り物の道のり</text>
+<rect x="1145.0" y="903" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="938" font-size="17" text-anchor="middle" fill="#0f172a">贈り物の道のり</text>
 </a>
-<line x1="12" y1="945" x2="1275.0" y2="945" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="745" x2="12" y2="945" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="945" x2="405.0" y2="979" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="969" x2="1275.0" y2="969" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="769" x2="12" y2="969" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="969" x2="405.0" y2="1003" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="「気晴らしの道のり」の章へ"><title>「気晴らしの道のり」の章へ</title>
-<rect x="275.0" y="979" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="1014" font-size="17" text-anchor="middle" fill="#0f172a">気晴らしの道のり</text>
+<rect x="275.0" y="1003" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="1038" font-size="17" text-anchor="middle" fill="#0f172a">気晴らしの道のり</text>
 </a>
-<line x1="695.0" y1="945" x2="695.0" y2="979" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="969" x2="695.0" y2="1003" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="「学ぶ道のり」の章へ"><title>「学ぶ道のり」の章へ</title>
-<rect x="565.0" y="979" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="1014" font-size="17" text-anchor="middle" fill="#0f172a">学ぶ道のり</text>
+<rect x="565.0" y="1003" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="1038" font-size="17" text-anchor="middle" fill="#0f172a">学ぶ道のり</text>
 </a>
-<line x1="985.0" y1="945" x2="985.0" y2="979" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="969" x2="985.0" y2="1003" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="「人のつながりの道のり」の章へ"><title>「人のつながりの道のり」の章へ</title>
-<rect x="855.0" y="979" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="1014" font-size="17" text-anchor="middle" fill="#0f172a">人のつながりの道のり</text>
+<rect x="855.0" y="1003" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="1038" font-size="17" text-anchor="middle" fill="#0f172a">人のつながりの道のり</text>
 </a>
-<line x1="1275.0" y1="945" x2="1275.0" y2="979" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="969" x2="1275.0" y2="1003" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="「任せる道のり」の章へ"><title>「任せる道のり」の章へ</title>
-<rect x="1145.0" y="979" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="1014" font-size="17" text-anchor="middle" fill="#0f172a">任せる道のり</text>
+<rect x="1145.0" y="1003" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="1038" font-size="17" text-anchor="middle" fill="#0f172a">任せる道のり</text>
 </a>
-<polyline points="840,1071 1416,1071 1416,657 1156.0,657.0" fill="none" stroke="#a16207" stroke-width="2"/><path d="M1140.0,657 L1156.0,649.0 L1156.0,665.0 Z" fill="#ffffff" stroke="#a16207" stroke-width="2"/>
-<text x="852" y="1063" font-size="16" text-anchor="start" fill="#a16207">{incomplete, overlapping} 始まりと終わり（フェルスタとクヴァーレ）</text>
-<line x1="705.0" y1="1071" x2="975.0" y2="1071" stroke="#a16207" stroke-width="2"/>
-<line x1="705.0" y1="1071" x2="705.0" y2="1105" stroke="#a16207" stroke-width="2"/>
+<polyline points="840,1095 1416,1095 1416,681 1156.0,681.0" fill="none" stroke="#a16207" stroke-width="2"/><path d="M1140.0,681 L1156.0,673.0 L1156.0,689.0 Z" fill="#ffffff" stroke="#a16207" stroke-width="2"/>
+<text x="852" y="1087" font-size="16" text-anchor="start" fill="#a16207">{incomplete, overlapping} 始まりと終わり（フェルスタとクヴァーレ）</text>
+<line x1="705.0" y1="1095" x2="975.0" y2="1095" stroke="#a16207" stroke-width="2"/>
+<line x1="705.0" y1="1095" x2="705.0" y2="1129" stroke="#a16207" stroke-width="2"/>
 <a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="「終わりのある道のり」の章へ"><title>「終わりのある道のり」の章へ</title>
-<rect x="585.0" y="1105" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="1140" font-size="17" text-anchor="middle" fill="#0f172a">終わりのある道のり</text>
+<rect x="585.0" y="1129" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="1164" font-size="17" text-anchor="middle" fill="#0f172a">終わりのある道のり</text>
 </a>
-<line x1="975.0" y1="1071" x2="975.0" y2="1105" stroke="#a16207" stroke-width="2"/>
+<line x1="975.0" y1="1095" x2="975.0" y2="1129" stroke="#a16207" stroke-width="2"/>
 <a class="uml-link" href="#先行の論は道のりをどう分けたか" aria-label="「開いた道のり」の章へ"><title>「開いた道のり」の章へ</title>
-<rect x="855.0" y="1105" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="1140" font-size="17" text-anchor="middle" fill="#0f172a">開いた道のり</text>
+<rect x="855.0" y="1129" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="1164" font-size="17" text-anchor="middle" fill="#0f172a">開いた道のり</text>
 </a>
-<path class="uml-link__edge" d="M20 1195H1408L1420 1207V1251H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1195V1207H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="1229" font-size="17" text-anchor="start" fill="#0f172a">{よくある一つの道のりを、全員の道のりと読まない}</text>
-<polyline points="1140.0,689 1432,689 1432,1223.0 1420,1223.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 1219H1408L1420 1231V1275H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1219V1231H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="1253" font-size="17" text-anchor="start" fill="#0f172a">{よくある一つの道のりを、全員の道のりと読まない}</text>
+<polyline points="1140.0,713 1432,713 1432,1247.0 1420,1247.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>カスタマージャーニーを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -714,7 +717,7 @@
 <p><a id="cj-howto"></a>カスタマージャーニーについてすることは、大きく二つです。</p>
 <ul>
 <li><strong>カスタマージャーニーを作る：</strong>お客さんにとって、こうなるとよいという道のりを考え、組み立てる。</li>
-<li><strong>カスタマージャーニーマップを作る：</strong>お客さんに聞き、様子を見て、いまの道のりを調べ、一枚の図にまとめる。</li>
+<li><strong>カスタマージャーニーマップを作る：</strong>いまの道のりか、これからの道のりを、一枚の図にまとめる。いまの道のりなら、お客さんに聞き、様子を見て調べる。</li>
 </ul>
 <p>フェルスタとクヴァーレも、論文に出てくるやり方を、いまの姿を描くものと、これからの姿を考えるものに分けました。45 本のうち 24 本が、いまの姿を調べて描く話をしています。これからの姿を考えるやり方を、ある程度くわしく書いていたのは 6 本だけでした。二人は、こちらを「提案」と呼びました。実際の道のりは、お客さんが一人ずつ経験するものだからです。言葉の使い方は、そろっていません。ニールセン・ノーマン・グループは、まだ無いサービスの道のりを描いた図も、ジャーニーマップと呼んでいます。</p>
 <p>すでに動いているサービスでも、会社の側が用意した道のりと、お客さんが実際にたどった道のりは、食い違うことがあります。サービスの道のりを書く記法 CJML は、この二つを「予定」と「実際」に分けて書きます。予定に無かったことや、起きるはずで起きなかったことを、見つけやすくするためです。</p>
