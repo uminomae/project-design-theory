@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「思考」
-- 性質（属性）：「定義の群」「場所の言い方」「推論」「類推」「仮説思考」「芯の候補」「幅」
+- 性質（属性）：「定義の群」「場所の言い方」「推論」「類推」「仮説思考」「芯の候補」「幅」「創造的思考」
 - メソッド：「思考する」
 - つながり（関連）：「類推」「仮説思考」「創造的思考」「推論」「思考への心理の影響」
 - 区別するもの：「思う」
@@ -18,9 +18,9 @@
 <p class="fig-title"><b>思考のクラス図</b> <a class="info-i" href="#fig-thinking-definition-props" aria-label="思考のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-thinking-definition" data-zoom data-zoom-title="思考のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1057" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「思考」のクラスがあります。性質は、「定義の群」（二十の定義を七つの群に）、「場所の言い方」（魂・意識・頭と脳・体と頭の外）、「推論」（思考の一つの形）、「類推」（推論の形の一つ）、「仮説思考」（仮説を立てる思考）、「芯の候補」（引き比べ、結び、判断へ向かう）、「幅」（意識のすべてから、根拠で確かめるまで）です。メソッドは、「思考する」（判断する（二十の定義に、いちばん多く出た働き））です。下位の組「言い方」に、「魂の中の対話と知」「意識のすべて」「比べて結び、判断する」「頭の中の表象と問題解決」「根拠に照らす」「体と頭の外」「一つずつ意図して進める」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「類推」（推論の形の一つ）、「仮説思考」（仮説を立てる思考）、「創造的思考」（考えが新しいものを生む）、「推論」（思考の一つの形）、「思考への心理の影響」（考えが、体や心の状態から受けるもの）へ伸びます。区別の線が、「思う」（情や感覚・瞬間の判断）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「二十の全部に共通する芯と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
-<rect width="1440" height="1057" fill="#ffffff"/>
-<rect x="612.9" y="110" width="454.2" height="611" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1113" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「思考」のクラスがあります。性質は、「定義の群」（二十の定義を七つの群に）、「場所の言い方」（魂・意識・頭と脳・体と頭の外）、「推論」（思考の一つの形）、「類推」（推論の形の一つ）、「仮説思考」（仮説を立てる思考）、「芯の候補」（引き比べ、結び、判断へ向かう）、「幅」（意識のすべてから、根拠で確かめるまで）です。メソッドは、「思考する」（判断する（二十の定義に、いちばん多く出た働き））です。下位の組「言い方」に、「魂の中の対話と知」「意識のすべて」「比べて結び、判断する」「頭の中の表象と問題解決」「根拠に照らす」「体と頭の外」「一つずつ意図して進める」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「類推」（推論の形の一つ）、「仮説思考」（仮説を立てる思考）、「創造的思考」（考えが新しいものを生む）、「推論」（思考の一つの形）、「思考への心理の影響」（考えが、体や心の状態から受けるもの）へ伸びます。区別の線が、「思う」（情や感覚・瞬間の判断）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「二十の全部に共通する芯と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="1113" fill="#ffffff"/>
+<rect x="612.9" y="110" width="454.2" height="667" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">思考</text>
 <rect x="612.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="687.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -28,10 +28,10 @@
 <polyline points="687.9,70 687.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M679.9,94.0 L687.9,110 L695.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="697.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="612.9" y1="178" x2="1067.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<rect x="614.4" y="580" width="451.2" height="34.5" fill="#fff1c2"/>
-<text x="630.9" y="604" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
-<rect x="614.4" y="685" width="451.2" height="34.5" fill="#fff1c2"/>
-<text x="630.9" y="709" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="614.4" y="636" width="451.2" height="34.5" fill="#fff1c2"/>
+<text x="630.9" y="660" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="614.4" y="741" width="451.2" height="34.5" fill="#fff1c2"/>
+<text x="630.9" y="765" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#思考を一旦どう定義するか" aria-label="性質「定義の群」の章へ"><title>性質「定義の群」の章へ</title>
 <rect class="uml-link__hit" x="618.9" y="185" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="630.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">定義の群 = 二十の定義を七つの群に</text>
@@ -60,10 +60,14 @@
 <rect class="uml-link__hit" x="618.9" y="521" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="630.9" y="555" font-size="19" text-anchor="start" fill="#0f172a">幅 = 意識のすべてから、根拠で確かめるまで</text>
 </a>
-<line x1="612.9" y1="616" x2="1067.1" y2="616" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#分けることと分けきれないことがいっしょに書かれている" aria-label="性質「創造的思考」の章へ"><title>性質「創造的思考」の章へ</title>
+<rect class="uml-link__hit" x="618.9" y="577" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="630.9" y="611" font-size="19" text-anchor="start" fill="#0f172a">創造的思考 = 考えが新しいものを生むところ</text>
+</a>
+<line x1="612.9" y1="672" x2="1067.1" y2="672" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#思考を一旦どう定義するか" aria-label="メソッド「思考する」の章へ"><title>メソッド「思考する」の章へ</title>
-<rect class="uml-link__hit" x="618.9" y="623" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="630.9" y="657" font-size="19" text-anchor="start" fill="#0f172a">思考する()</text>
+<rect class="uml-link__hit" x="618.9" y="679" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="630.9" y="713" font-size="19" text-anchor="start" fill="#0f172a">思考する()</text>
 </a>
 <a class="uml-link" href="analogy.html" aria-label="類推のページへ"><title>類推のページへ</title>
 <rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -115,54 +119,54 @@
 <text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1067.1,134 1130,134 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,757 840.0,737.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,721 L848.0,737.0 L832.0,737.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="749" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="757" x2="1275.0" y2="757" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="757" x2="405.0" y2="791" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,813 840.0,793.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,777 L848.0,793.0 L832.0,793.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="805" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="813" x2="1275.0" y2="813" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="813" x2="405.0" y2="847" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#二十の定義を七つの群に分けてみる" aria-label="「魂の中の対話と知」の章へ"><title>「魂の中の対話と知」の章へ</title>
-<rect x="275.0" y="791" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="826" font-size="17" text-anchor="middle" fill="#0f172a">魂の中の対話と知</text>
+<rect x="275.0" y="847" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="882" font-size="17" text-anchor="middle" fill="#0f172a">魂の中の対話と知</text>
 </a>
-<line x1="695.0" y1="757" x2="695.0" y2="791" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="813" x2="695.0" y2="847" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#二十の定義を七つの群に分けてみる" aria-label="「意識のすべて」の章へ"><title>「意識のすべて」の章へ</title>
-<rect x="565.0" y="791" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="826" font-size="17" text-anchor="middle" fill="#0f172a">意識のすべて</text>
+<rect x="565.0" y="847" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="882" font-size="17" text-anchor="middle" fill="#0f172a">意識のすべて</text>
 </a>
-<line x1="985.0" y1="757" x2="985.0" y2="791" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="813" x2="985.0" y2="847" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#二十の定義を七つの群に分けてみる" aria-label="「比べて結び、判断する」の章へ"><title>「比べて結び、判断する」の章へ</title>
-<rect x="855.0" y="791" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="826" font-size="17" text-anchor="middle" fill="#0f172a">比べて結び、判断する</text>
+<rect x="855.0" y="847" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="882" font-size="17" text-anchor="middle" fill="#0f172a">比べて結び、判断する</text>
 </a>
-<line x1="1275.0" y1="757" x2="1275.0" y2="791" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="813" x2="1275.0" y2="847" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#二十の定義を七つの群に分けてみる" aria-label="「頭の中の表象と問題解決」の章へ"><title>「頭の中の表象と問題解決」の章へ</title>
-<rect x="1145.0" y="791" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="826" font-size="17" text-anchor="middle" fill="#0f172a">頭の中の表象と問題解決</text>
+<rect x="1145.0" y="847" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="882" font-size="17" text-anchor="middle" fill="#0f172a">頭の中の表象と問題解決</text>
 </a>
-<line x1="12" y1="857" x2="1275.0" y2="857" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="757" x2="12" y2="857" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="857" x2="405.0" y2="891" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="913" x2="1275.0" y2="913" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="813" x2="12" y2="913" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="913" x2="405.0" y2="947" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#二十の定義を七つの群に分けてみる" aria-label="「根拠に照らす」の章へ"><title>「根拠に照らす」の章へ</title>
-<rect x="275.0" y="891" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="926" font-size="17" text-anchor="middle" fill="#0f172a">根拠に照らす</text>
+<rect x="275.0" y="947" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="982" font-size="17" text-anchor="middle" fill="#0f172a">根拠に照らす</text>
 </a>
-<line x1="695.0" y1="857" x2="695.0" y2="891" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="913" x2="695.0" y2="947" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#二十の定義を七つの群に分けてみる" aria-label="「体と頭の外」の章へ"><title>「体と頭の外」の章へ</title>
-<rect x="565.0" y="891" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="926" font-size="17" text-anchor="middle" fill="#0f172a">体と頭の外</text>
+<rect x="565.0" y="947" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="982" font-size="17" text-anchor="middle" fill="#0f172a">体と頭の外</text>
 </a>
-<line x1="985.0" y1="857" x2="985.0" y2="891" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="913" x2="985.0" y2="947" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#二十の定義を七つの群に分けてみる" aria-label="「一つずつ意図して進める」の章へ"><title>「一つずつ意図して進める」の章へ</title>
-<rect x="855.0" y="891" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="926" font-size="17" text-anchor="middle" fill="#0f172a">一つずつ意図して進める</text>
+<rect x="855.0" y="947" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="982" font-size="17" text-anchor="middle" fill="#0f172a">一つずつ意図して進める</text>
 </a>
-<line x1="1275.0" y1="857" x2="1275.0" y2="891" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="913" x2="1275.0" y2="947" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#二十の定義を七つの群に分けてみる" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="1145.0" y="891" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="1275.0" y="926" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="1145.0" y="947" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="1275.0" y="982" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 981H1408L1420 993V1037H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 981V993H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="1015" font-size="17" text-anchor="start" fill="#0f172a">{二十の全部に共通する芯と読まない}</text>
-<polyline points="1067.1,701 1432,701 1432,1009.0 1420,1009.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 1037H1408L1420 1049V1093H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1037V1049H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="1071" font-size="17" text-anchor="start" fill="#0f172a">{二十の全部に共通する芯と読まない}</text>
+<polyline points="1067.1,757 1432,757 1432,1065.0 1420,1065.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>思考を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

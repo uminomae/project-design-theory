@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「三つの軸で照らす」
-- 性質（属性）：「使う所」「書かないもの」「使っている手法」
+- 性質（属性）：「使う所」「書かないもの」「使っている所」
 - メソッド：「三つの見方を選ぶ」「釣り合う所を指す」
 - つながり（関連）：「心の現状分析手法」
 - 区別するもの：「収束的妥当性」「平均を取ること」
@@ -39,9 +39,9 @@
 <rect class="uml-link__hit" x="656.0" y="241" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="668.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">書かないもの = 指す所そのもの</text>
 </a>
-<a class="uml-link" href="#このサイトの中で三つの軸で照らすやり方は何を指すか" aria-label="性質「使っている手法」の章へ"><title>性質「使っている手法」の章へ</title>
+<a class="uml-link" href="#このサイトの中で三つの軸で照らすやり方は何を指すか" aria-label="性質「使っている所」の章へ"><title>性質「使っている所」の章へ</title>
 <rect class="uml-link__hit" x="656.0" y="297" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">使っている手法 = 心の現状分析手法</text>
+<text class="uml-link__name" x="668.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">使っている所 = 心の現状分析手法</text>
 </a>
 <line x1="650.0" y1="392" x2="1030.0" y2="392" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#三つの軸で照らすやり方を一旦どう定義するか" aria-label="メソッド「三つの見方を選ぶ」の章へ"><title>メソッド「三つの見方を選ぶ」の章へ</title>

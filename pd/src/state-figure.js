@@ -2,6 +2,7 @@
  * 心の状態遷移の図（As-Is/To-Be の形）を、場面ごとの値から描く。どんな物語でも描けるよう、丸と字の置き場所はここで決める。
  *
  * 見た目の手本は「メロスの心の状態遷移」（pd/scripts/build-state-core-svg.py が描く、置き場所を手で決めた図）。
+ * 開発の区分：② 道具。値と状態の名前の意味は ① 見方（pd/reader/state-loop.html）が正本で、ここでは変えない（docs/state-transition-map.md）。
  * 五つのプロパティは増減させない。状態の名前は judge が出し、受け取った値には書かせない。
  * 受け取る形と、Claude に渡す文は pd/knowledge/research/state-figure/ にある。
  *
@@ -17,6 +18,8 @@ export const LEVELS = {
   耐性: ['足りている', 'ぎりぎり', '尽きる', '読めない'],
   圧: ['小さい', '迫る', '続くが、収まる', '超える', '読めない'],
 };
+/** 受容の深さ。五つの値とは別の添え書きで、無くてもよい。状態の名前にも、矢印の判定にも使わない。行きつ戻りつするので、二つを「・」でつないでよい（2027-01-02） */
+export const ACCEPT = ['否認', '現実逃避', '仕方なく認める', '感情が動いている', '腹に落ちている', '読めない'];
 export const MAX_SCENES = 6;
 /** 接点：だれが始めたか（縁の色）と、相手の予定に照らしてどうだったか（CJML v3.0 の compliance の四つと、読めない）。五つの値は増やさない */
 export const FROM = { 相手: '#0f766e', 本人: '#c2570c', ほか: '#6d4aa3' };
@@ -46,6 +49,8 @@ export const isTemp = s => s?.囚われ?.[0] === '中くらい' && /^仮/.test(s
 export const nameOf = s => isTemp(s) ? TEMP_NAME : judge(s.囚われ[0], s.圧[0]);
 export const touchesOf = d => d.場面.flatMap(s => s.接点 ?? []);
 export const hasTouch = d => touchesOf(d).length > 0;
+const okAccept = v => isPair(v) && v[0].split('・').length <= 2 && v[0].split('・').every(w => ACCEPT.includes(w));
+export const hasAccept = d => d.場面.some(s => s.受容);
 const blank = s => s?.恐れ === UNREAD && s.支え === UNREAD && ['囚われ', '耐性', '圧'].every(p => s[p]?.[0] === UNREAD);
 
 function checkValues(at, v, out) {
@@ -89,6 +94,8 @@ export function tidy(input) {
     names.push(i + 1);
   });
   if (names.length) notes.push(`場面 ${names.join('・')} の囚われは、仮の置き方が決まりと違うので「読めない」にしました。`);
+  const off = scenes.flatMap((s, i) => s?.受容 != null && !okAccept(s.受容) ? [(delete s.受容, i + 1)] : []);
+  if (off.length) notes.push(`場面 ${off.join('・')} の受容の深さは、決めた言葉と違うので外しました。`);
   const falls = [];
   moves.forEach((m, i) => {
     if (m?.動き !== '変わっている') return;
@@ -116,6 +123,7 @@ export function check(d) {
   scenes.forEach((s, i) => {
     if (!isText(s?.名)) out.push(`場面 ${i + 1}：名が無い`);
     checkValues(`場面 ${i + 1}`, s, out);
+    if (s?.受容 != null && !okAccept(s.受容)) out.push(`場面 ${i + 1}：受容は ${ACCEPT.join('・')} のどれか`);
     if (isTemp(s) && s.圧?.[0] !== '小さい') out.push(`場面 ${i + 1}：囚われを仮に置けるのは、圧が小さい場面だけ。ほかは「読めない」`);
   });
   checkTouches(d, scenes, out);
@@ -211,9 +219,11 @@ function stateBall(x, y, name, r) {
   return ball(x, y, ballRows(name, 3), open ? { r, color: MID, fill: WHITE, dash: '6 5' } : { r });
 }
 /** 表に書く値。見分けた言葉を先に、本文の様子を後ろに置く */
-function cell(v, p) {
+export function cell(v, p) {
   if (!(p in LEVELS)) return v[p];
-  const [level, note = ''] = v[p];
+  return pairText(v[p]);
+}
+export function pairText([level, note = '']) {
   return !note || note === level ? level : note.startsWith(level) ? note : `${level}。${note}`;
 }
 
@@ -333,12 +343,16 @@ export function tablePart(d, top, W = 1280, named = false) {
     }
     rows.push({ p, h: Math.max(p === '恐れ' ? 24 : 38, 17 * Math.max(...cells.map(c => c.lines.length)) + 8), cells });
   }
+  if (hasAccept(d)) {                                          // 五つの値の下に、受容の深さを添える
+    const cells = cols.map((c, i) => ({ x: x(i), lines: c.v.受容 ? wrap(pairText(c.v.受容), w - pad, size) : [], fill: MID }));
+    rows.push({ p: '受容', extra: true, h: Math.max(38, 17 * Math.max(...cells.map(c => c.lines.length)) + 8), cells });
+  }
   const height = rows.reduce((n, r) => n + r.h, 0);
   out.push(`<rect x="16" y="${top}" width="${W - 32}" height="${height}" rx="10" fill="${PANEL}" stroke="${LINE}" stroke-width="1.5"/>`);
   cols.forEach((c, i) => c.move && out.push(`<rect x="${(x(i) - 8).toFixed(0)}" y="${top}" width="${w.toFixed(0)}" height="${height}" fill="${WARM}"/>`));
   let y = top;
   rows.forEach((r, k) => {
-    if (k) out.push(`<path d="M16,${y} H${W - 16}" stroke="${LINE}"/>`);
+    if (k) out.push(`<path d="M16,${y} H${W - 16}" stroke="${r.extra ? MID : LINE}"${r.extra ? ' stroke-dasharray="6 5"' : ''}/>`);
     const base = n => y + r.h / 2 + 5 - 8.5 * (n - 1);
     if (r.p) out.push(text(26, base(1), r.p, { size, bold: true, anchor: 'start', halo: false }));
     for (const c of r.cells) c.lines.forEach((s, i) => out.push(text(c.x, base(c.lines.length) + 17 * i, s, { size, fill: c.fill, bold: c.bold, anchor: 'start', halo: false })));
@@ -407,6 +421,10 @@ export function drawNarrow(input) {
       o.push(text(TX, from, p, { size: 14, bold: true, anchor: 'start', halo: false }));
       from = put(from, cell(v, p), { x: TX + 52, max: wide - 52, size: 14, fill: MID });
     }
+    if (v.受容) {
+      o.push(text(TX, from, '受容', { size: 14, bold: true, anchor: 'start', halo: false }));
+      from = put(from, pairText(v.受容), { x: TX + 52, max: wide - 52, size: 14, fill: MID });
+    }
     return from;
   };
   // 接点。丸の色がだれから始めたか、添えた字が予定との合い方
@@ -418,7 +436,7 @@ export function drawNarrow(input) {
       o.push(t.形 === '動作' ? `<rect x="${TX + 1}" y="${from - 11}" width="12" height="12" rx="3" fill="${WHITE}" stroke="${c}" stroke-width="3.5"/>` : `<circle cx="${TX + 7}" cy="${from - 5}" r="6" fill="${WHITE}" stroke="${c}" stroke-width="3.5"/>`);
       from = put(from, `${t.名}（${t.から === '相手' ? d.相手 : t.から === '本人' ? d.人 : 'ほかの者'}から・${t.形}）`, { x: TX + 22, max: wide - 22, size: 14 });
       if (off) from = put(from, PLAN[t.予定], { x: TX + 22, max: wide - 22, size: 14, fill: t.予定 === 'failing' ? '#b91c1c' : MID, bold: true });
-      if (t.言葉) from = put(from, quoted(t.言葉), { x: TX + 22, max: wide - 22, size: 14, fill: MID });
+      if (t.言葉) from = put(from, `${d.人}：${quoted(t.言葉)}`, { x: TX + 22, max: wide - 22, size: 14, fill: MID });
       from += 4;
     }
     return from;

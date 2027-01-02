@@ -2,7 +2,7 @@
 
 | Stage | Source statements used as the basis (Cook-Greuter) (short headings and pages) | How "project management" may be received (inference) |
 |---|---|---|
-| Self-protective | Anxiety and fear: Being dominated, manipulated, deceived (p.27) | It may look like being watched and tied down |
+| Self-protective | Anxiety and fear: Fear of being dominated, controlled or deceived (p.27) | It may look like being watched and tied down |
 | Conformist | Rules and rightness: Clear instructions preferred (p.34) | It may be received as the role of a person who gives clear instructions |
 | Expert | Rules and rightness: Refining procedures, raising efficiency (p.38). Defenses: Intellectualization, rationalization, excuses (p.39) | It may be received as a system of correct procedures and techniques. When things do not go well, it may look like the fault of people who do not keep to the procedures |
 | Achiever | Anxiety and fear: Losing momentum and control (p.50) | It may be received as a mechanism for managing progress and getting to the goal |

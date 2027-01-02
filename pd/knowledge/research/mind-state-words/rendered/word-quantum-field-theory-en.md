@@ -2,7 +2,7 @@
 
 | Stage | Source statements used as the basis (Cook-Greuter) (short headings and pages) | How quantum field theory may be received (inference) |
 |---|---|---|
-| Self-protective | Time: A person of action (pp.24–25). Anxiety and fear: Being dominated, manipulated, deceived (p.27) | Quantum field theory may be received as talk that is of no use to oneself right now. At times the person may brace themselves, feeling pressed with words of authority |
+| Self-protective | Time: A person of action (pp.24–25). Anxiety and fear: Fear of being dominated, controlled or deceived (p.27) | Quantum field theory may be received as talk that is of no use to oneself right now. At times the person may brace themselves, feeling pressed with words of authority |
 | Conformist | Time: What is concrete and visible (p.34). Rules and rightness: Following the rules without questioning them (p.32) | Quantum field theory may be received as something correct that great scholars have decided. Talk of a field that cannot be seen may be hard to grasp |
 | Expert | Rules and rightness: Standing out by expert knowledge; Doing things right (p.37). Organizations: Attention goes to detail (p.37) | Quantum field theory may be received as a territory that requires specialist knowledge. When it is used in a metaphor, its correctness may become a concern |
 | Achiever | Feelings: Rewarded by good results (p.45). Control and uncertainty: Control through knowledge, measurement and prediction (p.50) | Quantum field theory may be received as a well-made theory that has been confirmed by measurement. Attention may turn to what it can explain and what it can be used for |

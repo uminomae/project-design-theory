@@ -280,7 +280,7 @@ C は 11% で 1 億、89% で何ももらえない。D は 10% で 5 億、90% �
 単純な手順は、速さでも当たりでも、同じかそれを上回りました。ギゲレンツァーらは、こうした近道が、その環境の構造に合っているほど合理的だとし、これを生態学的合理性と呼んでいます。
 
 <a id="dm-effectuation"></a>サイモンの仕事から着想を得た論に、熟練の起業家の決め方を調べたエフェクチュエーションもあります（Read ほか 2009、p.2）。目標を先に決めて手段を選ぶのでなく、手元の手段から始めて、その手段で作れる結果を選んでいく考え方です。詳しくは概念ページ「[エフェクチュエーションとは](effectuation.html)」で見ています。
-<!--UML:assoc エフェクチュエーション | サイモンから着想を得た論 | 意思決定.決める()-->
+<!--UML:assoc エフェクチュエーション | 手元の手段から始めて選ぶ、決め方の一つ | 意思決定.決める()-->
 
 <details><summary>詳しく — 原文の鍵の文</summary>
 
@@ -379,7 +379,9 @@ System 2 の働きは、より遅く、一つずつ進み、努力が要り、�
 
 この二つの働きという見方には、同じ分野の中から批判が出ています。心理学者のジョナサン・エヴァンズは、2008 年の総説で、二つのシステムがあるという一般の理論は、今のところ単純すぎ、誤解を招く、と書きました。
 
-エヴァンズは、二つの「システム」でなく、二つの種類の「過程」と呼ぶほうがよいとし、容量に限りのある作業記憶に頼るかどうかで分ける案を出しています。
+エヴァンズは、二つの「システム」でなく、二つの種類の「過程」と呼ぶほうがよいとし、容量に限りのある[作業記憶](executive-functions.html)に頼るかどうかで分ける案を出しています。
+<!--UML:attr 二つの過程の分け目 | 実行機能と作業記憶。容量に限りのある作業記憶に頼るかどうか（エヴァンズの案）-->
+<!--UML:assoc 実行機能と作業記憶 | 作業記憶に頼るかどうかで、決め方の過程を分ける案 | 意思決定.二つの過程の分け目-->
 
 スタノヴィッチとウェストは、もともと、規範の答えと人の答えのずれをすぐに非合理と呼ばず、四つの別の解釈（うっかりした誤り・計算の力の限り・実験者が当てた規範の誤り・課題の受け取り方の違い）を調べ、人による違いからこのずれを見ていました。
 
@@ -430,9 +432,17 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 選択肢が二つ以上挙がったのは 28 の場面だけで、選択肢を比べたと答えたのは 16 の場面でした。80% を超える場面で、指揮官は、経験から、目の前の状況を見覚えのある型の一つだとじかに見分け、その型に合う一つの行動を取っていました。
 
-聞き取りで念入りに確かめても、指揮官たちは、ほかの選択肢に気づいていなかった、とはっきり答えました。報告書は、だから彼らは、自分が決定をしていると感じていなかった、と書いています。
+こうして型に当てはめて動いた場面について、聞き取りで念入りに確かめると、指揮官たちは、ほかの選択肢に気づいていなかった、とはっきり答えました。報告書は、だから彼らは、自分が決定をしていると感じていなかった、と書いています。
 
-実験室で調べられてきた、幾つかの選択肢から一つを意識して選ぶ決め方の例は、ほとんど見つからなかった、と報告書は書いています。ただし、一週間続いた石油のポンプ場の火災では、報告書の本文によれば、決定のおよそ 59% が意識して比べる決め方で、そのほとんどが集団での相談でした（同じ報告書の表では、この火災の 22 の決定のうち 8）。
+実験室で調べられてきた、幾つかの選択肢から一つを意識して選ぶ決め方の例は、ほとんど見つからなかった、と報告書は書いています。
+
+ただし、石油のポンプ場の火災だけは、様子が違いました。火を抑え込むまでに一週間かかり、集まった消防の隊長たちも経験したことのない火災です。報告書の本文は、この火災での決定のおよそ 59% が、意識して考えを重ねた決め方で、そのほとんどが集団での相談だった、と書いています。この考えを重ねる部分は、一人の決め方よりも、集団で決める面に当てはまるのかもしれない、とも断っています。
+
+<details><summary>注 — 59% と、報告書の表の数</summary>
+
+報告書の表 4 では、この火災の 22 の決定のうち、選択肢を意識して比べたものが 8、選択肢を新しく組み立てたものが 4、型に当てはめたものが 10 です。比べたものだけなら約 36%、組み立てたものを足しても約 55% で、本文の 59% とは合いません。59% をどう数えたかは、報告書に書かれていません。
+
+</details>
 
 クラインは、ここから、認識主導の意思決定（recognition-primed decision）のモデルを組み立てました。状況をある型として見分けると、もっともな目標、大事な手がかり、次に起こりそうなこと、ふつう取る行動の四つが一緒に見えてきます。
 
@@ -454,7 +464,7 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 | 項目 | 書かれていること |
 |---|---|
 | 比べた場面の少なさ | 「In an analysis of 156 decision points, we found that in only 28 was more than one option even identified. In only 16 did the FGC report doing any relative evaluation」（クラインら 1988、p.17）<br>訳：156 の決定点のうち、選択肢が二つ以上挙がったのは 28 だけで、指揮官が比べたと言ったのは 16 だけだった |
-| 決定をしていると感じない | 「the FGCs were clear that they were not aware of other options. That is why they did not feel that they were making decisions.」（クラインら 1988、p.12）<br>訳：指揮官たちは、ほかの選択肢に気づいていなかったとはっきり言った。だから、彼らは決定をしていると感じていなかった |
+| 決定をしていると感じない（型に当てはめた場面） | 「the FGCs were clear that they were not aware of other options. That is why they did not feel that they were making decisions.」（クラインら 1988、p.12）<br>訳：指揮官たちは、ほかの選択肢に気づいていなかったとはっきり言った。だから、彼らは決定をしていると感じていなかった |
 | 実験室の型は、ほとんど無い | 「we found virtually no instances of the standard laboratory paradigm for decision making: conscious and deliberate selection of one alternative from several」（クラインら 1988、p.11）<br>訳：意思決定の実験室の標準の型、つまり幾つかの選択肢から一つを意識して熟慮して選ぶことの例は、ほとんど見つからなかった |
 | 呼び起こされる決定 | 「the decision is primed by the way the situation is recognized and not completely determined by that recognition」（クライン 1993、p.140）<br>訳：決定は、状況がどう見分けられるかによって呼び起こされるが、その見分けだけで決まり切るのではない |
 | 最善の決め方は無い | 「I am not proposing that there is a best decision strategy. Both recognitional and analytical approaches have their functions.」（クライン 1993、p.146）<br>訳：最善の決め方がある、と言っているのではない。見分けるやり方にも分析するやり方にも、それぞれの働きがある |
@@ -471,7 +481,7 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 <details><summary>出典</summary>
 
-出典：ダーウィンの結婚のメモ＝ケンブリッジ大学図書館 DAR 210.8:2（[Darwin Correspondence Project の翻刻](https://www.darwinproject.ac.uk/tags/about-darwin/family-life/darwin-marriage)で本文照合済。もとは *The Correspondence of Charles Darwin* 第 2 巻の付録 IV。1838 年 7 月という日付は、編者の推定。訳は Claude）。[Klein, Calderwood & Clinton-Cirocco (1988)](https://doi.org/10.21236/ADA199492) *Rapid Decision Making on the Fire Ground*, ARI Technical Report 796, U.S. Army Research Institute（[公的機関 DTIC の PDF の Wayback の記録](https://web.archive.org/web/20240216151226/https://apps.dtic.mil/sti/pdfs/ADA199492.pdf)で本文照合済。公開の許しつきの報告書。要旨の頁・pp.11–13・17–19）。Klein, G. A. (1993) "A recognition-primed decision (RPD) model of rapid decision making"（pp.138–147）、Orasanu, J. & Connolly, T. (1993) "The reinvention of decision making"（pp.3–20）、Lipshitz, R. (1993) "Decision making as argument-driven action"（pp.172–181）、いずれも Klein, Orasanu, Calderwood & Zsambok 編 *Decision Making in Action: Models and Methods*, Ablex（[編者クラインの会社 ShadowBox のサイトに置かれた本の PDF](https://www.shadowboxtraining.com/wp-content/uploads/2024/09/Klein-et-al-1993-Decision-Making-in-Action-Models-and-Methods.pdf)で本文照合済）。[Kahneman & Klein (2009)](https://doi.org/10.1037/a0016755) "Conditions for intuitive expertise: A failure to disagree", *American Psychologist* 64(6), 515–526（[リュブリャナ大学のサイトに置かれた誌面の写し](https://www.pef.uni-lj.si/wp-content/uploads/2026/05/Kahneman_Klein_2009_Conditions-for-Intuitive-Expertise_A-Failure-to-disagree_Am_Psi.pdf)で本文照合済。権利は確かめていない。pp.515–516・519–520・523–525）。[Simon, H. A. (1992)](https://doi.org/10.1111/j.1467-9280.1992.tb00017.x) "What is an 'explanation' of behavior?", *Psychological Science* 3(3), 150–161（[カリフォルニア州立大学ロングビーチ校の授業の頁の誌面の写しの Wayback の記録](https://web.archive.org/web/20220326165500/https://home.csulb.edu/~cwallis/382/readings/482/simon%20What%20is.pdf)で、p.155 の段を本文照合済。授業用の写しで、権利は確かめていない）。訳は Claude。
+出典：ダーウィンの結婚のメモ＝ケンブリッジ大学図書館 DAR 210.8:2（[Darwin Correspondence Project の翻刻](https://www.darwinproject.ac.uk/tags/about-darwin/family-life/darwin-marriage)で本文照合済。もとは *The Correspondence of Charles Darwin* 第 2 巻の付録 IV。1838 年 7 月という日付は、編者の推定。訳は Claude）。[Klein, Calderwood & Clinton-Cirocco (1988)](https://doi.org/10.21236/ADA199492) *Rapid Decision Making on the Fire Ground*, ARI Technical Report 796, U.S. Army Research Institute（[公的機関 DTIC の PDF の Wayback の記録](https://web.archive.org/web/20240216151226/https://apps.dtic.mil/sti/pdfs/ADA199492.pdf)で本文照合済。公開の許しつきの報告書。要旨の頁・pp.9・11–13・17–19・26–27）。Klein, G. A. (1993) "A recognition-primed decision (RPD) model of rapid decision making"（pp.138–147）、Orasanu, J. & Connolly, T. (1993) "The reinvention of decision making"（pp.3–20）、Lipshitz, R. (1993) "Decision making as argument-driven action"（pp.172–181）、いずれも Klein, Orasanu, Calderwood & Zsambok 編 *Decision Making in Action: Models and Methods*, Ablex（[編者クラインの会社 ShadowBox のサイトに置かれた本の PDF](https://www.shadowboxtraining.com/wp-content/uploads/2024/09/Klein-et-al-1993-Decision-Making-in-Action-Models-and-Methods.pdf)で本文照合済）。[Kahneman & Klein (2009)](https://doi.org/10.1037/a0016755) "Conditions for intuitive expertise: A failure to disagree", *American Psychologist* 64(6), 515–526（[リュブリャナ大学のサイトに置かれた誌面の写し](https://www.pef.uni-lj.si/wp-content/uploads/2026/05/Kahneman_Klein_2009_Conditions-for-Intuitive-Expertise_A-Failure-to-disagree_Am_Psi.pdf)で本文照合済。権利は確かめていない。pp.515–516・519–520・523–525）。[Simon, H. A. (1992)](https://doi.org/10.1111/j.1467-9280.1992.tb00017.x) "What is an 'explanation' of behavior?", *Psychological Science* 3(3), 150–161（[カリフォルニア州立大学ロングビーチ校の授業の頁の誌面の写しの Wayback の記録](https://web.archive.org/web/20220326165500/https://home.csulb.edu/~cwallis/382/readings/482/simon%20What%20is.pdf)で、p.155 の段を本文照合済。授業用の写しで、権利は確かめていない）。訳は Claude。
 
 </details>
 
@@ -716,7 +726,6 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 <a id="dm-circle"></a>決めることを円と高校の数学でたとえた仮の案は、「[決めることを、円と二つの軸で見る（仮案１）](decision-circle.html)」に分けて置いています。どの順で決めるかは「[意思決定のやり方](decision-guide.html)」に並べています。いつ見るのを止め、いつ決めたと言い、いつ見直すかという問いに、五つの論を Claude がどう当てて読んだかは「[意思決定の五つの論を、止め時の問いにつなぐ](decision-stopping.html)」に並べています。
 
 <!--UML:assoc 抱持 | 決めずに、問いのまま持つ | 意思決定.残る違和感を見る()-->
-<!--UML:assoc Love駆動開発 | 渡された考えを使うかを決める場面 | 意思決定.多軸の価値に当てる()-->
 
 ## やり方
 

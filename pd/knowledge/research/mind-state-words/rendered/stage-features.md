@@ -98,7 +98,7 @@
 
 - **不安・おそれ**
     - <span class="sf-item" id="sf-sp-main"><span class="sf-no">13</span>滅ぼされる・隷属させられる（p.27）</span>
-    - <span class="sf-item" id="sf-sp-preocc"><span class="sf-no">14</span>支配され、操られ、だまされる（p.27）</span>
+    - <span class="sf-item" id="sf-sp-preocc"><span class="sf-no">14</span>だれかに支配され、操られ、だまされるおそれ（p.27）</span>
     - <span class="sf-item" id="sf-sp-dep"><span class="sf-no">15</span>欲しいものが手に入らない（p.27）</span>
 
 </div>

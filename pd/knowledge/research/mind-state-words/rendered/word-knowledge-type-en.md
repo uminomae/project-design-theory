@@ -2,7 +2,7 @@
 
 | Stage | Source statements used as the basis (Cook-Greuter) (short headings and pages) | How knowledge type may be received (inference) |
 |---|---|---|
-| Self-protective | Rules and rightness: Rules mostly followed for immediate advantage or to avoid punishment (p.25). Anxiety and fear: Being dominated, manipulated, deceived (p.27) | Having a tag of a type attached may be received as being watched and tied down |
+| Self-protective | Rules and rightness: Rules mostly followed for immediate advantage or to avoid punishment (p.25). Anxiety and fear: Fear of being dominated, controlled or deceived (p.27) | Having a tag of a type attached may be received as being watched and tied down |
 | Conformist | Rules and rightness: Following the rules without questioning them (p.32); Clear instructions preferred (p.34). Control and uncertainty: Perplexed by difference and diversity (p.32) | The knowledge type may be received as a tag for putting things correctly on the appointed shelf. Pages that have no shelf may be hard to handle |
 | Expert | Self and others: Criticism as a rebuke to the whole person (p.37). Rules and rightness: Doing things right (p.37). Organizations: Attention goes to detail (p.37) | The knowledge type may be received as a classification that should be settled as exactly one, according to the definitions. A page that corresponds to two may look like an error in the definitions |
 | Achiever | Feelings: Rewarded by good results (p.45). Control and uncertainty: Control through knowledge, measurement and prediction (p.50); A high estimate of what can be controlled (p.48) | The knowledge type may be received as a marker for managing pages and reducing the work of searching |

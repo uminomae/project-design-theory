@@ -2,7 +2,7 @@
 
 | Stage | Source statements used as the basis (Cook-Greuter) (short headings and pages) | How the C4 model may be received (inference) |
 |---|---|---|
-| Self-protective | Self and others: The more one is known, the more one is taken advantage of (p.26). Anxiety and fear: Being dominated, manipulated, deceived (p.27) | To be told to produce a diagram for each level may be received as a demand to show one's whole hand |
+| Self-protective | Self and others: The more one is known, the more one is taken advantage of (p.26). Anxiety and fear: Fear of being dominated, controlled or deceived (p.27) | To be told to produce a diagram for each level may be received as a demand to show one's whole hand |
 | Conformist | Rules and rightness: Following the rules without questioning them (p.32); Clear instructions preferred; Our way is right (p.34) | The C4 model may be received as a rule to produce all four diagrams together. Even if it is written that two are enough, the person may be unsettled when the set is not complete |
 | Expert | Self and others: Wanting to get results alone (p.38). Rules and rightness: Doing things right (p.37). Organizations: Attention goes to detail (p.37) | The correctness of the definitions, that is, how far one level extends, may become a concern. It may look as if it counts only when drawn down to the finest level |
 | Achiever | Self and others: Putting feelings and motives to use for goals (p.49). Feelings: Rewarded by good results (p.45). Rules and rightness: Bending rules with reasons (pp.48–49) | The C4 model may be received as a tool for choosing the fineness each audience needs and conveying things quickly |

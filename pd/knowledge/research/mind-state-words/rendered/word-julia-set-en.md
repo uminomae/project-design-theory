@@ -2,7 +2,7 @@
 
 | Stage | Source statements used as the basis (Cook-Greuter) (short headings and pages) | How the Julia set may be received (inference) |
 |---|---|---|
-| Self-protective | Self and others: The more one is known, the more one is taken advantage of (p.26). Anxiety and fear: Being dominated, manipulated, deceived (p.27) | When a difficult mathematical term is brought out, it may be received as an attempt to talk one into something |
+| Self-protective | Self and others: The more one is known, the more one is taken advantage of (p.26). Anxiety and fear: Fear of being dominated, controlled or deceived (p.27) | When a difficult mathematical term is brought out, it may be received as an attempt to talk one into something |
 | Conformist | Rules and rightness: Not making waves (p.31); Judging by clothes and ways of speaking (p.32). Anxiety and fear: Having no place in the group, or being driven out (p.34) | The Julia set may be received as a topic only for people who understand it. It may be hard to say that one does not understand |
 | Expert | Rules and rightness: Doing things right; Standing out by expert knowledge (p.37). Organizations: Attention goes to detail (p.37) | The Julia set may be received as a term that should be used according to its definition. When it is used as a metaphor for the mind or creation, it may look like an error |
 | Achiever | Feelings: Rewarded by good results (p.45). Control and uncertainty: Control through knowledge, measurement and prediction (p.50); A high estimate of what can be controlled (p.48) | The point that a shape comes out of a fixed formula may be received as a clue to seeing ahead. The person may ask what it can be used for |

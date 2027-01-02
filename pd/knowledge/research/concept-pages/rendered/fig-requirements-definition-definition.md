@@ -5,7 +5,7 @@
 - クラス：「要件定義」
 - 性質（属性）：「決めること」「入力」「出力」「書くものの区分」「日程と体制の置き場」
 - メソッド：「引き出す」「分析する」「書く」「確かめる」「管理する」
-- つながり（関連）：「プロジェクトマネジメント」「計画」
+- つながり（関連）：「計画」
 - 区別するもの：「要望」「設計」
 - 制約：「どの標準も同じ範囲を指すと読まない」「機能の一覧を作ることだと読まない」「初めに全部を決めきることだと読まない」
 - 下位の組（言い方）：「辞典の説明」「国際規格（29148）」「知識体系（SWEBOK など）」「資格（IREB）」「日本の公的な手引き」「このサイトの一旦の定義」
@@ -73,30 +73,23 @@
 <rect class="uml-link__hit" x="580.9" y="735" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="592.9" y="769" font-size="19" text-anchor="start" fill="#0f172a">管理する()</text>
 </a>
-<a class="uml-link" href="project-management.html" aria-label="プロジェクトマネジメントのページへ"><title>プロジェクトマネジメントのページへ</title>
+<a class="uml-link" href="plan.html" aria-label="計画のページへ"><title>計画のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="13" text-anchor="middle" fill="#0f172a">プロジェクトマネジメント</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">計画</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="14" text-anchor="start" fill="#334155">要求を満たすことが届く先（PMI）</text>
+<text x="238" y="59.0" font-size="11" text-anchor="start" fill="#334155">日程や体制は、計画の側に置かれることがある</text>
 <polyline points="230,66.0 476,66.0 574.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="plan.html" aria-label="計画のページへ"><title>計画のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">計画</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="143.0" font-size="11" text-anchor="start" fill="#334155">日程や体制は、計画の側に置かれることがある</text>
-<polyline points="230,150.0 476,150.0 574.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">要望</text>
+<text x="256" y="128.0" font-size="13" text-anchor="start" fill="#334155">«区別» 望みや困りごとで、</text>
+<text x="256" y="143.0" font-size="13" text-anchor="start" fill="#334155">まだ整理していない</text>
+<polyline points="574.9,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">要望</text>
-<text x="256" y="212.0" font-size="13" text-anchor="start" fill="#334155">«区別» 望みや困りごとで、</text>
-<text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">まだ整理していない</text>
+<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">設計</text>
+<text x="256" y="212.0" font-size="13" text-anchor="start" fill="#334155">«区別» どう実現するかを決める。</text>
+<text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">境目は見る位置で動く</text>
 <polyline points="574.9,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">設計</text>
-<text x="256" y="296.0" font-size="13" text-anchor="start" fill="#334155">«区別» どう実現するかを決める。</text>
-<text x="256" y="311.0" font-size="13" text-anchor="start" fill="#334155">境目は見る位置で動く</text>
-<polyline points="574.9,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

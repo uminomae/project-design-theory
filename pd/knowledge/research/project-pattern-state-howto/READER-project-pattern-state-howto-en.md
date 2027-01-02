@@ -84,7 +84,7 @@ pjdhiro sees the five stages of creation as the transitions between states of al
 <tr><td>One level more detailed</td><td>A screen</td><td>The amount of content, the outcome of communication, and so on</td></tr>
 </tbody></table></div></div>
 
-The five words are easier to understand by analogy with seawater. “Field” is the calm sea before waves rise. “Wave” is where differences arise and there is fluctuation. “Edge” is the boundary where different things meet and collide. “Vortex” is where a single whole takes shape. “Bundle” is where vortices affect one another, a form remains and becomes the next field.
+The five words are easier to understand by analogy with seawater. “Field” is the calm sea before waves rise. “Wave” is where differences arise and there is fluctuation. “Edge” is the boundary where different things meet and collide. “Vortex” is where a single whole takes shape. “Bundle” is where several vortices appear in the same era; when they affect one another and a form remains, it becomes the next field.
 
 The broad view applies to everything. For that very reason, it can be too coarse to distinguish the two things at hand. At that point, words suited to the subject are added.
 

@@ -41,6 +41,7 @@ Start a new scene wherever the way of responding to the question changes: about 
 {"人":"<8>","問い":"<20>","幅":"一日","目標":{"はじめ":"<9>","あと":"<9> or null","変わる場面":4,"変わり方":"<10>"},
 "場面":[{"名":"<10>","添え":"how it is then <10>","恐れ":"<24>","囚われ":["中くらい","grounds <22>"],"耐性":["足りている","<22>"],"圧":["小さい","<22>"],"支え":"<22>"}],
 "矢印":[{"能動":["did <7>","note <9>"],"静か":false,"動き":"変わっている","なる":["became <7>","note <10>"],"値":{"恐れ":"","囚われ":["ゆるい",""],"耐性":["足りている",""],"圧":["小さい",""],"支え":""}}]}
+Add "受容" to scenes per [DETAIL].
 Repeat these shapes for every scene and arrow. Falling has no 値.
 "あと" and "変わる場面" are null if the goal does not change; otherwise "変わる場面" is the number of the scene that starts toward the new goal (first scene = 1).
 

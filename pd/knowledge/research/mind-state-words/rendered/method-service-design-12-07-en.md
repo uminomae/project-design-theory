@@ -1,6 +1,6 @@
 | Stage | Source statements used as the basis | How this remark may sound (inference) |
 |---|---|---|
-| 自己保護（2/3） | The more one is known, the more one is taken advantage of (p.26); Being dominated, manipulated, deceived (p.27) | They may hear that the public office will come to know even how they normally use the app |
+| 自己保護（2/3） | The more one is known, the more one is taken advantage of (p.26); Fear of being dominated, controlled or deceived (p.27) | They may hear that the public office will come to know even how they normally use the app |
 | 順応（3） | Having no place in the group, or being driven out (p.34); The same car as the boss (p.31) | If the people around them start using it, they are likely to use it too. When fewer people go to the counter, they may feel it is harder to go there |
 | 専門家（3/4） | Refining procedures, raising efficiency (p.38); Telling others it will be fine if they do as one does (p.39) | They may feel that the way they have mastered is surer. Flaws in the new screen are likely to catch their eye |
 | 達成者（4） | The urgency of time passing (p.47); Rewarded by good results (p.45) | If it reduces effort, they are likely to switch at once. The reasons of people who do not switch may be hard for them to see |

@@ -312,6 +312,9 @@
   "reader/creative-thinking.html": [
    "class"
   ],
+  "reader/customer-journey.html": [
+   "class"
+  ],
   "reader/debt-en.html": [
    "class"
   ],
@@ -635,6 +638,9 @@
   ],
   "reader/intrinsic-motivation.html": [
    "class"
+  ],
+  "reader/journey-emotion-state.html": [
+   "interface"
   ],
   "reader/judgment-en.html": [
    "class"

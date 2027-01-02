@@ -11,9 +11,11 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「心の状態遷移を描く」のページです（随時更新中）。物語や体験談の URL か文章から、相手とのやりとり（接点）と心の状態を二段に並べた図、つまりカスタマージャーニーマップの下書きを描く道具のページ。
+この文書は「カスタマージャーニーの感情を、心の状態遷移で描く」（短い呼び名は「心の状態遷移を描く」）のページです（随時更新中）。物語や体験談の URL か文章から、相手とのやりとり（接点）と心の状態を二段に並べた図、つまり「心の状態遷移を加えたカスタマージャーニーマップ」の下書きを描く道具のページ（接点を読まないときは、心の状態だけの図になる）。
   しくみ：頼む文（ページの中の「Claude に渡る文の全文」）を読む人の Claude に送り、返った値（JSON）を貼り戻すと、ページのコードが図を描く。状態の名前は、値からコードが決める。
   使いどき：物語の人物の心が、場面ごとにどう移ったかを、一枚で見たいとき。うまく言葉にできない自分の気持ちが、なんとなく物語に似ていると思ったとき、比べて言葉にする練習にもなる。文章からの簡易判定で、人を診断する道具ではない。
+  開発の区分：② 道具（アプリと、Claude の使い方のコーディング）。直すのは、Claude に渡す文・図を描くコード・画面。五つの値と状態の名前の意味は state-loop.html（① 見方）、できる図の名前は journey-emotion-state.html（③ つなぎ先）に合わせ、ここで変えない。
+  全体の地図は docs/state-transition-map.md。
   文責は Claude。
   ============================================================================
 -->
@@ -39,24 +41,24 @@
     <meta name="pd-knowledge-type" content="other">
     <meta name="pd-dita-type" content="task">
     <meta name="pd-dita-note" content="読む：task：「使い方」の三つの手順をたどると、図が出る。reference：「五つの値」「状態の一覧」「図の見方」の表と「使う前に」">
-    <title>心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ | Project Design</title>
+    <title>カスタマージャーニーの感情を、心の状態遷移で描くアプリ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/state-figure.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="サービスデザイナーのための、物語のあらすじをコピペすると Claude が JSON を作ってくれるので、それをコピペしてカスタマージャーニーと深層心理を一枚に出力するアプリです。カスタマージャーニーマップの下書きに、そのまま使えます。物語や体験談の URL か文章を自分の Claude に読ませると、相手とのやりとり（接点）と心の状態が、二段の図の下書きになります。表（CSV）と CJML形式でも書き出せます。診断ではなく、一つの読みです。">
-    <meta property="og:title" content="心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ">
+    <meta property="og:title" content="カスタマージャーニーの感情を、心の状態遷移で描くアプリ">
     <meta property="og:description" content="サービスデザイナーのための、物語のあらすじをコピペすると Claude が JSON を作ってくれるので、それをコピペしてカスタマージャーニーと深層心理を一枚に出力するアプリです。カスタマージャーニーマップの下書きに、そのまま使えます。物語や体験談の URL か文章を自分の Claude に読ませると、相手とのやりとり（接点）と心の状態が、二段の図の下書きになります。表（CSV）と CJML形式でも書き出せます。診断ではなく、一つの読みです。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/state-figure.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <!-- 共有画像は、図が出たあとの画面の写し。画面そのものが同じ絵なので、窓の中には置かない -->
     <meta name="pd-og-figure" content="off">
-    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/state-figure-two-rows.png">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/state-figure-journey-title.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「心の状態遷移を描く」の画面。左に物語の URL を入れる欄とボタン、右に『葬送のフリーレン』のフリーレンの心の状態遷移と、旅の仲間とのやりとりを二段に並べた図が出ている">
+    <meta property="og:image:alt" content="「カスタマージャーニーの感情を、心の状態遷移で描く」の画面。左に物語の URL を入れる欄とボタン、右に『葬送のフリーレン』のフリーレンの心の状態遷移と、旅の仲間とのやりとりを二段に並べた図が出ている">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/state-figure-two-rows.png">
-    <meta name="twitter:title" content="心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/state-figure-journey-title.png">
+    <meta name="twitter:title" content="カスタマージャーニーの感情を、心の状態遷移で描くアプリ">
     <meta name="twitter:description" content="サービスデザイナーのための、物語のあらすじをコピペすると Claude が JSON を作ってくれるので、それをコピペしてカスタマージャーニーと深層心理を一枚に出力するアプリです。カスタマージャーニーマップの下書きに、そのまま使えます。物語や体験談の URL か文章を自分の Claude に読ませると、相手とのやりとり（接点）と心の状態が、二段の図の下書きになります。表（CSV）と CJML形式でも書き出せます。診断ではなく、一つの読みです。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-31">
@@ -75,7 +77,7 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ",
+          "headline": "カスタマージャーニーの感情を、心の状態遷移で描くアプリ",
           "description": "サービスデザイナーのための、物語のあらすじをコピペすると Claude が JSON を作ってくれるので、それをコピペしてカスタマージャーニーと深層心理を一枚に出力するアプリです。カスタマージャーニーマップの下書きに、そのまま使えます。物語や体験談の URL か文章を自分の Claude に読ませると、相手とのやりとり（接点）と心の状態が、二段の図の下書きになります。表（CSV）と CJML形式でも書き出せます。診断ではなく、一つの読みです。",
           "keywords": "カスタマージャーニーマップ, CJML, 心の状態遷移, 恐れと囚われの状態遷移モデル, 心の状態, 物語, 図, 道具, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/state-figure.html",
@@ -101,17 +103,18 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「心の状態遷移を描く」のページです（随時更新中）。サービスデザイナーのための、物語のあらすじをコピペすると Claude が JSON を作ってくれるので、それをコピペしてカスタマージャーニーと深層心理を一枚に出力するアプリです。カスタマージャーニーマップの下書きに、そのまま使えます。物語や体験談の URL か文章を自分の Claude に読ませると、相手とのやりとり（接点）と心の状態が、二段の図の下書きになります。表（CSV）と CJML形式でも書き出せます。診断ではなく、一つの読みです。一つの読みで、診断や点数には使わないでください。言葉の意味は state-loop.html、手順は psyche-asis-loop.html にあります。</p>
+        <p>これは「カスタマージャーニーの感情を、心の状態遷移で描く」（短い呼び名は「心の状態遷移を描く」）のページです（随時更新中）。サービスデザイナーのための、物語のあらすじをコピペすると Claude が JSON を作ってくれるので、それをコピペしてカスタマージャーニーと深層心理を一枚に出力するアプリです。カスタマージャーニーマップの下書きに、そのまま使えます。物語や体験談の URL か文章を自分の Claude に読ませると、相手とのやりとり（接点）と心の状態が、二段の図の下書きになります。表（CSV）と CJML形式でも書き出せます。診断ではなく、一つの読みです。一つの読みで、診断や点数には使わないでください。言葉の意味は state-loop.html、手順は psyche-asis-loop.html にあります。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <!-- 画面はアプリの形。文章は出さず、使い方・値の説明・断り・帯は i の窓（#sf-help）の畳みに入れる（2026-12-31） -->
     <div id="content">
         <main class="sf" id="sf">
             <header class="reader-hero" id="overview">
-                <h1>心の状態遷移を描く <span class="reader-version" data-reader-version="1.028" title="版。直すたびに 0.001 上がります">ver. 1.028</span></h1>
+                <h1>カスタマージャーニーの感情を、心の状態遷移で描く <span class="reader-version" data-reader-version="1.029" title="版。直すたびに 0.001 上がります">ver. 1.029</span></h1>
                 <span class="sf-beta">随時更新中</span>
                 <nav class="sf-ver" aria-label="版の切り替え"><a href="state-figure-stable.html">安定版</a><a href="state-figure.html" aria-current="page">開発版</a></nav>
                 <button class="sf-i" id="sf-info" type="button" aria-label="使い方と説明" title="使い方と説明"><i aria-hidden="true">i</i></button>
+                <a class="sf-gallery" href="state-figure-gallery.html" title="漫画・アニメのあらすじを図にした例（工事中）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4H11V11H4ZM13 4H20V11H13ZM4 13H11V20H4ZM13 13H20V20H13Z"/></svg>漫画・アニメのギャラリー<span aria-hidden="true">→</span></a>
                 <p class="sf-sub">サービスデザイナーのための、物語のあらすじをコピペすると Claude が JSON を作ってくれるので、それをコピペしてカスタマージャーニーと深層心理を一枚に出力するアプリ</p>
                 <p class="sf-sub sf-sub-note"><a href="psyche-asis-loop.html">心の分析のアルゴリズム</a>を開発するためのテスト用の試作（概念実装）です（<a href="../ai-collab/ai-use-2months.html">その理由</a>）</p>
             </header>
@@ -119,14 +122,17 @@
             <div class="sf-board" id="sf-tool" hidden>
                 <section class="sf-side glow-card" aria-label="物語を入れる">
                     <div class="sf-in">
+                        <!-- 開発の区分 ② 読ませ方：入れた文章に、頼む文（research/state-figure/ask-*.txt）を付けて Claude に渡す -->
                         <textarea id="sf-story" aria-label="物語の URL か、文章" placeholder="物語の URL か、文章"></textarea>
                         <button class="sf-fill" id="sf-fill" type="button" data-text="葬送のフリーレン第１話&#10;https://ciatr.jp/topics/326191">サンプルの URL を入れる</button>
                     </div>
+                    <!-- 開発の区分 ② 読ませ方：接点の欄。書き方は CJML に倣う（③ から借りた所）。正本は ask-touch*.txt -->
                     <label class="sf-opt" title="お店や相手とのやりとりも読んで、心の状態と二段に並べる"><input type="checkbox" id="sf-touch" checked>やりとり・接点も読む（CJML形式）</label>
                     <a class="sf-btn is-primary" id="sf-ask" href="https://claude.ai/new" target="_blank" rel="noopener">Claude に読ませる<span aria-hidden="true"> ↗</span></a>
                     <p class="sf-say" id="sf-asksay" role="status"></p>
                     <textarea id="sf-asktext" rows="4" readonly hidden aria-label="Claude に送る文"></textarea>
                     <div class="sf-next">
+                        <!-- 開発の区分 ② コード：返った値の検査と描画。正本は src/state-figure.js。値の意味は ① 見方（state-loop.html）に合わせる -->
                         <textarea id="sf-back" rows="2" aria-label="Claude の回答" placeholder="Claude の回答を貼り付けてください"></textarea>
                         <button class="sf-btn" id="sf-draw" type="button">図にする</button>
                         <p class="sf-say" id="sf-drawsay" role="status"></p>
@@ -136,13 +142,15 @@
                     </div>
                     <div id="sf-samples"></div>
                 </section>
+                <!-- 開発の区分 ② コード：図と書き出し。正本は src/state-figure.js・state-figure-touch.js・state-figure-export.js -->
                 <section class="sf-stage" id="sf-stage" tabindex="-1" aria-label="図">
                     <svg class="sf-ghost" id="sf-ghost" viewBox="0 0 800 420" aria-hidden="true"><g fill="none" stroke="var(--mute)" stroke-width="3" stroke-dasharray="9 8"><circle cx="110" cy="320" r="44"/><circle cx="310" cy="320" r="44"/><circle cx="510" cy="320" r="44"/><circle cx="700" cy="90" r="50"/><path d="M160 306L225 278Q270 262 290 268M360 306L425 272Q470 254 492 268M556 300L664 142"/></g></svg>
-                    <div class="sf-tools" id="sf-tools" hidden><button class="sf-tool" id="sf-big" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg>拡大</button><details class="sf-menu" id="sf-menu"><summary class="sf-tool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4V15M7 11L12 16L17 11M4 20H20"/></svg>ダウンロード<span aria-hidden="true">▾</span></summary><div class="sf-list"><button type="button" id="sf-png">画像（PNG）<small>スライドや文書に貼る</small></button><button type="button" id="sf-save">図（SVG）<small>拡大しても粗くならない</small></button><button type="button" id="sf-csv">表（CSV）<small>Smaply・UXPressia・表計算へ</small></button><button type="button" id="sf-cjml">CJML形式（XML）<small>CJML Editor へ</small></button></div></details><button class="sf-tool" id="sf-reset" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12A7 7 0 1 0 8 6.300M8 2V7H3"/></svg>やり直す</button></div>
+                    <div class="sf-tools" id="sf-tools" hidden><button class="sf-tool" id="sf-big" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg>拡大</button><details class="sf-menu" id="sf-menu"><summary class="sf-tool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4V15M7 11L12 16L17 11M4 20H20"/></svg>ダウンロード<span aria-hidden="true">▾</span></summary><div class="sf-list"><button type="button" id="sf-png">画像（PNG）<small>スライドや文書に貼る</small></button><button type="button" id="sf-save">図（SVG）<small>拡大しても粗くならない</small></button><button type="button" id="sf-xlsx">表（Excel）<small>Smaply・UXPressia へ</small></button><button type="button" id="sf-csv">表（CSV）<small>ほかの表計算へ</small></button><button type="button" id="sf-cjml">CJML形式（XML）<small>CJML Editor へ</small></button></div></details><button class="sf-tool" id="sf-reset" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12A7 7 0 1 0 8 6.300M8 2V7H3"/></svg>やり直す</button></div>
                     <div class="sf-fig" id="sf-fig"></div>
                 </section>
             </div>
         </main>
+        <!-- 開発の区分 ② 画面の説明：五つの値と状態の一覧は ① 見方（state-loop.html）の短い写し。意味はここで変えない -->
         <dialog class="sf-dialog sf-help" id="sf-help" aria-labelledby="sf-helpcap">
             <div class="sf-bar"><span id="sf-helpcap">使い方と説明</span><button class="sf-icon" type="button" data-close aria-label="閉じる" title="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button></div>
             <article class="reader-article prose-block">
@@ -171,7 +179,7 @@
 <tr>
 <td data-label="使い方">そのまま使う（メイン）</td>
 <td data-label="だれに">サービスデザイナー</td>
-<td data-label="たとえば">体験談から、カスタマージャーニーマップの下書きを作る。図か表に書き出し、手で直して、打ち合わせのたたき台にする</td>
+<td data-label="たとえば">体験談から、心の状態遷移を加えたカスタマージャーニーマップの下書きを作る。図か表に書き出し、手で直して、打ち合わせのたたき台にする</td>
 </tr>
 <tr>
 <td data-label="使い方">読み解いて使う（サブ）</td>
@@ -228,6 +236,10 @@
 </tbody></table></div></div></div>
 
 <p>守っているのは、悪い状態ではありません。だれの心にもある働きです。</p>
+</div></details><details class="sec" id="受容の深さ"><summary><h2 class="sec-h2">受容の深さ</h2></summary><div class="secbody">
+<p>「抱えている」には、こらえている人も、悲しみを感じながら過ごしている人も入ります。名前だけでは見分けにくいので、つらい出来事への応じ方が書かれている場面には、「受容」の行を表に添えます。</p>
+<p>目印は、否認、現実逃避、仕方なく認める、感情が動いている、腹に落ちている、の五つです。意味は「<a href="acceptance-names.html#現実逃避から腹に落ちるまで">受容と呼ばれるものを、深さのグラデーションにつなぐ：現実逃避から、腹に落ちるまで</a>」にあります。行きつ戻りつするものなので、二つ並ぶこともあります。深いほうが良い、という順番ではありません。</p>
+<p>五つの値とは別の添え書きで、状態の名前は変わりません。描写が足りなければ「読めない」、つらい出来事が無い場面では空欄になります。</p>
 </div></details><details class="sec" id="図の見方"><summary><h2 class="sec-h2">図の見方</h2></summary><div class="secbody">
 <div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>図の部品</th><th>表しているもの</th></tr></thead><tbody>
 <tr><td data-label="図の部品">丸</td><td data-label="表しているもの">場面ごとの状態。起きた順に並ぶ</td></tr>
@@ -235,7 +247,7 @@
 <tr><td data-label="図の部品">紺の矢印（能動）</td><td data-label="表しているもの">目標へ向けて、その人がしたこと</td></tr>
 <tr><td data-label="図の部品">茶の破線（Falling）</td><td data-label="表しているもの">選んだのでなく、気づくとなっていたこと</td></tr>
 <tr><td data-label="図の部品">太い茶の破線（変わっている）</td><td data-label="表しているもの">Falling のうち、「囚われ」がゆるみ、認める・受けとめる様子もある動き</td></tr>
-<tr><td data-label="図の部品">下の表</td><td data-label="表しているもの">場面ごとの五つの値と、そう読んだわけ</td></tr>
+<tr><td data-label="図の部品">下の表</td><td data-label="表しているもの">場面ごとの五つの値と、そう読んだわけ。破線の下の「受容」は、<a href="#受容の深さ">受容の深さ</a></td></tr>
 </tbody></table></div></div></div>
 
 <p>スマホなどの狭い画面では、図が縦長になります。場面は上から下へ進み、目標はいちばん下です。五つの値と接点は、場面ごとに、丸の近くに字で添えます。</p>
@@ -251,16 +263,19 @@
 <p>二段の図は、起きた順に並べたもので、幅は時間の長さを表しません。接点の書き方は、お客さんの道のりを書く記法 <a href="https://cjml.no/">CJML</a> の v3.0（© SINTEF、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a>）に倣い、記号を字に替えて、心の状態を足しました。二段の図と、接点の入った狭い画面の図も、同じ CC BY-SA 4.0 です。</p>
 <p>性格の判定や助言は出ません。</p>
 </div></details><details class="sec" id="ほかの道具へ渡す"><summary><h2 class="sec-h2">ほかの道具へ渡す</h2></summary><div class="secbody">
-<p>図の右上の「ダウンロード」から、画像・図・表・CJML形式の四つを選べます。</p>
+<p>図の右上の「ダウンロード」から、画像・図・二つの形の表・CJML形式を選べます。</p>
 <div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>選ぶもの</th><th>中身</th><th>取り込める道具</th></tr></thead><tbody>
 <tr><td data-label="選ぶもの">画像（PNG）</td><td data-label="中身">図を、そのまま画像にしたもの</td><td data-label="取り込める道具">スライド・文書など、画像を貼れる道具</td></tr>
 <tr><td data-label="選ぶもの">図（SVG）</td><td data-label="中身">拡大しても粗くならない図</td><td data-label="取り込める道具">SVG を開ける道具</td></tr>
-<tr><td data-label="選ぶもの">表（CSV）</td><td data-label="中身">1 行目が場面、1 列目が行の名（接点・心の状態・五つの値など）。終わりに、人・問い・時間の幅</td><td data-label="取り込める道具"><a href="https://helpdesk.smaply.app/migration/how-to-import-from-excel">Smaply</a>（Repository プラン以上）、<a href="https://help.uxpressia.com/en/articles/6956148-how-to-import-customer-journey-maps-as-table-data-to-uxpressia">UXPressia</a>、表計算ソフト</td></tr>
+<tr><td data-label="選ぶもの">表（Excel）</td><td data-label="中身">1 行目が場面、1 列目が行の名（接点・心の状態・五つの値など）。終わりに、人・問い・時間の幅</td><td data-label="取り込める道具"><a href="https://helpdesk.smaply.app/migration/how-to-import-from-excel">Smaply</a>（Repository プラン以上か、始めの試用の間）、<a href="https://help.uxpressia.com/en/articles/6956148-how-to-import-customer-journey-maps-as-table-data-to-uxpressia">UXPressia</a>（無料でも使えた）、表計算ソフト</td></tr>
+<tr><td data-label="選ぶもの">表（CSV）</td><td data-label="中身">中身は、表（Excel）と同じ</td><td data-label="取り込める道具">CSV を読む道具。Smaply には、表（Excel）を使う</td></tr>
 <tr><td data-label="選ぶもの">CJML形式（XML）</td><td data-label="中身">xCJML（CJML v2.0 の XML）。接点が二つ以上ある図のときだけ出る</td><td data-label="取り込める道具"><a href="https://cjml.netlify.app/">CJML Editor</a>（ブラウザで使える公式の道具）</td></tr>
 </tbody></table></div></div></div>
 
-<p>CJML形式のファイルは、公式のスキーマ（XSD）に合うことと、CJML Editor で開けることを、見本で確かめました（2027-01-01）。CJML Editor に出るのは接点の並びです。心の状態は、ファイルの中の説明に入ります。表は、二つのサービスの公式の説明に合わせて組みましたが、実際の取り込みは、まだ試していません。CJML v3.0 のデータ形式は、公式サイトで準備中です。</p>
+<p>CJML形式のファイルは、公式のスキーマ（XSD）に合うことと、CJML Editor で開けることを、見本で確かめました（2027-01-01）。CJML Editor に出るのは接点の並びです。心の状態は、ファイルの中の説明に入ります。CJML v3.0 のデータ形式は、公式サイトで準備中です。</p>
+<p>表は、二つのサービスの公式の説明に合わせて、一マスに一つのことを入れ、本人の言葉は接点のすぐ下の行に分けました。Smaply と UXPressia には、表（Excel）の見本を取り込んで、場面と行の名と中身がそのまま入ることを確かめました（2027-01-02）。CSV は、Smaply に断られました。</p>
 <p>CJML形式では、言葉のない動作も、やりとりとして入ります。形式の「動作」には日時が要り、物語からは読めないためです。本人から始めたやりとりの受け手は、いつも、いちばん多くやりとりする「相手」になります。違うときは、取り込んだあとに直してください。</p>
+<p>CJML形式の中の本人の言葉は、本人から声や手紙などで始めたやりとりでは、その中身に入ります。ほかのやりとりでは、だれの言葉かを添えて、注記に入ります。</p>
 </div></details><details class="sec" id="使う前に"><summary><h2 class="sec-h2">使う前に</h2></summary><div class="secbody">
 <ul>
 <li><strong>下書きです。</strong> 合わない文章や、読み違いがあります。合わない所は、チャットで読み直しを頼むか、書き出してから手で直せます。</li>
@@ -327,6 +342,7 @@ Start a new scene wherever the way of responding to the question changes: about 
 {&quot;人&quot;:&quot;&lt;8&gt;&quot;,&quot;問い&quot;:&quot;&lt;20&gt;&quot;,&quot;幅&quot;:&quot;一日&quot;,&quot;目標&quot;:{&quot;はじめ&quot;:&quot;&lt;9&gt;&quot;,&quot;あと&quot;:&quot;&lt;9&gt; or null&quot;,&quot;変わる場面&quot;:4,&quot;変わり方&quot;:&quot;&lt;10&gt;&quot;},
 &quot;場面&quot;:[{&quot;名&quot;:&quot;&lt;10&gt;&quot;,&quot;添え&quot;:&quot;how it is then &lt;10&gt;&quot;,&quot;恐れ&quot;:&quot;&lt;24&gt;&quot;,&quot;囚われ&quot;:[&quot;中くらい&quot;,&quot;grounds &lt;22&gt;&quot;],&quot;耐性&quot;:[&quot;足りている&quot;,&quot;&lt;22&gt;&quot;],&quot;圧&quot;:[&quot;小さい&quot;,&quot;&lt;22&gt;&quot;],&quot;支え&quot;:&quot;&lt;22&gt;&quot;}],
 &quot;矢印&quot;:[{&quot;能動&quot;:[&quot;did &lt;7&gt;&quot;,&quot;note &lt;9&gt;&quot;],&quot;静か&quot;:false,&quot;動き&quot;:&quot;変わっている&quot;,&quot;なる&quot;:[&quot;became &lt;7&gt;&quot;,&quot;note &lt;10&gt;&quot;],&quot;値&quot;:{&quot;恐れ&quot;:&quot;&quot;,&quot;囚われ&quot;:[&quot;ゆるい&quot;,&quot;&quot;],&quot;耐性&quot;:[&quot;足りている&quot;,&quot;&quot;],&quot;圧&quot;:[&quot;小さい&quot;,&quot;&quot;],&quot;支え&quot;:&quot;&quot;}}]}
+Add &quot;受容&quot; to scenes per [DETAIL].
 Repeat these shapes for every scene and arrow. Falling has no 値.
 &quot;あと&quot; and &quot;変わる場面&quot; are null if the goal does not change; otherwise &quot;変わる場面&quot; is the number of the scene that starts toward the new goal (first scene = 1).
 
@@ -382,6 +398,7 @@ Repeat these shapes for every scene and arrow. Falling has no 値.
   {&quot;能動&quot;: [&quot;したこと【7】&quot;, &quot;添え【9】&quot;], &quot;静か&quot;: false, &quot;動き&quot;: &quot;変わっている&quot;, &quot;なる&quot;: [&quot;なったこと【7】&quot;, &quot;添え【10】&quot;], &quot;値&quot;: {&quot;恐れ&quot;: &quot;【24】&quot;, &quot;囚われ&quot;: [&quot;ゆるい&quot;, &quot;根拠【22】&quot;], &quot;耐性&quot;: [&quot;足りている&quot;, &quot;根拠【22】&quot;], &quot;圧&quot;: [&quot;小さい&quot;, &quot;根拠【22】&quot;], &quot;支え&quot;: &quot;【22】&quot;}}
  ]
 }
+- つらい出来事への応じ方が書かれている場面には、&quot;支え&quot; の次に &quot;受容&quot;: [&quot;感情が動いている&quot;, &quot;根拠【22】&quot;] を足す。一つめは、否認・現実逃避・仕方なく認める・感情が動いている・腹に落ちている・読めない。またがるなら二つを「・」でつなぐ。五つの値とは別の添え書きで、値を動かさない。無い場面には、欄ごと書かない。
 - 上の形は、場面と矢印を一つずつ示したもの。同じ形をくり返す。&quot;Falling&quot; の矢印には &quot;値&quot; を書かない。
 - 矢印の数は、場面の数より一つ少ない。
 - &quot;変わる場面&quot; は、新しい目標へ向かい始めた場面の番号（はじめの場面が 1）。変わらなければ null。
@@ -440,8 +457,9 @@ Start a new scene wherever the way of responding to the question changes: about 
 {&quot;人&quot;:&quot;&lt;8&gt;&quot;,&quot;相手&quot;:&quot;&lt;6&gt;&quot;,&quot;問い&quot;:&quot;&lt;20&gt;&quot;,&quot;幅&quot;:&quot;一日&quot;,&quot;目標&quot;:{&quot;はじめ&quot;:&quot;&lt;9&gt;&quot;,&quot;あと&quot;:&quot;&lt;9&gt; or null&quot;,&quot;変わる場面&quot;:4,&quot;変わり方&quot;:&quot;&lt;10&gt;&quot;},
 &quot;場面&quot;:[{&quot;名&quot;:&quot;&lt;10&gt;&quot;,&quot;添え&quot;:&quot;how it is then &lt;10&gt;&quot;,&quot;恐れ&quot;:&quot;&lt;24&gt;&quot;,&quot;囚われ&quot;:[&quot;中くらい&quot;,&quot;grounds &lt;22&gt;&quot;],&quot;耐性&quot;:[&quot;足りている&quot;,&quot;&lt;22&gt;&quot;],&quot;圧&quot;:[&quot;小さい&quot;,&quot;&lt;22&gt;&quot;],&quot;支え&quot;:&quot;&lt;22&gt;&quot;,&quot;接点&quot;:[{&quot;名&quot;:&quot;&lt;10&gt;&quot;,&quot;から&quot;:&quot;相手&quot;,&quot;形&quot;:&quot;&lt;2&gt;&quot;,&quot;予定&quot;:&quot;planned&quot;,&quot;言葉&quot;:&quot;&lt;16&gt;&quot;}]}],
 &quot;矢印&quot;:[{&quot;能動&quot;:[&quot;did &lt;7&gt;&quot;,&quot;&lt;9&gt;&quot;],&quot;静か&quot;:false,&quot;動き&quot;:&quot;変わっている&quot;,&quot;なる&quot;:[&quot;&lt;7&gt;&quot;,&quot;&lt;10&gt;&quot;],&quot;値&quot;:{}}]}
-Repeat for every scene and arrow. 値: all five, shaped as in 場面; Falling has none.
-変わる場面: number of the first scene toward the new goal (from 1). Unchanged: あと and 変わる場面 are null.
+Add &quot;受容&quot; to scenes per [DETAIL].
+Repeat per scene and arrow. 値: all five, shaped as in 場面; Falling has none.
+変わる場面: the first scene toward the new goal (from 1). Unchanged: null, as is あと.
 
 [STORY]</pre>
 <p>元の日本語の文に、次を足したものです。</p>
