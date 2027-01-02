@@ -20,7 +20,7 @@
 
 | ページ | 状態 | 検索 | main | SEO |
 |---|---|---|---|---|
-| HOME `pd/index.html` | - | ○ | = | 12-25 |
+| HOME `pd/index.html` | - | ○ | ≠ | 12-25 |
 | 創造の探索 `cs/index.html` | - | ○ | = | 12-03 |
 | 欠損駆動思考 `ks/index.html` | - | ○ | = | 12-16 |
 | 意識とは `as/index.html` | - | ○ | ≠ | 12-16 |
@@ -63,7 +63,7 @@
 | `shelf-joushiki.html` | 「私の常識を疑ってみる」の目次 — 当たり前だと思っていることを、一つの問いから見直す | 1.007 | = | 随時更新中（ベータ版） | ○ | 1.007・01-01 | - | - | 12-29・1.007（+1） | - | - |
 | `stage-descriptions.html` | クック＝グロイターの段階の記述 | 1.017 | = | 随時更新中（ベータ版） | ○ | 1.007・12-25（+10） | 1.007→1.016・01-01（+1） | - | - | 12-29・1.011（+6） | ○ |
 | `state-figure-stable.html` | 心の状態遷移を描く（安定版） | 1.003 | = | 随時更新中（ベータ版） | ○ | - | - | - | - | - | - |
-| `state-figure.html` | 心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ | 1.032 | 1.028 | 随時更新中（ベータ版） | ○ | 1.013・01-01（+19） | - | - | 01-01・1.013（+20） | - | - |
+| `state-figure.html` | 心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ | 1.033 | 1.028 | 随時更新中（ベータ版） | ○ | 1.013・01-01（+20） | - | - | 01-01・1.013（+21） | - | - |
 | `susumekata.html` | プロジェクトデザイン論の目次 | 1.194 | = | 随時更新中（ベータ版） | ○ | 1.166・12-25（+28） | 1.166→1.193・01-01（+1） | - | 12-13・1.134（+60） | - | ○ |
 | `think-and-decide.html` | 私は、考えて決めているのか — 直感で決めるとき、働いているもの | 1.007 | = | 随時更新中（ベータ版） | ○ | 1.006・01-01（+1） | - | - | 12-29・1.005（+3） | - | - |
 | `vibe-to-code.html` | Vibe to Code と並べて見る、pjdhiro のやり方 | 1.046 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+7） | - | - | 12-13・1.015（+31） | 12-30・1.044（+2） | ○ |
@@ -294,6 +294,7 @@
 | `soft-skills.html` | ソフトスキル・非認知能力とは | 1.050 | = | 工事中 | × | 1.003・12-02（+47） | 1.003→1.034・12-21（+16） | - | - | 12-29・1.044（+6） | ○ |
 | `stages-defense.html` | 自我の発達段階と心理的防衛機制を、海の像につなぐ | 1.060 | = | 工事中 | × | 1.030・12-14（+30） | - | - | - | 12-29・1.058（+2） | ○ |
 | `stages-screener.html` | ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる | 1.044 | = | 工事中 | × | 1.041・12-31（+3） | 1.011→1.037・12-21（+7） | - | - | - | ○ |
+| `state-figure-gallery.html` | 心の状態遷移ギャラリー — 漫画・アニメのあらすじを図にした例 | 1.003 | - | 工事中 | × | - | - | - | - | - | - |
 | `state-loop-cases.html` | 二つの物語で、心の状態の移り変わりを見る | 1.008 | = | 工事中 | × | - | - | - | - | - | ○ |
 | `state-loop-guide.html` | 恐れと囚われの状態遷移モデルの目次 | 1.022 | = | 工事中 | × | - | - | - | - | 12-29・1.009（+13） | ○ |
 | `state-loop.html` | 恐れと囚われの状態遷移モデルとは | 1.049 | = | 工事中 | × | - | - | - | - | - | ○ |
@@ -481,7 +482,7 @@
 | `julia-potential-hs-en.html` | How Entrepreneurs Move On, and the Julia Set Formula | = | Under construction | × | - | - | 1.032 | ○ |
 | `julia-set-en.html` | What Is the Julia Set? | ≠ | Under construction | × | - | - | 1.028 | ○ |
 | `just-feeling-en.html` | What Is Just Feeling? | = | Under construction | × | - | - | 1.020 | ○ |
-| `kaken-map-en.html` | The Scope of This Site, Measured by KAKENHI Review Sections | = | Under construction | × | - | - | 1.035 | ○ |
+| `kaken-map-en.html` | The Scope of This Site, Measured by KAKENHI Review Sections | ≠ | Under construction | × | - | - | 1.035 | ○ |
 | `knowledge-boundaries-en.html` | What Are Knowledge Boundaries? | = | Under construction | × | - | - | 1.014 | ○ |
 | `knowledge-map-en.html` | Contents: Concepts in Between | = | Under construction | × | - | - | 1.042 | ○ |
 | `knowledge-trust-en.html` | What Is Trust in Knowledge? | ≠ | Under construction | × | - | - | 1.059 | ○ |
@@ -589,13 +590,13 @@
 | `site-architecture-en.html` | Contents: Types of Pages | = | Under construction | × | - | - | 1.115 | ○ |
 | `site-c4-en.html` | Connecting This Site to the C4 Model | ≠ | Under construction | × | - | - | 1.049 | ○ |
 | `site-design-patterns-en.html` | Connecting This Site to Design Patterns | = | Under construction | × | - | - | 1.031 | ○ |
-| `site-dita-en.html` | Connecting This Site to DITA | = | Under construction | × | - | - | 1.048 | ○ |
+| `site-dita-en.html` | Connecting This Site to DITA | ≠ | Under construction | × | - | - | 1.048 | ○ |
 | `site-evaluation-en.html` | Contents: Evaluations of This Site | = | Under construction | × | - | - | 1.045 | ○ |
-| `site-game-world-en.html` | Connecting This Site to a Game World Model | = | Under construction | × | - | - | 1.018 | ○ |
-| `site-grimoire-en.html` | Connecting This Site to a Grimoire | = | Under construction | × | - | - | 1.048 | ○ |
-| `site-knowledge-type-en.html` | Knowledge Types: Comparing Pages to Parts of Code | = | Under construction | × | - | - | 1.033 | ○ |
-| `site-multiview-en.html` | Connecting This Site to Four Ways of Drawing a Design | = | Under construction | × | - | - | 1.022 | ○ |
-| `site-uml-en.html` | Connecting This Site to UML | = | Under construction | × | - | - | 1.073 | ○ |
+| `site-game-world-en.html` | Connecting This Site to a Game World Model | ≠ | Under construction | × | - | - | 1.018 | ○ |
+| `site-grimoire-en.html` | Connecting This Site to a Grimoire | ≠ | Under construction | × | - | - | 1.048 | ○ |
+| `site-knowledge-type-en.html` | Knowledge Types: Comparing Pages to Parts of Code | ≠ | Under construction | × | - | - | 1.033 | ○ |
+| `site-multiview-en.html` | Connecting This Site to Four Ways of Drawing a Design | ≠ | Under construction | × | - | - | 1.022 | ○ |
+| `site-uml-en.html` | Connecting This Site to UML | ≠ | Under construction | × | - | - | 1.073 | ○ |
 | `situation-analysis-en.html` | Contents: Analyzing the Current State of a Project | = | Under construction | × | - | - | 1.036 | ○ |
 | `society-stages-en.html` | What Are the Stages of Ego Development? Do Humanity and Societies Have Developmental Stages? | = | Under construction | × | - | - | 1.043 | ○ |
 | `soft-skills-en.html` | What Are Soft Skills and Non-Cognitive Skills? | = | Under construction | × | - | - | 1.050 | ○ |
