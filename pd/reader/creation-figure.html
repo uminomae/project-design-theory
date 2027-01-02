@@ -101,11 +101,12 @@
     <div id="content">
         <main class="sf" id="sf">
             <header class="reader-hero" id="overview">
-                <h1>創造の現状分析を描く <span class="reader-version" data-reader-version="1.007" title="版。直すたびに 0.001 上がります">ver. 1.007</span></h1>
+                <h1>創造の現状分析を描く <span class="reader-version" data-reader-version="1.008" title="版。直すたびに 0.001 上がります">ver. 1.008</span></h1>
                 <span class="sf-beta">工事中</span>
                 <button class="sf-i" id="sf-info" type="button" aria-label="使い方と説明" title="使い方と説明"><i aria-hidden="true">i</i></button>
                 <a class="sf-gallery" href="creation-figure-gallery.html" title="漫画・アニメのあらすじを図にした例（工事中）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4H11V11H4ZM13 4H20V11H13ZM4 13H11V20H4ZM13 13H20V20H13Z"/></svg>漫画・アニメのギャラリー<span aria-hidden="true">→</span></a>
                 <p class="sf-sub">文章の中で、何がどう生まれてきたかを、場・波・縁・渦・束で一枚の図にするアプリ</p>
+                <p class="sf-sub sf-sub-note"><a href="creation-framework-use.html">創造の現状分析フレームワーク</a>を試すための試作（概念実装）です</p>
             </header>
             <p class="sf-off glow-card" id="sf-off">この画面は、JavaScript が動くときに使えます。手で見るやり方：<a href="creation-framework-use.html">創造の現状分析フレームワーク（やり方）</a></p>
             <div class="sf-board" id="sf-tool" hidden>
@@ -170,6 +171,9 @@
 <li><strong>入れた文章は、自分の Claude に渡ります。</strong> 短い文章は、Claude を開くリンクの中に入ります。リンクはブラウザの履歴に、会話は Claude に残ることがあるので、知られて困ることは書かないでください。</li>
 <li><strong>このサイトは、入れた文章も、返ってきた値も受け取りません。</strong> 図は、開いている画面の中で描きます。この画面が覚えている文章と値は、タブを閉じると消えます。このページの閲覧の状況は、Google アナリティクスで計測しています。</li>
 </ul>
+</div></details><details class="sec" id="何を試しているか"><summary><h2 class="sec-h2">何を試しているか</h2></summary><div class="secbody">
+<p>確かめたいのは、フレームワークのほうです。創造の現状分析フレームワークの五つの語と手順で、いろいろな文章を同じように読めるかを試しています。このアプリは、そのために作った試作（概念実装）です。</p>
+<p>語に当てはまらない所や、「読めない」になる所が出たら、図を埋めるための条件は足しません。文章に書かれていないのか、フレームワークの見方が届いていないのかを見分けます。届いていない所は、見方のほうを探索し直す手がかりにします。</p>
 </div></details><details class="sec" id="claude-に渡る文の全文"><summary><h2 class="sec-h2">Claude に渡る文の全文</h2></summary><div class="secbody">
 <p>ボタンは、リンクに収まるように縮めた英語の文を渡します。</p>
 <p>五つの語の定義と判定のルールは、「創造の5段階」の<a href="https://github.com/uminomae/project-design-theory/blob/main/cs/knowledge/schema/five-stages.md">正本</a>から取り込んでいます。この画面は、開くたびに、渡す文のもとにした版が今の正本と同じかを、まず確かめます。今回の結果：<span id="sf-canon">まだ確かめていません。</span></p>

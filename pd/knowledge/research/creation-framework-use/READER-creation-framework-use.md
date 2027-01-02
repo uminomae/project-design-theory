@@ -133,6 +133,20 @@
 
 </details>
 
+## アプリで、このフレームワークを試す
+
+<!--OPEN-->
+
+<a id="cfu-app"></a>この枠が、いろいろな文章を同じ手順で読めるかを試すための、試作のアプリがあります。文章か URL を入れると、自分の Claude が五つの語に当てはめ、画面が一枚の図にします。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="creation-figure.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造の現状分析を描く</span><span class="reader-linkcard__sub">（工事中）文章の中で、何がどう生まれてきたかが、一枚の図になる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/creation-figure.html</span></span>
+</a>
+</div>
+
+漫画・アニメのあらすじで試した図は、「[創造の現状分析ギャラリー](creation-figure-gallery.html)」（工事中）に並べています。語に当てはまらない所は「読めない」と書き、空けたまま残しています。
+
 ## 段階によって、このやり方はどう読まれるか
 
 <!--OPEN-->
