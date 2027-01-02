@@ -1,6 +1,6 @@
 # ギャラリーの材料（2027-01-02・#304）
 
-`reader/state-figure-gallery.html` に並べる読みの正本。一作一ファイルで、`scripts/state_gallery_markup.py` がカードに組み、図の値だけを `content/state-gallery/` に写す。並びは同じファイルの `ORDER`。網羅はしない。随時足す。
+`reader/state-figure-gallery.html` に並べる読みの正本。一作一ファイルで、`scripts/state_gallery_markup.py` がカードに組み、図の値だけを `content/state-gallery/` に写す。並びは原作の古い順。足すときは、同じファイルの `ORDER` にも名を足す。網羅はしない。随時足す。
 
 ## 選ぶ基準と、読ませるもの
 

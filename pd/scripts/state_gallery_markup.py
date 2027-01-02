@@ -1,5 +1,5 @@
 """雛形の印 <!--STATE-GALLERY--> を、作品のカードの一覧に替える（2027-01-02・#304）。
-正本は knowledge/research/state-figure/gallery/<id>.json（一作一ファイル）。並びは ORDER。図の値だけを content/state-gallery/<id>.json に写し、
+正本は knowledge/research/state-figure/gallery/<id>.json（一作一ファイル）。並びは原作の古い順（同じ年は ORDER の順）。図の値だけを content/state-gallery/<id>.json に写し、
 ページの JS（src/reader-state-gallery.js）が、カードが画面に近づいたときに読んで描く。題・範囲・参照は、JS なしで読めるよう HTML に置く。
 「選んだ理由」は正本に持ち、ページには文で出さない。だれ向けかの絞り込みは「向き」で決める。
 """
@@ -21,7 +21,7 @@ CAP = "似た心の動き、身近な場面では"   # 例の見出し
 
 
 def load():
-    """正本を並びの順に読む。並びと実物の食い違いは、ここで止める"""
+    """正本を、原作の古い順に読む。ORDER と実物の食い違いは、ここで止める"""
     there = {f.stem for f in DIR.glob("*.json")}
     if there != set(ORDER):
         raise SystemExit(f"ERROR: ギャラリーの並び（ORDER）とファイルが合わない：{sorted(there ^ set(ORDER))}")
@@ -29,7 +29,7 @@ def load():
     for name in ORDER:
         w = json.loads((DIR / f"{name}.json").read_text(encoding="utf-8"))
         works.append((name, w))
-    return works
+    return sorted(works, key=lambda x: made(x[1])[1])
 
 
 def paths():
@@ -84,10 +84,9 @@ def bar(works):
     chip = lambda key, v, label: f'<button type="button" class="sg-chip" data-{key}="{e(str(v))}" aria-pressed="false">{e(label)}</button>'
     return ('<div class="sg-bar" id="sg-bar" hidden>\n'
             '<div class="sg-sort" role="group" aria-label="並べ替え">'
-            '<button type="button" class="sg-chip" data-sort="add" aria-pressed="true">追加順</button>'
-            '<button type="button" class="sg-chip" data-sort="yomi" aria-pressed="false">あいうえお順</button>'
-            '<button type="button" class="sg-chip" data-sort="old" aria-pressed="false">古い順</button>'
-            '<button type="button" class="sg-chip" data-sort="new" aria-pressed="false">新しい順</button></div>\n'
+            '<button type="button" class="sg-chip" data-sort="old" aria-pressed="true">古い順</button>'
+            '<button type="button" class="sg-chip" data-sort="new" aria-pressed="false">新しい順</button>'
+            '<button type="button" class="sg-chip" data-sort="yomi" aria-pressed="false">あいうえお順</button></div>\n'
             f'<div class="sg-for" role="group" aria-label="だれ向けか">{"".join(switch(f) for f in [*FOR, OTHER])}</div>\n'
             '<details class="sg-filter" id="sg-filter"><summary class="sg-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6H20M7 12H17M10 18H14"/></svg>絞り込み</summary>\n'
             f'<div class="sg-group" role="group" aria-label="原作の出版社"><b>原作の出版社</b>{"".join(chip("pub", p, p) for p in pubs)}</div>\n'

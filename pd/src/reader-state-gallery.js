@@ -51,7 +51,6 @@ cards.forEach((c) => near.observe(c));
 // 並べ替えと絞り込み。同じ組の中は「どれか」、組どうしは「どちらも」。だれ向けかのスイッチは、入のものだけを出す。出版社と年は、何も選ばなければ全部を出す
 const on = (key) => [...bar.querySelectorAll(`[data-${key}]:is([aria-pressed="true"], [aria-checked="true"])`)].map((b) => b.dataset[key]);
 const ORDERS = {
-    add: () => 0,
     yomi: (a, b) => a.dataset.yomi.localeCompare(b.dataset.yomi, 'ja'),
     old: (a, b) => a.dataset.year - b.dataset.year,
     new: (a, b) => b.dataset.year - a.dataset.year,
