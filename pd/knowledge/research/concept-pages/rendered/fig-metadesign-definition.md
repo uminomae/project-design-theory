@@ -58,7 +58,7 @@
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">進め方のデザイン</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">進め方を対象にする所が似る</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">方法を、部品ごとに選んで組む</text>
 <polyline points="230,66.0 476,66.0 631.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="asis-tobe-loops.html" aria-label="デザインフローの作り方のページへ"><title>デザインフローの作り方のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -72,7 +72,7 @@
 <text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">デザイン</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">もとの語</text>
+<text x="238" y="227.0" font-size="11" text-anchor="start" fill="#334155">中で呼び出す。対象に、デザインの方法を渡す</text>
 <polyline points="230,234.0 476,234.0 631.9,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="325.0" font-size="19" text-anchor="middle" fill="#0f172a">利用者中心のデザイン</text>

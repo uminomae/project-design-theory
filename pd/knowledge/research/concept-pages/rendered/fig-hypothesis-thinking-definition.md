@@ -6,7 +6,7 @@
 - 性質（属性）：「創造の中の段」「駆動源の面」
 - メソッド：「説明を先に立てる」「推測を、仮説として置く」
 - つながり（関連）：「創造的思考」
-- 区別するもの：「創る人の駆動源」
+- 区別するもの：「創造の駆動源」
 - 制約：「生み出す推論か、確かめる方法か、仕事の進め方かの、どれか一つに決まっていると読まない」
 - 下位の組（言い方）：「ヒューウェル」「パース」「デューイ」「哲学百科事典」「心理学辞典」「日本の事典」「内田和成」「人事の用語集」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -18,7 +18,7 @@
 <p class="fig-title"><b>仮説思考のクラス図</b> <a class="info-i" href="#fig-hypothesis-thinking-definition-props" aria-label="仮説思考のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-hypothesis-thinking-definition" data-zoom data-zoom-title="仮説思考のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 833" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「仮説思考」のクラスがあります。性質は、「創造の中の段」（創造的思考の「生む」段）、「駆動源の面」（論ごとに違う七つの面）です。メソッドは、「説明を先に立てる」（まだ確かめていない説明を手がかりにして、考え進める）、「推測を、仮説として置く」です。下位の組「言い方」に、「ヒューウェル」「パース」「デューイ」「哲学百科事典」「心理学辞典」「日本の事典」「内田和成」「人事の用語集」が並びます。つながりの線が、「創造的思考」（「生む」段に当たる）へ伸びます。区別の線が、「創る人の駆動源」（創る人を動かす）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「生み出す推論か、確かめる方法か、仕事の進め方かの、どれか一つに決まっていると読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 833" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「仮説思考」のクラスがあります。性質は、「創造の中の段」（創造的思考の「生む」段）、「駆動源の面」（論ごとに違う七つの面）です。メソッドは、「説明を先に立てる」（まだ確かめていない説明を手がかりにして、考え進める）、「推測を、仮説として置く」です。下位の組「言い方」に、「ヒューウェル」「パース」「デューイ」「哲学百科事典」「心理学辞典」「日本の事典」「内田和成」「人事の用語集」が並びます。つながりの線が、「創造的思考」（「生む」段に当たる）へ伸びます。区別の線が、「創造の駆動源」（創る人を動かすもの（心理の面））へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「生み出す推論か、確かめる方法か、仕事の進め方かの、どれか一つに決まっていると読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="833" fill="#ffffff"/>
 <rect x="641.4" y="110" width="397.2" height="387" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">仮説思考</text>
@@ -56,9 +56,12 @@
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">「生む」段に当たる</text>
 <polyline points="230,66.0 476,66.0 641.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="../cs/reader/creative-drivers.html" aria-label="創造の駆動源のページへ"><title>創造の駆動源のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">創る人の駆動源</text>
-<text x="256" y="143.0" font-size="15" text-anchor="start" fill="#334155">«区別» 創る人を動かす</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">創造の駆動源</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="256" y="143.0" font-size="11" text-anchor="start" fill="#334155">«区別» 創る人を動かすもの（心理の面）</text>
 <polyline points="641.4,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>

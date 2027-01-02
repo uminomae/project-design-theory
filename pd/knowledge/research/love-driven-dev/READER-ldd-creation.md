@@ -21,7 +21,7 @@ date: 2026-12-13
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">何に駆られてプロジェクトを行うのか。なぜ、過去とは違うものになろうとするのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
 </a>
 </div>
-<!--UML:assoc Love駆動開発 | 四つの探究の一つ「創造の探索」が描く流れ | Love駆動開発.開発の言葉を、場から切り離さずに、どう確かめるか()-->
+<!--UML:assoc Love駆動開発 | 四つの探究の一つ「創造の探索」が描く流れ | Love駆動開発.見る形-->
 
 ## 創造は、場・波・縁・渦・束と進む
 
@@ -33,7 +33,8 @@ date: 2026-12-13
 <!--UML:class 創造の形-->
 <!--UML:wip プロパティ | 確認待ち-->
 <!--UML:wip メソッド | メソッドが無い・確認待ち-->
-<!--UML:attr 段 | 場 → 波 → 縁 → 渦 → 束-->
+<!--UML:attr 段 | 創造の5段階。場 → 波 → 縁 → 渦 → 束-->
+<!--UML:assoc 創造の5段階 | 場 → 波 → 縁 → 渦 → 束 と進む | 創造の形.段-->
 <!--UML:attr 定義の置き方 | 暫定。補強していく-->
 
 <!--FIGURE:ldd-creation-definition-->

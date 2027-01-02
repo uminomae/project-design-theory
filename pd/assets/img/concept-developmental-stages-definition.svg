@@ -10,7 +10,7 @@
 <text x="659.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="574.9" y1="178" x2="1105.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="576.4" y="412" width="527.2" height="34.5" fill="#fff1c2"/>
-<text x="592.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="592.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="576.4" y="448" width="527.2" height="34.5" fill="#fff1c2"/>
 <text x="592.9" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <text x="592.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">組み替わるもの = 自分と世界への意味のつけ方</text>

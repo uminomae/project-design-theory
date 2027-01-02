@@ -15,7 +15,7 @@
 <p class="fig-title"><b>生存と信頼の信号のクラス図</b> <a class="info-i" href="#fig-survival-trust-signals-definition-props" aria-label="生存と信頼の信号のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-survival-trust-signals-definition" data-zoom data-zoom-title="生存と信頼の信号のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 640" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「生存と信頼の信号」のクラスがあります。性質は、「生存」（生き延びられるかどうか）、「信頼」（つながっていられるかどうか）、「働き」（受け取ったものから、何を大事なものとして拾うかを選ぶ）、「湧く所」（体の内側の状態を受け取る感覚に置く）です。つながりの線が、「信号」（広い意味の語）、「意識」（「意識とは」が追う仮説の一つ）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「二つに分けて書くが、二つを切り離されたものと読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 640" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「生存と信頼の信号」のクラスがあります。性質は、「生存」（生き延びられるかどうか）、「信頼」（つながっていられるかどうか）、「働き」（受け取ったものから、何を大事なものとして拾うかを選ぶ）、「湧く所」（体の内側の状態を受け取る感覚に置く）です。つながりの線が、「信号」（広い意味の語）、「意識」（「意識とは」が追う仮説の一つ）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「二つに分けて書くが、二つを切り離されたものと読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="640" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">生存と信頼の信号</text>
@@ -26,7 +26,7 @@
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="412" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="558.0" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
 <rect x="541.5" y="448" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#生存と信頼の信号を一旦どう定義するか" aria-label="性質「生存」の章へ"><title>性質「生存」の章へ</title>

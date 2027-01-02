@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：外部ライブラリ（ext-lib）
 - クラス：「ジュリア集合」
-- 性質（属性）：「集まる点」「z² + c のとき」「一歩の形（z² + c）」「ひとつながりか粉かを決めるもの」「形が重なる相手」
+- 性質（属性）：「集まる点」「z² + c のとき」「一歩の形（z² + c）」「ひとつながりか粉かを決めるもの」
 - つながり（関連）：「創造の現状分析フレームワーク」「起業家の漸化式」
 - 制約：「写しを、合同な形と読まない（ゆがんだ写し）」「どんな式の地図にも現れる、と読まない（族と円板の条件がある）」「数学の外の話に重ねるたとえを、数学の主張と読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -15,9 +15,9 @@
 <p class="fig-title"><b>ジュリア集合のクラス図</b> <a class="info-i" href="#fig-julia-set-definition-props" aria-label="ジュリア集合のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-julia-set-definition" data-zoom data-zoom-title="ジュリア集合のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 880" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ジュリア集合」のクラスがあります。性質は、「集まる点」（くり返したとき、まわりのふるまいが荒れる点）、「z² + c のとき」（くり返しても遠くへ行かない点の集まりの縁）、「一歩の形（z² + c）」（二つの点を一つへ送る、二対一の折り返し）、「ひとつながりか粉かを決めるもの」（臨界点（二つが一つに重なる点）の行方）、「形が重なる相手」（起業家の漸化式・創造の現状分析フレームワーク）です。つながりの線が、「創造の現状分析フレームワーク」（五つの語に当てはめるたとえ）、「起業家の漸化式」（起業家の歩みを、式のくり返しに当てて読む）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「写しを、合同な形と読まない（ゆがんだ写し）」「どんな式の地図にも現れる、と読まない（族と円板の条件がある）」「数学の外の話に重ねるたとえを、数学の主張と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
-<rect width="1440" height="880" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="550" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 800" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ジュリア集合」のクラスがあります。性質は、「集まる点」（くり返したとき、まわりのふるまいが荒れる点）、「z² + c のとき」（くり返しても遠くへ行かない点の集まりの縁）、「一歩の形（z² + c）」（二つの点を一つへ送る、二対一の折り返し）、「ひとつながりか粉かを決めるもの」（臨界点（二つが一つに重なる点）の行方）、「形が重なる相手」（起業家の漸化式・創造の現状分析フレームワーク）です。つながりの線が、「創造の現状分析フレームワーク」（五つの語に当てはめるたとえ）、「起業家の漸化式」（起業家の歩みを、式のくり返しに当てて読む）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「写しを、合同な形と読まない（ゆがんだ写し）」「どんな式の地図にも現れる、と読まない（族と円板の条件がある）」「数学の外の話に重ねるたとえを、数学の主張と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="800" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="470" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">ジュリア集合</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -25,10 +25,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<rect x="541.5" y="588" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="612" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
-<rect x="541.5" y="624" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="648" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
+<rect x="541.5" y="508" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="532" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="541.5" y="544" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="568" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#ジュリア集合を一旦どう定義するか" aria-label="性質「集まる点」の章へ"><title>性質「集まる点」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 集まる点 = くり返したとき、まわりのふるまい</text>
@@ -49,12 +49,7 @@
 <text class="uml-link__name" x="558.0" y="459" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» ひとつながりか粉かを決めるもの =</text>
 <text class="uml-link__name" x="558.0" y="483" font-size="19" text-anchor="start" fill="#0f172a">臨界点（二つが一つに重なる点）の行方</text>
 </a>
-<a class="uml-link" href="#このサイトの中でジュリア集合は何を指すか" aria-label="性質「形が重なる相手」の章へ"><title>性質「形が重なる相手」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="505" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="539" font-size="19" text-anchor="start" fill="#0f172a">形が重なる相手 = 起業家の漸化式・創造の現状分析フレームワー</text>
-<text class="uml-link__name" x="558.0" y="563" font-size="19" text-anchor="start" fill="#0f172a">ク</text>
-</a>
-<line x1="540.0" y1="624" x2="1140.0" y2="624" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="540.0" y1="544" x2="1140.0" y2="544" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="creation-framework.html" aria-label="創造の現状分析フレームワークのページへ"><title>創造の現状分析フレームワークのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="63.0" font-size="14" text-anchor="middle" fill="#0f172a">創造の現状分析フレーム</text>
@@ -82,11 +77,11 @@
 <text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<path class="uml-link__edge" d="M20 740H1408L1420 752V860H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 740V752H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="774" font-size="17" text-anchor="start" fill="#0f172a">{写しを、合同な形と読まない（ゆがんだ写し）}</text>
-<text x="36" y="806" font-size="17" text-anchor="start" fill="#0f172a">{どんな式の地図にも現れる、と読まない（族と円板の条件がある）}</text>
-<text x="36" y="838" font-size="17" text-anchor="start" fill="#0f172a">{数学の外の話に重ねるたとえを、数学の主張と読まない}</text>
-<polyline points="1140.0,640 1432,640 1432,800.0 1420,800.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 660H1408L1420 672V780H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 660V672H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="694" font-size="17" text-anchor="start" fill="#0f172a">{写しを、合同な形と読まない（ゆがんだ写し）}</text>
+<text x="36" y="726" font-size="17" text-anchor="start" fill="#0f172a">{どんな式の地図にも現れる、と読まない（族と円板の条件がある）}</text>
+<text x="36" y="758" font-size="17" text-anchor="start" fill="#0f172a">{数学の外の話に重ねるたとえを、数学の主張と読まない}</text>
+<polyline points="1140.0,560 1432,560 1432,720.0 1420,720.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>ジュリア集合を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

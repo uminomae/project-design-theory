@@ -280,7 +280,7 @@ Peirce (1877) "The Fixation of Belief", *Popular Science Monthly* 12:1–15（[C
 リソとハドソンは、エニアグラムの 1996 年の本で、芸術や美に向かって生きる型（タイプ 4）について、その生き方で自分が誰かを見つけたいと望む、と書きました。創る動機として、自分を伝えることと隠すことの二つを挙げ、どちらもこの型に特に当てはまる、と書いています。
 
 この二つの動機の対立を、創造の五段階の渦と並べて見る見方は、「[創造の駆動源は何？](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search)」の心理の面に置いています。
-<!--UML:distinct 創る人の駆動源 | 創る人を動かす-->
+<!--UML:distinct 創造の駆動源 | 創る人を動かすもの（心理の面）-->
 
 <details><summary>出典</summary>
 
