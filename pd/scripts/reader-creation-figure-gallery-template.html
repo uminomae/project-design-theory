@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/creation-figure-gallery.html を直接編集しないでください。
+  正本:   knowledge/research/creation-figure/READER-creation-figure-gallery.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中で noindex（2027-01-02）
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「創造の現状分析ギャラリー」のページです（工事中）。アプリ「創造の現状分析を描く」（creation-figure.html）で、漫画・アニメのあらすじを図にした例を、作品ごとに並べる。
+  しくみ：カードの題・何話まで・参照は HTML にある。図の値（JSON）は content/creation-gallery/<id>.json にあり、画面に近づいたカードだけ描く。
+  注意：公開のあらすじだけから Claude が読んだ一つの読みで、正解でも、作品の解説でもない。「読めない」は、あらすじに手がかりが無いという意味。
+  直すのは、作品ごとの読みとカードの並べ方。五つの語の意味は creation-framework.html、図の描き方は creation-figure.html と同じコードに合わせる。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja" data-site-bar-nofind data-site-bar-noask>
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="bin">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="other">
+    <meta name="pd-dita-type" content="reference">
+    <meta name="pd-dita-note" content="読む：reference：作品ごとのカードから、図と参照を引く">
+    <title>創造の現状分析ギャラリー — 漫画・アニメのあらすじを図にした例 | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/creation-figure-gallery.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="漫画・アニメのあらすじを Claude が読み、そこで何がどう生まれてきたかを、アプリ「創造の現状分析を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの一つの読みで、正解ではありません。">
+    <meta property="og:title" content="創造の現状分析ギャラリー — 漫画・アニメのあらすじを図にした例">
+    <meta property="og:description" content="漫画・アニメのあらすじを Claude が読み、そこで何がどう生まれてきたかを、アプリ「創造の現状分析を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの一つの読みで、正解ではありません。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/creation-figure-gallery.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:title" content="創造の現状分析ギャラリー — 漫画・アニメのあらすじを図にした例">
+    <meta name="twitter:description" content="漫画・アニメのあらすじを Claude が読み、そこで何がどう生まれてきたかを、アプリ「創造の現状分析を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの一つの読みで、正解ではありません。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2027-01-02">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <link rel="stylesheet" href="../src/styles/state-figure.css">
+    <link rel="stylesheet" href="../src/styles/creation-figure.css">
+    <link rel="stylesheet" href="../src/styles/state-gallery.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "創造の現状分析ギャラリー — 漫画・アニメのあらすじを図にした例",
+          "description": "漫画・アニメのあらすじを Claude が読み、そこで何がどう生まれてきたかを、アプリ「創造の現状分析を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの一つの読みで、正解ではありません。",
+          "keywords": "創造の現状分析フレームワーク, 創造の5段階, 漫画, アニメ, あらすじ, 図, 出力の例, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/creation-figure-gallery.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/creation-figure-gallery.html",
+          "inLanguage": "ja",
+          "datePublished": "2027-01-02",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "創造の現状分析フレームワーク"}],
+          "audience": [{"@type": "Audience", "audienceType": "アプリ「創造の現状分析を描く」を使う前に、どんな図が出るかを見たい人"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow sf-screen">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「創造の現状分析ギャラリー」のページです（工事中）。漫画・アニメのあらすじを Claude が読み、そこで何がどう生まれてきたかを、アプリ「創造の現状分析を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの一つの読みで、正解ではありません。五つの語（場・波・縁・渦・束）の意味は creation-framework.html、図を描くアプリは creation-figure.html にあります。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <!-- 画面はアプリの続きの形。説明と帯は i の窓（#sg-help）に入れる（2027-01-02） -->
+    <div id="content">
+        <main class="sf sg">
+            <header class="reader-hero" id="overview">
+                <h1>創造の現状分析ギャラリー</h1>
+                <svg class="sg-wip" viewBox="0 0 24 24" role="img" aria-label="工事中"><title>工事中</title><path d="M12 3L22 20H2ZM12 9V14M12 17V17.500"/></svg>
+                <button class="sf-i" id="sg-info" type="button" aria-label="見方と説明" title="見方と説明" hidden><i aria-hidden="true">i</i></button>
+                <p class="sf-sub">漫画・アニメのあらすじを、アプリ「<a href="creation-figure.html">創造の現状分析を描く</a>」で図にした例</p>
+                <p class="sf-sub sf-sub-note"><a href="creation-framework-use.html">創造の現状分析フレームワーク</a>を試した記録です。文章からの一つの読みで、正解ではありません。</p>
+            </header>
+            <noscript><p class="sg-note">図は、JavaScript が動くときに出ます。</p></noscript>
+            <!-- カードの中身は research/creation-figure/gallery/*.json、作品の情報は research/state-figure/gallery/*.json、図の描き方はアプリと同じ src/creation-figure.js -->
+<!--CREATION-GALLERY-BAR-->
+            <div class="sg-list">
+<!--CREATION-GALLERY-->
+            </div>
+            <p class="sg-note">作品の権利は、それぞれの権利者にあります。公式のページではありません。どの作品も、筋の内容に触れます。作品は、随時足します。</p>
+        </main>
+        <dialog class="sf-dialog sf-help" id="sg-help" aria-labelledby="sg-helpcap">
+            <div class="sf-bar"><span id="sg-helpcap">見方と説明</span><button class="sf-icon" type="button" data-close aria-label="閉じる" title="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button></div>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            <details class="sec" id="sg-about"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+            <div class="draft-banner">
+                <b>この記事は AI（<!--MODEL-->）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                注記：作品を足しながら、並べ方と読みを直しています。
+            </div>
+            <p>このページは、pjdhiro の依頼で、Claude が作りました（2027-01-02）。どの図も、参照のページを開いて読んだ Claude の読みです。五つの語と読み方は「<a href="creation-framework.html">創造の現状分析フレームワークとは</a>」から取りました。作品と話数は「<a href="state-figure-gallery.html">心の状態遷移ギャラリー</a>」（工事中）にそろえました。</p>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="creation-figure.html">創造の現状分析を描く</a> ・
+                <a href="creation-framework.html">創造の現状分析フレームワークとは</a> ・
+                <a href="creation-framework-use.html">創造の現状分析フレームワーク（やり方）</a> ・
+                <a href="state-figure-gallery.html">心の状態遷移ギャラリー</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+            </div></details>
+            </article>
+        </dialog>
+        <dialog class="sf-dialog sf-zoom" id="sg-zoom">
+            <button class="sf-icon" type="button" data-close aria-label="閉じる" title="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button>
+            <div class="sf-fig" id="sg-zoomfig"></div>
+        </dialog>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+    <script type="module" src="../src/reader-creation-gallery.js"></script>
+</body>
+</html>

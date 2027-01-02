@@ -133,6 +133,20 @@
 
 </details>
 
+## アプリで、このフレームワークを試す
+
+<!--OPEN-->
+
+<a id="cfu-app"></a>この枠が、いろいろな文章を同じ手順で読めるかを試すための、試作のアプリがあります。文章か URL を入れると、自分の Claude が五つの語に当てはめ、画面が一枚の図にします。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="creation-figure.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造の現状分析を描く</span><span class="reader-linkcard__sub">（工事中）文章の中で、何がどう生まれてきたかが、一枚の図になる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/creation-figure.html</span></span>
+</a>
+</div>
+
+漫画・アニメのあらすじで試した図は、「[創造の現状分析ギャラリー](creation-figure-gallery.html)」（工事中）に並べています。語に当てはまらない所は「読めない」と書き、空けたまま残しています。
+
 ## 段階によって、このやり方はどう読まれるか
 
 <!--OPEN-->
@@ -186,6 +200,10 @@ AI のプロジェクトの指示の欄（システムの指示）に貼ると�
 - 「[段階によって、このやり方はどう読まれるか](#cfu-stages)」の表の読みは、どれもそのまま使える読みです。一つの読みに寄せて、正しい使い方として返さないでください
 
 </details> <!--出どころ:発言 2026-12-21-->
+
+文章を渡して読ませるときは、次の文を使えます。はじめに見た範囲から、小さい側と大きい側の入れ子もたどります。
+
+<!--CREATION-PROMPT-->
 
 ## どこで使うか
 

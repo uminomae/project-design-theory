@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/creation-figure-gallery.html を直接編集しないでください。
+  正本:   knowledge/research/creation-figure/READER-creation-figure-gallery.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中で noindex（2027-01-02）
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「創造の現状分析ギャラリー」のページです（工事中）。アプリ「創造の現状分析を描く」（creation-figure.html）で、漫画・アニメのあらすじを図にした例を、作品ごとに並べる。
+  しくみ：カードの題・何話まで・参照は HTML にある。図の値（JSON）は content/creation-gallery/<id>.json にあり、画面に近づいたカードだけ描く。
+  注意：公開のあらすじだけから Claude が読んだ一つの読みで、正解でも、作品の解説でもない。「読めない」は、あらすじに手がかりが無いという意味。
+  直すのは、作品ごとの読みとカードの並べ方。五つの語の意味は creation-framework.html、図の描き方は creation-figure.html と同じコードに合わせる。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja" data-site-bar-nofind data-site-bar-noask>
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="bin">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="other">
+    <meta name="pd-dita-type" content="reference">
+    <meta name="pd-dita-note" content="読む：reference：作品ごとのカードから、図と参照を引く">
+    <title>創造の現状分析ギャラリー — 漫画・アニメのあらすじを図にした例 | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/creation-figure-gallery.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="漫画・アニメのあらすじを Claude が読み、そこで何がどう生まれてきたかを、アプリ「創造の現状分析を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの一つの読みで、正解ではありません。">
+    <meta property="og:title" content="創造の現状分析ギャラリー — 漫画・アニメのあらすじを図にした例">
+    <meta property="og:description" content="漫画・アニメのあらすじを Claude が読み、そこで何がどう生まれてきたかを、アプリ「創造の現状分析を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの一つの読みで、正解ではありません。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/creation-figure-gallery.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:title" content="創造の現状分析ギャラリー — 漫画・アニメのあらすじを図にした例">
+    <meta name="twitter:description" content="漫画・アニメのあらすじを Claude が読み、そこで何がどう生まれてきたかを、アプリ「創造の現状分析を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの一つの読みで、正解ではありません。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2027-01-02">
+    <meta property="article:modified_time" content="2027-01-02">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <link rel="stylesheet" href="../src/styles/state-figure.css">
+    <link rel="stylesheet" href="../src/styles/creation-figure.css">
+    <link rel="stylesheet" href="../src/styles/state-gallery.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "創造の現状分析ギャラリー — 漫画・アニメのあらすじを図にした例",
+          "description": "漫画・アニメのあらすじを Claude が読み、そこで何がどう生まれてきたかを、アプリ「創造の現状分析を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの一つの読みで、正解ではありません。",
+          "keywords": "創造の現状分析フレームワーク, 創造の5段階, 漫画, アニメ, あらすじ, 図, 出力の例, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/creation-figure-gallery.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/creation-figure-gallery.html",
+          "inLanguage": "ja",
+          "datePublished": "2027-01-02",
+          "dateModified": "2027-01-02",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "創造の現状分析フレームワーク"}],
+          "audience": [{"@type": "Audience", "audienceType": "アプリ「創造の現状分析を描く」を使う前に、どんな図が出るかを見たい人"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow sf-screen">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「創造の現状分析ギャラリー」のページです（工事中）。漫画・アニメのあらすじを Claude が読み、そこで何がどう生まれてきたかを、アプリ「創造の現状分析を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの一つの読みで、正解ではありません。五つの語（場・波・縁・渦・束）の意味は creation-framework.html、図を描くアプリは creation-figure.html にあります。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <!-- 画面はアプリの続きの形。説明と帯は i の窓（#sg-help）に入れる（2027-01-02） -->
+    <div id="content">
+        <main class="sf sg">
+            <header class="reader-hero" id="overview">
+                <h1>創造の現状分析ギャラリー <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
+                <svg class="sg-wip" viewBox="0 0 24 24" role="img" aria-label="工事中"><title>工事中</title><path d="M12 3L22 20H2ZM12 9V14M12 17V17.500"/></svg>
+                <button class="sf-i" id="sg-info" type="button" aria-label="見方と説明" title="見方と説明" hidden><i aria-hidden="true">i</i></button>
+                <p class="sf-sub">漫画・アニメのあらすじを、アプリ「<a href="creation-figure.html">創造の現状分析を描く</a>」で図にした例</p>
+                <p class="sf-sub sf-sub-note"><a href="creation-framework-use.html">創造の現状分析フレームワーク</a>を試した記録です。文章からの一つの読みで、正解ではありません。</p>
+            </header>
+            <noscript><p class="sg-note">図は、JavaScript が動くときに出ます。</p></noscript>
+            <!-- カードの中身は research/creation-figure/gallery/*.json、作品の情報は research/state-figure/gallery/*.json、図の描き方はアプリと同じ src/creation-figure.js -->
+<div class="sg-bar" id="sg-bar" hidden>
+<div class="sg-sort" role="group" aria-label="並べ替え"><button type="button" class="sg-chip" data-sort="old" aria-pressed="true">古い順</button><button type="button" class="sg-chip" data-sort="new" aria-pressed="false">新しい順</button><button type="button" class="sg-chip" data-sort="yomi" aria-pressed="false">あいうえお順</button></div>
+<details class="sg-filter" id="sg-filter"><summary class="sg-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6H20M7 12H17M10 18H14"/></svg>絞り込み</summary>
+<div class="sg-group" role="group" aria-label="原作の出版社"><b>原作の出版社</b><button type="button" class="sg-chip" data-pub="小学館" aria-pressed="false">小学館</button><button type="button" class="sg-chip" data-pub="芳文社" aria-pressed="false">芳文社</button><button type="button" class="sg-chip" data-pub="講談社" aria-pressed="false">講談社</button><button type="button" class="sg-chip" data-pub="集英社" aria-pressed="false">集英社</button><button type="button" class="sg-chip" data-pub="アニメが原作" aria-pressed="false">アニメが原作</button></div>
+<div class="sg-group" role="group" aria-label="原作の年"><b>原作の年</b><button type="button" class="sg-chip" data-ten="1980" aria-pressed="false">1980年代</button><button type="button" class="sg-chip" data-ten="1990" aria-pressed="false">1990年代</button><button type="button" class="sg-chip" data-ten="2000" aria-pressed="false">2000年代</button><button type="button" class="sg-chip" data-ten="2010" aria-pressed="false">2010年代</button><button type="button" class="sg-chip" data-ten="2020" aria-pressed="false">2020年代</button></div></details>
+<p class="sg-count" id="sg-count" role="status"></p></div>
+            <div class="sg-list">
+<article class="sg-card" id="dragonball" data-src="../content/creation-gallery/dragonball.json" data-yomi="どらごんぼーる" data-pub="集英社" data-year="1984">
+<div class="sg-top"><div class="sg-fig"></div>
+<header><h2>ドラゴンボール</h2><p class="sg-who">ヤムチャのまわり</p><p class="sg-made">集英社・1984年</p><p class="sg-range">アニメ 第5〜13話の内容に触れます</p></header></div>
+<p class="sg-cap">生まれてきたもの</p>
+<p class="sg-states">玉を取り返しに行く一行</p>
+<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>
+<p class="sg-cap">見た範囲（大きい順）</p>
+<ul class="sg-cases"><li><p class="sg-at">第5話の砂漠から第13話の大猿まで</p><p>玉を取り返しに行く一行</p></li><li><p class="sg-at">第6話、盗み聞きから決行まで</p><p>玉の強奪作戦</p></li></ul>
+<div class="sg-src"><b>参照</b><ul><li><a href="https://lineup.toei-anim.co.jp/ja/tv/dragon/episode/5/" target="_blank" rel="noopener">第5話（東映アニメーション）</a></li><li><a href="https://lineup.toei-anim.co.jp/ja/tv/dragon/episode/6/" target="_blank" rel="noopener">第6話</a></li><li><a href="https://lineup.toei-anim.co.jp/ja/tv/dragon/episode/10/" target="_blank" rel="noopener">第10話</a></li><li><a href="https://lineup.toei-anim.co.jp/ja/tv/dragon/episode/13/" target="_blank" rel="noopener">第13話</a></li></ul></div></details>
+</article>
+<article class="sg-card" id="ghost-in-the-shell-sac" data-src="../content/creation-gallery/ghost-in-the-shell-sac.json" data-yomi="こうかくきどうたい" data-pub="講談社" data-year="1989">
+<div class="sg-top"><div class="sg-fig"></div>
+<header><h2>攻殻機動隊 STAND ALONE COMPLEX</h2><p class="sg-who">タチコマのまわり</p><p class="sg-made">講談社・1989年</p><p class="sg-range">アニメ 第12・15話の内容に触れます</p></header></div>
+<p class="sg-cap">生まれてきたもの</p>
+<p class="sg-states">身を守る作戦</p>
+<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>
+<p class="sg-cap">見た範囲（大きい順）</p>
+<ul class="sg-cases"><li><p class="sg-at">廃棄を疑ってから、作戦に移るまで</p><p>身を守る作戦</p></li><li><p class="sg-at">態度の変化から、議論の始まりまで</p><p>廃棄への危機感</p></li></ul>
+<div class="sg-src"><b>参照</b><ul><li><a href="https://www.b-ch.com/titles/209/012" target="_blank" rel="noopener">第12話（バンダイチャンネル）</a></li><li><a href="https://www.b-ch.com/titles/209/015" target="_blank" rel="noopener">第15話（バンダイチャンネル）</a></li><li><a href="https://www.production-ig.co.jp/works/ghost-in-the-shell-sac/episodes/15.html" target="_blank" rel="noopener">第15話（Production I.G）</a></li></ul></div></details>
+</article>
+<article class="sg-card" id="slamdunk" data-src="../content/creation-gallery/slamdunk.json" data-yomi="すらむだんく" data-pub="集英社" data-year="1990">
+<div class="sg-top"><div class="sg-fig"></div>
+<header><h2>SLAM DUNK</h2><p class="sg-who">桜木花道のまわり</p><p class="sg-made">集英社・1990年</p><p class="sg-range">アニメ 第1〜5話の内容に触れます</p></header></div>
+<p class="sg-cap">生まれてきたもの</p>
+<p class="sg-states">バスケ部員の花道</p>
+<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>
+<p class="sg-cap">見た範囲（大きい順）</p>
+<ul class="sg-cases"><li><p class="sg-at">晴子に会ってから、体育館に戻るまで</p><p>放り出せないバスケ</p></li><li><p class="sg-at">赤木との言い争いから、入部の一週間後まで</p><p>バスケ部員の花道</p></li><li><p class="sg-at">1オン1の対決のあいだ</p><p>ふんふんディフェンス</p></li></ul>
+<div class="sg-src"><b>参照</b><ul><li><a href="https://www.b-ch.com/titles/2604/001" target="_blank" rel="noopener">第1話（バンダイチャンネル）</a></li><li><a href="https://www.b-ch.com/titles/2604/002" target="_blank" rel="noopener">第2話</a></li><li><a href="https://www.b-ch.com/titles/2604/003" target="_blank" rel="noopener">第3話</a></li><li><a href="https://www.b-ch.com/titles/2604/004" target="_blank" rel="noopener">第4話</a></li><li><a href="https://www.b-ch.com/titles/2604/005" target="_blank" rel="noopener">第5話</a></li></ul></div></details>
+</article>
+<article class="sg-card" id="evangelion" data-src="../content/creation-gallery/evangelion.json" data-yomi="しんせいきえゔぁんげりおん" data-pub="アニメが原作" data-year="1995">
+<div class="sg-top"><div class="sg-fig"></div>
+<header><h2>新世紀エヴァンゲリオン</h2><p class="sg-who">碇シンジのまわり</p><p class="sg-made">アニメが原作・1995年</p><p class="sg-range">アニメ 第1〜5話の内容に触れます</p></header></div>
+<p class="sg-cap">生まれてきたもの</p>
+<p class="sg-states">パイロットのシンジ</p>
+<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>
+<p class="sg-cap">見た範囲（大きい順）</p>
+<ul class="sg-cases"><li><p class="sg-at">第1話から第5話まで</p><p>他人としてのミサト</p></li><li><p class="sg-at">町に着いてから、発覚まで</p><p>パイロットのシンジ</p></li><li><p class="sg-at">引き取られてから、追憶まで</p><p>「知らない天井」</p></li></ul>
+<div class="sg-src"><b>参照</b><ul><li><a href="https://www.b-ch.com/titles/466/001" target="_blank" rel="noopener">第1話（バンダイチャンネル）</a></li><li><a href="https://www.b-ch.com/titles/466/002" target="_blank" rel="noopener">第2話</a></li><li><a href="https://www.b-ch.com/titles/466/003" target="_blank" rel="noopener">第3話</a></li><li><a href="https://www.b-ch.com/titles/466/004" target="_blank" rel="noopener">第4話</a></li><li><a href="https://www.b-ch.com/titles/466/005" target="_blank" rel="noopener">第5話</a></li></ul></div></details>
+</article>
+<article class="sg-card" id="onepiece" data-src="../content/creation-gallery/onepiece.json" data-yomi="わんぴーす" data-pub="集英社" data-year="1997">
+<div class="sg-top"><div class="sg-fig"></div>
+<header><h2>ONE PIECE</h2><p class="sg-who">ウソップのまわり</p><p class="sg-made">集英社・1997年</p><p class="sg-range">アニメ 第9〜17話の内容に触れます</p></header></div>
+<p class="sg-cap">生まれてきたもの</p>
+<p class="sg-states">ともに村を守る四人</p>
+<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>
+<p class="sg-cap">見た範囲（大きい順）</p>
+<ul class="sg-cases"><li><p class="sg-at">第9話の出会いから第17話の船出</p><p>ウソップも乗る船の一行</p></li><li><p class="sg-at">第10話の日課から第17話の連携</p><p>ともに村を守る四人</p></li><li><p class="sg-at">第10話の海岸から第12話の初め</p><p>独りで守りウソにする決意</p></li></ul>
+<div class="sg-src"><b>参照</b><ul><li><a href="https://one-piece.com/anime/9/index.html" target="_blank" rel="noopener">第9話（ONE PIECE.com）</a></li><li><a href="https://one-piece.com/anime/10/index.html" target="_blank" rel="noopener">第10話</a></li><li><a href="https://one-piece.com/anime/11/index.html" target="_blank" rel="noopener">第11話</a></li><li><a href="https://one-piece.com/anime/12/index.html" target="_blank" rel="noopener">第12話</a></li><li><a href="https://one-piece.com/anime/17/index.html" target="_blank" rel="noopener">第17話</a></li></ul></div></details>
+</article>
+<article class="sg-card" id="cowboy-bebop" data-src="../content/creation-gallery/cowboy-bebop.json" data-yomi="かうぼーいびばっぷ" data-pub="アニメが原作" data-year="1998">
+<div class="sg-top"><div class="sg-fig"></div>
+<header><h2>カウボーイビバップ</h2><p class="sg-who">スパイクのまわり</p><p class="sg-made">アニメが原作・1998年</p><p class="sg-range">アニメ 第1・5・12・13話の内容に触れます</p></header></div>
+<p class="sg-cap">生まれてきたもの</p>
+<p class="sg-states">元の相棒との対決</p>
+<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>
+<p class="sg-cap">見た範囲（大きい順）</p>
+<ul class="sg-cases"><li><p class="sg-at">タイタン戦役の頃から第13話まで</p><p>取引「ジュリア」</p></li><li><p class="sg-at">マオへの賞金から対決の始まりまで</p><p>元の相棒との対決</p></li><li><p class="sg-at">賞金を知ってから火星へ発つまで</p><p>一人で火星へ行く決心</p></li></ul>
+<div class="sg-src"><b>参照</b><ul><li><a href="https://www.b-ch.com/titles/130/001" target="_blank" rel="noopener">第1話（バンダイチャンネル）</a></li><li><a href="https://www.b-ch.com/titles/130/005" target="_blank" rel="noopener">第5話</a></li><li><a href="https://www.b-ch.com/titles/130/012" target="_blank" rel="noopener">第12話</a></li><li><a href="https://www.b-ch.com/titles/130/013" target="_blank" rel="noopener">第13話</a></li><li><a href="https://www.cowboy-bebop.net/story/" target="_blank" rel="noopener">第1〜5話（公式サイト）</a></li></ul></div></details>
+</article>
+<article class="sg-card" id="naruto" data-src="../content/creation-gallery/naruto.json" data-yomi="なると" data-pub="集英社" data-year="1999">
+<div class="sg-top"><div class="sg-fig"></div>
+<header><h2>NARUTO -ナルト-</h2><p class="sg-who">ナルトのまわり</p><p class="sg-made">集英社・1999年</p><p class="sg-range">アニメ 第1〜8話の内容に触れます</p></header></div>
+<p class="sg-cap">生まれてきたもの</p>
+<p class="sg-states">任務を受け持つ第七班</p>
+<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>
+<p class="sg-cap">見た範囲（大きい順）</p>
+<ul class="sg-cases"><li><p class="sg-at">第3話の班決めから第8話まで</p><p>強敵に踏みとどまる三人</p></li><li><p class="sg-at">第3話の班決めから第6話まで</p><p>任務を受け持つ第七班</p></li><li><p class="sg-at">第3話、班が決まった直後</p><p>サスケへのたくらみ</p></li></ul>
+<div class="sg-src"><b>参照</b><ul><li><a href="https://thetv.jp/program/0010000001/plot/p11/" target="_blank" rel="noopener">第1〜8話（WEBザテレビジョン）</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20175" target="_blank" rel="noopener">作品の紹介（dアニメストア）</a></li></ul></div></details>
+</article>
+<article class="sg-card" id="aquarion" data-src="../content/creation-gallery/aquarion.json" data-yomi="そうせいのあくえりおん" data-pub="アニメが原作" data-year="2005">
+<div class="sg-top"><div class="sg-fig"></div>
+<header><h2>創聖のアクエリオン</h2><p class="sg-who">アポロのまわり</p><p class="sg-made">アニメが原作・2005年</p><p class="sg-range">アニメ 第1〜6話の内容に触れます</p></header></div>
+<p class="sg-cap">生まれてきたもの</p>
+<p class="sg-states">ソーラーアクエリオン</p>
+<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>
+<p class="sg-cap">見た範囲（大きい順）</p>
+<ul class="sg-cases"><li><p class="sg-at">大異変の前から、その11年後まで</p><p>地球再生機構ディーバ</p></li><li><p class="sg-at">氷の街での戦いから、地下迷宮での追跡まで</p><p>アポロを追う特訓</p></li><li><p class="sg-at">探し手が来てから、トーマが目覚めるまで</p><p>ソーラーアクエリオン</p></li></ul>
+<div class="sg-src"><b>参照</b><ul><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127001" target="_blank" rel="noopener">第1話（dアニメストア）</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127002" target="_blank" rel="noopener">第2話</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127003" target="_blank" rel="noopener">第3話</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127004" target="_blank" rel="noopener">第4話</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127005" target="_blank" rel="noopener">第5話</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127006" target="_blank" rel="noopener">第6話</a></li></ul></div></details>
+</article>
+<article class="sg-card" id="kingdom" data-src="../content/creation-gallery/kingdom.json" data-yomi="きんぐだむ" data-pub="集英社" data-year="2006">
+<div class="sg-top"><div class="sg-fig"></div>
+<header><h2>キングダム</h2><p class="sg-who">信のまわり</p><p class="sg-made">集英社・2006年</p><p class="sg-range">アニメ 第1〜7話の内容に触れます</p></header></div>
+<p class="sg-cap">生まれてきたもの</p>
+<p class="sg-states">信と政の二人組</p>
+<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>
+<p class="sg-cap">見た範囲（大きい順）</p>
+<ul class="sg-cases"><li><p class="sg-at">王弟の反乱から、山の民に囲まれるまで</p><p>王宮奪還をめざす一行</p></li><li><p class="sg-at">漂が戻ってから、ムタとの戦いまで</p><p>信と政の二人組</p></li><li><p class="sg-at">楼閣で待つ時から、反撃に出るまで</p><p>不退が武器という確信</p></li></ul>
+<div class="sg-src"><b>参照</b><ul><li><a href="https://kingdom-anime.com/bd_recommend/story/" target="_blank" rel="noopener">第1〜9話（公式サイト）</a></li><li><a href="https://thetv.jp/program/0000006773/3/" target="_blank" rel="noopener">第3話（WEBザテレビジョン）</a></li></ul></div></details>
+</article>
+<article class="sg-card" id="dokidoki-precure" data-src="../content/creation-gallery/dokidoki-precure.json" data-yomi="どきどきぷりきゅあ" data-pub="アニメが原作" data-year="2013">
+<div class="sg-top"><div class="sg-fig"></div>
+<header><h2>ドキドキ！プリキュア</h2><p class="sg-who">剣崎真琴のまわり</p><p class="sg-made">アニメが原作・2013年</p><p class="sg-range">アニメ 第1〜8話の内容に触れます</p></header></div>
+<p class="sg-cap">生まれてきたもの</p>
+<p class="sg-states">真琴も入る四人の仲間</p>
+<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>
+<p class="sg-cap">見た範囲（大きい順）</p>
+<ul class="sg-cases"><li><p class="sg-at">王国が襲われた頃から第8話まで</p><p>新しいプリキュア</p></li><li><p class="sg-at">第5話の控室から第8話の終わりまで</p><p>真琴も入る四人の仲間</p></li><li><p class="sg-at">第6話のリハーサルから本番まで</p><p>心を込める事への気づき</p></li></ul>
+<div class="sg-src"><b>参照</b><ul><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/1/" target="_blank" rel="noopener">第1話（東映アニメーション）</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/2/" target="_blank" rel="noopener">第2話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/3/" target="_blank" rel="noopener">第3話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/4/" target="_blank" rel="noopener">第4話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/5/" target="_blank" rel="noopener">第5話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/6/" target="_blank" rel="noopener">第6話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/7/" target="_blank" rel="noopener">第7話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/8/" target="_blank" rel="noopener">第8話</a></li></ul></div></details>
+</article>
+<article class="sg-card" id="bocchi" data-src="../content/creation-gallery/bocchi.json" data-yomi="ぼっちざろっく" data-pub="芳文社" data-year="2018">
+<div class="sg-top"><div class="sg-fig"></div>
+<header><h2>ぼっち・ざ・ろっく！</h2><p class="sg-who">後藤ひとりのまわり</p><p class="sg-made">芳文社・2018年</p><p class="sg-range">アニメ 第1〜5話の内容に触れます</p></header></div>
+<p class="sg-cap">生まれてきたもの</p>
+<p class="sg-states">四人で動く結束バンド</p>
+<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>
+<p class="sg-cap">見た範囲（大きい順）</p>
+<ul class="sg-cases"><li><p class="sg-at">声をかけられる前から、オーディションまで</p><p>四人で動く結束バンド</p></li><li><p class="sg-at">四人が揃ってから、歌が出来上がるまで</p><p>オリジナルソング</p></li></ul>
+<div class="sg-src"><b>参照</b><ul><li><a href="https://bocchi.rocks/tv/story/?id=01" target="_blank" rel="noopener">第1話（公式サイト）</a></li><li><a href="https://bocchi.rocks/tv/story/?id=02" target="_blank" rel="noopener">第2話</a></li><li><a href="https://bocchi.rocks/tv/story/?id=03" target="_blank" rel="noopener">第3話</a></li><li><a href="https://bocchi.rocks/tv/story/?id=04" target="_blank" rel="noopener">第4話</a></li><li><a href="https://bocchi.rocks/tv/story/?id=05" target="_blank" rel="noopener">第5話</a></li></ul></div></details>
+</article>
+<article class="sg-card" id="chi" data-src="../content/creation-gallery/chi.json" data-yomi="ちちきゅうのうんどうについて" data-pub="小学館" data-year="2020">
+<div class="sg-top"><div class="sg-fig"></div>
+<header><h2>チ。―地球の運動について―</h2><p class="sg-who">ラファウのまわり</p><p class="sg-made">小学館・2020年</p><p class="sg-range">アニメ 第1〜3話の内容に触れます</p></header></div>
+<p class="sg-cap">生まれてきたもの</p>
+<p class="sg-states">地動説を継いだラファウ</p>
+<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>
+<p class="sg-cap">見た範囲（大きい順）</p>
+<ul class="sg-cases"><li><p class="sg-at">ポトツキの過去から、ラファウの裁判まで</p><p>唱えた人の死後も残る地動説</p></li><li><p class="sg-at">専攻の宣言から、裁判所での選択まで</p><p>地動説を継いだラファウ</p></li><li><p class="sg-at">フベルトの捕縛から、受け継ぎまで</p><p>ラファウの読み取り</p></li></ul>
+<div class="sg-src"><b>参照</b><ul><li><a href="https://anime-chi.jp/story/detail.php?id=1" target="_blank" rel="noopener">第1話（公式サイト）</a></li><li><a href="https://anime-chi.jp/story/detail.php?id=2" target="_blank" rel="noopener">第2話</a></li><li><a href="https://anime-chi.jp/story/detail.php?id=3" target="_blank" rel="noopener">第3話</a></li></ul></div></details>
+</article>
+<article class="sg-card" id="frieren" data-src="../content/creation-gallery/frieren.json" data-yomi="そうそうのふりーれん" data-pub="小学館" data-year="2020">
+<div class="sg-top"><div class="sg-fig"></div>
+<header><h2>葬送のフリーレン</h2><p class="sg-who">フリーレンのまわり</p><p class="sg-made">小学館・2020年</p><p class="sg-range">アニメ 第1〜2話の内容に触れます</p></header></div>
+<p class="sg-cap">生まれてきたもの</p>
+<p class="sg-states">人間を知るための旅</p>
+<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>
+<p class="sg-cap">見た範囲（大きい順）</p>
+<ul class="sg-cases"><li><p class="sg-at">後悔の旅立ちから、弟子との冒険まで</p><p>弟子フェルンとの旅</p></li><li><p class="sg-at">流星の約束から、旅の20年後まで</p><p>人間を知るための旅</p></li><li><p class="sg-at">ヒンメルの葬式のあいだ</p><p>知ろうとしなかった後悔</p></li></ul>
+<div class="sg-src"><b>参照</b><ul><li><a href="https://www.b-ch.com/titles/8259/001/" target="_blank" rel="noopener">第1話（バンダイチャンネル）</a></li><li><a href="https://www.b-ch.com/titles/8259/002/" target="_blank" rel="noopener">第2話</a></li><li><a href="https://ciatr.jp/topics/326191" target="_blank" rel="noopener">第1話（ciatr）</a></li><li><a href="https://ciatr.jp/topics/326195" target="_blank" rel="noopener">第2話（ciatr）</a></li></ul></div></details>
+</article>
+            </div>
+            <p class="sg-note">作品の権利は、それぞれの権利者にあります。公式のページではありません。どの作品も、筋の内容に触れます。作品は、随時足します。</p>
+        </main>
+        <dialog class="sf-dialog sf-help" id="sg-help" aria-labelledby="sg-helpcap">
+            <div class="sf-bar"><span id="sg-helpcap">見方と説明</span><button class="sf-icon" type="button" data-close aria-label="閉じる" title="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button></div>
+            <article class="reader-article prose-block">
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="見方" open><summary><h2 class="sec-h2">見方</h2></summary><div class="secbody">
+
+
+<p>漫画・アニメのあらすじを Claude が読み、そこで何がどう生まれてきたかを、アプリ「<a href="creation-figure.html">創造の現状分析を描く</a>」の図にした例です。図を押すと、大きな図が見えます。図の部品の意味は、<a href="creation-figure.html#図の見方">アプリの説明</a>にあります。</p>
+<p><strong>あらすじの文章からの一つの読みで、正解ではありません。</strong> 作品の解説でもありません。</p>
+<p>「<a href="state-figure-gallery.html">心の状態遷移ギャラリー</a>」と同じ作品の、同じ話数と同じ人のまわりを読みました。同じ場面を、心の動きと、生まれ方の二つで見比べられます。</p>
+<p>読んだのは、アニメのあらすじです。何話を読んだかは、カードに書いてあります。「参照」は、読んだあらすじのページです。作品の全部は見ていません。別の話や、別のあらすじを読むと、違う図になります。</p>
+</div></details><details class="sec" id="見た範囲"><summary><h2 class="sec-h2">見た範囲</h2></summary><div class="secbody">
+<p>「生まれてきたもの」は、はじめに見た範囲で立ち上がったものの名です。そこから、小さい側と大きい側の範囲もたどりました。たどった範囲は「詳細を開く」に、大きい順に並べています。手がかりが尽きた所で止めたので、範囲の数は作品で違います。</p>
+</div></details><details class="sec" id="読めないがある図"><summary><h2 class="sec-h2">「読めない」がある図</h2></summary><div class="secbody">
+<p>あらすじに手がかりの無い段は、「読めない」のまま空けています。結末の手前で終わるあらすじでは、渦や束が「読めない」になることがあります。作品の中で何も生まれていない、という意味ではありません。</p>
+</div></details><details class="sec" id="並べ替えと絞り込み"><summary><h2 class="sec-h2">並べ替えと絞り込み</h2></summary><div class="secbody">
+<p>はじめは、原作の古い順に並んでいます。年は、原作の始まりの年です。漫画は連載が始まった号の年、アニメが原作の作品は放送が始まった年で数えました。</p>
+</div></details><details class="sec" id="作品の権利"><summary><h2 class="sec-h2">作品の権利</h2></summary><div class="secbody">
+<p>作品の権利は、それぞれの権利者にあります。このページは、作品の公式のページではなく、権利者の承認を受けたものでもありません。出来事は短く言い直し、あらすじの文章と作品の画像は載せていません。くわしい内容は、参照のページと作品で確かめてください。</p>
+</div></details>
+            <details class="sec" id="sg-about"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2027-01-02<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/creation-figure/READER-creation-figure-gallery.md">GitHub の原稿</a><br>
+                注記：作品を足しながら、並べ方と読みを直しています。
+            </div>
+            <p>このページは、pjdhiro の依頼で、Claude が作りました（2027-01-02）。どの図も、参照のページを開いて読んだ Claude の読みです。五つの語と読み方は「<a href="creation-framework.html">創造の現状分析フレームワークとは</a>」から取りました。作品と話数は「<a href="state-figure-gallery.html">心の状態遷移ギャラリー</a>」（工事中）にそろえました。</p>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="creation-figure.html">創造の現状分析を描く</a> ・
+                <a href="creation-framework.html">創造の現状分析フレームワークとは</a> ・
+                <a href="creation-framework-use.html">創造の現状分析フレームワーク（やり方）</a> ・
+                <a href="state-figure-gallery.html">心の状態遷移ギャラリー</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+            </div></details>
+            </article>
+        </dialog>
+        <dialog class="sf-dialog sf-zoom" id="sg-zoom">
+            <button class="sf-icon" type="button" data-close aria-label="閉じる" title="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button>
+            <div class="sf-fig" id="sg-zoomfig"></div>
+        </dialog>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+    <script type="module" src="../src/reader-creation-gallery.js"></script>
+</body>
+</html>
