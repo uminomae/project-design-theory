@@ -57,8 +57,8 @@ In other theories, too, what it refers to is divided. The following table lines 
 | What it refers to | Theory | What is written |
 |---|---|---|
 | There being a feeling | Block (1995), Seth (2025) | Block sets up consciousness as experience itself. Seth holds that this feeling does not need emotional content |
-| The content that is coming up now | Seth (2025), Whyte et al. (2024) | The content is given by the brain's guess, or by an inferred state |
-| A state that can be used for reasoning, action and report | Block (1995), Butlin et al. (2023) | Butlin et al. hold that it is a separate concept from the consciousness they speak of |
+| The content that is coming up now | Seth (2025), Whyte et al. (2024) | The content is given by the brain's guess, or by an inferred state that is certain enough to be used in selecting actions |
+| A state that can be used for reasoning, action and report | Block (1995), Butlin et al. (2023) | Block does not take being able to report in words as essential. Butlin et al. hold that it is a separate concept from the consciousness they speak of |
 | The degree of wakefulness | Metzinger (2020), Solms (2019) | Metzinger takes the experience of wakefulness as something that has degrees |
 | Emotion | Solms (2019) | Holds that consciousness itself is affective |
 | The feeling of being oneself | Seth and Tsakiris (2018) | Inference about signals from inside the body supports the feeling of being a living body |
@@ -91,7 +91,7 @@ The Japanese word *ishiki* (意識) was originally a Buddhist term. It referred 
 
 </div>
 
-Since *Shingaku kōgi*, written after *Tetsugaku jii*, uses a different translation, one can see that at this time the translations had not yet been brought into one.
+The encyclopedia entry that Shōjiguchi cites says that the translation in *Tetsugaku jii* became established as the one still used today. However, *Shingaku kōgi*, written after it, uses a different translation. There may have been a period, before it became established, when the translations had not been brought into one.
 
 ## Why was the word consciousness singled out?
 
@@ -103,7 +103,7 @@ The first is Europe in the 17th century. In 1641 Descartes defined thought as th
 
 What was needed then was a word that states only being aware of one's own mind, apart from conscience, which asks whether something is right. In the latter half of the 17th century, consciousness itself begins to be questioned as something that needs explaining (Jorgensen, 2025).
 
-The second is Japan in the Meiji era. Nishi Amane wrote in "Seisei sakki" 「生性劄記」 that human knowing is twofold: knowing a thing, and knowing for oneself that one knows that thing. The former, Nishi holds, may be called *chikaku* (perception) and the latter *ishiki* (consciousness).
+The second is Japan in the Meiji era. Nishi Amane wrote in "Seisei sakki" 「生性劄記」, as the words of someone who explained the term consciousness, that human knowing is twofold: knowing a thing, and knowing for oneself that one knows that thing. The former, Nishi holds, may be called *chikaku* (perception) and the latter *ishiki* (consciousness).
 
 Nishimura Shigeki, too, wrote them apart: of a chair in front of one, one says that one sees it or recognizes it, not that one is self-aware (*jishiki*) of it. *Jishiki* is knowing the workings of one's own mind, and without it, Nishimura holds, the study of the mind loses its foothold (Shōjiguchi, 2019).
 
@@ -212,10 +212,10 @@ The definition set before was taken from the public text of "[What Is Consciousn
 - Solms, M. (2019). The hard problem of consciousness and the free energy principle. *Frontiers in Psychology*, 9, 2714. [DOI 10.3389/fpsyg.2018.02714](https://doi.org/10.3389/fpsyg.2018.02714). Drawn on: pp.5–6, 11–12
 - Metzinger, T. (2020). Minimal phenomenal experience: Meditation, tonic alertness, and the phenomenology of "pure" consciousness. *Philosophy and the Mind Sciences*, 1(I), 7. [DOI 10.33735/phimisci.2020.i.46](https://doi.org/10.33735/phimisci.2020.i.46). Drawn on: pp.14, 33–34
 - Butlin, P., Long, R., Elmoznino, E., et al. (2023). Consciousness in artificial intelligence: Insights from the science of consciousness. [arXiv:2308.08708](https://arxiv.org/abs/2308.08708). Drawn on: pp.9–10
-- Whyte, C. J., Corcoran, A. W., Robinson, J., et al. (2024). On the minimal theory of consciousness implicit in active inference. [arXiv:2410.06633](https://arxiv.org/abs/2410.06633). Pages read: pp.1–2, 21, 25–26, 30
+- Whyte, C. J., Corcoran, A. W., Robinson, J., et al. (2024). On the minimal theory of consciousness implicit in active inference. [arXiv:2410.06633](https://arxiv.org/abs/2410.06633). Pages read: pp.1–2, 21, 25–26, 30 (version 2). Later published in *Physics of Life Reviews*, 56, 4–28 (2026). [DOI 10.1016/j.plrev.2025.11.002](https://doi.org/10.1016/j.plrev.2025.11.002)
 - Seth, A. K. (2025). Conscious artificial intelligence and biological naturalism. *Behavioral and Brain Sciences*, 49, e315. [DOI 10.1017/S0140525X25000032](https://doi.org/10.1017/S0140525X25000032). Drawn on: pp.2–3, 17–18 of the accepted manuscript
 - Jorgensen, L. M. (2025). Seventeenth-century theories of consciousness. *Stanford Encyclopedia of Philosophy* (published in 2010, revised in 2025). [plato.stanford.edu](https://plato.stanford.edu/entries/consciousness-17th/). Drawn on: introduction, 1, 2.1
-- 小路口 聡 (2019). 「「自識（意識）」の発見 ―西村茂樹『心學講義』を読む―」 (The discovery of "*jishiki* (consciousness)": reading Nishimura Shigeki's *Shingaku kōgi*). 『国際哲学研究』 8, 143–158. [Institutional repository of Toyo University](https://toyo.repo.nii.ac.jp/record/11066/files/kokusaitetsugakukenkyu8_143-158.pdf) (in Japanese). Drawn on: pp.143–147. The changes in the translations rest on the entry "意識" by 一ノ瀬正樹 (in 『哲学・思想翻訳語事典』, 2003) cited on p.146
+- 小路口 聡 (2019). 「「自識（意識）」の発見 ―西村茂樹『心學講義』を読む―」 (The discovery of "*jishiki* (consciousness)": reading Nishimura Shigeki's *Shingaku kōgi*). 『国際哲学研究』 8, 143–158. [Institutional repository of Toyo University](https://toyo.repo.nii.ac.jp/record/11066/files/kokusaitetsugakukenkyu8_143-158.pdf) (in Japanese). Drawn on: pp.143–148. The changes in the translations rest on the entry "意識" by 一ノ瀬正樹 (in 『哲学・思想翻訳語事典』, 2003) cited on p.147
 - 和田垣謙三 et al. (eds.) (1881). 『哲学字彙 附・清国音符』 (Dictionary of philosophy). 東京大学三学部. [National Diet Library Digital Collections](https://dl.ndl.go.jp/pid/752942) (in Japanese). Checked: p.18
 - Mitchell, K. J., & Jennings, C. D. (2026). Consciousness needs a subject. *Behavioral and Brain Sciences*, 49, e349. [DOI 10.1017/s0140525x25103452](https://doi.org/10.1017/s0140525x25103452). Drawn on: p.2 of the author manuscript
 

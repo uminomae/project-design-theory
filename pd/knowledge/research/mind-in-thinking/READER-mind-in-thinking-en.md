@@ -91,7 +91,7 @@ The six may overlap in one situation. There may still be places that are not her
 
 ### The state of the body: the breadth one can think in changes
 
-Students who met with an unpleasant event without having eaten for five hours or more rated the other person as more “judgmental” than students who had eaten. Among students who had first turned their eyes to their own feelings, this difference did not appear. It is an experiment whose results the authors treat as preliminary.
+Students who met with an unpleasant event without having eaten for five hours or more rated the other person as more “judgmental” than students who had eaten. Among students who had first written about the anger or sadness of a person in a photograph, this difference did not appear. It is an experiment whose results the authors treat as preliminary.
 
 The neuroscientist Arnsten writes that sudden stress one feels one cannot do anything about, even if mild, can greatly impair the working of the part of the brain that regulates thought and action. Behavior is said to switch to the side of ingrained responses. In older experiments, the working did not fall, in many cases, in people who felt they could do something about it themselves.
 
@@ -141,7 +141,7 @@ One cannot always tell, while feeling it, a feeling that helps from a feeling th
 
 <!--OPEN-->
 
-<a id="mt-notice"></a>The experiment on hunger has a continuation. Among students who had turned their eyes to their own feelings before meeting with the unpleasant event, no difference due to hunger appeared. It seems that one can also turn one's eyes to the mind from the side of thought.
+<a id="mt-notice"></a>The experiment on hunger has a continuation. Among students who had written about the anger or sadness of a person in a photograph before meeting with the unpleasant event, no difference due to hunger appeared. The authors see this as being because their attention was directed to emotion. It seems that one can also turn one's eyes to the mind from the side of thought.
 
 pjdhiro gives two things that are important for the mind to grow.
 
@@ -192,7 +192,7 @@ This view had been written little by little on many pages. Lined up, they look f
 
 <a id="mt-shadow"></a>Under the phrase “being influenced” there are places that are easy to mistake.
 
-- **Being influenced and being decided**: a state does not fix what one thinks to a single answer. Even with the same hunger, no difference appeared among the students who had turned their eyes to their feelings.
+- **Being influenced and being decided**: a state does not fix what one thinks to a single answer. Even with the same hunger, no difference appeared among the students who had first written about emotion.
 - **Influence for a time and influence that lasts long**: hunger and sleepiness change within the day. Personality and the stage of development change over a long time.
 - **Not being able to concentrate on a thought, and a thought being used for protection**: the person can tell the former. As for the latter, one may even feel one has thought well, and it may be hard to notice.
 

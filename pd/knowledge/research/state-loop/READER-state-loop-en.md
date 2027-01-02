@@ -66,7 +66,7 @@ pjdhiro reads the combination of type and level not as a kind of person but as a
 <p><b>A state transition</b> is a change in which the balance of the forces on the mind shifts, the grip of protecting tightens or loosens, and the person comes to respond in a different way from before.</p>
 </div>
 
-In some places the response has changed, but whether the grip has changed cannot be read. Beginning to waver from "as usual" is one of them. For now, such places are also provisionally drawn as transitions.
+In some places the response has changed, but whether the grip has changed cannot be read. Beginning to waver from "as usual" is one of them. For now, such places are also provisionally drawn as transitions ([Held questions](#held-questions)).
 
 Fear and grip are the core, taken from the method. However, "answering smoothly" and "being at a loss for words" sometimes cannot be told apart by the strength of the grip alone. So the power to hold up (tolerance), the load on the mind (pressure), and outside resources such as people and opportunities (support) are looked at together with them.
 
@@ -416,7 +416,7 @@ The same questions can also be handed over when consulting an AI. In that case, 
 
 - **Look at the movement of the mind**: receive the five values, look at the balance, choose a value that may change, and think about where the state may shift next. The steps are in "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html#pal-pass)" (under construction).
 - **Draw the movement of the mind as a figure**: line up the scenes of one case in order of time and write, between the places where the way of responding changed, what changed. The steps are in "[Six steps for drawing the movement of the mind](psyche-asis-loop-en.html#pal-draw)" (under construction).
-- **Make a customer journey map with the state transitions of the mind added**: pass this model as a whole to the place where a [customer journey](customer-journey.html#cj-parts) map (page in Japanese, under construction) shows the customer's emotions, and lay it along the sequence of scenes and touchpoints. The result is a different figure from an ordinary customer journey map. What goes into it is laid out in "[心の状態遷移を、カスタマージャーニーマップにつなぐ](journey-emotion-state.html#je-state-map)" (Connecting state transitions of the mind to a customer journey map; in Japanese, under construction).
+- **Make a customer journey map with the state transitions of the mind added**: pass this model as a whole to the place where a [customer journey](customer-journey.html#cj-parts) map (page in Japanese, under construction) shows "the state of the customer's emotions," and lay it along the sequence of scenes and touchpoints. The result is a different figure from an ordinary customer journey map. What goes into it is laid out in "[心の状態遷移を、カスタマージャーニーマップにつなぐ](journey-emotion-state.html#je-state-map)" (Connecting state transitions of the mind to a customer journey map; in Japanese, under construction).
 
 Before starting, decide the following. The goal sometimes changes on the way.
 
