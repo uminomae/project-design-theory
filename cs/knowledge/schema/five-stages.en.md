@@ -1,4 +1,4 @@
-<!-- ja-source-sha: d3a0b23eb3b68371 -->
+<!-- ja-source-sha: 82c668b92c77e334 -->
 # Five Stages of Creation — English copy of the current definition
 
 This file is the English translation of the part of `five-stages.md` that appears on the "Current Definition" page. The Japanese file is the source. `python3 cs/scripts/build-five-stages.py` builds `cs/reader/five-stages-en.html` from the text below the line. When the Japanese source changes, the build stops and prints a new hash: translate the changed part again and put that hash on the first line.
@@ -139,4 +139,4 @@ Features reported in the survey of 30 fields, to be discussed alongside Layer 1.
 | 2026-12-26 | The sentence saying that the five stages "run at the same time and enter into one another" replaced: they look like steps taken one after another, and they also look as if they happen at the same time. The one-sentence definitions are unchanged. |
 | 2026-12-28 | The date of the aggregate that Layer 2 draws on corrected from April to March 2026. |
 | 2027-01-01 | Five more easy misreadings added to Layer 1 (the span in which one looks, how to read Edge, what can be called a Vortex, a single thing and its kind, influence within a Bundle). The one-sentence definitions are unchanged. |
-| 2027-01-02 | Added to the easy misreadings: something is read as a Vortex when a fluctuation and an Edge are described before it. The rules for judging the stages were gathered into one place in the source definition. The one-sentence definitions are unchanged. |
+| 2027-01-02 | Added to the easy misreadings: something is read as a Vortex when a fluctuation and an Edge are described before it. The rules for judging the stages were gathered into one place in the source definition, with the added rule that a person's noticing is basically read as a Vortex. The one-sentence definitions are unchanged. |

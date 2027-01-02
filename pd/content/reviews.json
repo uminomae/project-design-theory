@@ -770,6 +770,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "customer-journey.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-02",
+        "commit": "ed8eddac88a8f5a2096beef6c620414579397b1c",
+        "version": "1.003",
+        "model": "Claude Fable 5.2"
+      }
+    ],
     "darwin-historical-sketch-ja.html": [
       {
         "kind": "ai",
@@ -1783,6 +1792,15 @@
         "date": "2026-12-31",
         "commit": "6422565c92d14850ed50eab01d79c50d6beb6849",
         "version": "1.029",
+        "model": "Claude Fable 5.2"
+      }
+    ],
+    "journey-emotion-state.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-02",
+        "commit": "ed8eddac88a8f5a2096beef6c620414579397b1c",
+        "version": "1.005",
         "model": "Claude Fable 5.2"
       }
     ],
@@ -3928,6 +3946,15 @@
         "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
         "version": "2db8a01f6",
         "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "state-loop.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-02",
+        "commit": "ed8eddac88a8f5a2096beef6c620414579397b1c",
+        "version": "1.050",
+        "model": "Claude Fable 5.2"
       }
     ],
     "structural-similarity-en.html": [

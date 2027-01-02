@@ -113,7 +113,7 @@
 | `creation-framework-patterns.html` | 創造の現状分析フレームワークの使い方：情報のデザインパターン | 1.003 | = | 工事中 | × | - | - | - | - | 12-29・1.002（+1） | ○ |
 | `creative-mind.html` | 創造的心理とは | 1.024 | = | 工事中 | × | - | - | - | - | - | - |
 | `creative-thinking.html` | 創造的思考とは | 1.087 | = | 工事中 | × | 1.067・12-25（+20） | - | - | 12-14・1.037（+50） | 12-29・1.081（+6） | ○ |
-| `customer-journey.html` | カスタマージャーニーとは | 1.003 | 1.002 | 工事中 | × | - | - | - | - | - | - |
+| `customer-journey.html` | カスタマージャーニーとは | 1.004 | 1.002 | 工事中 | × | 1.003・01-02（+1） | - | - | - | - | - |
 | `debt-shapes.html` | 技術・経営・心・理解の負債を、負債の形につなぐ | 1.019 | = | 工事中 | × | - | - | - | - | 12-29・1.017（+2） | ○ |
 | `debt.html` | 負債とは | 1.063 | = | 工事中 | × | 1.021・12-13（+42） | - | - | 12-09・1.012（+51） | 12-29・1.058（+5） | ○ |
 | `decision-circle.html` | 決めることを、円と二つの軸で見る（仮案１） | 1.008 | = | 工事中 | × | - | - | - | - | 12-29・1.003（+5） | ○ |
@@ -181,7 +181,7 @@
 | `interpretation.html` | 解釈とは | 1.023 | = | 工事中 | × | - | - | - | - | 12-29・1.019（+4） | ○ |
 | `intrinsic-motivation-misreadings.html` | 内発的動機の誤解を、欠けの駆動につなぐ | 1.037 | = | 工事中 | × | 1.024・12-25（+13） | - | - | - | 12-29・1.034（+3） | ○ |
 | `intrinsic-motivation.html` | 内発的動機とは | 1.076 | = | 工事中 | × | 1.064・12-23（+12） | 1.016→1.053・12-21（+23） | - | - | 12-29・1.073（+3） | ○ |
-| `journey-emotion-state.html` | 心の状態遷移を、カスタマージャーニーマップにつなぐ | 1.005 | 1.004 | 工事中 | × | - | - | - | - | - | - |
+| `journey-emotion-state.html` | 心の状態遷移を、カスタマージャーニーマップにつなぐ | 1.006 | 1.004 | 工事中 | × | 1.005・01-02（+1） | - | - | - | - | - |
 | `judgment-ai-era.html` | AI 時代の判断力 | 1.003 | = | 工事中 | × | - | - | - | - | 12-30・1.001（+2） | ○ |
 | `judgment.html` | 判断力とは | 1.016 | = | 工事中 | × | 1.010・12-31（+6） | - | - | - | 12-30・1.004（+12） | ○ |
 | `julia-potential-hs.html` | 起業家の進み方と、ジュリア集合の式 | 1.032 | = | 工事中 | × | 1.028・12-31（+4） | 1.004→1.027・12-21（+5） | - | - | - | ○ |
@@ -299,7 +299,7 @@
 | `state-figure-gallery.html` | 心の状態遷移ギャラリー — 漫画・アニメのあらすじを図にした例 | 1.006 | = | 工事中 | × | - | - | - | - | - | - |
 | `state-loop-cases.html` | 二つの物語で、心の状態の移り変わりを見る | 1.008 | = | 工事中 | × | - | - | - | - | - | ○ |
 | `state-loop-guide.html` | 恐れと囚われの状態遷移モデルの目次 | 1.024 | = | 工事中 | × | - | - | - | - | 12-29・1.009（+15） | 1 行 |
-| `state-loop.html` | 恐れと囚われの状態遷移モデルとは | 1.050 | = | 工事中 | × | - | - | - | - | - | 2 行 |
+| `state-loop.html` | 恐れと囚われの状態遷移モデルとは | 1.051 | 1.050 | 工事中 | × | 1.050・01-02（+1） | - | - | - | - | 2 行 |
 | `structural-similarity.html` | 構造類似とは | 1.018 | = | 工事中 | × | - | - | - | - | 12-29・1.015（+3） | ○ |
 | `subtraction-kinds.html` | 引き算とは | 1.048 | = | 工事中 | × | 1.008・12-02（+40） | 1.036→1.037・12-22（+11） | - | - | 12-29・1.043（+5） | ○ |
 | `surrounding-power.html` | 「個人の能力と思われている周囲の力」とは | 1.018 | = | 工事中 | × | - | - | - | - | 12-30・1.012（+6） | ○ |
@@ -592,7 +592,7 @@
 | `site-architecture-en.html` | Contents: Types of Pages | = | Under construction | × | - | - | 1.115 | ○ |
 | `site-c4-en.html` | Connecting This Site to the C4 Model | = | Under construction | × | - | - | 1.049 | ○ |
 | `site-design-patterns-en.html` | Connecting This Site to Design Patterns | = | Under construction | × | - | - | 1.031 | ○ |
-| `site-dita-en.html` | Connecting This Site to DITA | = | Under construction | × | - | - | 1.048 | ○ |
+| `site-dita-en.html` | Connecting This Site to DITA | ≠ | Under construction | × | - | - | 1.048 | ○ |
 | `site-evaluation-en.html` | Contents: Evaluations of This Site | = | Under construction | × | - | - | 1.045 | ○ |
 | `site-game-world-en.html` | Connecting This Site to a Game World Model | = | Under construction | × | - | - | 1.018 | ○ |
 | `site-grimoire-en.html` | Connecting This Site to a Grimoire | = | Under construction | × | - | - | 1.048 | ○ |
@@ -606,7 +606,7 @@
 | `stages-defense-en.html` | Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea | = | Under construction | × | - | - | 1.060 | ○ |
 | `stages-screener-en.html` | Breadth-of-View Screener — Checking Standpoint, Metacognition and Inclusion with 16 Questions | = | Under construction | × | - | - | 1.044 | ○ |
 | `state-loop-cases-en.html` | Following the Changes of the Mind in Two Stories | = | Under construction | × | - | - | 1.007 | ○ |
-| `state-loop-en.html` | What Is the Fear-and-Grip State Transition Model? | = | Under construction | × | - | - | 1.047 | 2 行 |
+| `state-loop-en.html` | What Is the Fear-and-Grip State Transition Model? | ≠ | Under construction | × | - | - | 1.047 | 2 行 |
 | `state-loop-guide-en.html` | The Fear-and-Grip State Transition Model: Contents | = | Under construction | × | - | - | 1.022 | 1 行 |
 | `structural-similarity-en.html` | What Is Structural Similarity? | = | Under construction | × | - | - | 1.016 | ○ |
 | `subtraction-kinds-en.html` | What Is Subtraction? | = | Under construction | × | - | - | 1.048 | ○ |
