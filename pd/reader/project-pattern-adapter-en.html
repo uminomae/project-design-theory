@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/project-pattern-adapter-en.html directly.
+  Source: knowledge/research/project-pattern-adapter/READER-project-pattern-adapter-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of project-pattern-adapter.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: project-pattern-adapter.html, "プロジェクトのデザインパターン：アダプター") of "A Design Pattern for Projects: Adapter". A way of connecting people and knowledge whose words and ways of seeing differ, without rewriting either side. It gives five steps (write down both sides, look for the joint, make the table, list what is left over, pass something small through), an example of a restaurant, an example of a museum, and situations where Adapter is not enough.
+  A way of working written by Claude at pjdhiro's request; there is as yet no record of trying it in a real project. The restaurant example was made by Claude. Matching the museum case and Carlile's three boundaries to Adapter is this page's reading, not a claim of the cited authors.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：言葉や見方の違う人や知識をつなぐため、五つの手順（両側を書く・つなぎ目を探す・表を作る・残りを挙げる・小さく通す）を順に進む">
+    <title>A Design Pattern for Projects: Adapter | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="A way of connecting people and knowledge whose words and ways of seeing differ, without rewriting either side. It gives five steps (write down both sides, look for the joint, make the table, list what is left over, pass something small through), an example of a restaurant, an example of a museum, and situations where Adapter is not enough.">
+    <meta property="og:title" content="A Design Pattern for Projects: Adapter">
+    <meta property="og:description" content="A way of connecting people and knowledge whose words and ways of seeing differ, without rewriting either side. It gives five steps (write down both sides, look for the joint, make the table, list what is left over, pass something small through), an example of a restaurant, an example of a museum, and situations where Adapter is not enough.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/project-pattern-adapter-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A Design Pattern for Projects: Adapter. A single line crossing two groups">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/project-pattern-adapter-en.png">
+    <meta name="twitter:title" content="A Design Pattern for Projects: Adapter">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "A Design Pattern for Projects: Adapter",
+          "description": "A way of connecting people and knowledge whose words and ways of seeing differ, without rewriting either side. It gives five steps (write down both sides, look for the joint, make the table, list what is left over, pass something small through), an example of a restaurant, an example of a museum, and situations where Adapter is not enough.",
+          "keywords": "design pattern, Adapter, structural similarity, the blind men and the elephant, analogy, table of correspondence, designing how a project proceeds, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter-en.html",
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Adapter"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="project-pattern-adapter.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="project-pattern-adapter-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: project-pattern-adapter.html, "プロジェクトのデザインパターン：アダプター") of "A Design Pattern for Projects: Adapter". A way of connecting people and knowledge whose words and ways of seeing differ, without rewriting either side. It gives five steps (write down both sides, look for the joint, make the table, list what is left over, pass something small through), an example of a restaurant, an example of a museum, and situations where Adapter is not enough. A way of working written by Claude at pjdhiro's request; there is as yet no record of trying it in a real project. The restaurant example was made by Claude. Matching the museum case and Carlile's three boundaries to Adapter is this page's reading, not a claim of the cited authors. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/project-pattern-adapter/READER-project-pattern-adapter-en.md">the English manuscript on GitHub</a><br>
+                Note: This page is still in progress. It has not yet been reviewed by a human. <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-29.</b> The original is <a href="project-pattern-adapter.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>A Design Pattern for Projects: Adapter</h1>
+                <p class="reader-subtitle">Connecting without rewriting either side</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ppa-gist"><span class="reader-lead__label">In short</span>
+<p>This page, written by Claude at pjdhiro's request, describes how to use Adapter, one of the design patterns of software, as a way of designing how a project proceeds.</p>
+<p>Question: to connect people or knowledge whose words and ways of seeing differ, without rewriting either side, what should be designed?</p>
+<p>Answer for now: tell whether the two sides are looking at the same thing from different places, or whether separate things have the same shape; then place a table of correspondence in between, and check it on a small scale.</p>
+<p>Outline: it begins with why something is placed in between and what connects the two sides, looks at five steps, one example, a real example from a museum, and situations where Adapter is not enough, and ends with how the page may be read at each stage.</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/project-pattern-adapter-en.png" width="1200" height="630" alt="A Design Pattern for Projects: Adapter. A single line crossing two groups" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>People whose words and ways of seeing differ gather in a project. Sometimes one also wants to borrow knowledge from another field. To connect them without rewriting either side, what should be designed?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>In software design there is a way of putting one part between things whose interfaces do not match, so that both can be used as they are. It is a <a href="design-patterns-en.html">design pattern</a> called Adapter.</p>
+<p>In a project, a table of correspondence can be placed as what corresponds to this part. It is a table that shows what the words of one side correspond to on the other side.</p>
+<p>Two ways of seeing support the table. If the two sides are looking at one and the same thing from different places, it is the shape of <a href="blind-men-elephant-en.html">the blind men and the elephant</a>. If the way things are connected looks as if it overlaps between separate things, it is the shape of <a href="structural-similarity-en.html">structural similarity</a>. If it is neither, the table cannot be made.</p>
+<p>Even when the two are connected, the answer that comes out is not necessarily right. This way of working goes as far as listing the places that do not correspond, and checking by passing something small through.</p>
+</div>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="why-place-one-thing-in-between" open><summary><h2 class="sec-h2">Why place one thing in between?</h2></summary><div class="secbody">
+
+
+<p>When people cannot make themselves understood to each other, the first thing that comes to mind is to make the words the same. If everyone uses the same terms, it looks as if there would be fewer misunderstandings.</p>
+<p>But words are made to fit each kind of work. The people of a shop say "the line", and the people who make programs say "the number of items to process". If the words are moved toward one side, the side that moved may lose fine distinctions it has been using in its work. Even when definitions are made the same, the same word is sometimes taken as a different thing ("<a href="project-word-misreadings-en.html">Where Are the Words of a Project Mistaken for Something Else?</a>").</p>
+<p>In the thinking of Adapter, both sides are left as they are, and one thing is placed in between.</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>Adapter in software</th><th>In a project</th></tr></thead><tbody>
+<tr><td data-label="Adapter in software">The interfaces of the side that uses and of the thing it wants to use do not match</td><td data-label="In a project">Words and ways of seeing do not match between people or fields</td></tr>
+<tr><td data-label="Adapter in software">One part is put in between</td><td data-label="In a project">A table of correspondence is placed in between</td></tr>
+<tr><td data-label="Adapter in software">The original things are not rewritten</td><td data-label="In a project">The other side's words, and the borrowed knowledge, are left as they are</td></tr>
+<tr><td data-label="Adapter in software">It converts just as was decided</td><td data-label="In a project">People read it and use it. The answer reached through the connection is a guess until it is checked</td></tr>
+</tbody></table></div></div></div>
+
+<p>Project design takes as its object not only the content of a project but also the design of the very way it proceeds ("<a href="theory-frame-en.html">The Frame of Project Design</a>"). Deciding whom to connect with whom, and by what, is part of designing how things proceed. Adapter is one of the patterns that can be used for that design.</p>
+</div></details><details class="sec" id="what-is-connecting-the-two-sides" open><summary><h2 class="sec-h2">What is connecting the two sides?</h2></summary><div class="secbody">
+
+
+<p><a id="ppa-core"></a>A table of correspondence does not work just by lining up two sets of words. There has to be a reason why the left and the right may be put in the same row. That reason can be thought of in two parts.</p>
+<p><strong>The blind men and the elephant: looking at the same thing from different places.</strong> In this story about one elephant, the person who touched a leg says it is like a pillar, and the person who touched an ear says it is like a winnowing basket ("<a href="blind-men-elephant-en.html">The Blind Men and the Elephant</a>"). The answers differ, but there is one elephant. If the people of the shop and the people who make programs are talking about lunchtime at the same shop, it is this shape.</p>
+<p><strong>Structural similarity: separate things have the same shape.</strong> What builds up in code and what remains in the mind are separate things. Even so, the course of events, in which gaps that were put off build up and come to the surface in situations of pressure, looks as if it overlaps ("<a href="structural-similarity-en.html">What Is Structural Similarity?</a>"). When one wants to borrow the knowledge of one field in another, it is this shape.</p>
+<p>The two differ both in how they connect and in what the places that do not correspond mean.</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>What to look at</th><th>The blind men and the elephant</th><th>Structural similarity</th></tr></thead><tbody>
+<tr><td data-label="What to look at">What is on the two sides</td><td data-label="The blind men and the elephant">Separate sides of one and the same thing</td><td data-label="Structural similarity">Separate things</td></tr>
+<tr><td data-label="What to look at">What connects one row of the table</td><td data-label="The blind men and the elephant">The same thing, which both sides are touching</td><td data-label="Structural similarity">The way things are connected, which overlaps on both sides</td></tr>
+<tr><td data-label="What to look at">What the places that do not correspond tell</td><td data-label="The blind men and the elephant">It may be a side that one of them has not touched yet</td><td data-label="Structural similarity">The difference between the two things. A place that must not be copied over</td></tr>
+<tr><td data-label="What to look at">What to check first</td><td data-label="The blind men and the elephant">Whether they are really talking about the same thing</td><td data-label="Structural similarity">How far they overlap, and from where they differ</td></tr>
+</tbody></table></div></div></div>
+
+<p>The two sometimes work together. The same example can sometimes be read as either shape ("<a href="structural-similarity-en.html#ss-hard-case">Examples that are hard to tell apart</a>"). If they are mistaken for each other, one may come to believe that separate things are the same thing, or go ahead separately although it is the same thing that is being talked about.</p>
+<p>Why Adapter can do without rewriting either side can also be explained from here. In the shape of the blind men and the elephant, the words of each side speak of one side of the thing. In the shape of structural similarity, the words of each side are about its own thing. In either case, there is no need to decide that the words of one are right and to correct the other.</p>
+</div></details><details class="sec" id="five-steps" open><summary><h2 class="sec-h2">Five steps</h2></summary><div class="secbody">
+
+
+<p><a id="ppa-steps"></a>The person who carries out the steps is the person who designs the project. They are used when people are talking past each other, or when one wants to borrow knowledge from another field.</p>
+<h3 id="1-write-down-both-sides--each-in-its-own-words">1. Write down both sides — each in its own words</h3>
+<p>Write down what the side that uses is asking for, and what the side that hands over can provide now, each in its own words. Do not rephrase yet.</p>
+<p>There are two questions to check.</p>
+<ul>
+<li>What does the side that uses need to have in hand in order to go on to the next thing?</li>
+<li>What is the side that hands over providing now, and in what words?</li>
+</ul>
+<h3 id="2-look-for-the-joint--the-same-thing-or-the-same-shape">2. Look for the joint — the same thing, or the same shape?</h3>
+<p>Tell whether the two sides are talking about the same thing, or whether separate things have the same shape ("<a href="#ppa-core">What is connecting the two sides?</a>"). When they are separate things, compare not how they look or the words but the way things are connected. The working by which what is known on one side is carried over to the other, with the overlap as the clue, has been studied as analogy ("<a href="analogy-en.html">What Is Analogy?</a>").</p>
+<p>There are three questions to check.</p>
+<ul>
+<li>Are the two sides talking about one and the same thing?</li>
+<li>If they are separate things, do both sides have the same order, or the same relation of cause and effect?</li>
+<li>Is it perhaps that only the names are alike, and the relations differ?</li>
+</ul>
+<p>If they are not talking about the same thing and no overlapping shape is found either, stop here. If a table is forced, the two look connected, and the disagreement is hidden.</p>
+<h3 id="3-make-the-table--what-is-matched-to-what">3. Make the table — what is matched to what</h3>
+<p>Write the words of one side on the left, and what they are matched to on the right. Write one per row, and leave a note that the matching is provisional.</p>
+<p>There are two questions to check.</p>
+<ul>
+<li>Is one word matched to two things?</li>
+<li>When the people of the two sides look at it, can each recognize their own words?</li>
+</ul>
+<h3 id="4-list-what-is-left-over--the-places-that-do-not-correspond">4. List what is left over — the places that do not correspond</h3>
+<p>Line up what did not go into the table, without erasing it. When not one place that does not correspond is found, something may have been overlooked.</p>
+<p>There are two questions to check.</p>
+<ul>
+<li>What is there on one side only, with nothing on the other side to match it?</li>
+<li>If things go ahead with it dropped, who will be in trouble?</li>
+</ul>
+<h3 id="5-pass-something-small-through--try-just-one-case-and-correct-the-table">5. Pass something small through — try just one case, and correct the table</h3>
+<p>Use the table for just one exchange. See whether the side that uses was able to go on to the next thing, and correct the table.</p>
+<p>There are two questions to check.</p>
+<ul>
+<li>Was the side that uses able to use what was handed over without an explanation?</li>
+<li>Did the answer that came out agree with what actually happened?</li>
+</ul>
+</div></details><details class="sec" id="example--the-shops-line-and-the-makers-number-of-items" open><summary><h2 class="sec-h2">Example — the shop's "line" and the makers' "number of items"</h2></summary><div class="secbody">
+
+
+<p><a id="ppa-example"></a>The five steps are traced with one example. It is a situation in which the manager of a restaurant asks someone to make an ordering system. This is an example made by Claude, not a record of real events.</p>
+<p>The manager says, "I want to make the lunchtime line shorter." The maker asks, "Which screens do you need?" The manager does not know about screens, and the maker does not know lunchtime at the restaurant.</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>Step</th><th>In this example</th></tr></thead><tbody>
+<tr><td data-label="Step">1. Write down both sides</td><td data-label="In this example">Manager: that the lunchtime line becomes shorter. Maker: a screen for orders, and a notice to the kitchen</td></tr>
+<tr><td data-label="Step">2. Look for the joint</td><td data-label="In this example">The two are talking about lunchtime at the same restaurant (the blind men and the elephant). The flow of work in the restaurant and the system about to be made are separate things, but the sequence of receiving, making and handing over overlaps (structural similarity)</td></tr>
+<tr><td data-label="Step">3. Make the table</td><td data-label="In this example">The table below</td></tr>
+<tr><td data-label="Step">4. List what is left over</td><td data-label="In this example">Customers who see the line and leave are not recorded as orders. Conversation with the regulars, too, has nothing to match it on the side of the system</td></tr>
+<tr><td data-label="Step">5. Pass something small through</td><td data-label="In this example">Try it for the lunchtime of just one day. See whether the manager was able to look at the record and decide how to place people the next day</td></tr>
+</tbody></table></div></div></div>
+
+<p>The table made in 3 is as follows.</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>The manager's words</th><th>The maker's words</th></tr></thead><tbody>
+<tr><td data-label="The manager&#x27;s words">The line</td><td data-label="The maker&#x27;s words">The number of orders not yet taken</td></tr>
+<tr><td data-label="The manager&#x27;s words">We are short of hands</td><td data-label="The maker&#x27;s words">More orders are coming in than the number that can be prepared in the same time</td></tr>
+<tr><td data-label="The manager&#x27;s words">Calling out "It's ready!"</td><td data-label="The maker&#x27;s words">The notice that an order is done</td></tr>
+</tbody></table></div></div></div>
+
+<p>The manager does not have to learn the terms for screens. The maker can turn "making the line shorter" into the question of what is to be reduced, and think about that. "Customers who see the line and leave", listed in 4, are missed if one looks only at the table. It becomes clear that another means is needed, such as having the people of the restaurant count how many stood in line.</p>
+</div></details><details class="sec" id="a-real-example--a-museum-and-its-collectors" open><summary><h2 class="sec-h2">A real example — a museum and its collectors</h2></summary><div class="secbody">
+
+
+<p><a id="ppa-museum"></a>At the beginning of the 20th century, at the Museum of Vertebrate Zoology of the University of California, Berkeley, biologists had amateur collectors gather specimens for them. Some of the collectors did not know the theories of biology.</p>
+<p>The director, Grinnell, laid down in detail how specimens were to be collected, how labels were to be written and how records were to be kept in the field. There was also a form of a fixed shape for collectors to fill in when they obtained an animal. Theory was not made the same.</p>
+<p>Even so, the information gathered by amateurs became something specialists could use for analysis. Star and Griesemer, who studied this case, write that what was made the same was not what was done or why, but how it was done (1989, pp. 406–407, 411).</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>Role in Adapter</th><th>At the museum</th></tr></thead><tbody>
+<tr><td data-label="Role in Adapter">The side that uses</td><td data-label="At the museum">Biologists who want information they can use for analysis</td></tr>
+<tr><td data-label="Role in Adapter">The side that hands over</td><td data-label="At the museum">Collectors who catch animals in the field</td></tr>
+<tr><td data-label="Role in Adapter">What was placed in between</td><td data-label="At the museum">A fixed way of writing, and forms for records</td></tr>
+</tbody></table></div></div></div>
+
+<p>There are also places that differ from Adapter. The collectors had to learn the way of writing. It is not that the side that hands over got by without changing at all. The two authors also write that the instructions must not be so complicated that they get in the way of the work in the field (p. 407). It may be that the smaller the burden on the side that hands over, the more readily what is placed in between is used.</p>
+<p>Making the way of doing things the same was not enough, and other means too were needed for people in different positions to work together (p. 408). The two authors call these boundary objects.</p>
+<p>Matching this to the roles in Adapter is this page's reading. The content of the paper is in "<a href="boundary-objects-en.html">What Are Boundary Objects?</a>".</p>
+</div></details><details class="sec" id="situations-where-adapter-is-not-enough" open><summary><h2 class="sec-h2">Situations where Adapter is not enough</h2></summary><div class="secbody">
+
+
+<p><a id="ppa-limits"></a>The reason two sides do not connect is not necessarily a difference of words. The management scholar Carlile divided the boundaries across which knowledge is passed within an organization into three (2004, pp. 5–7; "<a href="knowledge-boundaries-en.html">What Are Knowledge Boundaries?</a>"). The column on the right is this page's attempt at matching whether Adapter can be used.</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>What differs</th><th>Carlile's way of dealing with it</th><th>Can Adapter be used?</th></tr></thead><tbody>
+<tr><td data-label="What differs">Words</td><td data-label="Carlile&#x27;s way of dealing with it">Transfer the knowledge</td><td data-label="Can Adapter be used?">It can. Sometimes a list of words is enough</td></tr>
+<tr><td data-label="What differs">Meanings</td><td data-label="Carlile&#x27;s way of dealing with it">Translate the knowledge</td><td data-label="Can Adapter be used?">It suits this. The table of correspondence becomes a means of translating</td></tr>
+<tr><td data-label="What differs">Interests</td><td data-label="Carlile&#x27;s way of dealing with it">Transform the knowledge</td><td data-label="Can Adapter be used?">Not enough. Neither side can go ahead in its present form</td></tr>
+</tbody></table></div></div></div>
+
+<p>Carlile holds that when a boundary where interests differ is dealt with by transferring knowledge, disagreement and rigidity arise. It may be better, before making a table, to talk over which side lets go of what.</p>
+<p>When fear is at work, too, a table alone may have difficulty reaching people. In that case, "<a href="loss-first-en.html">Say First What Will Not Be Lost</a>" comes first.</p>
+</div></details><details class="sec" id="examples-within-this-site" open><summary><h2 class="sec-h2">Examples within this site</h2></summary><div class="secbody">
+
+
+<p>On this site there are pages that connect arguments from other fields by a shape they share. They are examples of connecting not person and person but knowledge and knowledge.</p>
+<ul>
+<li><a href="debt-shapes-en.html">Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt</a>: connects arguments whose words differ with a table of the same course of events</li>
+<li><a href="fundamental-theorem-of-algebra-analogy-en.html">Thinking About Structural Similarity from the Fundamental Theorem of Algebra</a>: provisionally matches the elements of a mathematical formula to the question of driving sources. It also lists <a href="fundamental-theorem-of-algebra-analogy-en.html#where-it-does-not-apply">the places that do not correspond</a></li>
+<li><a href="mintzberg-schools-en.html">Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation</a>: connects an outside argument to this site's way of cutting</li>
+</ul>
+<p>Where Adapter and the other patterns are found on this site is in "<a href="site-design-patterns-en.html">Connecting This Site to Design Patterns</a>".</p>
+</div></details><details class="sec" id="how-is-this-way-of-working-read-at-different-stages" open><summary><h2 class="sec-h2">How is this way of working read at different stages?</h2></summary><div class="secbody">
+
+
+<p><a id="ppa-stages"></a>Not only the people to be connected but also the people who read about this way of working do not necessarily rest their eyes on the same places. Here is how this way of working may be read at each stage of development, and what can be used as it is, with that reading. The names of the stages follow the table in the reader "<a href="developmental-stages-en.html#how-are-the-stages-of-development-generally-divided" data-source-note="stage-names">What Are Developmental Stages?</a>". The two columns on the right are Claude's inference. The reading at every stage can be used as it is.</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>How it may be read</th>
+<th>What can be used with that reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">Impulsive</td>
+<td data-label="How it may be read">As a table that quickly takes away the frustration of not being understood</td>
+<td data-label="What can be used with that reading">Step 1 can be started just by writing one's own words and the other person's words, without thinking of how to rephrase them</td>
+</tr>
+<tr>
+<td data-label="Stage">Self-protective</td>
+<td data-label="How it may be read">As a means of getting hold of the other side's words first and getting one's own request through</td>
+<td data-label="What can be used with that reading">It can be used as a memo for grasping, before the exchange, what the other side needs to have in hand in order to go on to the next thing (a question of step 1)</td>
+</tr>
+<tr>
+<td data-label="Stage">Conformist</td>
+<td data-label="How it may be read">As a rule that makes everyone's words the same and does away with misunderstandings</td>
+<td data-label="What can be used with that reading">When everyone shares one and the same table, then if there is a disagreement they can look at the table and check before blaming anyone</td>
+</tr>
+<tr>
+<td data-label="Stage">Expert</td>
+<td data-label="How it may be read">By whether the words on the left and right are matched accurately, and whether it agrees with the definition of Adapter in software</td>
+<td data-label="What can be used with that reading">The question of step 4, which lists the places that do not correspond, can be used as a yardstick for checking how rough the table is</td>
+</tr>
+<tr>
+<td data-label="Stage">Achiever</td>
+<td data-label="How it may be read">As a method for moving quickly and surely toward results with people in different positions</td>
+<td data-label="What can be used with that reading">The way of proceeding in step 5, trying just one case, seeing whether the answer agreed with what actually happened and correcting the table, can be put into a work plan as it is</td>
+</tr>
+<tr>
+<td data-label="Stage">Pluralist</td>
+<td data-label="How it may be read">Picks up the point that the words of neither side are rewritten, and reads it as a way of valuing both ways of seeing equally</td>
+<td data-label="What can be used with that reading">Whether the people of the two sides can each recognize their own words (a question of step 3) can be used as material for talking over whether the table leans to one side</td>
+</tr>
+<tr>
+<td data-label="Stage">Strategist</td>
+<td data-label="How it may be read">Reads the table of correspondence as part of a relation between people that takes in not only words but also interests and fears</td>
+<td data-label="What can be used with that reading">The table of the three boundaries (in “Situations where Adapter is not enough”) can be used as a clue for telling whether to place a table or to talk first</td>
+</tr>
+<tr>
+<td data-label="Stage">Construct-aware</td>
+<td data-label="How it may be read">Reads the words on the left and right, and also the division into the same thing or separate things, as cuts that people have made</td>
+<td data-label="What can be used with that reading">When the same example can be read both as the blind men and the elephant and as structural similarity, it can be used as a clue for lining up both tables without settling on one reading</td>
+</tr>
+<tr>
+<td data-label="Stage">Unitive</td>
+<td data-label="How it may be read">Takes the two sides as appearances of what was one activity from the start, and sees the table as something placed in between for a while</td>
+<td data-label="What can be used with that reading">It can be used as a way of seeing that watches over how the words of the two sides change, without hurrying to decide the first of the held questions (how long it is good to keep the table in between)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+
+
+<ul>
+<li>How long is it good to keep the table of correspondence in between? As it goes on being used, will the words of the two sides themselves perhaps change?</li>
+<li>When the parties to be connected grow to three or four, where does the line fall between what suits making a table for each pair and what suits deciding on one set of shared words?</li>
+</ul>
+</div></details><details class="sec" id="related-pages" open><summary><h2 class="sec-h2">Related pages</h2></summary><div class="secbody">
+
+
+<p>These pages explain the two ways of seeing that connect the two sides, and the working by which an overlap is carried over through them.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="blind-men-elephant-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">The Blind Men and the Elephant</span><span class="reader-linkcard__sub">People who have touched separate places of one object hold different answers.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="structural-similarity-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Structural Similarity?</span><span class="reader-linkcard__sub">Between separate things, the way the parts are connected looks as if it overlaps.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/structural-similarity-en.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="analogy-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Analogy?</span><span class="reader-linkcard__sub">How research has spoken of the working that overlays relations between things far apart.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/analogy-en.html</span></span>
+</a>
+</div>
+
+</div></details><details class="sec" id="about-this-page" open><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+
+
+<p>This page was written by Claude at pjdhiro's request (2026-12-24). The five steps, the example of the restaurant and the table of how the page is read at each stage were made by Claude, and there is as yet no record of trying them in a real project. The example of the museum and the three boundaries were checked against the text of the originals on their respective concept pages. The history and bibliography of design patterns are in "<a href="design-patterns-en.html">What Is a Design Pattern?</a>". Claude is responsible for the text.</p>
+<details class="acc"><summary>Sources</summary>
+
+<ul>
+<li>Star, S. L., &amp; Griesemer, J. R. (1989). <a href="https://doi.org/10.1177/030631289019003001">Institutional Ecology, ‘Translations’ and Boundary Objects</a>. <em>Social Studies of Science</em>, 19(3), 387–420.</li>
+<li>Carlile, P. R. (2004). <a href="https://warwick.ac.uk/fac/soc/wbs/conf/olkc/archive/oklc6/papers/carlile.pdf">The Dynamics of Firm Knowledge and Competitive Advantage: A Framework and Case Example</a>. Manuscript of a conference presentation.</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="This series"><p class="reader-trail__row"><span class="reader-trail__label">This series</span><a class="reader-trail__up" href="shelf-project-patterns-en.html">Contents: Design Patterns for Projects</a><a class="reader-trail__next" rel="next" href="project-pattern-facade-en.html">Next：A Design Pattern for Projects: Facade →</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="method-design-en.html">Designing How a Project Proceeds</a> ・
+                <a href="design-patterns-en.html">What Is a Design Pattern?</a> ・
+                <a href="project-pattern-adapter.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

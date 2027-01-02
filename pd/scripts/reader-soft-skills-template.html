@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 soft-skills-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="機械：台帳に載る。呼び名・測り方・測るときに起きること・頭のテストの章で語を説明する">
     <title>ソフトスキル・非認知能力とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/soft-skills.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/soft-skills.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/soft-skills-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="テストで測る頭の能力の外にあるものを、研究はどう名づけ、どう測ろうとしてきたのか（「能力の目次」のモジュールの一つ）。ソフトスキル・性格の特性・非認知のスキル・人格・社会情動的スキルと多くの名前が付き、広く使われる「非認知」は、知能検査や学力テストで測られないと考えられているもの、という残りの側から指す名前で、名前を使ってきた研究者からも混乱を生むという声がある（ボルガンス・ダックワース・ヘックマン・ターウィール 2008）。測り方の芯は本人の質問紙とまわりの評定（ビッグファイブ）で、欠席・成績のようなふるまいの記録で測る道が加わった。測るときには、参照のずれ（カウツ・ヘックマンら 2014）・取り繕い・原因と結果の向き（ボルガンスら 2008）の問題が起きる。知能検査の点数も、やる気・性格・ご褒美への応じ方に左右される。テストで測る頭の能力は一部というだけでなく、テストの点数の中にもテストの外のものが入り込んでいる、と読む。">
@@ -87,6 +90,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="soft-skills.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="soft-skills-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

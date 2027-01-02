@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/empathy-holding-howto.html を直接編集しないでください。
+  正本:   knowledge/research/empathy/READER-empathy-holding-howto.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 empathy-holding-howto-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は『「溶け込んで、抱持する共感」のやり方』のページです。「溶け込んで、抱持する共感」に近づくための、手順の案のページ（工事中）。いつもの自分を覚えておく、溶け込んでいるかを確かめる、湧いたものに名を付ける、だれのものかを一度疑う、決まらないものを持ち続ける、の五つです。溶け込むこと自体は、なってしまうこととして見ていて、やり方はまだ記述できていません。何を指すかは empathy-holding.html が持つ。相手の気持ちを判定するために使わないでください。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：目標に置く共感に近づくため、五つの手順（覚えておく・溶け込んでいるかを確かめる・名を付ける・一度疑う・持ち続ける）を、おおよその順で進む">
+    <title>「溶け込んで、抱持する共感」のやり方 | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="「溶け込んで、抱持する共感」に近づくための、手順の案のページ（工事中）。いつもの自分を覚えておく、溶け込んでいるかを確かめる、湧いたものに名を付ける、だれのものかを一度疑う、決まらないものを持ち続ける、の五つです。溶け込むこと自体は、なってしまうこととして見ていて、やり方はまだ記述できていません。">
+    <meta property="og:title" content="「溶け込んで、抱持する共感」のやり方">
+    <meta property="og:description" content="「溶け込んで、抱持する共感」に近づくための、手順の案のページ（工事中）。いつもの自分を覚えておく、溶け込んでいるかを確かめる、湧いたものに名を付ける、だれのものかを一度疑う、決まらないものを持ち続ける、の五つです。溶け込むこと自体は、なってしまうこととして見ていて、やり方はまだ記述できていません。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/empathy-holding-howto.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="「「溶け込んで、抱持する共感」のやり方」。二つの群を、一本の線が渡る図">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/empathy-holding-howto.png">
+    <meta name="twitter:title" content="「溶け込んで、抱持する共感」のやり方">
+    <meta name="twitter:description" content="「溶け込んで、抱持する共感」に近づくための、手順の案のページ（工事中）。いつもの自分を覚えておく、溶け込んでいるかを確かめる、湧いたものに名を付ける、だれのものかを一度疑う、決まらないものを持ち続ける、の五つです。溶け込むこと自体は、なってしまうこととして見ていて、やり方はまだ記述できていません。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-31">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "「溶け込んで、抱持する共感」のやり方",
+          "description": "「溶け込んで、抱持する共感」に近づくための、手順の案のページ（工事中）。いつもの自分を覚えておく、溶け込んでいるかを確かめる、湧いたものに名を付ける、だれのものかを一度疑う、決まらないものを持ち続ける、の五つです。溶け込むこと自体は、なってしまうこととして見ていて、やり方はまだ記述できていません。",
+          "keywords": "溶け込んで抱持する共感, 共感, 自他境界, メタ認知, 止観, 抱持, やり方, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-31",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "溶け込んで、抱持する共感"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="empathy-holding-howto.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="empathy-holding-howto-en.html" hreflang="en" lang="en">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは『「溶け込んで、抱持する共感」のやり方』のページです。「溶け込んで、抱持する共感」に近づくための、手順の案のページ（工事中）。いつもの自分を覚えておく、溶け込んでいるかを確かめる、湧いたものに名を付ける、だれのものかを一度疑う、決まらないものを持ち続ける、の五つです。溶け込むこと自体は、なってしまうこととして見ていて、やり方はまだ記述できていません。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2027-01-01<br>
+                最終レビュー：Claude Fable 5.2・2026-12-31・<a href="https://github.com/uminomae/project-design-theory/blob/1e8b10ad7aa44ad7fe6143cf7b0047a49da925bd/pd/knowledge/research/empathy/READER-empathy-holding-howto.md">ver. 1.002</a>。そのあとに更新があります。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/empathy/READER-empathy-holding-howto.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。手順は案で、事例と「使う前に」は工事中です。
+            </div>
+            <header class="reader-hero">
+                <h1>「溶け込んで、抱持する共感」のやり方 <span class="reader-version" data-reader-version="1.008" title="版。直すたびに 0.001 上がります">ver. 1.008</span></h1>
+                <p class="reader-subtitle">溶け込んでいるかを確かめ、見分ける、五つの手順</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="emw-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、「溶け込んで、抱持する共感」に近づくための手順の案を書いています。</p>
+<p>問い：相手の気持ちに深く入りながら、自分を見失わないために、何ができるのでしょうか。</p>
+<p>今のところの答え：溶け込むことは、なってしまうことです。できるのは、それが起きているかを確かめ、湧いたものに名を付け、だれのものかを一度疑い、決まらないものを持ち続けることです。</p>
+<p>骨格：溶け込んでしまうことを見てから、五つの手順を並べ、終わると何が残るかと、どこで使うかを見ます。事例は工事中です。</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/empathy-holding-howto.png" width="1200" height="630" alt="「「溶け込んで、抱持する共感」のやり方」。二つの群を、一本の線が渡る図" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>人の話を聞いていて、自分まで苦しくなったとき、そのまま一緒に沈まずに聞き続けるには、何をすればよいのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>会う前に、いつもの自分の具合を覚えておきます。聞いているあいだは、溶け込んでいるかを確かめます。何かが湧いたら、名を付けて、だれのものかを一度疑います。決められないものは、決めずに持ったまま聞きます。</p>
+<p>全部を行う必要はありません。いま困っている所の手順だけを使えます。</p>
+<p>「溶け込んで、抱持する共感」が何を指すかは、「<a href="empathy-holding.html">「溶け込んで、抱持する共感」とは</a>」にあります。</p>
+</div>
+
+<details id="fig-empathy-holding-howto-uml-props" data-peek hidden><summary>「溶け込んで、抱持する共感」をするときの図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）</li>
+<li>ページの種類（ナレッジタイプ）：やり方（proc）</li>
+<li>クラス：「溶け込んで、抱持する共感」</li>
+<li>操作：「1. いつもの自分を、覚えておく」「2. 溶け込んでいるかを、確かめる」「3. 湧いたものに、名を付ける」「4. だれのものかを、一度疑う」「5. 決まらないものを、持ち続ける」</li>
+<li>行う人：「話を聞いている人」</li>
+<li>読み取り元：operations の印と、章・表</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>「溶け込んで、抱持する共感」をするときの図</b> <a class="info-i" href="#fig-empathy-holding-howto-uml-props" aria-label="「溶け込んで、抱持する共感」をするときの図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-empathy-holding-howto-uml" data-zoom data-zoom-title="「溶け込んで、抱持する共感」をするときの図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 527" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、話を聞いている人。「溶け込んで、抱持する共感」のクラスに、五つの操作が並ぶ図。いつもの自分を覚えておく、溶け込んでいるかを確かめる、湧いたものに名を付ける、だれのものかを一度疑う、決まらないものを持ち続ける、の五つ。本文でリンクしているページへ線がつながる。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="174" font-size="17" fill="#64748b">考え方を書いたページ 4 枚</text>
+<a class="uml-link" href="self-other-boundary.html" aria-label="「自他境界」のページへ"><title>「自他境界」のページへ</title>
+<rect x="30" y="190" width="300" height="46" fill="#f8fafc" stroke="#1d4ed8" stroke-width="1.6"/>
+<text class="uml-link__name" x="40" y="219" font-size="15" fill="#0f172a">自他境界</text>
+<path transform="translate(310 194) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="shikan.html" aria-label="「心の動きを静める」のページへ"><title>「心の動きを静める」のページへ</title>
+<rect x="30" y="244" width="300" height="46" fill="#f8fafc" stroke="#c2410c" stroke-width="1.6"/>
+<text class="uml-link__name" x="40" y="273" font-size="15" fill="#0f172a">心の動きを静める</text>
+<path transform="translate(310 248) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="holding.html" aria-label="「分からないことを、分からないまま置く」のページへ"><title>「分からないことを、分からないまま置く」のページへ</title>
+<rect x="30" y="298" width="300" height="46" fill="#f8fafc" stroke="#15803d" stroke-width="1.6"/>
+<text class="uml-link__name" x="40" y="327" font-size="13" fill="#0f172a">分からないことを、分からないまま置く</text>
+<path transform="translate(310 302) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<a class="uml-link" href="metacognition.html" aria-label="「気持ちに、名前を付ける」のページへ"><title>「気持ちに、名前を付ける」のページへ</title>
+<rect x="30" y="352" width="300" height="46" fill="#f8fafc" stroke="#a21caf" stroke-width="1.6"/>
+<text class="uml-link__name" x="40" y="381" font-size="15" fill="#0f172a">気持ちに、名前を付ける</text>
+<path transform="translate(310 356) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<path d="M600,314 C505,314 537,213.0 442,213.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M600,408 C505,408 537,213.0 442,213.0" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,213.0 H330" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,208.0 L330,213.0 L342,218.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/><circle cx="442" cy="213.0" r="3.5" fill="#1d4ed8"/><text x="390.0" y="208.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,267 C505,267 537,267.0 442,267.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M600,314 C505,314 537,267.0 442,267.0" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,267.0 H330" fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,262.0 L330,267.0 L342,272.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><circle cx="442" cy="267.0" r="3.5" fill="#c2410c"/><text x="390.0" y="262.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,455 C505,455 537,321.0 442,321.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,321.0 H330" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,316.0 L330,321.0 L342,326.0" fill="none" stroke="#15803d" stroke-width="1.5"/><text x="390.0" y="316.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<path d="M600,361 C505,361 537,375.0 442,375.0" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M442,375.0 H330" fill="none" stroke="#a21caf" stroke-width="1.5" stroke-dasharray="6 4"/><path d="M342,370.0 L330,375.0 L342,380.0" fill="none" stroke="#a21caf" stroke-width="1.5"/><text x="390.0" y="370.0" font-size="13" text-anchor="middle" fill="#334155">«つながり»</text>
+<rect x="600" y="190" width="640" height="297" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="empathy-holding.html" aria-label="「溶け込んで、抱持する共感」のページへ"><title>「溶け込んで、抱持する共感」のページへ</title>
+<rect class="uml-link__hit" x="604" y="193" width="632" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="920.0" y="226" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">溶け込んで、抱持する共感</text>
+<path transform="translate(1218 195) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<line x1="600" y1="242" x2="1240" y2="242" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#1-いつもの自分を覚えておく--会う前に" aria-label="「1. いつもの自分を、覚えておく」の章へ"><title>「1. いつもの自分を、覚えておく」の章へ</title>
+<rect class="uml-link__hit" x="607" y="246" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="616" y="273" font-size="18" fill="#0f172a">1. いつもの自分を、覚えておく()</text>
+</a>
+<a class="uml-link" href="#2-溶け込んでいるかを確かめる--止観で" aria-label="「2. 溶け込んでいるかを、確かめる」の章へ"><title>「2. 溶け込んでいるかを、確かめる」の章へ</title>
+<rect class="uml-link__hit" x="607" y="293" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="616" y="320" font-size="18" fill="#0f172a">2. 溶け込んでいるかを、確かめる()</text>
+</a>
+<a class="uml-link" href="#3-湧いたものに名を付ける--付かなければそのまま" aria-label="「3. 湧いたものに、名を付ける」の章へ"><title>「3. 湧いたものに、名を付ける」の章へ</title>
+<rect class="uml-link__hit" x="607" y="340" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="616" y="367" font-size="18" fill="#0f172a">3. 湧いたものに、名を付ける()</text>
+</a>
+<a class="uml-link" href="#4-だれのものかを一度疑う--過去の経験と比べる" aria-label="「4. だれのものかを、一度疑う」の章へ"><title>「4. だれのものかを、一度疑う」の章へ</title>
+<rect class="uml-link__hit" x="607" y="387" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="616" y="414" font-size="18" fill="#0f172a">4. だれのものかを、一度疑う()</text>
+</a>
+<a class="uml-link" href="#5-決まらないものを持ち続ける--答えを急がない" aria-label="「5. 決まらないものを、持ち続ける」の章へ"><title>「5. 決まらないものを、持ち続ける」の章へ</title>
+<rect class="uml-link__hit" x="607" y="434" width="626" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="616" y="461" font-size="18" fill="#0f172a">5. 決まらないものを、持ち続ける()</text>
+</a>
+<g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="920.0" cy="24" r="11"/><path d="M920.0,35 V64 M900.0,46 H940.0 M920.0,64 L905.0,86 M920.0,64 L935.0,86"/></g>
+<text x="920.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">話を聞いている人</text>
+<path d="M920.0,120 V188 M914.0,177 L920.0,188 L926.0,177" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="934.0" y="161.0" font-size="15" fill="#0f766e">行う</text>
+</svg>
+<figcaption>五つの手順と、つながるページ（章から描いた図）</figcaption>
+</figure>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="溶け込んでしまう--起きること" open><summary><h2 class="sec-h2">溶け込んでしまう — 起きること</h2></summary><div class="secbody">
+
+
+<p><a id="emw-merge"></a>自分と相手の境が薄くなり、相手と融合するように感じている状態です。相手の気持ちが、自分の気持ちのように湧きます。しようとしてすることでなく、なってしまうことで、「<a href="empathy.html#em-merge">共感とは</a>」の章「Falling」に置いています。湧かないこともあります。</p>
+<p><strong>注：どうやって溶け込むかは、書いていません。</strong> やり方があるとしても、まだ言葉で記述できないからです。pjdhiro の場合、できるのは、溶け込んでいるかどうかに注意を向けることくらいです。</p>
+<p>そこで、次の手順には、溶け込む方法でなく、それが起きているかを確かめることと、そのあとにすることを並べます。</p>
+</div></details><details class="sec" id="手順" open><summary><h2 class="sec-h2">手順</h2></summary><div class="secbody">
+
+
+<p><a id="emw-steps"></a>番号は、おおよその順番です。2 から 5 は、相手といるあいだ、重なって進みます。戻ることも、飛ばすこともあります。小さなやり方の名を押すと、することが小窓で開きます。</p>
+<h3 id="1-いつもの自分を覚えておく--会う前に">1　いつもの自分を、覚えておく — 会う前に</h3>
+<p>人に会う前に、いまの自分の具合を覚えておきます。あとで何かが湧いたときに、いつもと違うかを見る基準になります。</p>
+<p>小さなやり方：<a href="shikan.html#howto-calm" data-peek-remote>心の動きを静める</a></p>
+<h3 id="2-溶け込んでいるかを確かめる--止観で">2　溶け込んでいるかを、確かめる — 止観で</h3>
+<p>いま、<a href="#emw-merge">溶け込んでしまうこと</a>が起きているかに、注意を向けます。いつもの自分の具合と比べて、違うものが湧いていないかを見ます。</p>
+<p>pjdhiro が実際にしているのは、この確かめを<a href="shikan.html#sk-pjdhiro">止観</a>で行うことです。これを、自分と相手の境を分けること（<a href="self-other-boundary.html#sb-undifferentiated">自他境界</a>の分離）と見ています。</p>
+<p>小さなやり方：<a href="shikan.html#howto-notice" data-peek-remote>いつもの自分との、ずれに気づく</a></p>
+<h3 id="3-湧いたものに名を付ける--付かなければそのまま">3　湧いたものに、名を付ける — 付かなければ、そのまま</h3>
+<p>胸の重さのような、まだ言葉になっていないものに、近い言葉を当てます。合う言葉が無ければ、名の無いまま置きます。</p>
+<p>小さなやり方：<a href="metacognition.html#howto-name" data-peek-remote>気持ちに、名前を付ける</a></p>
+<h3 id="4-だれのものかを一度疑う--過去の経験と比べる">4　だれのものかを、一度疑う — 過去の経験と比べる</h3>
+<p>湧いたものを、これまでに自分の中から湧いたものと比べます。よく湧くものなら、自分のものかもしれません。その時だけ違うものが湧いたなら、相手から来たのかもしれません。</p>
+<p>だれのものかを言い切ることはできないので、「自分のもの」「相手のものかもしれない」「分からない」と、仮に分けておきます。</p>
+<p>小さなやり方：<a href="self-other-boundary.html#howto-whose" data-peek-remote>自分のものか、相手のものかを分ける</a></p>
+<h3 id="5-決まらないものを持ち続ける--答えを急がない">5　決まらないものを、持ち続ける — 答えを急がない</h3>
+<p>「分からない」に分けたものは、答えにしないで、持ったまま話を聞きます。相手に尋ねられるときは、尋ねてみます。何が湧き、だれのものだと見たかは、<a href="#emw-return">経験</a>として残ります。</p>
+<p>小さなやり方：<a href="holding.html#howto-unknown" data-peek-remote>分からないことを、分からないまま置く</a></p>
+<details class="acc"><summary>注 — この手順について</summary>
+
+<p>五つに分けたことと、どの小さなやり方をどの手順に当てるかは、Claude の案です。続ければ「溶け込んで、抱持する共感」になる、と確かめた記録はありません。</p>
+</details>
+
+</div></details><details class="sec" id="終わると何が残るか" open><summary><h2 class="sec-h2">終わると、何が残るか</h2></summary><div class="secbody">
+
+
+<p><a id="emw-return"></a>二つ残ります。</p>
+<ul>
+<li><strong>仮の分け方</strong>：相手の気持ちを知るための、手がかりになります。相手に確かめるまでは、仮のものです。</li>
+<li><strong>経験</strong>：何が湧き、だれのものだと見たかが、経験として残ります。次に人と会うとき、手順 4 で比べる材料になります。</li>
+</ul>
+<p>続けるほど、比べる材料が増えます。これが、「<a href="empathy-names.html#emn-practice">鍛えられるのは、どこか</a>」で見た、過去の経験に照らすことを鍛える形です。</p>
+</div></details><details class="sec" id="だれがいつ何のために" open><summary><h2 class="sec-h2">だれが、いつ、何のために</h2></summary><div class="secbody">
+
+
+<p><a id="emw-who"></a></p>
+<div class="tablefit cols-2 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>見る点</th>
+<th>この共感では</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="見る点">だれが</td>
+<td data-label="この共感では">話を聞いている人</td>
+</tr>
+<tr>
+<td data-label="見る点">いつ</td>
+<td data-label="この共感では">手順 1 は、会う前。2 から 5 は、相手の話を聞いている最中。分けることは、あとで振り返るときにもできる</td>
+</tr>
+<tr>
+<td data-label="見る点">何のために</td>
+<td data-label="この共感では">湧いたものを、相手を知る手がかりにするため</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="事例" open><summary><h2 class="sec-h2">事例</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。説明のために作った場面の例は、「<a href="empathy-names.html#emn-scene">一つの場面に当てる</a>」にあります。</p>
+</div></details><details class="sec" id="使う前に" open><summary><h2 class="sec-h2">使う前に</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="どこで使うか" open><summary><h2 class="sec-h2">どこで使うか</h2></summary><div class="secbody">
+
+
+<p><a id="emw-where"></a>このサイトでは、次の三つのページが、この共感を名指ししています。</p>
+<ul>
+<li><strong>話を聞いている最中と、そのあと</strong>：<a href="listening-mind.html#lm-empathy">話を聞いているあいだ、自分の心をどう保つか</a></li>
+<li><strong>相手の心のいまを見るとき</strong>：<a href="psyche-asis.html#pa-merge">心の現状分析手法（私の場合）</a>の、相手に溶け込む章</li>
+<li><strong>相手の揺れが、自分に移ってきたとき</strong>：<a href="state-loop.html#人と人では何が起きているか">恐れと囚われの状態遷移モデルとは</a>の、人と人のあいだの章</li>
+</ul>
+</div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+<ul>
+<li>溶け込むことを、言葉でどこまで記述できるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページの文責は Claude です。手順のもとにした<a href="empathy-names.html#emn-ideal">五つの条件</a>と、いったん溶け込み、戻って分けて見る形は、pjdhiro の見方をもとにしています。小さなやり方の中身は、それぞれのもとのページにあります。</p>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-mind.html">心の動きの目次</a><a class="reader-trail__prev" rel="prev" href="empathy-holding.html">← 前へ：「溶け込んで、抱持する共感」とは</a><a class="reader-trail__next" rel="next" href="empathy-guide.html">次へ：共感の目次 →</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="empathy-holding.html">「溶け込んで、抱持する共感」とは</a> ・
+                <a href="empathy-guide.html">共感の目次</a> ・
+                <a href="listening-mind.html">話を聞いているあいだ、自分の心をどう保つか</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 debt-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="pd-dita-note" content="機械：pdTerm：台帳に載り、負債の言われ方・一旦の定義・「照らし合わせると」の間ごとの見え方を説明する。reference：数の例や表。内側の topic：表を内側の reference">
     <title>負債とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/debt.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/debt.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/debt-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="負債を、貸し手と借り手の間の約束として見る概念ページ。会計の目では返すと約束した分、金融の目（マートン）では先の不確かな価値を貸し手と株主で分け合う約束。不確かな幅に引いた一本の線として、確かさと不確かさ・今と先・自分と他者の間を並べる。">
@@ -88,6 +91,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="debt.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="debt-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

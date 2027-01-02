@@ -147,6 +147,7 @@ HOME の目次の背骨は、Falling（引かれてなってしまうこと）�
 ## 置き場
 
 - `pd/`：プロジェクトデザイン論（サイト・読み物・knowledge・wiki）
+- `pd/letters/`：pjdhiro から LLM と、LLM を作る人への手紙。AI社会への憂いと希望の帳（ルールは `pd/letters/README.md`）
 - `cs/`・`as/`・`ks/`：創造の探索・意識とは・欠損駆動思考
 - `docs/`：この repo 全体の方針と規約
 - `redirects/`：今までの URL を今の場所へ送る転送ページの雛形（`python3 redirects/build.py`）
@@ -173,4 +174,4 @@ https://pjdhiro-shelf.pages.dev/ （非公開・ログインが要る）
 
 ## ライセンス
 
-MIT（`LICENSE`）。
+MIT（`LICENSE`）。CJML v3.0（© SINTEF）に倣った二段の図（`pd/assets/img/state-touch-*.svg`・`pd/knowledge/research/cjml-state/fig-two-rows.svg` と、`pd/src/state-figure-touch.js` が描く図）だけは CC BY-SA 4.0。

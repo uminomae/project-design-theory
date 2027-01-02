@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 state-loop-cases-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="読む：一つだけ：モデルを二つの物語に当てた結果を、物語ごとに、場面の順にたどる">
     <title>二つの物語で、心の状態の移り変わりを見る | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/state-loop-cases-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="恐れと囚われの状態遷移モデルを、『走れメロス』の一日と『葬送のフリーレン』の何十年に当ててみた記録です。場面ごとに、恐れ・囚われ・耐性・圧・支えの五つの値と状態の名前を書き、現状と目標・成果の図（As-Is/To-Be 分析）に載せています。当てはめは Claude の読みです。">
@@ -56,7 +59,7 @@
     <meta name="twitter:title" content="二つの物語で、心の状態の移り変わりを見る">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-30">
-    <meta property="article:modified_time" content="2026-12-31">
+    <meta property="article:modified_time" content="2027-01-01">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -76,7 +79,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-30",
-          "dateModified": "2026-12-31",
+          "dateModified": "2027-01-01",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "恐れと囚われの状態遷移モデル"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -90,6 +93,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="state-loop-cases.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="state-loop-cases-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -100,14 +107,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-31<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2027-01-01<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/state-loop-cases/READER-state-loop-cases.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。当てはめは Claude の読みです。
             </div>
             <header class="reader-hero">
-                <h1>二つの物語で、心の状態の移り変わりを見る <span class="reader-version" data-reader-version="1.005" title="版。直すたびに 0.001 上がります">ver. 1.005</span></h1>
+                <h1>二つの物語で、心の状態の移り変わりを見る <span class="reader-version" data-reader-version="1.008" title="版。直すたびに 0.001 上がります">ver. 1.008</span></h1>
                 <p class="reader-subtitle">『走れメロス』と『葬送のフリーレン』に、モデルを当ててみた</p>
             </header>
             <article class="reader-article prose-block">
@@ -192,7 +199,7 @@
 <h3 id="間に合うかへの応じ方を並べる">「間に合うか」への応じ方を、並べる</h3>
 <p><a id="slc-melos-ask"></a>くり返し出てくる問いは、「間に合うか」です。「<a href="psyche-asis-loop.html#pal-draw">心の動きを、図に描く六つの手順</a>」（工事中）の 2 と 3 のとおり、この問いへの応じ方を、時の順に並べます。</p>
 <div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>場面</th><th>「間に合うか」への応じ方（原文）</th><th>状態</th></tr></thead><tbody>
-<tr><td data-label="場面">歌って歩く</td><td data-label="「間に合うか」への応じ方（原文）">「そんなに急ぐ必要も無い。ゆっくり歩こう」</td><td data-label="状態">いつも通り</td></tr>
+<tr><td data-label="場面">歌って歩く</td><td data-label="「間に合うか」への応じ方（原文）">「そんなに急ぐ必要も無い。ゆっくり歩こう」</td><td data-label="状態">いつも通り（仮）</td></tr>
 <tr><td data-label="場面">川の前で、泣いて願う</td><td data-label="「間に合うか」への応じ方（原文）">「王城に行き着くことが出来なかったら、あの佳い友達が、私のために死ぬのです」</td><td data-label="状態">揺れている</td></tr>
 <tr><td data-label="場面">峠の下で、投げ出す</td><td data-label="「間に合うか」への応じ方（原文）">「私は、おくれて行くだろう」</td><td data-label="状態">守っている</td></tr>
 <tr><td data-label="場面">泉のあと、走り出す</td><td data-label="「間に合うか」への応じ方（原文）">「日没までには、まだ間がある」</td><td data-label="状態">守っている</td></tr>
@@ -202,7 +209,7 @@
 
 <p>峠の下と泉のあとでは、応じ方が変わっているのに、状態の名は同じです。応じ方が変わっても、「囚われ」は変わらないことがある、と読みました。何が変わり、何が変わらなかったかは、次の図と、五つの値の表で見ます。</p>
 <h3 id="図に載せる">図に載せる</h3>
-<figure class="glow-card reader-figure" id="slc-two" data-zoom data-zoom-title="メロスの心の状態遷移（一日の単位）"><p class="fig-title"><b>メロスの心の状態遷移（一日の単位）</b> <a class="info-i" href="#slc-two-reading" aria-label="この図の読み方について"></a></p><img class="fig-wide" src="../assets/img/state-core-melos.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」からもっと大きいものへ変わる。" width="1280" height="720" loading="lazy"><img class="fig-narrow" src="../assets/img/state-core-melos-narrow.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」からもっと大きいものへ変わる。" width="430" height="1186" loading="lazy"><figcaption>目標は、途中で変わっています。太い破線の矢印が、囚われのゆるんだ所です。着いた先の状態は、物語からは読めないので、空けています。</figcaption></figure>
+<figure class="glow-card reader-figure" id="slc-two" data-zoom data-zoom-title="メロスの心の状態遷移（一日の単位）"><p class="fig-title"><b>メロスの心の状態遷移（一日の単位）</b> <a class="info-i" href="#slc-two-reading" aria-label="この図の読み方について"></a></p><img class="fig-wide" src="../assets/img/state-core-melos.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り（仮）。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」からもっと大きいものへ変わる。" width="1280" height="720" loading="lazy"><img class="fig-narrow" src="../assets/img/state-core-melos-narrow.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り（仮）。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」からもっと大きいものへ変わる。" width="430" height="1186" loading="lazy"><figcaption>目標は、途中で変わっています。太い破線の矢印が、囚われのゆるんだ所です。着いた先の状態は、物語からは読めないので、空けています。</figcaption></figure>
 
 <details id="slc-two-reading" data-peek hidden><summary>この図の読み方</summary>
 
@@ -223,7 +230,7 @@
 
 <div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>場面</th><th>状態</th><th>囚われ</th><th>耐性</th><th>圧</th><th>支え</th></tr></thead><tbody>
 <tr><td data-label="場面">朝、村を出る</td><td data-label="状態">揺れている</td><td data-label="囚われ">中くらい。「若い時から名誉を守れ」</td><td data-label="耐性">ぎりぎり。自分を叱って走る</td><td data-label="圧">殺されに行くことと、故郷を離れること</td><td data-label="支え">活用していない</td></tr>
-<tr><td data-label="場面">歌って歩く</td><td data-label="状態">いつも通り</td><td data-label="囚われ">中くらい</td><td data-label="耐性">余裕が戻る。「ゆっくり歩こう」</td><td data-label="圧">日没まで、間がある</td><td data-label="支え">活用していない</td></tr>
+<tr><td data-label="場面">歌って歩く</td><td data-label="状態">いつも通り（仮）</td><td data-label="囚われ">仮。守り方は見えない</td><td data-label="耐性">余裕が戻る。「ゆっくり歩こう」</td><td data-label="圧">日没まで、間がある</td><td data-label="支え">活用していない</td></tr>
 <tr><td data-label="場面">川の前で、泣いて願う</td><td data-label="状態">揺れている</td><td data-label="囚われ">中くらい。つらさを、遠ざけていない</td><td data-label="耐性">ぎりぎり。うずくまる</td><td data-label="圧">橋が無い。「あの佳い友達が、私のために死ぬ」</td><td data-label="支え">ゼウスに願うが、川は鎮まらない</td></tr>
 <tr><td data-label="場面">峠の下で、投げ出す</td><td data-label="状態">守っている</td><td data-label="囚われ">強い。「これが、私の定った運命なのかも知れない」</td><td data-label="耐性">尽きる</td><td data-label="圧">日没と、友の命。耐性を超える</td><td data-label="支え">活用していない</td></tr>
 <tr><td data-label="場面">泉のあと、走り出す</td><td data-label="状態">守っている</td><td data-label="囚われ">強いまま。「悪い夢だ。忘れてしまえ」</td><td data-label="耐性">水と眠りで戻る。「私は、信じられている」</td><td data-label="圧">日没が迫る。耐性に収まり、走れている</td><td data-label="支え">湧き水を飲む</td></tr>
@@ -233,6 +240,7 @@
 <!--/CORE:メロス-->
 
 <p>朝、村を出る所と、川の前は、一日の流れの中の短い出来事です。表の名前は、その短い幅で見たときの目安です。図には、この二つを載せていません。</p>
+<p>「いつも通り（仮）」は、守り方が文章に見えず、「圧」も小さいので、「囚われ」を仮に「中くらい」と置いた所です。</p>
 <p>「恐れの種類」でいえば、「悪い・間違える」と「値打ちが無いと見られる・恥」の両方に関わりそうです（「<a href="fear-stages-personality.html">自我の発達段階と性格を、恐れにつなぐ</a>」）。一つには決めていません。</p>
 <p>それぞれの状態を、こう読んだ理由は次のとおりです。</p>
 <ul>

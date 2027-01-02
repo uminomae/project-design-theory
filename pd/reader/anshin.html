@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 anshin-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>安心とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/anshin.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/anshin.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/anshin-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="安心とは何かを、語の来歴と、安心にあたる心理学の概念とで見る。禅の達磨安心（心を探しても得られないと知る）、浄土のあんじん（救いを信じて定まる心）、日常語の安心（気がかりが無く落ち着く・安堵との違い）、文部科学省 2004 の報告書の安全と安心の区別（客観と主観・信頼が導く安心）、山岸俊男の安心と信頼（裏切る誘因の有無で分けた二つの期待）、安心にあたる心理学の概念（マズローの安全の欲求・愛着の felt security と安全基地・ウィニコットの抱えること・ポージェスの安全の合図）。そのうえで、安心が守りをほどく足場にも守りを固める働きにもなることを見る。">
     <meta property="og:title" content="安心とは">
@@ -58,7 +61,7 @@
     <meta name="twitter:title" content="安心とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-12">
-    <meta property="article:modified_time" content="2026-12-31">
+    <meta property="article:modified_time" content="2027-01-02">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -79,7 +82,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "安心", "url": "https://uminomae.github.io/project-design-theory/reader/anshin.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-12",
-          "dateModified": "2026-12-31",
+          "dateModified": "2027-01-02",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "安心"}, {"@type": "Thing", "name": "信頼"}, {"@type": "Thing", "name": "心理防衛機制"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -94,6 +97,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="anshin.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="anshin-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -104,13 +111,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-31<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2027-01-02<br>
                 最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-02・<a href="https://github.com/uminomae/project-design-theory/blob/eb09e8883b663b24918d9227b1d7adc98f429294/pd/knowledge/research/anshin/READER-anshin.md">ver. 1.007</a>／差分だけ：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/compare/eb09e8883b66...13860dd2c62a">ver. 1.007→1.017 の変わった所</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/anshin/READER-anshin.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>安心とは <span class="reader-version" data-reader-version="1.059" title="版。直すたびに 0.001 上がります">ver. 1.059</span></h1>
+                <h1>安心とは <span class="reader-version" data-reader-version="1.060" title="版。直すたびに 0.001 上がります">ver. 1.060</span></h1>
                 <p class="reader-subtitle">語の来歴から、何が安心を支えているかを見る</p>
             </header>
             <article class="reader-article prose-block">
@@ -473,7 +480,7 @@
 <tbody>
 <tr>
 <td data-label="段階">自己保護</td>
-<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul></td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 だれかに支配され、操られ、だまされるおそれ</a>（p.27）</li></ul></td>
 <td data-label="安心の受け取られ方（推測）"><ul class="cell-list"><li>安心は、相手より強い側にいて、つけこまれずに済むこととして受け取られるのかもしれない</li><li>「安心して」と言われると、だまされるのではないかと身構えるのかもしれない</li></ul></td>
 </tr>
 <tr>

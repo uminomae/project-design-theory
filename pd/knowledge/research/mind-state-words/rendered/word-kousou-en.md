@@ -1,0 +1,23 @@
+<div class="tablefit ks-stack">
+
+| Stage | Source statements used as the basis (short headings and pages) | How kōsō may be received (inference) |
+|---|---|---|
+| Self-protective (the opportunist type) | Time: Grasping oneself by what one is doing now (p.27). Anxiety and fear: Being destroyed or enslaved (p.27) | It may be grasped less as putting together a frame for what lies ahead than as a means of not being swallowed up by the person in front of one |
+| Conformist | Time: Getting through daily affairs (p.29); What is concrete and visible (p.34). Anxiety and fear: Having no place in the group, or being driven out; Not being approved of by people who matter (p.34) | Kōsō may be received just as it is, as the storyline laid out in the group one belongs to. Not going along with it may feel like being cut off from one's fellows |
+| Expert | Time: Beginning to grasp things in linear time (pp.36–37). Anxiety and fear: Losing what makes one special; Being drawn back into the mass of others; Losing certainty (p.40) | Kōsō may be grasped as a line of thought drawn with one's own skill and correctness. When it is set beside other people's, theirs may look like a threat to its certainty |
+| Achiever (around 3.5 in the stage numbers of O'Fallon's STAGES) | Time: Picturing a span of 5 to 10 years (p.41); Proceeding by plan, and reviewing (p.42); The goal pictured and the reality arrived at (O'Fallon pp.29–30). Anxiety and fear: Guilt at having fallen short of one’s ideals; Being drawn back into depending and obeying (p.50) | Kōsō in the dictionary sense (a framework of the content and the means of realizing it) may become the word that is most natural to use. It may be grasped as an image that protects the sense of control, of moving things forward by one's own hand, and as long as the image is mistaken for reality, the person may get by without touching the fear of losing that control |
+| Pluralist | Time: The future cannot really be known (p.61). Anxiety and fear: Taken too far, no one steps forward to decide any more (p.59); Pulled back into the Achiever’s competition (p.58) | The image becomes something provisional about what lies ahead and cannot be known. Forming a kōsō may itself at times be avoided as a move back into the competition |
+| Strategist | Time: Moved by a larger purpose (p.64). Anxiety and fear: Falling short of one’s potential; Being unable to live by universal principles; Losing courage (p.72) | It can be read as a form of holding an image once more, having seen that the future cannot be known. A large kōsō may be grasped as an image for confirming that one is living in line with one's principles |
+| Construct-aware (Ego-aware) | Time: Time and the ego, too, are constructs (p.73). Anxiety and fear: Being understood by almost no one; Is this fear itself arrogant? (p.85) | Kōsō is seen as a story people have made. Seeing it that way may be tied to the fear of not being understood by others |
+
+</div>
+
+<details><summary>More — about the table of How "kōsō" (conceiving) is received</summary>
+
+That the same word is received as something different depending on the stage of development of the person receiving it is a basic hypothesis behind the articles on this site (the chapter “The same words are received differently by stage” in “<a href="developmental-stages-en.html#the-same-words-are-received-differently-by-stage" data-peek-remote>What Are Developmental Stages?</a>”). Cook-Greuter, too, writes that the relationship to almost any concept can be shown to differ along the developmental path, and gives time as one of the examples (2013, p.10). This table applies that hypothesis to the word kōsō and infers from research on adult development. It is not something the researchers wrote about the word kōsō.
+
+The basis column lines up, from the stage-by-stage descriptions of Cook-Greuter (2013), those that concern the time ahead and those on anxiety and fear, with the names of facets. Only the Achiever row also includes a description from O'Fallon (2020). The inference column is Claude's inference, applying the basis in the same row to kōsō. Cook-Greuter writes of anxiety and fear under different headings depending on the stage: “main anxiety”, “depression”, “fear”. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74).
+
+The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.
+
+</details>

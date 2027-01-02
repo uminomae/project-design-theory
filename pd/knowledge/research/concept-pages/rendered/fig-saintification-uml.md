@@ -1,4 +1,4 @@
-<details id="fig-saintification-uml-props" data-peek hidden><summary>良い意味だけが残った、六つの言葉の図のプロパティ</summary>
+<details id="fig-saintification-uml-props" data-peek hidden><summary>良い意味だけで使われる、六つの言葉の図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（«interface» と、それを満たす Realization）
 - ページの種類（ナレッジタイプ）：アダプタ（adapter）
@@ -10,9 +10,9 @@
 
 </details>
 
-<p class="fig-title"><b>良い意味だけが残った、六つの言葉の図</b> <a class="info-i" href="#fig-saintification-uml-props" aria-label="良い意味だけが残った、六つの言葉の図のプロパティ"></a></p>
+<p class="fig-title"><b>良い意味だけで使われる、六つの言葉の図</b> <a class="info-i" href="#fig-saintification-uml-props" aria-label="良い意味だけで使われる、六つの言葉の図のプロパティ"></a></p>
 
-<figure class="glow-card reader-figure concept-figure" id="fig-saintification-uml" data-zoom data-zoom-title="良い意味だけが残った、六つの言葉の図">
+<figure class="glow-card reader-figure concept-figure" id="fig-saintification-uml" data-zoom data-zoom-title="良い意味だけで使われる、六つの言葉の図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 554" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 聖人化、の図。操作は三つ：もとは、何を指していたか・どう良い言葉になったか・良い意味だけにすると、何が見えなくなるか。内発的動機・共感・カリスマ・情熱・創造性・起業家の六つが、点線と白い三角で、この約束を満たす。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <a class="uml-link" href="#一覧--聖人化した六つの言葉を同じ問いで並べる" aria-label="約束「聖人化」の章へ"><title>約束「聖人化」の章へ</title>

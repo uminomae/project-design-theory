@@ -1,6 +1,6 @@
 ---
 title: "What Is Conflict?"
-status: English edition of READER-conflict.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-conflict.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -59,7 +59,7 @@ Whether it is good or bad is not included in the definition either.
 
 **Theory of organizations: a single fact, neither good nor bad.** In a book of 1924, Mary Parker Follett wrote that if we could look at social conflict as neither good nor bad, but simply a fact, our thinking would make great strides. Follett gives four places where things may go after interests have come to face each other: one side submits of its own accord, the two struggle and one side wins, they compromise, or they integrate. Follett separated the last two: compromise only rearranges the material there already is, while integration makes something new.
 
-**Research on teams: the effect differs with what the conflict is about.** A review of 2012 divides conflict in teams into three: about relationships, about the content of the work, and about the way of proceeding with the work. The link with performance differed among these three. The detailed results are in "[Love-Driven Development: Where Are the Words of Business Misunderstood?](business-words-en.html#conflict)".
+**Research on teams: the effect differs with what the conflict is about.** A review of 2012 divides conflict in teams into three: about relationships, about the content of the work, and about the way of proceeding with the work. The link with performance differed among these three. The detailed results are in "[Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html#conflict)".
 
 Though what they look at differs, they have in common that things facing in opposite directions are at work without separating from each other.
 
@@ -120,7 +120,7 @@ There are also things that are easily mistaken for conflict.
 
 **From between people to within the mind.** In Lewin's third type, an adult tries to make a child do a task by threatening punishment. The ones who are at odds are the adult and the child. But the child is made to stand between the two, wanting to avoid both the task and the punishment. A situation that one person set up has become conflict within the other person's mind. Lewin also writes that the adult's side ends up blocking the ways of escape so that the child does not flee out of the situation.
 
-**From within the mind to between people.** This direction is Claude's reading. Might part of the opposition between people be read as emotions that could not be fully processed within the mind coming out? This site's "[What Is Emotional Processing](emotional-processing-en.html#what-cannot-be-fully-processed)" sees emotions that cannot be fully processed as leaking out in forms such as projection and acting out. For example, a person who wants to turn down work they were asked to do, but has not been able to, may snap back hard at some other remark by the person who asked. The content of the argument is that remark. What has not been settled may be the pull between wanting to refuse and feeling unable to.
+**From within the mind to between people.** This direction is Claude's reading. Might part of the opposition between people be read as emotions that could not be fully processed within the mind coming out? This site's "[What Is Emotional Processing?](emotional-processing-en.html#what-cannot-be-fully-processed)" sees emotions that cannot be fully processed as leaking out in forms such as projection and acting out. For example, a person who wants to turn down work they were asked to do, but has not been able to, may snap back hard at some other remark by the person who asked. The content of the argument is that remark. What has not been settled may be the pull between wanting to refuse and feeling unable to.
 
 The third direction alone cannot explain all opposition between people. There is also opposition that arises from interests, or from being at odds over the way of proceeding with work.
 
@@ -140,6 +140,8 @@ Whether the opposition in front of one is people being at odds or something unse
 
 Things do not always move from the edge to the vortex. There are other places they may go: one side pushes through, one silently withdraws, or they split the difference and leave it there. What Follett calls compromise is shaving a little off each of the two wishes and rearranging them, so here it is seen separately from the vortex.
 
+There is also a place to go that hands a discrepancy over to an exchange of words (Claude's reading). It is put together in "[What Is Negotiation?](negotiation-en.html)".
+
 ## What does conflict refer to within this site?
 
 <!--OPEN-->
@@ -152,7 +154,7 @@ This site places conflict neither as something that must not happen nor as somet
 
 In the "[Contents: Interpersonal Skills](interpersonal-skills-en.html#is-conflict)", conflict is placed alongside meetings, nemawashi and negotiation. They are lined up on the reading that the four might be read as mechanisms by which an organization processes emotions.
 
-How cognitive dissonance differs from conflict is in the section on conflict in "[Love-Driven Development: Where Are the Words of Business Misunderstood?](business-words-en.html#conflict)".
+How cognitive dissonance differs from conflict is in the section on conflict in "[Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html#conflict)".
 
 ## Falling
 

@@ -10,13 +10,15 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { PROPS, LEVELS, MAX_SCENES, judge, check, draw, drawNarrow, overlap, wrap, widthOf, missingQuotes } from '../src/state-figure.js';
+import { PROPS, LEVELS, MAX_SCENES, MAX_TOUCH, MOST_TOUCH, tidy, FROM, PLAN, CREDIT, judge, nameOf, check, draw, drawNarrow, hasTouch, touchesOf, overlap, wrap, widthOf, missingQuotes } from '../src/state-figure.js';
+import { drawTouch } from '../src/state-figure-touch.js';
+import { toCsv, toCjml } from '../src/state-figure-export.js';
 
 const at = p => new URL(`../${p}`, import.meta.url);
 const read = p => readFile(at(p), 'utf8');
 const json = async p => JSON.parse(await read(p));
 const DIR = 'knowledge/research/state-figure/';
-const melos = await json(`${DIR}sample-melos.json`), frieren = await json(`${DIR}sample-frieren.json`), mitsui = await json(`${DIR}sample-mitsui.json`);
+const melos = await json(`${DIR}sample-melos.json`), frieren = await json(`${DIR}sample-frieren.json`), mitsui = await json(`${DIR}sample-mitsui.json`), ryouri = await json(`${DIR}sample-ryouriten.json`);
 const core = await json('knowledge/research/project-pattern-state/state-core.json');
 const page = async n => (await read(`reader/${n}.html`)).replace(/<[^>]+>/g, '');
 const says = (body, s) => assert.ok(body.includes(s), `ページの文が変わった：${s}`);
@@ -99,6 +101,10 @@ test('五つのプロパティが欠けたら描かない。ゆるんでいな�
   }
   const 値 = scene('', 'ゆるい', '小さい');
   assert.ok(check(story([scene('一', 'ゆるい', '小さい'), scene('二', '強い', '超える')], [fall({ 動き: '変わっている', 値 })])).some(s => s.includes('ゆるんでいない')));
+  // 比べるのは、すぐ前の場面と、矢印の瞬間。次が読めなくても引けるが、次で強まっていれば返す
+  const change = (前, 瞬間, 次) => check(story([scene('一', 前, '小さい'), scene('二', 次, '小さい')], [fall({ 動き: '変わっている', 値: scene('', 瞬間, '小さい') })]));
+  for (const ok of [['強い', '中くらい', 'ゆるい'], ['強い', '中くらい', '中くらい'], ['中くらい', 'ゆるい', '読めない']]) assert.deepEqual(change(...ok), [], ok.join('→'));
+  for (const [set, w] of [[['中くらい', '中くらい', 'ゆるい'], 'ゆるんでいない'], [['中くらい', '強い', 'ゆるい'], 'ゆるんでいない'], [['強い', 'ゆるい', '強い'], '強まっている'], [['読めない', 'ゆるい', 'ゆるい'], '言えない'], [['強い', '読めない', 'ゆるい'], '言えない']]) assert.ok(change(...set).some(s => s.includes(w)), set.join('→'));
   for (const bad of [null, [], {}, { 描けない: 'わけ' }, story([scene('一', '弱い', '小さい')], [])]) assert.ok(check(bad).length);
 });
 
@@ -114,6 +120,35 @@ test('折った行は幅に収まり、字は落ちない', () => {
   for (const r of rows) assert.ok(widthOf(r, 14) <= 140 && !/^[、。」]/.test(r), r);
 });
 
+test('仮に置いた「中くらい」は、名前に（仮）が付き、ほかの判定の根拠にならない', () => {
+  const temp = (more) => scene('仮の所', '中くらい', '小さい', { 囚われ: ['中くらい', '仮。守り方は見えない'], ...more });
+  const turn = 囚われ => fall({ 動き: '変わっている', 値: scene('', 囚われ, '小さい') });
+  assert.equal(nameOf(temp()), 'いつも通り（仮）');
+  for (const svg of [draw(story([temp(), scene('二', '強い', '迫る')], [fall()])), drawNarrow(story([temp(), scene('二', '強い', '迫る')], [fall()]))]) assert.ok(texts(svg).join('').includes('（仮）'));
+  const bad = (d, w) => assert.ok(check(d).some(s => s.includes(w)), `${w}：${check(d)}`);
+  bad(story([temp({ 圧: ['迫る', ''] }), scene('二', '強い', '迫る')], [fall()]), '圧が小さい場面だけ');
+  bad(story([temp(), scene('二', 'ゆるい', '小さい')], [turn('ゆるい')]), '仮に置いた囚われ');
+  assert.deepEqual(check(story([scene('一', '強い', '迫る'), temp()], [turn('ゆるい')])), []);      // 次が仮なら、強まり直したとは見ない
+  // 置きまちがいは、値を足さずに直し、知らせて描く。元の読みは変えない
+  const odd = story([temp({ 圧: ['迫る', ''] }), scene('二', 'ゆるい', '小さい')], [turn('ゆるい')]), { d, notes } = tidy(odd);
+  assert.deepEqual([d.場面[0].囚われ[0], d.矢印[0].動き, '値' in d.矢印[0], notes.length], ['読めない', 'Falling', false, 2]);
+  assert.deepEqual(check(d), []);
+  assert.equal(odd.矢印[0].動き, '変わっている');
+  const fine = story([scene('一', '強い', '迫る'), scene('二', 'ゆるい', '小さい')], [turn('ゆるい')]);
+  assert.deepEqual(tidy(fine), { d: fine, notes: [] });
+  for (const x of [null, [], {}, { 場面: '字', 矢印: [null] }, { 場面: [null] }]) assert.ok(check(tidy(x).d).length);
+});
+
+test('終わりの、全部が読めない場面だけは、六つに数えない', () => {
+  const six = Array.from({ length: 6 }, (_, i) => scene(`十字の長さの場面の名${i}`, '中くらい', '迫る')), moves = Array.from({ length: 6 }, () => fall());
+  const end = scene('終わり', '読めない', '読めない', { 恐れ: '読めない', 耐性: ['読めない', ''], 支え: '読めない' });
+  const d = story([...six, end], moves);
+  assert.deepEqual(check(d), []);
+  assert.equal(overlap(d), 0);
+  assert.ok(check(story([...six, scene('七', '中くらい', '迫る')], moves)).some(s => s.includes('場面が 7 個')));
+  assert.ok(check(story([null, null], [fall()])).length > 0);
+});
+
 test('文章に無い引用を見つける。ふりがなは外して比べる', () => {
   const d = story([scene('一', '中くらい', '小さい', { 支え: '「佳い友」' }), scene('二', '中くらい', '迫る', { 支え: '「よき友人」' })], [fall()]);
   assert.deepEqual(missingQuotes(d, 'あの佳《よ》い友（とも）が'), ['よき友人']);
@@ -123,6 +158,18 @@ test('Claude に渡す文は、図の部品と同じ言葉で頼む', async () =
   const ask = await read(`${DIR}ask-figure.txt`);
   LEVELS.囚われ.slice(0, 3).concat(LEVELS.耐性.slice(0, 3), LEVELS.圧.slice(0, 4), PROPS, ['読めない', 'Falling', '変わっている', '変わる場面', '静か']).forEach(w => assert.ok(ask.includes(w), w));
   assert.ok(ask.trimEnd().endsWith('【読む文章】'));
+});
+
+test('頼む文の出力の例は、JSON として読め、場面を一つ足せば図に描ける', async () => {
+  for (const f of ['ask-figure.txt', 'ask-figure-link.txt', 'ask-touch-link.txt']) {
+    const text = await read(`${DIR}${f}`), from = text.search(/^\{\s*"人"/m), d = JSON.parse(text.slice(from, text.indexOf(']\n}', from) > 0 ? text.indexOf(']\n}', from) + 3 : text.indexOf('}]}\n', from) + 3));
+    d.場面.push(structuredClone(d.場面[0]));
+    d.場面[1].囚われ = ['ゆるい', ''];
+    d.目標.変わる場面 = 2;
+    if (!Object.keys(d.矢印[0].値).length) d.矢印[0].値 = structuredClone(d.場面[1]);   // 長さの余りが無い文は、値の中身を省き「場面と同じ形」と書く
+    for (const p of ['恐れ', '支え']) d.矢印[0].値[p] ||= '字';
+    assert.deepEqual(check(d), [], f);
+  }
 });
 
 test('試作とサイトのページの一覧は、値の言葉も状態の名前も、コードと同じ', async () => {
@@ -141,10 +188,176 @@ test('試作とサイトのページの一覧は、値の言葉も状態の名�
   }
 });
 
+test('詳しい手順は、二つのリンクの文から同じ公開の URL で呼ばれ、決めた言葉だけで書いてある', async () => {
+  const url = 'https://raw.githubusercontent.com/uminomae/project-design-theory/main/pd/knowledge/research/state-figure/ask-detail.txt';
+  for (const f of ['ask-figure-link.txt', 'ask-touch-link.txt']) assert.ok((await read(`${DIR}${f}`)).includes(`First open ${url} `), f);
+  const detail = await read(`${DIR}ask-detail.txt`);
+  for (const w of [...PROPS, ...LEVELS.囚われ, ...LEVELS.圧, '変わっている', 'Falling', '頼む文に従います']) assert.ok(detail.includes(w), w);
+  assert.ok((await read(`${DIR}READER-state-figure.md`)).includes(url));
+  // 恐れへ辿る 81 の状況は、心の現状分析手法のページが見せる表の写し。元を直したら、ここも直す
+  const grid = JSON.parse(await read('src/content/enneagram-81.json'));
+  grid.types.forEach((t, i) => {
+    assert.ok(detail.includes(`${t.n} 恐れ：${t.fear}／願い：${t.desire}`), t.name);
+    assert.ok(detail.includes(grid.titles[i].map((s, k) => `${k + 1}${s}`).join('・')), t.name);
+  });
+  for (const f of ['ask-figure.txt', 'ask-figure-link.txt', 'ask-touch-link.txt', 'ask-detail.txt']) for (const w of ['推測：', '出どころは読めない']) assert.ok((await read(`${DIR}${f}`)).includes(w), `${f}：${w}`);
+});
+
 test('リンクに入れる英語の文は、決めた言葉を全部持ち、URL を付けても長さの限りに収まる', async () => {
   const link = (await read(`${DIR}ask-figure-link.txt`)).trim(), js = await read('src/reader-state-figure.js');
   for (const w of [...PROPS, ...Object.values(LEVELS).flat(), '人', '問い', '幅', '目標', 'はじめ', 'あと', '変わる場面', '変わり方', '場面', '名', '添え', '矢印', '能動', '静か', '動き', 'なる', '値', 'Falling', '変わっている', '描けない']) assert.ok(link.includes(w), w);
   const [, from] = js.match(/FROM_URL = '([^']+)'/), max = Number(js.match(/URL_MAX = (\d+)/)[1]);
   const url = `https://claude.ai/new?q=${encodeURIComponent(`${link}\n${from}\n`)}`;
-  assert.ok(url.length + 700 <= max, `リンクが ${url.length} 字`);
+  assert.ok(url.length + 300 <= max, `リンクが ${url.length} 字`);
+});
+
+/* ---------- 接点（相手とのやりとり）と、二段の図（#304） ---------- */
+const touch = (more = {}) => ({ 名: '声をかける', から: '相手', 形: '声', 予定: 'planned', 言葉: '', ...more });
+/** 字の箱。折り返しと置き場所が、隣とぶつからないかを見る */
+const boxes = svg => [...svg.matchAll(/<text x="(-?\d+)" y="(-?\d+)" font-size="([\d.]+)"[^>]*text-anchor="(\w+)"[^>]*>([^<]*)</g)].map(([, x, y, size, anchor, s]) => {
+  const w = widthOf(s.replace(/&[a-z]+;/g, 'x'), +size), left = anchor === 'middle' ? x - w / 2 : anchor === 'end' ? x - w : +x;
+  return { s, box: [left, y - size * .8, left + w, +y + size * .1] };
+});
+const clash = list => list.flatMap((a, i) => list.slice(i + 1).filter(b => Math.min(a.box[2], b.box[2]) - Math.max(a.box[0], b.box[0]) > 1 && Math.min(a.box[3], b.box[3]) - Math.max(a.box[1], b.box[1]) > 1).map(b => `${a.s}／${b.s}`));
+const full = (counts, more) => ({ ...story(counts.map((n, i) => scene('十字の長さの場面の名', ['中くらい', '強い'][i % 2], '迫る', { 接点: Array.from({ length: n }, () => touch({ 名: '十字の長さの接点の名', 言葉: '「十六字の長さの、本人の言葉なのだ」', ...more })) })),
+  counts.slice(1).map(() => fall({ 能動: ['七字のしたこと', ''], なる: ['七字のなること', ''] }))), 相手: '六字の相手だ' });
+
+test('接点の無い値は、今までと同じ図のまま。接点があれば、二段の図になる', () => {
+  for (const d of [melos, frieren, mitsui, ryouri]) assert.ok(hasTouch(d), d.人);
+  const none = { ...melos, 場面: melos.場面.map(({ 接点, ...s }) => s) };   // 見本の「心の状態だけ」の段と同じ外し方
+  const bare = structuredClone(melos); bare.場面.forEach(s => { s.接点 = []; });
+  assert.ok(!hasTouch(bare) && !hasTouch(none));
+  assert.deepEqual(check(bare), []);
+  const ids = svg => svg.replace(/s[fn]\d+/g, 'id');
+  assert.equal(ids(draw(bare)), ids(draw(none)));
+  assert.equal(ids(drawNarrow(bare)), ids(drawNarrow(none)));
+});
+
+test('ページの「ほかの道具へ渡す」のとおり、表は 1 行目が場面・1 列目が行の名、CJML は接点の全部を持つ', async () => {
+  says(await page('state-figure'), '1 行目が場面、1 列目が行の名（接点・心の状態・五つの値など）');
+  for (const d of [melos, frieren, mitsui, ryouri]) {
+    const rows = toCsv(d).slice(1).trimEnd().split('\r\n').map(r => r.slice(1, -1).split('","'));
+    assert.deepEqual(rows[0], ['場面', ...d.場面.map(s => s.名)]);
+    assert.ok(rows.every(r => r.length === d.場面.length + 1), d.人);
+    for (const w of ['接点 1', '心の状態', ...PROPS]) assert.ok(rows.some(r => r[0] === w), w);
+    const x = toCjml(d), all = re => [...x.matchAll(re)].map(m => m[1]);
+    assert.deepEqual(all(/<initiatorLabel>([^<]*)</g), touchesOf(d).map(t => t.名));
+    // 予定は CJML の言葉のまま渡し、読めないものは書かない。番号の頭の D は、CJML Editor が外れた段に置く印
+    assert.deepEqual(all(/<compliance>(\w+)</g), touchesOf(d).map(t => t.予定).filter(p => p !== 'unread'));
+    assert.equal(all(/<touchpointID>(D)/g).length, touchesOf(d).filter(t => ['adhoc', 'missing', 'failing'].includes(t.予定)).length);
+    // 本人の言葉は、やりとりの中身に入れ、体験の欄には入れない
+    assert.equal(all(/<(messageContent)>/g).length, touchesOf(d).filter(t => t.言葉).length);
+    assert.ok(!x.includes('touchpointExperience'));
+    const row = k => rows.find(r => r[0] === k);
+    assert.ok(row('人・問い・幅')[1].startsWith(`${d.人}／`));
+    d.矢印.forEach((m, i) => assert.equal(Boolean(row('変わっている瞬間の値')[i + 1]), m.動き === '変わっている'));
+    const names = all(/phaseID="([^"]+)"/g);
+    assert.ok(new Set(names).size === d.場面.length && all(/phaseIDref="([^"]+)"/g).every(r => names.includes(r)));
+  }
+});
+
+test('書き出しは、字に印が混ざっても壊れず、接点が足りなければ CJML を出さない', () => {
+  const odd = { ...story([scene('=A&<b>"', '中くらい', '迫る', { 接点: [touch({ 名: '<x>&\u0001' }), touch()] }), scene('（）', '中くらい', '迫る')], [fall()]), 相手: 'A&B' };
+  assert.ok(toCsv(odd).includes(`"'=A&<b>"""`));
+  const x = toCjml(odd);
+  for (const w of ['<initiatorLabel>&lt;x&gt;&amp;</initiatorLabel>', '<actorName>A&amp;B</actorName>', 'phaseID="P2_"']) assert.ok(x.includes(w), w);
+  assert.equal(toCjml(story([scene('一', '中くらい', '迫る', { 接点: [touch()] }), scene('二', '中くらい', '迫る')], [fall()])), null);
+});
+
+test('二段の図に、接点・言葉・状態・五つの値・出どころが、全部入る', () => {
+  assert.deepEqual(check(ryouri), []);
+  for (const svg of [drawTouch(ryouri), drawNarrow(ryouri)]) {
+    const all = texts(svg).join('');
+    for (const t of touchesOf(ryouri)) { assert.ok(all.includes(t.名), t.名); assert.ok(all.includes(t.言葉), t.言葉); }
+    for (const w of [...PROPS, PLAN.failing, 'CC BY-SA 4.0', 'SINTEF', '現状（As-Is）', '目標・成果（To-Be）', 'ギャップ'].slice(0, svg.includes('viewBox="0 0 430') ? 8 : undefined)) assert.ok(all.includes(w), w);
+    assert.ok(all.includes(CREDIT));
+  }
+});
+
+test('二段の図は、接点の数や字の長さが変わっても、字が重ならず、はみ出さない', () => {
+  const kinds = { 料理店: ryouri, '接点が一つ': full([1, 0]), '一場面に九つ': full([9, 1]), '六場面で十六': full([1, 5, 1, 1, 7, 1]), '全部が外れる': full([2, 3], { 予定: 'failing' }), '起きない・読めない': full([2, 2], { 予定: 'missing' }), '空の場面が多い': full([0, 1, 0, 0, 1, 0], { 予定: 'unread' }) };
+  for (const [k, d] of Object.entries(kinds)) {
+    assert.deepEqual(check(d), [], k);
+    for (const svg of [drawTouch(d), drawNarrow(d)]) {
+      const list = boxes(svg), W = Number(svg.match(/viewBox="0 0 (\d+)/)[1]);
+      assert.deepEqual(clash(list), [], k);
+      for (const q of list) assert.ok(q.box[0] >= 0 && q.box[2] <= W, `${k}：${q.s}`);
+      assert.ok(!/NaN|undefined|null/.test(svg), k);
+    }
+  }
+});
+
+test('接点の形が違えば、図にせず、直す所を返す', () => {
+  const two = (t, more) => ({ ...story([scene('一', '中くらい', '小さい', { 接点: t }), scene('二', '中くらい', '迫る')], [fall()]), 相手: '店', ...more });
+  const bad = (d, w) => assert.ok(check(d).some(s => s.includes(w)), `${w}：${check(d)}`);
+  bad(two([touch({ から: '店' })]), 'からは');
+  bad(two([touch({ から: 'toString' })]), 'からは');
+  bad(two([touch({ 予定: '予定どおり' })]), '予定は');
+  bad(two([touch({ 名: '' })]), '名が無い');
+  bad(two('札'), '接点の形');
+  bad(two([null]), '名が無い');
+  bad(two([touch()], { 相手: '' }), '相手が無い');
+  bad(two(Array.from({ length: MOST_TOUCH + 1 }, () => touch())), `${MAX_TOUCH} 個まで`);
+  const many = two(Array.from({ length: MAX_TOUCH + 2 }, () => touch()));      // 少し超えたときは、描いて知らせる
+  assert.deepEqual(check(many), []);
+  assert.match(tidy(many).notes.join(), new RegExp(`接点が ${MAX_TOUCH + 2} 個`));
+  assert.ok(drawTouch(many).startsWith('<svg'));
+  const d = two([touch({ 名: '<img onerror=x>', 形: '"><script>', 言葉: '<script>' })], { 相手: '<img>' });
+  for (const svg of [drawTouch(d), drawNarrow(d)]) assert.ok(!/<script|<img/.test(svg));
+  assert.deepEqual(missingQuotes(two([touch({ 言葉: '無い言葉' })]), 'ある文章'), ['無い言葉']);
+});
+
+test('接点も読む頼む文は、値の見分け方がいつもの文と同じで、リンクに収まる', async () => {
+  const link = (await read(`${DIR}ask-touch-link.txt`)).trim(), base = (await read(`${DIR}ask-figure-link.txt`)).trim(), ja = await read(`${DIR}ask-touch.txt`), js = await read('src/reader-state-figure.js');
+  const part = (s, a, b) => s.slice(s.indexOf(a), s.indexOf(b));
+  const rule = part(base, '[DECIDE FIRST]', '\n[OUTPUT]');
+  assert.ok(rule.includes('[FIVE VALUES]') && rule.includes('[ARROWS]'));
+  assert.equal(part(link, '[DECIDE FIRST]', '\n[接点]'), rule);
+  for (const w of [...Object.keys(FROM), ...Object.keys(PLAN), '接点', '相手', '形', '動作', '予定', '言葉', String(MAX_TOUCH)]) { assert.ok(link.includes(w), w); assert.ok(ja.includes(w), w); }
+  for (const w of Object.values(LEVELS).flat()) assert.ok(link.includes(w), w);
+  const [, from] = js.match(/FROM_URL = '([^']+)'/), max = Number(js.match(/URL_MAX = (\d+)/)[1]);
+  const url = `https://claude.ai/new?q=${encodeURIComponent(`${link}\n${from}\n`)}`;
+  assert.ok(url.length + 300 <= max, `リンクが ${url.length} 字`);   // 青空文庫の URL は 100 字に満たない。長い URL は、コピーして貼る道へ回る
+});
+
+test('公開ページに置いた二段の図は、今の値と部品で描いたもの', () => {
+  execFileSync('node', [fileURLToPath(at('scripts/build-state-touch-svg.mjs')), '--check']);
+});
+
+test('現在地の一文が、副題・説明文・i の窓の始めで同じ', async () => {
+    const page = await read('reader/state-figure.html'), now = page.match(/<p class="sf-sub">([^<]+)<\/p>/)[1];
+    for (const key of ['name="description"', 'property="og:description"', 'name="twitter:description"']) assert.ok(page.includes(`<meta ${key} content="${now}です。`), key);
+    assert.ok((await read('knowledge/research/state-figure/READER-state-figure.md')).includes(`\n${now}です。`));
+});
+
+test('デザインシステム：色・字の大きさ・角は頭の変数だけで、文書・図の定数と同じ', async () => {
+    const css = await read('src/styles/state-figure.css'), doc = await read('knowledge/research/state-figure/DESIGN-SYSTEM.md');
+    const head = css.match(/\.sf-screen \{\n([\s\S]*?)\n\}/)[0], rest = css.replace(head, '').replace(/\/\*[\s\S]*?\*\//g, '');
+    assert.deepEqual(rest.match(/#[0-9a-f]{3,6}\b(?=[;\s,)])/gi) ?? [], []);
+    assert.deepEqual(rest.match(/font(?:-size)?: (?:italic )?(?:\d{3} )?[\d.]+(?:rem|px|em)/g) ?? [], []);
+    assert.deepEqual(rest.match(/border-radius: (?!var|50%|0)[^;]+/g) ?? [], []);
+    const v = Object.fromEntries([...head.matchAll(/(--sf-[\w-]+): (#[0-9a-f]{6})/g)].map(m => [m[1], m[2]]));
+    for (const [k, c] of Object.entries(v)) assert.ok(doc.includes(`\`${k}\` | ${c} |`), k);
+    const js = await read('src/state-figure.js');
+    for (const k of ['ink', 'mid', 'paper', 'pale', 'act', 'fall', 'from-partner', 'from-self', 'from-other']) assert.ok(js.includes(`'${v[`--sf-${k}`]}'`), k);
+});
+
+test('予定から外れた段に置くのは、adhoc・missing・failing。画面と CJML形式で同じ', async () => {
+    const { isOff } = await import('../src/state-figure-touch.js'), { toCjml: out } = await import('../src/state-figure-export.js');
+    assert.deepEqual(Object.keys(PLAN).filter(k => isOff({ 予定: k })), ['adhoc', 'missing', 'failing']);
+    const d = JSON.parse(await read('knowledge/research/state-figure/sample-mitsui.json'));
+    const off = out(d).match(/<touchpointID>D\d+/g).length;
+    assert.equal(off, touchesOf(d).filter(isOff).length);
+});
+
+test('文章に URL が混じっても、文章を捨てない。題と URL だけなら URL を読む', async () => {
+    const src = await read('src/reader-state-figure.js');
+    const urlOf = new Function(`${src.match(/const URL_IN = .*/)[0]}\n${src.match(/const urlOf = .*/)[0]}\nreturn urlOf;`)();
+    assert.equal(urlOf('葬送のフリーレン第１話\nhttps://example.com/a'), 'https://example.com/a');
+    assert.equal(urlOf(`${'受付で待たされて、画面のとおりに進めたのに戻されました。'.repeat(4)}https://example.com/a`), undefined);
+});
+
+test('入れた文章の入ったリンクを、アクセス解析に渡さない（開発版・安定版）', async () => {
+    for (const f of ['src/reader-state-figure.js', 'src/state-figure-stable/reader-state-figure.js'])
+        assert.match(await read(f), /\$\('ask'\)\.addEventListener\('click', \(event\) => \{\n\s+event\.stopPropagation\(\);/, f);
 });

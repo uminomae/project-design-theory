@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 並べたページの多くが工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 shelf-mind-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="robots" content="noindex">
     <title>心の動きの目次 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/shelf-mind.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/shelf-mind.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/shelf-mind-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="心の動きを一つずつ見るモジュールの並び。安心とは・心理的防衛機制とは・不安とは・心理的安全性とは・赦しと救いとは・共感とは・内発的動機とは。心の育ちと性格（自我の発達段階とは・自我の発達段階と心理的防衛機制を、海の像につなぐ・ものの見方の広さスクリーナー・性格とは）は自我の目次へ、考えることと能力のモジュールは能力の目次へ。">
     <meta property="og:title" content="心の動きの目次">
@@ -56,7 +59,7 @@
     <meta name="twitter:title" content="心の動きの目次">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-19">
-    <meta property="article:modified_time" content="2026-12-30">
+    <meta property="article:modified_time" content="2027-01-01">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -76,7 +79,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-19",
-          "dateModified": "2026-12-30",
+          "dateModified": "2027-01-01",
                     "about": [{"@type": "Thing", "name": "心の動きの目次"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
@@ -90,6 +93,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="shelf-mind.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="shelf-mind-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -100,13 +107,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>モジュールを並べたページです。並べ方と一行の説明は AI（Claude Opus 5.5 ほか）が書いています。</b>最終更新：2026-12-30<br>
+                <b>モジュールを並べたページです。並べ方と一行の説明は AI（Claude Opus 5.5 ほか）が書いています。</b>最終更新：2027-01-01<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/blob/13860dd2c62ab687117d5e320c07e89e7f951a7c/pd/knowledge/research/reader-shelves/READER-shelf-mind.md">ver. 1.046</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/reader-shelves/READER-shelf-mind.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>心の動きの目次 <span class="reader-version" data-reader-version="1.076" title="版。直すたびに 0.001 上がります">ver. 1.076</span></h1>
+                <h1>心の動きの目次 <span class="reader-version" data-reader-version="1.085" title="版。直すたびに 0.001 上がります">ver. 1.085</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="sm-gist"><span class="reader-lead__label">ざっくりいうと</span>
@@ -138,6 +145,7 @@
 <li><a href="anshin.html">安心とは</a>（工事中）：安心という語を、禅・浄土・日常語での来歴から、行政の報告書・社会心理学での使い方までたどり、後半では安心にあたる心理学の概念と比べます。</li>
 <li><a href="trust.html">信頼とは</a>（工事中）：信頼という語が、分野ごとにどう定義されてきたかを、原典で並べて見ます。</li>
 <li><a href="negative-capability.html">ネガティブ・ケイパビリティとは</a>（工事中）：分からないことを、分からないまま置いておける力に名前を付けた、詩人キーツの手紙を見ます。</li>
+<li><a href="lack.html">欠けとは</a>（工事中）：何が足りないのかを言えないまま感じる「欠け」を、一つの文で定めずに、いくつもの言い方を面として並べます。</li>
 <li><a href="holding.html">抱持とは</a>（工事中）：抱持（いだき持つこと）という語を、辞書の説明と、心理学の近い論で見ます。
 <ul>
 <li><a href="holding-names.html">抱持を、「〇〇の抱持」につなぐ</a>（工事中）：違和感・わからなさ・自他・湧いた感情の、四つの抱持に、仮の名を付けて読み分けます。</li>
@@ -165,7 +173,14 @@
 
 
 <ul>
-<li><a href="empathy.html">共感とは</a>（工事中）：狭い共感と広い共感、情動伝染・心の理論・同情などを、原典の定義で並べます。</li>
+<li><a href="empathy.html">共感とは</a>（工事中）：狭い共感と広い共感、情動伝染・心の理論・同情などを、原典の定義で並べます。
+<ul>
+<li><a href="empathy-names.html">共感を、「溶け込んで、抱持する共感」につなぐ</a>（工事中）：相手の気持ちに深く溶け込みながら、自分と相手の境もはっきりしている共感を、六本の線で見ます。</li>
+<li><a href="empathy-holding.html">「溶け込んで、抱持する共感」とは</a>（工事中）：その共感が何でできているかを、「共感」のプロパティごとに見ます。</li>
+<li><a href="empathy-holding-howto.html">「溶け込んで、抱持する共感」のやり方</a>（工事中）：溶け込んでいるかを確かめ、だれのものかを疑い、決まらないものを持ち続ける、五つの手順の案です。</li>
+<li><a href="empathy-guide.html">共感の目次</a>（工事中）：共感かどうか迷う場面や、知りたいことから、読むページを選びます。</li>
+</ul></li>
+<li><a href="just-feeling.html">ただ感じるとは</a>（工事中）：湧いている感じに、名前も判断も足さず、変えようともせずに、そのまま感じていることを、原典の言い方と並べて見ます。</li>
 <li><a href="state-loop-guide.html">恐れと囚われの状態遷移モデルの目次</a>（工事中）：同じ人の応じ方が変わるわけを、言葉の意味・事例・書き表す手順のどれから読むかを案内しています。</li>
 <li><a href="intrinsic-motivation.html">内発的動機とは</a>（工事中）：内発的動機のよくある誤解を一つずつ取り上げ、原典の定義と、Love駆動開発の見方で見ます。</li>
 </ul>

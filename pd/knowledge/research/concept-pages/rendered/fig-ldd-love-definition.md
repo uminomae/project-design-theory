@@ -3,7 +3,8 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「Love と呼びたいもの」
-- 性質（属性）：「定義」「定義に関わるもの」「言葉の当て方」「入りうるもの」「中心・場・渦」「つながり」「物差し」「たとえ」「働き」
+- 性質（属性）：「定義」「定義に関わるもの」「言葉の当て方」「入りうるもの」「中心・場・渦」「つながり」「物差し」「たとえ」
+- メソッド：「Love と呼びたいものをする」「Love と呼びたいものをしてしまう」
 - つながり（関連）：「信頼」「安心」「Love駆動開発」
 - 区別するもの：「Love」
 - 制約：「Love と呼びたいものを、恋や好意の感情に限ると読まない」「良いと感じられるものだけが入ると読まない」「外から指さして、取り出して眺められるものと読まない」「どのたとえも一面で、どれか一つに決めない」
@@ -16,9 +17,9 @@
 <p class="fig-title"><b>Love と呼びたいもののクラス図</b> <a class="info-i" href="#fig-ldd-love-definition-props" aria-label="Love と呼びたいもののクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-ldd-love-definition" data-zoom data-zoom-title="Love と呼びたいもののクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1184" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「Love と呼びたいもの」のクラスがあります。性質は、「定義」（恋や好意のような感情も含めて、それらを動かしているもの）、「定義に関わるもの」（信頼・安心）、「言葉の当て方」（同じ一つの言葉が、いろいろな面に当てられているのかもしれない）、「入りうるもの」（権力欲や支配欲のようなものも、一面かもしれない）、「中心・場・渦」（動かない中心・人がその中にいる場とその歪み・対立するものが出会って渦を生む姿）、「つながり」（確かめずにつながっている安定）、「物差し」（安定からのずれが、違和感や欠けとして感じられるのかもしれない）、「たとえ」（重力・海と波と渦・粒でできた場・臍の緒・ワームホール）、「働き」（自分とのギャップが欠けとして感じられ、人はその欠けに動かされるのかもしれない）です。つながりの線が、「信頼」（定義に関わると見る）、「安心」（定義に関わると見る）、「Love駆動開発」（その駆動源）へ伸びます。区別の線が、「Love」（書かれてきた Love の広さを、出発点にする）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（工事中）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「Love と呼びたいものを、恋や好意の感情に限ると読まない」「良いと感じられるものだけが入ると読まない」「外から指さして、取り出して眺められるものと読まない」「どのたとえも一面で、どれか一つに決めない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
-<rect width="1440" height="1184" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="822" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1229" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「Love と呼びたいもの」のクラスがあります。性質は、「定義」（恋や好意のような感情も含めて、それらを動かしているもの）、「定義に関わるもの」（信頼・安心）、「言葉の当て方」（同じ一つの言葉が、いろいろな面に当てられているのかもしれない）、「入りうるもの」（権力欲や支配欲のようなものも、一面かもしれない）、「中心・場・渦」（動かない中心・人がその中にいる場とその歪み・対立するものが出会って渦を生む姿）、「つながり」（確かめずにつながっている安定）、「物差し」（安定からのずれが、違和感や欠けとして感じられるのかもしれない）、「たとえ」（重力・海と波と渦・粒でできた場・臍の緒・ワームホール）です。メソッドは、「Love と呼びたいものをする」（何をすることかは、まだ決めていない）、「Love と呼びたいものをしてしまう」（しようとしなくても、引かれて、気づくとしている。自分とのギャップが、欠けとして感じられるのかもしれない）です。つながりの線が、「信頼」（定義に関わると見る）、「安心」（定義に関わると見る）、「Love駆動開発」（その駆動源）へ伸びます。区別の線が、「Love」（書かれてきた Love の広さを、出発点にする）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（工事中）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「Love と呼びたいものを、恋や好意の感情に限ると読まない」「良いと感じられるものだけが入ると読まない」「外から指さして、取り出して眺められるものと読まない」「どのたとえも一面で、どれか一つに決めない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（名は暫定）に付いています。">
+<rect width="1440" height="1229" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="867" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love と呼びたいもの</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -26,10 +27,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<rect x="541.5" y="860" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="884" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
-<rect x="541.5" y="896" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="920" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
+<rect x="541.5" y="780" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="804" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="541.5" y="941" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="965" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名は暫定</text>
 <a class="uml-link" href="#love-と呼びたいものを一旦どう定義するか" aria-label="性質「定義」の章へ"><title>性質「定義」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 定義 = 恋や好意のような感情も含めて、</text>
@@ -68,12 +69,15 @@
 <text class="uml-link__name" x="558.0" y="731" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» たとえ = 重力・海と波と渦・粒でできた場・</text>
 <text class="uml-link__name" x="558.0" y="755" font-size="19" text-anchor="start" fill="#0f172a">臍の緒・ワームホール</text>
 </a>
-<a class="uml-link" href="#それがプロジェクトの駆動源である" aria-label="性質「働き」の章へ"><title>性質「働き」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="777" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="811" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 働き = 自分とのギャップが欠けとして感じられ、</text>
-<text class="uml-link__name" x="558.0" y="835" font-size="19" text-anchor="start" fill="#0f172a">人はその欠けに動かされるのかもしれない</text>
+<line x1="540.0" y1="816" x2="1140.0" y2="816" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#love-と呼びたいものを一旦どう定義するか" aria-label="メソッド「Love と呼びたいものをする」の章へ"><title>メソッド「Love と呼びたいものをする」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="823" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="857" font-size="19" text-anchor="start" fill="#0f172a">Love と呼びたいものをする()</text>
 </a>
-<line x1="540.0" y1="896" x2="1140.0" y2="896" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#love-と呼びたいものを一旦どう定義するか" aria-label="メソッド「Love と呼びたいものをしてしまう」の章へ"><title>メソッド「Love と呼びたいものをしてしまう」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="879" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="913" font-size="19" text-anchor="start" fill="#0f172a">Love と呼びたいものをしてしまう()</text>
+</a>
 <a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">信頼</text>
@@ -114,12 +118,12 @@
 <text class="uml-link__name" x="1307.0" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,128 1179.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,128 L1179.0,136.0 L1179.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<path class="uml-link__edge" d="M20 1012H1408L1420 1024V1164H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1012V1024H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="1046" font-size="17" text-anchor="start" fill="#0f172a">{Love と呼びたいものを、恋や好意の感情に限ると読まない}</text>
-<text x="36" y="1078" font-size="17" text-anchor="start" fill="#0f172a">{良いと感じられるものだけが入ると読まない}</text>
-<text x="36" y="1110" font-size="17" text-anchor="start" fill="#0f172a">{外から指さして、取り出して眺められるものと読まない}</text>
-<text x="36" y="1142" font-size="17" text-anchor="start" fill="#0f172a">{どのたとえも一面で、どれか一つに決めない}</text>
-<polyline points="1140.0,912 1432,912 1432,1088.0 1420,1088.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 1057H1408L1420 1069V1209H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1057V1069H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="1091" font-size="17" text-anchor="start" fill="#0f172a">{Love と呼びたいものを、恋や好意の感情に限ると読まない}</text>
+<text x="36" y="1123" font-size="17" text-anchor="start" fill="#0f172a">{良いと感じられるものだけが入ると読まない}</text>
+<text x="36" y="1155" font-size="17" text-anchor="start" fill="#0f172a">{外から指さして、取り出して眺められるものと読まない}</text>
+<text x="36" y="1187" font-size="17" text-anchor="start" fill="#0f172a">{どのたとえも一面で、どれか一つに決めない}</text>
+<polyline points="1140.0,957 1432,957 1432,1133.0 1420,1133.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>Love と呼びたいものを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

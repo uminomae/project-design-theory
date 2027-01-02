@@ -19,7 +19,7 @@ date: 2026-12-29
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>Provisional Idea 1 likens what people can see to the shadow that falls on the horizontal axis of a circle, and what they cannot see to the vertical component. When one decides, the shadow remains and the vertical component is thrown away. Suppose, the idea goes, that the sense that something is off tells us the amount that will be thrown away.</p>
-<p>The meaning of the term decision-making and the research on it are in "<a href="decision-making.html">What Is Decision-Making</a>" (in Japanese).</p>
+<p>The meaning of the term decision-making and the research on it are in "<a href="decision-making-en.html">What Is Decision-Making</a>".</p>
 </div>
 
 ## Where did this supposition come from?
@@ -36,7 +36,7 @@ When Claude asked whether to place this idea in a reader, pjdhiro answered as fo
 
 <strong>pjdhiro's view (translated by Claude):</strong> It feels like a Provisional Idea 1. Like, supposing that were so, let's try thinking about it. It becomes scaffolding for digging deeper. Or else, it's the blind men and the elephant.
 
-The blind men and the elephant is an old story in which several blind men each touch a different part of an elephant and each say it is a different thing. Like the faces lined up in the table of "[many faces](decision-making.html#dm-faces)" in "What Is Decision-Making" (in Japanese), this idea too may be touching only one face of decision-making.
+The blind men and the elephant is an old story in which several blind men each touch a different part of an elephant and each say it is a different thing. Like the faces lined up in the table of "[many faces](decision-making-en.html#dm-faces)" in "What Is Decision-Making" (in Japanese), this idea too may be touching only one face of decision-making.
 
 ## A point on the circle, and the shadow that falls on the horizontal axis
 
@@ -67,9 +67,9 @@ Turning and then deciding gives a different result from deciding and then turnin
 
 <strong>pjdhiro's view (translated by Claude):</strong> If you can choose an axis and turn, turn; when you can't turn, there is nothing to do but hold it as a question.
 
-Knowing the size does not tell one how to turn. When one cannot see which way to turn to make the vertical component smaller, one goes on holding the question ([holding](holding.html), in Japanese).
+Knowing the size does not tell one how to turn. When one cannot see which way to turn to make the vertical component smaller, one goes on holding the question ([holding](holding-en.html)).
 
-Looking, too, is already one act of deciding. That only the cosine is recognized means that, before any choosing, it has already been settled on which axis one looks. The decision frame, seen in "[What Is Decision-Making](decision-making.html#dm-heuristics)" (in Japanese), can be read as corresponding to this choice of axis.
+Looking, too, is already one act of deciding. That only the cosine is recognized means that, before any choosing, it has already been settled on which axis one looks. The decision frame, seen in "[What Is Decision-Making](decision-making-en.html#dm-heuristics)", can be read as corresponding to this choice of axis.
 
 ## Putting the force of what pjdhiro wants to call Love into a formula
 
@@ -93,7 +93,7 @@ It was Claude who applied this to the circle and the formula, and it is an analo
 
 <!--OPEN-->
 
-<a id="dci-diff"></a>"[What Is Decision-Making](decision-making.html#dm-definition)" (in Japanese) provisionally defines decision-making as a person or an organization choosing one of the actions that could be taken. What Provisional Idea 1 uses is the point that, when one action is decided on, the others do not remain.
+<a id="dci-diff"></a>"[What Is Decision-Making](decision-making-en.html#dm-definition)" provisionally defines decision-making as a person or an organization choosing one of the actions that could be taken. What Provisional Idea 1 uses is the point that, when one action is decided on, the others do not remain.
 
 <div class="tablefit cols-3">
 

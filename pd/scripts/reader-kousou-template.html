@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 随時更新中のページ（2026-12-30 に工事中から移した）。検索の対象の外なので noindex（data-scope="search-out"）。llms.txt・llms-full.txt の読み物の節に入れてある
+  - 英語版 kousou-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex" data-scope="search-out">
     <title>構想とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/kousou.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/kousou.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/kousou-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="構想とは何かをたどる。構想を、湧いてきた像を言葉や形に組み立てていくことと一旦置く。辞書と事業の研究が構想をどう書いてきたか（骨組みをまとめること・想像・手元の手段から始める起業家・計画の見積もりの甘さ）、語の来歴（構思と『晋書』の左思・漱石『坑夫』の一文・構想力）、照らし合わせると構想は何に見えるか（骨組み・像・叡智・心の守り・行動の先・構想の手前の動き）、成人の自我の発達段階ごとに構想の語がどう受け取られうるか（クック＝グロイター 2013・オファロン 2020 の、時間と未来の扱いの記述からの推測）。構想は、その手前で働く駆動源（Love と呼びたいもの）が分かるまで分からない、という pjdhiro の見方につなぐ。">
     <meta property="og:title" content="構想とは">
@@ -88,6 +91,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="kousou.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="kousou-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

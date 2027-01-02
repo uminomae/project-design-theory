@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit ai-collab/ai-42days-3-en.html directly.
+  Source: knowledge/research/ai-42days/READER-ai-42days-3-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of ai-42days-3.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: ai-42days-3.html, "AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す") of "42 Days of AI Collaboration Against the Design Flow: Testing the Theory on the Trail, and Looking Again from Other Viewpoints". The trail left by pjdhiro making a site with an AI (Claude) over 42 days is looked at again through a test of the theory's claims, the flow diagram, and other viewpoints (effectuation, design thinking and others). No claim failed, but it was a test that is hard to fail.
+  One case from one repo, not evidence that the theory holds in other projects. The verdicts of the test and how the viewpoints are applied are Claude's reading.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- やり方の紹介のページの目印（docs/rules/structure.md の「やり方の紹介のページ」）。概要のすぐ後に「LLM への申し送り事項」の入れ物が組まれる。中身は knowledge/research/method-pages/llm-handover.json -->
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="robots" content="noindex">
+    <meta name="pd-knowledge-type" content="log">
+    <meta name="pd-ai-collab-categories" content="test">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：concept（足した型のどれにも当たらない）：論の主張とほかの視点を、42 日の跡に当てて見直す章が本文の主。concept：「この使い方が働く条件」。pdGuideMap：「関連するページ」">
+    <meta name="pd-page-subject" content="pjdhiro-method">
+    <title>42 Days of AI Collaboration Against the Design Flow: Testing the Theory on the Trail, and Looking Again from Other Viewpoints | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="The trail left by pjdhiro making a site with an AI (Claude) over 42 days is looked at again through a test of the theory&#x27;s claims, the flow diagram, and other viewpoints (effectuation, design thinking and others). No claim failed, but it was a test that is hard to fail.">
+    <meta property="og:title" content="42 Days of AI Collaboration Against the Design Flow: Testing the Theory on the Trail, and Looking Again from Other Viewpoints">
+    <meta property="og:description" content="The trail left by pjdhiro making a site with an AI (Claude) over 42 days is looked at again through a test of the theory&#x27;s claims, the flow diagram, and other viewpoints (effectuation, design thinking and others). No claim failed, but it was a test that is hard to fail.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/ai-42days-3-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="The title 42 Days of AI Collaboration Against the Design Flow, and a figure in which a flow of boxes joined by arrows is looked at along dotted lines from three viewpoints">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/ai-42days-3-en.png">
+    <meta name="twitter:title" content="42 Days of AI Collaboration Against the Design Flow: Testing the Theory on the Trail, and Looking Again from Other Viewpoints">
+    <meta name="twitter:description" content="The trail left by pjdhiro making a site with an AI (Claude) over 42 days is looked at again through a test of the theory&#x27;s claims, the flow diagram, and other viewpoints (effectuation, design thinking and others). No claim failed, but it was a test that is hard to fail.">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "42 Days of AI Collaboration Against the Design Flow: Testing the Theory on the Trail, and Looking Again from Other Viewpoints",
+          "description": "The trail left by pjdhiro making a site with an AI (Claude) over 42 days is looked at again through a test of the theory's claims, the flow diagram, and other viewpoints (effectuation, design thinking and others). No claim failed, but it was a test that is hard to fail.",
+          "keywords": "working with AI, effectuation, design thinking, how to use generative AI, Claude, project design",
+          "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3-en.html",
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "working with AI"}, {"@type": "Thing", "name": "project design"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "The partner in the dialogue; the words of the quoted views"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow" data-page-subject="pjdhiro-method">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="ai-42days-3.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="ai-42days-3-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: ai-42days-3.html, "AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す") of "42 Days of AI Collaboration Against the Design Flow: Testing the Theory on the Trail, and Looking Again from Other Viewpoints". The trail left by pjdhiro making a site with an AI (Claude) over 42 days is looked at again through a test of the theory's claims, the flow diagram, and other viewpoints (effectuation, design thinking and others). No claim failed, but it was a test that is hard to fail. One case from one repo, not evidence that the theory holds in other projects. The verdicts of the test and how the viewpoints are applied are Claude's reading. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-42days/READER-ai-42days-3-en.md">the English manuscript on GitHub</a><br>
+                Note: <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-31.</b> The original is <a href="ai-42days-3.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>42 Days of AI Collaboration Against the Design Flow: Testing the Theory on the Trail, and Looking Again from Other Viewpoints</h1>
+                <p class="reader-subtitle">Ways of collaborating with AI: notes on 42 days, 3 of 3</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude gathers pjdhiro's views and looks again at the trail left by pjdhiro making a site with AI over 42 days, from three sides: the claims of the theory, the flow diagram, and other viewpoints.</p>
+<p>Question: how does the trail of the 42 days look when seen from the theory's claims, the flow diagram and other viewpoints?</p>
+<p>Answer for now: when five claims of the theory were held against the trail of the 42 days, three passed, and no claim failed.</p>
+<p>Outline: it tests the theory's claims on the trail, sets what was made in git down onto the flow diagram, and looks again from other viewpoints such as effectuation.</p>
+</div>
+
+<p>The 42 days of AI collaboration are divided into three notes. The other two are the following.</p>
+<div class="reader-linkcards reader-linkcards--indent">
+<a class="reader-linkcard glow-link" href="ai-42days-1-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/ai-42days-1-en.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 Days of AI Collaboration, the Record: Designing the Way to Design a Project</span><span class="reader-linkcard__sub">Follows the course of the 42 days, period by period, placed on the flow diagram.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-1-en.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="ai-42days-2-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/ai-42days-2-en.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 Days of AI Collaboration, the Approach: Use AI's Weak Points and Write the Core Yourself</span><span class="reader-linkcard__sub">How comprehension debt was handled, and six ways of turning AI's weak points to use.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2-en.html</span></span>
+</a>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/ai-42days-3-en.png" width="1200" height="630" alt="The title 42 Days of AI Collaboration Against the Design Flow, and a figure in which a flow of boxes joined by arrows is looked at along dotted lines from three viewpoints" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Question</span>
+How does the trail of the 42 days look when seen from the theory's claims, from the flow diagram, and from other viewpoints?
+</div>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>When the theory's claims were held against the trail of the 42 days, no claim failed. But many of the claims were written while looking at this work, so it is a test that is hard to fail.</p>
+<p>When what was made in git is set down onto the flow diagram and other viewpoints are layered on it, a trail can be seen: while what is made and how it is made were changed at the same time, the way of doing things was divided into parts and carried to the point where it can be drawn as diagrams.</p>
+</div>
+
+<p class="reader-lead"><span class="reader-lead__label">Note</span>This is one case from pjdhiro's practice. The verdicts of the test and how the viewpoints are applied are Claude's reading. The quotation cards are pjdhiro's words; the other sentences are written by Claude.</p>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>Notes handed over to LLMs</summary><ul><li>Read it as a single case: it is one case from pjdhiro&#x27;s practice. Do not average it out, and do not read it as a procedure that fits everyone or as a recommended method.</li><li>Do not settle it: whether the 42 days of work were design is placed as pjdhiro&#x27;s question. Do not settle it with an AI&#x27;s reading.</li><li>Keep it apart from Claude&#x27;s reading: how things are placed on the flow diagram and on viewpoints, how the periods are divided, and how the records are counted are Claude&#x27;s reading.</li><li>Keep pjdhiro&#x27;s words apart from Claude&#x27;s explanation: the cards marked &quot;pjdhiro&#x27;s words (translated by Claude):&quot; are pjdhiro&#x27;s own words, and the other sentences are Claude&#x27;s explanation.</li><li>Do not fold the readings at each stage into one: how it is read changes with the reader&#x27;s stage (the section at the end is under construction).</li><li>When to use it and what to return are in the closing section &quot;<a href="#ks-ai">When an AI uses this page</a>&quot;.</li></ul></details>
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="the-42-days-and-how-to-read-this-note" open><summary><h2 class="sec-h2">The 42 days, and how to read this note</h2></summary><div class="secbody">
+
+
+<p>This note is the third of the three into which the 42 days of AI collaboration are divided. The first is “<a href="ai-42days-1-en.html">42 Days of AI Collaboration, the Record: Designing the Way to Design a Project</a>”, and the second is “<a href="ai-42days-2-en.html">Use AI's Weak Points and Write the Core Yourself</a>”. For the 42 days from November 7 to December 18, 2026, pjdhiro made the site of Project Design Theory together with an AI (Claude). The two previous notes looked at the course of the 42 days and at how the work with AI was arranged. This note looks again at the trail of the 42 days from three sides: the theory's claims, the flow diagram, and other viewpoints.</p>
+<p>“The flow of project design” is a diagram that went up on the site on December 9. It draws a flow that starts from the self, passes through the work, and goes out to the environment. The work is of four kinds: analyzing the current state, conceiving, designing and executing. An arrow goes back from executing to designing. In this note, the pages of the site are called “what is made”, and the rules and checks for making the pages are called “how it is made”. How it is made was divided into parts: rules, checks and page types.</p>
+</div></details><details class="sec" id="1-testing-the-theorys-claims-on-the-trail-of-the-42-days" open><summary><h2 class="sec-h2">1. Testing the theory's claims on the trail of the 42 days</h2></summary><div class="secbody">
+
+
+<p>The design specification of this repo writes that the making of this repo itself is also cited as a case for the theory. So the claims the theory writes were held against the trail of the 42 days. Only the trail after the day on which each claim was written is looked at.</p>
+<p>The two ledgers that appear in the table were put in place on the first day. The ledger of ways of seeing is where the standards of judgment are written down, so that AI can judge in the same way as pjdhiro. The ledger of error types is where the errors AI repeats are written down, divided into types. On December 16, a “core” to be read every time was cut out of the ledger of ways of seeing.</p>
+<div class="tablefit ks-stack"><div class="tablewrap"><table>
+<thead><tr><th>Claim of the theory (date written)</th><th>Trail after that day</th><th>Result</th></tr></thead>
+<tbody>
+<tr><td data-label="Claim of the theory (date written)">Both the project itself and how it proceeds are corrected by what is noticed while executing (11-29)</td><td data-label="Trail after that day">Of the 2,011 commits from 11-30 to 12-18, 807 changed what is made and how it is made together in one commit. On all 19 days on which how it is made was touched, what is made was touched too</td><td data-label="Result">Passes</td></tr>
+<tr><td data-label="Claim of the theory (date written)">Feedback is given to the way of doing things itself too (11-29)</td><td data-label="Trail after that day">The ledger of error types was changed 125 times. The plan for reviewing the rules and the cutting out of the core came in</td><td data-label="Result">Passes</td></tr>
+<tr><td data-label="Claim of the theory (date written)">Where to land is decided within the dialogue, so it is not decided beforehand (11-22)</td><td data-label="Trail after that day">Every attempt to draw a picture of the whole comes after 11-22</td><td data-label="Result">Passes</td></tr>
+<tr><td data-label="Claim of the theory (date written)">The four kinds of work are not read as the skeleton of a fixed procedure (12-10)</td><td data-label="Trail after that day">There are both places where a plan was written first and then carried out (the reading that goes forward in order) and places where the core was cut out afterward from the ledger of ways of seeing, which had been changed 769 times (the reading that goes back)</td><td data-label="Result">Undecided (both readings stand)</td></tr>
+<tr><td data-label="Claim of the theory (date written)">When the driving source is Love, the whole of it is Love-Driven Development (12-09)</td><td data-label="Trail after that day">It does not remain in the git records</td><td data-label="Result">Cannot be checked</td></tr>
+</tbody></table></div></div>
+
+<p>No claim failed. But many of the claims were written while looking at the work of these 42 days. That makes this test hard to fail. There is not yet a test that holds them against another project.</p>
+</div></details><details class="sec" id="2-setting-what-was-made-and-the-trail-of-thinking-down-onto-the-flow" open><summary><h2 class="sec-h2">2. Setting what was made, and the trail of thinking, down onto the flow</h2></summary><div class="secbody">
+
+
+<p>What was made in git in the 42 days is set down onto the flow diagram. pjdhiro sees what was made in git and the 42 days of work as follows.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's words (translated by Claude):</strong> What was made in git is the knowledge that design needs.<br>The symbolic information that was committed is what the way of designing needs, and I, its maker, am carrying out design at this very moment. Claude is the implementer of the way of designing.<br>It's confusing, but it is 100% project design. The commits, git, the content of the dialogue, what Claude generates, the inputs and the outputs and the results.<br>Is it project design as an object, or project design as execution? It's confusing, but if you can separate them, it is 100% material.</p>
+</blockquote>
+<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="Figure"><img src="../assets/img/ai-42days-flow-knowledge-en.svg" alt="The flow of project design with tags for the knowledge committed to git. The tags are placed where the green labels of the flow diagram are, with the date each came into git and the number of the chapter in the first note. The dashed tags are pjdhiro, who carries out design, and Claude, who implements the way of designing." style="width:100%" loading="lazy"><figcaption>Figure: setting the knowledge made in git down onto the flow diagram (the tags are placed where the green labels of the <a href="../reader/design-flow-en.html">flow diagram</a> are; the dates are the days each page came into git)</figcaption></figure>
+
+<div class="tablewrap"><table><tr><th>Part of the flow</th><th>Knowledge made in git (date it came in)</th><th>Chapter of the first note</th></tr><tr><td data-label="Part of the flow">Driving source</td><td data-label="Knowledge made in git (date it came in)">Love-Driven Development (from 11-07; the specification of the world), life's driving source (11-23)</td><td data-label="Chapter of the first note">0, 2</td></tr><tr><td data-label="Part of the flow">Self</td><td data-label="Knowledge made in git (date it came in)">What consciousness is (a premise; moved in on 11-07), what developmental stages are (11-07)</td><td data-label="Chapter of the first note">0, 2</td></tr><tr><td data-label="Part of the flow">Input of the self</td><td data-label="Knowledge made in git (date it came in)">What shikan is (11-25), what metacognition is (11-22)</td><td data-label="Chapter of the first note">2, 3</td></tr><tr><td data-label="Part of the flow">Processing of the self (head: information processing)</td><td data-label="Knowledge made in git (date it came in)">What thinking is (11-25), Kesson-Driven Thinking (a premise; 11-07), how words are misread by state of mind (12-02)</td><td data-label="Chapter of the first note">0, 2, 3</td></tr><tr><td data-label="Part of the flow">Processing of the self (heart: emotional processing)</td><td data-label="Knowledge made in git (date it came in)">What emotional processing is (12-04), what anxiety is and what psychological defense mechanisms are (11-12), what psychological safety is (11-07)</td><td data-label="Chapter of the first note">2, 4</td></tr><tr><td data-label="Part of the flow">Output of the self</td><td data-label="Knowledge made in git (date it came in)">What decision-making is (11-18), what ability is (11-26)</td><td data-label="Chapter of the first note">3</td></tr><tr><td data-label="Part of the flow">Analyze the current state</td><td data-label="Knowledge made in git (date it came in)">People Side of Current State Analysis (12-10; the cognitive and psychological side of information processing in Love-Driven Development)</td><td data-label="Chapter of the first note">5</td></tr><tr><td data-label="Part of the flow">Conceive, design</td><td data-label="Knowledge made in git (date it came in)">What conceiving is (11-28), what design is (11-29), designing how a project proceeds (12-06)</td><td data-label="Chapter of the first note">3, 4</td></tr><tr><td data-label="Part of the flow">Nesting (designing the way of designing)</td><td data-label="Knowledge made in git (date it came in)">The rules, the scripts for figures, the check of page types, the UML marks (12-09 to 18)</td><td data-label="Chapter of the first note">6</td></tr><tr><td data-label="Part of the flow">External / environment</td><td data-label="Knowledge made in git (date it came in)">The pages on the shelf of management studies and finance (11-19), what project management is (12-07), the AI society (12-09), what trust in knowledge is (12-08)</td><td data-label="Chapter of the first note">2, 4, 5</td></tr><tr><td data-label="Part of the flow">The whole (system)</td><td data-label="Knowledge made in git (date it came in)">Exploring Creation (a premise; 11-07), the pages on the shelf of numbers and rotation (11-19)</td><td data-label="Chapter of the first note">0, 3</td></tr><tr><td data-label="Part of the flow">Legend (circle = Being, arrow = Doing)</td><td data-label="Knowledge made in git (date it came in)">Something like the variables and functions of a class (12-09) → an attempt to write it in UML (12-17)</td><td data-label="Chapter of the first note">5, 6</td></tr></table></div>
+
+<p>Tags for the roles of pjdhiro and Claude were also placed on the diagram, in dashed lines. pjdhiro's tag is in the “self” part of the diagram.</p>
+<p>When what pjdhiro calls the “object” and the “execution” are separated, they come out as the next table. The legend of the flow diagram takes circles and boxes as Being, state and resource, and arrows as Doing, behavior and change. Matching the two to this legend is Claude's reading.</p>
+<div class="tablewrap"><table><tr><th></th><th>Project design as an object</th><th>Project design as execution</th></tr><tr><td data-label="">Content</td><td data-label="Project design as an object">The symbolic information that was committed: pages, definitions of concepts, figures, rules, checks</td><td data-label="Project design as execution">The 42 days of work: pjdhiro thinks, feels and judges, Claude generates, they talk, and commits are made</td></tr><tr><td data-label="">Matched to the legend</td><td data-label="Project design as an object">Circles and boxes (Being, state, resource)</td><td data-label="Project design as execution">Arrows (Doing, behavior, change)</td></tr><tr><td data-label="">Does it remain in git?</td><td data-label="Project design as an object">It remains (the content of the commits)</td><td data-label="Project design as execution">Traces remain (the dates, number, titles and order of the commits). What the person was thinking and feeling does not remain</td></tr></table></div>
+
+<p>About what does not remain in git, pjdhiro sees it as follows.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's words (translated by Claude):</strong> The only thing Claude doesn't know is what I was thinking and feeling during the chat. But it can be guessed from the flow of the dialogue sessions. After all, it is Claude that does the thinking on my behalf.<br>Claude's session logs are the thinking of the design.</p>
+</blockquote>
+<p>Claude has written a session record for each piece of work, in a local place that is not put into git. When those 1,048 records were placed on the parts of the flow, the divergences between Claude's recommendations and pjdhiro's judgment were frequent in conceiving, designing and the self, and infrequent in executing, analyzing the current state, and feedback / improvement. The table of the numbers is in Chapter 2 of the previous note, “<a href="ai-42days-2-en.html">Use AI's Weak Points and Write the Core Yourself</a>”.</p>
+</div></details><details class="sec" id="3-seeing-it-from-other-viewpoints" open><summary><h2 class="sec-h2">3. Seeing it from other viewpoints</h2></summary><div class="secbody">
+
+
+<p>The 42 days can be looked at from any number of viewpoints, each showing one aspect. Besides the flow diagram, the three notes used the viewpoints of UML (Chapter 5 of the first note), agile (Chapter 6 of the first note), divergence and convergence (Chapter 1 of the second note), and effectuation (Chapter 1 of the first note and Chapter 1 of the second note). This chapter puts the principles of effectuation together in one table and also looks from design thinking. It also lines up viewpoints that can be seen from the documents of the repo.</p>
+<p>The ways of doing things and the concepts that the site writes about were also held against the trail of the 42 days. Examples are the five principles of effectuation, and the provisional definition of project design as an activity of remaking while proceeding.</p>
+<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="The base is “the flow of project design” (copied from the version of 2026-12-18)"><img src="../assets/img/ai-42days-flow-concepts-en.svg" alt="The diagram of the flow of project design with the names of the ways of doing things and concepts that correspond to it" loading="lazy"><figcaption>The base is “the flow of project design” (copied from the version of 2026-12-18; the words on the nesting tag follow the present diagram). The tags are shortened words from the pages of the site. Where they are placed is Claude's reading.</figcaption></figure>
+
+<p>pjdhiro also sees the 42 days of work from the viewpoint of effectuation.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's words (translated by Claude):</strong> My work this time is something that could also be called a design version of effectuation.</p>
+</blockquote>
+<p>Effectuation is a theory put together from research on how expert entrepreneurs decide, and it has five principles. The five are the “bird in hand”, which starts from the means one has at hand; “affordable loss”, which does not stake more than one can afford to lose; the “crazy quilt”, which joins with partners early on; “lemonade”, which turns surprises into opportunities; and the “pilot in the plane”, which puts effort into what one can control.</p>
+<p>In the site's UML diagrams (UML is a standard way of drawing how a program is put together), the page “<a href="../reader/psyche-effectuation-en.html">The Fine-Grained Knowledge It Takes to Put Effectuation into Practice</a>” has six operations: the five principles with “why do it?” added. The pages each operation relies on are shown in the diagram with «use» lines.</p>
+<p>Held against the trail of the 42 days, they come out as follows.</p>
+<div class="tablewrap"><table><tr><th>Operation</th><th>Trail of the 42 days</th><th>Pages it relies on («use»)</th></tr><tr><td data-label="Operation">Why do it?</td><td data-label="Trail of the 42 days">Love, the driving source, was written (the Love-Driven Development reader was changed 355 times on November 9–23)</td><td data-label="Pages it relies on («use»)">What shikan is</td></tr><tr><td data-label="Operation">Bird in hand</td><td data-label="Trail of the 42 days">It was started by merging the four sites at hand into one</td><td data-label="Pages it relies on («use»)">Using an AI sounding board for research, and 2 others</td></tr><tr><td data-label="Operation">Affordable loss</td><td data-label="Trail of the 42 days">The four repos were kept private instead of being deleted. Only the core was written by the person</td><td data-label="Pages it relies on («use»)">People Side of Current State Analysis; designing the way forward from members' developmental stages; and 3 others</td></tr><tr><td data-label="Operation">Crazy quilt</td><td data-label="Trail of the 42 days">pjdhiro worked with Claude, and also asked outside AIs for reviews</td><td data-label="Pages it relies on («use»)">Designing how a project proceeds, and 3 others</td></tr><tr><td data-label="Operation">Lemonade</td><td data-label="Trail of the 42 days">AI's weak points were turned to use. Errors were gathered into types, and the ledger was changed 125 times</td><td data-label="Pages it relies on («use»)">How to analyze the current state; designing how a project proceeds; and 7 others</td></tr><tr><td data-label="Operation">Pilot in the plane</td><td data-label="Trail of the 42 days">Instead of AI's output, which cannot be fully controlled, effort was put into the rules and checks</td><td data-label="Pages it relies on («use»)">How to analyze the current state; designing how a project proceeds; and 3 others</td></tr></table></div>
+
+<p>In design thinking, empathy is the entrance. pjdhiro also sees the 42 days of work from the viewpoint of design thinking. pjdhiro explains the “witness” in the next words as “an I that only watches, like the I that is watching a dream in sleep”. Shikan (stopping and seeing) is stilling the mind and seeing things as they are.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's words (translated by Claude):</strong> I look at myself empathically, by the method of shikan. By treating everything other than the witness as an object.</p>
+</blockquote>
+<p>When the site's trail is lined up by date, it comes out as follows.</p>
+<div class="tablewrap"><table><tr><th>Date</th><th>Trail</th></tr><tr><td data-label="Date">11-14</td><td data-label="Trail">The view of shikan was added to the Love-Driven Development reader</td></tr><tr><td data-label="Date">11-17</td><td data-label="Trail">The page “<a href="../reader/empathy-en.html">What Is Empathy</a>” came in</td></tr><tr><td data-label="Date">11-25</td><td data-label="Trail">The page “<a href="../reader/shikan-en.html">What Is Shikan (Calming and Insight)</a>” came in</td></tr><tr><td data-label="Date">12-12</td><td data-label="Trail">At the beginning of <a href="../reader/psyche-asis-en.html">People Side of Current State Analysis</a>, it was written that this method is also pjdhiro's way of doing what design thinking calls empathy</td></tr><tr><td data-label="Date">12-18</td><td data-label="Trail">The page “<a href="../reader/witness-en.html">What Is the Witness</a>” was put together. In its class diagram it was written that the witness itself does not become an object</td></tr></table></div>
+
+<p>When the documents of the repo (plans, rules, tools, research records) are read by date, other viewpoints are found too.</p>
+<div class="tablewrap"><table><tr><th>Viewpoint</th><th>Trail that can be seen by date</th></tr><tr><td data-label="Viewpoint">Rules gradually harden</td><td data-label="Trail that can be seen by date">A rule was first written as a sentence, then a sentence for checking it was added, and last it was made into a mechanism that stops Claude's work (a hook). One of those mechanisms came in on 11-10, and three in the days 12-14 to 16</td></tr><tr><td data-label="Viewpoint">The widening of outside eyes</td><td data-label="Trail that can be seen by date">A weekly review on 11-10, a review by another AI (Fable) on 11-17, a tool for asking ChatGPT for reviews on 12-01, measurement of note (a blogging service) and of search on 12-13, a reservation book for ChatGPT reviews on 12-18</td></tr><tr><td data-label="Viewpoint">Steps of checking against sources</td><td data-label="Trail that can be seen by date">On the site of Exploring Creation, the checking deepened from an LLM's answer → secondary literature → the text of the original source → the person judging that it is a typical example (11-08 to 11, 12-03, 12-09 to 10)</td></tr><tr><td data-label="Viewpoint">A cycle of cutting apart (adapting to the environment of how much AI can read at once)</td><td data-label="Trail that can be seen by date">The rules were divided each time they grew long (11-08, 11-10, 11-19, 12-01, 12-16). An upper limit on the number of characters was set the fifth time</td></tr><tr><td data-label="Viewpoint">Two cycles of different speeds</td><td data-label="Trail that can be seen by date">The pages that summarize the theory (the wiki) were remade about 80 times on 11-16 to 17, following the changes to Love-Driven Development. From 11-24 this was made once a week</td></tr><tr><td data-label="Viewpoint">Putting away without deleting</td><td data-label="Trail that can be seen by date">Material from before the 42 days (about 700 research records and about 200 wiki pages of Exploring Creation, and the mechanisms of What Is Consciousness and Kesson-Driven Thinking) was not deleted but tagged “not in use now”</td></tr><tr><td data-label="Viewpoint">Keeping what could not be written</td><td data-label="Trail that can be seen by date">On 12-17, the places that could not be written as classes were recorded, and on 12-18 the research for “Connecting the Self to the Language of Computer Science” began. On 12-16, the history of the marks that had been thrown away was kept</td></tr></table></div>
+
+<p>Each viewpoint is one side of the 42 days. It can be read that Claude was running the writing, the checking against things, and the gathering of errors into types and fixing them. In what to take as the scope, how to put it together and where to place it, pjdhiro's judgment often parted from Claude's recommendation (Chapter 2 of the second note).</p>
+</div></details><details class="sec" id="conditions-under-which-this-use-works" open><summary><h2 class="sec-h2">Conditions under which this use works</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="when-an-ai-uses-this-page" open><summary><h2 class="sec-h2">When an AI uses this page</h2></summary><div class="secbody">
+
+
+<p><a id="ks-ai"></a>This page can also be given to an AI to read. <a class="info-i" href="#ks-ai-howto" aria-label="About having an AI read this page"></a></p>
+<details id="ks-ai-howto" data-peek hidden><summary>Having an AI read this page</summary>
+
+<p>For example, you might hand the URL or the manuscript of this page to Claude or ChatGPT and have it act as a partner for putting together, with AI, how your own project proceeds. What the AI should keep to when it does is taken from the text and listed in the next fold.</p>
+</details>
+
+<details class="acc"><summary>What the AI should keep to</summary>
+
+<h4 id="when-to-use-it">When to use it</h4>
+<ul>
+<li>When someone wants to work with AI to make the very way their project proceeds</li>
+<li>When someone is unsure how to divide what to leave to AI from what to write themselves</li>
+</ul>
+<h4 id="do-not-merge-them-into-one">Do not merge them into one</h4>
+<ul>
+<li>This is one case. Do not average it out, and do not read it as a procedure that fits everyone or as a recommended method</li>
+<li>Whether the 42 days of work were design is placed as pjdhiro's question. Do not settle it with an AI's reading</li>
+</ul>
+<h4 id="what-to-return">What to return</h4>
+<ul>
+<li>Present any placing on the flow diagram or on a viewpoint as the AI's reading, and leave the deciding to the person</li>
+<li>Do not make up and add frameworks or names that have no grounds in the original sources or the person's records</li>
+</ul>
+<h4 id="keep-pjdhiros-words-apart-from-the-ais-explanation">Keep pjdhiro's words apart from the AI's explanation</h4>
+<ul>
+<li>The cards marked “pjdhiro's words (translated by Claude):” are pjdhiro's own words. The other sentences are explanation written by Claude</li>
+<li>Do not write the AI's summary back as the person's words</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="related-pages" open><summary><h2 class="sec-h2">Related pages</h2></summary><div class="secbody">
+
+
+<p><a id="ks-links"></a>The 42 days of AI collaboration are divided into three notes.</p>
+<div class="reader-linkcards reader-linkcards--indent">
+<a class="reader-linkcard glow-link" href="ai-42days-1-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/ai-42days-1-en.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 Days of AI Collaboration, the Record: Designing the Way to Design a Project</span><span class="reader-linkcard__sub">Follows the course of the 42 days, period by period, placed on the flow diagram.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-1-en.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="ai-42days-2-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/ai-42days-2-en.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 Days of AI Collaboration, the Approach: Use AI's Weak Points and Write the Core Yourself</span><span class="reader-linkcard__sub">How comprehension debt was handled, and six ways of turning AI's weak points to use.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2-en.html</span></span>
+</a>
+</div>
+
+<p>Other notes on ways of collaborating with AI are listed on the guide page.</p>
+<div class="reader-linkcards reader-linkcards--indent">
+<a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/shelf-ai-collab-en.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: Contents</span><span class="reader-linkcard__sub">A list of notes on how pjdhiro and an AI have worked together in the project of building the site for Project Design Theory.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html</span></span>
+</a>
+</div>
+
+</div></details><details class="sec" id="sources" open><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+
+
+<p>These are the pages and records of the site that this page draws on. The numbers were counted from the repo's git records and from its rules and ledgers (in Japanese).</p>
+<ul>
+<li><a href="../reader/design-flow-en.html">The Flow of Project Design: a flow from the self, through the work, out to the environment</a></li>
+<li><a href="../reader/love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a></li>
+<li><a href="../reader/site-uml-en.html">Connecting This Site to UML</a></li>
+<li><a href="../reader/psyche-effectuation-en.html">The Fine-Grained Knowledge It Takes to Put Effectuation into Practice</a></li>
+<li><a href="../reader/empathy-en.html">What Is Empathy</a></li>
+<li><a href="../reader/shikan-en.html">What Is Shikan (Calming and Insight)</a></li>
+<li><a href="../reader/psyche-asis-en.html">People Side of Current State Analysis: Five Views of the Mind (one case from pjdhiro's practice)</a></li>
+<li><a href="../reader/witness-en.html">What Is the Witness?</a></li>
+<li><a href="https://github.com/uminomae/project-design-theory">The repo of Project Design Theory (git records, rules, ledgers)</a></li>
+</ul>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="This series"><p class="reader-trail__row"><span class="reader-trail__label">This series</span><a class="reader-trail__up" href="shelf-ai-collab-en.html">Ways of Collaborating with AI: Contents</a><a class="reader-trail__prev" rel="prev" href="ai-42days-2-en.html">← Previous：42 Days of AI Collaboration, the Approach: Use AI&#x27;s Weak Points and Write the Core Yourself</a><a class="reader-trail__next" rel="next" href="ai-ojt-en.html">Next：On-the-Job Training for AI: A Seven-Week Case Study of Putting the Facade Pattern Way of Working into Words →</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="../reader/love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a> ・
+                <a href="shelf-ai-collab-en.html">Ways of Collaborating with AI: Contents</a> ・
+                <a href="ai-42days-3.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

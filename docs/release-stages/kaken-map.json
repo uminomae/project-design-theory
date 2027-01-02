@@ -1,6 +1,6 @@
 {
  "counts": {
-  "pages": 465,
+  "pages": 611,
   "mapped_pages": 148,
   "sho": 296,
   "touched": 44,
@@ -8,7 +8,7 @@
   "chu_touched": 19,
   "dai": 13,
   "dai_touched": 8,
-  "unmapped_n": 317
+  "unmapped_n": 463
  },
  "dai": [
   {
@@ -2660,6 +2660,6 @@
   "stage-descriptions": "クック＝グロイターの段階の記述",
   "structural-similarity": "構造類似とは",
   "blind-men-elephant": "群盲象を評すとは",
-  "saintification": "聖人化：良い意味だけが残った言葉を集める"
+  "saintification": "聖人化：良い意味だけで使われる言葉を集める"
  }
 }

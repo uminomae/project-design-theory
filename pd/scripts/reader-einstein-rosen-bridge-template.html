@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 einstein-rosen-bridge-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="pd-dita-note" content="読む：物理の考えを五段で説明し、「このサイトで、この話を使っているところ」で使い所を添える">
     <title>アインシュタイン＝ローゼン橋とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="アインシュタイン＝ローゼン橋（ワームホール）を、アインシュタインとローゼンの 1935 年の論文（二枚のシートをつなぐ「橋」で粒子を描く）、キャロルの一般相対論の講義ノート（シュヴァルツシルト解を延ばすと現れるもう一つの外側・喉はすぐ閉じて渡れない・理想化した解での話で星の崩壊では現れない）、マルダセナとサスキンドの 2013 年の論文（エネルギーの条件の下で通れない・ER＝EPR の予想）、ガオとジャフェリスとウォールの 2016 年の論文（両側を適切な相互作用でつなぐと通れる例）の原典で読み、教科書・来歴・研究の一線・たとえを分けて置く独立ページ。">
@@ -89,6 +92,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="einstein-rosen-bridge.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="einstein-rosen-bridge-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

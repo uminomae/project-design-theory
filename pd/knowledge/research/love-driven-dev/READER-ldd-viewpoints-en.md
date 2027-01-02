@@ -8,7 +8,7 @@ date: 2026-12-13
 <div class="reader-lead glow-card" id="ldv-gist"><span class="reader-lead__label">In short</span>
 <p>This page looks at the view of Love-Driven Development from the side of five fields. Claude has put together pjdhiro's view and set it beside the original sources.</p>
 <p>Question: Seen from other fields, where does the view of Love-Driven Development look close, and where does it look different?</p>
-<p>Answer for now: From all five, what looks close is turning first to relations and the field, before the finished form. Differences are starting to show as well.</p>
+<p>Answer for now: In education and computer science, what looks close is turning to how people relate, before the finished thing. In philosophy and Zen, it is seeing that what has been divided is not apart; in mathematics, that the boundary appears afterwards. Differences are starting to show as well. The comparison with Zen is still in progress.</p>
 <p>Outline: The page goes through education, computer science, philosophy, Zen and mathematics, and in each chapter sets that field's ideas beside this view.</p>
 </div>
 
@@ -27,7 +27,7 @@ date: 2026-12-13
 </ul>
 </div>
 
-This page is the chapters "Seen from education", "Seen from computer science", "Seen from philosophy", "Seen from Zen", "Seen from mathematics" of Part 8 of the reader below, "What I Want to Call Love-Driven Development β", moved to a separate page. The surrounding context can be read on the original page.
+This page is the chapter "Seen from five viewpoints (education, computer science, philosophy, Zen, mathematics)" of Part 7 of the reader below, "What I Want to Call Love-Driven Development β", moved to a separate page. The surrounding context can be read on the original page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="love-driven-dev-en.html">
@@ -120,7 +120,7 @@ Both, while changing the form (the way development and operations cooperate, the
 
 Let us think about it as a thought experiment (Claude's reading).
 
-First, the organization in the shape of Love-Driven Development is described in three points in the words of this reader. First, rather than fitting into the boxes of roles, people gather when needed and come apart when their task is done, like vortices swirling in the [field](ldd-creation-en.html#ldd-field). Second, what moves people is [signals of trust](love-driven-dev-en.html#ldd-signals) rather than instructions or evaluations. Third, people of different standing can voice their differences and bring them up against each other. The edge of the five stages of creation, the border where heterogeneous things meet and collide, is out in the open, not hidden.
+First, the organization in the shape of Love-Driven Development is described in three points in the words of this reader. First, rather than fitting into the boxes of roles, people gather when needed and come apart when their task is done, like vortices swirling in the [field](ldd-creation-en.html#ldd-field). Second, what moves people is [signals of trust](survival-trust-signals-en.html#ldd-signals) rather than instructions or evaluations. Third, people of different standing can voice their differences and bring them up against each other. The edge of the five stages of creation, the border where heterogeneous things meet and collide, is out in the open, not hidden.
 
 Following Conway's view, the information system that results reflects this shape.
 
@@ -147,7 +147,7 @@ In 2016, Colfer and Baldwin brought together 142 studies. Among studies describi
 
 Many of the four forms have until now been hard to build because the work was heavy. There are experiments in which tasks were finished faster with AI assistance. What they measured was the time taken for the task as a whole, but the work of reading and understanding and the work of writing and rewriting might also be lowered with AI.
 
-- One shared field: even if everyone sees the same thing, if the words and assumptions differ by department, it cannot be read. Open collaborative projects such as open source were also mostly software, and working directly on the code in progress required the knowledge to read and understand it. In a study that brought AI assistance into a customer support desk, those who improved most were the less experienced people. The authors read this as AI perhaps spreading the hard-to-put-into-words knowledge of skilled people to new people. If AI rephrases and summarizes, the range of people who can understand the work in progress might widen to beyond the specialty.
+- One shared field: even if everyone sees the same thing, if the words and assumptions differ by department, it cannot be read. The open collaborative projects that Colfer and Baldwin looked at were also mostly software, and working directly on the code in progress required the knowledge to read and understand it. In a study that brought AI assistance into a customer support desk, those who improved most were the less experienced people. The authors read this as AI perhaps spreading the hard-to-put-into-words knowledge of skilled people to new people. If AI rephrases and summarizes, the range of people who can understand the work in progress might widen to beyond the specialty.
 - Parts that are born and come apart, and seams that can be decided again: making parts and throwing them away, and changing the way of connecting and rewriting both sides, take the work of writing code. There is an experiment in which programmers using AI assistance finished the same task much faster. If the work of rewriting goes down, there is less reason to keep things in a form that cannot be moved once decided.
 - Records for learning, and notices visible to everyone: for everyone to learn what happened takes the work of reading and summarizing many records. Here too, AI seems able to lower the work of reading.
 
@@ -217,7 +217,7 @@ Sources: Testing mirroring: A. MacCormack, C. Baldwin, J. Rusnak (2012) "Explori
 
 <!--REF:Computer science-->
 
-Sources: Exceptions to mirroring: L. J. Colfer, C. Y. Baldwin (2016) "The mirroring hypothesis: theory, evidence, and exceptions", *Industrial and Corporate Change* 25(5) (the publisher's version is paywalled; checked against the text of [working paper 16-124](https://www.hbs.edu/ris/Publication%20Files/16-124_7ae90679-0ce6-4d72-9e9d-828872c7af49.pdf); pages are those of the working paper). The 142 studies and the 70%, 22% and 8% of descriptive studies of companies and industries are on p.3; that 56% of descriptive studies of open collaborative projects do not support it is on p.4 (the breakdown of the 10 that do not support it, such as short, close collaboration by temporary groups and core developers who work on many parts, is Table 6 of the published version); work in progress being visible and workable ("actionable transparency") is on p.37; coordination through the work in progress itself ("stigmergy") is on p.39.
+Sources: Exceptions to mirroring: L. J. Colfer, C. Y. Baldwin (2016) "The mirroring hypothesis: theory, evidence, and exceptions", *Industrial and Corporate Change* 25(5) (the publisher's version is paywalled; checked against the text of [working paper 16-124](https://www.hbs.edu/ris/Publication%20Files/16-124_7ae90679-0ce6-4d72-9e9d-828872c7af49.pdf); pages are those of the working paper). The 142 studies and the 70%, 22% and 8% of descriptive studies of companies and industries are on p.3; that 56% of descriptive studies of open collaborative projects do not support it is on p.4 (the breakdown of the 10 that do not support it, such as short, close collaboration by temporary groups and core developers who work on many parts, is Table 6); work in progress being visible and workable ("actionable transparency") is on p.37; coordination through the work in progress itself ("stigmergy") is on p.39.
 
 <!--REF:Computer science-->
 
@@ -267,13 +267,19 @@ Philosophy, too, has currents that do not cut knowing off from action, and curre
 
 <strong>pjdhiro's view (translated by Claude):</strong> They are references for explaining my experience, not proof that my experience is right. I think I am taking the stance of presenting a hypothesis that my experience might be useful to you as well, and that its verification is something found in your own practice. Roughly speaking, I am just introducing myself: this is what I am like.
 
-This stance is close to the current of philosophy called pragmatism. In an 1878 paper, Peirce treated belief as something that sets up in us a rule of action, that is, a habit. And he wrote that our idea of an object is the whole of our idea of the effects, which might conceivably have practical bearings, that the object is conceived to have. In his lectures of 1906–1907 (published as a book in 1907), James named Peirce's paper as the origin of this idea, and called the method not a particular result but an attitude of orientation: the attitude of looking away from first principles and looking towards results and facts. He also wrote that truth is not a property that belongs to an idea, but a process in which it comes to be verified through events.
+This stance is close to the current of philosophy called pragmatism.
 
-In a paper of the year before, 1877, Peirce wrote that the irritation of doubt causes inquiry, and that the object of inquiry is to settle opinion. This reader has valued holding questions that are not yet solved without hurrying to settle them. pjdhiro sees these two as compatible, because after a question of inquiry has arisen, one may hold it for a long time.
-
-Dewey's view, that perplexity guides thinking, was seen in the column "[Types of thinking, and design rules](ldd-input-en.html#ldd-thinking)". Peirce's creative love and abduction can be read on the separate page "[Peirce's creative love, and abduction](peirce-love-abduction-en.html)".
+In an 1877 paper, Peirce wrote that the irritation of doubt causes inquiry, and that the object of inquiry is to settle opinion. This reader has valued holding questions that are not yet solved without hurrying to settle them. pjdhiro sees these two as compatible, because after a question of inquiry has arisen, one may hold it for a long time.
 
 The closeness to the Eastern classics is looked at in the fourth section of this chapter, "[In the Eastern classics](#ldd-east-classics)".
+
+<details><summary>More — what Peirce and James wrote</summary>
+
+In an 1878 paper, Peirce treated belief as something that sets up in us a rule of action, that is, a habit. And he wrote that our idea of an object is the whole of our idea of the effects, which might conceivably have practical bearings, that the object is conceived to have. In his lectures of 1906–1907 (published as a book in 1907), James named Peirce's paper as the origin of this idea, and called the method not a particular result but an attitude of orientation: the attitude of looking away from first principles and looking towards results and facts. He also wrote that truth is not a property that belongs to an idea, but a process in which it comes to be verified through events.
+
+Dewey's view, that perplexity guides thinking, is in the column "[Types of thinking, and design rules](ldd-input-en.html#ldd-thinking)". Peirce's creative love and abduction can be read on the separate page "[Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love](peirce-love-abduction-en.html)".
+
+</details>
 
 <details><summary>Sources</summary>
 
@@ -299,13 +305,11 @@ Sources: William James, *Pragmatism: A New Name for Some Old Ways of Thinking*, 
 
 <strong>pjdhiro's question (translated by Claude):</strong> James's unity of subject and object and Nishida Kitarō's seem to be saying the same thing.
 
-He went on to add where he thinks misunderstanding is likely.
+pjdhiro went on to add where misunderstanding seems likely.
 
 <strong>pjdhiro's view (translated by Claude):</strong> I think there are words like fusion of subject and object, or similar words, but I don't understand them in detail as philosophical terms. I do think misunderstandings are common about these points: that it is non-dual; that what is called pure experience rises up like a vortex between the waves; and that once you include the field behind the vortex, such as the sea and the wind that give rise to the waves, subject and object are hard to separate.
 
-Neither of them sets the seeing self and the seen thing apart from the start. In a 1904 paper, James argued that if we suppose the world has only one primal stuff and call it "pure experience", knowing can be explained as a relation between portions of it. He gave the image of the experience of one room that stands at the crossing of two lines, the history of a thing and the history of a mind, and is counted twice. He also wrote that the experience of the present field is not yet either subject or object. In *An Inquiry into the Good* (1911), Nishida Kitarō called pure experience the experience of the instant of seeing a colour or hearing a sound, when there is not yet subject or object. He also included experiences that go on with attention held on things, such as climbing a cliff with all one's might, or a musician playing a piece he knows well. In this book, Nishida cites by name another paper of James's from the same year, "A World of Pure Experience". "Unity of subject and object" (*shukaku gōitsu*) is Nishida's phrase.
-
-Neither of them writes of pure experience as something that originally has no distinctions. Nishida writes that experience has distinctions in itself. James supposes an experience that is pure in the literal sense, like that of a newborn baby or of someone half asleep, and writes that there its phases interpenetrate, and it is both one and many, only that the points of distinction and of sameness have not yet been grasped.
+Neither of them sets the seeing self and the seen thing apart from the start.
 
 There are differences, too. James did not set the world on a single foundation, and took the transitions that connect one experience to another as real in themselves. Nishida saw the universe as the activity of a single reality, and took opposition and unity as two sides of the same thing.
 
@@ -313,11 +317,23 @@ Laid over this page's image, Nishida's single reality looks close to the field, 
 
 At the end of *An Inquiry into the Good*, Nishida also sees love as the unity of subject and object. To love a thing is to cast off the self and become one with the other; to love a flower is to become one with the flower, he writes. And he continues that to know a thing, one must love it.
 
-The Japanese philosopher Watsuji Tetsurō, too, looked at people from a starting point that does not first divide subject and object. In the manuscript of a paper later collected in *Fūdo* (Climate and Culture), Watsuji writes that the "feeling" of feeling cold is not a single point that enters into a relation towards the cold air, but is itself already a relation. To divide "we" and "the cold air" as existing separately on their own is "a misunderstanding", he says; when we feel the cold, we already dwell under the cold outside and have gone out into the cold (translated by Claude).
+The Japanese philosopher Watsuji Tetsurō, too, looked at people from a starting point that does not first divide subject and object. Watsuji's climate looks at people including the field, such as the weather and the land. This looks close to what was in pjdhiro's view: once you include the field behind the vortex, such as the sea and the wind, subject and object are hard to separate. Seeing the between of person and person as something that can be one while being apart also looks close to this page's view that what we divide and name is not apart.
+
+<details><summary>More — how the two wrote of pure experience</summary>
+
+In a 1904 paper, James argued that if we suppose the world has only one primal stuff and call it "pure experience", knowing can be explained as a relation between portions of it. He gave the image of the experience of one room that stands at the crossing of two lines, the history of a thing and the history of a mind, and is counted twice. He also wrote that the experience of the present field is not yet either subject or object. In *An Inquiry into the Good* (1911), Nishida Kitarō called pure experience the experience of the instant of seeing a colour or hearing a sound, when there is not yet subject or object. He also included experiences that go on with attention held on things, such as climbing a cliff with all one's might, or a musician playing a piece he knows well. In this book, Nishida cites by name another paper of James's published in 1904, "A World of Pure Experience". "Unity of subject and object" (*shukaku gōitsu*) is Nishida's phrase.
+
+Neither of them writes of pure experience as something that originally has no distinctions. Nishida writes that experience has distinctions in itself. James supposes an experience that is pure in the literal sense, like that of a newborn baby or of someone half asleep, and writes that there its phases interpenetrate, and it is both one and many, only that the points of distinction and of sameness have not yet been grasped.
+
+</details>
+
+<details><summary>More — how Watsuji Tetsurō wrote of "feeling" and "between"</summary>
+
+In the manuscript of a paper later collected in *Fūdo* (Climate and Culture), Watsuji writes that the "feeling" of feeling cold is not a single point that enters into a relation towards the cold air, but is itself already a relation. To divide "we" and "the cold air" as existing separately on their own is "a misunderstanding", he says; when we feel the cold, we already dwell under the cold outside and have gone out into the cold (translated by Claude).
 
 In the manuscript of *Ethics as the Study of Man* (*Ningen no gaku to shite no rinrigaku*), he starts from the fact that the word *ningen* (human being) has been used in the double sense of the world of people and of a person. The between of thing and thing is distance; remove the distance and the between disappears too. By contrast, he writes that the between of person and person "can be at once a separation of distance and a unity without separation" (translated by Claude). The between here does not mean space, but intercourse and living relationship.
 
-Watsuji's climate looks at people including the field, such as the weather and the land. This looks close to what was in pjdhiro's view: once you include the field behind the vortex, such as the sea and the wind, subject and object are hard to separate. Seeing the between of person and person as something that can be one while being apart also looks close to this page's view that what we divide and name is not apart.
+</details>
 
 <details><summary>In detail: where do James and Nishida part?</summary>
 
@@ -361,7 +377,7 @@ On existentialism too, pjdhiro sees that this theory has that viewpoint.
 
 <strong>pjdhiro's view (translated by Claude):</strong> This theory does have an existentialist viewpoint. Placing it from that viewpoint might be easy to understand for people who like philosophy.
 
-On the other hand, he also sees the question at the opening of this reader and the question of existentialism as out of line with each other.
+On the other hand, pjdhiro also sees the question at the opening of this reader and the question of existentialism as out of line with each other.
 
 <strong>pjdhiro's view (translated by Claude):</strong> There was a period when I explored existential questions, but I also think they are out of line with this question.
 
@@ -369,11 +385,17 @@ Existentialism is not the name of one school. The entry on existentialism in the
 
 The entry introduces the idea that existence precedes essence as one that began with Heidegger and was restated by Sartre. It is the idea that a person is not determined by an essence given in advance, and keeps making themselves through choices within situations. According to this entry, what existentialism asks about is the freedom and responsibility of a person who makes themselves in this way, meaninglessness, anxiety, death and authenticity.
 
-What the two questions at the opening, "What drives us to do projects?" and "Why do we try to become something different from what we were?", ask about is what drives that movement, and why. Where they overlap is that the "try to become" of the second question overlaps with the idea of continuing to make oneself. This reader has seen the driving source as something a person cannot consciously place first, but which may have been placed first unconsciously ([Is Love-Driven Development the name of a method?](ldd-concept-en.html#ldd-development-name)). In wording, this points in the opposite direction from the idea of making oneself through choices. However, the same entry also arranges existentialism as something that does not deny facticity, such as the body and desires and the social and historical context, but questions things anew while bound by it. pjdhiro's view, that what had been placed first becomes, in the eyes of others, the person's own fault, can also be read as looking at the same scene from the other side as the existentialist view that assigns responsibility to choice.
+What the two questions at the opening of the original reader ([What I Want to Call Love-Driven Development](love-driven-dev-en.html)), "What drives us to do projects?" and "Why do we try to become something different from what we were?", ask about is what drives that movement, and why. Where they overlap is that the "try to become" of the second question overlaps with the idea of continuing to make oneself.
 
-What looks close is the view of anxiety. In *The Concept of Anxiety* (1844), Kierkegaard distinguished anxiety from fear. Fear and things like it are directed at something definite. Anxiety, he writes, is freedom's actuality as the possibility of possibility. He also says that anxiety is a sympathetic antipathy and an antipathetic sympathy. In Chapter 5 at the end of the same book, "Anxiety as Saving through Faith", he discusses learning from anxiety through faith, and makes learning to be anxious an adventure that everyone must go through, so as not to perish either by never having been anxious or by sinking into anxiety. And he writes that whoever has learned to be anxious in the right way has learned the highest thing.
+This reader has seen the driving source as something a person cannot consciously place first, but which may have been placed first unconsciously ([Is Love-Driven Development the name of a method?](ldd-concept-en.html#ldd-development-name)). In wording, this points in the opposite direction from the idea of making oneself through choices. However, the same entry also arranges existentialism as something that does not deny facticity, such as the body and desires and the social and historical context, but questions things anew while bound by it. pjdhiro's view, that what had been placed first becomes, in the eyes of others, the person's own fault, can also be read as looking at the same scene from the other side as the existentialist view that assigns responsibility to choice.
 
-This reader has seen anxiety not as something to erase or calm, but as an important emotion ([What is anxiety?](love-driven-dev-en.html#ldd-uncertain)). Kierkegaard's view of anxiety as something to be learned looks close to that.
+What looks close is the view of anxiety. This reader has seen anxiety not as something to erase or calm, but as an important emotion ([What is anxiety?](love-driven-dev-en.html#ldd-uncertain)). Kierkegaard's view of anxiety as something to be learned looks close to that.
+
+<details><summary>More — how Kierkegaard wrote of anxiety</summary>
+
+In *The Concept of Anxiety* (1844), Kierkegaard distinguished anxiety from fear. Fear and things like it are directed at something definite. Anxiety, he writes, is freedom's actuality as the possibility of possibility. He also says that anxiety is a sympathetic antipathy and an antipathetic sympathy. In Chapter 5 at the end of the same book, "Anxiety as Saving through Faith", he discusses learning from anxiety through faith, and makes learning to be anxious an adventure that everyone must go through, so as not to perish either by never having been anxious or by sinking into anxiety. And he writes that whoever has learned to be anxious in the right way has learned the highest thing.
+
+</details>
 
 <details><summary>Sources</summary>
 
@@ -389,7 +411,7 @@ Sources: Søren Kierkegaard, *Begrebet Angest* (The Concept of Anxiety), 1844. C
 
 ### <span class="toc-sec"></span>In the Eastern classics
 
-<a id="ldd-east-classics"></a>Taking pragmatism as knowing within action, pjdhiro has also turned his eyes to the Eastern classics.
+<a id="ldd-east-classics"></a>Taking pragmatism as knowing within action, pjdhiro has also turned to the Eastern classics.
 
 <strong>pjdhiro's view (translated by Claude):</strong> If pragmatism means knowing within action, then the Yangming school's unity of knowledge and action is close too. I like the Yangming school better. I'm not good with ritual things or formal things. I like the *Doctrine of the Mean* and the *Great Learning*. Laozi and Zhuangzi too.
 
@@ -397,39 +419,59 @@ Here, the three that were named, the Yangming school's unity of knowledge and ac
 
 #### The Yangming school's unity of knowledge and action
 
-The words of Wang Yangming of the Ming dynasty remain in the *Chuanxi lu* (Instructions for Practical Living), recorded by his disciples. The unity of knowledge and action appears in the exchange with his disciple Xu Ai seen at the head of the chapter. After answering that to know and not to do is simply not yet to know, Wang Yangming cites the phrase from the *Great Learning*, as when we hate a bad smell, and as when we love a beautiful colour, and says that seeing the beautiful colour belongs to knowing and loving it belongs to doing, but that when one sees it, one already loves it. He also says that to know pain, one must oneself have been in pain. And he restates it: knowing is the beginning of doing, and doing is the completion of knowing.
+The words of Wang Yangming of the Ming dynasty remain in the *Chuanxi lu* (Instructions for Practical Living), recorded by his disciples. The unity of knowledge and action appears in the exchange with his disciple Xu Ai seen at the head of the chapter.
+
+In not cutting knowing off from action, Wang Yangming looks close to Peirce and James. What looks different is the direction. Pragmatism was an inquiry that checks things in the experience to come. Wang Yangming's unity of knowledge and action speaks of returning to "the original substance of knowing and doing", before it is separated by selfish desires.
+
+<details><summary>More — how the exchange on the unity of knowledge and action goes on, and on form</summary>
+
+After answering that to know and not to do is simply not yet to know, Wang Yangming cites the phrase from the *Great Learning*, as when we hate a bad smell, and as when we love a beautiful colour, and says that seeing the beautiful colour belongs to knowing and loving it belongs to doing, but that when one sees it, one already loves it. He also says that to know pain, one must oneself have been in pain. And he restates it: knowing is the beginning of doing, and doing is the completion of knowing.
 
 Wang Yangming does not forbid speaking of knowing and doing separately. He sees it as a way of speaking that made up for a one-sidedness: to people who act without thinking, one speaks of knowing, and to people who only think and do not act, one speaks of doing. People today wait to know first and then act, so they never act all their lives and never know all their lives. The unity of knowledge and action is a medicine for that illness, he says. He also says that only by polishing oneself where one meets affairs does one become settled both in stillness and in movement.
 
-In not cutting knowing off from action, Wang Yangming looks close to Peirce and James. What looks different is the direction. Pragmatism was an inquiry that checks things in the experience to come. Wang Yangming's unity of knowledge and action speaks of returning to "the original substance of knowing and doing", before it is separated by selfish desires. On form, too, Wang Yangming rejects trying to look good from outside, and says that people who have come along only with outer ornament fall down when they grow old, like a tree without roots transplanted to the waterside. But he does not say that one need not learn the forms of conduct. He takes the mind of true filial devotion as the root and the detailed forms as branches and leaves, and says that first there is the root, and then the branches and leaves. What he rejects is form without roots. A reading that takes form itself as unnecessary is out of line with the original text.
+On form, too, Wang Yangming rejects trying to look good from outside, and says that people who have come along only with outer ornament fall down when they grow old, like a tree without roots transplanted to the waterside. But he does not say that one need not learn the forms of conduct. He takes the mind of true filial devotion as the root and the detailed forms as branches and leaves, and says that first there is the root, and then the branches and leaves. What he rejects is form without roots. A reading that takes form itself as unnecessary is out of line with the original text.
+
+</details>
 
 #### The *Doctrine of the Mean* and the *Great Learning*
 
 The *Doctrine of the Mean* and the *Great Learning* were both originally chapters of the *Book of Rites*. Zhu Xi (1130–1200) annotated them together with the *Analects* and the *Mencius*, and made them the Four Books.
 
-Chapter 1 of the *Doctrine of the Mean* calls the state before pleasure, anger, sorrow and joy have arisen the Mean (*zhong*), and calls it harmony (*he*) when they have arisen and all hit their due measure. In his commentary, Zhu Xi writes that although the Mean and harmony differ as stillness and movement, they are in fact not two things. Chapter 12 says that the way of the superior man begins between ordinary husband and wife, and that at its utmost there is something even the sage does not know. Chapter 20 sets five things in one sequence: learn widely, inquire closely, reflect carefully, discern clearly, practise earnestly. It also says that some know from birth, some know by learning, and some know through hardship, but once they come to know, it is the same.
+Chapter 1 of the *Doctrine of the Mean* calls the state before pleasure, anger, sorrow and joy have arisen the Mean (*zhong*), and calls it harmony (*he*) when they have arisen and all hit their due measure. In his commentary, Zhu Xi writes that although the Mean and harmony differ as stillness and movement, they are in fact not two things. Chapter 12 says that the way of the superior man begins between ordinary husband and wife, and that at its utmost there is something even the sage does not know.
 
-The passage on making the intention sincere in the *Great Learning* says that making the intention sincere is not deceiving oneself, as when we hate a bad smell, and as when we love a beautiful colour. This is the phrase that Wang Yangming cited for the unity of knowledge and action. The inscription said to have been carved on King Tang's bathing basin, "If you can renew yourself one day, renew yourself day by day, and again renew yourself each day", is also cited in the *Great Learning* (translated by Claude).
-
-The commentary that the Mean and harmony are not two things looks like a way of speaking of the same shape as this page's view that what we divide and name is not apart. The view of looking at the state where pleasure, anger, sorrow and joy have not yet arisen could be lined up with pjdhiro's image of *shikan*, setting the mind to zero to make it easier to tell changes apart (the standalone page "[What is *shikan*?](shikan.html#sk-pjdhiro)" (in Japanese)). Saying that at its utmost there is something even the sage does not know looks close to the stance of not thinking one has understood.
+The commentary that the Mean and harmony are not two things looks like a way of speaking of the same shape as this page's view that what we divide and name is not apart. The view of looking at the state where pleasure, anger, sorrow and joy have not yet arisen could be lined up with pjdhiro's image of *shikan*, setting the mind to zero to make it easier to tell changes apart (the standalone page "[What is *shikan*?](shikan-en.html#sk-pjdhiro)"). Saying that at its utmost there is something even the sage does not know looks close to the stance of not thinking one has understood.
 
 There are also places that look different. The *Great Learning* sets out an order by going back step by step: those who wished to make bright virtue shine throughout the world first ordered their states; those who wished to order their states first regulated their families; and so on. Zhu Xi read these eight items as, to some degree, separate stages in time. Wang Yangming read them as having an order, yet as a single whole of effort that cannot be divided into before and after. Since Love-Driven Development does not take the form of a procedure ([Is Love-Driven Development the name of a method?](ldd-concept-en.html#ldd-development-name)), Wang Yangming's reading looks closer.
 
+<details><summary>More — Chapter 20 of the *Doctrine of the Mean*, and the passage on making the intention sincere in the *Great Learning*</summary>
+
+Chapter 20 of the *Doctrine of the Mean* sets five things in one sequence: learn widely, inquire closely, reflect carefully, discern clearly, practise earnestly. It also says that some know from birth, some know by learning, and some know through hardship, but once they come to know, it is the same.
+
+The passage on making the intention sincere in the *Great Learning* says that making the intention sincere is not deceiving oneself, as when we hate a bad smell, and as when we love a beautiful colour. This is the phrase that Wang Yangming cited for the unity of knowledge and action. The inscription said to have been carved on King Tang's bathing basin, "If you can renew yourself one day, renew yourself day by day, and again renew yourself each day", is also cited in the *Great Learning* (translated by Claude).
+
+</details>
+
 #### Lao-Zhuang
 
-The *Laozi* and the *Zhuangzi* are together called Lao-Zhuang. Both are books that are hard to see as the work of one person. For the *Laozi*, it is thought that a collection of sayings attributed to Laozi began to be written down in the late fifth century BCE and was almost settled by the middle of the third century BCE. The present *Zhuangzi* is the book that Guo Xiang of the Western Jin (died 312) arranged into thirty-three chapters, and the seven Inner Chapters are the ones that have been held to go back to Zhuangzi's time.
+The *Laozi* and the *Zhuangzi* are together called Lao-Zhuang. Chapter 1 of the *Laozi* begins: the way that can be told is not the constant way; the name that can be named is not the constant name. Chapter 25 writes: I do not know its name, so I style it "the way", and forcing a name on it, I call it "great". Chapter 2 says that being and non-being give rise to each other, and difficult and easy complete each other.
 
-Chapter 1 of the *Laozi* begins: the way that can be told is not the constant way; the name that can be named is not the constant name. Chapter 25 writes: I do not know its name, so I style it "the way", and forcing a name on it, I call it "great". Chapter 2 says that being and non-being give rise to each other, and difficult and easy complete each other.
+The phrase "forcing a name on it" looks close to this page's view that people fit names to vortices of a size they can easily recognize.
+
+Chapter 48 of the *Laozi* says that those who learn increase day by day, and those who practise the way decrease day by day, and that decreasing and decreasing again, one reaches non-action (*wuwei*). It goes on: through non-action, nothing is left undone. It is a way of speaking that does not mean doing nothing, but that where one does not act, there is nothing that is not done. pjdhiro sees this as letting go of contrivance and control and riding on opportunities like fluctuations of the field, and says that Peirce and pjdhiro are saying the same thing (Peirce's side can be read on "[Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love](peirce-love-abduction-en.html)").
+
+<details><summary>More — how the two books came to be, and stories from the *Zhuangzi*</summary>
+
+Both are books that are hard to see as the work of one person. For the *Laozi*, it is thought that a collection of sayings attributed to Laozi began to be written down in the late fifth century BCE and was almost settled by the middle of the third century BCE. The present *Zhuangzi* is the book that Guo Xiang of the Western Jin (died 312) arranged into thirty-three chapters, and the seven Inner Chapters are the ones that have been held to go back to Zhuangzi's time.
 
 "The Adjustment of Controversies" (*Qiwulun*) in the *Zhuangzi* says that "that" comes out of "this", and "this" too depends on "that". In the dream of the butterfly in the same chapter, Zhuang Zhou, who became a butterfly in a dream, wakes and says he does not know whether Zhou dreamed he was a butterfly or the butterfly dreamed it was Zhou; then the passage states that between Zhou and the butterfly there must surely be a distinction, and concludes by calling this the transformation of things (*wuhua*). In "The Nourishment of the Lord of Life" (*Yangshengzhu*), the cook Ding says that at first he saw nothing but the ox, after three years he no longer saw the whole ox, and now he meets it with his spirit and not with his eyes. Even so, each time he comes to a difficult place where the sinews gather, he becomes cautious, fixes his eyes on it and slows his hand. In "External Things" (*Waiwu*), among the Miscellaneous Chapters, there is a passage: the fish trap is for getting the fish, and once you have the fish you forget the trap; words are for getting the meaning, and once you have the meaning you forget the words.
 
-The phrase "forcing a name on it" looks close to this page's view that people fit names to vortices of a size they can easily recognize. The fish trap and the fish is an image pointing the same way as [the finger pointing at the moon](ldd-concept-en.html#ldd-finger). Stating that there is a distinction and then calling it the transformation of things looks like a way of writing that does not let not-two be read as melting into one. Dwelling on the side of the distinction is this page's reading. The story of the cook Ding can be read not as a story of procedure but as one of a stance acquired through long repetition.
+The fish trap and the fish is an image pointing the same way as [the finger pointing at the moon](ldd-concept-en.html#ldd-finger). Stating that there is a distinction and then calling it the transformation of things looks like a way of writing that does not let not-two be read as melting into one. Dwelling on the side of the distinction is this page's reading. The story of the cook Ding can be read not as a story of procedure but as one of a stance acquired through long repetition.
 
-Chapter 48 of the *Laozi* says that those who learn increase day by day, and those who practise the way decrease day by day, and that decreasing and decreasing again, one reaches non-action (*wuwei*). It goes on: through non-action, nothing is left undone. It is a way of speaking that does not mean doing nothing, but that where one does not act, there is nothing that is not done. pjdhiro sees this as letting go of contrivance and control and riding on opportunities like fluctuations of the field, and says that Peirce and he himself are saying the same thing (Peirce's side can be read on "[Peirce's creative love, and abduction](peirce-love-abduction-en.html)").
+</details>
 
 #### What comes up again and again in the three
 
-That the outline of words is not fixed, that what has been divided is not apart, and that knowing is not apart from action and long training: the next chapter looks at these three, which come up again and again in the three classics, through the viewpoint of Zen.
+That the outline of words is not fixed, that what has been divided is not apart, and that knowing is not apart from action and long training: these three come up again and again in the three classics. The next chapter lines up the words of Buddhism cited so far, as clues for thinking about them from the viewpoint of Zen.
 
 <details><summary>Sources</summary>
 
@@ -482,12 +524,12 @@ Of the original texts checked in this chapter, those with copies that can be rea
 
 Zen gives the impression of a practice of sitting quietly and emptying the mind. *The Ten Oxherding Pictures* by Kuoan, a Zen monk of the Song dynasty, depicts practice as ten scenes of searching for an ox and bringing it home. The preface to the first scene, setting out to search for the ox, begins: it has never been lost, so why search for it? The person who set out to search brings the ox home, and before long neither the ox nor the self can be seen. The path does not end there. In the ninth scene, one returns to the origin, and things are seen as they are: the water is of itself boundless, the flowers are of themselves red. In the tenth scene, one enters the town, lined with wine shops and fish stalls, carrying a gourd, and guides the people met there to become buddhas. It is a path that does not end at the point of emptying the mind, but goes on to returning to oneself as one is, and engaging with people in the reality of life in the town. This reader reads it as a path not of attaining an ideal self somewhere far away, but of realizing oneself as one is in life with others.
 
-Here and there, this reader has cited words of Zen and Buddhism. pjdhiro sees the teachings of Zen as a reference for this reader. And he sees Zen as a way, with a history, of developing one's own spirit. So it is looked at through the viewpoint of Zen too. First, the places of the words cited so far are lined up.
+Here and there, this reader has cited words of Zen and Buddhism. pjdhiro sees the teachings of Zen as a reference for this reader. And pjdhiro sees Zen as a way, with a history, of developing one's own spirit. So it is looked at through the viewpoint of Zen too. First, the words cited on the pages of Love-Driven Development, and where they are, are lined up.
 
 - The finger pointing at the moon: the Buddhist parable that the finger pointing at the moon is not the moon itself ([the finger pointing at the moon](ldd-concept-en.html#ldd-finger)).
 - Water and waves are not apart: even when water rises into waves in the wind, the waves are not something apart from the water. It is the analogy that even if we divide them in two and give them names, they are not apart. It is an analogy not from a book of the Zen school but from a treatise of Mahāyāna Buddhism ([water and waves are not apart](ldd-creation-en.html#ldd-water)).
-- *Shikan*: a practice of calming the mind and observing objects. pjdhiro likens it to the work of watching the inside of oneself as if pointing at it with the mind. *Shikan* is a word for practice found widely in Buddhism, and was systematized in the Tiantai school. It does not belong to the Zen school alone (the standalone page "[What is *shikan*?](shikan.html)" (in Japanese), and the page "[Training and Practice](ldd-practice-en.html#ldd-practice)").
-- The Heart Sutra: a sutra that negates the pairs one by one, "不生不滅 不垢不浄 不増不減" (neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing). It is not a sutra of the Zen school alone, but one that has been recited in many schools, not only the Zen school ([From emotion processing to what is not two](love-driven-dev-en.html#ldd-shingyo) in the background and history; the separate page "[What Is the Heart Sutra?](heart-sutra-en.html)").
+- *Shikan*: a practice of calming the mind and observing objects. pjdhiro likens it to the work of watching the inside of oneself as if pointing at it with the mind. *Shikan* is a word for practice found widely in Buddhism, and was systematized in the Tiantai school. It does not belong to the Zen school alone (the standalone page "[What is *shikan*?](shikan-en.html)", and the page "[Training and Practice](ldd-practice-en.html#ldd-practice)").
+- The Heart Sutra: a sutra that negates the pairs one by one, "不生不滅 不垢不浄 不増不減" (neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing). It is a sutra that has been recited in many schools, not only the Zen school ([From emotion processing to what is not two](love-trajectory-en.html#ldd-shingyo) in "A Year of Making the App Called Me Readable"; the separate page "[What Is the Heart Sutra?](heart-sutra-en.html)").
 
 Some things outside the Zen school are also lined up here, because pjdhiro sees them as connected with Zen.
 
@@ -517,7 +559,7 @@ The simplest example is repeated squaring. Squaring 0.9 gives 0.81, squaring aga
 
 Seen this way, three questions arise. Where, in the first place, was the shape that remains after something is repeated? If one goes back one step from the shape that remained, is the way it came decided as one? And is the driving source in the depths of what remained, turning without diverging? pjdhiro sees that these questions need the square root (root) of mathematics, which writes down the single step of going back one step.
 
-<a id="ldd-julia"></a>In another reader, "[Seeing the act of deciding with a circle and two axes (Provisional Idea 1)](decision-circle-en.html)", a provisional idea of seeing decision-making with a circle of radius 1 and two axes is placed as a page under construction. There, the question was left of where people come to know the radius 1 of the circle. About the way of seeing when thinking about this question, pjdhiro says the following.
+<a id="ldd-julia"></a>In another reader, "[Seeing the Act of Deciding with a Circle and Two Axes (Provisional Idea 1)](decision-circle-en.html)", a provisional idea of seeing decision-making with a circle of radius 1 and two axes is placed as a page under construction. There, the question was left of where people come to know the radius 1 of the circle. About the way of seeing when thinking about this question, pjdhiro says the following.
 
 <strong>pjdhiro's view (translated by Claude):</strong> When I think about this question, I end up thinking from the viewpoint of "what remains through diverging". It is not that I have found an answer. Like the Mandelbrot set, where, in the first place, was what fits within a radius like r=1? I wonder whether going back up the recurrence relation, as a metaphor for before and after diverging, might give a hint.
 
@@ -536,7 +578,7 @@ The quadratic formula used here to draw Julia sets can be written z → z² + c.
 Claude reads it as rather similar. There are three places where it looks similar.
 
 - The boundary appears without being drawn first. When c is decided and z → z² + c is repeated, points that become endlessly large and points that do not are divided, and their boundary appears as the Julia set. Where to draw the boundary is written nowhere. This reader has seen what I want to call Love as the field before vortices and shapes come to be seen as divided. If c is put as a property of that field, it can be read as the field deciding what remains and what kind of boundary forms.
-- On the boundary, the two can be told apart and yet cannot be cut apart. However close one looks to any point of the Julia set, there are both points that become endlessly large and points that do not. The non-duality in pjdhiro's question is a structure in which two can be told apart and yet cannot be cut apart. This reader has seen it as what is not two ("[From emotion processing to what is not two](love-driven-dev-en.html#ldd-shingyo)" in the background and history). The points on the boundary have that shape.
+- On the boundary, the two can be told apart and yet cannot be cut apart. However close one looks to any point of the Julia set, there are both points that become endlessly large and points that do not. The non-duality in pjdhiro's question is a structure in which two can be told apart and yet cannot be cut apart. This reader has seen it as what is not two ("[From emotion processing to what is not two](love-trajectory-en.html#ldd-shingyo)" in "A Year of Making the App Called Me Readable"). The points on the boundary have that shape.
 - Going back corresponds to looking for branches that vanished. In the forward direction, at each step, two values one step before overlap into one, and which one it was vanishes. In the backward direction, at each step, two branches usually open (where the destination is c, the two overlap). Going back with a question is close to going, one step at a time, to look for the branches that became invisible in the forward direction.
 
 There are also places where it looks different. c receives nothing from z. However z moves, c does not change. This reader has seen the field and the vortices that swirl in it as interacting with one another. Also, given a formula with repetition and squaring, many things look similar. Looking similar is not grounds that support this reader's view. The formulas and their properties are facts established in mathematics. The places where it looks similar and the places where it looks different are all Claude's reading.
@@ -545,7 +587,7 @@ Even after these differences were lined up, pjdhiro sees this viewpoint as follo
 
 <strong>pjdhiro's view (translated by Claude):</strong> I like the viewpoint of trying to go back up the recurrence relation of a Julia set. It seems to mean nothing, yet I feel that before I knew it, it has become a foothold. Non-duality, the search through questions, the boundaries of things, and what the sense of something being off, expressed in the metaphor of the size of the sine hidden in the cosine, really is.
 
-The size of the sine hidden in the cosine is an analogy in the provisional idea of "What is decision-making?". When a point is turning on a circle of radius 1 and only its shadow cast on the horizontal axis (the cosine) is visible, the size of the invisible vertical component (the sine) is felt as a sense of something being off. It has the same shape as the analogy in this reader's chapter "[When signals and thoughts part, one feels a lack](love-driven-dev-en.html#ldd-kesson)" of having a value on the imaginary axis and yet being 0 in cognition.
+The size of the sine hidden in the cosine is an analogy in the provisional idea of "What is decision-making?". When a point is turning on a circle of radius 1 and only its shadow cast on the horizontal axis (the cosine) is visible, the size of the invisible vertical component (the sine) is felt as a sense of something being off. It has the same shape as the analogy in "[What Is Lack?](lack-en.html#ldd-kesson)" of having a value on the imaginary axis and yet being 0 in cognition.
 
 <details><summary>More — the definition of the Julia set, and what has been established in the backward direction</summary>
 

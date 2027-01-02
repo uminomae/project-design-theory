@@ -3,25 +3,25 @@
   "flow": {
     "desc": {
       "ja": "プロジェクトデザインのフローの図。自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに頭・心・身体の三つの円が重なり、段から次の段へ三本の矢印が進む。外部・環境からの変化・イベントは、自分にも作業にも入る（作業へは要求として）。自分の出力は作業（現状を分析する・構想する・設計する・実行する）へ進み、そこから応答として環境へ出る。作業の中では、実行から設計へ、また現状の分析へ、フィードバック・改善の矢印が戻る。作業の中には、同じ流れが入れ子に入る（フローで、フローを直す）。上に駆動源があり、駆動源が Love の場合が Love駆動開発。環境と自分は同じ高さの枠で、あいだの下の端に、創造の探索などの全体（システム）を横断する見方を置く。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化。緑のラベルはサイトのページへのリンク。",
-      "en": "The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output (inputs, activities, outputs), and three arrows lead from one stage to the next. Changes and events from the external environment reach both the self and the work (the work receives them as requests). The self's output goes to the work (analyze, envision, design, execute), which sends a response to the environment. Inside the work, feedback / improvement arrows return from execute to design and to analyze. The same flow nests inside the work (the flow improves the flow). Above sits the driving source; when it is Love, the whole is Love-Driven Dev. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cross the whole (system), such as creation. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels link to pages on this site."
+      "en": "The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output (inputs, activities, outputs), and three arrows lead from one stage to the next. Changes and events from the external environment reach both the self and the work (the work receives them as requests). The self's output goes to the work (analyze, conceive, design, execute), which sends a response to the environment. Inside the work, feedback / improvement arrows return from execute to design and to analyze. The same flow nests inside the work (the flow improves the flow). Above sits the driving source; when it is Love, the whole is Love-Driven Development. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cross the whole (system), such as the exploration of creation. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels link to pages on this site."
     },
     "cap": {
       "ja": "自分（頭・心・身体）から、作業（現状を分析する・構想する・設計する・実行する）を通って、外部・環境へ出る流れです。緑のラベルはサイトのページで、押すと開きます。",
-      "en": "The flow runs from the self (head, heart, and body) through the work (analyze, envision, design, execute) out to the external environment. Green labels are pages on this site; click to open them."
+      "en": "The flow runs from the self (head, heart, and body) through the work (analyze, conceive, design, execute) out to the external environment. Green labels are pages on this site; click to open them."
     },
     "readTitle": {
       "ja": "「プロジェクトデザインのフロー」の図の読み方",
       "en": "How to read “The flow of project design”"
     },
     "read": [
-      {"on": ["home", "page"], "ja": "上にあるのは、駆動源です。駆動源が Love の場合の全体が、Love駆動開発です。", "en": "The driving source sits at the top. When it is Love, the whole is Love-Driven Dev."},
+      {"on": ["home", "page"], "ja": "上にあるのは、駆動源です。駆動源が Love の場合の全体が、Love駆動開発です。", "en": "The driving source sits at the top. When it is Love, the whole is Love-Driven Development."},
       {"on": ["home", "page"], "ja": "円と箱は、Being・状態・資源です。矢印は、Doing・振る舞い・変化です。", "en": "Circles and boxes are Being / state / resource. Arrows are Doing / behavior / change."},
       {"on": ["page"], "ja": "自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに、頭・心・身体の三つの円が重なっています。段から次の段へ、三本の矢印が進みます。"},
       {"on": ["page"], "ja": "作業の中では、実行から設計へ、フィードバック・改善の矢印が戻ります。もう一本は、箱の右側を回って、現状の分析へ戻ります。"},
       {"on": ["page"], "ja": "環境と自分のあいだの下の端には、創造の探索のような、全体（システム）を横断する見方を置いています。"},
       {"on": ["page"], "ja": "凡例の二つは、状態と、状態から状態への移り（遷移）の対として読みます。このサイトは、Being と Doing を、プログラムのクラスの変数（状態）と関数（振る舞い）のようなものと見ています。どの部品も両方を持つので、図の一か所を囲む枠にせず、凡例と色で表しています。"},
       {"on": ["page"], "ja": "緑のラベルを押すと、まず行き先の概要が小窓で開きます。"},
-      {"on": ["home"], "ja": "詳しい読み方は、「<a href=\"./reader/design-flow.html\">プロジェクトデザインのフローの目次</a>」のページにあります。", "en": "For a fuller reading, see the page <a href=\"./reader/design-flow.html\">The flow of project design</a> (in Japanese)."}
+      {"on": ["home"], "ja": "詳しい読み方は、「<a href=\"./reader/design-flow.html\">プロジェクトデザインのフローの目次</a>」のページにあります。", "en": "For a fuller reading, see the page <a href=\"./reader/design-flow-en.html\" hreflang=\"en\">Contents: The Flow of Project Design</a>."}
     ]
   },
   "make": {
@@ -35,7 +35,7 @@
     },
     "note": {
       "ja": "コントラストを強めるのは、言葉にするときのことです。共感や協働のように、人と関わる場面では、渦に巻き込まれるように、渦中で経験することのほうが重要になると、pjdhiro は見ています。",
-      "en": "Raising the contrast is for putting things into words. In pjdhiro's view, when you are with other people, as in empathy or collaboration, being drawn into the vortex and experiencing it from within matters more."
+      "en": "Raising the contrast is for putting things into words. In pjdhiro's view, when you are involved with other people, as in empathy or collaboration, experiencing from within the vortex, as if drawn into it, matters more."
     },
     "readTitle": {
       "ja": "「デザインフローの作り方」の図の読み方",
@@ -64,7 +64,7 @@
   "naive": {
     "desc": {
       "ja": "プロジェクトデザインのフローと同じ骨格の図に、pjdhiro の見方を置いたもの。自分の枠では、入力・処理・出力の段ごとに頭・心・身体の三つの円が重なり、自分の出力は作業（現状を分析する・構想する・設計する・実行する）へ進み、そこから環境へ出る。上に駆動源がある。段のそばの金色のラベルは、公開ページのカードにある pjdhiro の言葉への入口で、押すとカードの言葉とページの概要を小窓で見せる。",
-      "en": "The same frame as the flow of project design, with pjdhiro's own views placed on it. Inside the self, head, heart, and body overlap at each stage of input, processing, and output; the self's output goes to the work (analyze, envision, design, execute), and from there to the environment. Above sits the driving source. The gold labels by each stage lead to cards of pjdhiro's words on this site; clicking one shows the card and a summary of the page."
+      "en": "The same frame as the flow of project design, with pjdhiro's own views placed on it. Inside the self, head, heart, and body overlap at each stage of input, processing, and output; the self's output goes to the work (analyze, conceive, design, execute), and from there to the environment. Above sits the driving source. The gold labels by each stage lead to cards of pjdhiro's words on this site; clicking one shows the card and a summary of the page."
     }
   }
 }

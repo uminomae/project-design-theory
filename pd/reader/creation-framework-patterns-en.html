@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/creation-framework-patterns-en.html directly.
+  Source: knowledge/research/creation-framework-patterns/READER-creation-framework-patterns-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of creation-framework-patterns.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: creation-framework-patterns.html, "創造の現状分析フレームワークの使い方：情報のデザインパターン") of "Using the Current State Analysis Framework for Creation: Design Patterns for Information". A way, when stuck in a design, of looking at what is colliding with what right now with five words (field, wave, edge, vortex, bundle) and finding a design pattern that seems to fit. The page has five steps, two examples, and a table for looking up the 23 GoF patterns from the trouble.
+  The matching with the 23 patterns and the examples are Claude's, and have not been tried in an actual design. It cannot be read as proof that the hypothesis of the five stages of creation has been confirmed.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：設計の困りごとに合うデザインパターンを探すため、見る範囲を決める・縁を一文で書く・表を引く・渦で確かめる・気づきを置く、の五つの手順を順に進む">
+    <title>Using the Current State Analysis Framework for Creation: Design Patterns for Information | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="A way, when stuck in a design, of looking at what is colliding with what right now with five words (field, wave, edge, vortex, bundle) and finding a design pattern that seems to fit. The page has five steps, two examples, and a table for looking up the 23 GoF patterns from the trouble.">
+    <meta property="og:title" content="Using the Current State Analysis Framework for Creation: Design Patterns for Information">
+    <meta property="og:description" content="A way, when stuck in a design, of looking at what is colliding with what right now with five words (field, wave, edge, vortex, bundle) and finding a design pattern that seems to fit. The page has five steps, two examples, and a table for looking up the 23 GoF patterns from the trouble.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/creation-framework-patterns-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Using the Current State Analysis Framework for Creation: Design Patterns for Information. A single line crossing two groups">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/creation-framework-patterns-en.png">
+    <meta name="twitter:title" content="Using the Current State Analysis Framework for Creation: Design Patterns for Information">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Using the Current State Analysis Framework for Creation: Design Patterns for Information",
+          "description": "A way, when stuck in a design, of looking at what is colliding with what right now with five words (field, wave, edge, vortex, bundle) and finding a design pattern that seems to fit. The page has five steps, two examples, and a table for looking up the 23 GoF patterns from the trouble.",
+          "keywords": "Current State Analysis Framework for Creation, design patterns, GoF, edge, vortex, design of information, design of the way of proceeding, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns-en.html",
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "design pattern"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="creation-framework-patterns.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="creation-framework-patterns-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: creation-framework-patterns.html, "創造の現状分析フレームワークの使い方：情報のデザインパターン") of "Using the Current State Analysis Framework for Creation: Design Patterns for Information". A way, when stuck in a design, of looking at what is colliding with what right now with five words (field, wave, edge, vortex, bundle) and finding a design pattern that seems to fit. The page has five steps, two examples, and a table for looking up the 23 GoF patterns from the trouble. The matching with the 23 patterns and the examples are Claude's, and have not been tried in an actual design. It cannot be read as proof that the hypothesis of the five stages of creation has been confirmed. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/creation-framework-patterns/READER-creation-framework-patterns-en.md">the English manuscript on GitHub</a><br>
+                Note: This page is still partway through. It has not yet been reviewed by a person. <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-27.</b> The original is <a href="creation-framework-patterns.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>Using the Current State Analysis Framework for Creation: Design Patterns for Information</h1>
+                <p class="reader-subtitle">Finding a pattern from what is colliding with what</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="cfp-gist"><span class="reader-lead__label">In short</span>
+<p>This page, written by Claude at pjdhiro's request, describes how to use the Current State Analysis Framework for Creation as a tool for design that uses design patterns.</p>
+<p>Question: when stuck in a design, how can one find, among the many design patterns, one that seems to fit?</p>
+<p>Answer for now: write in one sentence what is colliding with what right now, and look up the pattern close to that sentence.</p>
+<p>Outline: the page looks briefly at the five words, goes on to the steps for searching, two examples, and a table for looking up the 23 patterns, and finally looks at where this framework and the patterns are alike.</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/creation-framework-patterns-en.png" width="1200" height="630" alt="Using the Current State Analysis Framework for Creation: Design Patterns for Information. A single line crossing two groups" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>A design pattern gives a name to a pair: a design problem met again and again, and a way of solving it. Even if one remembers the names, the names do not tell which of them fits the trouble in front of one. How can one search for a pattern by starting from the trouble?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>The Current State Analysis Framework for Creation is pjdhiro's framework of thinking, which looks at the movement by which things come into being with five words: field, wave, edge, vortex and bundle. Of these, the edge points to the border where different things meet and collide.</p>
+<p>Where one is stuck in a design, there is a collision, such as "I want to change it, but I do not want to change it". Writing it as an edge, in one sentence, gives a clue for finding a pattern.</p>
+<p>Whether the pattern found fits is checked with the vortex. One looks at whether the two that collided work as one while remaining distinguishable.</p>
+<p>The 23 patterns brought together by Gamma and three others are for the design of programs. This page tries applying the same way of seeing to organizing information as well, such as documents and tables of contents.</p>
+</div>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="using-the-five-words-in-design" open><summary><h2 class="sec-h2">Using the five words in design</h2></summary><div class="secbody">
+
+
+<p><a id="cfp-words"></a>Here are the meanings of the five words and what to look at in design. What to look at in design was written by Claude.</p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Meaning</th>
+<th>What to look at in design</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Word">Field</td>
+<td data-label="Meaning">A stable state, like the sea before waves rise</td>
+<td data-label="What to look at in design">The form that is working now without trouble</td>
+</tr>
+<tr>
+<td data-label="Word">Wave</td>
+<td data-label="Meaning">Differences arise in the field and rise as a sway</td>
+<td data-label="What to look at in design">What has changed, or what one has come to want to change</td>
+</tr>
+<tr>
+<td data-label="Word">Edge</td>
+<td data-label="Meaning">The border where different things meet and collide</td>
+<td data-label="What to look at in design">Which two things are both non-negotiable</td>
+</tr>
+<tr>
+<td data-label="Word">Vortex</td>
+<td data-label="Meaning">Rises as one whole. The two remain distinguishable, yet it is as if they were one</td>
+<td data-label="What to look at in design">How the two work as one while both remain</td>
+</tr>
+<tr>
+<td data-label="Word">Bundle</td>
+<td data-label="Meaning">A gathering that remains as a new form. It becomes the next field</td>
+<td data-label="What to look at in design">What remains, and what trouble it seems likely to bring next</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>The five stages look like steps taken one after another, and they also look as if they happen at the same time. It cannot be said for certain either that they go in order or that they all run in parallel. In design, too, there is no need to start writing from the field. If the edge comes into view first, write from the edge.</p>
+</div></details><details class="sec" id="steps-for-finding-a-pattern-from-the-edge" open><summary><h2 class="sec-h2">Steps for finding a pattern from the edge</h2></summary><div class="secbody">
+
+
+<p><a id="cfp-steps"></a>The one who takes the steps is the person who designs. If one place of trouble is in view, the steps can begin. Each time one looks at one trouble, one goes around once.</p>
+<h3 id="1-set-the-range--narrow-it-to-the-one-place-of-trouble-now">1. Set the range — narrow it to the one place of trouble now</h3>
+<p>Do not look at the whole at once; narrow it to the one place where there is trouble now.</p>
+<p>There is one question to check.</p>
+<ul>
+<li>Where has the work come to a stop now?</li>
+</ul>
+<h3 id="2-write-the-edge--put-the-two-that-collide-into-one-sentence">2. Write the edge — put the two that collide into one sentence</h3>
+<p>Apply the five words, and set the two that collide side by side, as in "I want to …, but I do not want to change …".</p>
+<p>There is one question to check.</p>
+<ul>
+<li>Are the two both really non-negotiable?</li>
+</ul>
+<h3 id="3-look-it-up-in-the-table--find-a-close-row">3. Look it up in the table — find a close row</h3>
+<p>In the left column of <a href="#cfp-table">the table of the 23 patterns</a>, look for a row close to the sentence written. If several rows are close, choose one, and keep the other candidates too.</p>
+<p>There is one question to check.</p>
+<ul>
+<li>Is it the way of colliding that is close, not the wording?</li>
+</ul>
+<h3 id="4-check-with-the-vortex--do-they-work-as-one-while-the-two-remain">4. Check with the vortex — do they work as one while the two remain?</h3>
+<p>Try applying the chosen pattern to the place of trouble.</p>
+<p>There are two questions to check.</p>
+<ul>
+<li>Do the two work as one while remaining distinguishable?</li>
+<li>Would it be enough simply to remove one of them? If so, a pattern may not be needed.</li>
+</ul>
+<h3 id="5-set-down-the-insight--write-down-the-next-edge">5. Set down the insight — write down the next edge</h3>
+<p>The form that has come about becomes a bundle, and then the next field.</p>
+<p>There is one question to check.</p>
+<ul>
+<li>What edge does that form seem likely to give rise to next?</li>
+</ul>
+<h3 id="why-the-edge-is-looked-at-first">Why the edge is looked at first</h3>
+<p>In <a href="https://www.artima.com/articles/how-to-use-design-patterns">an article of 2005</a>, Gamma recommends not putting patterns in from the start, but using them once the problem has started to become clear. The order of looking at the edge first points in the same direction as this recommendation.</p>
+<h3 id="an-example-from-a-program--changing-the-payment-company">An example from a program — changing the payment company</h3>
+<p>This is an example made up by Claude.</p>
+<ul>
+<li>Field: the order screen calls the payment system of the present company, and it works.</li>
+<li>Wave: it has been decided to change to another company. The new system is called in a different way.</li>
+<li>Edge: the way of calling that the order screen expects and the way the new system is called do not match. One wants to rewrite neither of them.</li>
+<li>Vortex: one thing is placed between them, and it changes the way of calling. The two work as one payment while staying different. This is the Adapter row of the table.</li>
+<li>Bundle: the form placed in between remains, and becomes the starting point the next time the company is changed. If two companies come to be used at the same time, a new edge arises there again.</li>
+</ul>
+<p>There is also a form that does not get that far. If branches saying "if it is the new company" are added here and there in the order screen, it works, but the two ways of calling remain in collision.</p>
+<h3 id="an-example-from-organizing-information--giving-handover-documents-an-entrance">An example from organizing information — giving handover documents an entrance</h3>
+<p>This, too, is an example made up by Claude.</p>
+<ul>
+<li>Field: there are about fifty work documents, and those used to them know which is where.</li>
+<li>Wave: a new person joins.</li>
+<li>Edge: one wants to leave the documents as intricate as they are, but the new person wants to begin simply.</li>
+<li>Vortex: the documents stay as they are, and a one-page table of contents with three words on it is placed in front. Those used to the documents can still open them directly, as before. This is the Facade row of the table.</li>
+<li>Bundle: the table of contents remains as a new form for looking over the work. As the documents increase, a next edge seems likely to arise: the table of contents and the content drift apart.</li>
+</ul>
+<p>A form that does not get that far is to rewrite the documents as one short booklet and throw the originals away. It becomes simple, but the intricate content is what disappears.</p>
+</div></details><details class="sec" id="looking-up-the-23-patterns-from-the-edge" open><summary><h2 class="sec-h2">Looking up the 23 patterns from the edge</h2></summary><div class="secbody">
+
+
+<p><a id="cfp-table"></a>The 23 patterns brought together by Gamma and three others are matched here with the edge and the vortex. Claude did the matching. The original does not write in the five words.</p>
+<h3 id="creating--how-to-make-things">Creating — how to make things</h3>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>What collides with what (edge)</th>
+<th>Pattern</th>
+<th>How the two become one while both remain (vortex)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="What collides with what (edge)">The parts that form a set should match, but which set to use should not be fixed in advance</td>
+<td data-label="Pattern">Abstract Factory</td>
+<td data-label="How the two become one while both remain (vortex)">The interface for making them stays one and the same, while the whole set of parts can be swapped</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">The procedure of assembly should stay the same, but the result should vary</td>
+<td data-label="Pattern">Builder</td>
+<td data-label="How the two become one while both remain (vortex)">Things of different forms come out of one procedure</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">Things are made within a common flow, but what to make cannot be decided there</td>
+<td data-label="Pattern">Factory Method</td>
+<td data-label="How the two become one while both remain (vortex)">The flow is placed above and the judgment of what to make below, and they move as one continuous whole</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">The same thing is wanted, but with small changes</td>
+<td data-label="Pattern">Prototype</td>
+<td data-label="How the two become one while both remain (vortex)">A sample is copied, and the copy is altered</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">It should be usable from anywhere, but having two would be a problem</td>
+<td data-label="Pattern">Singleton</td>
+<td data-label="How the two become one while both remain (vortex)">Only one is made, and everyone uses it (hard to match with the vortex; see the note after the tables)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<h3 id="assembling--how-to-combine-things">Assembling — how to combine things</h3>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>What collides with what (edge)</th>
+<th>Pattern</th>
+<th>How the two become one while both remain (vortex)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="What collides with what (edge)">The interface of the part at hand and the interface that is required do not match</td>
+<td data-label="Pattern">Adapter</td>
+<td data-label="How the two become one while both remain (vortex)">Neither is rewritten; one thing in between changes the interface</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">Both the form seen by the user and the way it is made inside should be changeable independently</td>
+<td data-label="Pattern">Bridge</td>
+<td data-label="How the two become one while both remain (vortex)">The two are connected while kept apart, and work as one while being changed separately</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">A single thing and a collection of things are different, but they should be handled in the same way</td>
+<td data-label="Pattern">Composite</td>
+<td data-label="How the two become one while both remain (vortex)">The distinction between part and whole remains, and the way of handling becomes one</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">A function should be added, but the original thing should not be changed</td>
+<td data-label="Pattern">Decorator</td>
+<td data-label="How the two become one while both remain (vortex)">The original is wrapped from outside, and the wrapped whole is used in the same way as the original</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">The content is intricate, but it should be simple to use</td>
+<td data-label="Pattern">Facade</td>
+<td data-label="How the two become one while both remain (vortex)">The content stays as it is, and one entrance is added in front</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">Many fine-grained things are needed, but holding each one separately is too heavy</td>
+<td data-label="Pattern">Flyweight</td>
+<td data-label="How the two become one while both remain (vortex)">What is common is shared by all, and what differs from place to place is passed in when used</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">The real thing should be used, but it is far away, or heavy, or not everyone may be allowed to use it</td>
+<td data-label="Pattern">Proxy</td>
+<td data-label="How the two become one while both remain (vortex)">A stand-in takes its place with the same interface as the real thing, and connects to the real thing when needed</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<h3 id="behaving--how-things-work-with-one-another">Behaving — how things work with one another</h3>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>What collides with what (edge)</th>
+<th>Pattern</th>
+<th>How the two become one while both remain (vortex)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="What collides with what (edge)">Something is to be requested, but the side that requests does not know who can take it on</td>
+<td data-label="Pattern">Chain of Responsibility</td>
+<td data-label="How the two become one while both remain (vortex)">The request is passed along in order, and stops at the one who can take it on</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">The side that requests and the side that carries out should not be directly connected</td>
+<td data-label="Pattern">Command</td>
+<td data-label="How the two become one while both remain (vortex)">The request becomes a thing of its own, and can be stored up or recorded between the two</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">The short sentences people write and the procedure that runs a machine differ in form</td>
+<td data-label="Pattern">Interpreter</td>
+<td data-label="How the two become one while both remain (vortex)">A grammar is set, and the sentences are interpreted and run just as they were written</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">The things inside should be seen in order, but how the inside is made should not be shown</td>
+<td data-label="Pattern">Iterator</td>
+<td data-label="How the two become one while both remain (vortex)">The role of going through is placed separately, and things are received in order without knowing how the inside is made</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">They need to interact with one another, but if they are connected directly, they get tangled</td>
+<td data-label="Pattern">Mediator</td>
+<td data-label="How the two become one while both remain (vortex)">Each stays separate, and the interactions are gathered in one go-between</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">An earlier state should be restored, but the state inside should not be shown</td>
+<td data-label="Pattern">Memento</td>
+<td data-label="How the two become one while both remain (vortex)">The state is handed over for keeping without showing what is inside, and restored later</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">When one changes, the others should be brought in line, but none of them should reach into the inner workings of the others</td>
+<td data-label="Pattern">Observer</td>
+<td data-label="How the two become one while both remain (vortex)">The fact of the change is announced, and each adjusts by itself</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">It is one and the same thing, but its behavior differs with its state</td>
+<td data-label="Pattern">State</td>
+<td data-label="How the two become one while both remain (vortex)">The behavior is divided state by state, and from outside it is still used as one thing</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">The purpose is the same, but the way of doing it should be replaceable</td>
+<td data-label="Pattern">Strategy</td>
+<td data-label="How the two become one while both remain (vortex)">The way of doing it is made into a part, and swapped while the side that uses it stays as it is</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">The skeleton of the procedure does not change, but some steps differ from case to case</td>
+<td data-label="Pattern">Template Method</td>
+<td data-label="How the two become one while both remain (vortex)">Gaps are left in the skeleton, and the lower level fills in only the steps that differ</td>
+</tr>
+<tr>
+<td data-label="What collides with what (edge)">New operations should keep being added, but how the elements are made should not be changed</td>
+<td data-label="Pattern">Visitor</td>
+<td data-label="How the two become one while both remain (vortex)">The operations are gathered separately, and visit each element in turn to do their work</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>Note — how far this can be said</summary>
+
+<ul>
+<li>An edge could be written for every row. Since patterns are answers to design troubles in the first place, it can also be said that this is only to be expected. It is no proof that the five words are right.</li>
+<li>The one that is hard to match with the vortex is Singleton. Because only one is made, the form "the two remain distinguishable, yet it is as if they were one" is not clear.</li>
+<li>The intent of the patterns was checked in the list in the appendix of the four authors' <a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 paper</a> and in <a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">course materials</a> of Carnegie Mellon University. In the 1993 paper, Facade is named Glue, Decorator is Wrapper, Singleton is Solitaire, and Visitor is Walker.</li>
+<li>There is no need to use all 23. Gamma gives trying to use them all as an example of bad use (the 2005 article).</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="where-this-framework-and-the-patterns-are-alike" open><summary><h2 class="sec-h2">Where this framework and the patterns are alike</h2></summary><div class="secbody">
+
+
+<p><a id="cfp-alike"></a>In the making of this framework, too, there are places that look like patterns. Four are given as clues for how to use the framework. It was not made by using patterns.</p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Pattern it looks like</th>
+<th>How it can be used in design</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Pattern it looks like">Facade</td>
+<td data-label="How it can be used in design">One can begin looking at intricate things with the five words as an entrance</td>
+<td data-label="Notes">It is not a typical example of Facade. It is a view that one might try using it that way</td>
+</tr>
+<tr>
+<td data-label="Pattern it looks like">State</td>
+<td data-label="How it can be used in design">The question one asks can be changed according to which stage things appear to be in now</td>
+<td data-label="Notes">What a State diagram can draw is the side on which the stages look like steps taken one after another. The five stages also look as if they happen at the same time</td>
+</tr>
+<tr>
+<td data-label="Pattern it looks like">Composite</td>
+<td data-label="How it can be used in design">Both the whole of a design and its parts can be looked at with the same five words</td>
+<td data-label="Notes">Settle on a single range to look at each time</td>
+</tr>
+<tr>
+<td data-label="Pattern it looks like">Template Method</td>
+<td data-label="How it can be used in design">The skeleton of the procedure is fixed, and the content is filled in for each design</td>
+<td data-label="Notes">The five words do not always appear in order</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+
+
+<ul>
+<li>Can an edge be written for every pattern because this way of seeing suits design? Or is it because any trouble at all can be written as an edge?</li>
+<li>Even when the sentence of the edge is the same, the pattern that fits sometimes differs. What separates them?</li>
+<li>Besides the 23, are there patterns to be found by starting from the organizing of information?</li>
+</ul>
+</div></details><details class="sec" id="about-this-page" open><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+
+
+<p>This page was written by Claude at pjdhiro's request (2026-12-26). The five words are pjdhiro's, and their meanings were copied from the provisional definition of the five stages of creation. The view of using this framework as a tool for design is pjdhiro's. The way the steps are written, the two examples, and the matching with the 23 patterns were written by Claude, and there is no record yet of trying them in an actual design. Claude is responsible for the text.</p>
+<details class="acc"><summary>Sources</summary>
+
+<ul>
+<li>Gamma, E., Helm, R., Johnson, R., &amp; Vlissides, J. (1993). <a href="https://doi.org/10.1007/3-540-47910-4_21">Design Patterns: Abstraction and Reuse of Object-Oriented Design</a>. <em>ECOOP ’93</em>, LNCS 707, 406–431. (Read in <a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">a copy on a university course page</a>)</li>
+<li>Le Goues, C., &amp; Vasilescu, B. (2022). <a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">A Quick Tour of all 23 GoF Design Patterns</a>. Course materials, Carnegie Mellon University.</li>
+<li>Venners, B. (2005). <a href="https://www.artima.com/articles/how-to-use-design-patterns">How to Use Design Patterns: A Conversation with Erich Gamma, Part I</a>. Artima.</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="creation-framework-patterns.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

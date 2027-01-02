@@ -37,9 +37,10 @@
 <text class="uml-link__name" x="40" y="381" font-size="15" fill="#0f172a">プロジェクトとは</text>
 <path transform="translate(310 356) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="saintification.html" aria-label="「聖人化：良い意味だけが残った言葉を集める」のページへ"><title>「聖人化：良い意味だけが残った言葉を集める」のページへ</title>
+<a class="uml-link" href="saintification.html" aria-label="「聖人化：良い意味だけで使われる言葉を集める」のページへ"><title>「聖人化：良い意味だけで使われる言葉を集める」のページへ</title>
 <rect x="30" y="406" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="435" font-size="13" fill="#0f172a">聖人化：良い意味だけが残った言葉を集める</text>
+<text class="uml-link__name" x="40" y="426" font-size="13" fill="#0f172a">聖人化：良い意味だけで使われる言葉を集め</text>
+<text class="uml-link__name" x="40" y="442" font-size="13" fill="#0f172a">る</text>
 <path transform="translate(310 410) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <a class="uml-link" href="agile.html" aria-label="「アジャイルとは」のページへ"><title>「アジャイルとは」のページへ</title>

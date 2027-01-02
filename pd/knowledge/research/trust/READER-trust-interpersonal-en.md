@@ -1,10 +1,10 @@
 ---
-title: "Reading Trust Through the Four Stages of Interpersonal Skills"
-status: English edition of READER-trust-interpersonal.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+title: "Connecting Trust to Interpersonal Skills"
+status: English edition of READER-trust-interpersonal.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
-# Reading Trust Through the Four Stages of Interpersonal Skills
+# Connecting Trust to Interpersonal Skills
 
 <div class="reader-lead glow-card" id="ti-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude answers a question from pjdhiro, connects "What Is Trust", which explains trust, with the four stages of interpersonal skills, and uses the terms of trust to look again at abilities for relating to people.</p>
@@ -67,6 +67,6 @@ In "[Connecting Research on Abilities for Relating to People with Interpersonal 
 
 No answer to this question is added on this page; it is left as an open question to be developed in "What Is Trust". When chapters are added to "What Is Trust", the cells of this table will point to them too.
 
-## How this page was made
+## About this page
 
 <a id="ti-method"></a>This page was written by Claude, in answer to a question from pjdhiro, from reading "What Is Trust" and "What Are Interpersonal Skills?". No original sources were newly read. The cells contain only what is written in "What Is Trust" and in the pages it points to, and the sources are in the folded sources sections of each page. The way it is applied to the four stages, and the reading of which side the two pages look at trust from, are Claude's.

@@ -43,9 +43,9 @@ At present, the writing and research are asked of Claude Opus 5.5 and 5.6. Until
 
 <!--OPEN-->
 
-<a id="ac-papers"></a>The readers on this site cite many papers and studies. While writing the reader on Love-Driven Development, pjdhiro said the following about what they are placed there for.
+<a id="ac-papers"></a>The readers on this site cite many papers and studies. While writing the reader on [Love-Driven Development](../reader/love-driven-dev-en.html), pjdhiro said the following about what they are placed there for.
 
-<strong>pjdhiro's view (translated by Claude):</strong> I refer to various papers, but not for argument; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.
+<strong>pjdhiro's view (translated by Claude):</strong> I refer to various papers, but not to prove a claim; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.
 
 <strong>pjdhiro's view (translated by Claude):</strong> I can't check whether Claude is right. It's too broad. Still, if what Claude writes is 60 percent right, I expect it to work as scaffolding for divergent thinking. At least, I think readers will notice something about their own viewpoint. What subject sees what object is something like a foundation running through this page, and I think there is a certain meaning even in just contributing to that. Because it would be hard to make every understanding in one leap. It took me many years too.
 
@@ -94,7 +94,7 @@ For example, when you hand readers on this site to Claude or ChatGPT, it can be 
 - When you want to know who wrote a reader on this site, and how, before reading it
 - When you want to grasp the overall approach before reading the other notes on how to collaborate with AI
 
-#### Do not round it into one
+#### Do not merge them into one
 
 - This is one case. Do not read it as a procedure that applies to anyone, or as a recommended method
 - The 60 percent is a figure for a lower bound, meaning that even with only about that much right, it can be used at the stage of spreading ideas out. Do not read it as a fixed ratio, or as a standard of correctness for the stage of deciding
@@ -118,12 +118,23 @@ For example, when you hand readers on this site to Claude or ChatGPT, it can be 
 <a class="reader-linkcard glow-link" href="ai-kabeuchi-self-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample</span><span class="reader-linkcard__sub">One case of using the AI as a reading of the average person: the AI predicts one's way of judging first, and where it misses is written down as the outline of oneself.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html</span></span>
 </a>
+<a class="reader-linkcard glow-link" href="../reader/love-trajectory-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable</span><span class="reader-linkcard__sub">The path of a year in which what AI had inflated was cut back against the originals and put into plain words.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory-en.html</span></span>
+</a>
+</div>
+
+There is also a page that looks at pjdhiro's way as one viewpoint, set beside other people's research.
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/vibe-to-code-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">pjdhiro's Way, Set Beside Vibe to Code</span><span class="reader-linkcard__sub">Looks at pjdhiro's way beside the work of others who put into words, in dialogue with a generative AI, what has not yet become words.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html</span></span>
+</a>
 </div>
 
 The other notes on how to collaborate with AI are listed on the guide page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">Notes on how pjdhiro and an AI (Claude) have worked together in the project of building the site for the theory of project design.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: Contents</span><span class="reader-linkcard__sub">Notes on how pjdhiro and an AI (Claude) have worked together in the project of building the site for the theory of project design.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html</span></span>
 </a>
 </div>

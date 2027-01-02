@@ -7,7 +7,8 @@ build-reader-lp.py が読み込んで使う。正本 MD の
   <!--RELEASE-MAP:dmrs-->  … 防衛の尺度の表（kokoro-scale-map）
   <!--RELEASE-MAP:wusct--> … 発達の尺度の表
   <!--RELEASE-MAP:items--> … 台帳の項の並び
-を置き換える。数も当てはめも JSON から取り、手で書かない（docs/rules/decisions.md「RELEASE-STAGES 3.2・3.3 の段 1 の見せ方」）。
+を置き換える。英語版（-en.html）は、区分の名とページの題を docs/release-stages/kaken-map-en.json から取る。
+数も当てはめも JSON から取り、手で書かない（docs/rules/decisions.md「RELEASE-STAGES 3.2・3.3 の段 1 の見せ方」）。
 升を押したときの出し方は src/reader-release-map.js。
 """
 import collections
@@ -15,8 +16,59 @@ import html as htmllib
 import json
 import re
 import sys
+from pathlib import Path
 
 esc = htmllib.escape
+PD = Path(__file__).resolve().parent.parent
+
+# 学問の地図の決まった字（日本語版・英語版）
+JA = {
+    "touched": "読み物のページ", "none": "当てていない", "dai": "大区分 {}", "chu": "中区分 {}　{}",
+    "n": "読み物 {}", "label": "{} {}（{}）",
+    "note": "大区分の横の数は、重ねて数えた数です。二つ以上の中区分に入る小区分は、入っている中区分ごとに数えています。",
+    "multi": "二つ以上の大区分に入る中区分（{}）は、入っている大区分のそれぞれに置いて数えています。",
+    "sep": "・", "and": "・", "colon": "：", "list": "触れている小区分の一覧", "names": "",
+}
+EN = {
+    "touched": "Matched to reader pages", "none": "Not matched", "dai": "Broad Section {}", "chu": "Medium-sized Section {}: {}",
+    "n": "reader pages: {}", "label": "{} {} ({})",
+    "note": "The numbers beside the Broad Sections are counted with overlap. A Basic Section that belongs to two or more Medium-sized Sections is counted in each Medium-sized Section it belongs to. ",
+    "multi": "Medium-sized Sections that belong to two or more Broad Sections ({}) are placed and counted in each of the Broad Sections they belong to. ",
+    "sep": "; ", "and": " and ", "colon": ": ", "list": "List of the Basic Sections touched",
+    "names": 'The English names of the sections are taken from <a href="{source}">the English table of the Japan Society for the Promotion of Science</a> '
+             "(in use up to the call for fiscal 2027), where the Japanese name is the same. The {n} names marked with * are new or changed in the table used here, "
+             "and are translated by Claude, because no English edition of this table was found (checked {checked}). ",
+}
+
+
+def kaken_english(data: dict, en: dict) -> dict:
+    """学問の地図のデータを英語にする。英語版のあるページは -en へ（題は、その HTML から）、無いページは日本語版へ張る。"""
+    def name(kind, x):
+        e = en[kind].get(x["id"])
+        if not e or e["ja"] != x["name"]:
+            sys.exit(f"ERROR: kaken-map-en.json の {kind} {x['id']} が、区分表の名「{x['name']}」と合わない。英語の名を直す")
+        return e["en"] + ("*" if e.get("by") else "")
+
+    def page(p):
+        base = p[:-3] if p.endswith("-en") else p
+        for d, up in (("reader", ""), ("ai-collab", "../ai-collab/")):
+            f = PD / d / f"{base}-en.html"
+            if f.exists():
+                t = re.search(r"<title>(.*?)</title>", f.read_text(encoding="utf-8"), re.S)[1]
+                return f"{up}{base}-en", re.sub(r"\s*\|\s*Project Design\s*$", "", htmllib.unescape(t).strip())
+        if base not in en["pages"]:
+            sys.exit(f"ERROR: kaken-map-en.json の pages に {base} の英語の題が無い（英語版も無い）")
+        up = "../ai-collab/" if (PD / "ai-collab" / f"{base}.html").exists() else ""
+        return up + base, en["pages"][base] + " (in Japanese)"
+
+    to = {p: page(p) for p in data["pages"]}
+    return {
+        **data, "pages": dict(to.values()),
+        "dai": [{**d, "chu": [{**c, "name": name("chu", c), "sho": [
+            # 日英の二つとも当ててあるページは、英語版では一つになる
+            {**s, "name": name("sho", s), "pages": list(dict.fromkeys(to[p][0] for p in s["pages"]))} for s in c["sho"]
+        ]} for c in d["chu"]]} for d in data["dai"]],
+    }
 
 
 def fill_counts(html: str, counts: dict, name: str) -> str:
@@ -34,30 +86,32 @@ def _payload(obj) -> str:
     return json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 
 
-def kaken_markup(data: dict) -> str:
+def kaken_markup(data: dict, en: dict = None) -> str:
+    L = EN if en else JA
+    data = kaken_english(data, en) if en else data
     titles = data["pages"]
     cells_data, out, listed = {}, [], {}
     out.append(
         '<div class="rmap rmap--kaken" data-rmap="kaken">'
-        '<p class="rmap-legend"><span class="rmap-key is-page"></span>読み物のページ'
-        '<span class="rmap-key"></span>当てていない</p>'
+        f'<p class="rmap-legend"><span class="rmap-key is-page"></span>{L["touched"]}'
+        f'<span class="rmap-key"></span>{L["none"]}</p>'
     )
     for dai in data["dai"]:
         t = sum(1 for ch in dai["chu"] for s in ch["sho"] if s["pages"])
         a = sum(len(ch["sho"]) for ch in dai["chu"])
-        out.append(f'<div class="rmap-dai"><p class="rmap-dai__title">大区分 {esc(dai["id"])}<span class="rmap-count">{t} / {a}</span></p><div class="rmap-chus">')
+        out.append(f'<div class="rmap-dai"><p class="rmap-dai__title">{L["dai"].format(esc(dai["id"]))}<span class="rmap-count">{t} / {a}</span></p><div class="rmap-chus">')
         for ch in dai["chu"]:
             k = sum(1 for s in ch["sho"] if s["pages"])
             out.append(
                 f'<div class="rmap-chu rmap-group{" is-empty" if not k else ""}">'
-                f'<p class="rmap-chu__name">中区分 {esc(ch["id"])}　{esc(ch["name"])}<span class="rmap-count">{k} / {len(ch["sho"])}</span></p>'
+                f'<p class="rmap-chu__name">{L["chu"].format(esc(ch["id"]), esc(ch["name"]))}<span class="rmap-count">{k} / {len(ch["sho"])}</span></p>'
                 '<div class="rmap-cells">'
             )
             for s in ch["sho"]:
                 cells_data[s["id"]] = {"n": s["name"], "p": s["pages"]}
                 paint = "is-page" if s["pages"] else ""
-                what = f'読み物 {len(s["pages"])}' if s["pages"] else "当てていない"
-                label = f'{s["id"]} {s["name"]}（{what}）'
+                what = L["n"].format(len(s["pages"])) if s["pages"] else L["none"]
+                label = L["label"].format(s["id"], s["name"], what)
                 out.append(
                     f'<button type="button" class="rmap-cell {paint}" data-rmap-cell="{esc(s["id"])}"'
                     f' aria-pressed="false" aria-label="{esc(label)}" title="{esc(label)}"></button>'
@@ -69,10 +123,11 @@ def kaken_markup(data: dict) -> str:
     out.append('<div class="rmap-detail" data-rmap-detail hidden></div></div>')
     # 大区分の横の数は重ねて数えた数であることを、地図の下に書く
     seen = collections.Counter(ch["id"] for dai in data["dai"] for ch in dai["chu"])
-    multi = "・".join(sorted((c for c, k in seen.items() if k > 1), key=int))
+    multi = L["and"].join(sorted((c for c, k in seen.items() if k > 1), key=int))
     out.append(
-        '<p class="rmap-note">大区分の横の数は、重ねて数えた数です。二つ以上の中区分に入る小区分は、入っている中区分ごとに数えています。'
-        + (f'二つ以上の大区分に入る中区分（{esc(multi)}）は、入っている大区分のそれぞれに置いて数えています。' if multi else "")
+        '<p class="rmap-note">' + L["note"]
+        + (L["multi"].format(esc(multi)) if multi else "")
+        + (L["names"].format(source=esc(en["source"]), checked=esc(en["checked"]), n=sum(1 for k in ("chu", "sho") for v in en[k].values() if v.get("by"))) if en else "")
         + '</p>'
     )
     payload = {"kind": "kaken", "cells": cells_data, "pages": titles}
@@ -83,9 +138,9 @@ def kaken_markup(data: dict) -> str:
         s = listed[code]
         # 訳のページ（名前が -ja で終わる）は translations/ にある（2026-11-30）
         links = [f'<a href="{"../translations/" if p.endswith("-ja") else ""}{esc(p)}.html">{esc(titles[p])}</a>' for p in s["pages"]]
-        rows.append(f'<li><strong>{esc(code)} {esc(s["name"])}</strong>：{"・".join(links)}</li>')
+        rows.append(f'<li><strong>{esc(code)} {esc(s["name"])}</strong>{L["colon"]}{L["sep"].join(links)}</li>')
     out.append(
-        '<details class="acc"><summary>触れている小区分の一覧</summary>'
+        f'<details class="acc"><summary>{L["list"]}</summary>'
         f'<ul class="rmap-list">{"".join(rows)}</ul></details>'
     )
     return "".join(out)
@@ -179,12 +234,13 @@ MARKUP = {
 }
 
 
-def fill_maps(html: str, kind: str, data: dict, name: str) -> str:
+def fill_maps(html: str, kind: str, data: dict, name: str, en: dict = None) -> str:
+    """en：英語版のページのとき、英語の名と題（kaken-map-en.json）"""
     def rep(m):
         f = MARKUP.get((kind, m.group(1) or ""))
         if not f:
             sys.exit(f"ERROR: {name} に置けない印 <!--RELEASE-MAP{':' + m.group(1) if m.group(1) else ''}-->")
-        return f(data)
+        return f(data, en) if en else f(data)
     html, n = re.subn(r"(?:<p>)?<!--RELEASE-MAP(?::(\w+))?-->(?:</p>)?", rep, html)
     if not n:
         sys.exit(f"ERROR: <!--RELEASE-MAP--> が {name} に無い")

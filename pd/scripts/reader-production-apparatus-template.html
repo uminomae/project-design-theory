@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 production-apparatus-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>生産装置の変化 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/production-apparatus.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/production-apparatus.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/production-apparatus-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="生産装置が変わるときに起きることを、三つの目で見る。新しい装置を古い装置のやり方で使う時期がくり返し起きてきたこと、情報の生産では言葉が規格にならず字面だけが量産され、解説のサービスが知りたい欲求と唯一の正解として消化したい欲求に応えて言葉を届け、満足が本物のまま誤解の蔓延へ進むこと（pjdhiro の見方では、創造の段階の束のように、安定でもあり停滞への道でもある）、AI で字面を作る費用がごく小さくなるとイノベーションのジレンマのようなことが起きるのではないか、という仮説。">
     <meta property="og:title" content="生産装置の変化">
@@ -88,6 +91,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="production-apparatus.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="production-apparatus-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
