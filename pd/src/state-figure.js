@@ -435,7 +435,7 @@ export function drawNarrow(input) {
       o.push(t.形 === '動作' ? `<rect x="${TX + 1}" y="${from - 11}" width="12" height="12" rx="3" fill="${WHITE}" stroke="${c}" stroke-width="3.5"/>` : `<circle cx="${TX + 7}" cy="${from - 5}" r="6" fill="${WHITE}" stroke="${c}" stroke-width="3.5"/>`);
       from = put(from, `${t.名}（${t.から === '相手' ? d.相手 : t.から === '本人' ? d.人 : 'ほかの者'}から・${t.形}）`, { x: TX + 22, max: wide - 22, size: 14 });
       if (off) from = put(from, PLAN[t.予定], { x: TX + 22, max: wide - 22, size: 14, fill: t.予定 === 'failing' ? '#b91c1c' : MID, bold: true });
-      if (t.言葉) from = put(from, quoted(t.言葉), { x: TX + 22, max: wide - 22, size: 14, fill: MID });
+      if (t.言葉) from = put(from, `${d.人}：${quoted(t.言葉)}`, { x: TX + 22, max: wide - 22, size: 14, fill: MID });
       from += 4;
     }
     return from;

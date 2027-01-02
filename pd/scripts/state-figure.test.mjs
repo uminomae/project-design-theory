@@ -245,12 +245,20 @@ test('ページの「ほかの道具へ渡す」のとおり、表は 1 行目�
     // 予定は CJML の言葉のまま渡し、読めないものは書かない。番号の頭の D は、CJML Editor が外れた段に置く印
     assert.deepEqual(all(/<compliance>(\w+)</g), touchesOf(d).map(t => t.予定).filter(p => p !== 'unread'));
     assert.equal(all(/<touchpointID>(D)/g).length, touchesOf(d).filter(t => ['adhoc', 'missing', 'failing'].includes(t.予定)).length);
-    // 本人の言葉は、やりとりの中身に入れ、体験の欄には入れない
-    assert.equal(all(/<(messageContent)>/g).length, touchesOf(d).filter(t => t.言葉).length);
+    // 本人の言葉を、やりとりの中身に入れるのは、本人が始めた、動作でないものだけ。ほかは、だれの言葉かを添えて注記に置く
+    const spoken = touchesOf(d).filter(t => t.言葉), sent = spoken.filter(t => t.から === '本人' && t.形 !== '動作');
+    assert.deepEqual(all(/<messageContent>([^<]*)</g), sent.map(t => t.言葉));
+    assert.deepEqual(all(new RegExp(`<comment>${d.人}の言葉：(「.*?」)。形`, 'g')), spoken.filter(t => !sent.includes(t)).map(t => t.言葉));
     assert.ok(!x.includes('touchpointExperience'));
     const row = k => rows.find(r => r[0] === k);
-    assert.ok(row('人・問い・幅')[1].startsWith(`${d.人}／`));
-    d.矢印.forEach((m, i) => assert.equal(Boolean(row('変わっている瞬間の値')[i + 1]), m.動き === '変わっている'));
+    assert.deepEqual(['人', '問い', '時間の幅'].map(k => row(k)[1]), [d.人, d.問い, d.幅]);
+    d.矢印.forEach((m, i) => PROPS.forEach(p => assert.equal(Boolean(row(`変わっている瞬間：${p}`)?.[i + 1]), m.動き === '変わっている', p)));
+    // 一マスに一つのこと。本人の言葉は接点と別の行に置き、空の行は出さない。行の数は UXPressia の上限（500 未満）に収まる
+    d.場面.forEach((s, i) => s.接点.forEach((t, k) => {
+      assert.ok(!row(`接点 ${k + 1}`)[i + 1].includes('」') || t.名.includes('」'), t.名);
+      assert.equal(row(`接点 ${k + 1}：${d.人}の言葉`)?.[i + 1] ?? '', t.言葉);
+    }));
+    assert.ok(rows.every(r => r.slice(1).some(Boolean)) && rows.length < 500, d.人);
     const names = all(/phaseID="([^"]+)"/g);
     assert.ok(new Set(names).size === d.場面.length && all(/phaseIDref="([^"]+)"/g).every(r => names.includes(r)));
   }
