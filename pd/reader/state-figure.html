@@ -108,7 +108,7 @@
     <div id="content">
         <main class="sf" id="sf">
             <header class="reader-hero" id="overview">
-                <h1>心の状態遷移を描く <span class="reader-version" data-reader-version="1.028" title="版。直すたびに 0.001 上がります">ver. 1.028</span></h1>
+                <h1>心の状態遷移を描く <span class="reader-version" data-reader-version="1.029" title="版。直すたびに 0.001 上がります">ver. 1.029</span></h1>
                 <span class="sf-beta">随時更新中</span>
                 <nav class="sf-ver" aria-label="版の切り替え"><a href="state-figure-stable.html">安定版</a><a href="state-figure.html" aria-current="page">開発版</a></nav>
                 <button class="sf-i" id="sf-info" type="button" aria-label="使い方と説明" title="使い方と説明"><i aria-hidden="true">i</i></button>
@@ -228,6 +228,10 @@
 </tbody></table></div></div></div>
 
 <p>守っているのは、悪い状態ではありません。だれの心にもある働きです。</p>
+</div></details><details class="sec" id="受容の深さ"><summary><h2 class="sec-h2">受容の深さ</h2></summary><div class="secbody">
+<p>「抱えている」には、こらえている人も、悲しみを感じながら過ごしている人も入ります。名前だけでは見分けにくいので、つらい出来事への応じ方が書かれている場面には、「受容」の行を表に添えます。</p>
+<p>目印は、否認、現実逃避、仕方なく認める、感情が動いている、腹に落ちている、の五つです。意味は「<a href="acceptance-names.html#現実逃避から腹に落ちるまで">受容と呼ばれるものを、深さのグラデーションにつなぐ：現実逃避から、腹に落ちるまで</a>」にあります。行きつ戻りつするものなので、二つ並ぶこともあります。深いほうが良い、という順番ではありません。</p>
+<p>五つの値とは別の添え書きで、状態の名前は変わりません。描写が足りなければ「読めない」、つらい出来事が無い場面では空欄になります。</p>
 </div></details><details class="sec" id="図の見方"><summary><h2 class="sec-h2">図の見方</h2></summary><div class="secbody">
 <div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>図の部品</th><th>表しているもの</th></tr></thead><tbody>
 <tr><td data-label="図の部品">丸</td><td data-label="表しているもの">場面ごとの状態。起きた順に並ぶ</td></tr>
@@ -235,7 +239,7 @@
 <tr><td data-label="図の部品">紺の矢印（能動）</td><td data-label="表しているもの">目標へ向けて、その人がしたこと</td></tr>
 <tr><td data-label="図の部品">茶の破線（Falling）</td><td data-label="表しているもの">選んだのでなく、気づくとなっていたこと</td></tr>
 <tr><td data-label="図の部品">太い茶の破線（変わっている）</td><td data-label="表しているもの">Falling のうち、「囚われ」がゆるみ、認める・受けとめる様子もある動き</td></tr>
-<tr><td data-label="図の部品">下の表</td><td data-label="表しているもの">場面ごとの五つの値と、そう読んだわけ</td></tr>
+<tr><td data-label="図の部品">下の表</td><td data-label="表しているもの">場面ごとの五つの値と、そう読んだわけ。破線の下の「受容」は、<a href="#受容の深さ">受容の深さ</a></td></tr>
 </tbody></table></div></div></div>
 
 <p>スマホなどの狭い画面では、図が縦長になります。場面は上から下へ進み、目標はいちばん下です。五つの値と接点は、場面ごとに、丸の近くに字で添えます。</p>
@@ -327,6 +331,7 @@ Start a new scene wherever the way of responding to the question changes: about 
 {&quot;人&quot;:&quot;&lt;8&gt;&quot;,&quot;問い&quot;:&quot;&lt;20&gt;&quot;,&quot;幅&quot;:&quot;一日&quot;,&quot;目標&quot;:{&quot;はじめ&quot;:&quot;&lt;9&gt;&quot;,&quot;あと&quot;:&quot;&lt;9&gt; or null&quot;,&quot;変わる場面&quot;:4,&quot;変わり方&quot;:&quot;&lt;10&gt;&quot;},
 &quot;場面&quot;:[{&quot;名&quot;:&quot;&lt;10&gt;&quot;,&quot;添え&quot;:&quot;how it is then &lt;10&gt;&quot;,&quot;恐れ&quot;:&quot;&lt;24&gt;&quot;,&quot;囚われ&quot;:[&quot;中くらい&quot;,&quot;grounds &lt;22&gt;&quot;],&quot;耐性&quot;:[&quot;足りている&quot;,&quot;&lt;22&gt;&quot;],&quot;圧&quot;:[&quot;小さい&quot;,&quot;&lt;22&gt;&quot;],&quot;支え&quot;:&quot;&lt;22&gt;&quot;}],
 &quot;矢印&quot;:[{&quot;能動&quot;:[&quot;did &lt;7&gt;&quot;,&quot;note &lt;9&gt;&quot;],&quot;静か&quot;:false,&quot;動き&quot;:&quot;変わっている&quot;,&quot;なる&quot;:[&quot;became &lt;7&gt;&quot;,&quot;note &lt;10&gt;&quot;],&quot;値&quot;:{&quot;恐れ&quot;:&quot;&quot;,&quot;囚われ&quot;:[&quot;ゆるい&quot;,&quot;&quot;],&quot;耐性&quot;:[&quot;足りている&quot;,&quot;&quot;],&quot;圧&quot;:[&quot;小さい&quot;,&quot;&quot;],&quot;支え&quot;:&quot;&quot;}}]}
+Add &quot;受容&quot; to scenes per [DETAIL].
 Repeat these shapes for every scene and arrow. Falling has no 値.
 &quot;あと&quot; and &quot;変わる場面&quot; are null if the goal does not change; otherwise &quot;変わる場面&quot; is the number of the scene that starts toward the new goal (first scene = 1).
 
@@ -382,6 +387,7 @@ Repeat these shapes for every scene and arrow. Falling has no 値.
   {&quot;能動&quot;: [&quot;したこと【7】&quot;, &quot;添え【9】&quot;], &quot;静か&quot;: false, &quot;動き&quot;: &quot;変わっている&quot;, &quot;なる&quot;: [&quot;なったこと【7】&quot;, &quot;添え【10】&quot;], &quot;値&quot;: {&quot;恐れ&quot;: &quot;【24】&quot;, &quot;囚われ&quot;: [&quot;ゆるい&quot;, &quot;根拠【22】&quot;], &quot;耐性&quot;: [&quot;足りている&quot;, &quot;根拠【22】&quot;], &quot;圧&quot;: [&quot;小さい&quot;, &quot;根拠【22】&quot;], &quot;支え&quot;: &quot;【22】&quot;}}
  ]
 }
+- つらい出来事への応じ方が書かれている場面には、&quot;支え&quot; の次に &quot;受容&quot;: [&quot;感情が動いている&quot;, &quot;根拠【22】&quot;] を足す。一つめは、否認・現実逃避・仕方なく認める・感情が動いている・腹に落ちている・読めない。またがるなら二つを「・」でつなぐ。五つの値とは別の添え書きで、値を動かさない。無い場面には、欄ごと書かない。
 - 上の形は、場面と矢印を一つずつ示したもの。同じ形をくり返す。&quot;Falling&quot; の矢印には &quot;値&quot; を書かない。
 - 矢印の数は、場面の数より一つ少ない。
 - &quot;変わる場面&quot; は、新しい目標へ向かい始めた場面の番号（はじめの場面が 1）。変わらなければ null。
@@ -440,8 +446,9 @@ Start a new scene wherever the way of responding to the question changes: about 
 {&quot;人&quot;:&quot;&lt;8&gt;&quot;,&quot;相手&quot;:&quot;&lt;6&gt;&quot;,&quot;問い&quot;:&quot;&lt;20&gt;&quot;,&quot;幅&quot;:&quot;一日&quot;,&quot;目標&quot;:{&quot;はじめ&quot;:&quot;&lt;9&gt;&quot;,&quot;あと&quot;:&quot;&lt;9&gt; or null&quot;,&quot;変わる場面&quot;:4,&quot;変わり方&quot;:&quot;&lt;10&gt;&quot;},
 &quot;場面&quot;:[{&quot;名&quot;:&quot;&lt;10&gt;&quot;,&quot;添え&quot;:&quot;how it is then &lt;10&gt;&quot;,&quot;恐れ&quot;:&quot;&lt;24&gt;&quot;,&quot;囚われ&quot;:[&quot;中くらい&quot;,&quot;grounds &lt;22&gt;&quot;],&quot;耐性&quot;:[&quot;足りている&quot;,&quot;&lt;22&gt;&quot;],&quot;圧&quot;:[&quot;小さい&quot;,&quot;&lt;22&gt;&quot;],&quot;支え&quot;:&quot;&lt;22&gt;&quot;,&quot;接点&quot;:[{&quot;名&quot;:&quot;&lt;10&gt;&quot;,&quot;から&quot;:&quot;相手&quot;,&quot;形&quot;:&quot;&lt;2&gt;&quot;,&quot;予定&quot;:&quot;planned&quot;,&quot;言葉&quot;:&quot;&lt;16&gt;&quot;}]}],
 &quot;矢印&quot;:[{&quot;能動&quot;:[&quot;did &lt;7&gt;&quot;,&quot;&lt;9&gt;&quot;],&quot;静か&quot;:false,&quot;動き&quot;:&quot;変わっている&quot;,&quot;なる&quot;:[&quot;&lt;7&gt;&quot;,&quot;&lt;10&gt;&quot;],&quot;値&quot;:{}}]}
-Repeat for every scene and arrow. 値: all five, shaped as in 場面; Falling has none.
-変わる場面: number of the first scene toward the new goal (from 1). Unchanged: あと and 変わる場面 are null.
+Add &quot;受容&quot; to scenes per [DETAIL].
+Repeat per scene and arrow. 値: all five, shaped as in 場面; Falling has none.
+変わる場面: the first scene toward the new goal (from 1). Unchanged: null, as is あと.
 
 [STORY]</pre>
 <p>元の日本語の文に、次を足したものです。</p>

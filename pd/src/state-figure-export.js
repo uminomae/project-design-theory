@@ -4,7 +4,7 @@
  * toCjml：xCJML（CJML v2.0 の XML）。CJML Editor が読む形。v3 のデータ形式は、2027-01-01 には公開の準備中だった。
  * 形式の調べと、落ちるものは pd/knowledge/research/cjml-state/README.md の「書き出し」にある。
  */
-import { PROPS, PLAN, nameOf, touchesOf } from './state-figure.js';
+import { PROPS, PLAN, nameOf, touchesOf, hasAccept } from './state-figure.js';
 import { isOff } from './state-figure-touch.js';
 
 const join = (a, mark = '。') => (Array.isArray(a) ? a : [a]).filter(Boolean).join(mark);
@@ -25,6 +25,7 @@ export function toCsv(d) {
     })]),
     ['心の状態', ...S.map(nameOf)],
     ...PROPS.map(p => [p, ...S.map(s => join(s[p]))]),
+    ...(hasAccept(d) ? [['受容の深さ', ...S.map(s => join(s.受容 ?? ''))]] : []),
     ['次の場面へ：したこと', ...moves.map(m => (m?.能動 ? join(m.能動) : ''))],
     ['次の場面へ：なったこと', ...moves.map(m => (m ? join(m.なる) : ''))],
     ['変わっている瞬間の値', ...moves.map(m => (m?.値 ? PROPS.map(p => `${p}：${join(m.値[p])}`).join('／') : ''))],
@@ -67,7 +68,7 @@ export function toCjml(d) {
     <journeyTitle>${xml(`${d.人}の道のりと、心の状態（文章からの読み）`)}</journeyTitle>
     <journeyShortSummary>${xml(`問い：${d.問い}。目標：${d.目標.はじめ}${d.目標.あと ? ` → ${d.目標.あと}` : ''}`)}</journeyShortSummary>
     <journeyPhases>
-${d.場面.map((s, i) => `      <journeyPhase phaseID="${phase[i]}"><phaseName>${xml(s.名)}</phaseName><phaseDescription>${xml([`心の状態：${nameOf(s)}`, ...PROPS.map(p => `${p}：${join(s[p])}`)].join('／'))}</phaseDescription></journeyPhase>`).join('\n')}
+${d.場面.map((s, i) => `      <journeyPhase phaseID="${phase[i]}"><phaseName>${xml(s.名)}</phaseName><phaseDescription>${xml([`心の状態：${nameOf(s)}`, ...PROPS.map(p => `${p}：${join(s[p])}`), ...(s.受容 ? [`受容の深さ：${join(s.受容)}`] : [])].join('／'))}</phaseDescription></journeyPhase>`).join('\n')}
     </journeyPhases>
     <actors>
       ${actor('endUser', 'person', d.人)}
