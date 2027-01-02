@@ -15,7 +15,7 @@ date: 2027-01-01
 
 <p class="reader-lead"><span class="reader-lead__label">This page</span>This page puts the terms defined on this site's concept pages into one list. For each term it places the “provisional definition” from the concept page. For terms whose definition is at the head of the page, its first sentence is quoted. For terms whose definition is in a chapter, a link to that chapter is placed. The detailed definitions, and how each term has been described until now, are on the respective concept pages.</p>
 
-At present, 74 of the 117 terms have a provisional definition. Terms that do not have one yet are marked “🚧 under construction”.
+At present, 75 of the 118 terms have a provisional definition. Terms that do not have one yet are marked “🚧 under construction”.
 
 ## The terms, and their provisional definitions
 
@@ -24,7 +24,7 @@ At present, 74 of the 117 terms have a provisional definition. Terms that do not
 - **[Design](design-en.html)**: Design is the work of coming up with something that does not yet exist, conceiving its shape and the path to it, and making decisions about it while considering, from many sides, what may happen further ahead; it is also the proposal that results.
 - **[*Kōsō* (conceiving)](kousou-en.html)**: *Kōsō* is the welling up of an image of what one is going to do and the gradual putting of that image into words or giving it form, or the image itself.
 - **[Emotion](emotion-en.html)**: 🚧 A provisional definition is under construction
-- **[Empathy](empathy-en.html)** (in Japanese): A provisional definition is in the chapter “[How can empathy be provisionally defined?](empathy-en.html#how-can-empathy-be-provisionally-defined)”.
+- **[Empathy](empathy-en.html)**: A provisional definition is in the chapter “[How can empathy be provisionally defined?](empathy-en.html#how-can-empathy-be-provisionally-defined)”.
 - **[Psychological safety](psychological-safety-en.html)**: 🚧 A provisional definition is under construction
 - **[Project](project-en.html)**: A project is an undertaking carried out between a set beginning and end, toward a unique outcome and the value beyond it.
 - **[Project management](project-management-en.html)**: Project management is the practice of applying knowledge, techniques and people's abilities to an undertaking with a time limit, so as to obtain outcomes under agreed aims and conditions.
@@ -33,7 +33,7 @@ At present, 74 of the 117 terms have a provisional definition. Terms that do not
 - **[Falling](falling-en.html)**: In terms of how it differs from Being and Doing, Falling (being drawn in and coming to be so without meaning to) is what feels to the person themselves like something that is happening (Being) and looks to other people like something the person is doing (Doing).
 - **[Soft skills and non-cognitive skills](soft-skills-en.html)**: 🚧 A provisional definition is under construction
 - **[Negative capability](negative-capability-en.html)**: 🚧 A provisional definition is under construction
-- **[Metacognition](metacognition-en.html)** (in Japanese): A provisional definition is in the chapter “[Metacognition is taking as an object what is within oneself](metacognition-en.html#metacognition-means-taking-what-is-inside-oneself-as-an-object)”.
+- **[Metacognition](metacognition-en.html)**: A provisional definition is in the chapter “[Metacognition is taking as an object what is within oneself](metacognition-en.html#metacognition-means-taking-what-is-inside-oneself-as-an-object)”.
 - **[*Funi* (nonduality)](nondual-en.html)**: 🚧 A provisional definition is under construction
 - **[Anxiety](anxiety-en.html)**: 🚧 A provisional definition is under construction
 - **[Middle voice](middle-voice-en.html)**: 🚧 A provisional definition is under construction
@@ -130,7 +130,7 @@ At present, 74 of the 117 terms have a provisional definition. Terms that do not
 - **[Value](value-en.html)**: A provisional definition is in the chapter “[How can value be provisionally defined?](value-en.html#how-can-value-be-provisionally-defined)”.
 - **[Fear-and-grip state transition model](state-loop-en.html)**: The fear-and-grip state transition model is one model that looks at movements of the mind from “fear” and from the strength of the “grip” of protecting.
 - **[Psychodynamics](psyche-dynamics-en.html)**: A provisional definition is in the chapter “[How can psychodynamics be provisionally defined?](psyche-dynamics-en.html#how-can-psychodynamics-be-provisionally-defined)”.
-- **[Empathy that melts in and holds](empathy-holding-en.html)** (in Japanese): A provisional definition is in the chapter “[How can ‘empathy that melts in and holds’ be provisionally defined?](empathy-holding-en.html#how-can-empathy-that-melts-in-and-holds-be-provisionally-defined)”.
+- **[Empathy that melts in and holds](empathy-holding-en.html)**: A provisional definition is in the chapter “[How can ‘empathy that melts in and holds’ be provisionally defined?](empathy-holding-en.html#how-can-empathy-that-melts-in-and-holds-be-provisionally-defined)”.
 - **[Just feeling](just-feeling-en.html)**: A provisional definition is in the chapter “[How can ‘just feeling’ be provisionally defined?](just-feeling-en.html#how-can-just-feeling-be-provisionally-defined)”.
 - **[Self-acceptance](self-acceptance-en.html)**: A provisional definition is in the chapter “[How can self-acceptance be provisionally defined?](self-acceptance-en.html#how-can-self-acceptance-be-provisionally-defined)”.
 - **[Acceptance](acceptance-en.html)**: A provisional definition is in the chapter “[How can acceptance be provisionally defined?](acceptance-en.html#how-can-acceptance-be-provisionally-defined)”.
@@ -138,3 +138,4 @@ At present, 74 of the 117 terms have a provisional definition. Terms that do not
 - **[Development](development-en.html)**: A provisional definition is in the chapter “[How can development be provisionally defined?](development-en.html#how-can-development-be-provisionally-defined)”.
 - **[Compassion](compassion-en.html)**: A provisional definition is in the chapter “[How can compassion be provisionally defined?](compassion-en.html#how-can-compassion-be-provisionally-defined)”.
 - **[The power of the surroundings taken for personal ability](surrounding-power-en.html)**: “The power of the surroundings taken for personal ability” is the share of the results and behavior seen as a person's ability that may be coming from the surroundings, such as the support of colleagues and the workplace, or the way a role makes the person look.
+- **[Customer journey](customer-journey.html)** (in Japanese): A provisional definition is in the chapter “[How can a customer journey be provisionally defined?](customer-journey.html#カスタマージャーニーを一旦どう定義するか)”.
