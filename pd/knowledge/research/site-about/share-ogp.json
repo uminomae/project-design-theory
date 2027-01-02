@@ -328,7 +328,7 @@
 "soft-skills": ["concept", "ソフトスキル・非認知能力", ["指し方", "測り方", "混ざり方", "人間関係のスキル", "変わりうるか", "テストとの関係"], []],
 "stages-defense": ["adapter", "自我の発達段階と心理的防衛機制を、海の像につなぐ", "", 0],
 "stages-defense-en": ["adapter", "Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea", "", 0],
-"state-loop": ["concept", "恐れと囚われの状態遷移モデル", ["心の状態", "恐れ", "囚われ", "耐性", "圧", "支え", "状態の名前", "守っている状態", "移りうる道", "場", "心の資源", "見られる人", "問い", "時間の幅", "場面の並び", "目標"], ["心の動きを見る", "心の動きを図に描く", "遷移する"]],
+"state-loop": ["concept", "恐れと囚われの状態遷移モデル", ["心の状態", "恐れ", "囚われ", "耐性", "圧", "支え", "状態の名前", "守っている状態", "移りうる道", "場", "心の資源", "見られる人", "問い", "時間の幅", "場面の並び", "目標"], ["心の動きを見る", "心の動きを図に描く", "心の状態遷移を加えたカスタマージャーニーマップを作る", "遷移する"]],
 "state-loop-cases": ["log", "二つの物語で、心の状態の移り変わりを見る", "『走れメロス』と『葬送のフリーレン』に、モデルを当ててみた", 0],
 "state-loop-cases-en": ["log", "Following the Changes of the Mind in Two Stories", "Trying the model on Run, Melos! and Frieren: Beyond Journey's End", 0],
 "state-loop-guide": ["map", "恐れと囚われの状態遷移モデルの目次", "", 0],

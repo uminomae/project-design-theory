@@ -410,10 +410,11 @@ The same questions can also be handed over when consulting an AI. In that case, 
 
 <!--OPEN-->
 
-<a id="sl-methods"></a>There are two things to do with this model. In both, there is a person who looks and a person who is looked at. When one looks at one's own mind, the same person is both.
+<a id="sl-methods"></a>There are three things to do with this model. In each, there is a person who looks and a person who is looked at. When one looks at one's own mind, the same person is both.
 
 - **Look at the movement of the mind**: receive the five values, look at the balance, choose a value that may change, and think about where the state may shift next. The steps are in "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html#pal-pass)" (under construction).
 - **Draw the movement of the mind as a figure**: line up the scenes of one case in order of time and write, between the places where the way of responding changed, what changed. The steps are in "[Six steps for drawing the movement of the mind](psyche-asis-loop-en.html#pal-draw)" (under construction).
+- **Make a customer journey map with the state transitions of the mind added**: pass this model as a whole to the place where a [customer journey](customer-journey.html) map (page in Japanese, under construction) shows the customer's emotions, and lay it along the sequence of scenes and touchpoints. The result is a different figure from an ordinary customer journey map. What goes into it is laid out in "[心の状態遷移を、カスタマージャーニーマップにつなぐ](journey-emotion-state.html#je-state-map)" (Connecting state transitions of the mind to a customer journey map; in Japanese, under construction).
 
 Before starting, decide the following. The goal sometimes changes on the way.
 
