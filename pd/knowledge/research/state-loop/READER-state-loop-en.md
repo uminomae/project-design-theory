@@ -134,7 +134,7 @@ Protecting is not a bad state. "[What Are Psychological Defense Mechanisms?](def
 
 <details><summary>Note — how far this has been checked</summary>
 
-An AI read the synopses of the 14 works in the "[gallery of state transitions of the mind](state-figure-gallery.html)" (in Japanese, under construction) twice each, by the five values alone. The works in which a name was given to the same sentence both times were 5 for "in conflict" and 6 for "unable to hold out". At that time the latter was called "used up".
+An AI read the synopses of 13 works in the "[gallery of state transitions of the mind](state-figure-gallery.html)" (in Japanese, under construction) twice each, by the five values alone. The works in which a name was given to the same sentence both times were 5 for "in conflict" and 6 for "unable to hold out". At that time the latter was called "used up".
 
 Going back to the synopses, Claude saw "in conflict" as clearly fitting in only 2 works. The conditions above are a proposal revised after seeing that, and they have not yet been checked with other material.
 
