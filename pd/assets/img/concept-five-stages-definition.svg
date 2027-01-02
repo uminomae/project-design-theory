@@ -1,41 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 728" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
 <rect width="1200" height="728" fill="#ffffff"/>
-<rect x="334.9" y="110" width="530.2" height="430" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="315.9" y="110" width="568.2" height="430" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">創造の5段階</text>
-<rect x="334.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="409.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="409.9" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="409.9,70 409.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M401.9,94.0 L409.9,110 L417.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="419.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="334.9" y1="178" x2="865.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<rect x="336.4" y="468" width="527.2" height="34.5" fill="#fff1c2"/>
-<text x="352.9" y="492" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
-<rect x="336.4" y="504" width="527.2" height="34.5" fill="#fff1c2"/>
-<text x="352.9" y="528" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
+<rect x="315.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="390.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="390.9" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="390.9,70 390.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M382.9,94.0 L390.9,110 L398.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="400.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="315.9" y1="178" x2="884.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="317.4" y="468" width="565.2" height="34.5" fill="#fff1c2"/>
+<text x="333.9" y="492" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="317.4" y="504" width="565.2" height="34.5" fill="#fff1c2"/>
+<text x="333.9" y="528" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#場" aria-label="性質「場」の章へ"><title>性質「場」の章へ</title>
-<rect class="uml-link__hit" x="340.9" y="185" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="352.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">場 = 波が立つ前の、安定した海のような状態</text>
+<rect class="uml-link__hit" x="321.9" y="185" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="333.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">場 = 波が立つ前の、安定した海のような状態</text>
 </a>
 <a class="uml-link" href="#波" aria-label="性質「波」の章へ"><title>性質「波」の章へ</title>
-<rect class="uml-link__hit" x="340.9" y="241" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="352.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">波 = 場の中に差が生まれ、揺れとして立ち上がる</text>
+<rect class="uml-link__hit" x="321.9" y="241" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="333.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">波 = 場の中に差が生まれ、揺れとして立ち上がる</text>
 </a>
 <a class="uml-link" href="#縁" aria-label="性質「縁」の章へ"><title>性質「縁」の章へ</title>
-<rect class="uml-link__hit" x="340.9" y="297" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="352.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">縁 = 異質なものが出会い、ぶつかる境目</text>
+<rect class="uml-link__hit" x="321.9" y="297" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="333.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">縁 = 異質なものが出会い、ぶつかる境目</text>
 </a>
 <a class="uml-link" href="#渦" aria-label="性質「渦」の章へ"><title>性質「渦」の章へ</title>
-<rect class="uml-link__hit" x="340.9" y="353" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="352.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">渦 = ひとつのまとまりとして立ち上がる</text>
+<rect class="uml-link__hit" x="321.9" y="353" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="333.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">渦 = ひとつのまとまりとして立ち上がる</text>
 </a>
 <a class="uml-link" href="#束" aria-label="性質「束」の章へ"><title>性質「束」の章へ</title>
-<rect class="uml-link__hit" x="340.9" y="409" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="352.9" y="443" font-size="19" text-anchor="start" fill="#0f172a">束 = 渦どうしが影響し合い、新しい形として残る集まり</text>
+<rect class="uml-link__hit" x="321.9" y="409" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="333.9" y="443" font-size="19" text-anchor="start" fill="#0f172a">束 = 場が揺らぎ、同じ時代に現れた、いくつもの渦の集まり</text>
 </a>
-<line x1="334.9" y1="504" x2="865.1" y2="504" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="315.9" y1="504" x2="884.1" y2="504" stroke="#2e3a6e" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 620H1168L1180 632V708H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1168 620V632H1180" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="654" font-size="17" text-anchor="start" fill="#0f172a">{段階を踏んでいるようにも、同時に起きているようにも見える}</text>
 <text x="36" y="686" font-size="17" text-anchor="start" fill="#0f172a">{定義は暫定}</text>
-<polyline points="865.1,520 1192,520 1192,664.0 1180,664.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="884.1,520 1192,520 1192,664.0 1180,664.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

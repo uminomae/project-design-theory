@@ -108,7 +108,7 @@ export const dict = {
                 { label: '波', sub: 'Wave', desc: '場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う。' },
                 { label: '縁', sub: 'Edge', desc: '異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる。' },
                 { label: '渦', sub: 'Vortex', desc: 'ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう。' },
-                { label: '束', sub: 'Bundle', desc: '渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる。' },
+                { label: '束', sub: 'Bundle', desc: '場が揺らぎ、同じ時代に現れた、いくつもの渦の集まり。影響し合い、新しい形として残ると、次の場になる。' },
             ],
         },
         viewer: {
@@ -252,7 +252,7 @@ export const dict = {
                 { label: 'Wave', sub: '波', desc: 'Differences arise in the field and rise as a sway. The situation changes; the differences part and face each other.' },
                 { label: 'Edge', sub: '縁', desc: 'The border where different things meet and collide. New relations and rules arise there.' },
                 { label: 'Vortex', sub: '渦', desc: 'Rises as one whole. The two remain distinguishable, yet it is as if they were one.' },
-                { label: 'Bundle', sub: '束', desc: 'Vortices affect one another and remain together as a new form. It becomes the next field.' },
+                { label: 'Bundle', sub: '束', desc: 'A gathering of several vortices that appear in the same era as the field sways. When they affect one another and remain as a new form, it becomes the next field.' },
             ],
         },
         viewer: {
