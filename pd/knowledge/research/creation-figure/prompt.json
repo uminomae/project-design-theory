@@ -1,6 +1,6 @@
 {
  "説明": "創造の現状分析フレームワークで読むときに、Claude に渡す文の正本。ja は全文（概念ページ・やり方のページ・アプリの説明の窓に出す）、link はリンクに収まるように縮めた英語（アプリのボタンが使う。{RANGE} に、見てほしい範囲が入る）。直すときは両方を直し、読み物を組み直す。組み立ては pd/scripts/creation_prompt.py",
- "合わせた判定ルール": "創造とは（cs）の原典の独立の判定（#233）の第 9 版（正本は cs/knowledge/schema/five-stages.md の「判定のルール」・2027-01-02）。取り入れたのは、波・縁・渦・束の読み方と、範囲ごとに一組で決める順、渦の前に波と縁の両方を求めること、主題にしている範囲を基本にすること。気づきは基本的に渦と読むことと、確かめようのない影響を言い切らず切り捨てもしないことも入れた（2027-01-02。正本にも同じ日に入った）。渦が一つだけのときの束は、正本では決まっていない。ここでは、Claude が置いた形として、生まれたものが渦のあとにもまだあり、次の動きのもとになっていれば「一部」、そうでなければ「読めない」とする（2027-01-02）。決まっていないので入れていない所：その場で消える体の動きと気持ち、一方だけが働きかける出会いと人と人の出会い、束の「次の場になる」の広さ。向こうの版が変わったら、変わった段だけをここで直し、題材を読ませ直す",
+ "合わせた判定ルール": "創造とは（cs）の原典の独立の判定（#233）の第 9 版（正本は cs/knowledge/schema/five-stages.md の「判定のルール」・2027-01-02）。取り入れたのは、波・縁・渦・束の読み方と、範囲ごとに一組で決める順、渦の前に波と縁の両方を求めること、主題にしている範囲を基本にすること。気づきは基本的に渦と読むことと、確かめようのない影響を言い切らず切り捨てもしないことも入れた（2027-01-02。正本にも同じ日に入った）。同じ場の揺らぎからいくつもの渦が同じ時代に現れることも束と読むこと、生まれたらすぐ消えても渦と読むことは、pjdhiro の決め（2027-01-02。正本にはまだ無い）。渦がいくつもあっても、片方からの影響だけが読めるときは「一部」とする（Claude が置いた形）。渦が一つだけのときは、Claude が置いた形として、生まれたものが渦のあとにもまだあり、次の動きのもとになっていれば「一部」、そうでなければ「読めない」とする（2027-01-02）。決まっていないので入れていない所：その場で消える体の動きと気持ち、一方だけが働きかける出会いと人と人の出会い、束の「次の場になる」の広さ。向こうの版が変わったら、変わった段だけをここで直し、題材を読ませ直す",
  "ja": [
   {
    "題": "",
@@ -29,8 +29,8 @@
     "- 場：波が立つ前の、安定した海のような状態。理屈の上での出発点。何もないことではなく、動きを一瞬止めて見たときに、安定して見えているもの。",
     "- 波：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う。状況が変わって差が生まれたことが読めれば足り、二つが同時に向かい合う様子までは求めない。",
     "- 縁：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる。相反する二つが向かい合うことも含む。「対立」「衝突」の字があるかや、争いとして書かれているかでは決めず、ぶつかっているかのようか、で見る。異質な二つが触れ合うことも当たる。場所の境目だけでなく、ここを過ぎると変わるという、時間の上の境目も含む。嫌なことや望まないこととのぶつかりも入る。二つが同じ時に出会い、前には無かった働き合いが、二つのあいだに生まれることが要る。並んでいるだけ、片方がもう片方に入れ替わっただけ、割合が変わっただけ、人が規則を決めただけなら、縁ではない。触れ合ったが、働き合いが生まれたとは読めないときは \"一部\"。",
-    "- 渦：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう。前には無かった一つが、縁から新しく立ち上がり、「それ」と指して呼べれば足りる。二つがどう見分けられるかは、書いてあれば添え、書いてないことを \"一部\" の理由にしない。物でなく、考え・決まり・やり方・話でもよい。片方が出会いの中で育って、前とは別の一つになったものも、二つを含むまとまりも、二つとは別の一つも、渦に数える。混ざって区別が消えたもの、渦巻く形が見えただけのもの、ただ集まったもの、前からあったものが残った・増えた・移ってきただけのもの、名前が付いただけのもの、二つが働き合っているだけのものは、渦ではない。気づきは、基本的に渦と読む。気づいた人の中に、前には無かった見方が一つ立ち上がるため。そばにいる人の言葉として現れることもあり、そのときは、言った人にとっての渦と読む。だれの気づきかを書く。言われた本人やほかの人の渦にまで育ったかは、その範囲では決めず、一つ大きい範囲に戻って確かめる（【3】）。前からあるものが改良されたときは、前のものと見分けて「それ」と呼べる一つになっていれば、渦に数える。一般の形で書いてあっても、一回ごとに一つが生まれると読めれば、その一回の範囲で渦と読む。そうして生まれたものの種類や流れは、もっと大きい範囲で、束の側で見る。",
-    "- 束：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる。渦どうしの影響し合いが必ず要る。まとまりが一つだけなら、束が見えるとはしない。終わりが解散なら、束ではない。",
+    "- 渦：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう。前には無かった一つが、縁から新しく立ち上がり、「それ」と指して呼べれば足りる。生まれたら、すぐに消えても渦である。消えたことを、渦でないとする理由にも、\"一部\" の理由にもしない。二つがどう見分けられるかは、書いてあれば添え、書いてないことを \"一部\" の理由にしない。物でなく、考え・決まり・やり方・話でもよい。片方が出会いの中で育って、前とは別の一つになったものも、二つを含むまとまりも、二つとは別の一つも、渦に数える。混ざって区別が消えたもの、渦巻く形が見えただけのもの、ただ集まったもの、前からあったものが残った・増えた・移ってきただけのもの、名前が付いただけのもの、二つが働き合っているだけのものは、渦ではない。気づきは、基本的に渦と読む。気づいた人の中に、前には無かった見方が一つ立ち上がるため。そばにいる人の言葉として現れることもあり、そのときは、言った人にとっての渦と読む。だれの気づきかを書く。言われた本人やほかの人の渦にまで育ったかは、その範囲では決めず、一つ大きい範囲に戻って確かめる（【3】）。前からあるものが改良されたときは、前のものと見分けて「それ」と呼べる一つになっていれば、渦に数える。一般の形で書いてあっても、一回ごとに一つが生まれると読めれば、その一回の範囲で渦と読む。そうして生まれたものの種類や流れは、もっと大きい範囲で、束の側で見る。",
+    "- 束：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる。同じ場が揺らいで、いくつもの渦が同じ時代に現れることも、束と読む。同時のことも、続けて起きることもある。沸騰した湯の泡のように、一つ一つの渦は湧いては消えても、長い時間で見ると束に見えることがある。まとまりが一つだけなら、束が見えるとはしない。",
     "五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。一つの出来事に、二つ以上の段が当たってよい。縁と渦は、ほとんど同時に起きることが多い。現れない段があることもある。ただ、始まりの順は、場・波・縁・渦・束のままで、逆にはならないと見る。逆に見えたら、値を並べ替えず、違う大きさの範囲が混ざっていないか、その段の読みが定義に合っているかを見直す。"
    ]
   },
@@ -64,7 +64,7 @@
     "- 場と束だけ \"名\"：その様子や形を呼ぶ、短い名。渦の名は \"生まれるもの\" なので、書かない。",
     "- 波と縁は、\"中身\" と \"引用\" を、揺れているものごとに分けて \"側\" に書く。\"だれ\" は、並べた番号（1 から）。波は一つ以上、縁は二つ以上。同じものは、一つの段に一回だけ。その段にまだいないものは、書かない。波には何がどう揺れたかを、縁にはその出会いの中で何をしたか・どうなったかを書く。",
     "- 束だけ \"次の場\"：見えなければ null。",
-    "ほかの渦と数えるのは、同じ範囲の中で、それ自体が渦の定義に当たると読めるものだけ。内側や外側の範囲で見えた渦は、ここでは数えない。渦が一つしか無いときは、形が残ったかだけで決める。渦が立ち上がったあとの様子が書いてあり、生まれたものがそこにもまだあって、次の動きのもとになっていれば、束は \"一部\"。その様子を、この範囲の出来事に入れて引用し、\"見えない所\" に、ほかの渦との影響し合いが見えないことを必ず書く。生まれた所で文章が終わる、あとに別のことしか書いてない、終わりまでに消えた・解散したなら、\"読めない\"。ほかの渦が見えないことや、この先の結末が書いてないことは、\"読めない\" の理由にしない。",
+    "束を決める前に、この範囲に渦がいくつあるかを数える。数えるのは、それ自体が渦の定義に当たると読めるもの。小さい範囲で見えた渦も、この範囲の出来事に入るなら数える。いくつもの渦を、一つの渦にまとめて済ませない。この範囲の縁から立ち上がった渦は、渦の \"中身\" にそれぞれの名を並べる。縁より先に生まれていた渦は、渦の段に入れず、束の \"中身\" に名だけを書き、束の \"出来事\" にも入れない。順を合わせるために、縁や渦の番号を動かさない。集まりの名は、束の \"名\" に書く。渦がいくつもあり、影響し合うことまで読めれば、束は \"見える\"。同じ場の揺らぎから同じ時代に現れたことは読めるが、影響し合いが書いてないか、片方からもう片方への影響だけが読めるなら、束は \"一部\" とし、読めない向きを \"見えない所\" に書く。一つ一つが消えたことは、どちらの妨げにもしない。渦が一つしか無いときは、形が残ったかだけで決める。渦が立ち上がったあとの様子が書いてあり、生まれたものがそこにもまだあって、次の動きのもとになっていれば、束は \"一部\"。その様子を、この範囲の出来事に入れて引用し、\"見えない所\" に、ほかの渦との影響し合いが見えないことを必ず書く。生まれた所で文章が終わる、あとに別のことしか書いてない、終わりまでに消えた・解散したなら、\"読めない\"。ほかの渦が見えないことや、この先の結末が書いてないことは、\"読めない\" の理由にしない。",
     "\"読めない\" の段は、\"名\"・\"中身\"・\"引用\" を空の字、\"側\"・\"出来事\" を [] にし、\"見えない所\" だけを書く。",
     "どの段にも収まらない所があれば、\"収まらない所\" に一つ書く。無理に段へ入れない。無ければ null。"
    ]
@@ -150,10 +150,10 @@
   {
    "題": "",
    "文": [
-    "(創造の現状分析の図の頼み文です。答えは日本語です)",
-    "Read [TEXT] at the end: what came into being there, and how, in five words (場 波 縁 渦 束). Reply with the JSON of [OUTPUT] in one code block, then exactly this line and nothing else:",
+    "(創造の図の頼み文です)",
+    "Read [TEXT] at the end: what came into being there, and how, in five words (場 波 縁 渦 束). Reply only with the JSON of [OUTPUT] in one code block, then this line:",
     "上の値を、元の画面の「図にする」の欄に貼り付けてください。",
-    "Write values in plain Japanese. The stages nest at many scales of time and space: read one range first, then repeat the same reading toward BOTH the smaller and the larger side."
+    "Write values in plain Japanese. The stages nest at many scales of time and space: read one range first, then repeat it toward BOTH the smaller and larger side."
    ]
   },
   {
@@ -171,24 +171,24 @@
    "題": "FIVE WORDS",
    "文": [
     "場: a calm sea before waves; what looks stable when motion is stopped for a moment.",
-    "波: a difference arises in 場 and rises as a swing; a new difference is enough; facing each other is not required.",
+    "波: a difference arises in 場 and rises as a swing; a new difference is enough, without facing each other.",
     "縁: the edge where unlike things meet and collide, and a new relation is born. Judge by whether it is as if they collide, not by the word; unlike things touching counts, as does an edge in time. They must meet at the same time, and a new interaction be born between them; if not readable, 一部. Side by side, replacement, a changed ratio or a rule someone set is not 縁.",
-    "渦: rises as one whole; the two can still be told apart, yet are as if one. Enough if one new \"it\", not there before, rises from 縁: a thing, idea, rule, way or story, or one side grown into something new. Telling the two apart need not be written. Blended, merely gathered, only interacting, increased, moved or renamed is not 渦. An improved thing counts if told from the old one. A realization is basically 渦, even a bystander's remark: say whose.",
-    "束: 渦 affect each other and remain as a new form, which becomes the next 場.",
+    "渦: rises as one whole; the two can still be told apart, yet are as if one. Enough if one new \"it\", not there before, rises from 縁, even if it soon vanishes: a thing, idea, rule, way or story, or one side grown into something new. Blended, merely gathered, only interacting, increased, moved or renamed is not 渦. An improved thing counts if told from the old one. A realization is basically 渦, even a bystander's remark: say whose.",
+    "束: 渦 affect each other and remain as a new form, which becomes the next 場. Also several 渦 arising in one period from one swaying 場, even if each soon vanishes, like bubbles in boiling water.",
     "They may overlap or be missing. But they never START in reverse; if so, recheck for mixed scales."
    ]
   },
   {
    "題": "1 FIRST RANGE",
    "文": [
-    "Choose one thing that comes into being (word, idea, thing, event, organisation, nature), and one span of time and of space covering its birth from start to end. Follow [RANGE] if given. This is \"中\"."
+    "Choose one thing that comes into being (word, idea, thing, event, organisation, nature), and one span of time and of space covering its birth. Follow [RANGE] if given. This is \"中\"."
    ]
   },
   {
    "題": "2 READ A RANGE",
    "文": [
-    "List its 2-7 events in order of happening (if unknown, of the text), without the five words. Guess what became one, then decide in this order: 縁 by its own definition (which met on the way there), what first split them (波), 渦 only if it rises from that 縁 in the same range (if 波 or 縁 is 一部, 渦 is never 見える; if 読めない, so is 渦; never raise those two for it; something born elsewhere needs its own range), what was stable before, what form remained. It may end without 束 (one side wins, back to 場, disbanding): only when 束 is 読めない and the text tells the ending, write it in 終わり方. For 束 count only 渦 within the same range; if only one: 一部 if it is still there afterwards, moving what comes next (list and quote that event; the ending may be untold), with 見えない所: no effect on other 渦 seen; else 読めない.",
-    "読み: 見える only if the whole definition can be read, 一部 if part, 読めない if none. 見えない所: what is missing; null only for 見える. 出来事: all event numbers, from 1 within that range; 0 only in 場, for \"from before\".",
+    "List its 2-7 events in order of happening (if unknown, of the text), without the five words. Guess what became one, then decide in this order: 縁 by its own definition (which met on the way there), what first split them (波), 渦 only if it rises from that 縁 in this range (if 波 or 縁 is 一部, 渦 is never 見える; if 読めない, so is 渦; never raise those two for it; something born elsewhere needs its own range), what was stable before, what form remained. If 束 is 読めない and the text tells the ending, write it in 終わり方. For 束 count every 渦 among these events, those of smaller ranges too; name each in 渦's 中身 (if born before 縁, only in 束's), never merge them. Several: 見える if they affect each other, 一部 if one-way or unseen. One: 一部 if still there afterwards, moving what comes next (list and quote that event), else 読めない.",
+    "読み: 見える only if the whole definition can be read, 一部 if part, 読めない if none. 見えない所: what is missing; null only for 見える. 出来事: all event numbers, from 1; 0 only in 場, for \"from before\"; 束's never start before 渦's.",
     "だれ: the 1-4 things that swing in 波 or meet in 縁 (people, things, ideas, movements in one mind), the side continuing from 場 first; group them if more. 側: one entry per thing present in that stage, だれ = its number from 1; 波 one or more, 縁 two or more. Omit what is not there yet; だれ only if in a 側. 中身 goes into the figure: a short sentence. For 読めない: texts \"\", lists []."
    ]
   },
