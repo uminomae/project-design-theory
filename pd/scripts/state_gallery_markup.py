@@ -12,7 +12,7 @@ BAR = "<!--STATE-GALLERY-BAR-->"
 ROOT = Path(__file__).resolve().parents[1]
 DIR = ROOT / "knowledge/research/state-figure/gallery"
 OUT = ROOT / "content/state-gallery"
-ORDER = ["slamdunk", "dokidoki-precure", "kiminitodoke", "aquarion", "bocchi", "chi", "frieren", "naruto", "dragonball",
+ORDER = ["slamdunk", "dokidoki-precure", "aquarion", "bocchi", "chi", "frieren", "naruto", "dragonball",
          "evangelion", "cowboy-bebop", "ghost-in-the-shell-sac", "kingdom", "onepiece"]
 ORIGINAL = "アニメが原作"
 FOR = ["エンジニア", "起業家", "デザイナー"]   # 「向き」に書ける言葉と、スイッチの並び
