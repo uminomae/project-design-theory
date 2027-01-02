@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/journey-emotion-state.html を直接編集しないでください。
+  正本:   knowledge/research/customer-journey/READER-journey-emotion-state.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版は未作成。作ったら hreflang で結ぶ
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は『カスタマージャーニーの感情の欄を、心の状態遷移につなぐ』のページです。カスタマージャーニーの感情の欄と、恐れと囚われの状態遷移モデルをつなぐページ（工事中）。感情の欄の線は、気持ちがどう動いたかを見せます。心の状態遷移は、同じ場面を恐れ・囚われ・耐性・圧・支えの五つの値で読み、なぜ動いたのかを考える手がかりにします。満足は種類に分けて値の変わり方で書き、「うれしい」という感情と、その人にとって価値があることは分けて考えます。『注文の多い料理店』の例で、二つの書き方を比べます。心の状態遷移を「感情の欄を細かくしたもの」と見るのは pjdhiro の今のところの見方で、確定ではない。表の当て方と「細かくなった・粗いまま」の判定は Claude の仮の案で、実際のサービスの調査では確かめていない。満足の種類の表（負荷が消えた・守らなくてよくなった・守りがうまく働いた・欠けが収まった・自分を動かしているものの向きに進んでいる）は閉じた分類ではなく、図ではまだ試していない。「満足している」を、心が安定していると読み替えない（守りが働いていることもある）。五つの値の意味は state-loop.html、図を描く道具は state-figure.html にある。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：カスタマージャーニーの感情の欄と、心の状態遷移の書き方を並べ、どこが細かくなるかを見る説明。読み手が手順を行う形ではない">
+    <meta name="pd-adapts-hub" content="場面ごとの、心の動きの書き方">
+    <meta name="pd-adapts-members" content="カスタマージャーニーの感情の欄 | reader/state-loop.html">
+    <meta name="pd-adapts-ground" content="same-object | カスタマージャーニーの感情の欄と恐れと囚われの状態遷移モデルは、同じ場面の同じ人の心の動きを、気持ちの高さの線と、五つの値と矢印で書いている">
+    <title>カスタマージャーニーの感情の欄を、心の状態遷移につなぐ | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/journey-emotion-state.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="カスタマージャーニーの感情の欄と、恐れと囚われの状態遷移モデルをつなぐページ（工事中）。感情の欄の線は、気持ちがどう動いたかを見せます。心の状態遷移は、同じ場面を恐れ・囚われ・耐性・圧・支えの五つの値で読み、なぜ動いたのかを考える手がかりにします。満足は種類に分けて値の変わり方で書き、「うれしい」という感情と、その人にとって価値があることは分けて考えます。『注文の多い料理店』の例で、二つの書き方を比べます。">
+    <meta property="og:title" content="カスタマージャーニーの感情の欄を、心の状態遷移につなぐ">
+    <meta property="og:description" content="カスタマージャーニーの感情の欄と、恐れと囚われの状態遷移モデルをつなぐページ（工事中）。感情の欄の線は、気持ちがどう動いたかを見せます。心の状態遷移は、同じ場面を恐れ・囚われ・耐性・圧・支えの五つの値で読み、なぜ動いたのかを考える手がかりにします。満足は種類に分けて値の変わり方で書き、「うれしい」という感情と、その人にとって価値があることは分けて考えます。『注文の多い料理店』の例で、二つの書き方を比べます。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/journey-emotion-state.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/journey-emotion-state.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="「カスタマージャーニーの感情の欄を、心の状態遷移につなぐ」。形の違う二つの口を、間の部品がつなぐ図">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/journey-emotion-state.png">
+    <meta name="twitter:title" content="カスタマージャーニーの感情の欄を、心の状態遷移につなぐ">
+    <meta name="twitter:description" content="カスタマージャーニーの感情の欄と、恐れと囚われの状態遷移モデルをつなぐページ（工事中）。感情の欄の線は、気持ちがどう動いたかを見せます。心の状態遷移は、同じ場面を恐れ・囚われ・耐性・圧・支えの五つの値で読み、なぜ動いたのかを考える手がかりにします。満足は種類に分けて値の変わり方で書き、「うれしい」という感情と、その人にとって価値があることは分けて考えます。『注文の多い料理店』の例で、二つの書き方を比べます。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2027-01-02">
+    <meta property="article:modified_time" content="2027-01-02">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "カスタマージャーニーの感情の欄を、心の状態遷移につなぐ",
+          "description": "カスタマージャーニーの感情の欄と、恐れと囚われの状態遷移モデルをつなぐページ（工事中）。感情の欄の線は、気持ちがどう動いたかを見せます。心の状態遷移は、同じ場面を恐れ・囚われ・耐性・圧・支えの五つの値で読み、なぜ動いたのかを考える手がかりにします。満足は種類に分けて値の変わり方で書き、「うれしい」という感情と、その人にとって価値があることは分けて考えます。『注文の多い料理店』の例で、二つの書き方を比べます。",
+          "keywords": "カスタマージャーニー, customer journey, ジャーニーマップ, 感情曲線, 心の状態遷移, 恐れ, 囚われ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/journey-emotion-state.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/journey-emotion-state.html",
+          "inLanguage": "ja",
+          "datePublished": "2027-01-02",
+          "dateModified": "2027-01-02",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "カスタマージャーニー"}, {"@type": "Thing", "name": "恐れと囚われの状態遷移モデル"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="journey-emotion-state.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは『カスタマージャーニーの感情の欄を、心の状態遷移につなぐ』のページです。カスタマージャーニーの感情の欄と、恐れと囚われの状態遷移モデルをつなぐページ（工事中）。感情の欄の線は、気持ちがどう動いたかを見せます。心の状態遷移は、同じ場面を恐れ・囚われ・耐性・圧・支えの五つの値で読み、なぜ動いたのかを考える手がかりにします。満足は種類に分けて値の変わり方で書き、「うれしい」という感情と、その人にとって価値があることは分けて考えます。『注文の多い料理店』の例で、二つの書き方を比べます。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2027-01-02<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/customer-journey/READER-journey-emotion-state.md">GitHub の原稿</a><br>
+                注記：当て方は仮です。「カスタマージャーニーとは」のページは、これから作ります。
+            </div>
+            <header class="reader-hero">
+                <h1>カスタマージャーニーの感情の欄を、心の状態遷移につなぐ <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">気持ちの上がり下がりの線を、五つの値と矢印に分けて書く</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="je-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、カスタマージャーニーの感情の欄と、恐れと囚われの状態遷移モデルをつなぎ、感情の欄をもっと細かく書く見方を解説しています。</p>
+<p>問い：お客さんの気持ちの上がり下がりを、もっと細かく書くには、何を見ればよいのでしょうか。</p>
+<p>今のところの答え：気持ちの高さを書く一本の線を、守り方や負荷などの五つの値と、場面のあいだの矢印に分けて書きます。</p>
+<p>骨格：二つの書き方を並べ、物語の例で違いを見て、細かくなった所を確かめ、満足とうれしさへ進みます。</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/journey-emotion-state.png" width="1200" height="630" alt="「カスタマージャーニーの感情の欄を、心の状態遷移につなぐ」。形の違う二つの口を、間の部品がつなぐ図" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>カスタマージャーニーの図には、感情の欄があります。そこに「満足」と書けた場面でも、お客さんの心の中では、別のことが起きているかもしれません。何を書き足せば、それが見えるのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>感情の欄の線は、気持ちがどう動いたかを見せます。心の状態遷移は、同じ場面を「恐れ」「囚われ」「耐性」「圧」「支え」の五つの値で読み、なぜそう動いたのかを考える手がかりにします。</p>
+<p>このページでは、心の状態遷移を、別の欄を足したものでなく、感情の欄を細かくしたものと見ます。つらさの側は、値に分けて書けます。満足も、種類に分ければ、同じ値で書ける所がありそうです。「うれしい」という感情と、その人にとって価値があることは、分けて考えます。</p>
+</div>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="カスタマージャーニーの感情の欄では気持ちの上がり下がりを書く" open><summary><h2 class="sec-h2">カスタマージャーニーの感情の欄では、気持ちの上がり下がりを書く</h2></summary><div class="secbody">
+
+
+<p><a id="je-row"></a>カスタマージャーニーは、お客さんが目標に着くまでの道のりです。それを時間の順に描いた図が、ジャーニーマップです。図には、場面ごとの行動・考え・感情を並べます。</p>
+<p>感情は、よく一本の線で描かれます。ニールセン・ノーマン・グループの解説では、感情の線は、体験の上がり下がりを表します。喜んでいるのか、いらだっているのか、そのあいだなのかが分かります。</p>
+<p>研究でも、感情は道のりの一部です。レモンとフェルフーフは、顧客体験を、認知・感情・行動・感覚・社会の面での反応としてまとめました。その体験を形づくる過程を、ジャーニーと呼んでいます。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Wang, H.-H., &amp; Gibbons, S. (2026). <a href="https://www.nngroup.com/articles/journey-mapping-101/">Journey Mapping 101</a>. Nielsen Norman Group.</li>
+<li>Lemon, K. N., &amp; Verhoef, P. C. (2016). Understanding customer experience throughout the customer journey. <em>Journal of Marketing</em>, 80(6), 69–96. <a href="https://doi.org/10.1509/jm.15.0420">10.1509/jm.15.0420</a></li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="恐れと囚われの状態遷移モデルでは五つの値と矢印で書く" open><summary><h2 class="sec-h2">恐れと囚われの状態遷移モデルでは、五つの値と矢印で書く</h2></summary><div class="secbody">
+
+
+<p><a id="je-model"></a>このサイトの「<a href="state-loop.html">恐れと囚われの状態遷移モデル</a>」は、場面ごとに、心の状態を五つの値で読みます。</p>
+<ul>
+<li><strong>恐れ</strong>：心が守ろうとしている、弱い所。</li>
+<li><strong>囚われ</strong>：その守りの強さ。</li>
+<li><strong>耐性</strong>：持ちこたえる力。</li>
+<li><strong>圧</strong>：外からかかる負荷。</li>
+<li><strong>支え</strong>：人や機会などの、外からの助け。</li>
+</ul>
+<p>値の組み合わせから、「いつも通り」「揺れている」「守っている」「抱えている」の名前を付けます。場面のあいだは矢印でつなぎ、何が状態を動かしたのかを書きます。</p>
+</div></details><details class="sec" id="二つの書き方を並べる" open><summary><h2 class="sec-h2">二つの書き方を並べる</h2></summary><div class="secbody">
+
+
+<p><a id="je-across"></a>感情の欄と心の状態遷移は、同じ場面の、同じ人の心を書いています。違うのは、何を見せるかです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>つなぐもの</th>
+<th>何を書くか</th>
+<th>動きの見せ方</th>
+<th>動いたわけ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="つなぐもの">カスタマージャーニーの感情の欄</td>
+<td data-label="何を書くか">喜び・いらだちなどの、気持ちの高さ</td>
+<td data-label="動きの見せ方">場面をまたぐ、一本の上がり下がりの線</td>
+<td data-label="動いたわけ">線には出ない。行動や考えの欄、調査で聞いた言葉と合わせて読む</td>
+</tr>
+<tr>
+<td data-label="つなぐもの">恐れと囚われの状態遷移モデル</td>
+<td data-label="何を書くか">五つの値と、「揺れている」「守っている」などの状態の名前</td>
+<td data-label="動きの見せ方">場面のあいだの矢印。したことと、なってしまったことを分ける</td>
+<td data-label="動いたわけ">負荷・持ちこたえる力・支えの釣り合いと、守りの強さから考える</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details id="fig-journey-emotion-state-uml-props" data-peek hidden><summary>感情の欄と、恐れと囚われの状態遷移モデルの図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
+<li>約束（«interface»）の名：「場面ごとの、心の動きの書き方」</li>
+<li>操作：「何を書くか」「動きの見せ方」「動いたわけ」</li>
+<li>約束を満たすもの：「カスタマージャーニーの感情の欄」「恐れと囚われの状態遷移モデル」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>感情の欄と、恐れと囚われの状態遷移モデルの図</b> <a class="info-i" href="#fig-journey-emotion-state-uml-props" aria-label="感情の欄と、恐れと囚われの状態遷移モデルの図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-journey-emotion-state-uml" data-zoom data-zoom-title="感情の欄と、恐れと囚われの状態遷移モデルの図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 394" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 場面ごとの、心の動きの書き方の図。操作は三つ：何を書くか・動きの見せ方・動いたわけ。カスタマージャーニーの感情の欄と、恐れと囚われの状態遷移モデルの二つが、それぞれ点線と白い三角で、この約束を満たす。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<a class="uml-link" href="#二つの書き方を並べる" aria-label="約束「場面ごとの、心の動きの書き方」の章へ"><title>約束「場面ごとの、心の動きの書き方」の章へ</title>
+<rect x="380" y="20" width="440" height="184" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text class="uml-link__name" x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">場面ごとの、心の動きの書き方</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">何を書くか()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">動きの見せ方()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">動いたわけ()</text>
+</a>
+<path d="M600.0,220 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M540.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#カスタマージャーニーの感情の欄では気持ちの上がり下がりを書く" aria-label="「カスタマージャーニーの感情の欄」の章へ"><title>「カスタマージャーニーの感情の欄」の章へ</title>
+<rect x="210.0" y="274" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="375.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">カスタマージャーニーの感情の欄</text>
+</a>
+<path d="M660.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#恐れと囚われの状態遷移モデルでは五つの値と矢印で書く" aria-label="「恐れと囚われの状態遷移モデル」の章へ"><title>「恐れと囚われの状態遷移モデル」の章へ</title>
+<rect x="660.0" y="274" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="825.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">恐れと囚われの状態遷移モデル</text>
+</a>
+<path d="M590.0,220 L600.0,204 L610.0,220 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="374" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
+</svg>
+<figcaption>感情の欄と、恐れと囚われの状態遷移モデル（表から描いた図）</figcaption>
+</figure>
+
+</div></details><details class="sec" id="例--注文の多い料理店" open><summary><h2 class="sec-h2">例 — 『注文の多い料理店』</h2></summary><div class="secbody">
+
+
+<p><a id="je-example"></a>宮沢賢治の童話で、違いを見ます。結末まで触れます。山で迷った二人の紳士が、一軒の料理店を見つけます。扉ごとに、髪を整える、鉄砲を置く、クリームを塗る、と客への注文が書かれています。二人は良いほうに読んで従いますが、料理されるのは自分たちでした。</p>
+<ul>
+<li><strong>感情の線で書くと</strong>：扉を進むあいだ、二人は店に感心しています。線は高いままになりそうです。</li>
+<li><strong>心の状態で書くと</strong>：同じ所が「守っている」になります。二人は、おかしな注文を見ても、立派な店だからだと、もっともらしい理由を付けています。</li>
+</ul>
+<p>満足に見える所で、守りが働いていたと読めます。線だけを見て「うまくいっている」と決めると、ここを見落とすかもしれません。図にしたものは、「<a href="project-pattern-state-howto.html#psh-ryouri-fig">接点と心の状態を、二段に並べた図</a>」で見られます。</p>
+<p>どちらの書き方も、Claude がこの物語を読んで当てたものです。</p>
+</div></details><details class="sec" id="どこが細かくなりどこが粗いままか" open><summary><h2 class="sec-h2">どこが細かくなり、どこが粗いままか</h2></summary><div class="secbody">
+
+
+<p><a id="je-fine"></a>細かくしたと言えるなら、細かいほうから、元の線を描き直せるはずです。それを物差しにして、感情の欄にあるものを一つずつ見ます。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>感情の欄にあるもの</th>
+<th>心の状態遷移での書き方</th>
+<th>今のところ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="感情の欄にあるもの">つらさの大きさ</td>
+<td data-label="心の状態遷移での書き方">五つの値に分けて書く</td>
+<td data-label="今のところ">細かくなった</td>
+</tr>
+<tr>
+<td data-label="感情の欄にあるもの">場面から場面への上がり下がり</td>
+<td data-label="心の状態遷移での書き方">矢印に、したことと、なってしまったことを書く</td>
+<td data-label="今のところ">細かくなった</td>
+</tr>
+<tr>
+<td data-label="感情の欄にあるもの">どの接点で動いたか</td>
+<td data-label="心の状態遷移での書き方">「圧」や「支え」の根拠として書く</td>
+<td data-label="今のところ">一部だけ。接点と値をじかに結ぶ欄は無い</td>
+</tr>
+<tr>
+<td data-label="感情の欄にあるもの">満足</td>
+<td data-label="心の状態遷移での書き方">種類に分けて、値の変わり方で書く（次の章）</td>
+<td data-label="今のところ">書けそうな所がある。図ではまだ試していない</td>
+</tr>
+<tr>
+<td data-label="感情の欄にあるもの">「うれしい」という感情</td>
+<td data-label="心の状態遷移での書き方">当たる値をまだ決めていない</td>
+<td data-label="今のところ">粗いまま</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>満足とうれしさの行があるので、元の線の全部は、まだ描き直せません。次の二つの章で、この二行を見ます。</p>
+</div></details><details class="sec" id="満足は種類に分けて書けるかもしれない" open><summary><h2 class="sec-h2">満足は、種類に分けて書けるかもしれない</h2></summary><div class="secbody">
+
+
+<p><a id="je-satisfaction"></a>同じ「満足」でも、心の中で起きたことは違うことがあります。種類に分けると、五つの値で言える所が増えます。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>満足の種類</th>
+<th>値では、どう変わるか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="満足の種類">かかっていた負荷が消えた</td>
+<td data-label="値では、どう変わるか">「圧」が小さくなる</td>
+</tr>
+<tr>
+<td data-label="満足の種類">弱い所を、守らなくてよくなった</td>
+<td data-label="値では、どう変わるか">「囚われ」がゆるむ</td>
+</tr>
+<tr>
+<td data-label="満足の種類">守りが、うまく働いた</td>
+<td data-label="値では、どう変わるか">「囚われ」は強いまま、「圧」をしのげている</td>
+</tr>
+<tr>
+<td data-label="満足の種類">足りないと感じていたことが、自分の中で収まった</td>
+<td data-label="値では、どう変わるか">「<a href="lack.html">欠け</a>」に関わる。どの値に出るかは、これから見る</td>
+</tr>
+<tr>
+<td data-label="満足の種類">自分を動かしているものの向きに、進んでいる</td>
+<td data-label="値では、どう変わるか">五つの値では書けない。「<a href="intrinsic-motivation.html">内発的動機</a>」や「<a href="ldd-love.html">Love と呼びたいもの</a>」に引き寄せられるように進む所で、矢印と目標の向きに出るのかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>『注文の多い料理店』の二人が店に感心していた所は、三つめに当たりそうです。同じ満足でも、二つめなら、次におかしなことが起きたときの応じ方が違うかもしれません。</p>
+<p>これで全部ではありません。ほかの種類が見つかれば、足します。</p>
+</div></details><details class="sec" id="うれしいという感情と価値があること" open><summary><h2 class="sec-h2">「うれしい」という感情と、価値があること</h2></summary><div class="secbody">
+
+
+<p><a id="je-value"></a>悲しい映画を見て泣いた人が、「見てよかった」と言うことがあります。見ている最中に感じていたのは、うれしさではなく、悲しみだったはずです。それでも、その人には価値がありました。</p>
+<p>「お客さんがうれしい」と言うとき、感情を指すことも、その人にとって価値があることを指すこともあります。感情の線が高くても、どちらなのかは線だけでは分かりません。このページでは、二つを分けて考えます。</p>
+<p>価値は、感情の欄の大きさとしてではなく、別の問いとして追います。「<a href="value.html#ldd-value">価値とは</a>」は、価値が、受け取る人の意識で生まれるという見方を置いています。それがどう発生するのかは、「<a href="https://uminomae.github.io/project-design-theory/as/">意識とは</a>」で扱っていきます（🚧 工事中）。</p>
+</div></details><details class="sec" id="まだ分かっていないこと" open><summary><h2 class="sec-h2">まだ分かっていないこと</h2></summary><div class="secbody">
+
+
+<p><a id="je-open"></a>感情の線は、感情がどう動いたかを見せます。このサイトが追っているのは、感情がどう発生するのかです。次の三つは、まだ答えがありません。</p>
+<ul>
+<li>体や人との関わりから届いた信号が、どのような力の動きで感情になるのか（「<a href="survival-trust-signals.html#st-after-gate">生存と信頼の信号とは</a>」）。</li>
+<li>自分の内から引かれる力を、どこに書くのか。満足の最後の種類も、この力に関わりそうです。</li>
+<li>「うれしい」という感情を、どの値の変わり方で書くのか。</li>
+</ul>
+</div></details><details class="sec" id="実際に描く" open><summary><h2 class="sec-h2">実際に描く</h2></summary><div class="secbody">
+
+
+<p><a id="je-do"></a>「<a href="state-figure.html">心の状態遷移を描く</a>」は、物語や体験談の文章から、接点と心の状態を一枚の図にする道具です。図は、ジャーニーマップの下書きとして書き出せます。</p>
+</div></details><details class="sec" id="カスタマージャーニーとは" open><summary><h2 class="sec-h2">カスタマージャーニーとは</h2></summary><div class="secbody">
+
+
+<p><a id="je-concept"></a>🚧 工事中です。カスタマージャーニーの定義や種類を解説するページは、これから別に作ります。</p>
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+<p><a id="je-method"></a>このページは、pjdhiro の依頼で Claude が書きました。心の状態遷移を、感情の欄を細かくしたものと見るのは、pjdhiro の今のところの見方で、決まったものではありません。表の当て方と、「細かくなった」「粗いまま」の判定は、Claude の案です。満足に種類があり、値の変わり方で言えるという見方と、感情としてのうれしさを価値と分ける見方は、pjdhiro のものです。実際のサービスの調査で確かめたものではありません。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="state-loop.html">恐れと囚われの状態遷移モデルとは</a> ・
+                <a href="state-figure.html">心の状態遷移を描く</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
