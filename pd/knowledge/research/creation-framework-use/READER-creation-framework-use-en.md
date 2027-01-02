@@ -56,7 +56,7 @@ The five stages do not always proceed in order. They may also be happening at th
 - Wave: Where in the field have differences arisen, rising as a sway?
 - Edge: Where is the border at which different things meet and collide?
 - Vortex: Which whole is one where the two remain distinguishable, yet it is as if they were one?
-- Bundle: Have vortices affected one another, remained as a new form, and become the next field?
+- Bundle: Have several vortices appeared in the same era as the field sways? Have they affected one another, remained as a new form, and become the next field?
 
 If something fits no stage, leave it as not fitting.
 

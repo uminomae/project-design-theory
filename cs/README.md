@@ -11,7 +11,7 @@
 The survey reads theories from 30 fields in the original and sets them side by side; the features found there will be discussed and built into the definition. Courses that end without reaching a new form (one side wins, hardens or disappears) are set out as well.
 
 ### Key Concepts
-- **Five Stages of Creation** (創造の5段階モデル): Field (場): A stable state, like the sea before waves rise. A starting point in theory. / Wave (波): Differences arise in the field and rise as a sway. The situation changes; the differences part and face each other. / Edge (縁): The border where different things meet and collide. New relations and rules arise there. / Vortex (渦): Rises as one whole. The two remain distinguishable, yet it is as if they were one. / Bundle (束): Vortices affect one another and remain together as a new form. It becomes the next field.
+- **Five Stages of Creation** (創造の5段階モデル): Field (場): A stable state, like the sea before waves rise. A starting point in theory. / Wave (波): Differences arise in the field and rise as a sway. The situation changes; the differences part and face each other. / Edge (縁): The border where different things meet and collide. New relations and rules arise there. / Vortex (渦): Rises as one whole. The two remain distinguishable, yet it is as if they were one. / Bundle (束): A gathering of several vortices that appear in the same era as the field sways. When they affect one another and remain as a new form, it becomes the next field.
 - **Cross-Domain Survey** (領域横断の調査): In 2026-11, the re-check of each theory against the full text of its primary sources went once through all 30 fields. Theories whose text could not be read are kept apart.
 
 ### Related Projects
@@ -37,7 +37,7 @@ The survey reads theories from 30 fields in the original and sets them side by s
 | 2 | 波 | Wave | ゆれ・対立 — 場の中に差が生まれる | 分離 — Separating into opposites |
 | 3 | 縁 | Edge | 境界・関係 — 異質なものが出会い、ぶつかる境目 | 出会い・衝突 — Meeting and colliding at the border |
 | 4 | 渦 | Vortex | 個・立ち上がり — ひとつのまとまりが立ち上がる | 包摂 — Distinguishable, yet as if one |
-| 5 | 束 | Bundle | 方向 — 渦どうしが影響し合い、新しい形として残る集まり | 集合 — Remaining together as a new form |
+| 5 | 束 | Bundle | 方向 — 場が揺らぎ、同じ時代に現れた、いくつもの渦の集まり | 集合 — Remaining together as a new form |
 
 ## 30の調査領域 / 30 Domains
 

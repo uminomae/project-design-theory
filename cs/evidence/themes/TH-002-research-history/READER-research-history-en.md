@@ -105,7 +105,7 @@ From the three origins, the present five stages are placed in the following form
 | Wave | Differences arise in the field and rise as a sway. The situation changes; the differences part and face each other. | Change | Wave |
 | Edge | The border where different things meet and collide. New relations and rules arise there. | Collision | Between the waves |
 | Vortex | Rises as one whole. The two remain distinguishable, yet it is as if they were one. | Integration | Vortex |
-| Bundle | Vortices affect one another and remain together as a new form. It becomes the next field. | New stability | Ocean current |
+| Bundle | A gathering of several vortices that appear in the same era as the field sways. When they affect one another and remain as a new form, it becomes the next field. | New stability | Ocean current |
 
 “Integration” does not mean mixing until the distinction disappears. It means that the two become inseparable while remaining distinguishable. The five stages look like steps taken one after another, and they also look as if they happen at the same time. It cannot be said that they go in order, nor that they all run in parallel. It can also end without reaching integration. (See: [Five Stages of Creation — Current Definition](five-stages-en.html))
 

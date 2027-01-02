@@ -118,7 +118,7 @@ The sequence of conceiving, planning and executing can be given a beginning and 
 
 The beginning is in most cases seen afterward. As seen in "[What begins to move before a vision is put into words](ldd-concept-en.html#ldc-before)" of "Definition of Love-Driven Development", dots may connect looking back, as if preparation within one person had already begun. The field may fluctuate first, and one may start moving riding it.
 
-The end is not settled as one either. "Exploring Creation" places the bundle as a gathering that remains as a new form as vortices influence one another, and writes that it in turn becomes the next field. pjdhiro, too, sees the bundle as having both aspects: completion or deliverables, and, as a direction or gathering, supporting the next field. pjdhiro also sees that a collision may not reach binding: one side may win, or things may return to the field and wait for the next opposition.
+The end is not settled as one either. "Exploring Creation" places the bundle as a gathering of several vortices that appear in the same era as the field sways, and writes that when they influence one another and remain as a new form, it becomes the next field. pjdhiro, too, sees the bundle as having both aspects: completion or deliverables, and, as a direction or gathering, supporting the next field. pjdhiro also sees that a collision may not reach binding: one side may win, or things may return to the field and wait for the next opposition.
 
 Coming undone, drifting apart and going back are also included in development on this page.
 
