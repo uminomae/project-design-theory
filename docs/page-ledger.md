@@ -20,7 +20,7 @@
 
 | ページ | 状態 | 検索 | main | SEO |
 |---|---|---|---|---|
-| HOME `pd/index.html` | - | ○ | = | 12-25 |
+| HOME `pd/index.html` | - | ○ | ≠ | 12-25 |
 | 創造の探索 `cs/index.html` | - | ○ | = | 12-03 |
 | 欠損駆動思考 `ks/index.html` | - | ○ | = | 12-16 |
 | 意識とは `as/index.html` | - | ○ | = | 12-16 |
@@ -180,6 +180,7 @@
 | `interpretation.html` | 解釈とは | 1.023 | = | 工事中 | × | - | - | - | - | 12-29・1.019（+4） | ○ |
 | `intrinsic-motivation-misreadings.html` | 内発的動機の誤解を、欠けの駆動につなぐ | 1.037 | = | 工事中 | × | 1.024・12-25（+13） | - | - | - | 12-29・1.034（+3） | ○ |
 | `intrinsic-motivation.html` | 内発的動機とは | 1.076 | = | 工事中 | × | 1.064・12-23（+12） | 1.016→1.053・12-21（+23） | - | - | 12-29・1.073（+3） | ○ |
+| `journey-emotion-state.html` | カスタマージャーニーの感情の欄を、心の状態遷移につなぐ | 1.001 | - | 工事中 | × | - | - | - | - | - | - |
 | `judgment-ai-era.html` | AI 時代の判断力 | 1.003 | = | 工事中 | × | - | - | - | - | 12-30・1.001（+2） | ○ |
 | `judgment.html` | 判断力とは | 1.016 | = | 工事中 | × | 1.010・12-31（+6） | - | - | - | 12-30・1.004（+12） | ○ |
 | `julia-potential-hs.html` | 起業家の進み方と、ジュリア集合の式 | 1.032 | = | 工事中 | × | 1.028・12-31（+4） | 1.004→1.027・12-21（+5） | - | - | - | ○ |
@@ -295,7 +296,7 @@
 | `stages-defense.html` | 自我の発達段階と心理的防衛機制を、海の像につなぐ | 1.060 | = | 工事中 | × | 1.030・12-14（+30） | - | - | - | 12-29・1.058（+2） | ○ |
 | `stages-screener.html` | ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる | 1.044 | = | 工事中 | × | 1.041・12-31（+3） | 1.011→1.037・12-21（+7） | - | - | - | ○ |
 | `state-loop-cases.html` | 二つの物語で、心の状態の移り変わりを見る | 1.008 | = | 工事中 | × | - | - | - | - | - | ○ |
-| `state-loop-guide.html` | 恐れと囚われの状態遷移モデルの目次 | 1.022 | = | 工事中 | × | - | - | - | - | 12-29・1.009（+13） | ○ |
+| `state-loop-guide.html` | 恐れと囚われの状態遷移モデルの目次 | 1.023 | 1.022 | 工事中 | × | - | - | - | - | 12-29・1.009（+14） | 1 行 |
 | `state-loop.html` | 恐れと囚われの状態遷移モデルとは | 1.049 | = | 工事中 | × | - | - | - | - | - | ○ |
 | `structural-similarity.html` | 構造類似とは | 1.018 | = | 工事中 | × | - | - | - | - | 12-29・1.015（+3） | ○ |
 | `subtraction-kinds.html` | 引き算とは | 1.048 | = | 工事中 | × | 1.008・12-02（+40） | 1.036→1.037・12-22（+11） | - | - | 12-29・1.043（+5） | ○ |
@@ -589,13 +590,13 @@
 | `site-architecture-en.html` | Contents: Types of Pages | = | Under construction | × | - | - | 1.115 | ○ |
 | `site-c4-en.html` | Connecting This Site to the C4 Model | ≠ | Under construction | × | - | - | 1.049 | ○ |
 | `site-design-patterns-en.html` | Connecting This Site to Design Patterns | = | Under construction | × | - | - | 1.031 | ○ |
-| `site-dita-en.html` | Connecting This Site to DITA | = | Under construction | × | - | - | 1.048 | ○ |
+| `site-dita-en.html` | Connecting This Site to DITA | ≠ | Under construction | × | - | - | 1.048 | ○ |
 | `site-evaluation-en.html` | Contents: Evaluations of This Site | = | Under construction | × | - | - | 1.045 | ○ |
-| `site-game-world-en.html` | Connecting This Site to a Game World Model | = | Under construction | × | - | - | 1.018 | ○ |
-| `site-grimoire-en.html` | Connecting This Site to a Grimoire | = | Under construction | × | - | - | 1.048 | ○ |
-| `site-knowledge-type-en.html` | Knowledge Types: Comparing Pages to Parts of Code | = | Under construction | × | - | - | 1.033 | ○ |
-| `site-multiview-en.html` | Connecting This Site to Four Ways of Drawing a Design | = | Under construction | × | - | - | 1.022 | ○ |
-| `site-uml-en.html` | Connecting This Site to UML | = | Under construction | × | - | - | 1.073 | ○ |
+| `site-game-world-en.html` | Connecting This Site to a Game World Model | ≠ | Under construction | × | - | - | 1.018 | ○ |
+| `site-grimoire-en.html` | Connecting This Site to a Grimoire | ≠ | Under construction | × | - | - | 1.048 | ○ |
+| `site-knowledge-type-en.html` | Knowledge Types: Comparing Pages to Parts of Code | ≠ | Under construction | × | - | - | 1.033 | ○ |
+| `site-multiview-en.html` | Connecting This Site to Four Ways of Drawing a Design | ≠ | Under construction | × | - | - | 1.022 | ○ |
+| `site-uml-en.html` | Connecting This Site to UML | ≠ | Under construction | × | - | - | 1.073 | ○ |
 | `situation-analysis-en.html` | Contents: Analyzing the Current State of a Project | = | Under construction | × | - | - | 1.036 | ○ |
 | `society-stages-en.html` | What Are the Stages of Ego Development? Do Humanity and Societies Have Developmental Stages? | = | Under construction | × | - | - | 1.043 | ○ |
 | `soft-skills-en.html` | What Are Soft Skills and Non-Cognitive Skills? | = | Under construction | × | - | - | 1.050 | ○ |
@@ -604,7 +605,7 @@
 | `stages-screener-en.html` | Breadth-of-View Screener — Checking Standpoint, Metacognition and Inclusion with 16 Questions | = | Under construction | × | - | - | 1.044 | ○ |
 | `state-loop-cases-en.html` | Following the Changes of the Mind in Two Stories | = | Under construction | × | - | - | 1.007 | ○ |
 | `state-loop-en.html` | What Is the Fear-and-Grip State Transition Model? | = | Under construction | × | - | - | 1.047 | ○ |
-| `state-loop-guide-en.html` | The Fear-and-Grip State Transition Model: Contents | = | Under construction | × | - | - | 1.022 | ○ |
+| `state-loop-guide-en.html` | The Fear-and-Grip State Transition Model: Contents | ≠ | Under construction | × | - | - | 1.022 | 1 行 |
 | `structural-similarity-en.html` | What Is Structural Similarity? | ≠ | Under construction | × | - | - | 1.016 | ○ |
 | `subtraction-kinds-en.html` | What Is Subtraction? | = | Under construction | × | - | - | 1.048 | ○ |
 | `surrounding-power-en.html` | What Is the Power of the Surroundings Taken for Personal Ability? | = | Under construction | × | - | - | 1.018 | ○ |

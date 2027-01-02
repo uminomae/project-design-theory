@@ -1455,6 +1455,13 @@ PAGES = [
         "flow",
     ),
     (
+        # カスタマージャーニーの感情の欄を、心の状態遷移につなぐ（アダプタ・工事中・noindex・2027-01-02・#304）
+        ROOT / "knowledge/research/customer-journey/READER-journey-emotion-state.md",
+        ROOT / "scripts/reader-journey-emotion-state-template.html",
+        ROOT / "reader/journey-emotion-state.html",
+        "flow",
+    ),
+    (
         # 心の状態遷移を描く（安定版）。CJML の接点を入れる直前（版 1.009・commit 55c3b210d）の写し。中身は直さない（2027-01-01）
         ROOT / "knowledge/research/state-figure-stable/READER-state-figure-stable.md",
         ROOT / "scripts/reader-state-figure-stable-template.html",

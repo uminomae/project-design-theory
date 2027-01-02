@@ -3657,6 +3657,27 @@
       "zoom_title": "サービス設計12箇条とこのサイトをつなぐ図"
     },
     {
+      "id": "journey-emotion-state-uml",
+      "page": "journey-emotion-state",
+      "anchor": "READER-journey-emotion-state.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-journey-emotion-state.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-journey-emotion-state.svg",
+      "alt": "«interface» 場面ごとの、心の動きの書き方の図。操作は三つ：何を書くか・動きの見せ方・動いたわけ。カスタマージャーニーの感情の欄と、恐れと囚われの状態遷移モデルの二つが、それぞれ点線と白い三角で、この約束を満たす。",
+      "caption": "感情の欄と、恐れと囚われの状態遷移モデル（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2027-01-02",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "感情の欄と、恐れと囚われの状態遷移モデルの図"
+    },
+    {
       "id": "love-adapter-uml",
       "page": "love-adapter",
       "anchor": "READER-love-adapter.md の UML の印の近く（段 6・ページに開いて置く）",

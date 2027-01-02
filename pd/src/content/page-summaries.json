@@ -4453,6 +4453,23 @@
     ]
    }
   },
+  "reader/journey-emotion-state.html": {
+   "title": "カスタマージャーニーの感情の欄を、心の状態遷移につなぐ",
+   "image": "assets/ogp/journey-emotion-state.png",
+   "alt": "「カスタマージャーニーの感情の欄を、心の状態遷移につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "カスタマージャーニーの図には、感情の欄があります。そこに「満足」と書けた場面でも、お客さんの心の中では、別のことが起きているかもしれません。何を書き足せば、それが見えるのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "感情の欄の線は、気持ちがどう動いたかを見せます。心の状態遷移は、同じ場面を「恐れ」「囚われ」「耐性」「圧」「支え」の五つの値で読み、なぜそう動いたのかを考える手がかりにします。 このページでは、心の状態遷移を、別の欄を足したものでなく、感情の欄を細かくしたものと見ます。つらさの側は、値に分けて書けます。満足も、種類に分ければ、同じ値で書ける所がありそうです。「うれしい」という感情と、その人にとって価値があることは、分けて考えます。"
+    }
+   ]
+  },
   "reader/judgment-ai-era.html": {
    "title": "AI 時代の判断力",
    "image": "assets/ogp/judgment-ai-era.png",
@@ -8286,7 +8303,7 @@
     },
     {
      "label": "今の答え",
-     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 616 枚のうち 610 枚）。そのページだけの部品を持つのは 65 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 617 枚のうち 611 枚）。そのページだけの部品を持つのは 65 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
     }
    ],
    "en": {
@@ -8298,7 +8315,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The body of the pages (the knowledge base) is placed in three locations: pjdhiro's own machine, GitHub Pages and the reader's LLM. Its content divides into groups by kind of page (read here as C4 components), and the kinds depend on one another through links. Almost every page loads JavaScript, which runs in the browser, if the shared parts for contents and search are counted too (610 of the 616 public HTML pages counted). 65 pages load parts beyond the shared ones. The four levels of C4 and the people who use the system were each applied to something on this site. The meaning of the words was widened in two places: where code is read as the text of a page, and where component is read as a kind of page (chapter \"Rereading: applying the C4 levels to this site\")."
+      "text": "The body of the pages (the knowledge base) is placed in three locations: pjdhiro's own machine, GitHub Pages and the reader's LLM. Its content divides into groups by kind of page (read here as C4 components), and the kinds depend on one another through links. Almost every page loads JavaScript, which runs in the browser, if the shared parts for contents and search are counted too (611 of the 617 public HTML pages counted). 65 pages load parts beyond the shared ones. The four levels of C4 and the people who use the system were each applied to something on this site. The meaning of the words was widened in two places: where code is read as the text of a page, and where component is read as a kind of page (chapter \"Rereading: applying the C4 levels to this site\")."
      }
     ]
    }
@@ -8346,7 +8363,7 @@
     },
     {
      "label": "今の答え",
-     "text": "語を説明するページ・案内の目次・やり方のページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 344 枚のうち、語の説明の pdTerm 103 枚・案内の目次の pdGuideMap 31 枚・やり方の pdPractice 31 枚、その他は concept 32 枚・task 3 枚・reference 7 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十二の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
+     "text": "語を説明するページ・案内の目次・やり方のページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 345 枚のうち、語の説明の pdTerm 103 枚・案内の目次の pdGuideMap 31 枚・やり方の pdPractice 31 枚、その他は concept 33 枚・task 3 枚・reference 7 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十二の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
     }
    ],
    "en": {
@@ -8358,7 +8375,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The three most common kinds are these: pages that explain terms, contents pages that guide, how-to pages. The rest (other), which fit none of the types added for this site, are few. Of the 344 pages counted by the mark on each page: explanations of terms (pdTerm) 103, contents pages that guide (pdGuideMap) 31, how-to (pdPractice) 31; other: concept 32, task 3, reference 7. The most common types are all among the twelve types specialized from the base types of DITA and added for this site (chapter \"Rereading: applying the DITA types to this site\")."
+      "text": "The three most common kinds are these: pages that explain terms, contents pages that guide, how-to pages. The rest (other), which fit none of the types added for this site, are few. Of the 345 pages counted by the mark on each page: explanations of terms (pdTerm) 103, contents pages that guide (pdGuideMap) 31, how-to (pdPractice) 31; other: concept 33, task 3, reference 7. The most common types are all among the twelve types specialized from the base types of DITA and added for this site (chapter \"Rereading: applying the DITA types to this site\")."
      }
     ]
    }
@@ -8468,7 +8485,7 @@
     },
     {
      "label": "今の答え",
-     "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 325 枚のうち、ライブラリ〔標準・自作・外部〕は 176 枚、それをつなぐアダプタは 40 枚、やり方は 31 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 7 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
+     "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 326 枚のうち、ライブラリ〔標準・自作・外部〕は 176 枚、それをつなぐアダプタは 41 枚、やり方は 31 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 7 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
     }
    ],
    "en": {
@@ -8484,7 +8501,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Library pages, which explain what terms mean, are numerous, and how-to pages, which set out steps to follow, are few (counted from the marks on the 325 public Japanese pages of pd, the project design part of this site: 176 are libraries [standard, self-made, external], 40 are adapters that connect them, and 31 are how-to pages). Every public page has been given a kind, and the number of pages in Other, which fit none of the kinds, is 7. Whether the lines between the kinds are drawn rightly has not been checked yet."
+      "text": "Library pages, which explain what terms mean, are numerous, and how-to pages, which set out steps to follow, are few (counted from the marks on the 326 public Japanese pages of pd, the project design part of this site: 176 are libraries [standard, self-made, external], 41 are adapters that connect them, and 31 are how-to pages). Every public page has been given a kind, and the number of pages in Other, which fit none of the kinds, is 7. Whether the lines between the kinds are drawn rightly has not been checked yet."
      }
     ]
    }
@@ -8532,7 +8549,7 @@
     },
     {
      "label": "今の答え",
-     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 616 枚のうち 607 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
+     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 617 枚のうち 608 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
     }
    ],
    "en": {
@@ -8544,7 +8561,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (607 of the 616 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
+      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (608 of the 617 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
      }
     ]
    }

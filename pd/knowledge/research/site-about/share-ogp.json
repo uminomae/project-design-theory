@@ -150,6 +150,7 @@
 "intrinsic-motivation": ["concept", "内発的動機", ["活動と目的", "置き場", "向きに関わるもの"], ["湧く"]],
 "intrinsic-motivation-misreadings": ["adapter", "内発的動機の誤解を、欠けの駆動につなぐ", "七つの誤解と、その源泉", 0],
 "intrinsic-motivation-misreadings-en": ["adapter", "Connecting Misreadings of Intrinsic Motivation to the Drive of Lack", "Seven misreadings and their source", 0],
+"journey-emotion-state": ["adapter", "カスタマージャーニーの感情の欄を、心の状態遷移につなぐ", "気持ちの上がり下がりの線を、五つの値と矢印に分けて書く", 0],
 "judgment": ["concept", "判断力", ["一旦の定義", "現状分析力", "辞書の定義", "育ち方"], ["判断する", "判断してしまう"]],
 "judgment-ai-era": ["map", "AI 時代の判断力", "判断力と、意思決定のやり方と、デザイン方法のデザイン方法", 0],
 "judgment-ai-era-en": ["map", "Judgment in the Age of AI", "Judgment, how to make a decision, and the method of designing a design method", 0],
