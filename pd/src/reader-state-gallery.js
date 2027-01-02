@@ -25,7 +25,7 @@ async function fill(card) {
         const d = await res.json(), bad = check(d);
         if (bad.length) throw new Error(bad[0]);
         const b = Object.assign(document.createElement('button'), { type: 'button', className: 'sg-open', title: '図を大きく見る' });
-        b.innerHTML = wide(d);
+        b.innerHTML = wide(d) + '<span class="sg-plus" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg></span>';
         b.setAttribute('aria-label', `『${work}』${d.人}の図を大きく見る`);
         const svg = b.querySelector('svg'), { width } = svg.viewBox.baseVal;
         svg.setAttribute('aria-hidden', 'true');
@@ -44,7 +44,36 @@ async function fill(card) {
 const near = new IntersectionObserver((seen) => {
     for (const { isIntersecting, target } of seen) if (isIntersecting) { near.unobserve(target); fill(target); }
 }, { rootMargin: '400px' });
-document.querySelectorAll('.sg-card').forEach((c) => near.observe(c));
+const cards = [...document.querySelectorAll('.sg-card')], list = document.querySelector('.sg-list'), bar = $('sg-bar');
+cards.forEach((c) => near.observe(c));
+
+// 並べ替えと絞り込み。同じ組の中は「どれか」、組どうしは「どちらも」。何も選ばなければ、全部を出す
+const on = (key) => [...bar.querySelectorAll(`[data-${key}][aria-pressed="true"]`)].map((b) => b.dataset[key]);
+const ORDERS = {
+    add: () => 0,
+    yomi: (a, b) => a.dataset.yomi.localeCompare(b.dataset.yomi, 'ja'),
+    old: (a, b) => a.dataset.year - b.dataset.year,
+    new: (a, b) => b.dataset.year - a.dataset.year,
+};
+function arrange() {
+    const [sort] = on('sort'), pubs = on('pub'), tens = on('ten');
+    list.append(...[...cards].sort(ORDERS[sort]));
+    for (const c of cards) {
+        c.hidden = !((!pubs.length || pubs.includes(c.dataset.pub)) && (!tens.length || tens.includes(`${Math.floor(c.dataset.year / 10) * 10}`)));
+    }
+    const n = cards.filter((c) => !c.hidden).length, cut = pubs.length + tens.length;
+    $('sg-filter').classList.toggle('is-on', cut > 0);
+    $('sg-count').textContent = cut ? `${cards.length} 作のうち ${n} 作` : `${n} 作`;
+}
+bar.addEventListener('click', ({ target }) => {
+    const b = target.closest('button');
+    if (!b) return;
+    if (b.dataset.sort) bar.querySelectorAll('[data-sort]').forEach((x) => x.setAttribute('aria-pressed', x === b));
+    else b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
+    arrange();
+});
+bar.hidden = false;
+arrange();
 
 $('sg-info').hidden = false;
 $('sg-info').addEventListener('click', () => { help.showModal(); help.scrollTop = 0; });

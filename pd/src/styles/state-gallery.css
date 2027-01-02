@@ -2,25 +2,46 @@
    画面はアプリの続きの形。題の下に注記を一行、その下に作品のカードを並べる。説明は i の窓 */
 @media (min-width: 901px) { .sf.sg { height: auto; min-height: 100dvh; } }
 .sg .sf-sub a { color: var(--sf-act); }
-.sg-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 480px), 1fr)); gap: var(--sf-4); align-items: start; }
+.sg-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: var(--sf-4); align-items: start; }
+/* 並べ替えと絞り込み */
+.sg-bar { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--sf-2) var(--sf-3); margin-bottom: var(--sf-3); }
+.sg-bar[hidden], .sg-card[hidden] { display: none; }
+.sg-sort { display: flex; flex-wrap: wrap; gap: var(--sf-2); }
+.sg-chip { display: inline-flex; align-items: center; gap: var(--sf-1); box-sizing: border-box; min-height: var(--sf-tap); padding: 0 var(--sf-3); font: 500 var(--sf-fs-text)/1.4 var(--sans); color: var(--sf-act); background: var(--sf-paper); border: 1px solid var(--sf-line); border-radius: var(--sf-r); cursor: pointer; }
+.sg-chip:hover { border-color: var(--sf-act); }
+.sg-chip[aria-pressed="true"], .sg-filter.is-on > summary { color: var(--sf-paper); background: var(--sf-act); border-color: var(--sf-act); }
+.sg-chip svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.sg-filter summary { list-style: none; }
+.sg-filter summary::-webkit-details-marker { display: none; }
+.sg-filter[open] { flex-basis: 100%; order: 1; }
+.sg-group { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sf-2); margin-top: var(--sf-2); }
+.sg-group b { flex-basis: 100%; font: 500 var(--sf-fs-small)/1.5 var(--sans); color: var(--sf-mid); }
+body.reader-flow .sg-count { margin: 0; font: 400 var(--sf-fs-small)/var(--sf-tap) var(--sans); color: var(--sf-mid); }
+/* カード。図は小さく置き、押すと大きく見せる */
 .sg-card { display: flex; flex-direction: column; gap: var(--sf-2); min-width: 0; padding: var(--sf-4); background: var(--sf-paper); border: 1px solid var(--sf-line); border-radius: var(--sf-r); scroll-margin-top: 76px; }
-.sg-card header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--sf-3); }
-body.reader-flow .sg-card h2 { margin: 0; padding: 0; border: 0; font: 500 var(--sf-fs-ui)/1.5 var(--sans); color: var(--sf-ink); }
+.sg-top { display: grid; grid-template-columns: 148px minmax(0, 1fr); gap: var(--sf-3); align-items: center; }
+body.reader-flow .sg-card h2 { margin: 0; padding: 0; border: 0; font: 500 var(--sf-fs-ui)/1.4 var(--sans); color: var(--sf-ink); overflow-wrap: anywhere; }
 .sg-card p { margin: 0; }
 .sg-who { font: 400 var(--sf-fs-text)/1.5 var(--sans); color: var(--sf-mid); }
-.sg-range { flex-basis: 100%; font: 400 var(--sf-fs-small)/1.5 var(--sans); color: var(--sf-bad); }
+.sg-range { font: 400 var(--sf-fs-small)/1.5 var(--sans); color: var(--sf-bad); }
+.sg-made, .sg-cap { font: 400 var(--sf-fs-small)/1.5 var(--sans); color: var(--sf-mid); }
 .sg-fig { position: relative; display: grid; place-items: center; aspect-ratio: 1280 / 760; font-size: var(--sf-fs-small); background: var(--sf-pale); border-radius: var(--sf-r); overflow: hidden; }
 .sg-open { position: absolute; inset: 0; display: grid; place-items: center; width: 100%; height: 100%; padding: 0; background: var(--sf-paper); border: 1px solid var(--sf-line); border-radius: var(--sf-r); cursor: zoom-in; }
 .sg-open:hover { border-color: var(--sf-act); }
-.sg-open svg { display: block; width: 100%; height: auto; max-height: 100%; }
+.sg-open > svg { display: block; width: 100%; height: auto; max-height: 100%; }
+.sg-plus { position: absolute; right: 2px; bottom: 2px; display: grid; place-items: center; width: 24px; height: 24px; background: var(--sf-act); border-radius: var(--sf-r); }
+.sg-plus svg { width: 14px; height: 14px; fill: none; stroke: var(--sf-paper); stroke-width: 2.5; }
 .sg-states { font: 500 var(--sf-fs-text)/1.6 var(--sans); color: var(--sf-ink); text-wrap: pretty; }
-.sg-cases { font: 400 var(--sf-fs-text)/1.7 var(--sans); color: var(--sf-ink); }
-.sg-cases summary { min-height: var(--sf-tap); line-height: var(--sf-tap); font-weight: 500; color: var(--sf-act); cursor: pointer; }
-.sg-cases ul { display: grid; gap: var(--sf-3); margin: 0; padding: 0; list-style: none; }
+.sg-cases { display: grid; gap: var(--sf-2); margin: 0; padding: 0; list-style: none; }
 .sg-cases li { padding: var(--sf-3); background: var(--sf-pale); border-radius: var(--sf-r); }
 body.reader-flow .sg-cases li p { margin: 0; font: 400 var(--sf-fs-text)/1.7 var(--sans); color: var(--sf-ink); }
 body.reader-flow .sg-cases li .sg-at { font-size: var(--sf-fs-small); color: var(--sf-mid); }
 .sg-at b { margin-right: var(--sf-2); font-weight: 500; color: var(--sf-ink); }
+.sg-more summary { display: grid; place-items: center; min-height: var(--sf-tap); font: 500 var(--sf-fs-text)/1.4 var(--sans); color: var(--sf-act); border: 1px solid var(--sf-line); border-radius: var(--sf-r); list-style: none; cursor: pointer; }
+.sg-more summary::-webkit-details-marker { display: none; }
+.sg-more summary:hover { border-color: var(--sf-act); }
+.sg-more:not([open]) summary span + span, .sg-more[open] summary span:first-child { display: none; }
+.sg-more[open] { display: grid; gap: var(--sf-2); }
 .sg-src { display: flex; gap: var(--sf-3); font: 400 var(--sf-fs-small)/1.5 var(--sans); color: var(--sf-mid); }
 .sg-src b { flex: none; min-width: 3em; font-weight: 500; line-height: 24px; }
 .sg-src ul { display: flex; flex-wrap: wrap; gap: 0 var(--sf-3); margin: 0; padding: 0; list-style: none; }
@@ -28,3 +49,4 @@ body.reader-flow .sg-cases li .sg-at { font-size: var(--sf-fs-small); color: var
 .sg-note { margin: var(--sf-4) 0 0; font: 400 var(--sf-fs-small)/1.6 var(--sans); color: var(--sf-mid); }
 @media (max-width: 700px) { .sg-src a { min-height: var(--sf-tap); line-height: var(--sf-tap); } .sg-src b { line-height: var(--sf-tap); } }
 .sg-wip { flex: none; width: 24px; height: 24px; fill: none; stroke: var(--sf-mid); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 700px) { .sg-sort { flex-wrap: nowrap; gap: var(--sf-1); } .sg-sort .sg-chip { padding: 0 var(--sf-2); white-space: nowrap; } }

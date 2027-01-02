@@ -8,10 +8,14 @@ import json
 from pathlib import Path
 
 MARK = "<!--STATE-GALLERY-->"
+BAR = "<!--STATE-GALLERY-BAR-->"
 ROOT = Path(__file__).resolve().parents[1]
 DIR = ROOT / "knowledge/research/state-figure/gallery"
 OUT = ROOT / "content/state-gallery"
-ORDER = ["slamdunk", "dokidoki-precure", "kiminitodoke", "aquarion", "bocchi", "chi", "frieren"]
+ORDER = ["slamdunk", "dokidoki-precure", "kiminitodoke", "aquarion", "bocchi", "chi", "frieren", "naruto", "dragonball",
+         "evangelion", "cowboy-bebop", "ghost-in-the-shell-sac"]
+ORIGINAL = "アニメが原作"
+CAP = "似た心の動き、身近な場面では"   # 例の見出し（仮）
 
 
 def load():
@@ -31,30 +35,56 @@ def paths():
     return [DIR / f"{n}.json" for n in ORDER]
 
 
+def made(w):
+    """原作の出版社と年。漫画は連載が始まった号の年、アニメが原作の作品は放送が始まった年"""
+    o = w["原作"]
+    return o.get("出版社", ORIGINAL), o["年"]
+
+
 def cases(w):
     """現実の場面の例（作った話）。図のどの場面に当たるかは、場面の名で示す。状態の名は、図を描くときに JS が足す"""
     e = html.escape
-    if not w.get("例"):
-        return ""
     scenes = w["読み"]["場面"]
-    items = "".join(
+    return [
         f'<li><p class="sg-at"><b>{e(x["場"])}</b>'
         + " → ".join(f'<span data-scene="{n}">{e(scenes[n - 1]["名"])}</span>' for n in x["場面"])
-        + f'</p><p>{e(x["文"])}</p></li>' for x in w["例"])
-    return f'<details class="sg-cases"><summary>現実の場面なら</summary><ul>{items}</ul></details>\n'
+        + f'</p><p>{e(x["文"])}</p></li>' for x in w.get("例", [])]
 
 
 def card(name, w):
+    """前に出すのは、小さな図・状態の移り方・例の一件め。残りの例と参照は「詳細を開く」に畳む"""
     e = html.escape
     d = w["読み"]
+    pub, year = made(w)
     links = "".join(f'<li><a href="{e(r["url"])}" target="_blank" rel="noopener">{e(r["名"])}</a></li>' for r in w["参照"])
-    return (f'<article class="sg-card" id="{name}" data-src="../content/state-gallery/{name}.json">\n'
-            f'<header><h2>{e(w["作品"])}</h2><p class="sg-who">{e(d["人"])}</p><p class="sg-range">{e(w["範囲"])}の内容に触れます</p></header>\n'
-            f'<div class="sg-fig"></div>\n'
+    items = cases(w)
+    ul = lambda part: f'<ul class="sg-cases">{"".join(part)}</ul>\n' if part else ""
+    return (f'<article class="sg-card" id="{name}" data-src="../content/state-gallery/{name}.json" data-yomi="{e(w["よみ"])}" data-pub="{e(pub)}" data-year="{year}">\n'
+            f'<div class="sg-top"><div class="sg-fig"></div>\n'
+            f'<header><h2>{e(w["作品"])}</h2><p class="sg-who">{e(d["人"])}</p><p class="sg-made">{e(pub)}・{year}年</p><p class="sg-range">{e(w["範囲"])}の内容に触れます</p></header></div>\n'
             f'<p class="sg-states"></p>\n'
-            f'{cases(w)}'
-            f'<div class="sg-src"><b>参照</b><ul>{links}</ul></div>\n'
+            + (f'<p class="sg-cap">{CAP}</p>\n{ul(items[:1])}' if items else "")
+            + f'<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>\n{ul(items[1:])}'
+            f'<div class="sg-src"><b>参照</b><ul>{links}</ul></div></details>\n'
             f'</article>')
+
+
+def bar(works):
+    """並べ替えと絞り込み。JS が動くときだけ出す（hidden を JS が外す）"""
+    e = html.escape
+    pubs = sorted({made(w)[0] for _, w in works}, key=lambda p: (p == ORIGINAL, p))
+    tens = sorted({made(w)[1] // 10 * 10 for _, w in works})
+    chip = lambda key, v, label: f'<button type="button" class="sg-chip" data-{key}="{e(str(v))}" aria-pressed="false">{e(label)}</button>'
+    return ('<div class="sg-bar" id="sg-bar" hidden>\n'
+            '<div class="sg-sort" role="group" aria-label="並べ替え">'
+            '<button type="button" class="sg-chip" data-sort="add" aria-pressed="true">追加順</button>'
+            '<button type="button" class="sg-chip" data-sort="yomi" aria-pressed="false">あいうえお順</button>'
+            '<button type="button" class="sg-chip" data-sort="old" aria-pressed="false">古い順</button>'
+            '<button type="button" class="sg-chip" data-sort="new" aria-pressed="false">新しい順</button></div>\n'
+            '<details class="sg-filter" id="sg-filter"><summary class="sg-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6H20M7 12H17M10 18H14"/></svg>絞り込み</summary>\n'
+            f'<div class="sg-group" role="group" aria-label="原作の出版社"><b>原作の出版社</b>{"".join(chip("pub", p, p) for p in pubs)}</div>\n'
+            f'<div class="sg-group" role="group" aria-label="原作の年"><b>原作の年</b>{"".join(chip("ten", t, f"{t}年代") for t in tens)}</div></details>\n'
+            '<p class="sg-count" id="sg-count" role="status"></p></div>')
 
 
 def fill(page):
@@ -67,4 +97,4 @@ def fill(page):
             f.unlink()
     for name, w in works:
         (OUT / f"{name}.json").write_text(json.dumps(w["読み"], ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-    return page.replace(MARK, "\n".join(card(n, w) for n, w in works), 1)
+    return page.replace(MARK, "\n".join(card(n, w) for n, w in works), 1).replace(BAR, bar(works), 1)

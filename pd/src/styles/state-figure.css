@@ -26,6 +26,11 @@ body.reader-flow .sf .reader-hero { --bar: 76px; flex-wrap: wrap; align-content:
 .sf-i { flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; cursor: pointer; }
 .sf-i i { display: grid; place-items: center; width: 24px; height: 24px; border: 1.5px solid var(--sf-act); border-radius: 50%; font: italic 500 var(--sf-fs-text)/1 var(--serif-en); color: var(--sf-act); background: var(--sf-paper); }
 .sf-i:hover i { color: var(--sf-paper); background: var(--sf-act); }
+.sf-gallery { display: inline-flex; align-items: center; justify-content: center; gap: var(--sf-2); box-sizing: border-box; min-height: var(--sf-tap); padding: 0 var(--sf-4); font: 500 var(--sf-fs-ui)/1.4 var(--sans); text-decoration: none; background: var(--sf-act); border-radius: var(--sf-r); }   /* 出力の例の入口。いちばん目に付く所に、塗りで置く */
+body.reader-flow .sf .sf-gallery { color: var(--sf-paper); }
+.sf-gallery:hover { filter: brightness(1.15); }
+.sf-gallery svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+@media (max-width: 900px) { .sf-gallery { order: 1; flex: 0 0 calc(100% + var(--bar)); margin-right: calc(-1 * var(--bar)); } }
 .sf .reader-hero, .sf-off { text-shadow: none; }
 /* 右上の共通の部品も、この画面では狭い幅と同じ絵だけの形にする（site-bar.css の 740px 以下と同じ） */
 .sf-screen .site-bar .ask-claude__label { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
