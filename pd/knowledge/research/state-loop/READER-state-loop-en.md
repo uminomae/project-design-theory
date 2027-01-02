@@ -66,6 +66,8 @@ pjdhiro reads the combination of type and level not as a kind of person but as a
 <p><b>A state transition</b> is a change in which the balance of the forces on the mind shifts, the grip of protecting tightens or loosens, and the person comes to respond in a different way from before.</p>
 </div>
 
+In some places the response has changed, but whether the grip has changed cannot be read. Beginning to waver from "as usual" is one of them. For now, such places are also provisionally drawn as transitions.
+
 Fear and grip are the core, taken from the method. However, "answering smoothly" and "being at a loss for words" sometimes cannot be told apart by the strength of the grip alone. So the power to hold up (tolerance), the load on the mind (pressure), and outside resources such as people and opportunities (support) are looked at together with them.
 
 If a state is seen as one class (a grouping of things that can be described by the same items), these five become its properties (the items to describe). The table that receives the five values from the views of the method is in "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html#pal-core)" (under construction), and how the five were decided on is in "[How the five properties were decided](#sl-props)".
@@ -157,8 +159,8 @@ The shape in which the path divides after being shaken can also be seen in separ
 
 <div><div class="tablefit cols-4 ks-stack"><table><thead><tr><th>Author</th><th>Where one is shaken</th><th>Where the path divides to</th><th>The condition that divides it</th></tr></thead><tbody>
 <tr><td>Schein (<a href="psychological-safety-en.html">What Is Psychological Safety</a>)</td><td>News arrives that goes against expectations</td><td>The entrance to change, or denial and defense</td><td>Whether there is enough psychological safety</td></tr>
-<tr><td>Rogers (<a href="anxiety-en.html">What Is Anxiety</a>)</td><td>One's image of oneself and one's experience disagree, and one becomes anxious</td><td>Whether a change of personality takes place</td><td>Whether six conditions of the relationship continue over a certain period</td></tr>
-<tr><td>Maslow (<a href="self-realization-en.html">What Is Self-Realization</a>)</td><td>There is anxiety about growing</td><td>Growing forward, or staying in safety</td><td>Which is greater, the delight or the anxiety</td></tr>
+<tr><td>Rogers (<a href="anxiety-en.html">What Is Anxiety</a>)</td><td>One's image of oneself and one's experience disagree, and one is vulnerable or anxious</td><td>Whether a change of personality takes place</td><td>Whether six conditions of the relationship continue over a certain period</td></tr>
+<tr><td>Maslow (<a href="self-realization-en.html">What Is Self-Realization</a>)</td><td>Both growing and staying in safety carry delights and anxieties</td><td>Growing forward, or staying in safety</td><td>Whether the delights of growth and the anxieties of safety outweigh the anxieties of growth and the delights of safety</td></tr>
 </tbody></table></div></div>
 
 It was Claude who lined them up. It cannot be said that the three are saying the same thing.
@@ -390,7 +392,7 @@ These are subjects tried against the view. They are only seen as similar; it is 
 
 - **A state cannot be decided by looking from outside.** Sometimes a person looks as if they are admitting something and is in fact protecting ("[Reading Kinds of Acceptance by Depth](acceptance-names-en.html#when-an-apology-looks-like-an-acknowledgment-but-serves-as-a-defense)").
 - **Holding is not always good.** If the pressure is beyond what one can bear, protecting oneself or moving away may be needed.
-- **Tolerance is not read as a picture of a container that empties as it is used.** The theory that sees willpower as one resource that decreases with use was reported, in a replication by 23 laboratories, to have [an effect close to zero, if there is one at all](thinking-dispositions-en.html).
+- **Tolerance is not read as a picture of a container that empties as it is used.** One theory sees willpower as a single resource that decreases with use. When 23 laboratories tested it with one shared task, they reported [an effect close to zero, if there is one at all](thinking-dispositions-en.html).
 
 ## Where can the fear-and-grip state transition model be used within this site?
 

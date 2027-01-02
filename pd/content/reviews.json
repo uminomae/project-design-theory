@@ -777,6 +777,13 @@
         "commit": "ed8eddac88a8f5a2096beef6c620414579397b1c",
         "version": "1.003",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-02",
+        "commit": "c0fa2c492f8246f9ff522e07c5a6f3d680f021b8",
+        "version": "1.004",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "darwin-historical-sketch-ja.html": [
@@ -1802,6 +1809,13 @@
         "commit": "ed8eddac88a8f5a2096beef6c620414579397b1c",
         "version": "1.005",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-02",
+        "commit": "c0fa2c492f8246f9ff522e07c5a6f3d680f021b8",
+        "version": "1.006",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "judgment.html": [
@@ -3955,6 +3969,13 @@
         "commit": "ed8eddac88a8f5a2096beef6c620414579397b1c",
         "version": "1.050",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-02",
+        "commit": "c0fa2c492f8246f9ff522e07c5a6f3d680f021b8",
+        "version": "1.051",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "structural-similarity-en.html": [
