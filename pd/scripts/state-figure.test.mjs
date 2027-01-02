@@ -36,7 +36,7 @@ test('状態の名前は、図の正本のコードと、全部の組で同じ',
   const code = 'import importlib.util,json,sys\ns=importlib.util.spec_from_file_location("c",sys.argv[1]);m=importlib.util.module_from_spec(s);s.loader.exec_module(m)\nprint(json.dumps([list(m.PROPS),[m.judge(*p) for p in json.loads(sys.argv[2])]]))';
   const [props, names] = JSON.parse(execFileSync('python3', ['-I', '-B', '-c', code, script, JSON.stringify(pairs)], { encoding: 'utf8' }));
   assert.deepEqual(PROPS, props);
-  pairs.forEach((p, i) => assert.equal(judge(...p), names[i] ?? '名前が無い', p.join('・')));
+  pairs.forEach((p, i) => assert.equal(judge(...p), names[i], p.join('・')));
 });
 
 test('見本の値は、正本の場面の値と同じ', () => {
@@ -60,15 +60,17 @@ test('ページの「丸が状態、まっすぐな矢印が能動、破線の�
   assert.equal((svg.match(/stroke-width="8" stroke-dasharray="14 7"/g) ?? []).length, 1 + 1);       // 凡例と、変わっているの一本
 });
 
-test('ページの「分からないものは読めない」「表に無ければ名前が無い」のとおりに見せる', async () => {
+test('ページの「分からないものは読めない」と、モデルのページの仮の名前のとおりに見せる', async () => {
   const loop = await page('psyche-asis-loop');
   says(loop, '分からないものは「読めない」と書いて、空けておきます。');
   says(loop, '表に無ければ「名前が無い」');
-  assert.equal(judge('中くらい', '超える'), '名前が無い');
+  const model = await page('state-loop');
+  says(model, '持ちこたえられない（仮）「圧」が「耐性」を超え'); says(model, '葛藤している（仮）');
+  assert.equal(judge('中くらい', '超える'), '持ちこたえられない（仮）');
   assert.equal(judge('中くらい', '読めない'), '読めない');
   assert.equal(judge('強い', '読めない'), '守っている');
   const d = story([scene('一', '中くらい', '超える'), scene('二', '読めない', '迫る')], [fall()]);
-  assert.ok(texts(draw(d)).includes('名前が') && texts(draw(d)).includes('？'));
+  assert.ok(texts(draw(d)).includes('持ちこたえ') && texts(draw(d)).includes('？'));
 });
 
 test('ページの「目標は、途中で変わることもあります」のとおり、変わる形と変わらない形を描く', async () => {
