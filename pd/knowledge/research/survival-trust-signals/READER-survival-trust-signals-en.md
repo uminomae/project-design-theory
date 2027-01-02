@@ -9,7 +9,7 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="st-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude has put together pjdhiro's view, and explains, from two signals, what people cut the world with, that is, what guides their choice of what to pick up as important.</p>
 <p>Question: what do people cut the world with?</p>
-<p>Answer for now: they may be cutting it by anticipating two values: whether they can stay alive (survival) and whether they can stay connected (trust).</p>
+<p>Answer for now: the signals that rise into consciousness may be of two kinds, those to do with staying alive (survival) and those to do with staying connected with people (trust), and the two may always come out mixed. On this view, people choose what to pick up as important from these two signals.</p>
 <p>Outline: the page starts from the point that how the world is cut depends on the receiver, and goes on to how the two are woven into each other, the values that do not fit on symbols, the signals that well up from inside the body, how this view can be of use, and what is not yet known.</p>
 </div>
 
@@ -20,7 +20,7 @@ date: 2026-12-29
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>From what they have received through eyes and ears, people choose what to pick up as important. pjdhiro sees two directions in that way of choosing, survival and trust.</p>
 <p>The two are easier to see when written apart, but they are not cut off from each other. Within a single feeling, they are mistaken for each other and woven into each other.</p>
-<p>On the research side, no division along exactly these two lines could be found. The two values are placed as something to be checked.</p>
+<p>On the research side, no division along exactly these two lines could be found. The view that there are two kinds of signals is placed as something to be checked.</p>
 </div>
 
 <details><summary>Key points — definition, this page's viewpoint, degree of certainty</summary>
@@ -29,9 +29,9 @@ date: 2026-12-29
 
 | Item | Content |
 |---|---|
-| This page's definition | A name used for the conjecture that people may be cutting the world by anticipating two values: whether they can stay alive (survival) and whether they can stay connected (trust) |
+| This page's definition | A name used for the hypothesis that the signals that rise into consciousness may be of two kinds, those to do with staying alive (survival) and those to do with staying connected with people (trust), and that the two may always come out mixed |
 | This page's viewpoint | It looks at the side that receives, not at the side of what has been cut out |
-| Degree of certainty | This is pjdhiro's conjecture. "Signals of survival and trust" is a name of convenience |
+| Degree of certainty | This is pjdhiro's hypothesis. "Signals of survival and trust" is a name of convenience |
 
 </div>
 
@@ -41,7 +41,7 @@ date: 2026-12-29
 
 <!--OPEN-->
 
-<a id="st-definition"></a>**"Signals of survival and trust" is a name of convenience for two values that people may be anticipating when they cut the world: whether they can stay alive (survival) and whether they can stay connected (trust).**
+<a id="st-definition"></a>**"Signals of survival and trust" is a name of convenience used for the hypothesis that the signals that rise into consciousness may be of two kinds, those to do with staying alive (survival) and those to do with staying connected with people (trust), and that the two may always come out mixed.**
 
 The broad meaning of the word signal is in "[What Is a Signal?](signal-en.html)".
 
