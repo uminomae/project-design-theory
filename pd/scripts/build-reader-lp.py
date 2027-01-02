@@ -1490,6 +1490,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 創造の現状分析ギャラリー（アプリの出力の例・工事中・noindex・題は仮・2027-01-02）。印 <!--CREATION-GALLERY--> は creation_gallery_markup.py が組む
+        ROOT / "knowledge/research/creation-figure/READER-creation-figure-gallery.md",
+        ROOT / "scripts/reader-creation-figure-gallery-template.html",
+        ROOT / "reader/creation-figure-gallery.html",
+        "flow",
+    ),
+    (
         # 創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中・noindex・ほかのページからリンクしない・2026-12-26）
         ROOT / "knowledge/research/creation-framework-patterns/READER-creation-framework-patterns.md",
         ROOT / "scripts/reader-creation-framework-patterns-template.html",
@@ -5132,6 +5139,9 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     import state_gallery_markup
     if OUT.name == "state-figure-gallery.html":
         date_paths += [str(p) for p in state_gallery_markup.paths()]
+    import creation_gallery_markup
+    if OUT.name == "creation-figure-gallery.html":
+        date_paths += [str(p) for p in creation_gallery_markup.paths()]
     # 概念ページ（#248）：部品の印 <!--CP:…--> は消し、図の印 <!--FIGURE:id--> は concept-figures.json の live の図だけを差し込む
     import concept_pages_markup
     # 図のプロパティのページの種類の欄は、雛形の head のナレッジタイプの印から出す（2026-12-18）
@@ -5315,6 +5325,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
 
     page = TPL.read_text(encoding="utf-8")
     page = state_gallery_markup.fill(page)
+    page = creation_gallery_markup.fill(page)
     check_double_draft(page, TPL.name)
     page = page.replace("<!--BODY-->", html).replace("<!--UPDATED-->", UPDATED_MARK)
     if OUT.parent.name != "joushiki":  # 導入から本文へ一続きに読むので、概要の行も区切りも置かない（docs/rules/joushiki.md）

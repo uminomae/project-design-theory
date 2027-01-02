@@ -574,6 +574,7 @@ page	state-loop-cases-en	-	reader/state-loop-cases-en.html	英語版
 page	state-figure	-	reader/state-figure.html	心の状態遷移を描く（道具。主に扱う小区分は置かない）
 page	state-figure-stable	-	reader/state-figure-stable.html	心の状態遷移を描くの安定版（道具。主に扱う小区分は置かない）
 page	creation-figure	-	reader/creation-figure.html	創造の現状分析を描く（道具・工事中。主に扱う小区分は置かない）
+page	creation-figure-gallery	-	reader/creation-figure-gallery.html	創造の現状分析ギャラリー（アプリの出力の例・工事中。主に扱う小区分は置かない）
 page	customer-journey	-	reader/customer-journey.html	カスタマージャーニーとは（標準ライブラリ・工事中。区分は中身が決まってから当てる）
 page	journey-emotion-state	-	reader/journey-emotion-state.html	心の状態遷移を、カスタマージャーニーマップにつなぐ（アダプタ・工事中。区分は中身が決まってから当てる）
 page	state-figure-gallery	-	reader/state-figure-gallery.html	心の状態遷移ギャラリー（アプリの出力の例・工事中。主に扱う小区分は置かない）

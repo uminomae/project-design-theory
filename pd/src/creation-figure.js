@@ -24,7 +24,7 @@ const isObject = v => v != null && typeof v === 'object' && !Array.isArray(v);
 const quotesOf = s => (s?.側 ? s.側.map(a => a.引用) : [s?.引用]).filter(isText);
 
 /** 一つの範囲を見る。outer は、一つ大きい範囲 */
-function checkRange(r, outer) {
+function checkRange(r, outer, quotes) {
   const out = [], events = Array.isArray(r.出来事) ? r.出来事 : [], who = Array.isArray(r.だれ) ? r.だれ : [];
   const need = (v, name) => { if (!isText(v)) out.push(`${name}が無い`); };
   need(r.生まれるもの, '生まれるもの');
@@ -47,7 +47,7 @@ function checkRange(r, outer) {
     // 0 は、並べた出来事の前から。場だけが使う
     if (!Array.isArray(s.出来事) || !s.出来事.length || !s.出来事.every(n => Number.isInteger(n) && n >= (k === '場' ? 0 : 1) && n <= events.length)) out.push(`${k}：出来事の番号が、並べた出来事に無い`);
     if (!sided) {
-      for (const f of k === '場' ? ['名', '中身', '引用'] : ['中身', '引用']) need(s[f], `${k}：${f}`);
+      for (const f of [...(k === '場' ? ['名'] : []), '中身', ...(quotes ? ['引用'] : [])]) need(s[f], `${k}：${f}`);
       if (k === '束') for (const f of ['名', '次の場']) if (!isBlank(s[f]) && !isText(s[f])) out.push(`束：${f}の形が違う`);
       continue;
     }
@@ -57,7 +57,7 @@ function checkRange(r, outer) {
     for (const a of side) {
       if (!Number.isInteger(a.だれ) || a.だれ < 1 || a.だれ > who.length) out.push(`${k}：「だれ」の番号が、並べた名に無い`);
       need(a.中身, `${k}：中身`);
-      need(a.引用, `${k}：引用`);
+      if (quotes) need(a.引用, `${k}：引用`);
     }
   }
   // 渦は、その前に波と縁があるものだけを数える。どちらよりも強くは読まない
@@ -73,14 +73,14 @@ function checkRange(r, outer) {
   return out;
 }
 
-/** 図に描けない所を、読める文で返す。空なら描ける */
-export function check(d) {
+/** 図に描けない所を、読める文で返す。空なら描ける。quotes を false にすると、引用の有無だけは見ない（引用を載せないギャラリー） */
+export function check(d, { quotes = true } = {}) {
   if (!isObject(d)) return ['値の形が違う'];
   const all = d.入れ子, out = [];
   if (!Array.isArray(all) || !all.length || !all.every(isObject)) return ['入れ子が無い'];
   const at = all.map(r => PLACES.indexOf(r.位置));
   if (!at.includes(2) || at.some((n, i) => n < 0 || (i && n !== at[i - 1] + 1))) return ['入れ子は「中」を入れて、大きい範囲から順に、間を空けずに並べる'];
-  all.forEach((r, i) => out.push(...checkRange(r, all[i - 1]).map(s => `${r.位置}の範囲：${s}`)));
+  all.forEach((r, i) => out.push(...checkRange(r, all[i - 1], quotes).map(s => `${r.位置}の範囲：${s}`)));
   for (const k of ['小さい側', '大きい側']) if (!isText(d.止めた所?.[k])) out.push(`止めた所：${k}が無い`);
   const more = d.ほかの入れ子 ?? [];
   if (!Array.isArray(more) || more.length > 2 || !more.every(q => isText(q?.範囲) && isText(q?.見えるもの))) out.push('「ほかの入れ子」は、範囲と見えるものの組を二つまで');

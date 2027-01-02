@@ -45,6 +45,8 @@
 
 ボタンは、リンクに収まるように縮めた英語の文を渡します。
 
+五つの語の定義と判定のルールは、「創造の5段階」の[正本](https://github.com/uminomae/project-design-theory/blob/main/cs/knowledge/schema/five-stages.md)から取り込んでいます。この画面は、開くたびに、渡す文のもとにした版が今の正本と同じかを、まず確かめます。今回の結果：<span id="sf-canon">まだ確かめていません。</span>
+
 <!--CREATION-FIGURE-->
 
 ## 見本の出典

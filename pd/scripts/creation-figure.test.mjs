@@ -2,9 +2,10 @@
  * 創造の現状分析の図の部品（pd/src/creation-figure.js）の試験。使い方：node --test pd/scripts/creation-figure.test.mjs
  * 概念ページの定義・Claude に渡す文の正本（prompt.json）と、図の部品・組み上がったページが合うかを見る。
  */
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { canonOf, stampOf } from '../src/creation-canon.js';
 import { STAGES, SEEN, PLACES, check, draw, drawNarrow, missingQuotes, titleOf } from '../src/creation-figure.js';
 
 const at = p => new URL(`../${p}`, import.meta.url);
@@ -14,7 +15,9 @@ const DIR = 'knowledge/research/creation-figure/';
 const NAMES = ['melos', 'ryouriten', 'frieren', 'mitsui', 'mingei', 'club'];
 const samples = Object.fromEntries(await Promise.all(NAMES.map(async n => [n, JSON.parse(await read(`${DIR}samples/${n}.json`))])));
 const source = JSON.parse(await read(`${DIR}prompt.json`));
-const flat = lang => source[lang].map(p => [p.題, ...p.文].join('\n')).join('\n');
+const canon = canonOf(await readFile(new URL('../../cs/knowledge/schema/five-stages.md', import.meta.url), 'utf8'));
+const fill = s => Object.entries(canon).reduce((t, [k, v]) => t.replaceAll(`{{正本:${k}}}`, () => v), s);   // 正本の印を、定義とルールに替える
+const flat = lang => fill(source[lang].map(p => [p.題, ...p.文].join('\n')).join('\n'));
 const copy = d => structuredClone(d);
 const middle = d => d.入れ子.find(r => r.位置 === '中');
 const unescape = s => s.replaceAll('&#10;', '\n').replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&quot;', '"').replaceAll('&#x27;', "'").replaceAll('&amp;', '&');
@@ -49,7 +52,7 @@ test('五つの語の定義は、概念ページの言い方のまま', async ()
 });
 
 test('渡す文は JSON の一か所から、三つのページに同じ字で入る', async () => {
-  const join = lang => source[lang].map(p => [...(p.題 ? [lang === 'ja' ? `【${p.題}】` : `[${p.題}]`] : []), ...p.文].join('\n')).join('\n\n').trim();
+  const join = lang => fill(source[lang].map(p => [...(p.題 ? [lang === 'ja' ? `【${p.題}】` : `[${p.題}]`] : []), ...p.文].join('\n')).join('\n\n')).trim();
   for (const p of ['creation-figure', 'creation-framework', 'creation-framework-use']) assert.ok((await pres(`reader/${p}.html`)).includes(join('ja')), p);
   assert.ok((await pres('reader/creation-figure.html')).includes(join('link')));
 });
@@ -114,4 +117,28 @@ test('入れた文章を含むリンクのクリックを、計測まで届か�
   const js = await read('src/reader-creation-figure.js');
   assert.match(js, /\$\('ask'\)\.addEventListener\('click', \(event\) => \{\n\s*event\.stopPropagation\(\)/);
   assert.doesNotMatch(js, /\bfetch\(|sendBeacon|XMLHttpRequest|localStorage/);
+});
+
+test('定義と判定のルールは、写さずに正本から入れ、短い文は今の正本をもとにしている', async () => {
+  const raw = JSON.stringify(source.ja), page = await read('reader/creation-figure.html');
+  for (const [k, v] of Object.entries(canon)) { assert.equal(raw.split(`{{正本:${k}}}`).length, 2, k); assert.ok(flat('ja').includes(v), k); }
+  assert.doesNotMatch(flat('ja'), /\{\{/);
+  const now = await stampOf(canon);
+  assert.equal(source.短い文がもとにした正本, now, '正本が変わった。link を見直し、題材を読ませ直してから、印を書き替える');
+  assert.ok(page.includes(`data-canon="../cs/knowledge/schema/five-stages.md" data-stamp="${now}"`));
+  assert.notEqual(await stampOf({ ...canon, 判定のルール: `${canon.判定のルール} ` }), now);   // 一字でも違えば、ずれと分かる
+  assert.equal(canonOf('別の文'), null);
+});
+
+test('ギャラリーの読みは、どれも描け、引用を持たず、作品の情報が元のギャラリーにある', async () => {
+  const files = (await readdir(at(`${DIR}gallery/`))).filter(f => f.endsWith('.json'));
+  assert.ok(files.length);
+  for (const f of files) {
+    const text = await read(`${DIR}gallery/${f}`), { 読み: d } = JSON.parse(text), work = JSON.parse(await read(`knowledge/research/state-figure/gallery/${f}`));
+    assert.deepEqual(check(d, { quotes: false }), [], f);
+    assert.doesNotMatch(text, /"引用"/, f);
+    assert.ok(work.作品 && work.参照.length, f);
+    assert.deepEqual(JSON.parse(await read(`content/creation-gallery/${f}`)), d, f);
+    for (const g of [draw, drawNarrow]) assert.doesNotMatch(g(d), /NaN|undefined|\[object/, f);
+  }
 });

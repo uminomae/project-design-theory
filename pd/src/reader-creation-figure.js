@@ -2,6 +2,7 @@
 // 入れた文章に頼む文を付けたリンクで、claude.ai を開く。返った値（JSON）を受け取り、図の部品（creation-figure.js）で描く。
 // サイトは何も受け取らない。Claude を呼ぶのは、読む人が claude.ai で送ったときだけ。頼む文と見本は pd/scripts/creation_prompt.py が HTML に入れる。
 import { check, draw, drawNarrow, missingQuotes, titleOf } from './creation-figure.js';
+import { compare } from './creation-canon.js';
 
 const $ = (id) => document.getElementById(`sf-${id}`);
 const story = $('story'), range = $('range'), zoom = $('zoom'), help = $('help'), small = matchMedia('(max-width: 700px)');
@@ -28,6 +29,12 @@ $('fill').addEventListener('click', () => {
     story.value = $('fill').dataset.text;
     story.dispatchEvent(new Event('input'));
     $('ask').focus({ preventScroll: true });
+});
+
+// 動かす前に、まず、渡す文の判定のルールが正本と同じかを確かめる。違うときだけ画面に出し、結果は i の窓にいつも書く
+compare($('prompt').dataset.canon, $('prompt').dataset.stamp).then((r) => {
+    $('canon').textContent = { 一致: '今の正本と同じです。', ずれ: '正本のほうが新しくなっています。', 不明: '正本を読めず、確かめられませんでした。' }[r];
+    if (r === 'ずれ') { $('stale').textContent = '判定のルールが、正本より古い版です。読みが、今の決まりとずれることがあります。'; $('stale').hidden = false; }
 });
 
 let fixing = null;   // 図に描けない値が返ったとき、次に送る「直しを頼む文」
