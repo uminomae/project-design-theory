@@ -2,6 +2,7 @@
  * 心の状態遷移の図（As-Is/To-Be の形）を、場面ごとの値から描く。どんな物語でも描けるよう、丸と字の置き場所はここで決める。
  *
  * 見た目の手本は「メロスの心の状態遷移」（pd/scripts/build-state-core-svg.py が描く、置き場所を手で決めた図）。
+ * 開発の区分：② 道具。値と状態の名前の意味は ① 見方（pd/reader/state-loop.html）が正本で、ここでは変えない（docs/state-transition-map.md）。
  * 五つのプロパティは増減させない。状態の名前は judge が出し、受け取った値には書かせない。
  * 受け取る形と、Claude に渡す文は pd/knowledge/research/state-figure/ にある。
  *

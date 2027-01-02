@@ -14,6 +14,8 @@
 この文書は「心の状態遷移ギャラリー」のページです（工事中）。アプリ「心の状態遷移を描く」（state-figure.html）で、漫画・アニメのあらすじを図にした例を、作品ごとに並べる。
   しくみ：カードの題・何話まで・参照は HTML にある。図の値（JSON）は content/state-gallery/<id>.json にあり、画面に近づいたカードだけ描く。
   注意：公開のあらすじだけから Claude が読んだ簡易判定で、正解でも、作品の解説でも、診断でもない。「読めない」は、あらすじに手がかりが無いという意味。
+  開発の区分：② 道具（アプリの例）。直すのは、作品ごとの読みとカードの並べ方。五つの値の意味は state-loop.html（① 見方）、図の描き方は state-figure.html と同じコードに合わせる。
+  全体の地図は docs/state-transition-map.md。
   文責は Claude。
   ============================================================================
 -->
@@ -101,13 +103,14 @@
     <div id="content">
         <main class="sf sg">
             <header class="reader-hero" id="overview">
-                <h1>心の状態遷移ギャラリー <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <h1>心の状態遷移ギャラリー <span class="reader-version" data-reader-version="1.007" title="版。直すたびに 0.001 上がります">ver. 1.007</span></h1>
                 <svg class="sg-wip" viewBox="0 0 24 24" role="img" aria-label="工事中"><title>工事中</title><path d="M12 3L22 20H2ZM12 9V14M12 17V17.500"/></svg>
                 <button class="sf-i" id="sg-info" type="button" aria-label="見方と説明" title="見方と説明" hidden><i aria-hidden="true">i</i></button>
                 <p class="sf-sub">漫画・アニメのあらすじを、アプリ「<a href="state-figure.html">心の状態遷移を描く</a>」で図にした例</p>
                 <p class="sf-sub sf-sub-note">文章からの簡易判定で、正解ではありません。</p>
             </header>
             <noscript><p class="sg-note">図は、JavaScript が動くときに出ます。</p></noscript>
+            <!-- 開発の区分 ② 例：カードの中身は research/state-figure/gallery/*.json、図の描き方はアプリと同じ src/state-figure.js -->
 <div class="sg-bar" id="sg-bar" hidden>
 <div class="sg-sort" role="group" aria-label="並べ替え"><button type="button" class="sg-chip" data-sort="add" aria-pressed="true">追加順</button><button type="button" class="sg-chip" data-sort="yomi" aria-pressed="false">あいうえお順</button><button type="button" class="sg-chip" data-sort="old" aria-pressed="false">古い順</button><button type="button" class="sg-chip" data-sort="new" aria-pressed="false">新しい順</button></div>
 <div class="sg-for" role="group" aria-label="だれ向けか"><button type="button" class="sg-switch" role="switch" data-for="エンジニア" aria-checked="true"><i aria-hidden="true"></i>エンジニア向け</button><button type="button" class="sg-switch" role="switch" data-for="起業家" aria-checked="true"><i aria-hidden="true"></i>起業家向け</button><button type="button" class="sg-switch" role="switch" data-for="デザイナー" aria-checked="true"><i aria-hidden="true"></i>デザイナー向け</button><button type="button" class="sg-switch" role="switch" data-for="そのほか" aria-checked="true"><i aria-hidden="true"></i>そのほか</button></div>

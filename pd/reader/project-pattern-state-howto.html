@@ -13,6 +13,8 @@
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
   いまの状態を「〜である」と指さし、状態ごとの応じ方を決めるやり方。状態の移り変わりそのものは設計で動かせないという制約、七つの手順（集める・指さす・絞る・置く・掘る・描く・通す）、『走れメロス』の例、サービスと画面の例、このやり方ができた時の話、ステートでは足りない場面を書いています。
+  開発の区分：④ 型（ステートというデザインパターンのやり方）。心に限らない。心のモデルの中身は state-loop.html（① 見方）、図を描くアプリは state-figure.html（② 道具）で直す。
+  全体の地図は docs/state-transition-map.md。
   文責は Claude。
   ============================================================================
 -->
@@ -109,13 +111,13 @@
         <div class="reader-wrap">
             <div class="draft-banner">
                 <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2027-01-01<br>
-                最終レビュー：<a href="about.html#shikkuri">しっくり感</a>（pjdhiro）・2026-12-30・<a href="https://github.com/uminomae/project-design-theory/blob/d20eca1f348bfd59c1d491c8444ea9c64cb0c211/pd/knowledge/research/project-pattern-state-howto/READER-project-pattern-state-howto.md">ver. 1.001</a>。<br>
+                最終レビュー：<a href="about.html#shikkuri">しっくり感</a>（pjdhiro）・2026-12-30・<a href="https://github.com/uminomae/project-design-theory/blob/d20eca1f348bfd59c1d491c8444ea9c64cb0c211/pd/knowledge/research/project-pattern-state-howto/READER-project-pattern-state-howto.md">ver. 1.001</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/project-pattern-state-howto/READER-project-pattern-state-howto.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。人の校閲はまだです。
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトのデザインパターン：ステート <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <h1>プロジェクトのデザインパターン：ステート <span class="reader-version" data-reader-version="1.010" title="版。直すたびに 0.001 上がります">ver. 1.010</span></h1>
                 <p class="reader-subtitle">動かせない所の手前を、設計する</p>
             </header>
             <article class="reader-article prose-block">

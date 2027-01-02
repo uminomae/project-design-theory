@@ -50,7 +50,7 @@
 "creation-framework-patterns-en": ["proc", "Using the Current State Analysis Framework for Creation: Design Patterns for Information", "Finding a pattern from what is colliding with what", 5],
 "creative-mind": ["concept", "創造的心理", ["種類", "羨望という守り", "考えの側", "支えになるもの", "心の資源"], []],
 "creative-thinking": ["concept", "創造的思考", ["向かう先", "生まれる過程", "推論", "類推", "仕事のスキル", "二つの思考", "考えを選ぶ感覚", "四つの段階"], ["考えを生む", "考えを確かめる", "考えをよくする"]],
-"customer-journey": ["concept", "カスタマージャーニー", ["目標", "始まりと終わり", "段階", "接点", "顧客の感情の状態", "一緒に進む人"], ["カスタマージャーニーを作る", "カスタマージャーニーマップを作る"]],
+"customer-journey": ["concept", "カスタマージャーニー", ["目標", "始まりと終わり", "一緒に進む人", "段階", "接点", "顧客の感情の状態"], ["カスタマージャーニーを作る", "カスタマージャーニーマップを作る"]],
 "debt": ["concept", "負債", ["当事者", "約束", "線を引く所", "取り分"], []],
 "debt-shapes": ["adapter", "技術・経営・心・理解の負債を、負債の形につなぐ", "理解負債と似た差を、同じ項目で並べる", 0],
 "debt-shapes-en": ["adapter", "Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt", "Comparing gaps that resemble comprehension debt in the same columns", 0],

@@ -13,6 +13,8 @@
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
 この文書は「恐れと囚われの状態遷移モデルとは」のページです。心の動きを見る一つのモデルです。心の状態を、どの恐れが、どのくらいの囚われの強さで出ているか、と定め、耐性・圧・支えも合わせて見分けます。力の釣り合いが変わって状態が移ることと、揺れる・守る・抱える・変わる・戻る道と、そばにいる人の状態や時間・お金・体の効き方を書いています。
+  開発の区分：① 見方（心理のモデル）。五つの値・状態の名前・移る道の意味は、このページが正本。アプリの画面やコード（state-figure.html）、カスタマージャーニーの定義（customer-journey.html）は、ここで決めない。
+  全体の地図は docs/state-transition-map.md。
   文責は Claude。
   ============================================================================
 -->
@@ -109,13 +111,13 @@
         <div class="reader-wrap">
             <div class="draft-banner">
                 <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2027-01-02<br>
-                最終レビュー：ChatGPT（GPT-6.2 Astra）・2027-01-02・<a href="https://github.com/uminomae/project-design-theory/blob/c0fa2c492f8246f9ff522e07c5a6f3d680f021b8/pd/knowledge/research/state-loop/READER-state-loop.md">ver. 1.051</a>。<br>
+                最終レビュー：ChatGPT（GPT-6.2 Astra）・2027-01-02・<a href="https://github.com/uminomae/project-design-theory/blob/c0fa2c492f8246f9ff522e07c5a6f3d680f021b8/pd/knowledge/research/state-loop/READER-state-loop.md">ver. 1.051</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/state-loop/READER-state-loop.md">GitHub の原稿</a><br>
                 注記：下書きです。状態の名前の付け方と、題材への当てはめは、まだ見直しの途中です。
             </div>
             <header class="reader-hero">
-                <h1>恐れと囚われの状態遷移モデルとは <span class="reader-version" data-reader-version="1.034" title="版。直すたびに 0.001 上がります">ver. 1.034</span></h1>
+                <h1>恐れと囚われの状態遷移モデルとは <span class="reader-version" data-reader-version="1.055" title="版。直すたびに 0.001 上がります">ver. 1.055</span></h1>
                 <p class="reader-subtitle">揺れて、守り、抱えて、変わるまで</p>
             </header>
             <article class="reader-article prose-block">
@@ -240,19 +242,19 @@
 <text class="uml-link__name" x="558.0" y="1107" font-size="19" text-anchor="start" fill="#0f172a">目標 = そのとき、目指しているもの。途中で変わることもある</text>
 </a>
 <line x1="540.0" y1="1168" x2="1140.0" y2="1168" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#恐れと囚われの状態遷移モデルを一旦どう定義するか" aria-label="メソッド「心の動きを見る」の章へ"><title>メソッド「心の動きを見る」の章へ</title>
+<a class="uml-link" href="#やり方" aria-label="メソッド「心の動きを見る」の章へ"><title>メソッド「心の動きを見る」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="1175" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="1209" font-size="19" text-anchor="start" fill="#0f172a">心の動きを見る()</text>
 </a>
-<a class="uml-link" href="#恐れと囚われの状態遷移モデルを一旦どう定義するか" aria-label="メソッド「心の動きを図に描く」の章へ"><title>メソッド「心の動きを図に描く」の章へ</title>
+<a class="uml-link" href="#やり方" aria-label="メソッド「心の動きを図に描く」の章へ"><title>メソッド「心の動きを図に描く」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="1231" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="1265" font-size="19" text-anchor="start" fill="#0f172a">心の動きを図に描く()</text>
 </a>
-<a class="uml-link" href="#恐れと囚われの状態遷移モデルを一旦どう定義するか" aria-label="メソッド「心の状態遷移を加えたカスタマージャーニーマップを作る」の章へ"><title>メソッド「心の状態遷移を加えたカスタマージャーニーマップを作る」の章へ</title>
+<a class="uml-link" href="#やり方" aria-label="メソッド「心の状態遷移を加えたカスタマージャーニーマップを作る」の章へ"><title>メソッド「心の状態遷移を加えたカスタマージャーニーマップを作る」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="1287" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="1321" font-size="19" text-anchor="start" fill="#0f172a">心の状態遷移を加えたカスタマージャーニーマップを作る()</text>
 </a>
-<a class="uml-link" href="#恐れと囚われの状態遷移モデルを一旦どう定義するか" aria-label="メソッド「遷移する」の章へ"><title>メソッド「遷移する」の章へ</title>
+<a class="uml-link" href="#falling" aria-label="メソッド「遷移する」の章へ"><title>メソッド「遷移する」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="1343" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="1377" font-size="19" text-anchor="start" fill="#0f172a">遷移する()</text>
 </a>
