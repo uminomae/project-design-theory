@@ -587,7 +587,7 @@
 | `shikan-en.html` | What Is Shikan (Stopping and Seeing)? | = | Under construction | × | - | - | 1.050 | ○ |
 | `signal-en.html` | What Is a Signal? | = | Under construction | × | - | - | 1.023 | ○ |
 | `site-architecture-en.html` | Contents: Types of Pages | = | Under construction | × | - | - | 1.115 | ○ |
-| `site-c4-en.html` | Connecting This Site to the C4 Model | = | Under construction | × | - | - | 1.049 | ○ |
+| `site-c4-en.html` | Connecting This Site to the C4 Model | ≠ | Under construction | × | - | - | 1.049 | ○ |
 | `site-design-patterns-en.html` | Connecting This Site to Design Patterns | = | Under construction | × | - | - | 1.031 | ○ |
 | `site-dita-en.html` | Connecting This Site to DITA | = | Under construction | × | - | - | 1.048 | ○ |
 | `site-evaluation-en.html` | Contents: Evaluations of This Site | = | Under construction | × | - | - | 1.045 | ○ |
