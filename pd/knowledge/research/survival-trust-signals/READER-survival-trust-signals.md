@@ -79,7 +79,7 @@ pjdhiro は、精神分析や発達心理学、神経伝達物質、神経経済
 
 「生存と信頼の信号」は、便宜上の呼び名です。pjdhiro は、厳密には、闘争と逃避の生存の信号と、信頼と嫌悪のような快・不快の精神的な信号ではないか、と見ています。
 
-研究の側には、この二つとちょうど同じ線で分けたものは見当たりませんでした。近いものはあります。体の自己を守る動機と並べて、人からの評価や地位という、人との間での自分を守る系を置く研究です（Dickerson と Kemeny 2004 年）。この研究は、体の安全への脅威でコルチゾールというホルモンが上がりうると述べ、人との間での自分を守る系も同じ反応に支えられている、と提案しています。
+研究の側には、この二つとちょうど同じ線で分けたものは見当たりませんでした。近いものはあります。体の自己を守る動機と並べて、人からの評価や地位という、人との間での自分を守る系を置く研究です（Dickerson と Kemeny 2004 年）。この研究は、体の安全への脅威でコルチゾールというホルモンが上がりうると述べ、人との間での自分を守る系も同じ反応に支えられている、と提案しています。ただし、人に見られると、コルチゾールだけでなく心拍なども同じように強まったので、一つの系に特有の反応ではないかもしれない、という反論があります（Bosch ら 2009 年）。評価される課題でも、コルチゾールが上がらなかった実験もあります（Craw ら 2021 年）。
 
 嫌悪は、病原体を避けて体を守る働きから始まった、と書く研究があります（Curtis ら 2011 年）。精神的な信号の側に置いたものが、体を守る側から育っている例として読むこともできます。
 
@@ -312,6 +312,8 @@ pjdhiro は、精神分析や発達心理学、神経伝達物質、神経経済
 <details><summary>出典</summary>
 
 - Dickerson, S. S., & Kemeny, M. E. (2004). Acute stressors and cortisol responses: A theoretical integration and synthesis of laboratory research. *Psychological Bulletin*, 130(3), 355–391. [DOI 10.1037/0033-2909.130.3.355](https://doi.org/10.1037/0033-2909.130.3.355)
+- Bosch, J. A., de Geus, E. J. C., Carroll, D., et al. (2009). A general enhancement of autonomic and cortisol responses during social evaluative threat. *Psychosomatic Medicine*, 71(8), 877–885. [DOI 10.1097/PSY.0b013e3181baef05](https://doi.org/10.1097/PSY.0b013e3181baef05)
+- Craw, O. A., Smith, M. A., & Wetherell, M. A. (2021). Manipulating levels of socially evaluative threat and the impact on anticipatory stress reactivity. *Frontiers in Psychology*, 12, 622030. [DOI 10.3389/fpsyg.2021.622030](https://doi.org/10.3389/fpsyg.2021.622030)
 - Fuchs, T., & De Jaegher, H. (2009). Enactive intersubjectivity: Participatory sense-making and mutual incorporation. *Phenomenology and the Cognitive Sciences*, 8(4), 465–486. [DOI 10.1007/s11097-009-9136-4](https://doi.org/10.1007/s11097-009-9136-4)
 - Curtis, V., de Barra, M., & Aunger, R. (2011). Disgust as an adaptive system for disease avoidance behaviour. *Philosophical Transactions of the Royal Society B*, 366(1563), 389–401. [DOI 10.1098/rstb.2010.0117](https://doi.org/10.1098/rstb.2010.0117)
 - Froese, T., & Fuchs, T. (2012). The extended body: a case study in the neurophenomenology of social interaction. *Phenomenology and the Cognitive Sciences*, 11(2), 205–235. [DOI 10.1007/s11097-012-9254-2](https://doi.org/10.1007/s11097-012-9254-2)

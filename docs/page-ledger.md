@@ -20,7 +20,7 @@
 
 | ページ | 状態 | 検索 | main | SEO |
 |---|---|---|---|---|
-| HOME `pd/index.html` | - | ○ | ≠ | 12-25 |
+| HOME `pd/index.html` | - | ○ | = | 12-25 |
 | 創造の探索 `cs/index.html` | - | ○ | = | 12-03 |
 | 欠損駆動思考 `ks/index.html` | - | ○ | = | 12-16 |
 | 意識とは `as/index.html` | - | ○ | ≠ | 12-16 |
@@ -106,8 +106,8 @@
 | `comprehension-debt-term.html` | 理解負債とは | 1.077 | = | 工事中 | × | 1.058・12-25（+19） | - | - | - | 12-29・1.070（+7） | ○ |
 | `comprehension-debt.html` | 昔から積もった理解負債は、AI で清算されるのか | 1.287 | = | 工事中 | × | 1.014・12-02（+273） | - | 1.263・12-23（+24） | - | 12-30・1.278（+9） | ○ |
 | `conflict.html` | 葛藤とは | 1.023 | = | 工事中 | × | - | - | - | - | 12-29・1.016（+7） | ○ |
-| `consciousness-hypothesis.html` | 心と身体の間の仮説 | 1.027 | = | 工事中 | × | - | - | - | - | 12-30・1.022（+5） | ○ |
-| `consciousness.html` | 意識の定義 | 1.024 | = | 工事中 | × | - | - | - | - | 12-29・1.020（+4） | ○ |
+| `consciousness-hypothesis.html` | 心と身体の間の仮説 | 1.031 | 1.027 | 工事中 | × | 1.027・01-01（+4） | - | - | - | 12-30・1.022（+9） | 7 行 |
+| `consciousness.html` | 意識の定義 | 1.028 | 1.024 | 工事中 | × | 1.024・01-01（+4） | - | - | - | 12-29・1.020（+8） | 6 行 |
 | `creation-definition-five-stages.html` | 創造の定義を、創造の5段階につなぐ | 1.011 | = | 工事中 | × | - | - | - | - | 12-29・1.009（+2） | ○ |
 | `creation-definition.html` | 創造の定義 | 1.027 | = | 工事中 | × | - | - | - | - | 12-29・1.015（+12） | ○ |
 | `creation-framework-patterns.html` | 創造の現状分析フレームワークの使い方：情報のデザインパターン | 1.003 | = | 工事中 | × | - | - | - | - | 12-29・1.002（+1） | ○ |
@@ -220,7 +220,7 @@
 | `method-frameworks.html` | 経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として | 1.031 | = | 工事中 | × | 1.027・12-31（+4） | 1.003→1.026・12-21（+5） | - | - | - | ○ |
 | `method-stages.html` | メンバーの自我の発達段階から、進め方をデザインする | 1.064 | = | 工事中 | × | 1.055・12-31（+9） | 1.023→1.047・12-21（+17） | - | - | 12-30・1.056（+8） | ○ |
 | `middle-voice.html` | 中動とは | 1.048 | = | 工事中 | × | 1.018・12-13（+30） | - | - | 12-01・1.006（+42） | 12-29・1.041（+7） | ○ |
-| `mind-in-thinking.html` | 思考は心理の影響を受けるのか | 1.034 | = | 工事中 | × | - | - | - | - | 12-29・1.029（+5） | ○ |
+| `mind-in-thinking.html` | 思考は心理の影響を受けるのか | 1.036 | 1.034 | 工事中 | × | - | - | - | - | 12-29・1.029（+7） | 3 行 |
 | `mind-state-words.html` | 心の状態で誤解される言葉の目次 | 1.061 | = | 工事中 | × | 1.055・12-25（+6） | 1.016→1.028・12-14（+33） | - | - | 12-29・1.060（+1） | ○ |
 | `mintzberg-schools.html` | ミンツバーグの学派を、駆動源と創造の流れにつなぐ | 1.047 | = | 工事中 | × | 1.011・12-02（+36） | 1.011→1.039・12-21（+8） | - | - | 12-29・1.047 | ○ |
 | `naive-tdd.html` | 「素朴なテスト駆動開発」のやり方 | 1.005 | = | 工事中 | × | - | - | - | - | 12-29・1.004（+1） | ○ |
@@ -300,7 +300,7 @@
 | `structural-similarity.html` | 構造類似とは | 1.018 | = | 工事中 | × | - | - | - | - | 12-29・1.015（+3） | ○ |
 | `subtraction-kinds.html` | 引き算とは | 1.048 | = | 工事中 | × | 1.008・12-02（+40） | 1.036→1.037・12-22（+11） | - | - | 12-29・1.043（+5） | ○ |
 | `surrounding-power.html` | 「個人の能力と思われている周囲の力」とは | 1.018 | = | 工事中 | × | - | - | - | - | 12-30・1.012（+6） | ○ |
-| `survival-trust-signals.html` | 生存と信頼の信号とは | 1.028 | = | 工事中 | × | - | - | - | - | 12-29・1.020（+8） | ○ |
+| `survival-trust-signals.html` | 生存と信頼の信号とは | 1.034 | 1.028 | 工事中 | × | 1.026・01-01（+8） | - | - | - | 12-29・1.020（+14） | 8 行 |
 | `symbolic-processing.html` | 記号情報処理とは | 1.024 | = | 工事中 | × | - | - | - | - | 12-29・1.020（+4） | ○ |
 | `talent-management.html` | 人材管理と、このサイトの読み物 | 1.031 | = | 工事中 | × | - | - | - | - | 12-29・1.029（+2） | ○ |
 | `tdd-guide.html` | プロジェクトデザインのテスト駆動開発の目次 | 1.003 | = | 工事中 | × | - | - | - | - | 12-29・1.002（+1） | ○ |
@@ -397,8 +397,8 @@
 | `comprehension-debt-en.html` | Will AI Settle the Comprehension Debt Built Up over Time? | ≠ | Under construction | × | - | - | 1.287 | ○ |
 | `comprehension-debt-term-en.html` | What Is Comprehension Debt? | = | Under construction | × | - | - | 1.077 | ○ |
 | `conflict-en.html` | What Is Conflict? | = | Under construction | × | - | - | 1.023 | ○ |
-| `consciousness-en.html` | Definition of Consciousness | = | Under construction | × | - | - | 1.024 | ○ |
-| `consciousness-hypothesis-en.html` | Hypotheses on What Lies Between Mind and Body | = | Under construction | × | - | - | 1.027 | ○ |
+| `consciousness-en.html` | Definition of Consciousness | = | Under construction | × | - | - | 1.024 | 6 行 |
+| `consciousness-hypothesis-en.html` | Hypotheses on What Lies Between Mind and Body | = | Under construction | × | - | - | 1.027 | 7 行 |
 | `creation-definition-en.html` | Definitions of Creation | = | Under construction | × | - | - | 1.027 | ○ |
 | `creation-definition-five-stages-en.html` | Connecting Definitions of Creation to the Five Stages of Creation | = | Under construction | × | - | - | 1.011 | ○ |
 | `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | = | Updated over time (beta) | ○ | 12-26 | - | 1.055 | ○ |
@@ -525,7 +525,7 @@
 | `method-frameworks-en.html` | When and How to Use the Analytical Frameworks of Management Studies | = | Under construction | × | - | - | 1.031 | ○ |
 | `method-stages-en.html` | Designing the Way Forward from Members' Developmental Stages | ≠ | Under construction | × | - | - | 1.064 | ○ |
 | `middle-voice-en.html` | What Is the Middle Voice? | ≠ | Under construction | × | - | - | 1.048 | ○ |
-| `mind-in-thinking-en.html` | Is Thinking Influenced by the Mind? | = | Under construction | × | - | - | 1.034 | ○ |
+| `mind-in-thinking-en.html` | Is Thinking Influenced by the Mind? | = | Under construction | × | - | - | 1.034 | 3 行 |
 | `mind-state-words-en.html` | How Words Are Misread by State of Mind | ≠ | Under construction | × | - | - | 1.061 | ○ |
 | `mintzberg-schools-en.html` | Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation | = | Under construction | × | - | - | 1.047 | ○ |
 | `naive-tdd-en.html` | How to Practice “Naive Test-Driven Development” | = | Under construction | × | - | - | 1.005 | ○ |
@@ -587,7 +587,7 @@
 | `shikan-en.html` | What Is Shikan (Stopping and Seeing)? | = | Under construction | × | - | - | 1.050 | ○ |
 | `signal-en.html` | What Is a Signal? | = | Under construction | × | - | - | 1.023 | ○ |
 | `site-architecture-en.html` | Contents: Types of Pages | = | Under construction | × | - | - | 1.115 | ○ |
-| `site-c4-en.html` | Connecting This Site to the C4 Model | ≠ | Under construction | × | - | - | 1.049 | ○ |
+| `site-c4-en.html` | Connecting This Site to the C4 Model | = | Under construction | × | - | - | 1.049 | ○ |
 | `site-design-patterns-en.html` | Connecting This Site to Design Patterns | = | Under construction | × | - | - | 1.031 | ○ |
 | `site-dita-en.html` | Connecting This Site to DITA | = | Under construction | × | - | - | 1.048 | ○ |
 | `site-evaluation-en.html` | Contents: Evaluations of This Site | = | Under construction | × | - | - | 1.045 | ○ |
@@ -608,7 +608,7 @@
 | `structural-similarity-en.html` | What Is Structural Similarity? | ≠ | Under construction | × | - | - | 1.016 | ○ |
 | `subtraction-kinds-en.html` | What Is Subtraction? | = | Under construction | × | - | - | 1.048 | ○ |
 | `surrounding-power-en.html` | What Is the Power of the Surroundings Taken for Personal Ability? | = | Under construction | × | - | - | 1.018 | ○ |
-| `survival-trust-signals-en.html` | Signals of Survival and Trust | = | Under construction | × | - | - | 1.028 | ○ |
+| `survival-trust-signals-en.html` | Signals of Survival and Trust | ≠ | Under construction | × | - | - | 1.028 | 8 行 |
 | `susumekata-en.html` | Project Design Theory: Contents | = | Updated over time (beta) | × | - | - | 1.194 | ○ |
 | `symbolic-processing-en.html` | What Is Symbolic Information Processing? | ≠ | Under construction | × | - | - | 1.024 | ○ |
 | `talent-management-en.html` | Talent Management, and the Readers of This Site | = | Under construction | × | - | - | 1.031 | ○ |
