@@ -107,6 +107,7 @@
 | `project-pattern-adapter/` | 「プロジェクトのデザインパターン：アダプター」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-adapter.md`（`pd/reader/project-pattern-adapter.html`）。デザインパターンの定義は `design-patterns/`、このサイトでの使われ方は `site-about/` |
 | `project-pattern-facade/` | 「プロジェクトのデザインパターン：ファサード」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-facade.md`（`pd/reader/project-pattern-facade.html`）。対になるやり方は `project-pattern-adapter/`、デザインパターンの定義は `design-patterns/` |
 | `customer-journey/` | アダプタ「心の状態遷移を、カスタマージャーニーマップにつなぐ」（正本 `READER-journey-emotion-state.md`・2027-01-02・工事中）と、概念ページ「カスタマージャーニーとは」（正本 `READER-customer-journey.md`・2027-01-02・工事中）。原典の調べ・未読の書誌・種類の分け方・やり方と目次を作らないわけは `SURVEY-customer-journey.md` |
+| `becoming/` | 概念ページ「生成とは」（正本 `READER-becoming.md`・2027-01-02・工事中・題は仮）と、アダプタ「生成の論を、創造の5段階につなぐ」（正本 `READER-becoming-five-stages.md`・2027-01-02・工事中）。分類・プロパティ・やり方の比べ・目次を作らないわけは `SURVEY-becoming.md` |
 | `love-history/` | 「Love とは」（正本 `READER-love-history.md`）と、アダプタ「Love を、Love と呼びたいものにつなぐ」（2026-12-31・工事中・noindex・正本 `READER-love-adapter.md`・`pd/reader/love-adapter.html`）。愛の論 231 件の調べは `records/`、分類は `SURVEY-love.md`。 |
 | `project-tdd/` | 『テスト駆動開発を、「素朴なテスト駆動開発」につなぐ』（2026-12-28・アダプタ・題は仮・工事中・noindex）。正本は `READER-project-tdd.md`（`pd/reader/project-tdd.html`）。 |
 | `naive-tdd/` | 『「素朴なテスト駆動開発」のやり方』（2026-12-29・やり方・工事中・noindex）。ほかのやり方から呼び出すための小さなページ。正本は `READER-naive-tdd.md`（`pd/reader/naive-tdd.html`）。 |

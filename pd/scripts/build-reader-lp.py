@@ -1455,6 +1455,20 @@ PAGES = [
         "flow",
     ),
     (
+        # 生成とは（標準ライブラリの概念ページ・工事中・noindex・題は仮・2027-01-02）
+        ROOT / "knowledge/research/becoming/READER-becoming.md",
+        ROOT / "scripts/reader-becoming-template.html",
+        ROOT / "reader/becoming.html",
+        "flow",
+    ),
+    (
+        # 生成の論を、創造の5段階につなぐ（アダプタ・工事中・noindex・2027-01-02）
+        ROOT / "knowledge/research/becoming/READER-becoming-five-stages.md",
+        ROOT / "scripts/reader-becoming-five-stages-template.html",
+        ROOT / "reader/becoming-five-stages.html",
+        "flow",
+    ),
+    (
         # カスタマージャーニーとは（標準ライブラリの概念ページ・工事中・noindex・2027-01-02・#304）
         ROOT / "knowledge/research/customer-journey/READER-customer-journey.md",
         ROOT / "scripts/reader-customer-journey-template.html",

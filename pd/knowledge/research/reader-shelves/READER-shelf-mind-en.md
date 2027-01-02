@@ -70,3 +70,5 @@ The growth of the mind and the differences between people (What Are Developmenta
 
 - [Contents: Abilities](abilities-en.html) (under construction): the modules that have to do with “thinking” and with abilities, such as What Is Thinking?, Contents: Cognitive Abilities, What Is Ability? Abilities Newly Drawing Attention, and What Is Metacognition?, are lined up under the page on abilities.
 - [Current State Analysis Framework for Creation](creation-framework-en.html) (updated from time to time): it explains pjdhiro's framework of thinking, which looks at the movement in which things come into being through five words: field, wave, edge, vortex and bundle.
+- [What Is Becoming?](becoming.html) (in Japanese) (under construction): it lines up earlier theories of how new things come into being, how they divided the subject, and how they study it.
+- [Connecting Theories of Becoming to the Five Stages of Creation](becoming-five-stages.html) (in Japanese) (under construction): it reads those theories through field, wave, edge, vortex and bundle, and looks at where they are close and where they differ.

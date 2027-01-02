@@ -3657,6 +3657,27 @@
       "zoom_title": "サービス設計12箇条とこのサイトをつなぐ図"
     },
     {
+      "id": "becoming-five-stages-uml",
+      "page": "becoming-five-stages",
+      "anchor": "READER-becoming-five-stages.md の UML の印の近く（表のすぐ後）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-becoming-five-stages.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-becoming-five-stages.svg",
+      "alt": "«interface» 生まれる前から、生まれたあとまで、の図。操作は五つ：場・波・縁・渦・束。創造の5段階と、トロンカーレのメタクレッセンス、ヘイリゲンの創発と自己組織化、シモンドンの個体化、ホワイトヘッドの多と一、ハーケンのシナジェティクスが、それぞれ点線と白い三角で、この約束につながる。",
+      "caption": "創造の5段階と、生成を論じた五つの論（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2027-01-02",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "創造の5段階と、五つの論の図"
+    },
+    {
       "id": "journey-emotion-state-uml",
       "page": "journey-emotion-state",
       "anchor": "READER-journey-emotion-state.md の UML の印の近く（段 6・ページに開いて置く）",
@@ -5629,6 +5650,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "個人の能力と思われている周囲の力のクラス図"
+    },
+    {
+      "id": "becoming-definition",
+      "page": "becoming",
+      "anchor": "READER-becoming.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "生成を一つのクラスとして、性質・すること・下位・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-becoming.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-becoming-definition.svg",
+      "alt": "中央に「生成」のクラスがあります。性質は、「はじめのありさま」「動かすもの」「生まれるもの」「生まれたあと」の四つです。メソッドは、「生成を調べる」（前には無かったものが、どこで、どう生まれるかを探す）です。下位の組「まとまりのでき方（ベルタランフィ）」に、「合わさってできる」「分かれてできる」が並びます。下位の組「創発の型（リヒテンシュタイン）」に、九つの型が並びます。区別の線が、「創発」（部分の足し算では出ない性質が、全体に現れること）、「創造」（論によっては、役に立つことなどを条件にする）へ伸びます。創造の5段階と、段階の受け取られ方は、工事中です。制約の注があります：「似た形で書けることを、同じ仕組みだと読まない」。",
+      "caption": "生成を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2027-01-02",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "生成のクラス図"
     },
     {
       "id": "customer-journey-definition",
