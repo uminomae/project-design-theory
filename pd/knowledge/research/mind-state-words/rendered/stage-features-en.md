@@ -98,7 +98,7 @@ A stage at which protecting oneself and gaining in the moment come first. Dealin
 
 - **Anxiety and fear**
     - <span class="sf-item" id="sf-sp-main"><span class="sf-no">13</span>Being destroyed or enslaved (p.27)</span>
-    - <span class="sf-item" id="sf-sp-preocc"><span class="sf-no">14</span>Being dominated, manipulated, deceived (p.27)</span>
+    - <span class="sf-item" id="sf-sp-preocc"><span class="sf-no">14</span>Fear of being dominated, controlled or deceived (p.27)</span>
     - <span class="sf-item" id="sf-sp-dep"><span class="sf-no">15</span>Not getting what one wants (p.27)</span>
 
 </div>

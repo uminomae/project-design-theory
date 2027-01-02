@@ -2,7 +2,7 @@
 
 | Stage | Source statements used as the basis (Cook-Greuter) (short headings and pages) | How "plan" may be received (inference) |
 |---|---|---|
-| Self-protective | Time: Grasping oneself by what one is doing now (p.27). Anxiety and fear: Being dominated, manipulated, deceived (p.27) | What the person is doing now, or wants to do now, may feel more certain than arrangements for later. A plan may become a promise by which the other person binds them, or one by which they bind the other person |
+| Self-protective | Time: Grasping oneself by what one is doing now (p.27). Anxiety and fear: Fear of being dominated, controlled or deceived (p.27) | What the person is doing now, or wants to do now, may feel more certain than arrangements for later. A plan may become a promise by which the other person binds them, or one by which they bind the other person |
 | Conformist | Control and uncertainty: Uncertainty does not come to awareness (p.31). Defenses: Denial, projection, introjection (pp.33–34) | The person may want to hold on to what lies ahead as something already decided. News that things are not going to plan may be treated as if it had never been |
 | Expert | Defenses: Intellectualization, rationalization, excuses (p.39) | A plan may be received as a procedure written down accurately. A miss may be explained as a flaw in how it was written, or as the problem of someone who did not keep to it |
 | Achiever | Control and uncertainty: A high estimate of what can be controlled (p.48). Anxiety and fear: Being drawn back into depending and obeying (p.50) | The person may easily take the premise that the future can be predicted. Following a plan made by someone else may feel like being pulled back |

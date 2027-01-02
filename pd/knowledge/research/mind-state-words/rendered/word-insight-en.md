@@ -2,7 +2,7 @@
 
 | Stage | Source statements used as the basis (Cook-Greuter) (short headings and pages) | How insight may be received (inference) |
 |---|---|---|
-| Self-protective | Self and others: If one understands others, one can get them to act as one likes (p.25). Anxiety and fear: Being dominated, manipulated, deceived (p.27) | Insight may be received as a power to see through to what the other person is really thinking and to get ahead of them |
+| Self-protective | Self and others: If one understands others, one can get them to act as one likes (p.25). Anxiety and fear: Fear of being dominated, controlled or deceived (p.27) | Insight may be received as a power to see through to what the other person is really thinking and to get ahead of them |
 | Conformist | Self and others: Worth that depends on others’ approval (p.34). Rules and rightness: Not making waves (p.31). Organizations: Expecting direction from above (p.31) | Insight may be received as something that important or experienced people have. What one has noticed oneself may be hard to bring up until it has been recognized |
 | Expert | Feelings: Leaning to the extreme of reasoning (pp.38–39). Rules and rightness: Standing out by expert knowledge; Doing things right (p.37) | Insight may be received as hitting on the right answer with specialist knowledge. A noticing for which one cannot line up grounds may tend to be dismissed as a mere idea |
 | Achiever | Feelings: Rewarded by good results (p.45). Control and uncertainty: Control through knowledge, measurement and prediction (p.50); The very way a problem is framed (p.42) | Insight may be received as grasping, from data, the key points that lead to results. A noticing that cannot be put to use may be hard to call insight |

@@ -2,7 +2,7 @@
 
 | Stage | Source statements used as the basis (Cook-Greuter) (short headings and pages) | How the way of proceeding may look (inference) |
 |---|---|---|
-| Self-protective | Anxiety and fear: Being destroyed or enslaved; Being dominated, manipulated, deceived (p.27) | A bargaining game. Reviewing is an opening for others to take advantage of. |
+| Self-protective | Anxiety and fear: Being destroyed or enslaved; Fear of being dominated, controlled or deceived (p.27) | A bargaining game. Reviewing is an opening for others to take advantage of. |
 | Conformist | Anxiety and fear: Having no place in the group, or being driven out (p.34) | Departing from “the way things are done here”. |
 | Expert | Anxiety and fear: Losing what makes one special; Losing certainty (p.40) | The skill of refining procedures. An alternative proposal is something that breaks down one's own way of doing things. |
 | Achiever | Anxiety and fear: Losing momentum and control (p.50) | A strategy for reaching the goal efficiently and managing progress. |

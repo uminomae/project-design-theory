@@ -2,7 +2,7 @@
 
 | Stage | Source statements used as the basis (Cook-Greuter) (short headings and pages) | How "the blind men and the elephant" may be received (inference) |
 |---|---|---|
-| Self-protective | Self and others: Friend or enemy (p.27). Anxiety and fear: Being dominated, manipulated, deceived (p.27) | It may sound like words said in order to get above one: "You can see only a part." Different answers may look like the claims of an enemy |
+| Self-protective | Self and others: Friend or enemy (p.27). Anxiety and fear: Fear of being dominated, controlled or deceived (p.27) | It may sound like words said in order to get above one: "You can see only a part." Different answers may look like the claims of an enemy |
 | Conformist | Rules and rightness: Not making waves (p.31); Clear instructions preferred (p.34) | It may be received as an admonition not to make waves by insisting on one's own answer. The person may feel that they want someone who knows the whole elephant to teach them the right answer |
 | Expert | Self and others: Wanting to get results alone (p.38). Rules and rightness: One right way (pp.37–38) | It may be received as saying that those who see only a part are the other people. The point that one's own answer, too, is one of many answers may easily be missed |
 | Achiever | Self and others: Able to hear feedback (p.43). Control and uncertainty: Society can be controlled and made better (p.47) | It may be received as a way of proceeding: if one listens to other people's answers too and gathers them, the whole elephant will be understood. The point that places no one has touched yet remain may be hard to take in |

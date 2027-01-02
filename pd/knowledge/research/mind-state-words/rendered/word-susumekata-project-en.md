@@ -2,7 +2,7 @@
 
 | Stage | Source statements used as the basis (Cook-Greuter) (short headings and pages) | How "project" may be received (inference) |
 |---|---|---|
-| Self-protective | Rules and rightness: Rules mostly followed for immediate advantage or to avoid punishment (p.25). Anxiety and fear: Being dominated, manipulated, deceived (p.27) | It may look like a frame someone has set up to use them. They may get on board if there is a share in it for them, and keep their distance if not |
+| Self-protective | Rules and rightness: Rules mostly followed for immediate advantage or to avoid punishment (p.25). Anxiety and fear: Fear of being dominated, controlled or deceived (p.27) | It may look like a frame someone has set up to use them. They may get on board if there is a share in it for them, and keep their distance if not |
 | Conformist | Anxiety and fear: Having no place in the group, or being driven out (p.34) | It may be received as the very team they belong to. Its end may feel like losing the place where they belong |
 | Expert | Anxiety and fear: Losing what makes one special (p.40) | It may be received as a setting in which to show their skill |
 | Achiever | Control and uncertainty: A high estimate of what can be controlled (p.48) | It may be received as an undertaking that heads toward a goal, whose way ahead can be read and which can be carried along as foreseen |
