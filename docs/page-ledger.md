@@ -52,7 +52,7 @@
 | `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.480 | 1.475 | 随時更新中（ベータ版） | ○ | 1.474・01-02（+6） | - | - | 12-14・1.378（+102） | 12-29・1.464（+16） | 1 行 |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.050 | = | 随時更新中（ベータ版） | ○ | 1.049・01-02（+1） | 1.006→1.015・12-14（+35） | - | 12-13・1.015（+35） | 12-30・1.047（+3） | ○ |
 | `metadesign-names.html` | メタデザインを、名前で読み分ける — AI の時代に、だれが何をデザインするのか | 1.014 | = | 随時更新中（ベータ版） | ○ | 1.012・01-01（+2） | - | - | 12-26・1.006（+9） | 12-30・1.009（+5） | ○ |
-| `metadesign.html` | メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする | 1.031 | 1.029 | 随時更新中（ベータ版） | ○ | 1.028・01-02（+3） | - | - | 12-26・1.004（+28） | 12-29・1.015（+16） | ○ |
+| `metadesign.html` | メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする | 1.032 | 1.029 | 随時更新中（ベータ版） | ○ | 1.028・01-02（+4） | - | - | 12-26・1.004（+29） | 12-29・1.015（+17） | ○ |
 | `project-word-misreadings.html` | プロジェクトの語は、どこで取り違えられるか | 1.011 | = | 随時更新中（ベータ版） | ○ | 1.004・12-25（+7） | - | - | - | 12-29・1.009（+2） | ○ |
 | `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.050 | = | 随時更新中（ベータ版） | ○ | 1.038・12-25（+12） | - | 1.009・12-13（+41） | 12-22・1.037（+14） | 12-29・1.045（+5） | ○ |
 | `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.326 | = | 随時更新中（ベータ版） | ○ | 1.325・01-02（+1） | - | 1.214・12-13（+112） | 12-22・1.270（+57） | - | ○ |
@@ -227,7 +227,7 @@
 | `mintzberg-schools.html` | ミンツバーグの学派を、駆動源と創造の流れにつなぐ | 1.047 | = | 工事中 | × | 1.011・12-02（+36） | 1.011→1.039・12-21（+8） | - | - | 12-29・1.047 | ○ |
 | `naive-tdd.html` | 「素朴なテスト駆動開発」のやり方 | 1.005 | = | 工事中 | × | - | - | - | - | 12-29・1.004（+1） | ○ |
 | `negative-capability.html` | ネガティブ・ケイパビリティとは | 1.050 | = | 工事中 | × | 1.002・12-03（+48） | 1.002→1.033・12-21（+17） | - | - | 12-30・1.045（+5） | ○ |
-| `negotiation.html` | 交渉とは | 1.022 | = | 工事中 | × | - | - | - | - | 12-29・1.019（+3） | ○ |
+| `negotiation.html` | 交渉とは | 1.023 | 1.022 | 工事中 | × | - | - | - | - | 12-29・1.019（+4） | ○ |
 | `nemawashi.html` | 根回しとは | 1.022 | = | 工事中 | × | - | - | - | - | 12-29・1.018（+4） | ○ |
 | `ninja-mind.html` | 忍術の伝書に書かれた、心の持ち方 | 1.027 | = | 工事中 | × | 1.024・12-31（+3） | - | - | - | - | ○ |
 | `no-road-ahead.html` | 時間とは：時間の向き - 僕の前に道はない | 1.065 | = | 工事中 | × | 1.059・12-31（+6） | 1.021→1.031・12-14（+34） | - | - | - | ○ |
@@ -521,7 +521,7 @@
 | `material-checklist-en.html` | A Checklist for Evaluating This Site's Pages as Teaching Material | = | Under construction | × | - | - | 1.034 | ○ |
 | `meeting-en.html` | What Is a Meeting? | = | Under construction | × | - | - | 1.028 | ○ |
 | `metacognition-en.html` | What Is Metacognition? | = | Updated over time (beta) | × | - | - | 1.070 | ○ |
-| `metadesign-en.html` | What Is Metadesign? — Designing How Design Proceeds, and Environments That Users Can Remake | = | Updated over time (beta) | × | - | - | 1.029 | ○ |
+| `metadesign-en.html` | What Is Metadesign? — Designing How Design Proceeds, and Environments That Users Can Remake | ≠ | Updated over time (beta) | × | - | - | 1.032 | ○ |
 | `metadesign-names-en.html` | Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What? | = | Updated over time (beta) | × | - | - | 1.014 | ○ |
 | `method-conditions-en.html` | Conditions for Applying Project Methods | = | Under construction | × | - | - | 1.042 | ○ |
 | `method-design-en.html` | Designing How a Project Proceeds — Which Management Method to Take | = | Under construction | × | - | - | 1.053 | ○ |
@@ -533,7 +533,7 @@
 | `mintzberg-schools-en.html` | Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation | = | Under construction | × | - | - | 1.047 | ○ |
 | `naive-tdd-en.html` | How to Practice “Naive Test-Driven Development” | = | Under construction | × | - | - | 1.005 | ○ |
 | `negative-capability-en.html` | What Is Negative Capability? | = | Under construction | × | - | - | 1.050 | ○ |
-| `negotiation-en.html` | What Is Negotiation? | = | Under construction | × | - | - | 1.022 | ○ |
+| `negotiation-en.html` | What Is Negotiation? | ≠ | Under construction | × | - | - | 1.023 | ○ |
 | `nemawashi-en.html` | What Is Nemawashi? | = | Under construction | × | - | - | 1.022 | ○ |
 | `ninja-mind-en.html` | How to Hold One's Mind, as Written in the Books of the Ninja Arts | = | Under construction | × | - | - | 1.027 | ○ |
 | `no-road-ahead-en.html` | What Is Time?: The Direction of Time — There Is No Road Ahead of Me | = | Under construction | × | - | - | 1.065 | ○ |

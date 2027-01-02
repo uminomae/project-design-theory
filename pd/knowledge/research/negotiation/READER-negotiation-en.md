@@ -53,6 +53,8 @@ Talks that did not reach a settlement are also included in negotiation on this p
 
 **A manual of diplomacy: talk little, listen much.** François de Callières wrote, in a book on negotiation between sovereigns, that a treaty lasts when it stands on the interests of both sides. The great secret of negotiation, he holds, is to find the means of making the common interests compatible. He asked of those who negotiate that they talk little and listen much, and that they have patience. What was read for this page is the English translation of 1716.
 
+<a id="ng-callieres-ties"></a>The same book also writes of why negotiation is constantly needed among states. The states of Europe are tied to one another, so a considerable change in one of them can disturb the quiet of all the others. Callières asked sovereigns, especially those who govern great states, to keep negotiations going with countries near and far, in time of peace and in time of war.
+
 **Economics: determining one settlement by which both gain.** John Nash, in a paper of 1950, depicted the situation of bargaining as two people having the opportunity to cooperate for their mutual benefit in more than one way. Which way is chosen changes the two people's shares. Nash showed that there is exactly one settlement that satisfies a certain set of conditions. The two people in this model are assumed to be highly rational, to be equal in bargaining skill, and to know each other's preferences completely.
 
 **Theory of organizations: making together a way in which both wishes live.** Mary Parker Follett, in a book of 1924, wrote of an example in a small room of a library. Someone wanted to open the window, and Follett wanted to keep it shut. The two opened the window of the next room, where no one was sitting. What the other person wanted was fresh air in the room, and what Follett wanted to avoid was the wind blowing directly on Follett. Neither gave up what they wanted.
@@ -124,15 +126,32 @@ When the talks are not moving, whether what is being put forward is demands or t
 
 <!--OPEN-->
 
-<a id="ng-five"></a>Claude's reading: might Follett's library example be read as a process that goes once around the five stages of creation? Here the stages are tentatively applied.
+<a id="ng-five"></a>How does a negotiation come into being? Let us line up [Follett's library example](#ng-sayings) and [how Callières saw it](#ng-callieres-ties) along the five stages of creation.
 
-- **Field**: the two are each doing their own work in the same room.
-- **Wave**: one of them begins to feel that the air is stuffy.
-- **Edge**: the wish to open the window and the wish to keep it shut collide.
-- **Vortex**: going back and forth, they make sure what the one wants the window open for, and what it is that the other dislikes and so wants it shut. A proposal that neither had spoken of at first, the window of the next room, appears.
-- **Bundle**: they open the window of the next room, and the two go back to work.
+Claude's reading: might negotiation correspond to the "vortex"? Two people's wishes that look at odds meet, and from there talking over and settling arises.
 
-At the edge, they could also split the time in half, open for one half and shut for the other. In Follett's way of putting it, that would be a compromise.
+- **Field**: two people are in the same room of a library. The difference between their wishes has not yet come to the surface.
+- **Wave**: the two people's wishes begin to look at odds. One wants the window open, and the other wants to keep it shut.
+- **Edge**: without pushing through by force, they make sure what each really wants. The wish for fresh air in the room and the wish not to have the wind blow directly on oneself meet.
+- **Vortex**: people whose wishes and interests are at odds talking over, and settling, something that none of them can decide alone. This is negotiation. Even after they settle on opening the window of the next room, the two wishes can each be told apart.
+- **Bundle**: here alone, the width of view is broadened to states. The quiet of states tied to one another is disturbed by a change somewhere. Many negotiations are kept going, with countries near and far.
+
+There are also times when it does not go as far as the vortex. If one side pushes through by force, or one side silently gives way, it ends without the two wishes having met.
+
+Follett writes of the library example as an example of a way that does not need to resort to power. It is Claude who read it as the place where a negotiation comes into being.
+
+The steps for looking at things with the five words, and an example that follows "The Bremen Town Musicians", are in "[How to Use the Current State Analysis Framework for Creation](creation-framework-use-en.html#cfu-walk)".
+
+<details><summary>Sources — where the five stages were taken from</summary>
+
+- **Field**: written by Claude, from the descriptions of the wave and the edge below, as the state before the wishes come to the surface
+- **Wave**: the paragraph on Follett in [how negotiation has been described until now](#ng-sayings). Follett (1924), p.184
+- **Edge**: "Demands and wishes" in the [fine details hidden behind negotiation](#ng-details). Follett, pp.184–185
+- **Vortex**: the sentence of the [provisional definition](#ng-definition). That the two wishes remain is from Follett, p.184
+- **Bundle**: the [paragraph on the ties among states](#ng-callieres-ties). Callières (English translation of 1716), p.7
+- **When it does not go as far as the vortex**: the first paragraph of [why the word negotiation was singled out](#ng-why)
+
+</details>
 
 ## What does negotiation refer to within this site?
 
@@ -178,7 +197,7 @@ This page was written by Claude, who took up a question from pjdhiro and read th
 <details><summary>Sources</summary>
 
 - *Seisen-ban Nihon Kokugo Daijiten* and *Dejitaru Daijisen* (Shogakukan), "[交渉 (*kōshō*)](https://kotobank.jp/word/%E4%BA%A4%E6%B8%89-495676)" (in Japanese; checked against the text on Kotobank. The meanings of the word and the examples)
-- Callières, F. de (1716). [*The Art of Negotiating with Sovereign Princes*](https://archive.org/details/bim_eighteenth-century_the-art-of-negotiating-w_callires-monsieur-de-_1716) (English translation). (A book, with no DOI. Checked against the text in the Internet Archive copy. The story of Mazarin is on pp.39–40, talking little and listening much on p.40, mutual interests on p.82)
+- Callières, F. de (1716). [*The Art of Negotiating with Sovereign Princes*](https://archive.org/details/bim_eighteenth-century_the-art-of-negotiating-w_callires-monsieur-de-_1716) (English translation). (A book, with no DOI. Checked against the text in the Internet Archive copy. The ties among states and the constant negotiations are on p.7, the story of Mazarin on pp.39–40, talking little and listening much on p.40, mutual interests on p.82)
 - Nash, J. F. (1950). [The bargaining problem](https://doi.org/10.2307/1907266). *Econometrica* 18(2), 155–162. (Checked against the text in a [copy for a course at the University of South Carolina](https://jmvidal.cse.sc.edu/library/nash50a.pdf). The bargaining situation and the assumptions are on p.155, the solution on p.159)
 - Follett, M. P. (1924). [*Creative Experience*](https://archive.org/details/creativeexperien00foll). Longmans, Green. (A book, with no DOI. Checked against the text in the Internet Archive copy. The library window is on pp.184–185)
 - Van Kleef, G. A., De Dreu, C. K. W., & Manstead, A. S. R. (2004). [The interpersonal effects of anger and happiness in negotiations](https://doi.org/10.1037/0022-3514.86.1.57). *Journal of Personality and Social Psychology* 86(1), 57–76. (Checked against the text in [Chapter 2](https://pure.uva.nl/ws/files/3907906/49516_UBA002001306_06.pdf), pp.37–72, of Van Kleef's doctoral dissertation *Emotion in Social Conflict*, University of Amsterdam, 2004, which contains the same three experiments. That emotions are part and parcel of negotiation is on p.37, the summary of the results on pp.70–72)

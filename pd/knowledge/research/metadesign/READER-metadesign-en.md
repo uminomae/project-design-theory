@@ -101,6 +101,8 @@ This is where Fischer and Giaccardi start. At the time of making, what will happ
 
 If so, the work of the people who make things changes. They cannot finish by handing over a completed thing. The two authors name it as an activity that characterizes metadesign to deliberately leave things unfinished at the time of making, so that users can go on designing them (underdesign). It does not mean less work. In place of handing over a solution, it means making an environment in which the people who have the problem can create the solution themselves at the time of use.
 
+<a id="md-why-process"></a>Taking the way design proceeds as the object is also written of from the same place. At the end of the paper, the two treat "designing design" as concerning the impossible task of fully anticipating, at the time of making, what users will need and the situations they will be in. They write that it can be seen as the ground for an approach to design that turns to structures and processes rather than to fixed objects and contents.
+
 This page's reading is that a separate word was needed in order to tell the design of the thing itself apart from the design of the environment and the way of proceeding that lie one step back from it.
 
 ## How does something left unfinished on purpose go on growing?
@@ -153,17 +155,31 @@ Both ask how to leave room for users to decide and to correct when the range ent
 
 <!--OPEN-->
 
-<a id="md-five"></a>Claude's reading: the process in which something handed over unfinished on purpose grows in the hands of its users can perhaps be read as a process that goes once around the five stages of creation. Here it is tentatively applied to a table that several people use to list belongings.
+<a id="md-five"></a>How does metadesign come into being? Let us line up [Fischer and Giaccardi's argument](#md-why) and the [uses of the word](#md-origin) that Giaccardi traced along the five stages of creation.
 
-- **Field**: the table is used just as the person who made it had in mind.
-- **Wave**: the people using it begin to feel that it does not quite fit their own purposes.
-- **Edge**: there is something they want to write down, but no column to write it in. What the users need and what the table does collide, and they come to a standstill.
-- **Vortex**: a user adds a column, others who see it begin to use the table in another way, and the person who made it changes their thinking too. In the going back and forth, it becomes hard to tell who is the maker and who is the user.
-- **Bundle**: the added columns are put together again, and a new table comes out. Next time, use begins from there.
+Claude's reading: might metadesign correspond to the "vortex"? What was anticipated at the time of making meets what happens at the time of use, and from there arises designing what lies one step back from the thing being made.
 
-The standstill at the edge corresponds to the getting stuck that Fischer and Giaccardi write can become a source of new insights and knowledge. The bundle is close to what the two call "reseeding".
+- **Field**: the people who make a thing picture how it will be used, complete it and hand it over. The users use it. The difference from what was anticipated cannot be seen yet.
+- **Wave**: users find places where what they need and what the tool does fail to match.
+- **Edge**: what was anticipated at the time of making collides with what happens at the time of use, and they get stuck. New insights and knowledge can arise from there.
+- **Vortex**: taking as the object of design what lies one step back from the thing being made: the way design proceeds, or an environment in which people can take part in design. This is metadesign. The gap between what was anticipated and what happens at the time of use does not disappear. Users are enabled to remake the thing in response to that gap.
+- **Bundle**: here alone, the width of view is broadened to many fields. From the 1980s to the early 2000s, a metadesign of its own appears in each of art that uses communication networks, debates over technologies that handle life, graphic design, industrial design and other areas.
 
-When the vortex will happen, and what form it will take, cannot be decided by the person who made the table. If columns cannot be added to it, things may also stay stopped at the edge. Read this way, what metadesign does is less to make a vortex than to prepare what comes before it, so that a vortex can happen.
+Giaccardi writes of metadesign in this period as an isolated concept that did not become a coherent theory. Whether the fields influenced one another cannot be told from what was read for this page.
+
+The wave and the edge are mainly about tools and software that have users. The two authors write that the two stages, the time of making and the time of use, are found in all design processes (authors' manuscript, p.7). It is Claude who read the gap between the two stages as the place where metadesign comes into being.
+
+The steps for looking at things with the five words, and an example that follows "The Bremen Town Musicians", are in "[How to Use the Current State Analysis Framework for Creation](creation-framework-use-en.html#cfu-walk)".
+
+<details><summary>Sources — where the five stages were taken from</summary>
+
+- **Field**: the conventional way of completing a thing and handing it over is from Fischer and Giaccardi (2006), authors' manuscript, p.7. That the difference cannot be seen yet was written by Claude
+- **Wave**: the second paragraph of [why the word metadesign was singled out](#md-why). Same, p.1
+- **Edge**: the same paragraph. Same, p.1
+- **Vortex**: the sentence of the [provisional definition](#md-definition). That the gap remains and users respond to it is from the same, p.21
+- **Bundle**: the third item of [the history of the word](#md-origin), and the paragraph after the list. Giaccardi (2005), author's manuscript, p.2
+
+</details>
 
 ## Where does it overlap with this site's "designing the method of project design"?
 
@@ -266,7 +282,7 @@ This page was written by Claude at pjdhiro's request (2026-12-26). Claude read t
 
 <!--REF:Design-->
 
-Sources: [Fischer & Giaccardi (2006)](https://doi.org/10.1007/1-4020-5386-X_19) "Meta-Design: A Framework for the Future of End-User Development", Lieberman, Paternò & Wulf (eds.), *End User Development*, Springer, pp.427–457 (checked against the text. The [authors' manuscript held at L3D, University of Colorado](https://l3d.colorado.edu/wp-content/uploads/2011/09/EUD-meta-design-online.pdf) was read. Page numbers are those of the manuscript. The definition of the framework, what cannot be fully predicted, and getting stuck are on p.1 and p.5; not transferring responsibility on p.5 and p.18; projects in which designing the process is a main activity on p.6; deliberately leaving things unfinished, and makers and receivers being continuous, on p.7; the differences from related terms on p.8; the three phases on pp.8–9; being on the receiving side, and letting go, on p.18; being less successful than hoped on p.19; the three widened meanings on pp.20–21)
+Sources: [Fischer & Giaccardi (2006)](https://doi.org/10.1007/1-4020-5386-X_19) "Meta-Design: A Framework for the Future of End-User Development", Lieberman, Paternò & Wulf (eds.), *End User Development*, Springer, pp.427–457 (checked against the text. The [authors' manuscript held at L3D, University of Colorado](https://l3d.colorado.edu/wp-content/uploads/2011/09/EUD-meta-design-online.pdf) was read. Page numbers are those of the manuscript. The definition of the framework, what cannot be fully predicted, and getting stuck are on p.1 and p.5; not transferring responsibility on p.5 and p.18; projects in which designing the process is a main activity on p.6; the conventional way of handing over a completed thing, deliberately leaving things unfinished, and makers and receivers being continuous, on p.7; the differences from related terms on p.8; the three phases on pp.8–9; being on the receiving side, and letting go, on p.18; being less successful than hoped on p.19; the three widened meanings on pp.20–21; designing design, and the impossibility of fully anticipating, on p.21)
 
 <!--REF:Design-->
 
