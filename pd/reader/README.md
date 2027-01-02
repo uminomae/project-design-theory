@@ -62,6 +62,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `developmental-stages-en.html` | `knowledge/research/developmental-stages/READER-developmental-stages-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `love-history.html` | `knowledge/research/love-history/READER-love-history.md`（Love とは、どう言われてきたか・#79。Love と呼ばれてきたものを、仏教の流れと西洋哲学の流れに沿って歴史の順に並べ、現代の恋愛の定義と心理学の分類・神経科学を足す。誰が何を Love と呼んだかを、原典の本文を読めた出典だけで並べる。ほかのページとの関係を書かない独立した読み物で、どこから参照されてもよい（pjdhiro 2026-11-09）） | flow（トップと同じ Menu。**工事中＝noindex**） |
 | `love-history-en.html` | `knowledge/research/love-history/READER-love-history-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `customer-journey.html` | `knowledge/research/customer-journey/READER-customer-journey.md`（カスタマージャーニーとは・標準ライブラリの概念ページ・2027-01-02・工事中・noindex・#304。HOME の「サービス設計12箇条とは」の下） | flow |
 | `journey-emotion-state.html` | `knowledge/research/customer-journey/READER-journey-emotion-state.md`（カスタマージャーニーの感情の欄を、心の状態遷移につなぐ・アダプタ・2027-01-02・工事中・noindex・#304。HOME の「恐れと囚われの状態遷移モデルの目次」の下） | flow |
 | `love-adapter.html` | `knowledge/research/love-history/READER-love-adapter.md`（Love を、Love と呼びたいものにつなぐ・アダプタ・2026-12-31・工事中・noindex・#303。HOME の「Love と駆動源」の「Love とは」の下） | flow |
 | `love-adapter-en.html` | `knowledge/research/love-history/READER-love-adapter-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |

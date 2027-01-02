@@ -19299,6 +19299,97 @@
       }
     },
     {
+      "id": "customer-journey-self-protective",
+      "word": "customer-journey",
+      "stage": "self-protective",
+      "text": "お客さんの弱みを知り、思うように動かすための手がかりに見えるのかもしれない。自分の受け持ちのまずさが人に見られる図として、警戒することもありそう",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2"
+        ]
+      },
+      "example": "「うちの窓口の所は、書かないでおいて」と頼む"
+    },
+    {
+      "id": "customer-journey-conformist",
+      "word": "customer-journey",
+      "stage": "conformist",
+      "text": "決まった書式を、皆と同じに埋める仕事として受け取られるのかもしれない。お客さんの声より、欄が埋まっていることが安心になりそう",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr"
+        ]
+      },
+      "example": "「見本はありますか」と先に聞く"
+    },
+    {
+      "id": "customer-journey-expert",
+      "word": "customer-journey",
+      "stage": "expert",
+      "text": "正しい描き方のある技として受け取られ、細かく仕上げることに力が入るのかもしれない。違う描き方の図を、正すことも起こりそう",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-detail"
+        ]
+      },
+      "example": "「それは接点ではなく、段階だ」と直す"
+    },
+    {
+      "id": "customer-journey-achiever",
+      "word": "customer-journey",
+      "stage": "achiever",
+      "text": "お客さんが離れる所を見つけ、成果につなげるための道具として受け取られるのかもしれない。図にしたら、数で確かめたくなりそう",
+      "basis": {
+        "items": [
+          "ach-result",
+          "ach-measure"
+        ]
+      },
+      "example": "申し込みをやめた人の割合を、段階ごとに書き込む"
+    },
+    {
+      "id": "customer-journey-pluralist",
+      "word": "customer-journey",
+      "stage": "pluralist",
+      "text": "だれの道のりを、だれが代表に選んだのかが気になるのかもしれない。一枚にまとめると、ほかの人の違いが落ちると感じることもありそう",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-diff"
+        ]
+      },
+      "example": "「この図に入っていない人は、だれだろう」と聞く"
+    },
+    {
+      "id": "customer-journey-strategist",
+      "word": "customer-journey",
+      "stage": "strategist",
+      "text": "いくつもの道のりを見比べ、会社が整えられる所と、お客さんに任せる所を分けて考えるための図として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-limits"
+        ]
+      },
+      "example": "買い物の図と、暮らしの図を並べて話し合う"
+    },
+    {
+      "id": "customer-journey-construct-aware",
+      "word": "customer-journey",
+      "stage": "construct-aware",
+      "text": "体験を時間の線に並べること自体が、人の作った枠として見えるのかもしれない。役に立つと知りながら、描けないものが残ることにも目が向きそう",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-futile"
+        ]
+      },
+      "example": "描き上げた図の前で、「ここに入らなかったのは何だろう」と話す"
+    },
+    {
       "id": "test-driven-development-self-protective",
       "word": "test-driven-development",
       "stage": "self-protective",
@@ -33978,6 +34069,54 @@
         }
       ],
       "kind": "test"
+    },
+    {
+      "id": "customer-journey",
+      "page": "customer-journey",
+      "lang": "ja",
+      "term": "カスタマージャーニー",
+      "yomi": "かすたまーじゃーにー",
+      "title": "「カスタマージャーニー」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「カスタマージャーニー」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、規則や正しさ・統制・感情・先の見通しの記述を拾い、番号と見出しで並べたものです。見出しは Claude が付けました。原典は、カスタマージャーニーという語の受け取られ方を書いていません。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。例は、作ったものです。推測の列は、同じ行の根拠を「カスタマージャーニー」の語に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "customer-journey-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "customer-journey-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "customer-journey-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "customer-journey-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "customer-journey-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "customer-journey-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "customer-journey-construct-aware"
+        }
+      ],
+      "kind": "test",
+      "compact": true
     }
   ]
 }

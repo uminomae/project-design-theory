@@ -1455,6 +1455,13 @@ PAGES = [
         "flow",
     ),
     (
+        # カスタマージャーニーとは（標準ライブラリの概念ページ・工事中・noindex・2027-01-02・#304）
+        ROOT / "knowledge/research/customer-journey/READER-customer-journey.md",
+        ROOT / "scripts/reader-customer-journey-template.html",
+        ROOT / "reader/customer-journey.html",
+        "flow",
+    ),
+    (
         # カスタマージャーニーの感情の欄を、心の状態遷移につなぐ（アダプタ・工事中・noindex・2027-01-02・#304）
         ROOT / "knowledge/research/customer-journey/READER-journey-emotion-state.md",
         ROOT / "scripts/reader-journey-emotion-state-template.html",

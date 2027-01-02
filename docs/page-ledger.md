@@ -113,6 +113,7 @@
 | `creation-framework-patterns.html` | 創造の現状分析フレームワークの使い方：情報のデザインパターン | 1.003 | = | 工事中 | × | - | - | - | - | 12-29・1.002（+1） | ○ |
 | `creative-mind.html` | 創造的心理とは | 1.024 | = | 工事中 | × | - | - | - | - | - | - |
 | `creative-thinking.html` | 創造的思考とは | 1.087 | = | 工事中 | × | 1.067・12-25（+20） | - | - | 12-14・1.037（+50） | 12-29・1.081（+6） | ○ |
+| `customer-journey.html` | カスタマージャーニーとは | 1.001 | - | 工事中 | × | - | - | - | - | - | - |
 | `debt-shapes.html` | 技術・経営・心・理解の負債を、負債の形につなぐ | 1.019 | = | 工事中 | × | - | - | - | - | 12-29・1.017（+2） | ○ |
 | `debt.html` | 負債とは | 1.063 | = | 工事中 | × | 1.021・12-13（+42） | - | - | 12-09・1.012（+51） | 12-29・1.058（+5） | ○ |
 | `decision-circle.html` | 決めることを、円と二つの軸で見る（仮案１） | 1.008 | = | 工事中 | × | - | - | - | - | 12-29・1.003（+5） | ○ |
@@ -152,7 +153,7 @@
 | `forgiveness-salvation.html` | 赦しと救いとは | 1.051 | = | 工事中 | × | 1.004・12-02（+47） | 1.004→1.014・12-14（+37） | - | - | 12-29・1.048（+3） | ○ |
 | `fundamental-theorem-of-algebra-analogy.html` | 代数学の基本定理から、構造の類似を考える | 1.046 | = | 工事中 | × | 1.006・12-02（+40） | 1.006→1.014・12-14（+32） | - | - | 12-29・1.037（+9） | ○ |
 | `fundamental-theorem-of-algebra.html` | 代数学の基本定理とは | 1.041 | = | 工事中 | × | 1.005・12-02（+36） | 1.005→1.029・12-21（+12） | - | - | 12-29・1.035（+6） | ○ |
-| `glossary.html` | 用語集 - 目次 | 1.103 | = | 工事中 | × | - | - | - | - | 12-30・1.093（+10） | ○ |
+| `glossary.html` | 用語集 - 目次 | 1.104 | 1.103 | 工事中 | × | - | - | - | - | 12-30・1.093（+11） | 2 行 |
 | `good-self-destruction.html` | 良いの自滅 | 1.046 | = | 工事中 | × | 1.004・12-02（+42） | 1.004→1.013・12-14（+33） | - | - | 12-29・1.038（+8） | ○ |
 | `gravity-well.html` | 重力の井戸とは | 1.067 | = | 工事中 | × | 1.053・12-25（+14） | 1.016→1.024・12-14（+43） | - | - | 12-29・1.062（+5） | ○ |
 | `guide-charter.html` | 「プロジェクト憲章の作成」から引く、このサイトの目次 — 総務省の実践ガイドの四つのワークごとに、読むページを並べる | 1.006 | = | 工事中 | × | - | - | - | - | 12-29・1.005（+1） | ○ |
@@ -180,7 +181,7 @@
 | `interpretation.html` | 解釈とは | 1.023 | = | 工事中 | × | - | - | - | - | 12-29・1.019（+4） | ○ |
 | `intrinsic-motivation-misreadings.html` | 内発的動機の誤解を、欠けの駆動につなぐ | 1.037 | = | 工事中 | × | 1.024・12-25（+13） | - | - | - | 12-29・1.034（+3） | ○ |
 | `intrinsic-motivation.html` | 内発的動機とは | 1.076 | = | 工事中 | × | 1.064・12-23（+12） | 1.016→1.053・12-21（+23） | - | - | 12-29・1.073（+3） | ○ |
-| `journey-emotion-state.html` | カスタマージャーニーの感情の欄を、心の状態遷移につなぐ | 1.001 | - | 工事中 | × | - | - | - | - | - | - |
+| `journey-emotion-state.html` | カスタマージャーニーの感情の欄を、心の状態遷移につなぐ | 1.002 | - | 工事中 | × | - | - | - | - | - | - |
 | `judgment-ai-era.html` | AI 時代の判断力 | 1.003 | = | 工事中 | × | - | - | - | - | 12-30・1.001（+2） | ○ |
 | `judgment.html` | 判断力とは | 1.016 | = | 工事中 | × | 1.010・12-31（+6） | - | - | - | 12-30・1.004（+12） | ○ |
 | `julia-potential-hs.html` | 起業家の進み方と、ジュリア集合の式 | 1.032 | = | 工事中 | × | 1.028・12-31（+4） | 1.004→1.027・12-21（+5） | - | - | - | ○ |
@@ -271,7 +272,7 @@
 | `shelf-love.html` | Love と駆動源の目次 | 1.066 | = | 工事中 | × | 1.032・12-13（+34） | - | - | - | 12-30・1.059（+7） | ○ |
 | `shelf-mind.html` | 心の動きの目次 | 1.085 | = | 工事中 | × | 1.046・12-14（+39） | - | - | - | 12-30・1.073（+12） | ○ |
 | `shelf-number.html` | 数と回転の目次 | 1.042 | = | 工事中 | × | 1.035・12-25（+7） | - | - | - | 12-29・1.040（+2） | ○ |
-| `shelf-org.html` | 経営学と金融の目次 | 1.066 | = | 工事中 | × | 1.018・12-13（+48） | - | - | - | 12-30・1.057（+9） | ○ |
+| `shelf-org.html` | 経営学と金融の目次 | 1.067 | 1.066 | 工事中 | × | 1.018・12-13（+49） | - | - | - | 12-30・1.057（+10） | 1 行 |
 | `shelf-project-patterns.html` | プロジェクトのデザインパターンの目次 | 1.008 | = | 工事中 | × | - | - | - | - | 12-29・1.005（+3） | ○ |
 | `shelf-self.html` | 自我の目次 | 1.048 | = | 工事中 | × | 1.020・12-13（+28） | - | - | 12-01・1.006（+42） | - | ○ |
 | `shelf-situation-analysis.html` | 現状分析のやり方の目次 | 1.008 | = | 工事中 | × | - | - | - | - | - | ○ |
@@ -446,7 +447,7 @@
 | `forgiveness-salvation-en.html` | What Are Forgiveness and Salvation? | ≠ | Under construction | × | - | - | 1.051 | ○ |
 | `fundamental-theorem-of-algebra-analogy-en.html` | Thinking About Structural Similarity from the Fundamental Theorem of Algebra | = | Under construction | × | - | - | 1.046 | ○ |
 | `fundamental-theorem-of-algebra-en.html` | What Is the Fundamental Theorem of Algebra? | = | Under construction | × | - | - | 1.041 | ○ |
-| `glossary-en.html` | Contents: Glossary | = | Under construction | × | - | - | 1.103 | ○ |
+| `glossary-en.html` | Contents: Glossary | = | Under construction | × | - | - | 1.103 | 2 行 |
 | `good-self-destruction-en.html` | The Self-Destruction of the Good | = | Under construction | × | - | - | 1.046 | ○ |
 | `gravity-love-en.html` | Isn't love like gravity? — A center that does not move, where nothing is, that cannot be seen from itself, and yet turns everything | = | Under construction | × | - | - | - | ○ |
 | `gravity-well-en.html` | What Is a Gravity Well | ≠ | Under construction | × | - | - | 1.067 | ○ |
@@ -482,7 +483,7 @@
 | `julia-potential-hs-en.html` | How Entrepreneurs Move On, and the Julia Set Formula | = | Under construction | × | - | - | 1.032 | ○ |
 | `julia-set-en.html` | What Is the Julia Set? | ≠ | Under construction | × | - | - | 1.028 | ○ |
 | `just-feeling-en.html` | What Is Just Feeling? | = | Under construction | × | - | - | 1.020 | ○ |
-| `kaken-map-en.html` | The Scope of This Site, Measured by KAKENHI Review Sections | = | Under construction | × | - | - | 1.035 | ○ |
+| `kaken-map-en.html` | The Scope of This Site, Measured by KAKENHI Review Sections | ≠ | Under construction | × | - | - | 1.035 | ○ |
 | `knowledge-boundaries-en.html` | What Are Knowledge Boundaries? | = | Under construction | × | - | - | 1.014 | ○ |
 | `knowledge-map-en.html` | Contents: Concepts in Between | = | Under construction | × | - | - | 1.042 | ○ |
 | `knowledge-trust-en.html` | What Is Trust in Knowledge? | ≠ | Under construction | × | - | - | 1.059 | ○ |
@@ -580,7 +581,7 @@
 | `shelf-love-en.html` | Contents: Love and the Driving Source | = | Under construction | × | - | - | 1.066 | ○ |
 | `shelf-mind-en.html` | Contents: Movements of the Mind | = | Under construction | × | - | - | 1.085 | ○ |
 | `shelf-number-en.html` | Contents: Numbers and Rotation | = | Under construction | × | - | - | 1.042 | ○ |
-| `shelf-org-en.html` | Contents: Management Studies and Finance | ≠ | Under construction | × | - | - | 1.066 | ○ |
+| `shelf-org-en.html` | Contents: Management Studies and Finance | ≠ | Under construction | × | - | - | 1.066 | 1 行 |
 | `shelf-project-patterns-en.html` | Contents: Design Patterns for Projects | = | Under construction | × | - | - | 1.008 | ○ |
 | `shelf-self-en.html` | Contents: The Ego | = | Under construction | × | - | - | 1.048 | ○ |
 | `shelf-situation-analysis-en.html` | Contents: Ways of Analyzing the Current State | = | Under construction | × | - | - | 1.008 | ○ |
@@ -625,7 +626,7 @@
 | `trust-en.html` | What Is Trust | = | Under construction | × | - | - | 1.085 | ○ |
 | `trust-interpersonal-en.html` | Connecting Trust to Interpersonal Skills | = | Under construction | × | - | - | 1.013 | ○ |
 | `uml-en.html` | What Is UML? | ≠ | Under construction | × | - | - | 1.049 | ○ |
-| `uml-overview-en.html` | UML Overview Map - Contents | = | Under construction | × | - | - | 1.010 | ○ |
+| `uml-overview-en.html` | UML Overview Map - Contents | ≠ | Under construction | × | - | - | 1.010 | ○ |
 | `unconscious-en.html` | What Is the Unconscious? | ≠ | Under construction | × | - | - | 1.022 | ○ |
 | `unmeasured-abilities-en.html` | What Has Not Yet Been Measured in Cognitive Abilities | = | Under construction | × | - | - | 1.019 | ○ |
 | `unsupported-ability-models-en.html` | What Is Ability? Well-Known Ways of Dividing It That Did Not Survive Measurement | = | Under construction | × | - | - | 1.041 | ○ |

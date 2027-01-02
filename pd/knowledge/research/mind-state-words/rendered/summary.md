@@ -138,6 +138,36 @@
 
 </details>
 
+<details class="msw-word" data-yomi="かすたまーじゃーにー" data-updated="2027-01-02" data-page="81" data-page-title="カスタマージャーニーとは" data-rows="7" data-basis="14"><summary><span class="msw-head">「カスタマージャーニー」の受け取られ方<span class="msw-meta">カスタマージャーニーとは・7 段階・最終更新 2027-01-02</span></span></summary>
+
+<div id="msw-word-customer-journey" data-peek-title="「カスタマージャーニー」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="customer-journey.html">カスタマージャーニーとは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「カスタマージャーニー」の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>（p.25）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li></ul> | <ul class="cell-list"><li>お客さんの弱みを知り、思うように動かすための手がかりに見えるのかもしれない</li><li>自分の受け持ちのまずさが人に見られる図として、警戒することもありそう</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>（p.32）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li></ul> | <ul class="cell-list"><li>決まった書式を、皆と同じに埋める仕事として受け取られるのかもしれない</li><li>お客さんの声より、欄が埋まっていることが安心になりそう</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-detail">24 細部に目が向く</a>（p.37）</li></ul> | <ul class="cell-list"><li>正しい描き方のある技として受け取られ、細かく仕上げることに力が入るのかもしれない</li><li>違う描き方の図を、正すことも起こりそう</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul> | <ul class="cell-list"><li>お客さんが離れる所を見つけ、成果につなげるための道具として受け取られるのかもしれない</li><li>図にしたら、数で確かめたくなりそう</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-diff">7 違いそのものが関心の中心</a>（p.59）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li></ul> | <ul class="cell-list"><li>だれの道のりを、だれが代表に選んだのかが気になるのかもしれない</li><li>一枚にまとめると、ほかの人の違いが落ちると感じることもありそう</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）</li></ul> | いくつもの道のりを見比べ、会社が整えられる所と、お客さんに任せる所を分けて考えるための図として受け取られるのかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-futile">19 地図で描くことの虚しさ</a>（p.78）</li></ul> | <ul class="cell-list"><li>体験を時間の線に並べること自体が、人の作った枠として見えるのかもしれない</li><li>役に立つと知りながら、描けないものが残ることにも目が向きそう</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、規則や正しさ・統制・感情・先の見通しの記述を拾い、番号と見出しで並べたものです。見出しは Claude が付けました。原典は、カスタマージャーニーという語の受け取られ方を書いていません。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。例は、作ったものです。推測の列は、同じ行の根拠を「カスタマージャーニー」の語に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="かせつしこう" data-updated="2027-01-02" data-page="59" data-page-title="仮説思考とは" data-rows="8" data-basis="23"><summary><span class="msw-head">「仮説思考」の受け取られ方<span class="msw-meta">仮説思考とは・8 段階・最終更新 2027-01-02</span></span></summary>
 
 <div id="msw-word-hypothesis-thinking" data-peek-title="「仮説思考」の受け取られ方">
