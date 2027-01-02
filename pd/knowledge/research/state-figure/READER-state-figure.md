@@ -1,6 +1,6 @@
-# 心の状態遷移を描く
+# カスタマージャーニーの感情を、心の状態遷移で描く
 
-<!-- 随時更新中（2027-01-01 に工事中から変えて、検索に出す）。reader/state-figure.html に組み立てる（題は仮）。種類は道具で、画面はアプリの形。画面そのものは雛形（scripts/reader-state-figure-template.html）が持ち、この原稿は i の窓に入る説明だけを持つ。画面に文章を足さない。
+<!-- 随時更新中（2027-01-01 に工事中から変えて、検索に出す）。reader/state-figure.html に組み立てる（題は 2027-01-02 に決めた。ほかのページからの短い呼び名は「心の状態遷移を描く」）。種類は道具で、画面はアプリの形。画面そのものは雛形（scripts/reader-state-figure-template.html）が持ち、この原稿は i の窓に入る説明だけを持つ。画面に文章を足さない。
 言葉の意味は state-loop、手順は psyche-asis-loop、当ててみた記録は state-loop-cases が持つ。STATE-FIGURE の印は pd/scripts/state_figure_markup.py が、Claude に渡す文と見本の値に替える。状態の一覧の data-hold・data-press は pd/scripts/state-figure.test.mjs が図の部品と照らす -->
 
 ## 使い方

@@ -63,7 +63,7 @@
 | `shelf-joushiki.html` | 「私の常識を疑ってみる」の目次 — 当たり前だと思っていることを、一つの問いから見直す | 1.007 | = | 随時更新中（ベータ版） | ○ | 1.007・01-01 | - | - | 12-29・1.007（+1） | - | - |
 | `stage-descriptions.html` | クック＝グロイターの段階の記述 | 1.017 | = | 随時更新中（ベータ版） | ○ | 1.007・12-25（+10） | 1.007→1.016・01-01（+1） | - | - | 12-29・1.011（+6） | ○ |
 | `state-figure-stable.html` | 心の状態遷移を描く（安定版） | 1.003 | = | 随時更新中（ベータ版） | ○ | - | - | - | - | - | - |
-| `state-figure.html` | 心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ | 1.032 | 1.028 | 随時更新中（ベータ版） | ○ | 1.013・01-01（+19） | - | - | 01-01・1.013（+20） | - | - |
+| `state-figure.html` | カスタマージャーニーの感情を、心の状態遷移で描くアプリ | 1.033 | 1.028 | 随時更新中（ベータ版） | ○ | 1.013・01-01（+20） | - | - | 01-01・1.013（+21） | - | - |
 | `susumekata.html` | プロジェクトデザイン論の目次 | 1.194 | = | 随時更新中（ベータ版） | ○ | 1.166・12-25（+28） | 1.166→1.193・01-01（+1） | - | 12-13・1.134（+60） | - | ○ |
 | `think-and-decide.html` | 私は、考えて決めているのか — 直感で決めるとき、働いているもの | 1.007 | = | 随時更新中（ベータ版） | ○ | 1.006・01-01（+1） | - | - | 12-29・1.005（+3） | - | - |
 | `vibe-to-code.html` | Vibe to Code と並べて見る、pjdhiro のやり方 | 1.046 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+7） | - | - | 12-13・1.015（+31） | 12-30・1.044（+2） | ○ |
@@ -482,7 +482,7 @@
 | `julia-potential-hs-en.html` | How Entrepreneurs Move On, and the Julia Set Formula | = | Under construction | × | - | - | 1.032 | ○ |
 | `julia-set-en.html` | What Is the Julia Set? | ≠ | Under construction | × | - | - | 1.028 | ○ |
 | `just-feeling-en.html` | What Is Just Feeling? | = | Under construction | × | - | - | 1.020 | ○ |
-| `kaken-map-en.html` | The Scope of This Site, Measured by KAKENHI Review Sections | = | Under construction | × | - | - | 1.035 | ○ |
+| `kaken-map-en.html` | The Scope of This Site, Measured by KAKENHI Review Sections | ≠ | Under construction | × | - | - | 1.035 | ○ |
 | `knowledge-boundaries-en.html` | What Are Knowledge Boundaries? | = | Under construction | × | - | - | 1.014 | ○ |
 | `knowledge-map-en.html` | Contents: Concepts in Between | = | Under construction | × | - | - | 1.042 | ○ |
 | `knowledge-trust-en.html` | What Is Trust in Knowledge? | ≠ | Under construction | × | - | - | 1.059 | ○ |
@@ -554,7 +554,7 @@
 | `protected-holes-en.html` | What Are the Kinds of Fear? | = | Under construction | × | - | - | 1.062 | ○ |
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 | - | 1.326 | ○ |
 | `psyche-asis-guide-en.html` | Contents: People Side of Current State Analysis | = | Under construction | × | - | - | 1.004 | ○ |
-| `psyche-asis-loop-en.html` | Seeing Movements of the Mind as State Transitions: My Way | = | Under construction | × | - | - | 1.049 | ○ |
+| `psyche-asis-loop-en.html` | Seeing Movements of the Mind as State Transitions: My Way | ≠ | Under construction | × | - | - | 1.049 | ○ |
 | `psyche-asis-summary-en.html` | People Side of Current State Analysis: Summary | = | Updated over time (beta) | × | - | - | 1.050 | ○ |
 | `psyche-dynamics-en.html` | What Are Psychodynamics? | = | Under construction | × | - | - | 1.025 | ○ |
 | `psyche-effectuation-en.html` | The Fine-Grained Knowledge It Takes to Put Effectuation into Practice | = | Updated over time (beta) | × | - | - | 1.091 | ○ |
@@ -652,7 +652,7 @@
 | `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 | - | 1.076 | ○ |
 | `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | = | Updated over time (beta) | ○ | 12-14 | - | 1.052 | ○ |
 | `ai-ojt-en.html` | On-the-Job Training for AI: A Seven-Week Case Study of Putting the Facade Pattern Way of Working into Words | = | Updated over time (beta) | × | - | - | 1.062 | ○ |
-| `ai-use-2months-en.html` | Conceiving AI Collaboration: After Two Months of Trying It Out, What Might Be Possible Came into View | = | Updated over time (beta) | × | - | - | 1.042 | ○ |
+| `ai-use-2months-en.html` | Conceiving AI Collaboration: After Two Months of Trying It Out, What Might Be Possible Came into View | ≠ | Updated over time (beta) | × | - | - | 1.042 | ○ |
 | `shelf-ai-collab-en.html` | Ways of Collaborating with AI: Contents from the project of building a theory of project design | = | Updated over time (beta) | ○ | 12-20 | - | 1.030 | ○ |
 | `site-history-2-en.html` | The History of This Site: From December 7 | = | Under construction | × | - | - | 1.019 | ○ |
 | `site-history-en.html` | The History of This Site: The First Month After Merging into One | = | Under construction | × | - | - | 1.021 | ○ |

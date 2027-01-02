@@ -382,7 +382,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `tdd-guide-en.html` | `knowledge/research/reader-shelves/READER-tdd-guide-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `state-loop-cases.html` | `knowledge/research/state-loop-cases/READER-state-loop-cases.md`（二つの物語で、心の状態の移り変わりを見る・記録・2026-12-30・工事中・noindex・題は仮。図と表は `scripts/build-state-core-svg.py`） | flow |
 | `state-loop-cases-en.html` | `knowledge/research/state-loop-cases/READER-state-loop-cases-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
-| `state-figure.html` | `knowledge/research/state-figure/READER-state-figure.md`（心の状態遷移を描く・道具・2026-12-31・随時更新中・検索に出す〔2027-01-01〕・題は仮。アプリの形で、画面は雛形、説明は i の窓。動きは `src/reader-state-figure.js`、図は `src/state-figure.js`） | flow |
+| `state-figure.html` | `knowledge/research/state-figure/READER-state-figure.md`（カスタマージャーニーの感情を、心の状態遷移で描く〔題は 2027-01-02〕・道具・2026-12-31・随時更新中・検索に出す〔2027-01-01〕。アプリの形で、画面は雛形、説明は i の窓。動きは `src/reader-state-figure.js`、図は `src/state-figure.js`） | flow |
 | `state-figure-stable.html` | `knowledge/research/state-figure-stable/READER-state-figure-stable.md`（心の状態遷移を描くの安定版・2027-01-01・版 1.009 の写しで、直さない。入れ替え方は `knowledge/research/state-figure/README.md`） |
 | `project-pattern-state-howto.html` | `knowledge/research/project-pattern-state-howto/READER-project-pattern-state-howto.md`（プロジェクトのデザインパターン：ステート・やり方・2026-12-30・工事中・noindex。前の `project-pattern-state.html` は転送のページ） | flow |
 | `project-pattern-state-howto-en.html` | `knowledge/research/project-pattern-state-howto/READER-project-pattern-state-howto-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |

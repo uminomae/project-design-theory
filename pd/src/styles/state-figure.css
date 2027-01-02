@@ -107,10 +107,11 @@ body.reader-flow .sf-help .reader-article .reader-overview-end { display: none; 
 @media (min-width: 901px) {
     .sf { height: 100dvh; min-height: 560px; }
 }
+@media (min-width: 901px) and (max-width: 1100px) { body.reader-flow .sf .reader-hero h1 { font-size: var(--sf-fs-ui); } }   /* i が一つだけ次の行に落ちないように */
 @media (max-width: 900px) {
     .sf { padding: 0 12px 24px; }
     body.reader-flow .sf .reader-hero { --bar: 60px; max-width: calc(100% - 60px); min-height: 78px; gap: var(--sf-1); }
-    body.reader-flow .sf .reader-hero h1 { font-size: var(--sf-fs-ui); }
+    body.reader-flow .sf .reader-hero h1:first-child { flex: 1 0 100%; font-size: var(--sf-fs-ui); word-break: keep-all; overflow-wrap: anywhere; }   /* 題は長いので一行目の幅を全部使い、読点で折る。i と版は二行目（2027-01-02） */
     .sf-board { display: flex; flex-direction: column; }
     .sf-in { flex: none; height: 150px; }
     .sf-stage { min-height: 220px; padding: 8px; scroll-margin-top: 78px; }
