@@ -5,7 +5,7 @@
  * 公開ページの文と Claude に渡す文を仕様として引き（文が変わったら落ちる）、図の部品がそのとおりかを見る。
  * 値と判定の正本（state-core.json・build-state-core-svg.py）とも照らす。
  */
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
@@ -411,4 +411,19 @@ test('受容の深さは、添えるだけで、五つの値・状態の名前�
   const detail = await read(`${DIR}ask-detail.txt`), ja = await read(`${DIR}ask-figure.txt`), names = await page('acceptance-names');
   for (const w of ACCEPT) { assert.ok(detail.includes(`  ${w}：`), w); assert.ok(ja.includes(w), w); if (w !== '読めない') says(names, w); }
   for (const f of ['ask-figure-link.txt', 'ask-touch-link.txt']) assert.ok((await read(`${DIR}${f}`)).includes('"受容"'), f);
+});
+
+test('ギャラリーの読みは、どれも検査と字数と接点の数を通り、参照と映画化のページを持つ', async () => {
+  const files = (await readdir(at(`${DIR}gallery/`))).filter(f => f.endsWith('.json'));
+  assert.ok(files.length);
+  for (const f of files) {
+    const { 参照, 映画化, 範囲, 読み: d } = await json(`${DIR}gallery/${f}`);
+    assert.deepEqual(check(d), [], f);
+    assert.deepEqual(tidy(structuredClone(d)).notes, [], f);
+    assert.equal(overlap(d), 0, f);
+    assert.ok(touchesOf(d).length <= MOST_TOUCH, f);
+    assert.ok(範囲 && 参照.length && [...参照, 映画化].every(r => r.名 && r.url.startsWith('https://')), f);
+    drawTouch(d);
+    drawNarrow(d);
+  }
 });
