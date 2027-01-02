@@ -15,7 +15,7 @@ OUT = ROOT / "content/state-gallery"
 ORDER = ["slamdunk", "dokidoki-precure", "kiminitodoke", "aquarion", "bocchi", "chi", "frieren", "naruto", "dragonball",
          "evangelion", "cowboy-bebop", "ghost-in-the-shell-sac"]
 ORIGINAL = "アニメが原作"
-CAP = "似た心の動き、身近な場面では"   # 例の見出し（仮）
+CAP = "似た心の動き、身近な場面では"   # 例の見出し
 
 
 def load():
