@@ -83,6 +83,8 @@
     "https://uminomae.github.io/project-design-theory/reader/consciousness.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-definition-five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-definition.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-figure-gallery.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-figure.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-mind.html",
@@ -4268,6 +4270,51 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/creation-figure-gallery.html",
+   "path": "pd/reader/creation-figure-gallery.html",
+   "title": "創造の現状分析ギャラリー — 漫画・アニメのあらすじを図にした例 | Project Design",
+   "lang": "ja",
+   "knowledgeType": "other",
+   "knowledgePlace": "bin",
+   "authorship": "claude-request",
+   "ditaType": "reference",
+   "status": "draft",
+   "version": "1.002",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/creation-figure.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-figure-gallery.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/creation-figure.html",
+   "path": "pd/reader/creation-figure.html",
+   "title": "創造の現状分析を描く | Project Design",
+   "lang": "ja",
+   "knowledgeType": "other",
+   "knowledgePlace": "bin",
+   "authorship": "claude-request",
+   "ditaType": "task",
+   "status": "draft",
+   "version": "1.009",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-figure.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html",
    "path": "pd/reader/creation-framework-en.html",
    "title": "Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | Project Design",
@@ -4366,7 +4413,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.038",
+   "version": "1.041",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html",
@@ -4374,6 +4421,8 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/reader/creation-figure-gallery.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-figure.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/meeting.html",
@@ -4390,7 +4439,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.062",
+   "version": "1.067",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -4407,6 +4456,8 @@
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/conflict.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-figure-gallery.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-figure.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -15483,7 +15534,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.026",
+   "version": "1.027",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -15523,7 +15574,7 @@
    "version": null,
    "parents": [
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-org-en.html",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when-en.html"
    ],
    "calls": [
@@ -15585,7 +15636,7 @@
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-org.html",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
    ],
    "calls": [
@@ -17513,6 +17564,7 @@
     "https://uminomae.github.io/project-design-theory/reader/plan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-management-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/requirements-definition-en.html",
     "https://uminomae.github.io/project-design-theory/reader/requirements-help-en.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
@@ -17541,7 +17593,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.068",
+   "version": "1.069",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -17578,6 +17630,7 @@
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
     "https://uminomae.github.io/project-design-theory/reader/project-management.html",
     "https://uminomae.github.io/project-design-theory/reader/project.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
     "https://uminomae.github.io/project-design-theory/reader/requirements-definition.html",
     "https://uminomae.github.io/project-design-theory/reader/requirements-help.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
@@ -17764,7 +17817,6 @@
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis-en.html"
    ]
   },
@@ -17778,16 +17830,17 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.008",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/creation-figure-gallery.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-figure.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html"
    ]
   },
@@ -18380,6 +18433,8 @@
     "https://uminomae.github.io/project-design-theory/reader/consciousness.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-definition-five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-definition.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-figure-gallery.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-figure.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-mind.html",
@@ -18740,6 +18795,8 @@
     "https://uminomae.github.io/project-design-theory/reader/consciousness.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-definition-five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-definition.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-figure-gallery.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-figure.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-mind.html",
@@ -19950,7 +20007,7 @@
    "authorship": "claude-request",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.007",
+   "version": "1.008",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -19995,7 +20052,7 @@
    "authorship": "claude-request",
    "ditaType": "task",
    "status": "beta",
-   "version": "1.037",
+   "version": "1.040",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide-en.html",
@@ -20108,6 +20165,7 @@
     "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/site-design-patterns-en.html",
     "https://uminomae.github.io/project-design-theory/reader/society-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-figure-gallery.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-cases-en.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop.html",
@@ -20205,7 +20263,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.056",
+   "version": "1.060",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -20243,6 +20301,7 @@
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
     "https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html",
     "https://uminomae.github.io/project-design-theory/reader/society-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-figure-gallery.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/survival-trust-signals.html",
