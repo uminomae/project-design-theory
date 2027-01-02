@@ -28,7 +28,7 @@
 | `anxiety/` | 「不安とは」（#135）。正本 `READER-anxiety.md`、新田信也の不安の定義の照合の記録は `README.md` |
 | `forgiveness-salvation/` | 「赦しと救いとは」（付箋帳 i20261118234114cox）。正本 `READER-forgiveness-salvation.md`、照合の状態と張り先の決めは `README.md`。調べの記録は `love-driven-dev/SURVEY-forgiveness-salvation-20261119.md` |
 | `anshin/` | 「安心とは」。正本 `READER-anshin.md`、安心の語が指してきたものの照合の記録は `SURVEY-01-what-anshin-points-to.md` |
-| `peirce-love-abduction/` | 「パースの創造的な愛とアブダクションを、Love と呼びたいもので読む」。正本 `READER-peirce-love-abduction.md`、読んだ原典と照合の状態・残したことは `README.md` |
+| `peirce-love-abduction/` | 「パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ」。正本 `READER-peirce-love-abduction.md`、読んだ原典と照合の状態・残したことは `README.md` |
 | `creative-thinking/` | 「創造的思考とは」。正本 `READER-creative-thinking.md`、読んだ原典と照合の状態・残したことは `README.md` |
 | `hypothesis-thinking/` | 「仮説思考とは」（工事中・#270）。創造的思考とはの第二部・第三部を移して立てた概念ページ。正本 `READER-hypothesis-thinking.md`、移した経緯と照合の状態は `README.md` |
 | `beauty/` | 「美とは」。探索して追記していくページ。正本 `READER-beauty.md`、読んだ原典と照合の状態・追記の決まり・残したことは `README.md` |
@@ -49,21 +49,26 @@
 | `debt/` | 「負債とは」（副題「貸し手と借り手の間に引かれた、一本の線」・2026-12-08・工事中・noindex・叩き台・題は仮）。正本は `READER-debt.md`（`pd/reader/debt.html`）。負債を、貸し手と借り手の間の約束として定義する概念ページ。会計の目と金融の目を並べ、先の価値 50〜150・借り 100 の数の例で、負債を不確かな幅に引いた一本の線と読む。確かさと不確かさ・恐れと欲・今と先・自分と他者・二つでない二つ・貸し手の信頼と借り手の梃子・今の自分と未来の自分の間を、仮説として並べる。図とマートンの読み方は `comprehension-debt/` の正本の章に一か所だけ置く。HOME・棚・サイトマップには載せない |
 | `knowledge-trust/` | 「知への信頼とは」（副題「知識は、人への信頼に乗って流れる」・2026-12-08・工事中・noindex・題は仮）。正本は `READER-knowledge-trust.md`（`pd/reader/knowledge-trust.html`）。知識が人から人へ伝わるときに、受け取る人が伝える人を信じ、伝える人がその信頼に値する、という関係を定義する概念ページ。原典の照合の記録は `SOURCES-knowledge-trust.md`（Hardwig 1985・1991、Fonagy & Allison 2014、Rozenblit & Keil 2002、Sloman ら 2021、Wegner 1987） |
 | `cognitive-surrender/` | 「認知の降伏とは」（副題「AI の出力を、確かめないまま受け取ること」・2026-12-08・工事中・noindex）。正本は `READER-cognitive-surrender.md`（`pd/reader/cognitive-surrender.html`）。AI の出力に判断と努力と責任を委ね、確かめないまま受け取る傾向（Shaw & Nave 2026）を定義する概念ページ。理解負債の読み物の第十一章の畳み「AI の出力を確かめられるか」の中身（オスマニの任せ方の帯・キーガンの主体と客体の借り方・ショウとネイヴの実験・鏡としての出力）と出典を移した。読み物には一文とリンクだけを残した |
-| `holding/` | 「抱持とは」（副題「違和感を、問いのまま持ち続けること」・2026-12-11・工事中・noindex）。正本は `READER-holding.md`（`pd/reader/holding.html`）。違和感を、反射的に処理せず、問いとして抱え保つこと。定義は欠損駆動思考の正本のまま。欠損駆動思考と Love駆動開発に散っていた説明を一つにまとめた |
+| `holding/` | 「抱持とは」（標準ライブラリの概念ページ・2026-12-30 に自作ライブラリから替えた・工事中・noindex）。正本は `READER-holding.md`（`pd/reader/holding.html`）。一般の語としての抱持と、近い論の言い方。 |
+| `holding-names/` | 『抱持を、「〇〇の抱持」につなぐ』（2026-12-30・アダプタ・名は仮・工事中・noindex）。正本は `READER-holding-names.md`（`pd/reader/holding-names.html`）。見立てとつなぎ替えの一覧は `PLAN-holding-names.md`。 |
 | `unconscious/` | 「無意識とは」（副題「意識に上らずに動いている側」・2026-12-25・工事中・noindex）。正本は `READER-unconscious.md`（`pd/reader/unconscious.html`）。Love駆動開発の第四部の章を分けた概念ページ。フロイト（1915 年）とユング（1917 年）の言い方を並べ、夢の体験と研究を置く |
 | `shadow/` | 「シャドーとは」（副題「意識が見ていない、心のもう一方の側」・2026-12-13・工事中・noindex）。正本は `READER-shadow.md`（`pd/reader/shadow.html`）。ユングの語、影（シャドー）を、パブリックドメインの英訳とクック＝グロイター（2013）で読めたところだけで置く。周りの節にペルソナとアニマ・アニムス |
 | `leadership/` | 「リーダーシップとは」（副題「集団の内から、人に働きかけること」・2026-12-14・工事中・noindex）。正本は `READER-leadership.md`（`pd/reader/leadership.html`）。リーダーシップの語を、権利の切れた本と無料で読める論文で読めたところだけで置く。社会的影響力は、集団や組織の内と外に向く影響で分けて置く。照合の記録は `SOURCES-leadership.md` |
+| `leadership-names/` | 『リーダーシップを、能力・行動・現象に読み分ける』（2026-12-29・アダプタ・工事中・noindex）。正本は `READER-leadership-names.md`（`pd/reader/leadership-names.html`）。 |
+| `falling-names/` | 『Falling を、「〇〇な Falling」に読み分ける』（2026-12-30・アダプタ・名は仮・工事中・noindex）。正本は `READER-falling-names.md`（`pd/reader/falling-names.html`）。 |
 | `effectuation/` | 「エフェクチュエーションとは」（副題「手元の手段から始めて、作れる結果を選ぶこと」・2026-12-14・工事中・noindex）。正本は `READER-effectuation.md`（`pd/reader/effectuation.html`）。エフェクチュエーションの語を、サラスバシーと共同研究者の論文で本文を読めたところだけで置く。心の現状分析手法と重ねた読みは `psyche-effectuation/` のノート。照合の記録は `SOURCES-effectuation.md` |
 | `ninja-mind/` | 「忍術の伝書に書かれた、心の持ち方」（副題「萬川集海・正忍記・忍秘伝を、写本で読む」・2026-12-11・工事中・noindex）。正本は `READER-ninja-mind.md`（`pd/reader/ninja-mind.html`）。萬川集海・正忍記・忍秘伝の心の持ち方の条を、写本の画像で読んで書ごとに並べる。翻字の元の調べは、git に入らない手元の置き場（`pd/knowledge/raw/ninja/`） |
 | `site-history/` | 「このサイトの歩み」の二つのページ（2026-12-17・工事中・noindex・日本語だけ）。`READER-site-history.md`（一つにまとめてからの一か月・11-07〜12-06・`pd/ai-collab/site-history.html`）と `READER-site-history-2.md`（12 月 7 日から・更新中・`pd/ai-collab/site-history-2.html`）。出来事と量で短くたどる |
 | `time/` | 「時間とは」（副題「時間は、どう定義されてきたか」・2026-12-16・工事中・noindex・骨組みだけ）。正本は `READER-time.md`（`pd/reader/time.html`）。時間という語を定義する概念ページ。部品の見出しと印だけを置いた。子の読み物は `no-road-ahead/`（時間とは：時間の向き - 僕の前に道はない） |
 | `insight/` | 「洞察とは」（副題「洞察は、どう言われてきたか」・2026-12-18・工事中・noindex・#271）。正本は `READER-insight.md`（`pd/reader/insight.html`）。洞察という語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、このサイトの使い方（言葉にし得ない所を指し示すやり方）を仮の定義として置く |
 | `development/` | 「開発とは」（2026-12-23・工事中・noindex・#277）。正本は `READER-development.md`（`pd/reader/development.html`）。開発という語を定義する標準ライブラリの概念ページ。Love駆動開発での見方は `love-driven-dev/READER-ldd-development.md`（アダプタ） |
-| `lack/` | 「欠けとは」（2026-12-23・工事中・noindex・#277）。正本は `READER-lack.md`（`pd/reader/lack.html`）。Love駆動開発の第三部の章「信号と考えがずれると、欠けを感じる」と第六部の畳みを移した自作ライブラリの概念ページ。欠損の定義の正本は `ks/knowledge/schema/core-definitions.md` |
+| `lack/` | 「欠けとは」（2026-12-23・工事中・noindex・#277）。正本は `READER-lack.md`（`pd/reader/lack.html`）。Love駆動開発の第三部の章「信号と考えがずれると、欠けを感じる」と第五部の畳みを移した自作ライブラリの概念ページ。欠損の定義の正本は `ks/knowledge/schema/core-definitions.md` |
 | `agile/` | 「アジャイルとは」（副題「アジャイルとスクラムは、どこから来たか」・2026-12-18・工事中・noindex）。正本は `READER-agile.md`（`pd/reader/agile.html`）。アジャイルという語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、スクラムの名が竹内・野中 1986 の論文から受け継がれた経緯をたどる。原典の写しは本体の `.cache/raw/agile/`（git の外） |
 | `requirements-definition/` | 「要件定義とは」（副題「世間の標準は、何を決めているか」・2026-12-27・工事中・noindex）。正本は `READER-requirements-definition.md`（`pd/reader/requirements-definition.html`）。世間の標準を同じ項目で並べる標準ライブラリの概念ページ。 |
-| `requirements-help/` | 「このサイトは、要件定義のどこに役立つか」（2026-12-27・アダプタ・工事中・noindex）。正本は `READER-requirements-help.md`（`pd/reader/requirements-help.html`）。標準の中身は `requirements-definition/` が持つ。 |
-| `service-design-12/` | サービス設計12箇条の三枚（2026-12-28 に分けた・工事中・noindex）：概念ページ「サービス設計12箇条とは」、アダプタ「サービス設計12箇条で、このサイトはどこに役立つか」、やり方「サービス設計12箇条の第1条を、実際にやる」。正本と分け方は同じ置き場の `README.md`。DS-120 の Step ごとの目次は `similar-guides/` が持つ。 |
+| `test-driven-development/` | 「テスト駆動開発とは」（2026-12-28・工事中・noindex）。正本は `READER-test-driven-development.md`（`pd/reader/test-driven-development.html`）。その文脈でのテストの定義も持つ標準ライブラリの概念ページ。 |
+| `requirements-help/` | 「要件定義の標準を、このサイトにつなぐ」（2026-12-27・アダプタ・工事中・noindex）。正本は `READER-requirements-help.md`（`pd/reader/requirements-help.html`）。標準の中身は `requirements-definition/` が持つ。 |
+| `service-design-12/` | サービス設計12箇条の三枚（2026-12-28 に分けた・工事中・noindex）：概念ページ「サービス設計12箇条とは」、アダプタ「サービス設計12箇条を、このサイトにつなぐ」、やり方「サービス設計12箇条の第1条を、実際にやる」。正本と分け方は同じ置き場の `README.md`。DS-120 の Step ごとの目次は `similar-guides/` が持つ。 |
+| `kousou-guide/` | 「構想のやり方」（2026-12-28・やり方・工事中・noindex）。正本は `READER-kousou-guide.md`（`pd/reader/kousou-guide.html`）。概念ページ「構想とは」のメソッド「構想する」の手順を持つ。 |
 | `c4-model/`・`uml/`・`dita/`・`knowledge-type/` | 「C4 モデルとは」「UML とは」「DITA とは」「ナレッジタイプとは」（2026-12-17・工事中・noindex）。正本は各フォルダの `READER-*.md`（`pd/reader/c4-model.html`・`uml.html`・`dita.html`・`knowledge-type.html`）。「このサイトのページの種類」（`site-about/READER-site-architecture.md`）の四つの見方の、見方そのものを定義する概念ページ。このサイトへの当てはめは `site-about/READER-site-*.md`。C4・UML・DITA は標準ライブラリ、ナレッジタイプはこのサイトが立てた語なので自作ライブラリ。UML は仕様の本文（PDF）で照らせていない所を工事中にした |
 | `design-patterns/` | 「デザインパターンとは」（2026-12-24・工事中・noindex・外部ライブラリ）。正本は `READER-design-patterns.md`（`pd/reader/design-patterns.html`）。このサイトへの当てはめは `site-about/READER-site-design-patterns.md` |
 | `information-processing/` | 「情報処理とは」（副題「感情処理と並んで動く、記号の処理系」・2026-12-10・工事中・noindex・骨組みだけ）。正本は `READER-information-processing.md`（`pd/reader/information-processing.html`）。感情処理とはと対になる、情報処理を定義する概念ページ。部品の見出しと印だけを置いた。型の解説は `information-processing-patterns/` が受け持つ |
@@ -81,27 +86,33 @@
 | `thinking-dispositions/` | 「思考を動かす構えと体力」（2026-11-26・工事中・noindex・#208 の A3）。調べの記録は `README.md`（気質・構え・続ける構え・疲れの原典の照合の状態・鍵の文・照らせなかったもの・並べ方）、正本は `READER-thinking-dispositions.md`（`pd/reader/thinking-dispositions.html`） |
 | `inseparable-abilities/` | 「思考・心理・身体知が分けられないところ」（2026-11-26・工事中・noindex・#208 の A2）。調べの記録は `README.md`（暗黙知・技能・身体化された認知・フェルトセンス・内受容・東洋の身体論・暗黙知の測り方と仕事の場の使われ方の原典の照合の状態・鍵の文・照らせなかったもの・並べ方）、正本は `READER-inseparable-abilities.md`（`pd/reader/inseparable-abilities.html`） |
 | `soft-skills/` | 「ソフトスキル・非認知能力とは」（2026-11-26・工事中・noindex・#208 の A4）。調べの記録は `README.md`（照合の状態・鍵の文と頁・照らせなかったもの・A1 との切り分け）、正本は `READER-soft-skills.md`（`pd/reader/soft-skills.html`） |
-| `interpersonal-abilities/` | 「人と関わる力は、どう研究されてきたか」（2026-11-26・工事中・noindex・#208 の A5）。調べの記録は `README.md`（読んだ原典の照合の状態・鍵の文・読まなかったもの・並べ方・指して写さないもの）、正本は `READER-interpersonal-abilities.md`（`pd/reader/interpersonal-abilities.html`） |
+| `interpersonal-abilities/` | 「人と関わる力の研究を、人間関係のスキルにつなぐ」（2026-11-26・工事中・noindex・#208 の A5）。調べの記録は `README.md`（読んだ原典の照合の状態・鍵の文・読まなかったもの・並べ方・指して写さないもの）、正本は `READER-interpersonal-abilities.md`（`pd/reader/interpersonal-abilities.html`） |
 | `nonaka-papers/` | 野中郁次郎の論文（知識創造・SECI・場）の索引。書誌・原典へのリンク・ライセンスの見立てだけ（八本とも著作権が残り、本文は置かない）。`INDEX.md`（付箋帳 i20261120141240lud） |
 | `nonaka-complement/` | 野中郁次郎の知識創造を Love駆動開発で補う独立の読み物（#183）。骨格の案 `PLAN-reader-20261121.md`、組み直しの計画 `PLAN-rebuild-20261121.md`、カードの出どころの扱いは `README.md`。材料は `nonaka-five-words/`・`nonaka-papers/` |
 | `nondual/` | 「不二（非二元）とは」（最初の題は「見分けられるのに、切り離せないもの」、次に「非二元とは」「不二・非二元とは」）。非二元さを表したものを分野ごとに集め、随時追記していくページ。正本 `READER-nondual.md`、読んだ原典と照合の状態・追記の決まり・載せなかった候補は `README.md` |
 | `decision-making/` | 「意思決定とは」（#176）。正本 `READER-decision-making.md`、読んだ原典と照合の状態・載せなかったもの・残したことは `README.md`、原典ごとの照合は `SURVEY-01`〜`06` |
-| `decision-stopping/` | 「いつ止めて、決めて、見直すか」（2026-12-25・アダプタ・工事中・noindex・#293）。正本は `READER-decision-stopping.md`（`pd/reader/decision-stopping.html`）。問いのもとは `decision-guide/` |
+| `decision-stopping/` | 「意思決定の五つの論を、止め時の問いにつなぐ」（2026-12-25・アダプタ・工事中・noindex・#293）。正本は `READER-decision-stopping.md`（`pd/reader/decision-stopping.html`）。問いのもとは `decision-guide/` |
 | `via-vulnerability/` | 「脆弱性から、全体を知る」。正本 `READER-via-vulnerability.md`、一般化の下書き `DRAFT-knowing-through-vulnerability-20261117.md`。照合の記録は `love-driven-dev/SURVEY-self-via-vulnerability-20261117.md` |
 | `empathy/` | 「共感とは」（#151）。正本 `READER-empathy.md`、読んだ原典と照合の状態・本文の「共感」の使い分けの一覧は `README.md`、原典ごとの照合は `SURVEY-01-classics.md`・`SURVEY-02-psychology.md` |
 | `vibe-to-code/` | Sato「Vibe to Code」（Jxiv 5731・2026。生成 AI と対話してデザインの意図を言葉にする過程を、熟練のデザイナー 5 人で観た探索的な質的研究）を読んだ記録。読み物の正本は `READER-vibe-to-code.md`（`pd/reader/vibe-to-code.html`・「Vibe to Code と並べて見る、pjdhiro のやり方」・工事中・noindex・リンク元は未定）。書誌・照合の状態・方法と見つけたことの頁つきの控えは `README.md` |
-| `capacity-after-ai/` | 読み物「AI の時代に、差になるスキルは何か」（`pd/reader/capacity-after-ai.html`・副題「身体・思考・心の量と、道具の歴史から」・2026-11-25・工事中・noindex）の正本 `READER-capacity-after-ai.md`。道具が引き受けた量と差が移った先の歴史、AI で照らされる取り繕い、身体・思考・心の量、鍵は受容、このサイトが手伝えること。リンク元はトップの「AIに読ませる」の窓の D の節 |
+| `capacity-after-ai/` | 読み物「AI の時代に、差になるスキルは何か」（`pd/reader/capacity-after-ai.html`・副題「判断力と、それを支える七つの力」・2026-11-25・工事中・noindex）の正本 `READER-capacity-after-ai.md`。道具が引き受けた量と差が移った先の歴史、AI で照らされる取り繕い、身体・思考・心の量、鍵は受容、このサイトが手伝えること。リンク元はトップの「AIに読ませる」の窓の D の節 |
 | `peer-learning/` | ピア・ラーニング（教育）とペアプログラミングの原典の照合（付箋帳 i20261117142315hkb・Love駆動開発に置く前の調べ）。`SURVEY-peer-learning-pairprog-20261118.md` |
 | `defense-mechanisms/` | 「心理的防衛機制とは」。正本 `READER-defense-mechanisms.md`。照合の記録は `psychological-safety/SURVEY-07-defense-maturity.md`（防衛の水準・パーソナリティ障害・職場のいじめ）と `SURVEY-09-personality-integration.md`（人格の重さと型を並べる論） |
 | `subtraction-kinds/` | 「いろんな引き算」（欠損駆動思考の章「「私は引き算をしていた。数直線の外で。」」の前提知識）。正本 `READER-subtraction-kinds.md` |
 | `summary-robustness/` | 公開ページを文脈の無い LLM に要約させ、要点が残るかを確かめた記録（#191）。README が入口 |
 | `developmental-stages/` | 「発達段階とは」の調査ノート（pd#152）。段階ごとの不安・防衛・組織。pd#151 の足場 |
 | `intrinsic-motivation/` | 内発的動機が前提にしている人の像（pd#154）。調べの一巡目＝`SURVEY-00-first-pass.md`（Ryan & Deci 2000・Cook-Greuter 2013 の自己保護の段は本文照合） |
-| `boundary-objects-ai/` | 「境界物の論を、AI と働く場に当てる」（2026-12-20・アダプタ・工事中・noindex）。正本は `READER-boundary-objects-ai.md`（`pd/reader/boundary-objects-ai.html`） |
+| `boundary-objects-ai/` | 「境界物の論を、AI と働く場につなぐ」（2026-12-20・アダプタ・工事中・noindex）。正本は `READER-boundary-objects-ai.md`（`pd/reader/boundary-objects-ai.html`） |
 | `shape-of-debt/` | 「負債の形とは」（2026-12-24・自作ライブラリ・工事中・noindex）。正本は `READER-shape-of-debt.md`（`pd/reader/shape-of-debt.html`）。五つの負債への当てはめは `debt-shapes/` |
 | `project-pattern-adapter/` | 「プロジェクトのデザインパターン：アダプター」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-adapter.md`（`pd/reader/project-pattern-adapter.html`）。デザインパターンの定義は `design-patterns/`、このサイトでの使われ方は `site-about/` |
 | `project-pattern-facade/` | 「プロジェクトのデザインパターン：ファサード」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-facade.md`（`pd/reader/project-pattern-facade.html`）。対になるやり方は `project-pattern-adapter/`、デザインパターンの定義は `design-patterns/` |
-| `project-pattern-state/` | 「プロジェクトのデザインパターン：ステート」（2026-12-27・やり方・工事中・noindex・題は仮）。正本は `READER-project-pattern-state.md`（`pd/reader/project-pattern-state.html`）。四枚の役目の分け方と、独立ページに分けるものの一覧は `README.md` |
+| `customer-journey/` | アダプタ「心の状態遷移を、カスタマージャーニーマップにつなぐ」（正本 `READER-journey-emotion-state.md`・2027-01-02・工事中）と、概念ページ「カスタマージャーニーとは」（正本 `READER-customer-journey.md`・2027-01-02・工事中）。原典の調べ・未読の書誌・種類の分け方・やり方と目次を作らないわけは `SURVEY-customer-journey.md` |
+| `love-history/` | 「Love とは」（正本 `READER-love-history.md`）と、アダプタ「Love を、Love と呼びたいものにつなぐ」（2026-12-31・工事中・noindex・正本 `READER-love-adapter.md`・`pd/reader/love-adapter.html`）。愛の論 231 件の調べは `records/`、分類は `SURVEY-love.md`。 |
+| `project-tdd/` | 『テスト駆動開発を、「素朴なテスト駆動開発」につなぐ』（2026-12-28・アダプタ・題は仮・工事中・noindex）。正本は `READER-project-tdd.md`（`pd/reader/project-tdd.html`）。 |
+| `naive-tdd/` | 『「素朴なテスト駆動開発」のやり方』（2026-12-29・やり方・工事中・noindex）。ほかのやり方から呼び出すための小さなページ。正本は `READER-naive-tdd.md`（`pd/reader/naive-tdd.html`）。 |
+| `state-loop-cases/` | 「二つの物語で、心の状態の移り変わりを見る」（2026-12-30・記録・工事中・noindex・題は仮）。正本は `READER-state-loop-cases.md`（`pd/reader/state-loop-cases.html`）。値と図の正本は `project-pattern-state/state-core.json` |
+| `project-pattern-state-howto/` | 「プロジェクトのデザインパターン：ステート」（2026-12-30・やり方・工事中・noindex）。正本は `READER-project-pattern-state-howto.md`（`pd/reader/project-pattern-state-howto.html`）。対象を心に限らない、ステートの一般の手順を持つ |
+| `project-pattern-state/` | やめたページ「プロジェクトのデザインパターン：ステート」（2026-12-30 に、中身を `psyche-asis-loop`・`state-loop`・`state-loop-cases`・`site-design-patterns` へ移した）。物語の値の正本 `state-core.json`、Claude に渡す文 `ask-state.txt`、戻さない決め（`README.md`）、取っておく部分（`RECORD-kept-parts.md`）は、いまもここが正本 |
 | `creation-framework-patterns/` | 「創造の現状分析フレームワークの使い方：情報のデザインパターン」（2026-12-26・題は仮・やり方・工事中・noindex・ほかのページからリンクしない）。正本は `READER-creation-framework-patterns.md`（`pd/reader/creation-framework-patterns.html`）。縁（何と何がぶつかっているか）から GoF の 23 のパターンを引く |
 | `asis-tobe-loops/` | 「プロジェクトデザインフローの作り方」（はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」・2026-12-24・自作ライブラリ・随時更新中）。正本は `READER-asis-tobe-loops.md`（`pd/reader/asis-tobe-loops.html`）。As-Is/To-Be 分析そのものの説明と来歴は `flow-patterns/READER-situation-analysis.md` |
 | `design-words/` | 「デザインルールとかデザインパターンとか、言葉をどう使い分けるの？」（2026-12-25・工事中・noindex）。言葉の意味と、選ぶときの決まりの正本は `design-words.json`、文の正本は `READER-design-words.md`（`pd/reader/design-words.html`） |
@@ -110,5 +121,5 @@
 | `metadesign/` | 「メタデザインとは」（副題「デザインの進め方や環境を、デザインする」・2026-12-26・随時更新中・標準ライブラリ）。正本は `READER-metadesign.md`（`pd/reader/metadesign.html`）。読めた原典と、載せなかった原典のわけは `README.md` |
 | `metadesign-names/` | 「メタデザインを、名前で読み分ける」（2026-12-26・随時更新中・アダプタ）。正本は `READER-metadesign-names.md`（`pd/reader/metadesign-names.html`）。用語の付け方の決まりは `README.md` |
 | `letting-design/` | 「デザインさせる方法」（2026-12-26・やり方・工事中・noindex）。正本は `READER-letting-design.md`（`pd/reader/letting-design.html`） |
-| `similar-guides/` | 「プロジェクトを設計する人のためのガイド」（2026-12-24・目次・工事中・noindex・#285）。正本は `READER-project-guides.md`（`pd/reader/project-guides.html`）。ガイドごとの目次から当たるページへつなぐ「〜から引く、このサイトの案内」は `READER-guide-*.md`（Essence・Disciplined Agile・ICB4・Praxis・PM²・DS-120・プロジェクト憲章の作成の七枚。`pd/reader/guide-*.html`）。調べの記録は `SURVEY-similar-guides-20261224.md` |
-| `debt-shapes/` | 「負債の形を、技術・経営・心・理解に当てる」（2026-12-20・アダプタ・工事中・noindex）。正本は `READER-debt-shapes.md`（`pd/reader/debt-shapes.html`） |
+| `similar-guides/` | 「プロジェクトを設計する人のためのガイド」（2026-12-24・目次・工事中・noindex・#285）。正本は `READER-project-guides.md`（`pd/reader/project-guides.html`）。ガイドごとの目次から当たるページへつなぐ「〜から引く、このサイトの目次」は `READER-guide-*.md`（Essence・Disciplined Agile・ICB4・Praxis・PM²・DS-120・プロジェクト憲章の作成の七枚。`pd/reader/guide-*.html`）。調べの記録は `SURVEY-similar-guides-20261224.md` |
+| `debt-shapes/` | 「技術・経営・心・理解の負債を、負債の形につなぐ」（2026-12-20・アダプタ・工事中・noindex）。正本は `READER-debt-shapes.md`（`pd/reader/debt-shapes.html`） |

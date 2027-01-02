@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/fundamental-theorem-of-algebra-en.html directly.
+  Source: knowledge/research/fundamental-theorem-of-algebra/READER-fundamental-theorem-of-algebra-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of fundamental-theorem-of-algebra.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: fundamental-theorem-of-algebra.html, "代数学の基本定理とは") of "What Is the Fundamental Theorem of Algebra?". x² + 1 = 0 has no answer on the number line, and once widened to the plane, i and −i, straight above and straight below 0, are the answers. An equation of degree n, once widened to the plane of complex numbers, has exactly n answers, counting overlaps, and no numbers beyond the plane are needed (the fundamental theorem of algebra). The answers of zⁿ = 1 are the points that divide a circle of radius 1 into n equal parts, and turning, they return to 1. It is explained without calculus, in words that can be read with junior high school mathematics (under construction).
+  This page explains a known theorem in plain words; only the way of thinking behind it is given, not a proof. It applies nothing to human consciousness; that is on a separate page as a hypothesis.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdExplainer">
+    <meta name="pd-dita-note" content="読む：x²+1=0 から、答えの数は次数と同じ、zⁿ=1 と、定理を三段で説明する">
+    <title>What Is the Fundamental Theorem of Algebra? | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="x² + 1 = 0 has no answer on the number line, and once widened to the plane, i and −i, straight above and straight below 0, are the answers. An equation of degree n, once widened to the plane of complex numbers, has exactly n answers, counting overlaps, and no numbers beyond the plane are needed (the fundamental theorem of algebra). The answers of zⁿ = 1 are the points that divide a circle of radius 1 into n equal parts, and turning, they return to 1. It is explained without calculus, in words that can be read with junior high school mathematics (under construction).">
+    <meta property="og:title" content="What Is the Fundamental Theorem of Algebra?">
+    <meta property="og:description" content="x² + 1 = 0 has no answer on the number line, and once widened to the plane, i and −i, straight above and straight below 0, are the answers. An equation of degree n, once widened to the plane of complex numbers, has exactly n answers, counting overlaps, and no numbers beyond the plane are needed (the fundamental theorem of algebra). The answers of zⁿ = 1 are the points that divide a circle of radius 1 into n equal parts, and turning, they return to 1. It is explained without calculus, in words that can be read with junior high school mathematics (under construction).">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="What Is the Fundamental Theorem of Algebra?">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is the Fundamental Theorem of Algebra?",
+          "description": "x² + 1 = 0 has no answer on the number line, and once widened to the plane, i and −i, straight above and straight below 0, are the answers. An equation of degree n, once widened to the plane of complex numbers, has exactly n answers, counting overlaps, and no numbers beyond the plane are needed (the fundamental theorem of algebra). The answers of zⁿ = 1 are the points that divide a circle of radius 1 into n equal parts, and turning, they return to 1. It is explained without calculus, in words that can be read with junior high school mathematics (under construction).",
+          "keywords": "fundamental theorem of algebra, complex number, complex plane, equation, degree, imaginary number, roots of unity, equal division of the circle, number line, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-en.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "Fundamental theorem of algebra", "url": "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Concept pages of Project Design Theory", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "fundamental theorem of algebra"}, {"@type": "Thing", "name": "complex numbers"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "Partner in the dialogue. The words of the quoted views"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="fundamental-theorem-of-algebra.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="fundamental-theorem-of-algebra-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: fundamental-theorem-of-algebra.html, "代数学の基本定理とは") of "What Is the Fundamental Theorem of Algebra?". x² + 1 = 0 has no answer on the number line, and once widened to the plane, i and −i, straight above and straight below 0, are the answers. An equation of degree n, once widened to the plane of complex numbers, has exactly n answers, counting overlaps, and no numbers beyond the plane are needed (the fundamental theorem of algebra). The answers of zⁿ = 1 are the points that divide a circle of radius 1 into n equal parts, and turning, they return to 1. It is explained without calculus, in words that can be read with junior high school mathematics (under construction). This page explains a known theorem in plain words; only the way of thinking behind it is given, not a proof. It applies nothing to human consciousness; that is on a separate page as a hypothesis. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/fundamental-theorem-of-algebra/READER-fundamental-theorem-of-algebra-en.md">the English manuscript on GitHub</a><br>
+                Note: <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-31.</b> The original is <a href="fundamental-theorem-of-algebra.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>What Is the Fundamental Theorem of Algebra?</h1>
+                <p class="reader-subtitle">An equation of degree n has n answers on the plane</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ft-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude, at pjdhiro's request, looks into sources and explains the fundamental theorem of algebra, in the words of junior high school mathematics, as the way the answers of an equation line up on the plane.</p>
+<p>Question: what does the fundamental theorem of algebra say about the number of answers of an equation?</p>
+<p>Answer for now: if numbers are widened to the plane, the answers of an equation of degree n, counting overlaps, always come to n in all.</p>
+<p>Outline: the page starts by finding the answers of x² + 1 = 0 above and below the number line, and goes on to how the number of answers is the same as the degree, and how the answers of zⁿ = 1 divide the circle into n equal parts.</p>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p>In a dialogue that was looking at the formulas of the complex plane in the light of human consciousness, pjdhiro said this.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> I want to stop one-dimensional, number-line-like thinking.</p>
+</blockquote>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>When the answers of an equation are searched for only on the number line, there may not be enough of them. What does the fundamental theorem of algebra say about the number of answers?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<code>x² + 1 = 0</code> has no answer on the number line. A squared number does not become smaller than 0, so when 1 is added it does not reach 0. When numbers are widened to the plane, two become the answers: <code>i</code>, straight above 0, and <code>−i</code>, straight below. The fundamental theorem of algebra is mathematics that shows, in its plainest form, that thinking only with the number line leaves answers lacking. When the answers of an equation are searched for only on the number line, there may be no answer, or there may be fewer answers than the degree. An equation that has terms up to x multiplied together n times (an equation of degree n), once widened to the plane of complex numbers, has exactly n answers, counting overlaps. This is called the fundamental theorem of algebra. To look for the answers, no numbers beyond the plane are needed. With <code>zⁿ = 1</code>, the answers line up on a circle at places turned by the same angle each time.
+</div>
+
+<details class="acc"><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
+
+<p>🚧 Under construction.</p>
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="how-can-the-fundamental-theorem-of-algebra-be-provisionally-defined" open><summary><h2 class="sec-h2">How can the fundamental theorem of algebra be provisionally defined?</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="x²--1--0-has-answers-above-and-below-the-number-line" open><summary><h2 class="sec-h2">x² + 1 = 0 has answers above and below the number line</h2></summary><div class="secbody">
+
+
+<p><a id="ft-two"></a>A number on the number line, when squared, becomes 0 or more. 3 × 3 = 9, (−3) × (−3) = 9, and 0 × 0 = 0. So wherever x is on the number line, x² + 1 is 1 or more and does not become 0. If one searches only on the number line, x² + 1 = 0 has no answer.</p>
+<p>When numbers are widened to the plane, there is a number i that gives −1 when multiplied by itself. Multiplying by i is turning by 90 degrees around 0. Multiplying by i twice turns by 180 degrees, so it is the same as multiplying by −1. Multiplying by −i turns by 90 degrees the other way. Multiplying by −i twice also turns by 180 degrees, so −i too gives −1 when multiplied by itself.</p>
+<p>So x² + 1 = 0 at x = i and x = −i. The two answers line up one each straight above and straight below the 0 of the number line. That multiplying by i turns by 90 degrees is explained step by step from the number line in the reader "<a href="rotation-multiplication-en.html">What Is the Multiplication of Rotations?</a>".</p>
+<p>In the figure below, when you click the plane to choose x, it shows where x² and x² + 1 are.</p>
+<div class="microworld glow-card" data-microworld="fta-square-plus-one" role="group" aria-label="Interactive figure: where x² + 1 is when x is chosen">
+<p class="mw-title">Try it — when you choose x, where is x² + 1?</p>
+<p class="mw-fallback">(This interactive figure runs on JavaScript. Where it does not run: when x is moved on the number line from −1.5 to 1.5, x² + 1 goes back and forth between 1 and 3.25 and does not reach 0. When x is placed at i, straight above 0, x² becomes −1 and x² + 1 becomes 0. When it is placed at −i, straight below 0, x² + 1 becomes 0 too.)</p>
+</div>
+
+</div></details><details class="sec" id="the-number-of-answers-is-the-same-as-the-degree" open><summary><h2 class="sec-h2">The number of answers is the same as the degree</h2></summary><div class="secbody">
+
+
+<p><a id="ft-count"></a>What is handled here is an equation in which an expression made by multiplying powers of x by numbers and adding them (a polynomial) is set equal to 0. When the right side is made 0 and like terms are put together, then among the terms that remain without vanishing, the greatest number of times x is multiplied together is called the degree of the equation. For example, x² + x = x², when put together, is x = 0, so it is of degree 1.</p>
+<p>x² + 1 = 0 is of degree 2, and x³ − 1 = 0 is of degree 3. The fundamental theorem of algebra says that an equation of degree n, with n 1 or more, has exactly n answers among the complex numbers.</p>
+<p>When counting the number of answers, overlapping answers are counted too. For example, x² − 2x + 1 = 0 can be written (x − 1) × (x − 1) = 0, so the only answer is 1. This 1 is counted as 2, as two of the same answer overlapping.</p>
+<div class="tablefit cols-4 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Equation</th>
+<th>Degree</th>
+<th>Answers on the number line</th>
+<th>Answers once widened to the plane</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Equation">x² − 1 = 0</td>
+<td data-label="Degree">2</td>
+<td data-label="Answers on the number line">1 and −1</td>
+<td data-label="Answers once widened to the plane">1 and −1 (both on the number line)</td>
+</tr>
+<tr>
+<td data-label="Equation">x² + 1 = 0</td>
+<td data-label="Degree">2</td>
+<td data-label="Answers on the number line">None</td>
+<td data-label="Answers once widened to the plane">i and −i</td>
+</tr>
+<tr>
+<td data-label="Equation">x² − 2x + 1 = 0</td>
+<td data-label="Degree">2</td>
+<td data-label="Answers on the number line">1</td>
+<td data-label="Answers once widened to the plane">1, two overlapping</td>
+</tr>
+<tr>
+<td data-label="Equation">x³ − 1 = 0</td>
+<td data-label="Degree">3</td>
+<td data-label="Answers on the number line">1</td>
+<td data-label="Answers once widened to the plane">1, and the two points turned from 1 by 120 degrees and 240 degrees</td>
+</tr>
+<tr>
+<td data-label="Equation">x⁴ − 1 = 0</td>
+<td data-label="Degree">4</td>
+<td data-label="Answers on the number line">1 and −1</td>
+<td data-label="Answers once widened to the plane">1, i, −1, −i</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>If one searches only on the number line, there may be fewer answers than the degree. Once widened to the plane, the answers are never lacking.</p>
+<p>That the plane is enough is also something this theorem says. x² + 1 = 0 asked for a number outside the number line. But even if numbers with i attached are used as the numbers in the equation (the coefficients), there is no equation that asks for a number outside the plane. From the number line to the plane one has to widen once, but there is no need to widen beyond the plane.</p>
+<details class="acc"><summary>More — why there is always an answer (only the way of thinking)</summary>
+
+<p>Here only the way of thinking behind there being at least one answer is set down. The left side of the equation is seen as an expression that gives a value when a number is put into x. Suppose that the left side is not 0 when x = 0 (if it is 0, then 0 is already an answer).</p>
+<p>Take x once around a large circle centered at 0. When the circle is large enough, the value of the left side is almost decided by the term in which n copies of x are multiplied together. When n copies of x are multiplied together, the angle turned becomes n times as large. So while x goes once around the circle, the value of the left side draws a ring that goes n times around 0.</p>
+<p>Next, make the circle smaller and smaller and shrink it to the single point 0. The ring drawn by the values also changes shape, and in the end shrinks to one point (the value of the left side when x = 0). For the ring that went n times around 0 to become one point that does not enclose 0, somewhere on the way the ring has to pass over 0. There the left side becomes 0, and one answer is found.</p>
+<p>Once one answer is found, the left side can be divided by (x − that answer), and the degree lowered by one. Repeating the same thing n times gives n answers in all.</p>
+<p>To state it rigorously, one needs a tool for confirming that, as the circle is shrunk, the ring of values changes shape little by little without breaking or jumping (that it is continuous), and that while the ring changes shape without passing over 0, the number of times it goes around 0 does not change. This page does not use that tool. This theorem says that there are answers, but does not say how to find them.</p>
+</details>
+
+</div></details><details class="sec" id="the-answers-of-zⁿ--1-divide-the-circle-into-n-equal-parts" open><summary><h2 class="sec-h2">The answers of zⁿ = 1 divide the circle into n equal parts</h2></summary><div class="secbody">
+
+
+<p><a id="ft-circle"></a>With x² + 1 = 0, the two answers were divided above and below the number line. If we look at the numbers z for which multiplying n copies of z together gives 1, that is, at the answers of zⁿ = 1, the way the divided answers line up can be seen more clearly. Here a number of the plane is written z.</p>
+<p>Multiplication of complex numbers is stretching, and turning. When one goes on multiplying by a number whose distance from 0 is larger than 1, the result stretches each time. With a number whose distance is smaller than 1, it shrinks. So a number that brings 1 back to 1 when one multiplies by it n times is a number whose distance from 0 is exactly 1; multiplying by it neither stretches nor shrinks, and only turns.</p>
+<p>For a number that only turns to bring 1 back to 1 when one multiplies by it n times, it is enough that the angles turned add up to exactly some number of full circles (some multiple of 360 degrees). So the answers are the n points on the circle of radius 1 that start from 1 and are turned by 360 ÷ n degrees from one point to the next. These n points divide the circle into n equal parts.</p>
+<p>If n = 2 the answers are 1 and −1, both on the number line. When n is 3 or more, only 1 remains on the number line (1 and −1, if n is even), and the other answers go outside the number line.</p>
+<div class="microworld glow-card" data-microworld="fta-roots-of-unity" role="group" aria-label="Interactive figure: multiplying by a point on the circle n times returns to 1">
+<p class="mw-title">Try it — multiplying by a point on the circle n times returns to 1</p>
+<p class="mw-fallback">(This interactive figure runs on JavaScript. Where it does not run: when n = 3, the answers of z³ = 1 are three, 1 and the points turned from 1 by 120 degrees and 240 degrees, and they divide the circle into 3 equal parts. When 1 is multiplied 3 times by the point at 120 degrees, it turns by 120 degrees each time, 360 degrees in all, and returns to 1. When n is increased, the points of the answers divide the circle more finely.)</p>
+</div>
+
+</div></details><details class="sec" id="how-has-the-fundamental-theorem-of-algebra-been-described-until-now" open><summary><h2 class="sec-h2">How has the fundamental theorem of algebra been described until now?</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="where-did-the-term-fundamental-theorem-of-algebra-come-from" open><summary><h2 class="sec-h2">Where did the term fundamental theorem of algebra come from?</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="why-was-the-term-fundamental-theorem-of-algebra-singled-out" open><summary><h2 class="sec-h2">Why was the term fundamental theorem of algebra singled out?</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="fine-points-hidden-in-the-shadow-of-the-fundamental-theorem-of-algebra" open><summary><h2 class="sec-h2">Fine points hidden in the shadow of the fundamental theorem of algebra</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="what-does-the-fundamental-theorem-of-algebra-refer-to-within-project-design" open><summary><h2 class="sec-h2">What does the fundamental theorem of algebra refer to within project design?</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="about-this-page" open><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="what-to-read-after-this" open><summary><h2 class="sec-h2">What to read after this</h2></summary><div class="secbody">
+
+
+<p><a id="ft-more"></a>The page that provisionally applies the characters of the fundamental theorem of algebra to human consciousness and the driving source of a project is "<a href="fundamental-theorem-of-algebra-analogy-en.html">Thinking About Structural Similarity from the Fundamental Theorem of Algebra</a>".</p>
+<p>The formula that writes, in exponential form, a point that turns on a circle by the same angle each time is in the separate page "<a href="euler-formula-en.html">What Is Euler's Formula?</a>".</p>
+<p>Other mathematics in which complex numbers are involved is lined up in the contents page "<a href="complex-plane-en.html">Contents: The Complex Plane</a>".</p>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="This series"><p class="reader-trail__row"><span class="reader-trail__label">This series</span><a class="reader-trail__up" href="shelf-number-en.html">Contents: Numbers and Rotation</a><a class="reader-trail__prev" rel="prev" href="euler-formula-en.html">← Previous：What Is Euler&#x27;s Formula?</a><a class="reader-trail__next" rel="next" href="man-en.html">Next：Connecting Math Functions to the Style of Man Pages →</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="complex-plane-en.html">Contents: The Complex Plane</a> ・
+                <a href="rotation-multiplication-en.html">What Is the Multiplication of Rotations?</a> ・
+                <a href="fundamental-theorem-of-algebra.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-microworlds.js"></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

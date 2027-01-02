@@ -11,6 +11,17 @@ const wide = (s) => [...s].reduce((n, c) => n + (/[ -~]/.test(c) ? 0.56 : 1), 0)
 /** 名を、幅 n 字までの行に分ける。助詞や中黒の後ろで切れる所を先に選ぶ */
 export function rows(name, n) {
   if (wide(name) <= n) return [name];
+  if (/^[A-Za-z]+(?:-[A-Za-z]+)*$/.test(name)) return [name]; // 英語の一語は割らず、字を小さくして一行に置く
+  if (/^[^ぁ-んァ-ヶ一-龥]+ [^ぁ-んァ-ヶ一-龥]+$/.test(name)) { // 英語の名：語の切れ目だけで、箱は三行まで・外の名は二行までに分ける
+    const parts = name.split(' '), most = Math.min(n < 6 ? 3 : 2, Math.ceil(wide(name) / n), parts.length), out = [];
+    for (let left = most; left > 1; left -= 1) {
+      const aim = wide(parts.join(' ')) / left, off = (k) => Math.abs(wide(parts.slice(0, k).join(' ')) - aim);
+      let k = 1;
+      while (k < parts.length - left + 1 && off(k + 1) < off(k)) k += 1;
+      out.push(parts.splice(0, k).join(' '));
+    }
+    return [...out, parts.join(' ')];
+  }
   const cs = [...name], mid = wide(name) / 2;
   let best = null;
   for (let i = 2; i < cs.length - 1; i += 1) {
@@ -99,19 +110,46 @@ function middle(base) {
   })[0];
 }
 
-/** 並べ方の定義をそろえる。auto の並べ方は、まんなかだけを層にし、ほかは線をたどる本数の輪に任せる */
-export const settle = (view, base) => (view.auto ? { ...view, layers: [{ name: 'まんなか', color: '#eef2f7', strong: true, classes: [{ class: middle(base) }] }] } : view);
+/** 並べ方の定義をそろえる。auto の並べ方は、まんなか（hubs なら二つの入口）だけを層にし、ほかは線をたどる本数の輪に任せる */
+export const settle = (view, base) => (view.auto === 'hubs' ? { ...view, layers: [{ name: '二つの入口', color: '#eef2f7', strong: true, classes: view.hubs }] } : view.auto ? { ...view, layers: [{ name: 'まんなか', color: '#eef2f7', strong: true, classes: [{ class: middle(base) }] }] } : view);
 
-/** auto の輪の中の並び：まんなか以外の線の回り道が短くなるように、席を入れ替える */
-function seatRings(waves, near) {
-  const next = random(7), order = waves.map((w) => w.names.slice()), seat = {}, of = {};
+/** 呼び出し元（プロジェクトデザイン・サイト）を一つ選んだときの、見せるクラスと線。from の無いクラスは、プロジェクトデザインの側 */
+export function limit(base, from) {
+  if (!from) return base;
+  const nodes = base.nodes.filter((n) => (n.from || ['プロジェクトデザイン']).includes(from)), names = new Set(nodes.map((n) => n.name));
+  return { ...base, nodes, links: base.links.filter((l) => names.has(l.a) && names.has(l.b)) };
+}
+
+/** 並べ方を、見せるクラスだけにする。まんなかか入口が見えないとき、線が一本も無いときは null（その並べ方は使えない） */
+export function narrow(view, base) {
+  const known = new Set(base.nodes.map((n) => n.name)), keep = (list) => (list || []).filter((x) => known.has(x.class));
+  if (view.auto) return base.links.length && (view.hubs || []).every((x) => known.has(x.class)) ? view : null;
+  if (!view.layers[0].classes.every((x) => known.has(x.class))) return null;
+  return { ...view, layers: view.layers.map((l) => ({ ...l, classes: keep(l.classes) })).filter((l) => l.classes.length), include: keep(view.include).filter((x) => known.has(x.in)), undecided: keep(view.undecided), lines: (view.lines || []).filter((l) => known.has(l.from) && known.has(l.to)) };
+}
+
+/** 名を、左・同じ近さ・右の側ごとに分ける */
+const split = (names, side) => [-1, 0, 1].map((s) => names.filter((n) => side(n) === s));
+
+/** auto の輪の中の並び：まんなか以外の線の回り道が短くなるように、席を入れ替える。
+    side（hubs のとき）は、近い入口の側（-1 左・1 右・0 同じ近さ）。左右は半分ずつに分け、同じ近さのものは上と下に置き、同じ側の中だけで入れ替える */
+function seatRings(waves, near, side) {
+  const next = random(7), seat = {}, of = {}, spots = [];
+  const order = waves.map((w) => {
+    if (!side) { spots.push(w.names.map((_, k) => TAU * k / w.names.length - Math.PI / 2)); return w.names.slice(); }
+    const [left, same, right] = split(w.names, side), cut = Math.ceil(same.length / 2), below = same.slice(0, cut), above = same.slice(cut);
+    const gap = 44 / w.radius, low = below.length * gap / 2, high = above.length * gap / 2;
+    const fill = (list, from, to) => list.map((_, k) => from + (to - from) * (k + 0.5) / list.length);
+    spots.push([...fill(right, high - Math.PI / 2, Math.PI / 2 - low), ...fill(below, Math.PI / 2 - low, Math.PI / 2 + low), ...fill(left, Math.PI / 2 + low, Math.PI * 1.5 - high), ...fill(above, Math.PI * 1.5 - high, Math.PI * 1.5 + high)]);
+    return [...right, ...below, ...left, ...above];
+  });
   order.forEach((names, i) => names.forEach((n, k) => { seat[n] = k; of[n] = i; }));
-  const angle = (n) => TAU * seat[n] / order[of[n]].length - Math.PI / 2;
+  const angle = (n) => spots[of[n]][seat[n]];
   const cost = (n) => [...near[n]].reduce((sum, m) => (m in of ? sum + Math.abs(Math.atan2(Math.sin(angle(n) - angle(m)), Math.cos(angle(n) - angle(m)))) * Math.max(waves[of[n]].radius, waves[of[m]].radius) : sum), 0);
   const all = order.flat(), TRIES = 120000;
   for (let t = 0; t < TRIES; t += 1) {
     const a = all[Math.floor(next() * all.length)], names = order[of[a]], b = names[Math.floor(next() * names.length)];
-    if (a === b) continue;
+    if (a === b || (side && side(a) !== side(b))) continue;
     const swap = () => { [names[seat[a]], names[seat[b]]] = [b, a]; [seat[a], seat[b]] = [seat[b], seat[a]]; };
     const was = cost(a) + cost(b);
     swap();
@@ -143,7 +181,8 @@ export function arrange(view, base) {
   const rims = radii.map((r, i) => (i + 1 < radii.length ? (r + radii[i + 1]) / 2 : edge));
   const labels = view.layers.flatMap((l, i) => (radii[i] ? [{ y: 11 - rims[i], half: wide(l.name) * 9.5 }] : []));
   const inner = links.filter((l) => l.a in layerOf && l.b in layerOf);
-  const at = placeRings(layers, radii, inner.map((l) => [l.a, l.b]), labels);
+  const hubs = view.auto === 'hubs' ? layers[0] : null; // 二つの入口は、左と右に置く
+  const at = hubs ? Object.fromEntries(hubs.map((n, i) => [n, [i ? radii[0] : -radii[0], 0]])) : placeRings(layers, radii, inner.map((l) => [l.a, l.b]), labels);
 
   /* 外の名：線を何本たどれば届くか。三本より先は、いちばん外の輪へまとめる（auto の並べ方では、まとめない） */
   const step = Object.fromEntries(Object.keys(layerOf).map((n) => [n, 0])), parent = {}, outer = {}, rings = [];
@@ -152,15 +191,26 @@ export function arrange(view, base) {
     wave.forEach((n) => (near[n] || []).forEach((m) => { if (!(m in step)) { step[m] = k; parent[m] = n; got.push(m); } }));
     wave = got;
   }
+  const far = (hubs || []).map((h) => { // 入口ごとの、たどる本数
+    const got = { [h]: 0 }, line = [h];
+    for (const x of line) (near[x] || []).forEach((y) => { if (!(y in got)) { got[y] = got[x] + 1; line.push(y); } });
+    return got;
+  });
+  const side = hubs ? (n) => Math.sign((far[0][n] ?? 99) - (far[1][n] ?? 99)) : undefined;
   const place = (n) => at[n] || polar(1, outer[n].angle);
   const top = view.auto ? Math.max(...Object.values(step)) : 3, ringOf = (n) => Math.min(step[n], top);
   if (view.auto) {
     const waves = [];
+    const room = (names) => { // 輪に要る席の数。左右に分けるときは、多いほうの半分に合わせる
+      if (!side) return names.length;
+      const [left, same, right] = split(names, side);
+      return 2 * Math.max(left.length, right.length) + same.length + 1;
+    };
     for (let k = 1; k <= top; k += 1) {
       const names = Object.keys(step).filter((n) => step[n] === k).sort();
-      waves.push({ names, radius: Math.max((waves.at(-1)?.radius || edge - 120) + 215, names.length * 44 / TAU) });
+      waves.push({ names, radius: Math.max((waves.at(-1)?.radius || edge - 120) + 215, room(names) * 44 / TAU) });
     }
-    const angles = seatRings(waves, near);
+    const angles = seatRings(waves, near, side);
     waves.forEach(({ names, radius }) => { rings.push(radius); names.forEach((n) => { outer[n] = { angle: angles[n], radius, rows: rows(n, 10) }; }); });
   } else [1, 2, 3].forEach((k) => {
     const names = Object.keys(step).filter((n) => ringOf(n) === k);
@@ -205,12 +255,14 @@ export function arrange(view, base) {
   });
 
   /* 三次元：平面と同じ層を、球の殻に。つながる相手の向きへ寄せ、同じ殻の中では離す */
-  const shells = [...radii.map((r) => r / (radii.at(-1) || 1) * 590), ...rings.map((_, i) => (view.auto ? 1000 * ((i + 1) / rings.length) ** 0.7 : 600 + 400 * (i + 1) / rings.length))];
+  const shells = [...radii.map((r) => (hubs ? 240 : r / (radii.at(-1) || 1) * 590)), ...rings.map((_, i) => (view.auto ? 1000 * ((i + 1) / rings.length) ** 0.7 : 600 + 400 * (i + 1) / rings.length))];
   const ball = {}, names = Object.keys(step), next = random(3);
   const shell = (n) => (n in layerOf ? layerOf[n] : radii.length + ringOf(n) - 1);
   names.forEach((n) => { const z = next() * 2 - 1, a = next() * TAU, s = Math.sqrt(1 - z * z); ball[n] = [s * Math.cos(a), s * Math.sin(a), z]; });
+  hubs?.forEach((n, i) => { ball[n] = [i ? 1 : -1, 0, 0]; });
   for (let k = 0; k < 90; k += 1) {
     names.forEach((n) => {
+      if (hubs?.includes(n)) return;
       const v = ball[n], f = [0, 0, 0];
       near[n]?.forEach((m) => { if (ball[m]) for (let i = 0; i < 3; i += 1) f[i] += ball[m][i] * 0.05; });
       names.forEach((m) => {
@@ -224,5 +276,5 @@ export function arrange(view, base) {
   }
   names.forEach((n) => { ball[n] = ball[n].map((x) => x * shells[shell(n)]); });
 
-  return { layers, layerOf, inside, radii, at, outer, rings, apart, step, links, behind, shells, ball, rims, half: (rings.at(-1) || edge) + 190 };
+  return { layers, layerOf, inside, radii, at, outer, rings, apart, step, far, links, behind, shells, ball, rims, half: (rings.at(-1) || edge) + 190 };
 }

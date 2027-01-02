@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/decision-making-en.html directly.
+  Source: knowledge/research/decision-making/READER-decision-making-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of decision-making.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: decision-making.html, "意思決定とは") of "What Is Decision-Making?". What is decision-making? Dictionaries define it as choosing one of several options. In studying how people actually make decisions and what happens in organizations, researchers have broadened their view from the moment of choice to what comes before and after it, and to the body, the organization, and the situation. Later theories have kept earlier ones as yardsticks for measurement or as starting points. Theories and findings checked against the original sources include theories of rational choice (Bernoulli 1738, Ramsey 1926, Savage 1961) and counterexamples to them (Allais 1953, Ellsberg 1961), and Knight's 1921 distinction between risk and uncertainty. They also include Simon's bounded rationality and satisficing, and Gigerenzer's ecological rationality; Kahneman and Tversky's work on heuristics, prospect theory, and decision frames, and criticism of the two modes of thinking; Klein's study of fire commanders and naturalistic decision-making; Damasio's somatic marker hypothesis and challenges to it, and research on emotion and decision-making; and Allison's three models, the garbage can model, Mintzberg and coauthors' account of the decision process, the logic of appropriateness, and Weick's sensemaking.
+  This reader explains the concept of decision-making through research on how people and organizations decide. It offers a provisional definition and surveys several accounts of decision-making without prescribing a procedure for making decisions.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：pdTerm：台帳に載り、合理的選択・限定合理性・ヒューリスティクスなど意思決定の論を語の説明として並べる。reference：「意思決定の、いくつもの面」の表と「原典と、読む順」。内側の topic：「意思決定の、いくつもの面」と「原典と、読む順」を内側の reference">
+    <meta name="robots" content="noindex">
+    <title>What Is Decision-Making? | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/decision-making-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/decision-making.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/decision-making-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="What is decision-making? Dictionaries define it as choosing one of several options. In studying how people actually make decisions and what happens in organizations, researchers have broadened their view from the moment of choice to what comes before and after it, and to the body, the organization, and the situation. Later theories have kept earlier ones as yardsticks for measurement or as starting points. Theories and findings checked against the original sources include theories of rational choice (Bernoulli 1738, Ramsey 1926, Savage 1961) and counterexamples to them (Allais 1953, Ellsberg 1961), and Knight&#x27;s 1921 distinction between risk and uncertainty. They also include Simon&#x27;s bounded rationality and satisficing, and Gigerenzer&#x27;s ecological rationality; Kahneman and Tversky&#x27;s work on heuristics, prospect theory, and decision frames, and criticism of the two modes of thinking; Klein&#x27;s study of fire commanders and naturalistic decision-making; Damasio&#x27;s somatic marker hypothesis and challenges to it, and research on emotion and decision-making; and Allison&#x27;s three models, the garbage can model, Mintzberg and coauthors&#x27; account of the decision process, the logic of appropriateness, and Weick&#x27;s sensemaking.">
+    <meta property="og:title" content="What Is Decision-Making?">
+    <meta property="og:description" content="What is decision-making? Dictionaries define it as choosing one of several options. In studying how people actually make decisions and what happens in organizations, researchers have broadened their view from the moment of choice to what comes before and after it, and to the body, the organization, and the situation. Later theories have kept earlier ones as yardsticks for measurement or as starting points. Theories and findings checked against the original sources include theories of rational choice (Bernoulli 1738, Ramsey 1926, Savage 1961) and counterexamples to them (Allais 1953, Ellsberg 1961), and Knight&#x27;s 1921 distinction between risk and uncertainty. They also include Simon&#x27;s bounded rationality and satisficing, and Gigerenzer&#x27;s ecological rationality; Kahneman and Tversky&#x27;s work on heuristics, prospect theory, and decision frames, and criticism of the two modes of thinking; Klein&#x27;s study of fire commanders and naturalistic decision-making; Damasio&#x27;s somatic marker hypothesis and challenges to it, and research on emotion and decision-making; and Allison&#x27;s three models, the garbage can model, Mintzberg and coauthors&#x27; account of the decision process, the logic of appropriateness, and Weick&#x27;s sensemaking.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/decision-making-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:title" content="What Is Decision-Making?">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-02">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is Decision-Making?",
+          "description": "What is decision-making? Dictionaries define it as choosing one of several options. In studying how people actually make decisions and what happens in organizations, researchers have broadened their view from the moment of choice to what comes before and after it, and to the body, the organization, and the situation. Later theories have kept earlier ones as yardsticks for measurement or as starting points. Theories and findings checked against the original sources include theories of rational choice (Bernoulli 1738, Ramsey 1926, Savage 1961) and counterexamples to them (Allais 1953, Ellsberg 1961), and Knight's 1921 distinction between risk and uncertainty. They also include Simon's bounded rationality and satisficing, and Gigerenzer's ecological rationality; Kahneman and Tversky's work on heuristics, prospect theory, and decision frames, and criticism of the two modes of thinking; Klein's study of fire commanders and naturalistic decision-making; Damasio's somatic marker hypothesis and challenges to it, and research on emotion and decision-making; and Allison's three models, the garbage can model, Mintzberg and coauthors' account of the decision process, the logic of appropriateness, and Weick's sensemaking.",
+          "keywords": "decision-making, decision making, decision theory, expected utility, Bernoulli, Ramsey, Savage, Knight, risk and uncertainty, Allais paradox, Ellsberg, Simon, bounded rationality, satisficing, Gigerenzer, ecological rationality, Kahneman, Tversky, heuristics, prospect theory, framing, System 1, Klein, naturalistic decision-making, Damasio, somatic marker hypothesis, Iowa Gambling Task, Allison, garbage can model, Mintzberg, logic of appropriateness, Weick, sensemaking, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/decision-making-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/decision-making-en.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "Decision-making", "url": "https://uminomae.github.io/project-design-theory/reader/decision-making-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Concept pages of Project Design Theory", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-02",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Decision-making"}, {"@type": "Thing", "name": "Bounded rationality"}, {"@type": "Thing", "name": "Decision-making in organizations"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="decision-making.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="decision-making-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: decision-making.html, "意思決定とは") of "What Is Decision-Making?". What is decision-making? Dictionaries define it as choosing one of several options. In studying how people actually make decisions and what happens in organizations, researchers have broadened their view from the moment of choice to what comes before and after it, and to the body, the organization, and the situation. Later theories have kept earlier ones as yardsticks for measurement or as starting points. Theories and findings checked against the original sources include theories of rational choice (Bernoulli 1738, Ramsey 1926, Savage 1961) and counterexamples to them (Allais 1953, Ellsberg 1961), and Knight's 1921 distinction between risk and uncertainty. They also include Simon's bounded rationality and satisficing, and Gigerenzer's ecological rationality; Kahneman and Tversky's work on heuristics, prospect theory, and decision frames, and criticism of the two modes of thinking; Klein's study of fire commanders and naturalistic decision-making; Damasio's somatic marker hypothesis and challenges to it, and research on emotion and decision-making; and Allison's three models, the garbage can model, Mintzberg and coauthors' account of the decision process, the logic of appropriateness, and Weick's sensemaking. This reader explains the concept of decision-making through research on how people and organizations decide. It offers a provisional definition and surveys several accounts of decision-making without prescribing a procedure for making decisions. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-02<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/decision-making/READER-decision-making-en.md">the English manuscript on GitHub</a><br>
+                Note: The chapter “How might it be received, depending on the stage of development?” is under construction. The provisional definition is a foothold that has only just been put in place. <b>Translated by Claude on 2027-01-01 and revised on 2027-01-02, from the Japanese version last updated on 2027-01-02.</b> The original is <a href="decision-making.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>What Is Decision-Making?</h1>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="dm-gist"><span class="reader-lead__label">In short</span>
+<p>On this page, Claude takes as a starting point pjdhiro's view that Love-Driven Development might help with decision-making, asks the following question, looks into the research, and explains the concept of decision-making.</p>
+<p>Question: what does decision-making involve, and how do people and organizations actually make decisions?</p>
+<p>Answer for now: research has broadened its view of decision-making from the moment of choice to what comes before and after it, and to the body, the organization, and the situation.</p>
+<p>Outline: the page gives a provisional definition, then goes from the history of the word and rational choice through bounded rationality, systematic errors in judgment, how decisions are made in the field, emotions and the body, and how organizations make decisions. It then sets out the many facets of decision-making side by side.</p>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>What does decision-making involve? How do people actually make decisions? When something is decided in an organization, what happens there?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+In the dictionary, decision-making means choosing one of several options. In studying how people actually make decisions and what happens in organizations, researchers have broadened their view from the moment of choice to what comes before and after it, and to the body, the organization, and the situation. Later theories have not thrown away the earlier ones, either. They have kept them as yardsticks for measurement or as starting points for thinking. It has been reported that people stop at something good enough without knowing all the options, that they are swayed by wording and by shortcuts in judgment, and that in familiar settings they decide by recognizing the pattern of the situation without comparing options. There is also a hypothesis that emotions and signals from the body help with decision-making. A decision in an organization can come from one person's choice, from procedures or bargaining, or from the meeting of streams of problems and solutions.
+</div>
+
+<details class="acc"><summary>Key points — the provisional definition, dictionary definitions, and how researchers view decision-making</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">Provisional definition</td>
+<td data-label="What it covers">A person or an organization chooses one of the actions available to them. Claude combined ideas from several theories to provide a foothold. The chapter “<a href="#dm-definition">How can decision-making be defined provisionally?</a>” explains how the definition was put together</td>
+</tr>
+<tr>
+<td data-label="Item">Dictionary definitions</td>
+<td data-label="What it covers">Dictionaries and encyclopedias define decision-making as choosing one of two or more options. Some research reports use different names, calling it problem solving to set the agenda, set goals and design actions, and decision-making to evaluate and choose</td>
+</tr>
+<tr>
+<td data-label="Item">Rational choice</td>
+<td data-label="What it covers">Worth is measured by the utility each person gains, rather than by the price (Bernoulli). The degree of belief is measured by how ready one is to act on it (Ramsey). A person who chooses consistently behaves in a way that maximizes expected utility (Savage)</td>
+</tr>
+<tr>
+<td data-label="Item">Choices that do not fit the yardstick</td>
+<td data-label="What it covers">The preference for security near certainty (Allais) and the preference for avoiding ambiguity in information (Ellsberg) showed situations in which thoughtful people do not follow the axioms of rational choice even after careful deliberation</td>
+</tr>
+<tr>
+<td data-label="Item">Bounded rationality</td>
+<td data-label="What it covers">People have to search for options and know little about the outcomes. They stop searching when they find something that meets the level they are aiming for (Simon's satisficing). Which simplifications fit may also depend on the structure of the environment</td>
+</tr>
+<tr>
+<td data-label="Item">Systematic errors in judgment</td>
+<td data-label="What it covers">People rely on a few shortcuts in judgment to estimate probabilities. These usually help, but sometimes produce errors in a consistent direction. Even with the same problem, a change in wording can reverse preferences (Kahneman and Tversky)</td>
+</tr>
+<tr>
+<td data-label="Item">How decisions are made in the field</td>
+<td data-label="What it covers">In many of the situations in which fire commanders made decisions, they did not compare options. They drew on experience to recognize a pattern in the situation and went with one plan (Klein). Two things are needed for expert intuition to develop, a regular environment and enough opportunity to learn (Kahneman and Klein)</td>
+</tr>
+<tr>
+<td data-label="Item">Emotions and the body</td>
+<td data-label="What it covers">The main experiment behind the hypothesis that signals about the state of the body narrow the options and help with decision-making (Damasio) has been challenged. A 2006 review concluded that other evidence was needed to support the hypothesis. Emotions have been summed up as a powerful and pervasive driving force in decision-making</td>
+</tr>
+<tr>
+<td data-label="Item">Decisions in organizations</td>
+<td data-label="What it covers">Government action can be explained as the choice of a single decision-maker, the output of organizational procedures, or the outcome of bargaining (Allison). In simulations of organizations whose preferences and means were unclear, under many conditions decisions were more often made without solving the problems (garbage can model)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="how-can-decision-making-be-defined-provisionally" open><summary><h2 class="sec-h2">How can decision-making be defined provisionally?</h2></summary><div class="secbody">
+
+
+<p><a id="dm-definition"></a>The scope of the term decision-making varies from one theory to another. As a foothold for surveying these theories, this page provisionally defines decision-making as follows.</p>
+<div class="reader-lead"><span class="reader-lead__label">Provisional definition</span>
+<p>Decision-making is a person or an organization choosing one of the actions available to them.</p>
+</div>
+
+<p>The first two parts came from dictionaries and encyclopedias. The remaining part came from theories of decision-making in organizations. Claude combined them. The definition belongs to none of the authors.</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Source</th>
+<th>What was left out of the conditions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Part">One of the actions available</td>
+<td data-label="Source">“From among the feasible actions” in <em>最新 心理学事典</em> [The Latest Encyclopedia of Psychology]</td>
+<td data-label="What was left out of the conditions">That the action is the one thought best. In what Simon calls satisficing, the search stops at something good enough</td>
+</tr>
+<tr>
+<td data-label="Part">Choosing</td>
+<td data-label="Source">“Choosing” in dictionaries and encyclopedias</td>
+<td data-label="What was left out of the conditions">Laying out the options and comparing them. The commanders Klein studied did not compare options in many situations. The chosen action need not work out well either</td>
+</tr>
+<tr>
+<td data-label="Part">A person or an organization</td>
+<td data-label="Source">Allison's three models</td>
+<td data-label="What was left out of the conditions">That there is a single decision-maker. Some decisions emerge from organizational procedures or bargaining</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>“Choosing” here is used more broadly than “choosing” in the table of facets. It includes taking an action without thinking of any other plan.</p>
+<p>The workings that lead up to a choice, such as noticing, searching, estimating, and recognizing, are called the decision process. Mintzberg and coauthors also define a decision and a decision process separately. For Mintzberg and coauthors, however, a decision is “a specific commitment to action” rather than a choice.</p>
+<p>Some things are hard to fit into this definition. The garbage can model describes a decision as the outcome of several streams or an interpretation of them. When something is later described as “that's when it was decided,” it may sometimes be impossible to point to the moment of choice.</p>
+<p>The definition also leaves open what has to happen for a choice to be said to have been made.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: the dictionaries and encyclopedias, including <em>最新 心理学事典</em> [The Latest Encyclopedia of Psychology], are in the chapter “<a href="#dm-words">What has the term decision-making referred to?</a>”. Simon is in the chapter “<a href="#dm-simon">Stopping the search when something is good enough</a>”. Allison and the garbage can model are in the Sources sections in Part 3, and Klein is in those in Part 2. The definitions of a decision and a decision process are in <a href="https://doi.org/10.2307/2392045">Mintzberg, Raisinghani &amp; Théorêt (1976)</a> p.246 (full text checked against <a href="https://mintzberg.org/sites/default/files/article/download/hm_the_structure_of_unstructured_decision_processes.pdf">a copy of the journal pages on the author's site</a>).</p>
+</details>
+
+
+
+</div></details><div class="reader-part" id="part-1"><p class="reader-part__no">Part 1</p><p class="reader-part__title">What is it to decide?</p></div><details class="sec" id="what-has-the-term-decision-making-referred-to" open><summary><h2 class="sec-h2">What has the term decision-making referred to?</h2></summary><div class="secbody">
+
+
+<p><a id="dm-words"></a>In everyday speech, when people say “decide,” most think of choosing one of several things. Deciding what to eat for lunch and deciding where to go to school next both look like occasions for choosing.</p>
+<p>Most of the definitions in the dictionaries and encyclopedias consulted take this form too. The American Psychological Association's dictionary of psychology defines decision-making as “the cognitive process of choosing between two or more alternatives”. Its examples range from something as simple as ordering a meal at a restaurant to something as complex as choosing a spouse.</p>
+<p><em>日本大百科全書</em> [Encyclopedia Nipponica] describes it as choosing a goal in response to the demands of the current situation or a situation expected to arise, then choosing one of the means available at the time.</p>
+<p>The English word <em>decision</em> comes from the Latin <em>decidere</em>, which literally means “to cut off”. The adjective <em>decision-making</em> is recorded by 1946.</p>
+<p>In research, the workings that come before choosing sometimes go by another name. A research report issued in 1986 by the National Academy of Sciences (the panel was chaired by Herbert Simon) says that setting the agenda, setting goals, and designing actions are usually called problem solving, and that evaluating and choosing are usually called decision-making.</p>
+<p>The report goes on to say that the theory of subjective expected utility (covered in the next chapter) deals only with choosing. It says nothing about how to formulate a problem, set goals, or create new options.</p>
+<p>In a 1976 paper, Henry Mintzberg and coauthors, on the other hand, defined a decision as “a specific commitment to action”. The scope of the term decision-making varies from one theory to another.</p>
+<details class="acc"><summary>More — the wording of the dictionaries and the reports</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">American Psychological Association dictionary</td>
+<td data-label="What it says">“the cognitive process of choosing between two or more alternatives”<br>The entry goes on to say that psychologists have tried to understand this process in two ways, by statistically analyzing many decisions in complex tasks and by experimentally manipulating simple decisions</td>
+</tr>
+<tr>
+<td data-label="Item"><em>日本大百科全書</em> [Encyclopedia Nipponica]</td>
+<td data-label="What it says">“Choosing a goal in response to demands or requests arising from a particular situation or a situation expected to arise in the future, and choosing a particular means from among the means available at that time. Also called decision making.” The entry says that research on decision-making in political science and management studies made particular progress after World War II</td>
+</tr>
+<tr>
+<td data-label="Item"><em>最新 心理学事典</em> [The Latest Encyclopedia of Psychology]</td>
+<td data-label="What it says">“In solving a problem, choosing the action thought to be best from among the feasible actions. Also called action selection.” One section divides psychological theories into normative and descriptive theories and calls models for practical use prescriptive models</td>
+</tr>
+<tr>
+<td data-label="Item">National Academy of Sciences report</td>
+<td data-label="What it says">“The first three of these activities—fixing agendas, setting goals, and designing actions—are usually called problem solving; the last, evaluating and choosing, is usually called decision making.” (around pp.18–19)</td>
+</tr>
+<tr>
+<td data-label="Item">Mintzberg and coauthors</td>
+<td data-label="What it says">“This paper defines a decision as a specific commitment to action (usually a commitment of resources)” (p.246)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: American Psychological Association, <em>APA Dictionary of Psychology</em>, “<a href="https://dictionary.apa.org/decision-making">decision making</a>” (full text checked on the APA's public page). The entries from <em>日本大百科全書（ニッポニカ）</em> [Encyclopedia Nipponica] (谷藤悦史・野々山隆幸) and <em>最新 心理学事典</em> [The Latest Encyclopedia of Psychology] (繁桝算男) in Kotobank, “<a href="https://kotobank.jp/word/%E6%84%8F%E6%80%9D%E6%B1%BA%E5%AE%9A-30537">意思決定</a> [Decision-Making]” (full text checked). Online Etymology Dictionary, “decision” (full text checked against <a href="https://web.archive.org/web/20240312044330/https://www.etymonline.com/word/decision">the Wayback Machine record dated 2024-03-12</a>). National Academy of Sciences et al. (1986) “Report of the Research Briefing Panel on Decision Making and Problem Solving”, <em>Research Briefings 1986</em>, pp.17–36 (<a href="https://doi.org/10.17226/911">DOI 10.17226/911</a>. The machine-readable text posted by National Academies Press was read in <a href="http://web.archive.org/web/2022/http://www.nap.edu/read/911/chapter/3">the Wayback Machine record</a>. Because the text was machine-read, page numbers may vary by ±1). <a href="https://doi.org/10.2307/2392045">Mintzberg, Raisinghani &amp; Théorêt (1976)</a> "The Structure of 'Unstructured' Decision Processes", <em>Administrative Science Quarterly</em> 21(2), 246–275 (full text checked against <a href="https://mintzberg.org/sites/default/files/article/download/hm_the_structure_of_unstructured_decision_processes.pdf">a copy of the journal pages on the author's site</a>. p.246). Translations by Claude.</p>
+</details>
+
+</div></details><details class="sec" id="why-was-the-term-decision-making-singled-out" open><summary><h2 class="sec-h2">Why was the term decision-making singled out?</h2></summary><div class="secbody">
+
+
+<p><a id="dm-why"></a>People had been deciding things long before the term came into use. Where did the need to single out “decision-making” for study come from? One clue lies in Simon's work.</p>
+<p>In the 1978 Nobel lecture in economics, Simon quotes a passage from Simon's own 1947 book <em>Administrative Behavior</em> saying that “decision making is the heart of administration”. The passage continues, “the vocabulary of administrative theory must be derived from the logic and psychology of human choice”. This can be read as an attempt to recast the language used to explain how organizations work, starting from how people choose.</p>
+<p><em>日本大百科全書</em> [Encyclopedia Nipponica] also says that research on decision-making made particular progress in political science and management studies after World War II. Perhaps explaining what organizations and governments do required singling out the act of choosing for study. Claude read the two accounts side by side and arrived at this interpretation. No source has been found that says when the Japanese translation of “decision-making” came into widespread use.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: Simon, H. A. (1978) Nobel lecture in economics (full text checked against <a href="https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf">the PDF at nobelprize.org</a>. p.353. The book <em>Administrative Behavior</em> itself was not read). The entry from <em>日本大百科全書（ニッポニカ）</em> [Encyclopedia Nipponica] in Kotobank, “<a href="https://kotobank.jp/word/%E6%84%8F%E6%80%9D%E6%B1%BA%E5%AE%9A-30537">意思決定</a> [Decision-Making]” (full text checked).</p>
+</details>
+
+</div></details><details class="sec" id="what-does-it-mean-to-choose-rationally"><summary><h2 class="sec-h2">What does it mean to choose rationally?</h2></summary><div class="secbody">
+<p><a id="dm-normative"></a>Given several options, which one should be chosen? One way of thinking about a lottery is to compare the amounts obtained by multiplying each prize by the probability of winning it (the expected amount). In a 1738 paper, the mathematician Daniel Bernoulli questioned this way of thinking with an example.</p>
+<p>Suppose a very poor person gets a lottery ticket with an equal chance of winning nothing or twenty thousand ducats (gold coins of the time). The expected amount is ten thousand ducats. Would it be foolish for this person to sell the ticket for nine thousand ducats? Bernoulli writes: it does not seem so to me.</p>
+<p>Bernoulli also writes that a very wealthy person who could buy the ticket at the same price but declined would be losing out. The same ticket has a different worth depending on who holds it.</p>
+<p>From this, Bernoulli wrote that the worth of something should be estimated from the utility each person gains from it rather than from its price. Bernoulli goes on to say that the price is the same for everyone, while utility varies with the person's circumstances. The same section says that a gain of a thousand ducats matters more to a poor person than to a wealthy person, even though the price is the same.</p>
+<p>Bernoulli assumed that the utility of a very small gain is usually inversely proportional to the amount of wealth already held. Bernoulli also writes that the paper offers advice for each person to estimate the worth of their own lottery ticket rather than a verdict.</p>
+<p>In “Truth and Probability,” written in 1926, the philosopher Frank Ramsey showed a way to measure how likely something is thought to be from behavior. Ramsey writes that the degree of a belief can be expressed in terms of how ready one is to act on it.</p>
+<p>Ramsey then developed a more general way of measuring it from choices of action. Ramsey regarded the old method of measuring it through bets as fundamentally sound but lacking in generality and precision. Ramsey gives the example of going to the station as a bet that the trains are running. In a sense, Ramsey says, we spend our whole lives betting.</p>
+<p>Ramsey wrote that the laws of probability are laws for keeping beliefs consistent, and that a shrewd opponent can arrange a set of bets for someone who breaks these laws so that the person loses whatever happens.</p>
+<p>In a talk at a symposium in 1960 (the proceedings appeared in 1961), the statistician Leonard Savage sums it up this way: a person who follows the principles of coherence behaves as though every event had a probability and chooses the option with the greatest expected utility under those probabilities.</p>
+<p>In the same talk, Savage also writes that Bayesians do not tell anyone what to do. They state principles they think can be accepted and leave those who agree with them to try to follow them.</p>
+<p>In a 1921 book, the economist Frank Knight distinguished two kinds of uncertainty. Knight called uncertainty about outcomes whose distribution is known from calculation or past statistics “risk” and uncertainty about outcomes whose distribution is unknown “uncertainty”. Knight then writes that measurable uncertainty is in effect no uncertainty at all.</p>
+<p>Knight held that unmeasurable uncertainty explains profit and the form of organization known as the firm. Ellsberg later wrote that if the approach based on the axioms of subjective probability is right, much of Knight's unmeasurable uncertainty turns out to be measurable (covered in the next chapter).</p>
+<p><em>最新 心理学事典</em> [The Latest Encyclopedia of Psychology] calls theories of this kind normative theories that show how people should choose. It gives the subjective expected utility model as a representative example. It distinguishes these theories from descriptive theories that describe how people actually choose.</p>
+<details class="acc"><summary>More — key sentences in the original texts</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">The lottery for twenty thousand ducats</td>
+<td data-label="What it says">Asked whether it would be foolish for a poor person to sell for nine thousand a ticket with an equal chance of winning nothing or twenty thousand ducats, Bernoulli answers “Id mihi non videtur” (Bernoulli §3, p.176)<br>Translation: It does not seem so to me</td>
+</tr>
+<tr>
+<td data-label="Item">A gain of a thousand ducats</td>
+<td data-label="What it says">“pauperis magis refert lucrum facere mille ducatorum quam divitis, etsi pretium utrique idem sit” (Bernoulli §3, p.176)<br>Translation: A gain of a thousand ducats matters more to a poor person than to a wealthy person, even though the price is the same for both</td>
+</tr>
+<tr>
+<td data-label="Item">Utility rather than price</td>
+<td data-label="What it says">“valor non est aestimandus ex pretio rei, sed ex emolumento, quod unusquisque inde capessit” (Bernoulli §3, p.176)<br>Translation: Value should be estimated from the utility each person gains from something rather than from its price</td>
+</tr>
+<tr>
+<td data-label="Item">Advice rather than a verdict</td>
+<td data-label="What it says">“non iudicia sed consilia danda sunt” (Bernoulli §2, p.176)<br>Translation: What should be given is advice rather than a verdict</td>
+</tr>
+<tr>
+<td data-label="Item">Readiness to act</td>
+<td data-label="What it says">“the degree of a belief is a causal property of it, which we can express vaguely as the extent to which we are prepared to act on it” (Ramsey p.169)</td>
+</tr>
+<tr>
+<td data-label="Item">Laws of consistency</td>
+<td data-label="What it says">“the laws of probability are laws of consistency, an extension to partial beliefs of formal logic” (Ramsey p.182)</td>
+</tr>
+<tr>
+<td data-label="Item">As though there were probabilities</td>
+<td data-label="What it says">“a person who succeeds in conforming to the principles of coherence will behave as though there were a probability measure associated with all events” (Savage 1961, p.579)</td>
+</tr>
+<tr>
+<td data-label="Item">Measurable uncertainty</td>
+<td data-label="What it says">“a measurable uncertainty, or "risk" proper, as we shall use the term, is so far different from an unmeasurable one that it is not in effect an uncertainty at all” (Knight p.20)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>Bernoulli presents the assumption that the utility of a very small gain is inversely proportional to the amount of wealth as what usually happens. The exception given is the example of a prisoner who needs a ransom (§5, pp.177–178). Ramsey rejects the view that the degree of belief can be measured by the intensity of the feeling of conviction because it does not fit the observations. Ramsey then takes the approach of measuring it by readiness to act (p.169).</p>
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: Bernoulli, D. (1738) "Specimen theoriae novae de mensura sortis", <em>Commentarii Academiae Scientiarum Imperialis Petropolitanae</em> 5, pp.175–192 (Latin original. Public domain. Full text checked against the OCR text of <a href="https://archive.org/details/commentariiacade05impe">the Biodiversity Heritage Library scan (Internet Archive)</a>. pp.175–178). Ramsey, F. P. (1931) "Truth and Probability" (1926), <em>The Foundations of Mathematics and Other Logical Essays</em>, pp.156–198 (the author died in 1930 and the copyright has expired. Full text checked against the OCR text of <a href="https://archive.org/details/in.ernet.dli.2015.46352">the Digital Library of India scan (Internet Archive)</a>. pp.169・182–183). Savage, L. J. (1961) "The foundations of statistics reconsidered", <em>Proceedings of the Fourth Berkeley Symposium on Mathematical Statistics and Probability</em> 1, pp.575–586 (full text checked against <a href="https://digitalassets.lib.berkeley.edu/math/ucb/text/math_s4_v1_article-29.pdf">the UC Berkeley Library copy</a>. pp.579・581). Knight, F. H. (1921) <em>Risk, Uncertainty and Profit</em> (public domain. <a href="https://www.econlib.org/library/Knight/knRUP.html">An edition is available at Liberty Fund's Econlib</a>. Full text checked against a copy of the LSE reprint. pp.20・233). The entry from <em>最新 心理学事典</em> [The Latest Encyclopedia of Psychology] in Kotobank, “<a href="https://kotobank.jp/word/%E6%84%8F%E6%80%9D%E6%B1%BA%E5%AE%9A-30537">意思決定</a> [Decision-Making]”. Translations by Claude.</p>
+</details>
+
+</div></details><details class="sec" id="when-thoughtful-people-do-not-follow-the-yardstick"><summary><h2 class="sec-h2">When thoughtful people do not follow the yardstick</h2></summary><div class="secbody">
+<p><a id="dm-paradox"></a>When someone makes a choice that does not fit the yardstick in the previous chapter, it seems natural to think they miscalculated or did not think it through. In a 1953 paper, the economist Maurice Allais questioned this view itself.</p>
+<p>Allais writes that if rationality is defined as following a set of axioms, the claim that a rational person should follow those axioms becomes a mere tautology.</p>
+<p>Allais instead took the approach of observing how people who there was reason to think would behave rationally actually chose. Allais held that a single counterexample would suffice. One of the questions used for this purpose consisted of the following two pairs. A gives a sure gain of 100 million francs. B gives a 10% chance of 500 million, an 89% chance of 100 million, and a 1% chance of nothing.</p>
+<p>C gives an 11% chance of 100 million and an 89% chance of nothing. D gives a 10% chance of 500 million and a 90% chance of nothing. By the yardstick of expected utility, a person who chooses A will choose C, and a person who chooses B will choose D. In 1952, Allais put this question to people there was reason to consider rational.</p>
+<p>In a later Nobel lecture, Allais recalls that the group consisted of about a hundred people well versed in probability theory. Allais writes that a full analysis of the answers in 1974–1976 could not explain any respondent's answers as choices that maximized the expected value of some quantity.</p>
+<p>In the same lecture, Allais also writes that this counterexample became famous as the “Allais paradox”. Allais says it only looks like a paradox and simply corresponds to a deep psychological reality, the preference for security near certainty.</p>
+<p>In a 1961 paper, Daniel Ellsberg gave another counterexample. One urn contains 50 red balls and 50 black balls. Another contains 100 red and black balls in all, in an unknown proportion.</p>
+<p>From the answers of many people asked outside an experimental setting, Ellsberg writes that most chose the urn with the known proportion both when betting on red and when betting on black.</p>
+<p>This makes it impossible to infer from the person's choices what probability they assign to red in the urn with the unknown proportion. Ellsberg wrote that there are situations in which many otherwise reasonable people neither wish nor tend to follow Savage's axioms.</p>
+<p>Ellsberg also writes that these choices appear neither careless nor random. Many of those who choose this way are extremely thoughtful, Ellsberg says, and even though they generally respect the axioms, they insist that this is how they want to behave.</p>
+<p>Ellsberg argued that besides the desirability of the payoff and the likelihood of the event, a third dimension enters into choice, the “ambiguity” of the information. Ellsberg writes that ambiguity depends on the amount, kind, reliability, and degree of agreement of the information, and gives rise to a degree of confidence in the estimate.</p>
+<p>Ellsberg distinguishes two ways of viewing a failure to follow the axioms. One is that the axioms have not been accepted as norms. The other is that the axioms have failed as a model for predicting people's choices. Ellsberg writes of being interested in the latter, while Savage is surely interested in the former.</p>
+<details class="acc"><summary>More — key sentences in the original texts</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">Tautology</td>
+<td data-label="What it says">Allais writes that if rationality is defined as following a system of axioms, the claim that a rational person should follow Bernoulli's formulation becomes “une proposition purement tautologique” (a purely tautological proposition) (1953, p.54)</td>
+</tr>
+<tr>
+<td data-label="Item">Two definitions of rationality</td>
+<td data-label="What it says">Allais distinguishes two definitions of rationality. In the abstract, it means being consistent with oneself. Empirically, it means observing what people who there is reason to think behave rationally actually do. Allais adopts the latter (1953, p.55)</td>
+</tr>
+<tr>
+<td data-label="Item">Security near certainty</td>
+<td data-label="What it says">“the preference for security in the neighbourhood of certainty” (Allais's Nobel lecture 1988, p.240)</td>
+</tr>
+<tr>
+<td data-label="Item">Every respondent</td>
+<td data-label="What it says">“for every subject, there was no index, the maximization of whose mathematical expectation could explain the observed behaviour” (Allais's Nobel lecture 1988, p.240)</td>
+</tr>
+<tr>
+<td data-label="Item">Neither careless nor random</td>
+<td data-label="What it says">“the choices themselves do not appear to be careless or random” (Ellsberg, RAND edition p.16)</td>
+</tr>
+<tr>
+<td data-label="Item">People who do not follow the axioms</td>
+<td data-label="What it says">“a class of choice-situations in which many otherwise reasonable people neither wish nor tend to conform to the Savage postulates” (Ellsberg, RAND edition p.5)</td>
+</tr>
+<tr>
+<td data-label="Item">A third dimension</td>
+<td data-label="What it says">“a third dimension of the problem of choice” (Ellsberg, RAND edition p.17)<br>This refers to the ambiguity of the information</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>Allais's 1953 paper says that the analysis of the answers to the question will appear “in the next paper”. The paper gives no proportions for the different answers (p.73). In the lecture, Allais writes that the full analysis of the 1952 survey took place in 1974–1976 (p.240).</p>
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: Allais, M. (1953) "La psychologie de l'homme rationnel devant le risque : la théorie et l'expérience", <em>Journal de la Société de statistique de Paris</em> 94, pp.47–73 (full text checked against <a href="https://www.numdam.org/item/JSFS_1953__94__47_0/">the public edition at Numdam</a>. pp.47・54–55・59–60・73). Allais, M. (1988) Nobel lecture in economics (full text checked against <a href="https://www.nobelprize.org/uploads/2018/06/allais-lecture.pdf">the PDF at nobelprize.org</a>. pp.239–240). Ellsberg, D. (1961) "Risk, Ambiguity, and the Savage Axioms", RAND P-2173 (full text checked by reading the page images in <a href="https://web.archive.org/web/2018/https://www.rand.org/content/dam/rand/pubs/papers/2008/P2173.pdf">the RAND PDF preserved by the Wayback Machine</a>. pp.3–12・16–18). A paper with the same title appeared in <a href="https://doi.org/10.2307/1884324"><em>The Quarterly Journal of Economics</em> 75(4), 643–669</a>. This page cites the RAND edition. Translations by Claude.</p>
+</details>
+
+
+
+</div></details><div class="reader-part" id="part-2"><p class="reader-part__no">Part 2</p><p class="reader-part__title">How do people make decisions?</p></div><details class="sec" id="stopping-the-search-when-something-is-good-enough"><summary><h2 class="sec-h2">Stopping the search when something is good enough</h2></summary><div class="secbody">
+<p><a id="dm-simon"></a>The yardstick in Part 1 treated the options, the outcomes of each and their likelihoods (either given probabilities or subjective probabilities expressed through the way the person chose) as things the person making the choice could compare. Simon asked whether that assumption held in practice.</p>
+<p>In the 1978 Nobel Prize lecture in economics, Simon looked back at where Simon's own research started. It was a study of the management of public recreation facilities in Milwaukee, Wisconsin, in 1934–35. The heads of the two departments did not allocate the budget so that a small increase in funding would have an equal effect in each department.</p>
+<p>According to Simon, the two saw the same playground as two different things. To the head of public works, the playground was a physical facility that served as a green oasis in the crowded gray city. To the head of recreation, the playground was a social facility where children played together with help from adults.</p>
+<p>Simon writes that the two did not balance the budgets because there was no production function by which to measure the results of their work, their qualitative views were incompatible, and intellectually they were unable to do it. Simon then asked how people could make rational decisions in situations like these.</p>
+<p>The older theory of rational choice requires the person making the choice to know all the options, their outcomes and a consistent measure of value.</p>
+<p>Simon sought to replace it with an account of how people make decisions when they have to search for options, know little about the outcomes and have no consistent yardstick. At its heart are two things, “search” and “satisficing.” Once people find an option that meets their level of aspiration, they stop searching and choose it.</p>
+<p>Simon called this way of choosing satisficing. Simon writes that the level of aspiration rises in a benign environment with many good options and falls in a harsh environment. In the lecture, Simon quotes a passage from Simon's own book <em>Administrative Behavior</em> (1947) that says decision making is the heart of administration.</p>
+<p>Simon also recalls that in the book, bounded rationality was described largely as a residual category covering everything short of omniscience. Search and satisficing were a way of restating it in positive terms.</p>
+<p>In a 1956 paper, Simon wrote that organisms generally do not optimize and that they adapt well enough to satisfice. Simon argued that the kinds of simplification that are suitable may depend as much on the structure of the environment as on the sensory and neural characteristics of the organism.</p>
+<p>Later, the psychologist Gerd Gigerenzer and colleagues emphasized that Simon's bounded rationality has two sides, human cognition and the environment. They write that many theories of reasoning have looked only at the cognitive side, equating bounded rationality with the statement that people are limited information processors and making it nearly synonymous with heuristics and biases.</p>
+<p>Gigerenzer and Daniel Goldstein used a computer to pit a simple procedure that decides on the basis of a single cue against methods that weight many cues in their calculations. The task was to guess which of two German cities had the larger population.</p>
+<p>The simple procedure matched or outperformed the others in both speed and accuracy. Gigerenzer and colleagues hold that the better such a shortcut fits the structure of its environment, the more rational it is. They call this ecological rationality.</p>
+<p><a id="dm-effectuation"></a>Another theory inspired by Simon's work is effectuation, which grew out of research into how experienced entrepreneurs make decisions (Read et al. 2009, p.2). It is a way of thinking that starts with the means at hand and proceeds by choosing outcomes that can be created with those means, instead of setting a goal first and choosing the means. The concept page “<a href="effectuation-en.html">What Is Effectuation?</a>” looks at this in more detail.</p>
+<details class="acc"><summary>More — key sentences in the original texts</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">Two playgrounds</td>
+<td data-label="What it says">“To the public works administrator, a playground was a physical facility, serving as a green oasis in the crowded gray city. To the recreation administrator, a playground was a social facility, where children could play together with adult help and guidance.” (lecture, p.352)</td>
+</tr>
+<tr>
+<td data-label="Item">The heart of administration</td>
+<td data-label="What it says">“that decision making is the heart of administration” (lecture, p.353, where Simon quotes Simon's own words from <em>Administrative Behavior</em>)</td>
+</tr>
+<tr>
+<td data-label="Item">Search and satisficing</td>
+<td data-label="What it says">“As soon as he discovered an alternative for choice meeting his level of aspiration, he would terminate the search and choose that alternative. I called this mode of selection satisficing.” (lecture, p.356)</td>
+</tr>
+<tr>
+<td data-label="Item">No optimization</td>
+<td data-label="What it says">“Evidently, organisms adapt well enough to "satisfice"; they do not, in general, "optimize."” (1956, p.129)</td>
+</tr>
+<tr>
+<td data-label="Item">The structure of the environment</td>
+<td data-label="What it says">“the kinds of simplifications that are suitable may depend not only on the characteristics … of the organism, but equally upon the structure of the environment” (1956, p.2 of the reprint)</td>
+</tr>
+<tr>
+<td data-label="Item">Two sides</td>
+<td data-label="What it says">“Simon's notion of bounded rationality has two sides, one cognitive and one ecological” (Gigerenzer and Goldstein 1996, p.651)</td>
+</tr>
+<tr>
+<td data-label="Item">Ecological rationality</td>
+<td data-label="What it says">“A heuristic is ecologically rational to the degree that it is adapted to the structure of the environment” (definition quoted by Gigerenzer and Gaissmaier 2011, p.457, from Gigerenzer et al. 1999, p.13)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>In the lecture, Simon writes that both normative and descriptive theories of decision-making are concerned primarily with the rationality of the procedure for deciding rather than the rationality of the outcome itself (p.351). Simon also writes that the objective features of the problem situation alone do not uniquely determine the choice. It also depends on the heuristic process used to reach the decision (p.363). Gigerenzer and colleagues also make clear that ecological rationality does not mean that everyone is perfectly adapted to their environment (2011, p.458).</p>
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: Simon, H. A. (1978) "Rational Decision-Making in Business Organizations", Nobel Prize lecture in economics (full text checked against the <a href="https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf">PDF at nobelprize.org</a>. pp.351–356, 363. The same lecture also appears in <em>American Economic Review</em> 69(4), 1979). Simon, H. A. (1953) "A Behavioral Model of Rational Choice", RAND P-365 (full text checked by reading images of the pages in <a href="https://web.archive.org/web/20210125192717/https://www.rand.org/content/dam/rand/pubs/papers/2005/P365.pdf">RAND's PDF preserved by the Wayback Machine</a>. pp.1–2, 13. A paper with the same title appears in <a href="https://doi.org/10.2307/1884852"><em>The Quarterly Journal of Economics</em> 69(1), 1955</a>. This page quotes the RAND version). <a href="https://doi.org/10.1037/h0042769">Simon, H. A. (1956)</a> "Rational choice and the structure of the environment", <em>Psychological Review</em> 63(2), 129–138 (full text checked against <a href="https://web.archive.org/web/2020/https://uk.sagepub.com/sites/default/files/upm-binaries/25239_Chater~Vol_1~Ch_03.pdf">the Wayback Machine record of the PDF of the reprint that SAGE had made available</a>). <a href="https://doi.org/10.1037/0033-295X.103.4.650">Gigerenzer &amp; Goldstein (1996)</a> "Reasoning the fast and frugal way: Models of bounded rationality", <em>Psychological Review</em> 103(4), 650–669 (full text checked against <a href="https://web.archive.org/web/20240615020953/https://pure.mpg.de/rest/items/item_2543502_7/component/file_2561658/content">the Wayback Machine record of the PDF in the Max Planck Society's institutional repository</a>. pp.650–651). <a href="https://doi.org/10.1146/annurev-psych-120709-145346">Gigerenzer &amp; Gaissmaier (2011)</a> "Heuristic decision making", <em>Annual Review of Psychology</em> 62, 451–482 (full text checked against <a href="https://web.archive.org/web/20240725021527/https://pure.mpg.de/rest/items/item_2099042_6/component/file_2099041/content">the Wayback Machine record of the PDF in the same repository</a>. pp.454, 457–458). In the Japanese original, the translations are by Claude. Read, S., Dew, N., Sarasvathy, S. D., Song, M., &amp; Wiltbank, R. (2009) "Marketing under Uncertainty: The Logic of an Effectual Approach", <em>Journal of Marketing</em> 73(3), 1–18 (<a href="https://doi.org/10.1509/jmkg.73.3.001">DOI</a>. Full text checked against <a href="https://effectuation.org/hubfs/Journal%20Articles/2017/06/Marketing-under-Uncertainty.pdf">a copy of the journal pages posted by effectuation.org</a>. On p.2, “Effectuation research was inspired by Simon's work and was developed in close collaboration with him”).</p>
+</details>
+
+</div></details><details class="sec" id="judgments-deviate-in-predictable-directions"><summary><h2 class="sec-h2">Judgments deviate in predictable directions</h2></summary><div class="secbody">
+<p><a id="dm-heuristics"></a>If the substance is the same, the choice should stay the same however it is expressed.</p>
+<h3 id="the-way-a-choice-is-worded-changes-what-gets-chosen">The way a choice is worded changes what gets chosen</h3>
+<p>In a 1981 paper, Tversky and Kahneman posed a question for which this did not hold. The choice was between two measures to prepare for a disease expected to take 600 lives. In the first wording, under plan A, 200 people would be saved. Under plan B, there was a 1 in 3 chance that 600 people would be saved and a 2 in 3 chance that no one would be saved.</p>
+<p>When 152 students at Stanford University and the University of British Columbia were asked in a classroom questionnaire, 72% chose A. In the second wording, under plan C, 400 people would die. Under plan D, there was a 1 in 3 chance that no one would die and a 2 in 3 chance that 600 people would die.</p>
+<p>When another 155 people were asked, 78% chose D. A and C are identical in substance, as are B and D. Most of the group asked about the number of people saved chose the sure option. Most of the group asked about the number of people who would die chose the gamble.</p>
+<p>The two called the way the person making the choice understood the acts, outcomes and conditions linking them the “decision frame.” The frame depends partly on how the problem is worded and partly on the person's norms, habits and character. In this paper, the two define a decision problem in terms of three things, the acts one must choose among, their possible outcomes and the conditional probabilities linking the outcomes to the acts.</p>
+<p>The 1981 paper also says that such reversals of preference do not necessarily imply irrationality. It concludes that when the way a situation is framed changes the very experience of the outcomes, choosing a frame is an act of ethical significance.</p>
+<h3 id="gains-and-losses-are-estimated-from-a-reference-point">Gains and losses are estimated from a reference point</h3>
+<p>Before this study, the two had put forward prospect theory in a 1979 paper. They write that expected utility theory is widely accepted as a normative model of rational choice, but falls short as a model that describes how people actually choose.</p>
+<p>According to prospect theory, people estimate gains and losses as changes from a reference point rather than in terms of their final wealth. A loss feels larger than a gain of the same amount. Outcomes regarded as certain carry more weight than outcomes that are merely probable. The two write that the position of the reference point can depend on how the choice is presented and on the expectations of the person choosing.</p>
+<h3 id="shortcuts-in-judgment-heuristics">Shortcuts in judgment (heuristics)</h3>
+<p>In an earlier paper from 1974, the two had shown that judgments about uncertain matters rely on a small number of shortcuts in judgment (heuristics). For example, the probability of an event is estimated by how closely it resembles a particular kind of event (representativeness). The likelihood of an event is estimated by how easily examples come to mind (availability).</p>
+<p>People also start an estimate from the first number presented and lean toward that number (anchoring). The two write that these shortcuts are very economical and usually effective, but lead to systematic, predictable errors. They also wrote that even experienced researchers are prone to the same biases when they think intuitively.</p>
+<details class="acc"><summary>More — key sentences in the original texts</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">The decision problem</td>
+<td data-label="What it says">“A decision problem is defined by the acts or options among which one must choose, the possible outcomes or consequences of these acts, and the contingencies or conditional probabilities that relate outcomes to acts.” (1981, p.453)</td>
+</tr>
+<tr>
+<td data-label="Item">The decision frame</td>
+<td data-label="What it says">“We use the term "decision frame" to refer to the decision-maker's conception of the acts, outcomes, and contingencies associated with a particular choice.” (1981, p.453)</td>
+</tr>
+<tr>
+<td data-label="Item">Shortcuts in judgment</td>
+<td data-label="What it says">“In general, these heuristics are quite useful, but sometimes they lead to severe and systematic errors.” (1974, p.1124)</td>
+</tr>
+<tr>
+<td data-label="Item">What carries value</td>
+<td data-label="What it says">“the carriers of value are changes in wealth or welfare, rather than final states” (1979, p.277)</td>
+</tr>
+<tr>
+<td data-label="Item">Loss aversion</td>
+<td data-label="What it says">“losses loom larger than gains” (1979, p.279)</td>
+</tr>
+<tr>
+<td data-label="Item">An ethical act</td>
+<td data-label="What it says">“When framing influences the experience of consequences, the adoption of a decision frame is an ethically significant act.” (1981, p.458)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>Prospect theory divides the process of choosing into two stages, an “editing” stage that organizes the prospects presented and an “evaluation” stage that follows it (1979, p.274).</p>
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: <a href="https://doi.org/10.1126/science.185.4157.1124">Tversky &amp; Kahneman (1974)</a> "Judgment under Uncertainty: Heuristics and Biases", <em>Science</em> 185, 1124–1131 (full text checked against <a href="https://sites.stat.washington.edu/peter/498.Sp16/Tversky.pdf">a copy of the journal pages posted on a University of Washington course page</a>. This is a classroom copy. Rights have not been checked. pp.1124, 1127–1128, 1130–1131). <a href="https://doi.org/10.2307/1914185">Kahneman &amp; Tversky (1979)</a> "Prospect Theory: An Analysis of Decision under Risk", <em>Econometrica</em> 47(2), 263–291 (full text checked against <a href="https://web.archive.org/web/20240312171026/https://kahneman.scholar.princeton.edu/sites/g/files/toruqf3831/files/kahneman/files/prospect_theory.pdf">the Wayback Machine record of the copy on Kahneman's Princeton University page</a>. pp.263, 265, 274, 277, 279). <a href="https://doi.org/10.1126/science.7455683">Tversky &amp; Kahneman (1981)</a> "The Framing of Decisions and the Psychology of Choice", <em>Science</em> 211, 453–458 (full text checked against <a href="https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f24/wrap/readings/Tversky+Kahneman-framing-1981.pdf">a copy of the journal pages posted on a North Carolina State University course page</a>. This is a classroom copy. Rights have not been checked. pp.453, 458). In the Japanese original, the translations are by Claude.</p>
+</details>
+
+</div></details><details class="sec" id="fast-judgments-and-slow-judgments"><summary><h2 class="sec-h2">Fast judgments and slow judgments</h2></summary><div class="secbody">
+<p><a id="dm-two-modes"></a>A bat and a ball cost $1.10 in total. The bat costs $1 more than the ball. How much does the ball cost? In a 2003 paper, Kahneman introduces this question, used by a researcher named Frederick. Kahneman reports that almost everyone's first impulse was to answer “10 cents.”</p>
+<p>That is because $1.10 naturally breaks down into $1 and 10 cents, and 10 cents seems about right. But if the ball costs 10 cents, the bat costs $1.10, bringing the total to $1.20 (the correct answer is 5 cents).</p>
+<p>Even so, 50% of the students at Princeton University and 56% of the students at the University of Michigan gave the wrong answer. Kahneman writes that the high rate of error on this easy question shows how little scrutiny is given to answers produced by effortless associative thinking.</p>
+<p>In this paper, based on the 2002 Nobel Prize lecture, Kahneman described the research with Tversky as an attempt to make a “map” of Simon's bounded rationality. Kahneman also writes that the rational-agent model was their starting point and the main source of the hypotheses they tested (null hypotheses).</p>
+<p>They sought to make the map by examining how people's judgments and choices deviated from the optimal ones described by the model. Kahneman goes on to write that most judgments and most choices are made intuitively and that the rules governing intuition are much like the rules of perception.</p>
+<p>Borrowing the names that Keith Stanovich and Richard West introduced in 2000, Kahneman called the two workings System 1 and System 2. The operations of System 1 are fast, automatic, effortless, associative, and often emotionally charged.</p>
+<p>The operations of System 2 are slower, proceed one at a time, require effort and are deliberately controlled. Kahneman writes that System 2 usually monitors things rather loosely. Kahneman also writes that the tradition of treating beliefs and preferences separately in the analysis of decision-making is psychologically unrealistic.</p>
+<p>This view of two workings has drawn criticism from within the same field. In a 2008 review, the psychologist Jonathan Evans wrote that the general theory that there are two systems is currently oversimplified and misleading.</p>
+<p>Evans suggests that it is better to speak of two kinds of “processes” rather than two “systems.” Evans proposes distinguishing them by whether they rely on working memory, which has limited capacity.</p>
+<p>Stanovich and West originally refrained from immediately calling a discrepancy between the answer prescribed by the norm and the answer a person gave irrational. They examined four other interpretations (an inadvertent error, limits on computational ability, an error in the norm applied by the experimenter and differences in how the task was understood) and looked at the discrepancy in terms of individual differences.</p>
+<p>Gigerenzer had been criticizing research on heuristics and biases since before then. Kahneman and Tversky answered that criticism in a 1996 paper, writing that positions they had never expressed were being attributed to them. On asking questions in terms of frequencies, they write that some illusions are sometimes reduced but do not disappear.</p>
+<p>In a reply in the same issue, Gigerenzer said the point at issue was how the research was conducted. Gigerenzer cites the use of narrow norms that apply rules of probability without looking at the content of the question to diagnose so-called cognitive illusions. Gigerenzer also cites the use of one-word labels such as “representativeness” in place of explanations of the process.</p>
+<p>Gigerenzer called for detailed models of the processes that would predict when and why illusions appear and disappear. Ecological rationality, seen in the chapter “<a href="#dm-simon">Stopping the search when something is good enough</a>,” is a view that came out of Gigerenzer's side of this debate.</p>
+<details class="acc"><summary>More — key sentences in the original texts</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">A map of bounded rationality</td>
+<td data-label="What it says">“Our research attempted to obtain a map of bounded rationality” (Kahneman 2003, p.1449)</td>
+</tr>
+<tr>
+<td data-label="Item">The source of the null hypotheses</td>
+<td data-label="What it says">“The rational-agent model was our starting point and the main source of our null hypotheses” (Kahneman 2003, p.1449)</td>
+</tr>
+<tr>
+<td data-label="Item">The bat and the ball</td>
+<td data-label="What it says">“A bat and a ball cost $1.10 in total. The bat costs $1 more than the ball. How much does the ball cost?” (Kahneman 2003, p.1450. Frederick's question)<br>50% (47/93) of the students at Princeton University and 56% (164/293) of the students at the University of Michigan gave the wrong answer</td>
+</tr>
+<tr>
+<td data-label="Item">Deciding intuitively</td>
+<td data-label="What it says">“most judgments and most choices are made intuitively” (Kahneman 2003, p.1450)</td>
+</tr>
+<tr>
+<td data-label="Item">Two workings</td>
+<td data-label="What it says">“The operations of System 1 are fast, automatic, effortless, associative, and often emotionally charged” (Kahneman 2003, p.1451)</td>
+</tr>
+<tr>
+<td data-label="Item">Too simple</td>
+<td data-label="What it says">“close inspection of the evidence suggests that generic dual-system theory is currently oversimplified and misleading” (Evans 2008, p.270)</td>
+</tr>
+<tr>
+<td data-label="Item">Vague labels</td>
+<td data-label="What it says">“one-word-labels such as representativeness that seem to be traded as explanations” (Gigerenzer 1996, p.594)</td>
+</tr>
+<tr>
+<td data-label="Item">Reduced but not eliminated</td>
+<td data-label="What it says">“some cognitive illusions (not all) are sometimes reduced (not made to disappear) in judgments of frequency” (Kahneman and Tversky 1996, p.589)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>Accounts of the source of the names System 1 and System 2 differ across the literature. Kahneman (2003) credits Stanovich and West (2000), while Evans (2008) cites Kahneman and Frederick (2002) and Stanovich (1999).</p>
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: <a href="https://doi.org/10.1257/000282803322655392">Kahneman, D. (2003)</a> "Maps of Bounded Rationality: Psychology for Behavioral Economics", <em>American Economic Review</em> 93(5), 1449–1475 (revised version of the 2002 Nobel Prize lecture. Full text checked against <a href="https://web.archive.org/web/20240312165332/https://kahneman.scholar.princeton.edu/sites/g/files/toruqf3831/files/kahneman/files/maps_bounded_rationality_dk_2003.pdf">the Wayback Machine record of the copy on Kahneman's Princeton University page</a>. pp.1449–1451, 1470). <a href="https://doi.org/10.1146/annurev.psych.59.103006.093629">Evans, J. St. B. T. (2008)</a> "Dual-Processing Accounts of Reasoning, Judgment, and Social Cognition", <em>Annual Review of Psychology</em> 59, 255–278 (full text checked against <a href="https://web.archive.org/web/20260528093008id_/https://sites.ualberta.ca/~francisp/Phil488/EvansDualProcessing2008.pdf">the Wayback Machine record of a copy of the journal pages posted on a University of Alberta course page</a>. This is a classroom copy. Rights have not been checked. pp.256, 270). <a href="https://doi.org/10.1017/S0140525X00003435">Stanovich &amp; West (2000)</a> "Individual differences in reasoning: Implications for the rationality debate?", <em>Behavioral and Brain Sciences</em> 23(5), 645–665 (full text checked against <a href="https://web.archive.org/web/20260319030228id_/https://pages.ucsd.edu/~mckenzie/StanovichBBS.pdf">the Wayback Machine record of a copy of the journal pages posted on a researcher's page at the University of California, San Diego</a>. This is a classroom copy. Rights have not been checked. pp.645, 658). <a href="https://doi.org/10.1037/0033-295X.103.3.592">Gigerenzer, G. (1996)</a> "On narrow norms and vague heuristics: A reply to Kahneman and Tversky (1996)", <em>Psychological Review</em> 103(3), 592–596 (full text checked against <a href="https://web.archive.org/web/20250113030527id_/https://pure.mpg.de/rest/items/item_2547850/component/file_2561571/content">the Wayback Machine record of the PDF in the Max Planck Society's institutional repository</a>. pp.592–594). <a href="https://doi.org/10.1037/0033-295X.103.3.582">Kahneman &amp; Tversky (1996)</a> "On the reality of cognitive illusions", <em>Psychological Review</em> 103(3), 582–591 (full text checked against <a href="https://web.archive.org/web/20061215203329id_/http://psy.ucsd.edu:80/~mckenzie/KahnemanTversky1996PsychRev.pdf">the Wayback Machine record of a copy of the journal pages posted on a researcher's page at the University of California, San Diego</a>. This is a classroom copy. Rights have not been checked. pp.582, 589). In the Japanese original, the translations are by Claude.</p>
+</details>
+
+</div></details><details class="sec" id="deciding-without-comparing-how-decisions-are-made-in-the-field"><summary><h2 class="sec-h2">Deciding without comparing: how decisions are made in the field</h2></summary><div class="secbody">
+<p>Will writing down the gains and losses and comparing them give an answer? In 1838, Darwin wrote out thoughts on paper about whether to marry. The side of marrying lists children and someone to talk to in old age, and also says that a terrible amount of time would be lost. The side of not marrying lists the freedom to go anywhere one likes and not having less money for buying books.</p>
+<p>Partway through the side of marrying comes a sentence saying that it is unbearable to think of spending one's whole life doing nothing but working. The notes say to picture a wife on the sofa by the fire, and the column in favor of marrying ends by repeating the call to marry three times and declaring the proof complete. The notes show no trace of one side being weighed against the other. It reads as though the feeling that life alone would be unbearable drew the answer.</p>
+<p>How, then, do people decide in the field when there is no time even to write things down?</p>
+<p><a id="dm-klein"></a>Under time pressure in the field, do experienced people quickly compare several options and choose the best one? In 1985, the psychologist Gary Klein and colleagues interviewed fire ground commanders in the United States.</p>
+<p>These commanders recalled making most of their decisions in less than a minute as they faced a burning building. The researchers asked 26 commanders with an average of 23 years of experience to pick incidents they had found difficult. They heard about 156 occasions when the commanders had made decisions.</p>
+<p>Two or more options came up in only 28 cases. In 16 cases, the commanders said they had compared options. In more than 80% of the cases, the commanders drew on experience to recognize the situation before them directly as one of a set of familiar patterns. They took a single course of action that fit the pattern.</p>
+<p>When the interviewers probed carefully into these cases of acting on a recognized pattern, the commanders said clearly that they had been unaware of other options. The report says that this was why they did not feel they were making decisions.</p>
+<p>The report says that the researchers found almost no examples of the way of deciding studied in the laboratory, in which one consciously chooses one of several options.</p>
+<p>Only the fire at an oil pumping station was different. It took one week to contain, and it was a kind of fire that even the fire officers who gathered there had never experienced. The text of the report says that roughly 59% of the decisions in this fire were reached through conscious deliberation, almost always in group consultation. It also cautions that this deliberative part may apply more to the group side of the decisions than to how any one individual decides.</p>
+<details class="acc"><summary>Note — the 59% and the figures in the report's table</summary>
+
+<p>In Table 4 of the report, of the 22 decisions in this fire, 8 involved consciously comparing options, 4 involved constructing new options, and 10 involved matching to a pattern. The compared decisions alone come to about 36%, and adding the constructed ones brings the total to about 55%. Neither matches the 59% in the text. The report does not say how the 59% was counted.</p>
+</details>
+
+<p>From this work, Klein developed the recognition-primed decision model. Recognizing a situation as a particular pattern brings four things into view together. These are plausible goals, important cues, what is likely to happen next, and the action usually taken.</p>
+<p>A first option emerges from this. If time allows, the option is tried out mentally. If it looks unlikely to work, the option is revised or the next one is considered. This way of deciding involves checking options one at a time without comparing them with one another. The search is for an option that works, rather than the best one.</p>
+<p>Klein writes that the way the situation is recognized prompts the decision, but recognition alone does not determine it completely. Klein makes clear that this is not a claim that there is a best way to decide. Approaches based on recognition and those based on analysis each have their own function.</p>
+<p>In the 1993 book <em>Decision Making in Action</em>, which includes this chapter by Klein, Judith Orasanu and Terry Connolly wrote that earlier research had devoted most of its energy to one part of decision-making. They call it the “decision event.”</p>
+<p>This is the point at which the decision-maker surveys a fixed set of options, weighs the outcomes and chooses. They also write that in natural settings, making a decision is usually a means of achieving a broader goal, rather than an end in itself. This line of research is called naturalistic decision-making.</p>
+<p><a id="dm-two-conditions"></a>Does deciding by recognizing patterns from experience always lead to the right judgment? In 2009, Kahneman and Klein wrote together about how far their views overlapped. They conclude that two things are needed for skilled intuition to develop. One is a sufficiently regular environment with a stable relationship between cues and outcomes. The other is ample opportunity to practice learning those cues. They give medicine and firefighting as examples of fairly regular environments. Cues that a building is likely to collapse may be present early on. This gives grounds for trusting an experienced commander's intuition about the building. By contrast, they write that, to a good approximation, predictions of the future prices of individual stocks and long-term forecasts of political events are made in environments with zero regularity. Any publicly available cue that could predict a stock's price movements is already reflected in the price. They also write that how confident someone feels is no reliable indication of whether their judgment is correct. For a definition of intuition, they quote a passage Simon wrote in 1992: “The situation has provided a cue; this cue has given the expert access to information stored in memory” and “Intuition is nothing more and nothing less than recognition.”</p>
+<details class="acc"><summary>More — key sentences in the original texts and a redefinition of decision-making</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">How rarely options were compared</td>
+<td data-label="What it says">“In an analysis of 156 decision points, we found that in only 28 was more than one option even identified. In only 16 did the FGC report doing any relative evaluation” (Klein et al. 1988, p.17)</td>
+</tr>
+<tr>
+<td data-label="Item">No sense of making a decision (cases of matching to a pattern)</td>
+<td data-label="What it says">“the FGCs were clear that they were not aware of other options. That is why they did not feel that they were making decisions.” (Klein et al. 1988, p.12)</td>
+</tr>
+<tr>
+<td data-label="Item">Almost no instances of the laboratory pattern</td>
+<td data-label="What it says">“we found virtually no instances of the standard laboratory paradigm for decision making: conscious and deliberate selection of one alternative from several” (Klein et al. 1988, p.11)</td>
+</tr>
+<tr>
+<td data-label="Item">What prompts a decision</td>
+<td data-label="What it says">“the decision is primed by the way the situation is recognized and not completely determined by that recognition” (Klein 1993, p.140)</td>
+</tr>
+<tr>
+<td data-label="Item">No single best way to decide</td>
+<td data-label="What it says">“I am not proposing that there is a best decision strategy. Both recognitional and analytical approaches have their functions.” (Klein 1993, p.146)</td>
+</tr>
+<tr>
+<td data-label="Item">A decision as a means</td>
+<td data-label="What it says">“In natural settings, making a decision is not an end in itself. Usually it is a means to achieving a broader goal.” (Orasanu and Connolly 1993, p.6)</td>
+</tr>
+<tr>
+<td data-label="Item">Two conditions</td>
+<td data-label="What it says">“Two conditions must be satisfied for skilled intuition to develop: an environment of sufficiently high validity and adequate opportunity to practice the skill.” (Kahneman and Klein 2009, p.520)</td>
+</tr>
+<tr>
+<td data-label="Item">An environment with zero regularity</td>
+<td data-label="What it says">“To a good approximation, predictions of the future value of individual stocks and long-term forecasts of political events are made in a zero-validity environment.” (Kahneman and Klein 2009, p.524)</td>
+</tr>
+<tr>
+<td data-label="Item">Intuition is recognition</td>
+<td data-label="What it says">“Intuition is nothing more and nothing less than recognition.” (Simon 1992, p.155)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>In the same book, Raanan Lipshitz writes that the decision to act has traditionally been defined as choosing among alternatives. Lipshitz then proposes considering a definition of a decision as the enactment of an argument for action of the form “Do 'A' because 'R'” (1993, pp.172・180). Orasanu and Connolly list eight features of decisions in natural settings. They themselves point out that these eight fall short of a strict definition (1993, pp.7・10). Klein lists situations in which an analytical approach is more likely to be used. These include cases where the data are abstract, there are many combinations, interests conflict, or there is strong pressure to justify the action chosen (1993, p.146).</p>
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: Darwin's notes on marriage = Cambridge University Library DAR 210.8:2 (full text checked against the <a href="https://www.darwinproject.ac.uk/tags/about-darwin/family-life/darwin-marriage">transcription by the Darwin Correspondence Project</a>. Originally Appendix IV of volume 2 of <em>The Correspondence of Charles Darwin</em>. The editors estimate the date as July 1838. In the Japanese original, the translation is by Claude). <a href="https://doi.org/10.21236/ADA199492">Klein, Calderwood &amp; Clinton-Cirocco (1988)</a> <em>Rapid Decision Making on the Fire Ground</em>, ARI Technical Report 796, U.S. Army Research Institute (full text checked against the <a href="https://web.archive.org/web/20240216151226/https://apps.dtic.mil/sti/pdfs/ADA199492.pdf">Wayback Machine record of the PDF from the public agency DTIC</a>. The report was approved for public release. Abstract page and pp.9・11–13・17–19・26–27). Klein, G. A. (1993) "A recognition-primed decision (RPD) model of rapid decision making" (pp.138–147), Orasanu, J. &amp; Connolly, T. (1993) "The reinvention of decision making" (pp.3–20), Lipshitz, R. (1993) "Decision making as argument-driven action" (pp.172–181), all in Klein, Orasanu, Calderwood &amp; Zsambok (Eds.) <em>Decision Making in Action: Models and Methods</em>, Ablex (full text checked against the <a href="https://www.shadowboxtraining.com/wp-content/uploads/2024/09/Klein-et-al-1993-Decision-Making-in-Action-Models-and-Methods.pdf">PDF of the book on the website of ShadowBox, the company of one of the editors, Klein</a>). <a href="https://doi.org/10.1037/a0016755">Kahneman &amp; Klein (2009)</a> "Conditions for intuitive expertise: A failure to disagree", <em>American Psychologist</em> 64(6), 515–526 (full text checked against a <a href="https://www.pef.uni-lj.si/wp-content/uploads/2026/05/Kahneman_Klein_2009_Conditions-for-Intuitive-Expertise_A-Failure-to-disagree_Am_Psi.pdf">copy of the journal pages on the University of Ljubljana website</a>. Rights unchecked. pp.515–516・519–520・523–525). <a href="https://doi.org/10.1111/j.1467-9280.1992.tb00017.x">Simon, H. A. (1992)</a> "What is an 'explanation' of behavior?", <em>Psychological Science</em> 3(3), 150–161 (the passage on p.155 checked against the <a href="https://web.archive.org/web/20220326165500/https://home.csulb.edu/~cwallis/382/readings/482/simon%20What%20is.pdf">Wayback Machine record of a copy of the journal pages on a course page at California State University, Long Beach</a>. A copy for classroom use. Rights unchecked). In the Japanese original, the translations are by Claude.</p>
+</details>
+
+</div></details><details class="sec" id="do-emotions-and-the-body-help-with-decision-making"><summary><h2 class="sec-h2">Do emotions and the body help with decision-making?</h2></summary><div class="secbody">
+<p><a id="dm-emotion"></a>Does holding emotions in check and thinking calmly lead to good decisions? From observations of people with brain damage, the neuroscientist Antonio Damasio offered another way of looking at this question. In a 1996 paper, Damasio wrote about patients with damage to the ventromedial region of the frontal lobe.</p>
+<p>Their intelligence, language, basic working memory and knowledge of social life were all intact. Yet their ability to make decisions in daily life and in dealings with others was impaired. Their emotions and feelings were impaired at the same time. In the same paper, Damasio sums up the somatic marker hypothesis as follows.</p>
+<p>Thinking of an option brings up a signal of a bodily state that was linked in the past to the outcome of that option. The state may be an actual bodily response or a representation of it in the brain. The hypothesis is that this signal helps narrow the range of options to a size that a logic-based analysis of costs and benefits can handle.</p>
+<p>The signal may or may not enter conscious awareness. Damasio writes that without a marker, options and outcomes become nearly equal, and decision-making becomes slow and prone to error.</p>
+<p>The Iowa Gambling Task is well known as an experiment supporting this hypothesis. Participants draw cards one at a time from four decks. Two decks offer large gains per card but occasionally carry large penalties. Continued draws from them lead to losses. The other two decks offer smaller gains and smaller penalties. Continued draws from them lead to gains.</p>
+<p>In a 2005 paper, Bechara, Damasio and their colleagues describe their 1997 experiment as follows. As healthy participants considered drawing from a risky deck, their skin began to show an electrical response before they made their choice. They began to favor the profitable decks before they were fully conscious of how things stood. Patients with ventromedial damage showed no such response.</p>
+<p>This reading of the experiment drew strong objections. In 2004, Tiago Maia and James McClelland reported that when participants were questioned in detail about what they knew, they could state the profitable strategy more reliably than they could act on it.</p>
+<p>They write that there is no need to invoke unconscious somatic markers. In 2005, Bechara, Damasio and their colleagues replied that the heart of the hypothesis is not that unconscious processes decide where there is no knowledge, but that signals linked to emotion help cognitive processes even when they are not conscious. They also write that the main evidence for the hypothesis comes from studies of patients whose intelligence was intact and whose emotions were impaired, rather than from the task.</p>
+<p>In a 2006 review, Barnaby Dunn and colleagues write that they can no longer confidently support the claim that unconscious markers guide decisions early in the task. They conclude that none of their reservations disprove the hypothesis. The reservations only show that other evidence needs to be gathered to support it.</p>
+<p>Psychology and behavioral economics also saw the emergence of accounts of decision-making that included emotion. In 2001, George Loewenstein and colleagues wrote that emotional responses to risk can diverge from cognitive assessments of the same risk because different factors determine them.</p>
+<p>Their hypothesis is that when the two diverge, immediate bodily responses such as fear or anxiety often drive behavior. Loewenstein and colleagues write that behavior driven by emotion in this way often appears poorly adapted to the situation. They give an example.</p>
+<p>When a car skids sideways, fear can cause the driver to slam on the brakes instead of steering into the skid. In a 2005 paper, Paul Slovic and colleagues call reliance on a feeling of good or bad the “affect heuristic.” They write that in this model, feeling precedes and guides judgments of risk and benefit.</p>
+<p>They also write that feeling is essential to rational action, though relying on the affect heuristic can lead to mistakes. In a 2015 review, Jennifer Lerner and colleagues sum up about 35 years of research. They conclude that emotions are powerful, pervasive and predictable drivers of decision-making, sometimes harmful and sometimes beneficial.</p>
+<details class="acc"><summary>More — key sentences in the original texts and the exchange of objections and replies</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">Narrowing the range</td>
+<td data-label="What it says">“somatic markers normally help constrain the decision-making space by making that space manageable for logic-based, cost-benefit analyses” (Damasio 1996, p.1415)</td>
+</tr>
+<tr>
+<td data-label="Item">Without a marker</td>
+<td data-label="What it says">“In the absence of a somatic marker, options and outcomes become virtually equalized” (Damasio 1996, p.1415)</td>
+</tr>
+<tr>
+<td data-label="Item">Decisions without feeling</td>
+<td data-label="What it says">Damasio writes that a number of daily decisions undoubtedly proceed without feeling. Damasio goes on to say that bodily states still arise and simply go unnoticed (1996, p.1416)</td>
+</tr>
+<tr>
+<td data-label="Item">No need for markers</td>
+<td data-label="What it says">“there is no need to appeal to nonconscious somatic markers” (Maia and McClelland 2004, p.16075)</td>
+</tr>
+<tr>
+<td data-label="Item">The heart of the hypothesis</td>
+<td data-label="What it says">“emotion-related signals assist cognitive processes even when they are non-conscious” (Bechara et al. 2005, p.159)</td>
+</tr>
+<tr>
+<td data-label="Item">Not a refutation</td>
+<td data-label="What it says">“none of these reservations falsify the SMH; they just suggest that other sources of evidence need to be gathered to support it” (Dunn et al. 2006, manuscript p.57)</td>
+</tr>
+<tr>
+<td data-label="Item">Hitting the brakes</td>
+<td data-label="What it says">“Fear causes us to slam on the brakes instead of steering into the skid” (Loewenstein et al. 2001, page 5/44 of the copy)</td>
+</tr>
+<tr>
+<td data-label="Item">Feeling comes before judgment</td>
+<td data-label="What it says">“affect comes prior to, and directs, judgments of risk and benefit” (Slovic et al. 2005, manuscript p.8)</td>
+</tr>
+<tr>
+<td data-label="Item">Driving force</td>
+<td data-label="What it says">“emotions constitute potent, pervasive, predictable, sometimes harmful and sometimes beneficial drivers of decision making” (Lerner et al. 2015, p.33.1)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>Damasio makes clear that this paper leaves aside the conditions of patients with damage outside the ventromedial region. Damasio cautions against treating the hypothesis as a general theory of how the prefrontal cortex works (1996, p.1414). Maia and McClelland also write that it remains an open question whether participants actually acted on the knowledge they consciously held at the time they made their choices (2004, p.16079).</p>
+<p>Loewenstein and colleagues deliberately replace the word “decision” with “behavior” in their diagram. They write that slamming on the brakes in a panic or being unable to leave home because of agoraphobia hardly seems like a decision in the ordinary sense (page 7/44 of the copy). Lerner and colleagues distinguish emotions arising from the decision at hand, such as fear of losing money when choosing an investment, from emotions carried over from unrelated situations (pp.33.4–33.5).</p>
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: <a href="https://doi.org/10.1098/rstb.1996.0125">Damasio, A. R. (1996)</a> "The somatic marker hypothesis and the possible functions of the prefrontal cortex", <em>Philosophical Transactions of the Royal Society B</em> 351, 1413–1420 (full text checked against the Wayback Machine record of the publisher's version. pp.1413–1418. The procedure for the task follows the description on pp.1417–1418). <a href="https://doi.org/10.1073/pnas.0406666101">Maia &amp; McClelland (2004)</a> "A reexamination of the evidence for the somatic marker hypothesis: What participants really know in the Iowa gambling task", <em>PNAS</em> 101(45), 16075–16080 (full text checked against the <a href="https://web.archive.org/web/20231017013253/https://www.pnas.org/doi/pdf/10.1073/pnas.0406666101">Wayback Machine record of the publisher's version</a>. pp.16075・16079). Bechara, Damasio, Tranel &amp; Damasio (2005) "The Iowa Gambling Task and the somatic marker hypothesis: some questions and answers", <em>Trends in Cognitive Sciences</em> 9(4), 159–162 (full text checked against the <a href="https://stanford.edu/~jlmcc/papers/BecharaEtAl05_TiCS.pdf">publisher's typeset version on McClelland's Stanford University page</a>. pp.159–162. The account of the electrical response in healthy participants' skin comes from Box 1, where the authors describe their 1997 experiment). <a href="https://doi.org/10.1016/j.neubiorev.2005.07.001">Dunn, Dalgleish &amp; Lawrence (2006)</a> "The somatic marker hypothesis: A critical evaluation", <em>Neuroscience &amp; Biobehavioral Reviews</em> 30(2), 239–271 (full text checked against the <a href="https://www.mrc-cbu.cam.ac.uk/personal/tim.dalgleish/dunnsmhreview.pdf">authors' manuscript on Dalgleish's page at the research institute in Cambridge</a>. Page numbers are those of the manuscript. pp.2・17・57). <a href="https://doi.org/10.1037/0033-2909.127.2.267">Loewenstein, Weber, Hsee &amp; Welch (2001)</a> "Risk as feelings", <em>Psychological Bulletin</em> 127(2), 267–286 (full text checked against the <a href="https://web.archive.org/web/20240410233305/https://business.columbia.edu/sites/default/files-efs/imce-uploads/CDS/Risk%20as%20Feelings.PDF">Wayback Machine record of a copy at a research center of Columbia Business School</a>. Page numbers are those of the copy). Slovic, Peters, Finucane &amp; MacGregor (2005) "Affect, risk, and decision making", <em>Health Psychology</em> 24(4S) (full text checked against the <a href="https://web.archive.org/web/20220123051411/https://scholarsbank.uoregon.edu/xmlui/bitstream/handle/1794/22607/Slovic_538.pdf">Wayback Machine record of the authors' manuscript in the University of Oregon institutional repository</a>. Page numbers are those of the manuscript. pp.3・6・8・12). <a href="https://doi.org/10.1146/annurev-psych-010213-115043">Lerner, Li, Valdesolo &amp; Kassam (2015)</a> "Emotion and decision making", <em>Annual Review of Psychology</em> 66, 799–823 (full text checked against the <a href="https://web.archive.org/web/20170812171758/http://scholar.harvard.edu/files/jenniferlerner/files/annual_review_emotion_and_decision_making_combined.pdf">Wayback Machine record of the version on Lerner's Harvard University page</a>. Page numbers are those of the early online release. pp.33.1–33.5). In the Japanese original, the translations are by Claude.</p>
+</details>
+
+
+
+</div></details><div class="reader-part" id="part-3"><p class="reader-part__no">Part 3</p><p class="reader-part__title">How do decisions arise within organizations?</p></div><details class="sec" id="three-ways-of-explaining-the-same-decision"><summary><h2 class="sec-h2">Three ways of explaining the same decision</h2></summary><div class="secbody">
+<p><a id="dm-allison"></a>News reports that a country has decided something describe the country as if it were a single person, as in “The United States chose to …” This can be read as saying that the country had a purpose and made a choice after weighing the gains and losses. The political scientist Graham Allison questioned this reading using the 1962 Cuban Missile Crisis as an example.</p>
+<p>Allison gives three new explanations of the decision the United States made in response to the Soviet Union's placement of missiles in Cuba. Each takes a different view, or model, of the decision to impose a naval blockade to stop ships carrying offensive weapons to Cuba.</p>
+<p>In a paper published by RAND in 1968, Allison writes that the maker of government policy is a collection of large organizations and political actors, rather than a single rational decision-maker.</p>
+<p>The first model, rational policy, treats the government as a single rational chooser. It explains an action as a choice made in light of a purpose. The second model, organization process, explains what appears to be a choice as the output of large organizations operating according to established patterns of behavior.</p>
+<p>The third model, bureaucratic politics, explains what happened as the outcome of overlapping bargaining games among actors within the government. It treats what happened as neither a choice nor an output. Allison writes that on this third reading, the decision Kennedy announced to the world on October 22 emerged from a mixture of misperception, miscommunication, misinformation, bargaining and pushing and pulling.</p>
+<p>Allison writes that the three models are not mutually exclusive, but that most analysts think mainly in terms of one model, and that the explanation changes with the model used.</p>
+<details class="acc"><summary>More — key sentences in the original texts</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">A collection of organizations and actors</td>
+<td data-label="What it says">“the maker of governmental policy is not a rational, unitary decisionmaker but rather a conglomerate of large organizations and political actors” (p.2)</td>
+</tr>
+<tr>
+<td data-label="Item">Organizational output</td>
+<td data-label="What it says">“what the rational policy model analyst categorizes as "acts" and "choices" are instead outputs of large organizations functioning according to standard patterns of behavior” (p.3)</td>
+</tr>
+<tr>
+<td data-label="Item">The outcome of bargaining</td>
+<td data-label="What it says">What happened is viewed “neither as choices nor as outputs” but as the outcome of overlapping bargaining games among actors arranged in a hierarchy within the government (p.3)</td>
+</tr>
+<tr>
+<td data-label="Item">Which model?</td>
+<td data-label="What it says">“Which model an analyst employs does make a difference.” (p.56)</td>
+</tr>
+<tr>
+<td data-label="Item">The decision to impose a blockade</td>
+<td data-label="What it says">“the decision which Kennedy announced to the world on Tuesday evening, October 22, emerged -- part resultant and part result, a melange of misperception, miscommunication, misinformation, bargaining, pulling, hauling, and spurring” (p.55)<br>(October 22, 1962 was a Monday. The day of the week is given as in the original.)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: Allison, G. T. (1968) <em>Conceptual Models and the Cuban Missile Crisis: Rational Policy, Organization Process, and Bureaucratic Politics</em>, RAND P-3919 (full text checked by reading the page images in the <a href="https://web.archive.org/web/20130309221704/http://www.rand.org/content/dam/rand/pubs/papers/2008/P3919.pdf">RAND PDF preserved by the Wayback Machine</a>. pp.2–3・55–56. The names of the three models follow the title). A paper with the same main title and no subtitle appeared in <a href="https://doi.org/10.2307/1954423"><em>American Political Science Review</em> 63(3), 1969</a> (the wording and page numbers may differ, so this page cites the 1968 version). In the Japanese original, the translations are by Claude.</p>
+</details>
+
+</div></details><details class="sec" id="organizations-where-problems-and-solutions-flow-separately"><summary><h2 class="sec-h2">Organizations where problems and solutions flow separately</h2></summary><div class="secbody">
+<p><a id="dm-garbage"></a>When something is decided in a meeting, the sequence that often comes to mind is probably this. First there is a problem, then solutions are compared, and finally the best proposal is chosen.</p>
+<p>In a 1972 paper, Michael Cohen, James March and Johan Olsen offered a different picture based on their study of universities. The three call organizations where preferences are unclear, the means are poorly understood and participants come and go “organized anarchies.”</p>
+<p>They write that such organizations discover preferences through action more than they act on the basis of preferences. From this viewpoint, an organization looks like a collection of choices looking for problems, issues and feelings looking for a place to be aired, solutions looking for issues to which they might be the answer, and decision makers looking for work.</p>
+<p>The name garbage can comes from the following idea. The three wrote that a choice opportunity can be seen as a garbage can into which participants dump problems and solutions as they arise.</p>
+<p>What goes into any one can depends on such things as what cans are available, what labels they carry and what is being generated at the time. The three described a decision as the outcome or interpretation of several relatively independent streams of problems, solutions, participants and choice opportunities.</p>
+<p>They then turned this into a computer simulation. Decisions can be made in three ways. A decision is made by solving a problem (resolution), before a problem becomes attached to the choice (oversight), or after the problem has moved to another choice opportunity (flight).</p>
+<p>In the simulation, deciding by solving a problem was not the most common way except under conditions where flight was severely restricted and under a few conditions where the load was light. The results also showed that the more important a choice was, the more likely it was to be made by oversight or flight.</p>
+<p>The three write that the process looks pathological when measured against a normative model of rational choice, but that this yardstick is not appropriate. In their conclusion, they acknowledge that the garbage can process clearly does not solve problems well.</p>
+<p>They go on to write that the process allows choices to be made and problems to be solved even in organizations where goals are ambiguous and in conflict, problems come and go without being well understood, and decision-makers are distracted by other things.</p>
+<p>Guido Fioretti and Alessandro Lomi later rebuilt the model. They confirmed the main findings and wrote that some of the results arose from the way the computations were set up in 1972.</p>
+<details class="acc"><summary>More — key sentences in the original texts</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">Discovering preferences through action</td>
+<td data-label="What it says">An organized anarchy “discovers preferences through action more than it acts on the basis of preferences” (p.1)</td>
+</tr>
+<tr>
+<td data-label="Item">What an organization is</td>
+<td data-label="What it says">“an organization is a collection of choices looking for problems, issues and feelings looking for decision situations in which they might be aired, solutions looking for issues to which they might be the answer, and decision makers looking for work” (p.2)</td>
+</tr>
+<tr>
+<td data-label="Item">The garbage can</td>
+<td data-label="What it says">“one can view a choice opportunity as a garbage can into which various kinds of problems and solutions are dumped by participants as they are generated” (p.2)</td>
+</tr>
+<tr>
+<td data-label="Item">What a decision is</td>
+<td data-label="What it says">“a decision is an outcome or interpretation of several relatively independent streams within an organization” (pp.2–3)</td>
+</tr>
+<tr>
+<td data-label="Item">Resolution is not the most common way</td>
+<td data-label="What it says">“resolution of problems as a style for making decisions is not the most common style, except under conditions where flight is severely restricted (for instance, specialized access) or a few conditions under light load” (p.9)<br>(“Specialized access” is a structure in which each problem can enter only one choice opportunity.)</td>
+</tr>
+<tr>
+<td data-label="Item">The yardstick does not fit</td>
+<td data-label="What it says">“Measured against a conventional normative model of rational choice, the garbage can process does appear pathological, but such standards are not really appropriate.” (p.16)</td>
+</tr>
+<tr>
+<td data-label="Item">Making it possible to choose</td>
+<td data-label="What it says">“It is clear that the garbage can process does not resolve problems well. But it does enable choices to be made and problems resolved, even when the organization is plagued with goal ambiguity and conflict” (p.16)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: Cohen, M. D., March, J. G. &amp; Olsen, J. P. (1972) "A Garbage Can Model of Organizational Choice", <em>Administrative Science Quarterly</em> 17(1), 1–25 (<a href="https://www.jstor.org/stable/2392088">JSTOR 2392088</a>. Full text checked against <a href="https://innovation.disi.unitn.it/ibict/2019/readings/suggested/05%20March%20%E2%80%94%20Garbage%20Can%20Decisions.pdf">a copy of the journal pages on a University of Trento course page</a>. This is a copy for classroom use. Rights have not been checked. pp.1–3・8–11・16). Fioretti, G. &amp; Lomi, A. (2008) "An Agent-Based Representation of the Garbage Can Model of Organizational Choice", <em>Journal of Artificial Societies and Social Simulation</em> 11(1), 1 (full text checked against <a href="https://www.jasss.org/11/1/1.html">the version published online by the journal</a>). In the Japanese original, the translations are by Claude.</p>
+</details>
+
+</div></details><details class="sec" id="what-comes-before-and-lies-outside-the-act-of-choosing"><summary><h2 class="sec-h2">What comes before and lies outside the act of choosing</h2></summary><div class="secbody">
+<p><a id="dm-beyond"></a>When a decision turns out badly, a question that sometimes comes up in hindsight is whether the options were compared poorly. The three studies in this chapter looked at what comes before and lies outside the moment of comparison.</p>
+<p>In a 1976 paper, Mintzberg and colleagues analyzed 25 strategic decision processes that teams of students had reconstructed by going into organizations and interviewing those involved after the decision or near the end of the process. These were unstructured decisions with no procedure laid down in advance.</p>
+<p>They showed that even these decisions have three phases, identification, development and selection. They write, however, that it makes sense to distinguish the phases but not to assume a simple sequence between them. The chapter “<a href="#dm-words">What has the term decision-making referred to?</a>” looked at how this paper defined a decision as “a specific commitment to action.”</p>
+<p>James March and Johan Olsen set out another way of acting alongside the view that choices are made by estimating consequences. In the logic of consequences, people ask what the options are, what matters to them and what consequences each option would have for what matters to them. They choose the best option.</p>
+<p>In the logic of appropriateness, people act by answering three questions. What kind of a situation is this? What kind of a person am I? What does a person such as I do in a situation such as this? The two authors point out that rules considered appropriate offer no guarantee of technical efficiency or moral acceptability.</p>
+<p>In a 2004 working paper, the two write that treating either logic as a special case of the other is unsatisfactory because it erases the difference between them.</p>
+<p>As a possibly more promising approach, they distinguish the two logics by how clearly each indicates what to do. They propose the hypothesis that the clearer logic prevails over the less clear one and guides action.</p>
+<p>In a 1993 paper, Karl Weick wrote that most organizational analyses begin and end with decision-making, but that dissatisfaction with this orthodoxy was growing. Weick analyzed a wildfire that broke out in Mann Gulch in the United States in 1949. Of the firefighters who parachuted in and others at the scene, 13 died.</p>
+<p>The crew leader shouted for the men to drop their tools. The leader then set a fire and ordered them to lie down in the burned area. No one obeyed. Weick asks what the crew members would become if they dropped their tools. Weick writes that organizations can be good at decision-making and still falter because of deficient sensemaking.</p>
+<p>Weick draws a contrast between the two worlds. The world of decision-making is built from clear questions and clear answers that attempt to remove ignorance. The world of sensemaking is built from vague questions, muddy answers and negotiated agreements that attempt to reduce confusion.</p>
+<details class="acc"><summary>More — key sentences in the original texts</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">The sequence is not simple</td>
+<td data-label="What it says">“We find logic in delineating distinct phases of the strategic decision process, but not in postulating a simple sequential relationship between them.” (Mintzberg et al. 1976, p.252)</td>
+</tr>
+<tr>
+<td data-label="Item">Three questions</td>
+<td data-label="What it says">“What kind of a situation is this? What kind of a person am I? What does a person such as I do in a situation such as this” (March and Olsen 2004, p.4)</td>
+</tr>
+<tr>
+<td data-label="Item">A clear logic</td>
+<td data-label="What it says">“a clear logic will dominate a less clear logic” (March and Olsen 2004, p.20)<br>(The clear logic takes the lead in guiding action.)</td>
+</tr>
+<tr>
+<td data-label="Item">Dissatisfaction with the orthodoxy</td>
+<td data-label="What it says">“Although most organizational analyses begin and end with decision making, there is growing dissatisfaction with this orthodoxy.” (Weick 1993, reprint p.6)</td>
+</tr>
+<tr>
+<td data-label="Item">Deficient sensemaking</td>
+<td data-label="What it says">“organizations can be good at decision making and still falter. They falter because of deficient sensemaking.” (Weick 1993, reprint p.8)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>In the Mann Gulch fire, the crew leader set a fire in what looked like the middle of the escape route. The leader survived by lying down in the burned area (Weick 1993, reprint pp.7・9). Weick's reading of this case is also summarized in the <a href="https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D22-business-management.md">record of the exploration of creation in management studies</a> (in Japanese).</p>
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: <a href="https://doi.org/10.2307/2392045">Mintzberg, Raisinghani &amp; Théorêt (1976)</a> (full text checked against <a href="https://mintzberg.org/sites/default/files/article/download/hm_the_structure_of_unstructured_decision_processes.pdf">a copy of the journal pages on the author's website</a>. pp.246・248・252). March, J. G. &amp; Olsen, J. P. (2004) <em>The logic of appropriateness</em>, ARENA Working Paper 04/09, University of Oslo (full text checked against <a href="https://web.archive.org/web/20171215112311/http://www.sv.uio.no/arena/english/research/publications/arena-working-papers/2001-2010/2004/wp04_9.pdf">the Wayback record of the PDF made available by the research institute at the University of Oslo</a>. pp.2–5・20). <a href="https://doi.org/10.2307/2393339">Weick, K. E. (1993)</a> "The collapse of sensemaking in organizations: The Mann Gulch disaster", <em>Administrative Science Quarterly</em> 38(4), 628–652 (full text checked against <a href="https://alnap.org/documents/12477/The_Collapse_of_Sensemaking_in_Organizations_The_Mann_Gulch.pdf">the ALNAP reprint</a>. Page numbers refer to the PDF of the reprint. pp.2・6–9). In the Japanese original, the translations are by Claude.</p>
+</details>
+
+
+
+</div></details><div class="reader-part" id="part-4"><p class="reader-part__no">Part 4</p><p class="reader-part__title">The many facets of decision-making</p></div><details class="sec" id="the-many-facets-of-decision-making"><summary><h2 class="sec-h2">The many facets of decision-making</h2></summary><div class="secbody">
+<p><a id="dm-faces"></a>The following table arranges the theories covered so far by what each has taken decision-making to be. The arrangement is Claude's. The authors did not divide up their own theories this way. The first five rows look at what a single decision-maker does when deciding. The last two rows look at decisions in the context of organizations and situations.</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">Choosing</td>
+<td data-label="What it covers">Dictionaries and theories of rational choice see decision-making as choosing one option from among several. The yardstick is expected utility, calculated by multiplying the probability of each outcome by its value and adding the products (Bernoulli, Ramsey, Savage). There are situations where people who have thought carefully do not follow this yardstick. The preference for security near certainty and the ambiguity of the information play a part (Allais, Ellsberg)</td>
+</tr>
+<tr>
+<td data-label="Item">Searching and stopping</td>
+<td data-label="What it covers">Simon sees a search for options before the choice is made. The search stops when something good enough is found. Which simplification fits also depends on the structure of the environment (Simon, Gigerenzer)</td>
+</tr>
+<tr>
+<td data-label="Item">Framing and estimating</td>
+<td data-label="What it covers">The person choosing frames the problem and estimates gains and losses relative to a reference point. The frame shifts with the wording, and estimates of probability rely on shortcuts in judgment (Kahneman and Tversky). One view is that most judgments are made by the fast workings of intuition and that the slower workings usually keep only a loose watch over them (Kahneman). There is also criticism that grouping various features into two general systems is too simple (Evans) and that labels for shortcuts in judgment take the place of explanations of the process (Gigerenzer)</td>
+</tr>
+<tr>
+<td data-label="Item">Recognizing and trying out</td>
+<td data-label="What it covers">Experienced people tend to recognize the pattern of a situation, take the first option that comes to mind and try it out mentally if necessary, rather than compare options. Whether their intuition is right depends on the regularity of the environment and opportunities to learn (Klein, Kahneman and Klein)</td>
+</tr>
+<tr>
+<td data-label="Item">Being supported by the body and emotions</td>
+<td data-label="What it covers">One hypothesis is that signals from bodily states and emotions narrow down the options and guide judgment. How much of this work is done by signals outside awareness is disputed (Damasio, critiques of that hypothesis, Loewenstein, Slovic, Lerner)</td>
+</tr>
+<tr>
+<td data-label="Item">Emerging from an organization</td>
+<td data-label="What it covers">Decisions also appear as outputs of organizational procedures, outcomes of bargaining among the actors, or points where streams of problems, solutions, people and opportunities come together (Allison, Cohen, March and Olsen)</td>
+</tr>
+<tr>
+<td data-label="Item">Before and outside the act of choosing</td>
+<td data-label="What it covers">Noticing a problem and arriving at a commitment to action (usually a commitment of resources), acting in light of who one is, and making sense of what is happening (Mintzberg et al., March and Olsen, Weick)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>This brings the discussion back to the three questions at the beginning. To the question of what it means to make a decision, dictionaries and theories of rational choice have answered that it means choosing one option from among several. To the question of how people actually decide, the research in the second through fifth rows adds searching and stopping, framing and estimating, recognizing and trying out, and being supported by the body and emotions.</p>
+<p>To the question of what happens inside organizations, the research in the last two rows points to procedures, bargaining and the coming together of streams, as well as the workings that come before and lie outside the act of choosing. The scope of inquiry has widened from the moment of choice to what comes before and after it, and toward the body, the organization and the situation.</p>
+<p>Even so, none of the rows erases any of the others. Simon took the yardstick of expected utility as a starting point and tried to replace it. Kahneman and Tversky took the rational-agent model as the main source of their null hypotheses (see the chapter “<a href="#dm-two-modes">Fast judgments and slow judgments</a>”).</p>
+<p>The authors of the garbage can model also write that the process they described occurs precisely when the assumptions of the usual rational model are not met. Later theories keep earlier ones as yardsticks for measurement or as starting points for thinking.</p>
+</div></details><details class="sec" id="applied-to-the-five-stages-of-creation" open><summary><h2 class="sec-h2">Applied to the five stages of creation</h2></summary><div class="secbody">
+
+
+<p>On hold. How decision-making fits the stages may vary depending on whether the focus is only on the act of choosing or on the process from the point of noticing.</p>
+</div></details><details class="sec" id="where-does-decision-making-appear-on-this-site" open><summary><h2 class="sec-h2">Where does decision-making appear on this site?</h2></summary><div class="secbody">
+
+
+<p><a id="dm-site"></a>So far, decision-making appears in the following places.</p>
+<ul>
+<li>“<a href="ldd-input-en.html#ldd-use">Love-Driven Development: Arranging the Input</a>” covers the situation of deciding whether to use an idea one has been handed.</li>
+<li>“<a href="holding-en.html">What Is Holding (Hōji)?</a>” covers keeping a question open without deciding.</li>
+<li>“<a href="judgment-en.html#jd-definition">What Is Judgment?</a>” looks at judgment as another way of talking about decision-making and design.</li>
+<li>“<a href="judgment-ai-era-en.html">Judgment in the Age of AI</a>” looks at how choosing one proposal when AI offers several is connected with revisiting how the request is made and how the choice is made.</li>
+</ul>
+<p><a id="dm-circle"></a>A provisional analogy for deciding that uses a circle and high school mathematics is set out separately in “<a href="decision-circle-en.html">Seeing the Act of Deciding with a Circle and Two Axes (Provisional Idea 1)</a>”. The order in which decisions are made is laid out in “<a href="decision-guide-en.html">How to Make a Decision</a>”. “<a href="decision-stopping-en.html">Connecting Five Theories of Decision-Making to the Question of When to Stop</a>” lays out how Claude read five theories in relation to the questions of when to stop looking, when to say a decision has been made and when to revisit it.</p>
+</div></details><details class="sec" id="how-to-do-it" open><summary><h2 class="sec-h2">How to do it</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>Make a decision</strong>: a person or an organization chooses one of the actions available to them.</li>
+</ul>
+<p>What to do and in what order is set out in “<a href="decision-guide-en.html">How to Make a Decision</a>”.</p>
+</div></details><details class="sec" id="how-might-it-be-received-depending-on-the-stage-of-development" open><summary><h2 class="sec-h2">How might it be received, depending on the stage of development?</h2></summary><div class="secbody">
+
+
+<p>The term decision-making may be understood in different ways depending on the stage of psychological development. The same words, “Please, you decide,” might sound like being given authority, being left to fend for oneself or being invited to think it through together. The table below pairs the descriptions of each stage in the original sources with conjectures drawn from them.</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis (Cook-Greuter) (short headings and pages)</th>
+<th>How decision-making may be received (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">Self-protective</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: Things that show one’s position of power (p.25). Time: A person of action (pp.24–25). Rules and rightness: Rules mostly followed for immediate advantage or to avoid punishment (p.25)</td>
+<td data-label="How decision-making may be received (inference)">Decision-making may be received as a matter of who holds the power. It may look like quickly taking whichever benefits oneself right now</td>
+</tr>
+<tr>
+<td data-label="Stage">Conformist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Rules and rightness: Clear instructions preferred (p.34); Not making waves (p.31). Organizations: Expecting direction from above (p.31)</td>
+<td data-label="How decision-making may be received (inference)">Decision-making may be received as something done by those above or by the rules. On being told to decide for oneself, the person may want to know first what everyone else will do</td>
+</tr>
+<tr>
+<td data-label="Stage">Expert</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Rules and rightness: One right way (pp.37–38); Doing things right (p.37). Organizations: Attention goes to detail (p.37)</td>
+<td data-label="How decision-making may be received (inference)">Decision-making may be received as producing the right answer by the right procedure. In other people's ways of deciding, the places that lack grounds may catch the eye first</td>
+</tr>
+<tr>
+<td data-label="Stage">Achiever</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Time: Proceeding by plan, and reviewing (p.42). Control and uncertainty: Control through knowledge, measurement and prediction (p.50); When in charge, deciding one-sidedly in what one sees as everyone’s interest (pp.48–49)</td>
+<td data-label="How decision-making may be received (inference)">Decision-making may be received as comparing the options in the light of a goal and taking responsibility for the result. It may seem that by investigating and measuring one can get closer to a good decision</td>
+</tr>
+<tr>
+<td data-label="Stage">Pluralist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Rules and rightness: All views seem equally valid (p.53); Many supporters of radical pluralism see every hierarchy as oppression (p.59). Anxiety and fear: Taken too far, no one steps forward to decide any more (p.59)</td>
+<td data-label="How decision-making may be received (inference)">Decision-making may be received as an occasion for checking whose voices are missing. Deciding on one thing may feel like cutting off the other ways of seeing, and it may become hard to decide</td>
+</tr>
+<tr>
+<td data-label="Stage">Strategist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Rules and rightness: Weighing several views and bringing them together (p.66). Control and uncertainty: The limits of what can be controlled (p.64). Organizations: Deciding with knowledge of the situation (p.66)</td>
+<td data-label="How decision-making may be received (inference)">Decision-making may be received as listening to a number of ways of seeing and then taking it on within a limited view of what lies ahead. Whom to involve may also be one of the things to be decided</td>
+</tr>
+<tr>
+<td data-label="Stage">Construct-aware / Ego-aware</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Control and uncertainty: Making maps that take in the whole (pp.77–78); A not-knowing that reaches everywhere (p.76); Taking apart what was just built (p.83)</td>
+<td data-label="How decision-making may be received (inference)">The way the options are lined up, and where the line is drawn for saying that something has been decided, may also look like frames made by people. Even after deciding, the person may see that not knowing remains</td>
+</tr>
+<tr>
+<td data-label="Stage">Unitive</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Feelings: A drop in the pool of life’s workings (p.88). Control and uncertainty: Not attached to goals (p.88)</td>
+<td data-label="How decision-making may be received (inference)">Decision-making may be received less as one person choosing than as one of the things that go on happening in the flow. There may be a direction one aims for, without holding fast to it</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — about the table of How "decision-making" is received</summary>
+
+<p>This table infers how the word "decision-making" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).</p>
+<p>The statements used as the basis are those on rules and being right, control and uncertainty, organizations, and so on. The original source does not directly describe how the word decision-making is received. The facet name at the head of the basis column shows which feature was used as the basis.</p>
+<p>The inference column is Claude's inference, applying the basis in the same row to decision-making. The original source has no table of this form.</p>
+<p>The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.</p>
+</details>
+
+
+
+</div></details><div class="reader-part" id="part-5"><p class="reader-part__no">Back matter</p></div><details class="sec" id="original-sources-and-reading-order"><summary><h2 class="sec-h2">Original sources and reading order</h2></summary><div class="secbody">
+<p><a id="dm-reading"></a>Copies of all these sources are available to read free of charge. Page numbers refer to the editions linked here.</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">1. Start with Simon's own account</td>
+<td data-label="What it covers">Simon's Nobel Prize lecture (1978, <a href="https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf">nobelprize.org</a>, pp.343–371). Start with pp.352–356, where Simon looks back on the path from the study of playgrounds in Milwaukee to satisficing</td>
+</tr>
+<tr>
+<td data-label="Item">2. Read about the yardstick and the counterexamples to it</td>
+<td data-label="What it covers">Allais's Nobel Prize lecture (1988, <a href="https://www.nobelprize.org/uploads/2018/06/allais-lecture.pdf">nobelprize.org</a>, about 20 pages). Start with the section on choice under uncertainty on pp.239–240. Then read Ellsberg's RAND paper (1961, <a href="https://web.archive.org/web/2018/https://www.rand.org/content/dam/rand/pubs/papers/2008/P2173.pdf">RAND PDF on Wayback</a>, 33 pages). Start with the two-urn question on pp.11–12 and Section III, which begins on p.16</td>
+</tr>
+<tr>
+<td data-label="Item">3. Read about systematic errors in judgment</td>
+<td data-label="What it covers">Tversky and Kahneman's 1981 paper (<a href="https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f24/wrap/readings/Tversky+Kahneman-framing-1981.pdf">North Carolina State University course page</a>, 6 pages, pp.453–458). The disease problem is on the first page</td>
+</tr>
+<tr>
+<td data-label="Item">4. Get an overview of their work</td>
+<td data-label="What it covers">Kahneman's 2003 paper (<a href="https://web.archive.org/web/20240312165332/https://kahneman.scholar.princeton.edu/sites/g/files/toruqf3831/files/kahneman/files/maps_bounded_rationality_dk_2003.pdf">copy on a Princeton University page</a>, 27 pages, pp.1449–1475). Start with pp.1449–1452 for the idea of a map, the two workings and the bat-and-ball question</td>
+</tr>
+<tr>
+<td data-label="Item">5. Read about situations where simple procedures work well</td>
+<td data-label="What it covers">Gigerenzer and Gaissmaier's review (2011, <a href="https://web.archive.org/web/20240725021527/https://pure.mpg.de/rest/items/item_2099042_6/component/file_2099041/content">Max Planck Society institutional repository</a>, 32 pages, pp.451–482). Start with pp.451–458 for the definition of shortcuts in judgment and ecological rationality</td>
+</tr>
+<tr>
+<td data-label="Item">6. Read about how decisions are made in the field</td>
+<td data-label="What it covers">Klein's chapter (1993, <a href="https://www.shadowboxtraining.com/wp-content/uploads/2024/09/Klein-et-al-1993-Decision-Making-in-Action-Models-and-Methods.pdf">PDF of the book on the editor's company website</a>, 10 pages, pp.138–147). The model is put together around p.140 and set against analysis on p.146. Then read Kahneman and Klein's paper (2009, <a href="https://www.pef.uni-lj.si/wp-content/uploads/2026/05/Kahneman_Klein_2009_Conditions-for-Intuitive-Expertise_A-Failure-to-disagree_Am_Psi.pdf">copy on the University of Ljubljana website</a>, 12 pages, pp.515–526). Start with the list of points on which the two agreed on pp.524–525</td>
+</tr>
+<tr>
+<td data-label="Item">7. Read about emotions</td>
+<td data-label="What it covers">Lerner et al.'s review (2015, <a href="https://web.archive.org/web/20170812171758/http://scholar.harvard.edu/files/jenniferlerner/files/annual_review_emotion_and_decision_making_combined.pdf">version on a Harvard University page</a>, 25 pages, pp.799–823). Start with the introduction and the distinctions between types of emotion on pp.33.1–33.5 in the early online version. Then read Dunn et al.'s review (<a href="https://www.mrc-cbu.cam.ac.uk/personal/tim.dalgleish/dunnsmhreview.pdf">authors' manuscript</a>)</td>
+</tr>
+<tr>
+<td data-label="Item">8. Read about organizations</td>
+<td data-label="What it covers">Allison's RAND paper (1968, <a href="https://web.archive.org/web/20130309221704/http://www.rand.org/content/dam/rand/pubs/papers/2008/P3919.pdf">RAND PDF on Wayback</a>, 56 pages of text plus notes). Start with the three propositions on pp.1–3 and the conclusion on the decision to impose a blockade on p.55. Then read Cohen, March and Olsen's paper (1972, <a href="https://innovation.disi.unitn.it/ibict/2019/readings/suggested/05%20March%20%E2%80%94%20Garbage%20Can%20Decisions.pdf">a copy of the journal pages on a University of Trento course page</a>, pp.1–25). Start with the development of the idea on pp.1–3 and the conclusion on p.16</td>
+</tr>
+<tr>
+<td data-label="Item">9. Read about what comes before and lies outside the act of choosing</td>
+<td data-label="What it covers">Mintzberg et al.'s paper (1976, <a href="https://mintzberg.org/sites/default/files/article/download/hm_the_structure_of_unstructured_decision_processes.pdf">a copy of the journal pages on the author's website</a>, 30 pages, pp.246–275). Start with the definition on p.246 and the passage on the phases on p.252. Then read Weick's paper (1993, <a href="https://alnap.org/documents/12477/The_Collapse_of_Sensemaking_in_Organizations_The_Mann_Gulch.pdf">the ALNAP reprint</a>, 25 pages, pp.628–652 in the journal). Start with pp.2–9 of the reprint for the events at Mann Gulch and the passage on the shift from decision-making to sensemaking</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="held-questions"><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+<ul>
+<li>What has to happen before it can be said that one course of action has been chosen?</li>
+<li>In the process from noticing a problem through making sense of it to committing to action, where and how does the research on the moment of choice come into play (yardsticks, systematic errors in judgment and shortcuts in judgment)?</li>
+<li>Under what environmental structures does a simple procedure such as deciding on the basis of one cue work as well as or better than an elaborate calculation that assigns weights to many cues?</li>
+<li>When signals from emotions and the body help with decision-making, how much of their work takes place outside awareness?</li>
+<li>In what situations is it helpful to explain an organization's decision as the choice of a single decision-maker, and in what situations does that explanation miss the mark?</li>
+</ul>
+<details class="acc"><summary>How the sources were checked</summary>
+
+<p>This page is a summary written by Claude after reading the original sources. Bernoulli, Ramsey and Knight were read in scans of public-domain books and journal pages. The lectures and papers by Allais, Savage and Simon, the RAND papers by Ellsberg and Allison, and the report by the National Academy of Sciences were read in editions made available by publishers, university libraries and public institutions. The psychology papers were read in versions posted by the authors, in university institutional repositories or on university pages. Page numbers refer to the respective editions. Where a paper was read in a copy of the journal pages posted on a course page, this is stated in the expandable Sources section. Dictionary definitions were read in publicly available dictionary and encyclopedia entries. The translations from French and Latin, and those from English in the Japanese original, are all by Claude.</p>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="decision-guide-en.html">How to Make a Decision</a> ・
+                <a href="decision-circle-en.html">Seeing the Act of Deciding with a Circle and Two Axes (Provisional Idea 1)</a> ・
+                <a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a> ・
+                <a href="creative-thinking-en.html">What Is Creative Thinking?</a> ・
+                <a href="anxiety-en.html">What Is Anxiety</a> ・
+                <a href="empathy-en.html">What Is Empathy</a> ・
+                <a href="decision-making.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

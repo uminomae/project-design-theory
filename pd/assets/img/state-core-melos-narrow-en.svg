@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 1186" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="img" aria-label="State transitions in Melos's mind (on the scale of a day)"><rect width="430" height="1186" fill="#ffffff"/><defs><marker id="cfmnN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="17" markerHeight="17" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e3a6e"/></marker><marker id="cfmnR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="17" markerHeight="17" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a04a2a"/></marker></defs><text x="12" y="22" font-size="17" fill="#0f172a" text-anchor="start" font-weight="700">State transitions in Melos's mind (on the scale</text>
+<text x="12" y="42" font-size="17" fill="#0f172a" text-anchor="start" font-weight="700">of a day)</text>
+<text x="12" y="61" font-size="14" fill="#334155" text-anchor="start">From top to bottom, toward the goal</text>
+<circle cx="66" cy="110" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
+<text x="66" y="102" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">As</text>
+<text x="66" y="118" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">usual</text>
+<text x="66" y="132" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700">(provisional)</text>
+<text x="120" y="88" font-size="14" fill="#334155" text-anchor="start">Current state (As-Is)</text>
+<text x="120" y="110" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">Walking and singing</text>
+<text x="120" y="131" font-size="14" fill="#334155" text-anchor="start">“I'll walk slowly”</text>
+<path d="M66,152 V210" stroke="#2e3a6e" stroke-width="6" marker-end="url(#cfmnN)"/>
+<text x="96" y="178" font-size="13" fill="#2e3a6e" text-anchor="start">Doing</text>
+<text x="136" y="178" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">Swimming, running</text>
+<text x="136" y="198" font-size="14" fill="#2e3a6e" text-anchor="start">Over the river, to the pass</text>
+<path d="M66,218 V293" stroke="#a04a2a" stroke-width="4" stroke-dasharray="9 5" marker-end="url(#cfmnR)"/>
+<text x="96" y="236" font-size="13" fill="#a04a2a" text-anchor="start">Falling</text>
+<text x="96" y="257" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">His strength gives out</text>
+<text x="96" y="276" font-size="14" fill="#a04a2a" text-anchor="start">His knees buckle</text>
+<circle cx="66" cy="336" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
+<text x="66" y="342" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700">Protecting</text>
+<text x="120" y="336" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">At the foot of the pass</text>
+<text x="120" y="357" font-size="14" fill="#334155" text-anchor="start">“Nothing matters anymore”</text>
+<path d="M66,378 V436" stroke="#2e3a6e" stroke-width="2.5" stroke-dasharray="3 5" marker-end="url(#cfmnN)"/>
+<text x="96" y="404" font-size="13" fill="#2e3a6e" text-anchor="start">Doing</text>
+<text x="136" y="404" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">Blank</text>
+<text x="136" y="424" font-size="14" fill="#2e3a6e" text-anchor="start">Dozing</text>
+<path d="M66,444 V519" stroke="#a04a2a" stroke-width="4" stroke-dasharray="9 5" marker-end="url(#cfmnR)"/>
+<text x="96" y="462" font-size="13" fill="#a04a2a" text-anchor="start">Falling</text>
+<text x="96" y="483" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">Hope arises</text>
+<text x="96" y="502" font-size="14" fill="#a04a2a" text-anchor="start">A sip of water</text>
+<circle cx="66" cy="562" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
+<text x="66" y="568" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700">Protecting</text>
+<text x="120" y="562" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">After the spring</text>
+<text x="120" y="583" font-size="14" fill="#334155" text-anchor="start">Pushes it away as a bad dream</text>
+<path d="M66,604 V662" stroke="#2e3a6e" stroke-width="6" marker-end="url(#cfmnN)"/>
+<text x="96" y="630" font-size="13" fill="#2e3a6e" text-anchor="start">Doing</text>
+<text x="136" y="630" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">Running</text>
+<text x="136" y="650" font-size="14" fill="#2e3a6e" text-anchor="start">To repay the trust</text>
+<path d="M66,670 V745" stroke="#a04a2a" stroke-width="4" stroke-dasharray="9 5" marker-end="url(#cfmnR)"/>
+<text x="96" y="688" font-size="13" fill="#a04a2a" text-anchor="start">Falling</text>
+<text x="96" y="709" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">Being drawn</text>
+<text x="96" y="728" font-size="14" fill="#a04a2a" text-anchor="start">For something larger</text>
+<circle cx="66" cy="788" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
+<text x="66" y="794" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">Holding</text>
+<text x="120" y="788" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">In the light of the setting sun</text>
+<text x="120" y="809" font-size="14" fill="#334155" text-anchor="start">“The sun hasn't set yet”</text>
+<path d="M66,830 V888" stroke="#2e3a6e" stroke-width="6" marker-end="url(#cfmnN)"/>
+<text x="96" y="856" font-size="13" fill="#2e3a6e" text-anchor="start">Doing</text>
+<text x="136" y="856" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">Confiding</text>
+<text x="136" y="876" font-size="14" fill="#2e3a6e" text-anchor="start">In his friend, at the execution ground</text>
+<path d="M66,896 V971" stroke="#a04a2a" stroke-width="6" stroke-dasharray="9 5" marker-end="url(#cfmnR)"/>
+<text x="96" y="914" font-size="13" fill="#a04a2a" text-anchor="start">Changing</text>
+<text x="96" y="935" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">The grip loosens</text>
+<text x="96" y="954" font-size="14" fill="#a04a2a" text-anchor="start">His friend accepts it</text>
+<circle cx="66" cy="1014" r="38" fill="#ffffff" stroke="#334155" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="66" y="1020" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">?</text>
+<text x="120" y="1014" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">After the execution ground</text>
+<text x="120" y="1035" font-size="14" fill="#334155" text-anchor="start">Cannot be read from the story</text>
+<rect x="12" y="1080" width="406" height="94" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+<text x="28" y="1108" font-size="15" fill="#0f172a" text-anchor="start" font-weight="700">Goal or outcome (To-Be)</text>
+<text x="28" y="1133" font-size="14.5" fill="#334155" text-anchor="start">At first: to show that good faith exists</text>
+<text x="28" y="1156" font-size="14.5" fill="#334155" text-anchor="start">Partway on: something larger</text></svg>

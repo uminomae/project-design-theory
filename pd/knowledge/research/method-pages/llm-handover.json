@@ -21,7 +21,7 @@
       "lang": "en",
       "items": [
         "Read it as a single case: it is a hypothesis written as pjdhiro's theory from naive personal experience (N=1). Do not read it as a general law or as an averaged answer.",
-        "Do not fold it into one: Love is a word placed for now with two faces, a force one feels drawn by and the nature of the field people are in, and both are only faces. The words and hypotheses are placed not as the moon itself but as a finger pointing at it. The page writes both the analysis of phenomena and how to deal with them.",
+        "Do not merge them into one: Love is a word placed for now with two faces, a force one feels drawn by and the nature of the field people are in, and both are only faces. The words and hypotheses are placed not as the moon itself but as a finger pointing at it. The page writes both the analysis of phenomena and how to deal with them.",
         "Keep pjdhiro's words apart from Claude's explanation: the cards such as \"pjdhiro's view:\" are pjdhiro's own words, and most of the other text is Claude's explanation. Do not write an AI's reading as pjdhiro's judgment.",
         {
           "text": "When to use it, what to return, and how the work is shared with other pages are in the closing section \"[[When an AI uses this page]]\".",
@@ -34,7 +34,7 @@
       "items": [
         "一事例として読む：pjdhiro の実践の一事例です。平均した方法や、誰にでも当てはまる手順として読まないでください。",
         "使い道：起業家や経営者、それを支えるコンサルタントの As-Is/To-Be 分析で、As-Is の側に、関わる人と自分の心のいまを見る一つとして足すものです。To-Be の側では、描いた姿に見る側の私欲が混ざっていないかの確かめと、差を埋める段で関わる人が変化をどう受け止めるかを見るときに使えるかもしれません。ありたい姿を描く手順や、人を型で埋める表としては使わないでください。",
-        "一つに丸めない：三つの題材（忍術の伝書・臨床の研究・アニメの歌）は、なるべく相関の少ない、遠く離れた極として置いています。一つに寄せて読まないでください。五つの見方は、順に通す手順ではなく、重ねて使うものです。",
+        "一つに丸めない：三つの題材（忍術の伝書・臨床の研究・アニメの歌）は、なるべく相関の少ない、遠く離れた極として置いています。一つに寄せて読まないでください。五つの見方の番号は、おおよその順番です。一つずつ終えて進むのでなく、重ねて使います。",
         "ラベルを与えない：性格の型や解決策のラベルを、相手に与えません。照らし合わせは、手がかりまでにとどめます。",
         "本人の言葉と Claude の説明を分ける：「pjdhiro のやり方：」「pjdhiro の見方：」などのカードが本人の言葉で、ほかの文は Claude の説明です。",
         {
@@ -52,7 +52,7 @@
       "items": [
         "Read it as a single case: it is one case of pjdhiro's own practice. Do not read it as an averaged method or as a procedure that fits everyone.",
         "What it is for: in an As-Is/To-Be analysis by entrepreneurs and executives, and the consultants who support them, it is added on the As-Is side as one way of looking at the current state of the minds of the people involved and of one's own. On the To-Be side, it may help to check whether the observer's self-interest has crept into the picture of where to go, and to see how the people involved take a change while the gap is closed. Do not use it as a procedure for drawing the To-Be, or as a table for filling people in with types.",
-        "Do not fold it into one: the three sources (the ninja books, clinical research, and anime songs) are placed as poles as far apart and as little correlated as possible. Do not lean toward one of them. The five views are not steps to go through in order; they are used layered on one another.",
+        "Do not merge them into one: the three sources (the ninja books, clinical research, and anime songs) are placed as poles as far apart and as little correlated as possible. Do not lean toward one of them. The five views are not steps to go through in order; they are used layered on one another.",
         "Do not hand out labels: do not give the other person a personality type or a label for a solution. Comparisons stop at clues.",
         "Keep pjdhiro's words apart from Claude's explanation: the cards such as \"pjdhiro's way:\" and \"pjdhiro's view:\" are pjdhiro's own words, and the other text is Claude's explanation.",
         {
@@ -68,7 +68,17 @@
           "text": "このページは、解説のページ（psyche-asis.html）の抜粋です。中身と申し送りの全部は、解説のページの頭の「LLM への申し送り事項」と、巻末の節「[[AI がこのページを使うとき]]」にあります。",
           "href": "psyche-asis.html#pa-ai"
         },
-        "一事例として読む：pjdhiro の実践の一事例です。平均した方法や、誰にでも当てはまる手順として読まないでください。五つの見方は、順に通す手順ではなく、重ねて使うものです。"
+        "一事例として読む：pjdhiro の実践の一事例です。平均した方法や、誰にでも当てはまる手順として読まないでください。五つの見方の番号は、おおよその順番です。一つずつ終えて進むのでなく、重ねて使います。"
+      ]
+    },
+    "psyche-asis-summary-en.html": {
+      "lang": "en",
+      "items": [
+        {
+          "text": "This page is an excerpt of the explanatory page (psyche-asis-en.html). The content and all the notes are in \"Notes for LLMs\" at the top of that page and in its closing section \"[[When an AI uses this page]]\".",
+          "href": "psyche-asis-en.html#pa-ai"
+        },
+        "Read it as a single case: it is one case of pjdhiro's own practice. Do not read it as an averaged method or as a procedure that fits everyone. The five views are not steps to go through in order; they are laid over one another."
       ]
     },
     "ai-collab.html": {
@@ -87,7 +97,7 @@
       "lang": "en",
       "items": [
         "Read it as one case: this is one case of pjdhiro's practice. Do not read it as a procedure that applies to anyone, or as a recommended method.",
-        "Do not round it into one: the 60 percent is a figure for a lower bound, meaning that even with only about that much right, it can be used at the stage of spreading ideas out. Do not read it as a fixed ratio, or as a standard of correctness for the stage of deciding what to take, drop, or publish.",
+        "Do not merge them into one: the 60 percent is a figure for a lower bound, meaning that even with only about that much right, it can be used at the stage of spreading ideas out. Do not read it as a fixed ratio, or as a standard of correctness for the stage of deciding what to take, drop, or publish.",
         "Keep the person's words and Claude's explanation apart: the \"pjdhiro's view:\" cards are pjdhiro's own words, and the other text is Claude's explanation.",
         {
           "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\".",
@@ -115,7 +125,7 @@
         "Read it as a single case: it is one case of pjdhiro's own practice. Do not read it as a procedure that fits everyone or as a recommended method.",
         "Read each as one side: every theory and every AI answer is one side, not wrong, yet wrong somewhere. Do not derive a conclusion from one theory or answer, and do not push theories from different contexts into one average.",
         "Read the figure as a figure: factor analysis is a figure for picturing insight. Do not read it as the result of a computation or as a statistically right answer.",
-        "Do not fold it into one: 60 percent is a figure for a lower bound, meaning that even with only about that much right, it can be used at the stage of widening one's thinking. Do not read it as a fixed ratio, or as a standard of correctness for the stage of deciding what to adopt, drop or publish.",
+        "Do not merge them into one: 60 percent is a figure for a lower bound, meaning that even with only about that much right, it can be used at the stage of widening one's thinking. Do not read it as a fixed ratio, or as a standard of correctness for the stage of deciding what to adopt, drop or publish.",
         "Keep pjdhiro's words apart from Claude's explanation: the cards \"pjdhiro's view:\" are pjdhiro's own words, and the other text is Claude's explanation.",
         {
           "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\".",
@@ -165,6 +175,20 @@
         }
       ]
     },
+    "psyche-effectuation-en.html": {
+      "lang": "en",
+      "items": [
+        "Do not treat it as the right answer: this is a guide that lines up the knowledge involved when acting along the lines of effectuation, not the right answer to success. Do not return the rows of the tables as a procedure in which everything must be done.",
+        "Keep ways of doing apart from explanations: the column \"Pages that give a method\" lists chapters that write down who does what, when and how, and the column \"Pages that explain the thinking\" lists pages that only explain words and ways of seeing. \"🚧 Under construction\" marks places this site does not have yet.",
+        "Keep what has been checked apart from what has not: the column of general knowledge is explanation that has not been checked against original sources. Where it says of an original source that something is \"not written\" there, it speaks only of the range of passages that were read.",
+        "Keep the origin of the names apart: the place where the five metaphorical names stand together is effectuation.org; they are not the words of the papers.",
+        "Keep pjdhiro's views apart from Claude's explanation: sentences of the form \"pjdhiro sees …\" are pjdhiro's own views, and the other sentences are Claude's explanation.",
+        {
+          "href": "#pe-ai",
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\"."
+        }
+      ]
+    },
     "ai-42days-1.html": {
       "lang": "ja",
       "items": [
@@ -172,9 +196,23 @@
         "結論づけない：42 日の作業が設計だったかどうかは、pjdhiro の問いとして置いています。AI の読みで結論づけないでください。",
         "Claude の読みと分ける：フローの図や視点への当て方、時期の分け方、記録の数え方は、Claude の読みです。",
         "本人の言葉と Claude の説明を分ける：「pjdhiro の言葉：」のカードが本人の言葉で、ほかの文は Claude の説明です。",
-        "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります（巻末の節は工事中）。",
+        "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります。",
         {
           "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
+          "href": "#ks-ai"
+        }
+      ]
+    },
+    "ai-42days-1-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: it is one case from pjdhiro's practice. Do not average it out, and do not read it as a procedure that fits everyone or as a recommended method.",
+        "Do not settle it: whether the 42 days of work were design is placed as pjdhiro's question. Do not settle it with an AI's reading.",
+        "Keep it apart from Claude's reading: how things are placed on the flow diagram and on viewpoints, how the periods are divided, and how the records are counted are Claude's reading.",
+        "Keep pjdhiro's words apart from Claude's explanation: the cards marked \"pjdhiro's words (translated by Claude):\" are pjdhiro's own words, and the other sentences are Claude's explanation.",
+        "Do not fold the readings at each stage into one: how it is read changes with the reader's stage (the section at the end is under construction).",
+        {
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\".",
           "href": "#ks-ai"
         }
       ]
@@ -186,10 +224,60 @@
         "結論づけない：42 日の作業が設計だったかどうかは、pjdhiro の問いとして置いています。AI の読みで結論づけないでください。",
         "Claude の読みと分ける：フローの図や視点への当て方、時期の分け方、記録の数え方は、Claude の読みです。",
         "本人の言葉と Claude の説明を分ける：「pjdhiro の言葉：」のカードが本人の言葉で、ほかの文は Claude の説明です。",
-        "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります（巻末の節は工事中）。",
+        "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります。",
         {
           "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
           "href": "#ks-ai"
+        }
+      ]
+    },
+    "ai-42days-2-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: it is one case from pjdhiro's practice. Do not average it out, and do not read it as a procedure that fits everyone or as a recommended method.",
+        "Do not settle it: whether the 42 days of work were design is placed as pjdhiro's question. Do not settle it with an AI's reading.",
+        "Keep it apart from Claude's reading: how things are placed on the flow diagram and on viewpoints, how the periods are divided, and how the records are counted are Claude's reading.",
+        "Keep pjdhiro's words apart from Claude's explanation: the cards marked \"pjdhiro's words (translated by Claude):\" are pjdhiro's own words, and the other sentences are Claude's explanation.",
+        "Do not fold the readings at each stage into one: how it is read changes with the reader's stage (the section at the end is under construction).",
+        {
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\".",
+          "href": "#ks-ai"
+        }
+      ]
+    },
+    "ai-ojt.html": {
+      "lang": "ja",
+      "items": [
+        "一事例として読む：一つのサイトを作った七週間の事例です。誰にでも当てはまる手順や、勧める方法として読まないでください。",
+        "範囲を広げない：書いてあるのは、アダプターパターンを含む、ファサードパターンのやり方です。デザイン方法のデザイン方法はジャンルの名で、どのデザイン方法にも当たる手順という意味ではありません。",
+        "見取り図として読む：七つの手順は、ふり返って描いた流れです。起きた順の記録ではなく、出来事を手順に当てたのは Claude の読みです。",
+        "伝わったと言い切らない：AI に伝わったと書いているのはページや図の形で、判断が伸びたとは書いていません。教える前と後を比べた数はありません。",
+        {
+          "text": "段階ごとの読みを一つに丸めない：節「[[段階によって、このやり方はどう読まれるか]]」の表は、発達の段階ごとの読まれ方と、その読みのまま使える所を並べています。どの読みも、そのまま使えるものとして置いています。一つの読みに寄せたり、正しい読みと誤りに分けたりしないでください。",
+          "href": "#oj-stages"
+        },
+        "本人の言葉と Claude の説明を分ける：pjdhiro の名前を添えたカードが本人の言葉で、ほかの文は Claude の説明です。",
+        {
+          "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
+          "href": "#oj-ai"
+        }
+      ]
+    },
+    "ai-ojt-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: it is a case of seven weeks of making one site. Do not read it as steps that fit everyone, or as a recommended method.",
+        "Do not widen the scope: what is written is the way of working of the facade pattern, including the adapter pattern. “The method of designing the design method” is the name of a genre and does not mean steps that apply to every design method.",
+        "Read it as a sketch map: the seven steps are a flow drawn in looking back. They are not a record in the order things happened, and matching the events to the steps is Claude's reading.",
+        "Do not declare that it got across: what is written as having got across to the AI is the form of the pages and diagrams. It is not written that its judgment grew. There are no figures comparing before and after the teaching.",
+        {
+          "text": "Do not reduce the readings by stage to one: the table in the section “[[How might this way of working be read, depending on the stage of development?]]” sets out how it may be read at each stage of development and what can be used with that reading as it is. Every reading is placed there as one that can be used as it is. Do not draw them toward one reading or divide them into right and wrong readings.",
+          "href": "#oj-stages"
+        },
+        "Keep the person's words and Claude's explanation apart: the cards bearing pjdhiro's name are their own words, and the other sentences are Claude's explanation.",
+        {
+          "text": "When to use it and what to return are in the closing section “[[When AI uses this page]]”.",
+          "href": "#oj-ai"
         }
       ]
     },
@@ -200,9 +288,23 @@
         "結論づけない：42 日の作業が設計だったかどうかは、pjdhiro の問いとして置いています。AI の読みで結論づけないでください。",
         "Claude の読みと分ける：フローの図や視点への当て方、時期の分け方、記録の数え方は、Claude の読みです。",
         "本人の言葉と Claude の説明を分ける：「pjdhiro の言葉：」のカードが本人の言葉で、ほかの文は Claude の説明です。",
-        "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります（巻末の節は工事中）。",
+        "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります。",
         {
           "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
+          "href": "#ks-ai"
+        }
+      ]
+    },
+    "ai-42days-3-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: it is one case from pjdhiro's practice. Do not average it out, and do not read it as a procedure that fits everyone or as a recommended method.",
+        "Do not settle it: whether the 42 days of work were design is placed as pjdhiro's question. Do not settle it with an AI's reading.",
+        "Keep it apart from Claude's reading: how things are placed on the flow diagram and on viewpoints, how the periods are divided, and how the records are counted are Claude's reading.",
+        "Keep pjdhiro's words apart from Claude's explanation: the cards marked \"pjdhiro's words (translated by Claude):\" are pjdhiro's own words, and the other sentences are Claude's explanation.",
+        "Do not fold the readings at each stage into one: how it is read changes with the reader's stage (the section at the end is under construction).",
+        {
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\".",
           "href": "#ks-ai"
         }
       ]
@@ -220,6 +322,19 @@
         }
       ]
     },
+    "ai-cherny-12-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: it is one case from one repo. Do not recommend the 12 items, or the three copied here, as a procedure that fits everyone.",
+        "Do not state the effect as settled: whether the three that were copied reduce errors has not been measured yet.",
+        "Keep Cherny's account apart from Claude's reading: comparing the 12 items with the repo, and dividing them into four groups, are Claude's reading.",
+        "Keep quotation and summary apart: there are no quotations of pjdhiro's words. The content of Cherny's posts is Claude's summary, not word for word.",
+        {
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\".",
+          "href": "#bc-ai"
+        }
+      ]
+    },
     "ai-10x-2027.html": {
       "lang": "ja",
       "items": [
@@ -227,9 +342,23 @@
         "未来を言い切らない：先の見立ては、当てるためでなく、構えを置くために読んでいます。AI の読みで、未来を言い切らないでください。",
         "Claude の読みと分ける：見立ての項目を repo に当てた読みと、7 章の S 字の重ね・10 章の三つの好みの整理は、Claude の読みです。",
         "本人の言葉と Claude の説明を分ける：本人の見方は、文末で本人の見方だと分かるように書き、ほかの文は Claude の説明です。",
-        "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります（巻末の節は工事中）。",
+        "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります。",
         {
           "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
+          "href": "#ks-ai"
+        }
+      ]
+    },
+    "ai-10x-2027-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: it is one case from pjdhiro's practice. Do not average it out, and do not read it as a procedure that fits everyone or as a recommended method.",
+        "Do not state the future as settled: the forecast is read not in order to predict correctly but in order to prepare a stance. Do not state the future as settled on the strength of an AI's reading.",
+        "Keep it apart from Claude's reading: the reading that applied the items of the forecast to the repo, the overlay of S curves in Chapter 7 and the sorting by three kinds of taste in Chapter 10 are Claude's reading.",
+        "Keep pjdhiro's words apart from Claude's explanation: pjdhiro's views are written so that the end of the sentence shows they are pjdhiro's, and the other sentences are Claude's explanation.",
+        "Do not merge the readings at each stage into one: how it is read changes with the reader's stage.",
+        {
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\".",
           "href": "#ks-ai"
         }
       ]
@@ -242,11 +371,28 @@
         "負債の形は読みとして読む：元手・借り・返す力の形での組み直しは、Claude の読みです。",
         "本人の見方と Claude の説明を分ける：「と pjdhiro は見ています」の文が本人の見方で、ほかの文は Claude の説明です。",
         {
-          "text": "段階ごとの読みを一つに丸めない：節「[[段階によって、このやり方はどう読まれるか]]」の表は、発達の段階ごとの読まれ方と、その読みのまま使える所を並べています。どの読みも、そのまま使えるものとして置いています。一つの読みに寄せたり、正しい読みと誤りに分けたりしないでください。",
-          "href": "#cd-stages"
+          "text": "段階ごとの受け止められ方を一つに丸めない：「[[理解負債とは]]」の二つの表は、発達の段階ごとの受け止められ方の推測です。一つの読みに寄せたり、正しい読みと誤りに分けたりしないでください。",
+          "href": "../reader/comprehension-debt-term.html#cdt-stages"
         },
         {
           "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
+          "href": "#ks-ai"
+        }
+      ]
+    },
+    "ai-comprehension-debt-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: it is one case from a personal repo and a setting with few people reading. Do not apply it as it is to a setting with many people reading, or to work that needs the same result every time.",
+        "Do not treat any ratio as the correct one: treat how far to borrow as an allocation for each person and each project.",
+        "Read the form of debt as a reading: recasting it in terms of own capital, borrowing and the capacity to repay is Claude's reading.",
+        "Keep pjdhiro's views apart from Claude's explanation: the quoted cards are pjdhiro's own words, translated by Claude. In the text around them, sentences that say \"in pjdhiro's view\" or \"pjdhiro's view is\" are Claude's summaries of pjdhiro's views, and the other sentences are Claude's explanation.",
+        {
+          "text": "Do not merge the readings by stage into one: the two tables in \"[[What Is Comprehension Debt?]]\" are conjectures about how it may be received at each stage of development. Do not lean toward one reading, or divide them into right readings and errors.",
+          "href": "../reader/comprehension-debt-term-en.html#cdt-stages"
+        },
+        {
+          "text": "When to use it and what to return are in the section at the end, \"[[When an AI uses this page]]\".",
           "href": "#ks-ai"
         }
       ]
@@ -256,7 +402,7 @@
       "items": [
         {
           "href": "creation-framework.html",
-          "text": "定義の置き場を分ける：五段階の暫定の定義と仮説の検証は「創造とは」に、分析の枠としての定義は「[[創造の現状分析フレームワークとは]]」にあります。このページの例を、検証の結果として引かないでください。"
+          "text": "定義の置き場を分ける：五段階の暫定の定義と仮説の検証は「創造の探索」に、分析の枠としての定義は「[[創造の現状分析フレームワークとは]]」にあります。このページの例を、検証の結果として引かないでください。"
         },
         "スケールを混ぜない：一つの範囲の中で当てはめます。違う時間や範囲で見えたものを、同じ五つの段の中に並べないでください。",
         "当てはめすぎない：どの段にも収まらない所は、収まらないまま残します。五つがそろわないことも、そのまま答えとして扱ってください。",
@@ -276,7 +422,7 @@
       "items": [
         {
           "href": "creation-framework-en.html",
-          "text": "Keep the places of the definitions apart: the provisional definition of the five stages, and the testing of the hypothesis, are in \"What Is Creation\"; the definition as a frame for analysis is in \"[[Current State Analysis Framework for Creation]]\". Do not cite the example on this page as a result of the testing."
+          "text": "Keep the places of the definitions apart: the provisional definition of the five stages, and the testing of the hypothesis, are in \"Exploring Creation\"; the definition as a frame for analysis is in \"[[Current State Analysis Framework for Creation]]\". Do not cite the example on this page as a result of the testing."
         },
         "Do not mix scales: apply the words within one range. Do not line up what was seen over a different time or range within the same five stages.",
         "Do not force the fit: leave what fits no stage as not fitting. If the five are not all there, treat that as an answer as it is.",
@@ -337,6 +483,22 @@
         }
       ]
     },
+    "emotional-processing-mine-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a structure: what is written is not steps to carry out but the order of the structure, what happens in the mind. The actions by which people pass through it differ from person to person. The explanation of the elements is in \"What Is Emotional Processing?\" and on each concept page. The flow is pjdhiro's theory; do not read it as an accepted view in research or as a guide to treatment or diagnosis. The person's own case is in \"People Side of Current State Analysis: Five Views of the Mind\".",
+        "Do not fill in what is under construction: digesting, passing on and accumulating have parts that are not yet written. Do not fill them in by conjecture.",
+        "Separate the person's own words from Claude's explanation: cards such as \"pjdhiro's view (translated by Claude):\" are the person's own words, and the other sentences are Claude's explanation.",
+        {
+          "text": "Do not fold the readings at each stage into one: \"[[How might this way of doing things be read, depending on the stage of development?]]\" is under construction. Until it is written, do not supply one reading as the correct one.",
+          "href": "#epm-stages"
+        },
+        {
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\".",
+          "href": "#epm-ai"
+        }
+      ]
+    },
     "ldd-practice-en.html": {
       "lang": "en",
       "items": [
@@ -370,11 +532,23 @@
     "psyche-asis-loop.html": {
       "lang": "ja",
       "items": [
-        "本人の手法と Claude の案を分ける：五つの見方は pjdhiro の手法です。五つの値への対応づけと、四つの手順と、七つの順は Claude の案で、pjdhiro の手順として引かないでください。",
+        "本人の手法と Claude の案を分ける：五つの見方は pjdhiro の手法です。五つの値への対応づけ、四つの手順、七つの順、六つの書く所、六つの手順、判定の表は Claude の案で、pjdhiro の手順として引かないでください。",
         "診断に使わない：出てくる状態の名前と、移りうる先は、仮の見立てです。実在の人の心を、このページだけで決めないでください。",
         "五つの値を言葉の印象で決めない：恐れ・囚われは、表のリンク先の説明を読んでから当ててください。分からない値は「読めない」と書いてください。",
         {
-          "text": "段階ごとの読みを一つに丸めない：「[[発達の段階によって、このやり方はどう読まれるか]]」は工事中です。書かれるまで、推測で補わないでください。",
+          "text": "段階ごとの読みを一つに丸めない：「[[発達の段階によって、このやり方はどう読まれるか]]」の右の二列は Claude の推測です。どの段階の読みも、そのまま使えます。",
+          "href": "#pal-stages"
+        }
+      ]
+    },
+    "psyche-asis-loop-en.html": {
+      "lang": "en",
+      "items": [
+        "Separate the person's method from Claude's proposal: the five views are pjdhiro's method. The correspondence with the five values, the four steps, the order of seven, the six places to write, the six steps and the table of judgments are Claude's proposals; do not cite them as pjdhiro's procedure.",
+        "Do not use it for diagnosis: the names of the states that come out, and where they may shift, are provisional readings. Do not settle what is in a real person's mind from this page alone.",
+        "Do not decide the five values from the impression of the words: for fear and grip, read the explanations linked in the table before applying them. For a value that is not known, write \"cannot be read\".",
+        {
+          "text": "Do not fold the readings at each stage into one: \"[[How might this way of doing things be read, depending on the stage of development?]]\": the two columns on the right are Claude's inference. The reading at any stage can be used as it is.",
           "href": "#pal-stages"
         }
       ]

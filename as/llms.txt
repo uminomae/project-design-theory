@@ -22,7 +22,7 @@ Even in research, what the word "consciousness" points to differs from theory to
 
 ### Signals of survival and trust (生存と信頼の信号)
 
-pjdhiro sees people as possibly cutting the world by anticipating two values: whether they can survive (threat, safety, status, resources) and whether they can stay connected (attachment, belonging, trust, intersubjectivity). The two are written apart for clarity but are not separate; they are mistaken for each other and woven into each other.
+pjdhiro sees people as possibly cutting the world by anticipating two values: whether they can survive (keeping the physical body alive; provisionally, a signal that arrives at the gate of consciousness, with the dynamics before and after the gate not worked out yet (defense mechanisms often work before anything becomes conscious, and the border between conscious and unconscious is unclear)) and whether they can stay connected (attachment, belonging, trust, intersubjectivity). pjdhiro holds a hypothesis that the two are like basis vectors at right angles, always coming out together and mixed (as in status). The two are written apart for clarity but are not separate; they are mistaken for each other and woven into each other.
 
 An earlier version of this site called trying to solve trust problems through survival achievements "misapplication (誤適用)" and treated it as the core of the hypothesis. It is now read as one example of the two being mistaken for each other.
 
@@ -77,7 +77,7 @@ Earlier versions (three reader guides, a topic page and its slides, and a survey
 | Project | URL | Focus |
 |---------|-----|-------|
 | プロジェクトデザイン論 / Project Design Theory | https://uminomae.github.io/project-design-theory/ | The work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself |
-| 創造とは / What Is Creation | https://uminomae.github.io/project-design-theory/cs/ | What structure and process does something follow when it comes into being? An exploration that sets theories from 30 fields side by side and writes them in five stages (Field → Wave → Edge → Vortex → Bundle) |
+| 創造の探索 / Exploring Creation | https://uminomae.github.io/project-design-theory/cs/ | What structure and process does something follow when it comes into being? An exploration that sets theories from 30 fields side by side and writes them in five stages (Field → Wave → Edge → Vortex → Bundle) |
 | 欠損駆動思考 / Kesson-Driven Thinking | https://uminomae.github.io/project-design-theory/ks/ | What do people sense where symbols read zero? An exploration of a stance of mind driven by a sense of lack or unease |
 
 ## Author

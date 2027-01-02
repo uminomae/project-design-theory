@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 nondual-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>不二（非二元）とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/nondual.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/nondual.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/nondual-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="不二（非二元）とは何か。このページは、不二（非二元）を、二つが見分けられるのに、切り離せないこと（区別は消えない）と置き、それを表したものを分野ごとに集めた読み物。冒頭で語の由来（サンスクリットの advaya・advaita と、漢訳の不二）を確かめる。物理（プリゴジン 1977 の対流の模様・マクスウェルの渦と光・ミンコフスキー 1908 の空間と時間・ファインマンとボーアの電子）、生き物（ド・バリ 1879 の地衣・ユクスキュル 1909 の環世界）、自分という過程（ミードの I と me・西田幾多郎の純粋経験・ジェームズの同じ部屋・リソとハドソンの霊感の瞬間・森田正馬の不安と安心）、ことばと芸術（ソシュールの紙の表と裏・イェイツの踊り手と踊り）、西洋の思想（ヘラクレイトスの弓と竪琴・クザーヌス 1440 の最大と最小・パース 1893 の愛と貪欲の福音）、東洋と日本の古典（大乗起信論の水と波・般若心経・維摩経・六祖壇経の灯と光・老子・太極図説・方丈記）。最後に、創造の五段階の縁と渦で 24 の例を一つの表に並べ、二つで一つなのに同時には見えにくい例（ルビンの盃）を置き、まとめで問いに戻る。随時追記していくページ。">
     <meta property="og:title" content="不二（非二元）とは">
@@ -88,6 +91,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="nondual.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="nondual-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -111,10 +118,10 @@
             </article>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
-                <a href="shelf-self.html">自我の案内</a> ・
+                <a href="shelf-self.html">自我の目次</a> ・
                 <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
                 <a href="https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html">創造の五段階</a> ・
-                <a href="peirce-love-abduction.html">パースの創造的な愛とアブダクションを、Love と呼びたいもので読む</a> ・
+                <a href="peirce-love-abduction.html">パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>
         </div>

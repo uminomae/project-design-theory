@@ -6,12 +6,13 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 service-design-12-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「サービス設計12箇条で、このサイトはどこに役立つか」のページです（工事中）。デジタル庁の「サービス設計12箇条」という外の指針を、一条ずつ、このサイトの言葉に読み替える。読み替えは Claude の読みで、12箇条を定めた側の見解ではない。条の中身と成り立ちは「サービス設計12箇条とは」、第1条の手順は「サービス設計12箇条の第1条を、実際にやる」が持つ。第2条から第12条の表は作りかけ。技術の選定・接点の設計・契約は扱わない。
+この文書は「サービス設計12箇条を、このサイトにつなぐ」のページです（工事中）。デジタル庁の「サービス設計12箇条」という外の指針を、一条ずつ、このサイトの言葉に読み替える。読み替えは Claude の読みで、12箇条を定めた側の見解ではない。条の中身と成り立ちは「サービス設計12箇条とは」、第1条の手順は「サービス設計12箇条の第1条を、実際にやる」が持つ。第2条から第12条の表は作りかけ。技術の選定・接点の設計・契約は扱わない。
   使いどき：12箇条に沿ってサービスを設計していて、ある条がこのサイトのどのページにつながるかを知りたいとき。
   文責は Claude。
   ============================================================================
@@ -41,12 +42,14 @@
     <meta name="pd-adapts-hub" content="12箇条を、このサイトの言葉で読む">
     <meta name="pd-adapts-members" content="第1条 利用者のニーズから出発する | 第2条 事実を詳細に把握する | 第3条 エンドツーエンドで考える | 第4条 全ての関係者に気を配る | 第5条 サービスはシンプルにする | 第6条 デジタル技術を徹底的に活用する | 第7条 利用者の日常体験に溶け込む | 第8条 自分で作りすぎない | 第9条 オープンにサービスを作る | 第10条 何度も繰り返す | 第11条 一遍にやらず、一貫してやる | 第12条 情報システムではなくサービスを作る | reader/what-is-service-design-12.html | reader/service-design-12-1.html | reader/guide-ds120.html | reader/requirements-help.html | reader/project-pattern-adapter.html">
     <meta name="pd-adapts-ground" content="same-object | 12箇条とこのサイトは、人に向けた何かを人と作っていく同じ仕事を見ている。条は何を大切にするかを、このサイトは受け取る人ごとの聞こえ方の違い・やろうとする人の心の動き・構想の組み立て・任せ方を見ている、と読む">
-    <title>サービス設計12箇条で、このサイトはどこに役立つか | Project Design</title>
+    <title>サービス設計12箇条を、このサイトにつなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/service-design-12.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/service-design-12.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/service-design-12-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="デジタル庁の「サービス設計12箇条」を、一条ずつ、このサイトの言葉に読み替えるアダプタ。読み替えのもとになったページと、条を実際にやるときに開く所を、一つの表に並べる。条をまたいで見えることと、このサイトでは扱わない所も置く。">
-    <meta property="og:title" content="サービス設計12箇条で、このサイトはどこに役立つか">
+    <meta property="og:title" content="サービス設計12箇条を、このサイトにつなぐ">
     <meta property="og:description" content="デジタル庁の「サービス設計12箇条」を、一条ずつ、このサイトの言葉に読み替えるアダプタ。読み替えのもとになったページと、条を実際にやるときに開く所を、一つの表に並べる。条をまたいで見えることと、このサイトでは扱わない所も置く。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/service-design-12.html">
@@ -54,13 +57,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/service-design-12.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「サービス設計12箇条で、このサイトはどこに役立つか」。形の違う二つの口を、間の部品がつなぐ図">
+    <meta property="og:image:alt" content="「サービス設計12箇条を、このサイトにつなぐ」。形の違う二つの口を、間の部品がつなぐ図">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/service-design-12.png">
-    <meta name="twitter:title" content="サービス設計12箇条で、このサイトはどこに役立つか">
+    <meta name="twitter:title" content="サービス設計12箇条を、このサイトにつなぐ">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-27">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2027-01-02">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -73,14 +76,14 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "サービス設計12箇条で、このサイトはどこに役立つか",
+          "headline": "サービス設計12箇条を、このサイトにつなぐ",
           "description": "デジタル庁の「サービス設計12箇条」を、一条ずつ、このサイトの言葉に読み替えるアダプタ。読み替えのもとになったページと、条を実際にやるときに開く所を、一つの表に並べる。条をまたいで見えることと、このサイトでは扱わない所も置く。",
           "keywords": "サービス設計12箇条, サービスデザイン, デジタル庁, 行政サービス, プロジェクトデザイン, プロジェクトデザイン論, DS-100, DS-120, アダプタ",
           "url": "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-27",
-          "dateModified": "2026-12-28",
+          "dateModified": "2027-01-02",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "サービス設計12箇条"}, {"@type": "Thing", "name": "プロジェクトデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -95,24 +98,28 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="service-design-12.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="service-design-12-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「サービス設計12箇条で、このサイトはどこに役立つか」のページです（工事中）。デジタル庁の「サービス設計12箇条」を、一条ずつ、このサイトの言葉に読み替えるアダプタ。読み替えのもとになったページと、条を実際にやるときに開く所を、一つの表に並べる。条をまたいで見えることと、このサイトでは扱わない所も置く。</p>
+        <p>これは「サービス設計12箇条を、このサイトにつなぐ」のページです（工事中）。デジタル庁の「サービス設計12箇条」を、一条ずつ、このサイトの言葉に読み替えるアダプタ。読み替えのもとになったページと、条を実際にやるときに開く所を、一つの表に並べる。条をまたいで見えることと、このサイトでは扱わない所も置く。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2027-01-02<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/service-design-12/READER-service-design-12.md">GitHub の原稿</a><br>
-                注記：条を実際にやるページは、いま第1条を作っています。第2条からは、第1条が終わってから取りかかります。それまでは、下書きの表を置いています。
+                注記：条を実際にやるページは、第1条の手順がひととおりできて、いまは第2条を作っています。第2条からは、下書きの表を置いています。
             </div>
             <header class="reader-hero">
-                <h1>サービス設計12箇条で、このサイトはどこに役立つか <span class="reader-version" data-reader-version="1.013" title="版。直すたびに 0.001 上がります">ver. 1.013</span></h1>
+                <h1>サービス設計12箇条を、このサイトにつなぐ <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
                 <p class="reader-subtitle">十二の条を、このサイトの言葉で読む</p>
             </header>
             <article class="reader-article prose-block">
@@ -123,6 +130,7 @@
 <p>骨格：十二の条の読み替えの表を見て、並べて見えることと、扱わない所へ進みます。</p>
 </div>
 
+<figure class="reader-og"><img src="../assets/ogp/service-design-12.png" width="1200" height="630" alt="「サービス設計12箇条を、このサイトにつなぐ」。形の違う二つの口を、間の部品がつなぐ図" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>12箇条は、行政サービスを作る人に向けて、向かう先を短い言葉で示しています。そこへ行く途中で手が止まったとき、このサイトのどこが役立つのでしょうか。</p>
@@ -156,8 +164,8 @@
 </tr>
 <tr>
 <td data-label="条">第2条 事実を詳細に把握する</td>
-<td data-label="このサイトの言葉では、こう読む">事実を話しても<a href="vulnerability-questions.html#vk-questions">責められない場か</a>を先に見る。そのうえで、起きたことと解釈を分ける</td>
-<td data-label="実際にやるとき"><a href="#sd-2-table">第2条の表</a>（🚧 下書き）</td>
+<td data-label="このサイトの言葉では、こう読む"><a href="knowledge-trust.html#認知の研究では頼っていることが見えにくいとされた">分かったつもりの自分</a>に気づき、それを脇に置いて、<a href="holding.html">分からないこと</a>を一件ずつ見に行く</td>
+<td data-label="実際にやるとき"><a href="service-design-12-2.html">第2条のやり方</a>（🚧 作成中）</td>
 </tr>
 <tr>
 <td data-label="条">第3条 エンドツーエンドで考える</td>
@@ -312,142 +320,25 @@
 <p><a id="sd-found"></a>十二の読み替えを並べると、条をまたいで、同じことが何度か出てきました。</p>
 <ul>
 <li><strong>失うことのおそれ</strong>：責められること（第2条）、慣れたやり方を失うこと（第7条）、誤りを認めること（第10条）。</li>
-<li><strong>自分の側を先に見る</strong>：第1条も第12条も、作る側がもう持っている答えや気持ちを、先に確かめます。</li>
+<li><strong>自分の側を先に見る</strong>：第1条も第2条も第12条も、作る側がもう持っている答えや気持ちを、先に確かめます。</li>
 <li><strong>渡しても、残すもの</strong>：自分で持つ所（第8条）、決め方（第9条）、変えない決まり（第11条）は、手元に残ります。</li>
 </ul>
 <p>第12条で使う人の便益を見に行くと、第1条の入口に戻ります。十二の条は、一回りする一つの動きを、十二の所で切り取ったものとして読めるかもしれません。これは Claude の読みです。</p>
 </div></details><details class="sec" id="このサイトでは扱わない所" open><summary><h2 class="sec-h2">このサイトでは扱わない所</h2></summary><div class="secbody">
 
 
-<p><a id="sd-out"></a>技術の選び方、接点の作り方、便益の測り方、契約と手続きは、このサイトだけでは進められません。政府の手引きに任せます。同じ手引きの作業の段（Step）ごとのつなぎ先は「<a href="guide-ds120.html">DS-120 から引く、このサイトの案内</a>」に、要件定義の標準ごとのつなぎ先は「<a href="requirements-help.html">このサイトは、要件定義のどこに役立つか</a>」にあります。</p>
+<p><a id="sd-out"></a>技術の選び方、接点の作り方、便益の測り方、契約と手続きは、このサイトだけでは進められません。政府の手引きに任せます。同じ手引きの作業の段（Step）ごとのつなぎ先は「<a href="guide-ds120.html">DS-120 から引く、このサイトの目次</a>」に、要件定義の標準ごとのつなぎ先は「<a href="requirements-help.html">要件定義の標準を、このサイトにつなぐ</a>」にあります。</p>
 </div></details><details class="sec" id="条ごとの表下書き"><summary><h2 class="sec-h2">条ごとの表（下書き）</h2></summary><div class="secbody">
-<p><a id="sd-stroke"></a>🚧 工事中です。いまは第1条のページを作っています。第2条からは、第1条が終わってから取りかかります。それまでの下書きとして、条文のゴールごとに、配慮する・調べる・検討することと、使うやり方と概念を並べた表を置いています。</p>
+<p><a id="sd-stroke"></a>🚧 工事中です。第1条の手順がひととおりできて、いまは第2条のページを作っています。まだページの無い条の下書きとして、条文のゴールごとに、配慮する・調べる・検討することと、使うやり方と概念を並べた表を置いています。</p>
 <details class="acc"><summary>注 — 段階の表の限り</summary>
 
 <p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>自我の発達段階とは</a>」）。人を段階で分けるための表でもありません。例の一言は、Claude が作りました。聞こえ方は、原典の段階の記述からの Claude の推測です。</p>
 </details>
 
 <h3 id="第1条-利用者のニーズから出発する">第1条 利用者のニーズから出発する</h3>
-<p><a id="sd-1"></a>「<a href="service-design-12-1.html">サービス設計12箇条の第1条を、実際にやる</a>」で、いま作っています。</p>
+<p><a id="sd-1"></a>「<a href="service-design-12-1.html">サービス設計12箇条の第1条を、実際にやる</a>」にあります。</p>
 <h3 id="第2条-事実を詳細に把握する">第2条 事実を詳細に把握する</h3>
-<p><a id="sd-2"></a>事実をつかむ前に、つかむ人の思い込みと、話す人の身構えがあります。この表は、そこから始めて、誰かのせいにしない因果の整理まで進みます。</p>
-<div id="sd-2-table" data-peek data-peek-title="第2条の表"></div>
-
-<div class="tablefit ks-stack">
-
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>条文のゴール</th>
-<th>配慮する・調べる・検討すること</th>
-<th>使うやり方と概念</th>
-<th>手に入るもの</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="条文のゴール">1 思い込みのまま設計しない</td>
-<td data-label="配慮する・調べる・検討すること">よく知っているつもりの業務を、手順まで説明できるか。説明は、どこで止まるか。合わない感じが、どこに残るか</td>
-<td data-label="使うやり方と概念"><a href="knowledge-trust.html#認知の研究では頼っていることが見えにくいとされた">説明を書いてみる</a>・<a href="psyche-asis.html#pa-zero">止観で、見る側を初期化する</a>。概念：<a href="lack.html#ldd-kesson">欠け</a></td>
-<td data-label="手に入るもの">「まだ分かっていない所」の一覧</td>
-</tr>
-<tr>
-<td data-label="条文のゴール">2 現場で起きていることを、細かくつかむ</td>
-<td data-label="配慮する・調べる・検討すること">一つの作業を見るのか、一日や一か月を見るのか。担当の人は、何を言うと責められると感じるか</td>
-<td data-label="使うやり方と概念"><a href="creation-framework-use.html#cfu-scale">時間と空間のスケールを決める</a>・<a href="vulnerability-questions.html#vk-questions">責められない場かを問う</a>・<a href="defense-mechanisms.html#聞き返す聞き方は抵抗を呼びにくい">聞き返す</a>。概念：<a href="psychological-safety.html">心理的安全性</a></td>
-<td data-label="手に入るもの">起きたことと、聞いた人の解釈とを分けた書き留め</td>
-</tr>
-<tr>
-<td data-label="条文のゴール">3 課題を見えるようにする</td>
-<td data-label="配慮する・調べる・検討すること">出来事どうしは、どこでつながるか。まだ見ていない面（組織・人の心・作業の流れなど）はどこか</td>
-<td data-label="使うやり方と概念"><a href="project-pattern-facade.html#4-名付ける--線に関係の名前を付ける">線で結び、名付ける</a>・<a href="situation-analysis.html#手法を何を見るかで分ける">現状分析の手法を、見る所で分ける</a></td>
-<td data-label="手に入るもの">出来事を線で結んだ一枚と、見ていない面の一覧</td>
-</tr>
-<tr>
-<td data-label="条文のゴール">4 因果関係を整理する</td>
-<td data-label="配慮する・調べる・検討すること">起きたことを、担当の人柄のせいにしていないか。どんな負荷が重なると起きるか。先に進むために、何を後に回してきたか</td>
-<td data-label="使うやり方と概念"><a href="psyche-asis.html#穴圧耐性">内部要因と外部要因に分ける</a>。概念：<a href="shape-of-debt.html#例から形だけを取り出す">負債の形</a></td>
-<td data-label="手に入るもの">確かめた線と、推測の線を分けた、仮の因果の図</td>
-</tr>
-<tr>
-<td data-label="条文のゴール">5 サービスの検討に反映する</td>
-<td data-label="配慮する・調べる・検討すること">その数字は、どの線を確かめるためのものか。どんな数字が出たら、見立てを捨てるか</td>
-<td data-label="使うやり方と概念"><a href="hypothesis-thinking.html#ht-dewey">仮説を立てて、確かめる</a>。概念：<a href="good-self-destruction.html#gs-target">測る数を追いすぎる危うさ</a></td>
-<td data-label="手に入るもの">検討に渡せる事実と、まだ確かめていない見立て</td>
-</tr>
-</tbody>
-</table></div>
-</div>
-
-<details class="acc"><summary>詳しく — 第2条の手引きの進め方と、「今の作業で、困っていることを教えてください」の聞こえ方</summary>
-
-<h4 id="手引きが示す進め方">手引きが示す進め方</h4>
-<p>DS-120 は、まず現場に行くよう書いています。平均や合計でなく、ばらつきを見ます。業務をよく知る人ほど、調べるまでもなく説明できてしまうことにも、注意を促しています。聞かれる側が、宿題をもらいたくない、責任を追及されたくないと身構えることにも触れています。</p>
-<h4 id="同じ一言は段階ごとにどう聞こえそうか">同じ一言は、段階ごとにどう聞こえそうか</h4>
-<p>二行めで話を聞く前に、同じ問いがどう聞こえそうかを見ておく表です。</p>
-<blockquote class="reader-callout">
-<p>今の作業で、困っていることを教えてください。</p>
-</blockquote>
-<div class="tablefit ks-stack">
-
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>段階</th>
-<th>根拠にした原典の記述</th>
-<th>この一言がどう聞こえそうか（推測）</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="段階">自己保護（2/3）</td>
-<td data-label="根拠にした原典の記述">知られるほどつけこまれる（p.26）、人のせいにする・投影（p.27）</td>
-<td data-label="この一言がどう聞こえそうか（推測）">言えば自分のせいにされる、と先に読むかもしれない。よその課や前の担当の話から出てきそう</td>
-</tr>
-<tr>
-<td data-label="段階">順応（3）</td>
-<td data-label="根拠にした原典の記述">否定的な気持ちを打ち消す（p.33）、波風を立てない（p.31）</td>
-<td data-label="この一言がどう聞こえそうか（推測）">「特にありません」と答えそう。困っていると言うことが、職場への不満に聞こえないかを気にするかもしれない</td>
-</tr>
-<tr>
-<td data-label="段階">専門家（3/4）</td>
-<td data-label="根拠にした原典の記述">「私のするとおりにすれば大丈夫」（p.39）、弱みを見せない（p.40）</td>
-<td data-label="この一言がどう聞こえそうか（推測）">困りごとより、正しい手順の説明が返ってきそう。自分のことでなく「周りが手順を守らない」と話すかもしれない</td>
-</tr>
-<tr>
-<td data-label="段階">達成者（4）</td>
-<td data-label="根拠にした原典の記述">知識と測定と予測で統制する（p.50）、フィードバックを聞ける（p.43）</td>
-<td data-label="この一言がどう聞こえそうか（推測）">件数や時間を添えて、改善の案まで話すかもしれない。数に出ない困りごとは、後回しになりそう</td>
-</tr>
-<tr>
-<td data-label="段階">多元（4/5）</td>
-<td data-label="根拠にした原典の記述">何を問題とするかを見定める（p.56）、場面によって違うふるまい（p.57）</td>
-<td data-label="この一言がどう聞こえそうか（推測）">誰にとっての困りごとかを、聞き返すかもしれない。窓口の人と利用者とで話が違う、と言いそう</td>
-</tr>
-<tr>
-<td data-label="段階">戦略家（5）</td>
-<td data-label="根拠にした原典の記述">歴史の視野と一生の見通し（pp.62–63）、それぞれの人生の劇の役者（p.69）</td>
-<td data-label="この一言がどう聞こえそうか（推測）">なぜその作業ができたのかから話すかもしれない。困りごとが、別の所を守っていることにも触れそう</td>
-</tr>
-<tr>
-<td data-label="段階">構成への気づき（5/6）</td>
-<td data-label="根拠にした原典の記述">全体を包む地図を作る（pp.77–78）、すぐ裁く癖を妨げと感じる（p.81）</td>
-<td data-label="この一言がどう聞こえそうか（推測）">「困りごと」と名付けたときに、何がそこから外れるかを気にするかもしれない</td>
-</tr>
-<tr>
-<td data-label="段階">ユニティブ（6）</td>
-<td data-label="根拠にした原典の記述">とらわれずに見届ける（pp.86–87）、ぶつかり合いを見届ける（p.88）</td>
-<td data-label="この一言がどう聞こえそうか（推測）">困っていることも、回っていることも、評さずにそのまま話すかもしれない</td>
-</tr>
-</tbody>
-</table></div>
-</div>
-
-<p>近い言葉では、「何でも言ってください」の聞こえ方も表にしています（<a href="mind-state-words.html#msw-word-psychological-safety" data-peek-remote>「心理的安全性を高めよう」の聞こえ方</a>）。</p>
-<h4 id="手引きに任せる所">手引きに任せる所</h4>
-<p>実績のデータの集め方と分析の手順は、DS-120 に任せます。現状のどの面を見る手法があるかは、「<a href="situation-analysis.html">プロジェクトの現状分析の案内</a>」に並べています。</p>
-</details>
-
+<p><a id="sd-2"></a>「<a href="service-design-12-2.html">サービス設計12箇条の第2条を、実際にやる</a>」で、いま作っています。</p>
 <h3 id="第3条-エンドツーエンドで考える">第3条 エンドツーエンドで考える</h3>
 <p><a id="sd-3"></a>始まりと終わりは、見る人が決めています。この表は、範囲を広げ、切れ目をつなぎ、そこで手間を払っている人を見つけます。</p>
 <div id="sd-3-table" data-peek data-peek-title="第3条の表"></div>
@@ -500,9 +391,9 @@
 
 <details class="acc"><summary>詳しく — 第3条の手引きの進め方と、「ご担当の前と後ろの工程も、一緒に見せてください」の聞こえ方</summary>
 
-<h4 id="手引きが示す進め方-1">手引きが示す進め方</h4>
+<h4 id="手引きが示す進め方">手引きが示す進め方</h4>
 <p>DS-120 は、利用者の行動を時間に沿って並べる、ジャーニーマップを勧めています。行動だけでなく、困った・腹が立ったといった気持ちも書き込みます。組織をまたぐ所では、関係する職員と会って話すことを重ね、方向が合ってきてから会議を開く、という順を挙げています。</p>
-<h4 id="同じ一言は段階ごとにどう聞こえそうか-1">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか">同じ一言は、段階ごとにどう聞こえそうか</h4>
 <p>四行めで、ほかの担当の人に声をかける前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>ご担当の前と後ろの工程も、一緒に見せてください。</p>
@@ -520,7 +411,7 @@
 <tbody>
 <tr>
 <td data-label="段階">自己保護（2/3）</td>
-<td data-label="根拠にした原典の記述">支配され、操られ、だまされる（p.27）、知られるほどつけこまれる（p.26）</td>
+<td data-label="根拠にした原典の記述">だれかに支配され、操られ、だまされるおそれ（p.27）、知られるほどつけこまれる（p.26）</td>
 <td data-label="この一言がどう聞こえそうか（推測）">持ち場を取られる、粗を探される、と聞くかもしれない。見せるものを選びそう</td>
 </tr>
 <tr>
@@ -562,7 +453,7 @@
 </table></div>
 </div>
 
-<h4 id="手引きに任せる所-1">手引きに任せる所</h4>
+<h4 id="手引きに任せる所">手引きに任せる所</h4>
 <p>ジャーニーマップの描き方は、DS-120 と、2018 年のガイドブックに任せます。</p>
 </details>
 
@@ -612,9 +503,9 @@
 
 <details class="acc"><summary>詳しく — 第4条の手引きの進め方と、「みなさんにとって、良い形にします」の聞こえ方</summary>
 
-<h4 id="手引きが示す進め方-2">手引きが示す進め方</h4>
+<h4 id="手引きが示す進め方-1">手引きが示す進め方</h4>
 <p>DS-120 は、マークシートの受付をやめて電子申請に替えたら、マークシートへの自動出力を作っていた事業者の手間が、かえって増えた例を載せています。発言力の強い人の一言に左右されず、調べた結果から決めるようにも書いています。</p>
-<h4 id="同じ一言は段階ごとにどう聞こえそうか-2">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-1">同じ一言は、段階ごとにどう聞こえそうか</h4>
 <p>二行めで、話し合いに誘う前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>みなさんにとって、良い形にします。</p>
@@ -632,7 +523,7 @@
 <tbody>
 <tr>
 <td data-label="段階">自己保護（2/3）</td>
-<td data-label="根拠にした原典の記述">「いつも私と、その他みんな」（p.25）、支配され、操られ、だまされる（p.27）</td>
+<td data-label="根拠にした原典の記述">「いつも私と、その他みんな」（p.25）、だれかに支配され、操られ、だまされるおそれ（p.27）</td>
 <td data-label="この一言がどう聞こえそうか（推測）">「それで、自分は何を取られるのか」と考えるかもしれない。良い話ほど、裏を探しそう</td>
 </tr>
 <tr>
@@ -647,12 +538,12 @@
 </tr>
 <tr>
 <td data-label="段階">達成者（4）</td>
-<td data-label="根拠にした原典の記述">自分の立場が皆に最善（p.42）、皆のために一方的に決める（pp.48–49）</td>
+<td data-label="根拠にした原典の記述">自分の立場が皆に最善（p.42）、責任者のとき、皆の利益になると考えて一方的に決める（pp.48–49）</td>
 <td data-label="この一言がどう聞こえそうか（推測）">良い形は決められる、と受け取りそう。反対する人にも、説明すれば分かってもらえると考えるかもしれない</td>
 </tr>
 <tr>
 <td data-label="段階">多元（4/5）</td>
-<td data-label="根拠にした原典の記述">序列を抑圧と見る、違いそのものが関心の中心（p.59）</td>
+<td data-label="根拠にした原典の記述">急進的な多元主義の支持者の多くは、どの序列も抑圧と見る、違いそのものが関心の中心（p.59）</td>
 <td data-label="この一言がどう聞こえそうか（推測）">「みなさん」の一語で、誰の声が消えるのかが気になるかもしれない</td>
 </tr>
 <tr>
@@ -675,7 +566,7 @@
 </div>
 
 <p>話し合いに誘う言葉の聞こえ方も、表にしています（<a href="mind-state-words.html#msw-word-negotiation" data-peek-remote>「交渉」の受け取られ方</a>）。</p>
-<h4 id="手引きに任せる所-2">手引きに任せる所</h4>
+<h4 id="手引きに任せる所-1">手引きに任せる所</h4>
 <p>関係者の洗い出しと、障害のある人などへの配慮の要件は、DS-120 とアクセシビリティの指針に任せます。</p>
 </details>
 
@@ -725,9 +616,9 @@
 
 <details class="acc"><summary>詳しく — 第5条の手引きの進め方と、「分かりやすくするため、説明を半分にしました」の聞こえ方</summary>
 
-<h4 id="手引きが示す進め方-3">手引きが示す進め方</h4>
+<h4 id="手引きが示す進め方-2">手引きが示す進め方</h4>
 <p>DS-120 は、今ある制度を残したまま新しいやり方を足すと、屋根の上に屋根を重ねる形になりやすい、と書いています。利用者に求める手間が最小か、役所からの情報が多すぎないかを見直します。</p>
-<h4 id="同じ一言は段階ごとにどう聞こえそうか-3">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-2">同じ一言は、段階ごとにどう聞こえそうか</h4>
 <p>一行めで言葉を選んだあと、受け取られ方を確かめる表です。</p>
 <blockquote class="reader-callout">
 <p>分かりやすくするため、説明を半分にしました。</p>
@@ -745,7 +636,7 @@
 <tbody>
 <tr>
 <td data-label="段階">自己保護（2/3）</td>
-<td data-label="根拠にした原典の記述">支配され、操られ、だまされる（p.27）、目先の得か罰を避けるために守る（p.25）</td>
+<td data-label="根拠にした原典の記述">だれかに支配され、操られ、だまされるおそれ（p.27）、目先の得か罰を避けるために守る（p.25）</td>
 <td data-label="この一言がどう聞こえそうか（推測）">不利なことを隠した、と読むかもしれない。あとで損をしないかを確かめそう</td>
 </tr>
 <tr>
@@ -787,7 +678,7 @@
 </table></div>
 </div>
 
-<h4 id="手引きに任せる所-3">手引きに任せる所</h4>
+<h4 id="手引きに任せる所-2">手引きに任せる所</h4>
 <p>制度や手続きそのものをやめるには、根拠になる法令と、決める権限の話が要ります。DS-120 が求めているのは、その見直しまで含みます。</p>
 </details>
 
@@ -837,9 +728,9 @@
 
 <details class="acc"><summary>詳しく — 第6条の手引きの進め方と、「AI が確認しました」の聞こえ方</summary>
 
-<h4 id="手引きが示す進め方-4">手引きが示す進め方</h4>
+<h4 id="手引きが示す進め方-3">手引きが示す進め方</h4>
 <p>DS-120 は、人手での見回りや目での点検などを、センサーや AI で行えないかを見直すよう勧めています。同じ節の近くで、目的がはっきりしないまま AI を入れれば何とかなる、という進め方では、効果が得にくいとも書いています。</p>
-<h4 id="同じ一言は段階ごとにどう聞こえそうか-4">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-3">同じ一言は、段階ごとにどう聞こえそうか</h4>
 <p>二行めで、技術の出した答えを人に渡す前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>AI が確認しました。問題はありません。</p>
@@ -877,7 +768,7 @@
 </tr>
 <tr>
 <td data-label="段階">多元（4/5）</td>
-<td data-label="根拠にした原典の記述">常識と理屈を信頼しにくい（p.55）、序列を抑圧と見る（p.59）</td>
+<td data-label="根拠にした原典の記述">常識と理屈を信頼しにくい（p.55）、急進的な多元主義の支持者の多くは、どの序列も抑圧と見る（p.59）</td>
 <td data-label="この一言がどう聞こえそうか（推測）">誰の作った物差しで「問題ない」と言っているのかを、疑うかもしれない</td>
 </tr>
 <tr>
@@ -899,7 +790,7 @@
 </table></div>
 </div>
 
-<h4 id="手引きに任せる所-4">手引きに任せる所</h4>
+<h4 id="手引きに任せる所-3">手引きに任せる所</h4>
 <p>どの技術を選ぶか、情報セキュリティとプライバシーをどう設計するかは、このサイトには書いていません。政府の別の指針や、専門の資料に当たる必要があります。</p>
 </details>
 
@@ -949,9 +840,9 @@
 
 <details class="acc"><summary>詳しく — 第7条の手引きの進め方と、「いつものアプリから、手続きできるようになります」の聞こえ方</summary>
 
-<h4 id="手引きが示す進め方-5">手引きが示す進め方</h4>
+<h4 id="手引きが示す進め方-4">手引きが示す進め方</h4>
 <p>DS-120 は、企業がふだん使う労務や会計のソフトから、そのまま電子申請ができるようにした e-Gov の例を挙げています。</p>
-<h4 id="同じ一言は段階ごとにどう聞こえそうか-5">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-4">同じ一言は、段階ごとにどう聞こえそうか</h4>
 <p>四行めで、変わることを知らせる前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>いつものアプリから、手続きできるようになります。</p>
@@ -969,7 +860,7 @@
 <tbody>
 <tr>
 <td data-label="段階">自己保護（2/3）</td>
-<td data-label="根拠にした原典の記述">知られるほどつけこまれる（p.26）、支配され、操られ、だまされる（p.27）</td>
+<td data-label="根拠にした原典の記述">知られるほどつけこまれる（p.26）、だれかに支配され、操られ、だまされるおそれ（p.27）</td>
 <td data-label="この一言がどう聞こえそうか（推測）">ふだんの使い方まで役所に知られる、と聞くかもしれない</td>
 </tr>
 <tr>
@@ -1011,7 +902,7 @@
 </table></div>
 </div>
 
-<h4 id="手引きに任せる所-5">手引きに任せる所</h4>
+<h4 id="手引きに任せる所-4">手引きに任せる所</h4>
 <p>どの接点を選ぶか、外部のサービスとどうつなぐか、利用のデータをどう読むかは、このサイトでは足りません。この表が扱うのは、溶け込まれる側の人に起きることだけです。</p>
 </details>
 
@@ -1067,9 +958,9 @@
 
 <details class="acc"><summary>詳しく — 第8条の手引きの進め方と、「新しく作らず、今ある仕組みを使ってください」の聞こえ方</summary>
 
-<h4 id="手引きが示す進め方-6">手引きが示す進め方</h4>
+<h4 id="手引きが示す進め方-5">手引きが示す進め方</h4>
 <p>DS-120 は、この条のすぐあとに「外部に丸投げしない」という項を置いています。作業を委託しても、方針を立て、進みを管理し、始まったあとも改善を続けるのは、プロジェクトを進める組織自身だ、という内容です。</p>
-<h4 id="同じ一言は段階ごとにどう聞こえそうか-6">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-5">同じ一言は、段階ごとにどう聞こえそうか</h4>
 <p>二行めで、作らないと決めたことを伝える前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>新しく作らず、今ある仕組みを使ってください。</p>
@@ -1087,7 +978,7 @@
 <tbody>
 <tr>
 <td data-label="段階">自己保護（2/3）</td>
-<td data-label="根拠にした原典の記述">支配され、操られ、だまされる、欲しいものが手に入らない（p.27）</td>
+<td data-label="根拠にした原典の記述">だれかに支配され、操られ、だまされるおそれ、欲しいものが手に入らない（p.27）</td>
 <td data-label="この一言がどう聞こえそうか（推測）">予算を出したくない口実だ、と聞くかもしれない。誰が得をする話なのかを探しそう</td>
 </tr>
 <tr>
@@ -1130,7 +1021,7 @@
 </div>
 
 <p>「任せます」の一言の聞こえ方も、表にしています（<a href="mind-state-words.html#msw-word-letting-design" data-peek-remote>「任せる」の受け取られ方</a>）。返ってきたものの受け方は、「<a href="letting-design.html#lt-5">デザインさせる方法</a>」が続きになります。</p>
-<h4 id="手引きに任せる所-6">手引きに任せる所</h4>
+<h4 id="手引きに任せる所-5">手引きに任せる所</h4>
 <p>契約・調達・検収の決まりは、DS-100 と DS-120 の調達の章に任せます。</p>
 </details>
 
@@ -1180,9 +1071,9 @@
 
 <details class="acc"><summary>詳しく — 第9条の手引きの進め方と、「検討の途中を公開します」の聞こえ方</summary>
 
-<h4 id="手引きが示す進め方-7">手引きが示す進め方</h4>
+<h4 id="手引きが示す進め方-6">手引きが示す進め方</h4>
 <p>DS-120 は、案の段階で公開して意見を募ること、立場の違う人を集めたワークショップを開くことを挙げています。前もって基礎の情報を見せておくと、意見を整理しやすいとも書いています。</p>
-<h4 id="同じ一言は段階ごとにどう聞こえそうか-7">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-6">同じ一言は、段階ごとにどう聞こえそうか</h4>
 <p>一行めで、意見を募る言葉を出す前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>検討の途中を公開します。ご意見をお寄せください。</p>
@@ -1220,7 +1111,7 @@
 </tr>
 <tr>
 <td data-label="段階">多元（4/5）</td>
-<td data-label="根拠にした原典の記述">どの見方も等しい（p.53）、誰も先に立って決めなくなる（p.59）</td>
+<td data-label="根拠にした原典の記述">どの見方も等しい（p.53）、行き過ぎると、誰も先に立って決めなくなる（p.59）</td>
 <td data-label="この一言がどう聞こえそうか（推測）">どの声も等しく扱おうとするかもしれない。まとめる人がいなくなることもありそう</td>
 </tr>
 <tr>
@@ -1243,7 +1134,7 @@
 </div>
 
 <p>会議という言葉の聞こえ方も、表にしています（<a href="mind-state-words.html#msw-word-meeting" data-peek-remote>「会議」の受け取られ方</a>）。</p>
-<h4 id="手引きに任せる所-7">手引きに任せる所</h4>
+<h4 id="手引きに任せる所-6">手引きに任せる所</h4>
 <p>意見の公募の手続きと、公開してよい情報の判断は、法令と政府の指針に任せます。</p>
 </details>
 
@@ -1293,9 +1184,9 @@
 
 <details class="acc"><summary>詳しく — 第10条の手引きの進め方と、「前回の形を見直します」の聞こえ方</summary>
 
-<h4 id="手引きが示す進め方-8">手引きが示す進め方</h4>
+<h4 id="手引きが示す進め方-7">手引きが示す進め方</h4>
 <p>DS-120 は、はじめから百点を狙わず「60点を目指す」ことを目安に挙げています。残った所をまた六割直す、を重ねていく考え方です。行政は間違えない、という「無謬性」の前提に立つと、直すことが過去の誤りを認めることになり、直せなくなる、とも書いています。</p>
-<h4 id="同じ一言は段階ごとにどう聞こえそうか-8">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-7">同じ一言は、段階ごとにどう聞こえそうか</h4>
 <p>二行めで、見直すことを知らせる前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>前回の形を見直します。</p>
@@ -1355,7 +1246,7 @@
 </table></div>
 </div>
 
-<h4 id="手引きに任せる所-8">手引きに任せる所</h4>
+<h4 id="手引きに任せる所-7">手引きに任せる所</h4>
 <p>改善の指標の立て方と、運営中の見守りは、DS-120 の運営の章に任せます。人の安全や権利に関わる所を、60 点で出してよいかは、別に判断が要ります。</p>
 </details>
 
@@ -1405,9 +1296,9 @@
 
 <details class="acc"><summary>詳しく — 第11条の手引きの進め方と、「今年度は、第一段階としてここまで行います」の聞こえ方</summary>
 
-<h4 id="手引きが示す進め方-9">手引きが示す進め方</h4>
+<h4 id="手引きが示す進め方-8">手引きが示す進め方</h4>
 <p>DS-120 は、企画の途中で見えなかった課題が明らかになれば、目標や方針も見直すよう書いています。担当者が替わるときは、決まったことだけでなく、経緯と、なぜこのプロジェクトを進めるのかという「熱い想い」も引き継ぐよう勧めています。</p>
-<h4 id="同じ一言は段階ごとにどう聞こえそうか-9">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-8">同じ一言は、段階ごとにどう聞こえそうか</h4>
 <p>二行めで、第一段階の範囲を知らせる前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>今年度は、第一段階としてここまで行います。</p>
@@ -1468,7 +1359,7 @@
 </div>
 
 <p>ビジョンも計画も、聞く人によって違うものになりそうです（<a href="mind-state-words.html#msw-word-kousou" data-peek-remote>「構想」の受け取られ方</a>、<a href="mind-state-words.html#msw-word-susumekata-plan" data-peek-remote>「計画」の受け取られ方</a>）。</p>
-<h4 id="手引きに任せる所-9">手引きに任せる所</h4>
+<h4 id="手引きに任せる所-8">手引きに任せる所</h4>
 <p>予算と年度の区切り、段階ごとの計画書の書き方は、DS-100 と DS-120 に任せます。</p>
 </details>
 
@@ -1518,9 +1409,9 @@
 
 <details class="acc"><summary>詳しく — 第12条の手引きの進め方と、「新しいシステムが完成しました」の聞こえ方</summary>
 
-<h4 id="手引きが示す進め方-10">手引きが示す進め方</h4>
+<h4 id="手引きが示す進め方-9">手引きが示す進め方</h4>
 <p>DS-120 は、「システムを作ることが目的化する」状態を挙げています。企画がまとまりかけたら、一度クールダウンして見直すことも勧めています。企画を作る人は、思い入れが強くなり、力みの入った案になりやすいためです。</p>
-<h4 id="同じ一言は段階ごとにどう聞こえそうか-10">同じ一言は、段階ごとにどう聞こえそうか</h4>
+<h4 id="同じ一言は段階ごとにどう聞こえそうか-9">同じ一言は、段階ごとにどう聞こえそうか</h4>
 <p>一行めで、完成を知らせる前に見ておく表です。</p>
 <blockquote class="reader-callout">
 <p>新しいシステムが完成しました。</p>
@@ -1581,7 +1472,7 @@
 </div>
 
 <p>「成果」という言葉の聞こえ方も、表にしています（<a href="mind-state-words.html#msw-word-susumekata-outcome" data-peek-remote>「成果」の受け取られ方</a>）。システムを作るかどうかを決める前の所は、「<a href="method-design.html">プロジェクトの進め方をデザインする</a>」が続きになります。</p>
-<h4 id="手引きに任せる所-10">手引きに任せる所</h4>
+<h4 id="手引きに任せる所-9">手引きに任せる所</h4>
 <p>便益を金額や時間で測る方法と、費用対効果の計算は、DS-120 に任せます。</p>
 </details>
 
@@ -1607,15 +1498,15 @@
 </ul>
 </div></details>
             </article>
-            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-org.html">経営学と金融の案内</a><a class="reader-trail__prev" rel="prev" href="requirements-help.html">← 前へ：このサイトは、要件定義のどこに役立つか</a><a class="reader-trail__next" rel="next" href="service-design-12-1.html">次へ：サービス設計12箇条の第1条を、実際にやる →</a></p></nav>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-org.html">経営学と金融の目次</a><a class="reader-trail__prev" rel="prev" href="requirements-help.html">← 前へ：要件定義の標準を、このサイトにつなぐ</a><a class="reader-trail__next" rel="next" href="service-design-12-1.html">次へ：サービス設計12箇条の第1条を、実際にやる →</a></p></nav>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="what-is-service-design-12.html">サービス設計12箇条とは</a> ・
                 <a href="service-design-12-1.html">サービス設計12箇条の第1条を、実際にやる</a> ・
-                <a href="guide-ds120.html">DS-120 から引く、このサイトの案内</a> ・
-                <a href="requirements-help.html">このサイトは、要件定義のどこに役立つか</a> ・
+                <a href="guide-ds120.html">DS-120 から引く、このサイトの目次</a> ・
+                <a href="requirements-help.html">要件定義の標準を、このサイトにつなぐ</a> ・
                 <a href="method-design.html">プロジェクトの進め方をデザインする</a> ・
-                <a href="design-rules.html">プロジェクトデザインの方法の案内</a> ・
+                <a href="design-rules.html">プロジェクトデザインの方法の目次</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>
         </div>

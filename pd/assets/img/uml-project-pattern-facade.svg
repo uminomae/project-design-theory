@@ -37,7 +37,7 @@
 <rect x="598.7" y="190.0" width="78.7" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
 <text class="uml-link__name" x="638.0" y="219.9" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
 <text class="uml-link__name" x="638.0" y="238.1" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">つなぐ()</text>
-<text x="638.0" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+<text x="638.0" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 3</text>
 </a>
 <path d="M677.4,236 H701.4 M692.4,230 L701.4,236 L692.4,242" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="703.4" y="204.0" width="51.1" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>

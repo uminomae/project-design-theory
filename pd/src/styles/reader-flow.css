@@ -607,18 +607,18 @@ body.reader-flow .reader-article .peek__title {
     color: var(--navy);
 }
 body.reader-flow .reader-article .peek__link {
-    min-height: 36px;
-    padding: 0 14px;
+    min-width: 44px;
+    height: 44px;
+    padding: 0;
+    justify-content: center;
     border: 1px solid var(--glass-border-faint);
     background: var(--glass-bg-faint);
     color: var(--navy);
     border-radius: 99px;
-    font-size: 0.85rem;
     cursor: pointer;
     flex: none;
     display: inline-flex;
     align-items: center;
-    gap: 6px;
 }
 body.reader-flow .reader-article .peek__link-icon { flex: none; }
 body.reader-flow .reader-article .peek__link[hidden] { display: none; }
@@ -889,7 +889,7 @@ body.reader-flow .rmap-list li { margin: 0.2rem 0; }
 .mc-tools button.mc-tools__reset { border-style: dashed; margin-left: .4em; }
 .mc-tools button[hidden], .mc-none[hidden] { display: none; }
 .mc-none { margin: .2em 0 0; font-size: .9em; }
-/* 心の状態で誤解される言葉の案内（mind-state-words.html）の言葉の畳み：題の下に、載っているページ・段階の数・最終更新を小さく出す（2026-12-07）。
+/* 心の状態で誤解される言葉の目次（mind-state-words.html）の言葉の畳み：題の下に、載っているページ・段階の数・最終更新を小さく出す（2026-12-07）。
    並べ替えの道具は .mc-tools を借りる */
 .msw-head { flex: 1 1 auto; min-width: 0; }
 .msw-meta { display: block; font-size: .78em; font-weight: 400; color: var(--mute); margin-top: .15em; }
@@ -958,6 +958,14 @@ ul.cell-list li { margin: 0 0 .2em; }
 .uml-link[href]:hover > .uml-link__hit, .uml-link[href]:focus-visible > .uml-link__hit { fill: #2563b8; fill-opacity: .08; stroke-width: 1.5; }
 .uml-link[href]:focus { outline: none; }
 .uml-link[href]:focus-visible { outline: 3px solid #2563b8; outline-offset: 2px; }
+/* 図を小さく二枚並べる（.fig-thumbs）。題が上の段、図が下の段。図の中のリンクは、この大きさでは押しにくいので、拡大したほうで押す（2026-12-30） */
+.fig-thumbs { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); grid-template-rows: auto auto; grid-auto-flow: column; gap: .4rem 1rem; margin: 1.5rem 0 2.5rem; }
+.fig-thumbs > .fig-title { margin: 0; align-self: end; font-size: .85rem; line-height: 1.5; }
+.fig-thumbs > figure.reader-figure { margin: 0; padding: .75rem; display: flex; flex-direction: column; min-width: 0; }
+.fig-thumbs > figure svg { display: block; width: auto !important; max-width: 100% !important; height: auto; max-height: 15rem; margin: 0 auto !important; pointer-events: none; }
+.fig-thumbs .fig-zoom { white-space: nowrap; }
+@media (max-width: 480px) { .fig-thumbs .fig-zoom { padding: 0 .7rem; font-size: .85rem; } }
+.fig-thumbs > figure figcaption { margin-top: auto; padding-top: .5rem; font-size: .8rem; }
 .fig-zoom-modal { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; border: 0; padding: 0; color: #0f172a; background: #fff; font: inherit; overflow: hidden; }
 .fig-zoom-modal[open] { display: flex; flex-direction: column; }
 .fig-zoom-modal::backdrop { background: rgba(15, 23, 42, .45); }
@@ -971,10 +979,22 @@ ul.cell-list li { margin: 0 0 .2em; }
 .fig-zoom-modal__many { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 1rem 2rem; }
 .fig-zoom-modal__many > svg { display: block; flex: 1 1 22rem; max-width: 40rem; height: auto; }
 @media (max-width: 700px) { .fig-zoom-modal__body > img, .fig-zoom-modal__body > svg { width: max(600px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
+/* 狭い幅のために描き分けた図（.fig-narrow）は、広げずに画面の幅で見せる。横に送らずに読める（2026-12-31） */
+@media (max-width: 700px) { .fig-zoom-modal__body > svg.fig-narrow { width: 100%; } }
 /* クラス図の箱と性質の行は押せるリンク。スマホの拡大では 1 単位 1px 以上（図の幅 1440 を 1440px）で出し、いちばん低い箱（高さ 44）も 44px を下回らない（DESIGN-RULES のタッチターゲット・2026-12-19。図の幅が広がったので 2026-12-23 に 1080px から直した） */
 @media (max-width: 700px) { .fig-zoom-modal__body > svg:not(.uml-system):has(a.uml-link) { width: max(1440px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
 /* つながりの全部をたどるフル版の図（uml_system_map.py）：縦に長いので、画面の高さに縮めず、字の読める幅で開いて送る（2026-12-23） */
 .fig-zoom-modal__body > svg.uml-system { width: max(100%, 1700px); margin: 0; }
+/* 行き先のある図（data-zoom-href）：画面いっぱいでなく小窓で開き、右下に行き先のボタンを置く（2027-01-01） */
+figure[data-zoom-href] > img { cursor: zoom-in; }
+.fig-zoom-modal.fig-zoom-modal--go { inset: 0; width: min(64rem, calc(100vw - 1.5rem)); height: fit-content; max-height: calc(100dvh - 1.5rem); margin: auto; border-radius: 14px; }
+.fig-zoom-modal--go .fig-zoom-modal__body { flex: 0 1 auto; }
+.fig-zoom-modal.fig-zoom-modal--go .fig-zoom-modal__body > img { width: 100%; }
+.fig-zoom-modal__foot { flex: none; display: flex; justify-content: flex-end; padding: .6rem 1rem .9rem; }
+.fig-zoom-modal__foot[hidden] { display: none; }
+.fig-zoom-modal__go, .fig-zoom-modal__go:visited { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.4rem; border-radius: 999px; background: var(--navy, #1e3a6e); color: #fff; font-family: var(--sans); font-size: 1rem; font-weight: 700; text-decoration: none; }
+.fig-zoom-modal__go:hover { opacity: .9; }
+.fig-zoom-modal__go:focus-visible { outline: 3px solid #2563b8; outline-offset: 2px; }
 /* 低い横向き（スマートフォンを横にしたとき）は、幅いっぱいに出して縦に送る。高さに合わせると字が 3 分の 1 ほどに縮み読めないため。
    クラス図は上と同じく 1440px を下回らない（HOME の流れの図の拡大と同じ決まり・2026-12-22） */
 @media (orientation: landscape) and (max-height: 500px) {
@@ -1019,5 +1039,43 @@ body.reader-flow .ah-ref__kind {
     font-weight: 600;
 }
 body.reader-flow .reader-article a.info-i[href]:not(.reader-linkcard):not(.ac-card)::after { content: none; }  /* 読み方をほかのページから呼ぶ i にも、行き先の紙の印を重ねない（2026-12-25） */
+/* プロパティの印（試し・2026-12-28）：段落の下は丸囲みの札、章題の隣は i。文の中には入れない。
+   リンク（紺と下線）と混ざらないよう、色は金にし、下線を引かない。字は CSS で描く（目次と検索の本文に混ざらない） */
+.reader-article p.uml-props { display: flex; align-items: center; gap: 0.6em; margin: -0.8rem 0 0.9rem; line-height: 1.5; }
+.reader-article .uml-props__names { color: var(--mid); font-family: var(--sans); font-size: 0.75rem; }
+body.reader-flow .reader-article a.uml-prop {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+    height: 24px;
+    white-space: nowrap;
+    color: var(--gold);
+    font-family: var(--sans);
+    font-size: 0.65rem;
+    font-weight: 500;
+    line-height: 1;
+    text-decoration: none;
+    border: 0;
+}
+body.reader-flow .reader-article a.uml-prop::before {
+    content: "プロパティ";
+    padding: 3px 8px;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    letter-spacing: 0.04em;
+}
+body.reader-flow .reader-article a.uml-prop:hover::before,
+body.reader-flow .reader-article a.uml-prop:focus-visible::before { background: var(--gold); border-color: var(--gold); color: var(--white); }
+/* 接続の印（2026-12-28）：どのプロパティか手順が、どのクラスとつながるか。プロパティの札と混ざらないよう、色を分け、角を丸めすぎない */
+.reader-article .uml-joint { display: inline-flex; flex: none; color: var(--mid); font-family: var(--sans); font-size: 0.65rem; font-weight: 500; line-height: 1; white-space: nowrap; }
+.reader-article .uml-joint::before { content: "接続"; padding: 3px 8px; border: 1px solid currentColor; border-radius: 4px; letter-spacing: 0.04em; }
+.reader-article a.info-i.uml-props-i { flex: none; margin-left: 0.6em; color: var(--gold); border-color: var(--gold); }
 .reader-article a.info-i:hover,
 .reader-article a.info-i:focus-visible { color: var(--text, inherit); border-color: currentColor; }
+/* 目次の枝（2026-12-29）：章へのリンクを、ページへのリンクより一段下げる。上にページの題を小さく出す */
+body.reader-flow .reader-article .reader-branch { position: relative; margin: -0.3em 0 1.8em 3.2em; padding: 0.5em 0 0 2.6em; font-family: var(--serif-jp); font-size: 0.92rem; line-height: 1.85; color: var(--mid); }
+body.reader-flow .reader-article .reader-branch::before { content: ""; position: absolute; left: 0; top: -6px; width: 28px; height: 36px; border: solid var(--gold); border-width: 0 0 1px 1px; border-bottom-left-radius: 24px; }
+body.reader-flow .reader-article .reader-branch b { display: block; color: var(--mid); font-size: 0.8rem; font-weight: 400; }
+body.reader-flow .reader-article .reader-branch span { display: block; font-size: 0.85rem; }
+body.reader-flow .reader-article .reader-branch span + a { display: inline-block; margin-top: 0.6em; }
+@media (max-width: 600px) { body.reader-flow .reader-article .reader-branch { margin-left: 1.4em; padding-left: 2.2em; } body.reader-flow .reader-article .reader-branch::before { width: 22px; } }

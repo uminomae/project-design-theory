@@ -10,7 +10,7 @@
     { href: "", text: "HOME" },
     { href: "wiki/", text: "WIKI" },
     { href: "ks/", text: "欠損駆動思考" },
-    { href: "cs/", text: "創造とは" },
+    { href: "cs/", text: "創造の探索" },
     { href: "as/", text: "意識とは" },
     { href: "reader/about.html", text: "このサイトについて" },
     { href: "reader/love-driven-dev.html", text: "Love駆動開発と呼びたいもの β" },

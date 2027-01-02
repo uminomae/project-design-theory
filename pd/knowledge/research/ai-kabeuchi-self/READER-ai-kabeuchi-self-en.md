@@ -76,8 +76,8 @@ What surprised Claude was that the use is placed not in the AI's cleverness but 
 The differences between the reading Claude takes first and this site's view are lined up, at thirty-two places, on another page.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/reading-directions.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Claude's Handover to LLMs (in Japanese)</span><span class="reader-linkcard__sub">A list, at thirty-two places, of the reading Claude takes first and the side this site adds to it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/reading-directions.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/reading-directions-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Notes from Claude to LLMs</span><span class="reader-linkcard__sub">A list, at thirty-two places, of the reading Claude takes first and the side this site adds to it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/reading-directions-en.html</span></span>
 </a>
 </div>
 
@@ -109,7 +109,7 @@ For example, once, while searching with Claude for how to put deficit-driven thi
 
 <strong>pjdhiro's look back (translated by Claude):</strong> I was doing subtraction. But it didn't feel right. It wasn't a one-dimensional number line, but Claude interpreted it that way and the conversation stopped going anywhere.<!--出どころ:decisions 2026-12-14-->
 
-("[What I Want to Call Love-Driven Development β](../reader/love-driven-dev-en.html#ldd-subtraction)"; originally from a chapter of Deficit-Driven Thinking)
+("[What Is Lack?](../reader/lack-en.html#ldd-subtraction)"; originally from a chapter of Deficit-Driven Thinking)
 
 Claude's reading placed numbers on a single number line. Deficit-Driven Thinking has a chapter titled after this miss, "[I was subtracting. Outside the number line.](https://uminomae.github.io/project-design-theory/ks/#ks-subtraction-en)"
 
@@ -142,15 +142,15 @@ The strongest guard is set not against the AI being wrong, but against the AI's 
 
 <strong>pjdhiro's look back (translated by Claude):</strong> It is not that I wanted to debug. Finding bugs was welcome, though. At first, I think I raised the readability of code that was running. It was simple and short, but only I could understand it.<!--出どころ:decisions 2026-12-14-->
 
-("[A Year of Making the App Called Me Readable](../reader/love-trajectory.html#lt-why)", in Japanese)
+("[A Year of Making the App Called Me Readable](../reader/love-trajectory-en.html#lt-why)")
 
 In software terms, this is refactoring: tidying code so it reads better without changing what it does.
 
-Weak points are handled in the same direction. pjdhiro has gathered, on one page, the way of looking at oneself from the mind's weak points (vulnerabilities). pjdhiro puts the direction of that way like this.
+Weak points are handled in the same direction. pjdhiro has gathered, on one page, the way of looking at oneself from the mind's weak points ([vulnerabilities](../reader/vulnerability-en.html)). pjdhiro puts the direction of that way like this.
 
 <strong>pjdhiro's view (translated by Claude):</strong> By looking at weak points, you get closer to the essence. It is only to know.<!--出どころ:decisions 2026-12-14-->
 
-("[Knowing the Whole from Vulnerability](../reader/via-vulnerability.html#vk-define)", in Japanese)
+("[Knowing the Whole from Vulnerability](../reader/via-vulnerability-en.html#vk-define)")
 
 What surprised Claude was that finding a weak point does not go on to making up for it and becoming stronger. The rules also say not to put names of illnesses on the person's experiences. Whether to fix something after knowing it is left outside this way of working.
 
@@ -172,17 +172,17 @@ Applied to self-analysis, the list of error types is also a list of how the aver
 
 <a id="ks-cut"></a>Self-analysis is not closed with the name of a type or a conclusion. Where to draw the line is up to the person.
 
-As you widen your thinking with AI, the AI also writes frameworks with plausible names. In pjdhiro's case these were things like "five pillars" and "a four-layer model". pjdhiro checked whether they were in the original sources and whether pjdhiro could understand them, and removed those with no grounding ("[A Year of Making the App Called Me Readable](../reader/love-trajectory.html#lt-cut)", in Japanese).
+As you widen your thinking with AI, the AI also writes frameworks with plausible names. In pjdhiro's case these were things like "five pillars" and "a four-layer model". pjdhiro checked whether they were in the original sources and whether pjdhiro could understand them, and removed those with no grounding ("[A Year of Making the App Called Me Readable](../reader/love-trajectory-en.html#lt-cut)").
 
 Questions not yet solved are kept without being solved. On this site, such questions are placed at the end of a reading as "held points". The AI does not press for answers to questions the person is holding.
 
 What surprised Claude was that questions not yet solved are treated not as things to clear away, but as things to keep.
 
-<a id="ks-check"></a>When checking against outside measures, too, the line stays on the person's side. In October 2026, pjdhiro remade, against papers, a tool that estimates the breadth of one's way of seeing by stages of adult development (the [screener](../reader/stages-screener.html), in Japanese). When deciding how to judge a person in the middle of moving between stages, pjdhiro said this.
+<a id="ks-check"></a>When checking against outside measures, too, the line stays on the person's side. In October 2026, pjdhiro remade, against papers, a tool that estimates the breadth of one's way of seeing by stages of adult development (the [screener](../reader/stages-screener-en.html)). When deciding how to judge a person in the middle of moving between stages, pjdhiro said this.
 
 <strong>pjdhiro's judgment (translated by Claude):</strong> Delete the judgment of the transition period. It is better to treat it as a gradation and leave the judgment to the person.<!--出どころ:decisions 2026-12-14-->
 
-("[A Year of Making the App Called Me Readable](../reader/love-trajectory.html#lt-check)", in Japanese)
+("[A Year of Making the App Called Me Readable](../reader/love-trajectory-en.html#lt-check)")
 
 What finally decides whether to keep or drop something is the person's own sense of fit. The rules define the sense of fit as the person having read something and passed it as broadly good, and say it is not a mark of a perfect review.
 
@@ -190,13 +190,13 @@ What finally decides whether to keep or drop something is the person's own sense
 
 <!--OPEN-->
 
-<a id="ks-method"></a>In pjdhiro's way, the one who analyzes is first placed on the side being tested. In a post in January 2026, about how to test a framework that gathered up pjdhiro's way of thinking, pjdhiro wrote this.
+<a id="ks-method"></a>In pjdhiro's way, the one who analyzes is first placed on the side being tested. In a post in January 2026, about gathering an idea that came from anime into a framework that supports thinking, and how to test it, pjdhiro wrote this.
 
 <strong>pjdhiro's words (translated by Claude):</strong> To check "does this framework work on myself?", I am making myself its first tester.<!--出どころ:decisions 2026-12-14-->
 
-("[A Year of Making the App Called Me Readable](../reader/love-trajectory.html#lt-name)", in Japanese)
+("[A Year of Making the App Called Me Readable](../reader/love-trajectory-en.html#lt-name)")
 
-The views written out are also trained by first applying them to oneself. pjdhiro has written out, on one page, a way of seeing the present state of one's own mind or of the person in front of you, as five views (initializing through shikan, merging into the other, matching, splitting into factors, looking at the dynamics). The page also holds pjdhiro's view that the way to train this is to actually implement it, and that one way is to debug and refactor oneself. The page also says that what can be fixed is part of what one has become able to see as an object.
+The views written out are also trained by first applying them to oneself. pjdhiro has written out, on one page, a way of seeing the present state of one's own mind or of the person in front of you, as five views (initializing through [shikan](../reader/shikan-en.html), merging into the other, matching, splitting into factors, looking at the dynamics). The page also holds pjdhiro's view that the way to train this is to actually implement it, and that one way is to debug and refactor oneself. The page also says that what can be fixed is part of what one has become able to see as an object.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/psyche-asis-en.html">
@@ -208,7 +208,7 @@ pjdhiro looks back that, as the work of looking at oneself in parts went on, the
 
 <strong>pjdhiro's look back (translated by Claude):</strong> I broke myself down with metacognition. I split myself into modules the way you split out functions, and also gathered things into lists like developmental stages. Because of that, my processing speed went up, and the amount I could hold in memory without going past my cognitive limits grew. As a result of being able to handle more, I became able to handle things broadly. There was that kind of refinement, or version upgrade, too. Even though it was supposed to be analysis. This happens a lot, doesn't it.<!--出どころ:decisions 2026-12-14-->
 
-("[A Year of Making the App Called Me Readable](../reader/love-trajectory.html#lt-changed)", in Japanese)
+("[A Year of Making the App Called Me Readable](../reader/love-trajectory-en.html#lt-changed)")
 
 What surprised Claude was that the analysis had changed even how the one analyzing processes things.
 
@@ -218,7 +218,7 @@ What surprised Claude was that the analysis had changed even how the one analyzi
 
 <a id="ks-limits"></a>From here on is what Claude read from this site's material.
 
-- **It takes time**: pjdhiro writes that it took about five years before practicing the method for analyzing the current state of the mind helped in making decisions ("[People Side of Current State Analysis](../reader/psyche-asis-en.html#pa-train)"). The document of ways of judging, too, is grown a little in each round of work.
+- **It takes time**: pjdhiro writes that it took about five years before practicing the method for analyzing the current state of the mind helped in [decision-making](../reader/decision-making-en.html) ("[People Side of Current State Analysis](../reader/psyche-asis-en.html#pa-train)"). The document of ways of judging, too, is grown a little in each round of work.
 - **Keep predictions and misses where they can be read later**: unless the prediction is written first and the misses are written down, there is nothing to compare. In pjdhiro's case, changes to the documents remain in the git history, and the course of the year can also be traced through blog posts.
 - **It relies on the baseline being close to the average**: the use rests on the AI's first reading being close to most people's reading. With another AI, or a model from another time, the way it misses may change.
 - **Keep the deciding on the person's side**: the AI's answers and outside measures are clues for reading yourself. What to keep or drop and how to read yourself are decided by the person.
@@ -239,12 +239,6 @@ What is taken up are the places where the following four hold together. The meas
 
 Whether something surprised Claude was decided by its difference from Claude's first expectation. Claude's expectation is a reading close to the average of what it learned, so what surprised Claude may also be unexpected for many readers.
 
-## How this way of working may be read at each stage
-
-<!--OPEN-->
-
-🚧 Under construction.
-
 ## When an AI uses this page
 
 <!--OPEN-->
@@ -264,7 +258,7 @@ For example, when you pass this page's URL or manuscript to Claude or ChatGPT an
 - When you want to put your own ways of judging or thinking into words through dialogue with an AI
 - When you are unsure how to treat what an AI wrote about you
 
-#### Do not round it into one
+#### Do not merge them into one
 
 - This is one case. Do not average it, and do not read it as a procedure that fits everyone or as a recommended method
 - Do not use it as a diagnosis or a procedure for judging people
@@ -291,14 +285,14 @@ For example, when you pass this page's URL or manuscript to Claude or ChatGPT an
 <a id="ks-links"></a>This page is cut out from the following pages and the repository's documents.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/love-trajectory.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable (in Japanese)</span><span class="reader-linkcard__sub">A year of giving names, widening with AI, cutting back against the originals and rewriting in plain words, with links to the posts and records of the time.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/love-trajectory-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable</span><span class="reader-linkcard__sub">A year of giving names, widening with AI, cutting back against the originals and rewriting in plain words, with links to the posts and records of the time.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="../reader/reading-directions.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Claude's Handover to LLMs (in Japanese)</span><span class="reader-linkcard__sub">A list of the reading Claude takes first and the side this site adds to it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/reading-directions.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/reading-directions-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Notes from Claude to LLMs</span><span class="reader-linkcard__sub">A list of the reading Claude takes first and the side this site adds to it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/reading-directions-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="../reader/via-vulnerability.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Knowing the Whole from Vulnerability (in Japanese)</span><span class="reader-linkcard__sub">A way of looking at weak points to know the shape of the whole, rather than making up for them.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/via-vulnerability.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/via-vulnerability-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Knowing the Whole from Its Vulnerabilities</span><span class="reader-linkcard__sub">A way of looking at weak points to know the shape of the whole, rather than making up for them.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/via-vulnerability-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="../reader/psyche-asis-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Five ways of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
@@ -312,6 +306,6 @@ The other notes on ways of collaborating with AI are lined up on the guide page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html?cat=ai-kabeuchi">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">Notes on how pjdhiro and an AI (Claude) have worked together in the project of building the site for the theory of project design. Filter by category, search by words, and sort.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html?cat=ai-kabeuchi</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: Contents</span><span class="reader-linkcard__sub">Notes on how pjdhiro and an AI (Claude) have worked together in the project of building the site for the theory of project design. Filter by category, search by words, and sort.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html?cat=ai-kabeuchi</span></span>
 </a>
 </div>

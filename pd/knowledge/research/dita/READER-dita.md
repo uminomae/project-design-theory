@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="site-dita.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、DITA で読む：一枚の中身の型</span><span class="reader-linkcard__sub">このサイトの公開ページを DITA 1.3 の型で読み、一枚ずつに主の型を当てた結果。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-dita.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、DITA につなぐ</span><span class="reader-linkcard__sub">このサイトの公開ページを DITA 1.3 の型で読み、一枚ずつに主の型を当てた結果。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-dita.html</span></span>
 </a>
 </div>
 
@@ -24,10 +24,13 @@
 </div>
 
 <!--UML:class DITA-->
+<!--UML:caller サイト-->
+<!--UML:wip プロパティ | 確認待ち-->
+<!--UML:wip メソッド | 確認待ち-->
 <!--UML:attr 書く形 | XML で書く-->
 <!--UML:attr 単位 | 型を持つ topic-->
-<!--UML:attr 束ね方 | map で束ねて使い回す-->
-<!--UML:attr 型の広げ方 | 既にある型から派生させる-->
+<!--UML:op 束ねて使い回す | map で束ねて使い回す-->
+<!--UML:op 型を派生させる | 既にある型から派生させる-->
 <!--UML:individual 文書の仕組み | XML で技術文書を書く仕組みの一つ-->
 <!--FIGURE:dita-definition-->
 
@@ -88,22 +91,32 @@
 <!--CP:five-stages-->
 <!--OPEN-->
 
-🚧 工事中
+🚧 工事中です。<a id="dita-five"></a>DITA が、どのように生まれたのかは、まだ書けません。一つだけで読めるように書くことと、束ねて一つの流れにすることとが向かい合う所までは読めますが、書く人や読む人に何が起きるのかを書いた記述を、仕様の中に見つけられていないためです。
 
 ## このサイトの中で、DITA は何を描くか
 
 <!--CP:in-this-site-->
 <!--OPEN-->
 
-<div><p>このサイトは、公開の HTML の一枚を、型を持つ topic をいくつか束ねて一枚に出したもの、と見て、各ページに一つ、主の型を当てています。XML に書き換えはしません。元の型から特殊化して足した型の定義と、一枚ずつのページへの当てはめは「<a href="site-dita.html">このサイトを、DITA で読む：一枚の中身の型</a>」にあります。</p></div>
-<!--UML:assoc このサイトを、DITA で読む | 一枚の中身の型を当てる-->
+<div><p>このサイトは、公開の HTML の一枚を、型を持つ topic をいくつか束ねて一枚に出したもの、と見て、各ページに一つ、主の型を当てています。XML に書き換えはしません。元の型から特殊化して足した型の定義と、一枚ずつのページへの当てはめは「<a href="site-dita.html">このサイトを、DITA につなぐ</a>」にあります。</p></div>
+
+## やり方
+
+<!--OPEN-->
+
+- **束ねて使い回す**：map で束ねて使い回す。
+- **型を派生させる**：既にある型から派生させる。
+
+どの順で何をするかは、🚧 工事中です。
 
 ## 発達の段階によって、どう受け取られうるか
 
 <!--CP:stage-reception-->
 <!--OPEN-->
 
-🚧 工事中
+DITAという語は、心の発達の段階によって、違う向きで受け取られうると推測できます。「DITA のように分けて書こう」という同じ一言が、自由を縛る型にも、守れば安心な様式にも、読む人の道を増やす工夫にも聞こえうる、ということです。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。
+
+<!--WORD-TABLE:dita-->
 
 ## 保持論点
 
@@ -112,11 +125,11 @@
 
 🚧 工事中
 
-## このページの作り方
+## このページについて
 
 <!--CP:how-made-->
 
-<div><p>名・作られた目的・部品は、OASIS の DITA 1.3（errata02・part3 all-inclusive）の仕様の、表の出典の欄に挙げた節の本文を開いて照らしました（2026-12-17）。型ごとの定義と型を足す決まりは、アダプタ「<a href="site-dita.html">このサイトを、DITA で読む</a>」から移し、2026-12-18 に各節の本文で照らし直しました。日本語は Claude の訳です。文責は Claude です。</p></div>
+<div><p>名・作られた目的・部品は、OASIS の DITA 1.3（errata02・part3 all-inclusive）の仕様の、表の出典の欄に挙げた節の本文を開いて照らしました（2026-12-17）。型ごとの定義と型を足す決まりは、アダプタ「<a href="site-dita.html">このサイトを、DITA につなぐ</a>」から移し、2026-12-18 に各節の本文で照らし直しました。日本語は Claude の訳です。文責は Claude です。</p></div>
 
 ## 出典
 

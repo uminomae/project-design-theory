@@ -7,6 +7,11 @@ const NS = 'http://www.w3.org/2000/svg';
 export const KINDS = [['一般的な概念', 'std', '■'], ['このサイトの言葉', 'own', '●'], ['一般的ではない他者の論', 'ext', '▲'], ['やり方・手順', 'proc', '◆']];
 export const KIND = Object.fromEntries(KINDS.map(([name, key]) => [name, key]));
 
+/** 英語版（reader/uml-overview-en.html）の言葉。uml-overview-en.json を読んだときだけ入る。# は、数や名の入る所 */
+let words = null;
+export const setWords = (w) => { words = w; };
+export const t = (s, ...v) => { const w = words?.names[s] ?? words?.texts[s] ?? s; return v.length ? w.replace(/#/g, () => v.shift()) : w; };
+
 export async function load() {
   const r = await fetch(DATA_URL);
   if (!r.ok) throw new Error(`page-relations.json: ${r.status}`);
@@ -53,7 +58,7 @@ export function drawBall(d, pick, say) {
   const canvas = el('canvas', 'pr-ball');
   canvas.tabIndex = 0;
   canvas.setAttribute('role', 'img');
-  canvas.setAttribute('aria-label', '三次元の図。指かマウス、矢印キーで回せます。中身は「選ぶ」の一覧からも読めます');
+  canvas.setAttribute('aria-label', t('三次元の図。指かマウス、矢印キーで回せます。中身は「選ぶ」の一覧からも読めます'));
   const cx = canvas.getContext('2d');
   const EYE = 3600;
   const TOP = d.ball.shells.at(-1);
@@ -178,8 +183,8 @@ export function drawBall(d, pick, say) {
       cx.stroke();
     }
     const hidden = names.filter(lit).length - put.length;
-    say(chosen && !at[chosen] ? `「${chosen}」は、まんなかから届かないので、三次元にはありません。`
-      : turning ? 'ゆっくり回っています。指かマウスでも回せます。' : `出ている名 ${put.length}${hidden ? `・出ていない名 ${hidden}（回すか、大きくすると出ます）` : ''}`);
+    say(chosen && !at[chosen] ? t('「#」は、#から届かないので、三次元にはありません。', chosen, d.core)
+      : turning ? t('ゆっくり回っています。指かマウスでも回せます。') : t('出ている名 #', put.length) + (hidden ? t('・出ていない名 #（回すか、大きくすると出ます）', hidden) : ''));
   }
   function frame(now) {
     queued = 0;

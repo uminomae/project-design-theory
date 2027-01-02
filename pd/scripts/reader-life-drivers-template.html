@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 life-drivers-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>駆動源とは：人生の駆動源は、何として見られてきたか | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/life-drivers.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/life-drivers.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/life-drivers-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="人を一生のあいだ動かし続けるものは何か。愛・意志・承認・死・退屈・好奇心・帰ること・力・在り続けようとすること・友愛・対立・快・結ぶことと分けること・生み続けること・怒り・気概・自由・遊びなど、駆動源を「何として」見たかで先行研究を並べ、群盲象を評すように巡る工事中の読み物。芯の問いは、人・北極星（届かないけど惹かれる一点）・愛・駆動源・宇宙の場の五つの所に、昔の人たちが何を置いたか。原典の本文で照らせたプラトン『饗宴』・ショーペンハウアー『意志と表象としての世界』・ヘーゲル『精神哲学』・アリストテレス『形而上学』・『ニコマコス倫理学』（友愛として）・マルクス・アウレリウス『自省録』・『論語』・ルクレティウス『事物の本性について』（死として）・パスカル『パンセ』（退屈として）・ヘラクレイトスの断片（対立・揺らぎそのものとして）・エピクロス「メノイケウスへの手紙」（欲求・快として）・エンペドクレスの断片（結ぶことと分けることとして）・セネカ『怒りについて』（怒りとして）・プラトン『国家』（気概として）・『易』（生み続けることとして）・カント『道徳形而上学の基礎づけ』（自由として）・シラー『人間の美的教育についての書簡』（遊びとして）から書き始め、多くの視点が届かない一点を置き、人をその一点にぎりぎり、あるいは短いあいだだけ触れるものとして書いたこと、愛の名が一人の中でもいくつもの所にまたがって出てくること、名の付いた駆動源の隣の、原典にある対照を、対になる揺らぎとして読めることを見る。">
     <meta property="og:title" content="駆動源とは：人生の駆動源は、何として見られてきたか">
@@ -71,6 +74,7 @@
           "keywords": "人生, 駆動源, 北極星, 宇宙の場, 先行研究, 群盲象, 愛, エロス, 饗宴, ディオティマ, 意志, ショーペンハウアー, 承認, ヘーゲル, 場, 揺らぎ, 渦, ジュリア集合, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/life-drivers.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/life-drivers.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "人生の駆動源", "url": "https://uminomae.github.io/project-design-theory/reader/life-drivers.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-23",
           "dateModified": "<!--UPDATED-->",
@@ -88,6 +92,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="life-drivers.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="life-drivers-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -113,10 +121,10 @@
             </article>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
-                <a href="shelf-love.html">Love と駆動源の案内</a> ・
+                <a href="shelf-love.html">Love と駆動源の目次</a> ・
                 <a href="love-history.html">Love とは</a> ・
                 <a href="julia-potential.html">起業家の漸化式と、ジュリア集合</a> ・
-                <a href="mintzberg-schools.html">ミンツバーグの学派を、駆動源と創造の流れで見る</a> ・
+                <a href="mintzberg-schools.html">ミンツバーグの学派を、駆動源と創造の流れにつなぐ</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>
         </div>

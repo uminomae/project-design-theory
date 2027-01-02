@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 structural-similarity-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="読む：pdTerm：構造類似という語を、このサイトでの使い方で説明する概念ページ">
     <title>構造類似とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/structural-similarity.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/structural-similarity.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/structural-similarity-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="類推やアナロジーという語があるのに、なぜ構造類似と呼び分けるのでしょうか。表面でなく構造が似ているものだけを指す語として、経緯と定義を置き、群盲象を評す・類推と分けます">
@@ -50,13 +53,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/structural-similarity.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「構造類似」のクラスの箱。性質の名は、形・重なるもの">
+    <meta property="og:image:alt" content="「構造類似」のクラスの箱。性質の名は、対象と見方の対応・重なるもの">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/structural-similarity.png">
     <meta name="twitter:title" content="構造類似とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-24">
-    <meta property="article:modified_time" content="2026-12-26">
+    <meta property="article:modified_time" content="2027-01-02">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -78,7 +81,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "構造類似", "url": "https://uminomae.github.io/project-design-theory/reader/structural-similarity.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-24",
-          "dateModified": "2026-12-26",
+          "dateModified": "2027-01-02",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "構造類似"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="structural-similarity.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="structural-similarity-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -102,14 +109,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-26<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2027-01-02<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/structural-similarity/READER-structural-similarity.md">GitHub の原稿</a><br>
                 注記：章はひととおり書き終え、見直しの途中です。
             </div>
             <header class="reader-hero">
-                <h1>構造類似とは <span class="reader-version" data-reader-version="1.011" title="版。直すたびに 0.001 上がります">ver. 1.011</span></h1>
+                <h1>構造類似とは <span class="reader-version" data-reader-version="1.012" title="版。直すたびに 0.001 上がります">ver. 1.012</span></h1>
                 <p class="reader-subtitle">何が似ていて、何までは言っていないのか</p>
             </header>
             <article class="reader-article prose-block">
@@ -120,7 +127,7 @@
 <p>骨格：一旦の定義を短い式で先に置き、近い語と、語を切り出した経緯をたどって、群盲象を評す・類推との違いを例で分けます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/structural-similarity.png" width="1200" height="630" alt="「構造類似」のクラスの箱。性質の名は、形・重なるもの" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/structural-similarity.png" width="1200" height="630" alt="「構造類似」のクラスの箱。性質の名は、対象と見方の対応・重なるもの" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>このサイトは、いろいろな所で「構造が似ている」と書いています。類推やアナロジーという語があるのに、なぜそう呼び分けるのでしょうか。何が似ていて、何までは言っていないのでしょうか。</p>
@@ -136,7 +143,7 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
 <li>クラス：「構造類似」</li>
-<li>性質（属性）：「形」「重なるもの」</li>
+<li>性質（属性）：「対象と見方の対応」「重なるもの」</li>
 <li>区別するもの：「同型」「群盲象を評す」「類推」</li>
 <li>制約：「構造が似ていることを、同じ仕組みだと読まない」「形が似ていることを、同じ起源だと読まない」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
@@ -148,29 +155,34 @@
 <p class="fig-title"><b>構造類似のクラス図</b> <a class="info-i" href="#fig-structural-similarity-definition-props" aria-label="構造類似のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-structural-similarity-definition" data-zoom data-zoom-title="構造類似のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 488" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「構造類似」のクラスがあります。性質は、「形」（いくつもの対象に、一つの形（多対 1））、「重なるもの」（表面でなく、部品どうしのつながり方）です。区別の線が、「同型」（過不足のない一対一の対応までは求めない）、「群盲象を評す」（対象が一つで、見方がいくつもある）、「類推」（アナロジーと同じく、表面が似ているものも入る広い語）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「構造が似ていることを、同じ仕組みだと読まない」「形が似ていることを、同じ起源だと読まない」。">
-<rect width="1440" height="488" fill="#ffffff"/>
-<rect x="593.9" y="110" width="492.2" height="190" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「構造類似」のクラスがあります。性質は、「対象と見方の対応」（いくつもの対象に、一つの形（多対 1））、「重なるもの」（表面でなく、部品どうしのつながり方）です。区別の線が、「同型」（過不足のない一対一の対応までは求めない）、「群盲象を評す」（対象が一つで、見方がいくつもある）、「類推」（アナロジーと同じく、表面が似ているものも入る広い語）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「構造が似ていることを、同じ仕組みだと読まない」「形が似ていることを、同じ起源だと読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="560" fill="#ffffff"/>
+<rect x="554.0" y="110" width="572.0" height="262" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">構造類似</text>
-<rect x="593.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="668.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="668.9" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="668.9,70 668.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M660.9,94.0 L668.9,110 L676.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="678.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="593.9" y1="178" x2="1086.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#切り分けが難しい例--負債の形" aria-label="性質「形」の章へ"><title>性質「形」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="185" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">形 = いくつもの対象に、一つの形（多対 1）</text>
+<rect x="554.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="629.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="629.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="629.0,70 629.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M621.0,94.0 L629.0,110 L637.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="639.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="554.0" y1="178" x2="1126.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="555.5" y="300" width="569.0" height="34.5" fill="#fff1c2"/>
+<text x="572.0" y="324" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="555.5" y="336" width="569.0" height="34.5" fill="#fff1c2"/>
+<text x="572.0" y="360" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
+<a class="uml-link" href="#構造類似を一旦どう定義するか" aria-label="性質「対象と見方の対応」の章へ"><title>性質「対象と見方の対応」の章へ</title>
+<rect class="uml-link__hit" x="560.0" y="185" width="560.0" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="572.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">対象と見方の対応 = いくつもの対象に、一つの形（多対 1）</text>
 </a>
 <a class="uml-link" href="#構造類似を一旦どう定義するか" aria-label="性質「重なるもの」の章へ"><title>性質「重なるもの」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="241" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">重なるもの = 表面でなく、部品どうしのつながり方</text>
+<rect class="uml-link__hit" x="560.0" y="241" width="560.0" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="572.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">重なるもの = 表面でなく、部品どうしのつながり方</text>
 </a>
+<line x1="554.0" y1="336" x2="1126.0" y2="336" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">同型</text>
 <text x="256" y="44.0" font-size="13" text-anchor="start" fill="#334155">«区別» 過不足のない一対一の対応</text>
 <text x="256" y="59.0" font-size="13" text-anchor="start" fill="#334155">までは求めない</text>
-<polyline points="593.9,124 476,66.0 230,66.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="554.0,124 476,66.0 230,66.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="blind-men-elephant.html" aria-label="群盲象を評すのページへ"><title>群盲象を評すのページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">群盲象を評す</text>
@@ -178,7 +190,7 @@
 </a>
 <text x="256" y="128.0" font-size="13" text-anchor="start" fill="#334155">«区別» 対象が一つで、</text>
 <text x="256" y="143.0" font-size="13" text-anchor="start" fill="#334155">見方がいくつもある</text>
-<polyline points="593.9,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="554.0,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="analogy.html" aria-label="類推のページへ"><title>類推のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">類推</text>
@@ -186,23 +198,23 @@
 </a>
 <text x="256" y="212.0" font-size="13" text-anchor="start" fill="#334155">«区別» アナロジーと同じく、</text>
 <text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">表面が似ているものも入る広い語</text>
-<polyline points="593.9,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="554.0,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<rect x="1181.0" y="40" width="239.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1300.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1300.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1086.1,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="1126.0,134 1141.0,134 1141.0,68 1165.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1181.0,68 L1165.0,76.0 L1165.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<rect x="1170" y="120" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1295" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<rect x="1181.0" y="120" width="239.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1300.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1300.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1086.1,134 1130,134 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<path class="uml-link__edge" d="M20 380H1408L1420 392V468H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 380V392H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="414" font-size="17" text-anchor="start" fill="#0f172a">{構造が似ていることを、同じ仕組みだと読まない}</text>
-<text x="36" y="446" font-size="17" text-anchor="start" fill="#0f172a">{形が似ていることを、同じ起源だと読まない}</text>
-<polyline points="1086.1,280 1432,280 1432,424.0 1420,424.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1126.0,134 1141.0,134 1141.0,148 1165.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1181.0,148 L1165.0,156.0 L1165.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<path class="uml-link__edge" d="M20 452H1408L1420 464V540H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 452V464H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="486" font-size="17" text-anchor="start" fill="#0f172a">{構造が似ていることを、同じ仕組みだと読まない}</text>
+<text x="36" y="518" font-size="17" text-anchor="start" fill="#0f172a">{形が似ていることを、同じ起源だと読まない}</text>
+<polyline points="1126.0,352 1432,352 1432,496.0 1420,496.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>構造類似を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -227,7 +239,7 @@
 <p><code>x₁, x₂, … , xₙ → f</code>（いくつもの対象に、一つの形。多対 1）</p>
 
 <p>x は対象、f は重なって見える形です。矢印は、どちらからどちらへ集まっているかを示す記号で、数学の関数ではありません。何を指すかは pjdhiro の使い分けで、表面と構造の言い表し方と、式の書き方は、Claude が組んだ案です。</p>
-<p>たとえば、「<a href="debt-shapes.html">負債の形を、技術・経営・心・理解に当てる</a>」は、負債と呼ばれるものと、呼ばれていないものを、五つ並べています。積もる所は、コードや組織や心など、別々です。重なって見えるのは、後に回した差が積もり、圧のかかる場面で表に出る、という形です。x が五つの差、f がこの形に当たります。</p>
+<p>たとえば、「<a href="debt-shapes.html">技術・経営・心・理解の負債を、負債の形につなぐ</a>」は、負債と呼ばれるものと、呼ばれていないものを、五つ並べています。積もる所は、コードや組織や心など、別々です。重なって見えるのは、後に回した差が積もり、圧のかかる場面で表に出る、という形です。x が五つの差、f がこの形に当たります。</p>
 </div></details><details class="sec" id="構造類似はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">構造類似は、これまでどう言われてきたか</h2></summary><div class="secbody">
 
 
@@ -313,7 +325,7 @@
 <p><a id="ss-vs-analogy"></a>見分ける問いは、似ているのは表面か、つながり方か、です。つながり方が重なっているものだけを、構造類似と呼びます。表面だけが似ているものは、類推の手がかりにはなっても、構造類似には入りません。</p>
 <p>研究の中には、類推という語を、初めから狭く使うものもあります。ゲントナーは、主に関係が重なる比べ方を類推と呼び、見た目だけが重なるものと分けました（「<a href="analogy.html#an-relation">類推とは</a>」）。構造類似は、この狭いほうの使い方に近い語です。</p>
 <h3 id="切り分けが難しい例--負債の形"><span class="toc-sec"></span>切り分けが難しい例 — 負債の形</h3>
-<p><a id="ss-hard-case"></a>一旦の定義の章で構造類似の例に挙げた「<a href="debt-shapes.html">負債の形を、技術・経営・心・理解に当てる</a>」は、群盲象を評す形でも読めます。どちらになるかは、対象をどう置くかで変わります。</p>
+<p><a id="ss-hard-case"></a>一旦の定義の章で構造類似の例に挙げた「<a href="debt-shapes.html">技術・経営・心・理解の負債を、負債の形につなぐ</a>」は、群盲象を評す形でも読めます。どちらになるかは、対象をどう置くかで変わります。</p>
 <div class="tablefit cols-3">
 
 <div class="tablewrap"><table>
@@ -347,7 +359,7 @@
 <a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
 </div>
 
-<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
 
 <p><a id="ss-five"></a>Claude の見立て：似ていると気づいてから、形に名が付くまでを、創造の5段階の一回りとして読めるのではないか。負債の例で、仮に当ててみます。</p>
 <ul>
@@ -365,7 +377,7 @@
 <ul>
 <li><strong>物理と心</strong>：「<a href="gravity-love.html">愛は、重力に似ていないか</a>」は、重力の井戸の中心と、愛の形を並べています。重力の法則で愛を説明しているのではありません。</li>
 <li><strong>数学と心</strong>：「<a href="fundamental-theorem-of-algebra-analogy.html">代数学の基本定理から、構造の類似を考える</a>」は、方程式と答えの関係を、人の意識やプロジェクトの駆動源に仮に当てています。</li>
-<li><strong>事業とほかの営み</strong>：「<a href="theory-frame.html">プロジェクトデザイン論の枠</a>」は、事業で考えたことを、研究や人生のような営みへ、構造の類似を手がかりに広げています。論証ではなく、試みとしています。</li>
+<li><strong>事業とほかの営み</strong>：「<a href="susumekata.html#ps-scope">プロジェクトデザイン概論</a>」は、プロジェクトで考えたことを、研究や人生のような営みへ、構造の類似を手がかりに広げています。論証ではなく、試みとしています。</li>
 </ul>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
@@ -388,7 +400,7 @@
 <tbody>
 <tr>
 <td data-label="段階">自己保護</td>
-<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul></td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 だれかに支配され、操られ、だまされるおそれ</a>（p.27）</li></ul></td>
 <td data-label="「構造類似」の受け取られ方（推測）"><ul class="cell-list"><li>自分を言いくるめるための理屈かもしれないと、用心して受け取られるのかもしれない</li><li>目先の得になる使い道が見えれば、借りられるのかもしれない</li></ul></td>
 </tr>
 <tr>
@@ -413,7 +425,7 @@
 </tr>
 <tr>
 <td data-label="段階">戦略家</td>
-<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-self-1">4 広がった気づき</a>（p.64）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">21 いくつもの見方を比べてまとめる</a>（p.66）</li></ul></td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-self-1">4 広がった気づき</a>（p.64）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li></ul></td>
 <td data-label="「構造類似」の受け取られ方（推測）"><ul class="cell-list"><li>別々の出来事の下に、同じ型が時間をかけて現れる、という話として受け取られるのかもしれない</li><li>いくつもの見方を比べ、どこまで似ていると言ってよいかを見極めようとするのかもしれない</li></ul></td>
 </tr>
 <tr>
@@ -423,7 +435,7 @@
 </tr>
 <tr>
 <td data-label="段階">ユニティブ</td>
-<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-grain">10 一粒の砂に世界を見る</a>（p.87）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">12 源に区別は無い</a>（p.88）</li></ul></td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-grain">11 一粒の砂に世界を見る</a>（p.87）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">13 源に区別は無い</a>（p.88）</li></ul></td>
 <td data-label="「構造類似」の受け取られ方（推測）"><ul class="cell-list"><li>一つのものの限りのある姿と、ほかのものにも通う意味とを、同時に見ることとして受け取られるのかもしれない</li><li>似ていると言うことも、違うと言うことも、通じ合うために要る区別と見るのかもしれない</li></ul></td>
 </tr>
 </tbody>
@@ -438,7 +450,7 @@
 <p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
 </details>
 
-<p>他の単語は、<a href="mind-state-words.html#msw-word-structural-similarity">心の状態で誤解される言葉の案内</a>で見られます。</p>
+<p>他の単語は、<a href="mind-state-words.html#msw-word-structural-similarity">心の状態で誤解される言葉の目次</a>で見られます。</p>
 </div>
 
 <p>推測を並べると、「似ている」の一語は、「同じ」とも「使える」とも「見え方の一つ」とも聞こえそうです。どこが似ていて、どこが違うのかを一緒に言うと、すれ違いに気づきやすくなるのかもしれません。</p>

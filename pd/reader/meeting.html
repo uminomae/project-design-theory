@@ -6,12 +6,13 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 meeting-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  会議とは、何をする場なのでしょうか。人間関係のスキルの案内から呼ばれる概念ページ。
+  会議とは、何をする場なのでしょうか。人間関係のスキルの目次から呼ばれる概念ページ。
   文責は Claude。
   ============================================================================
 -->
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="読む：pdTerm：会議という一般の語の概念ページ">
     <title>会議とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/meeting.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/meeting.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/meeting-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="会議とは、何をする場なのでしょうか。言われ方と語の来歴から一旦の定義を置き、決めることと感情の動きが、どう並んで進むかを見ます">
@@ -50,13 +53,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/meeting.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「会議」のクラスの箱。性質の名は、すること・並んで動くもの">
+    <meta property="og:image:alt" content="「会議」のクラスの箱。性質の名は、並んで動くもの。働きの名は、会議する">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/meeting.png">
     <meta name="twitter:title" content="会議とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-20">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-31">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +80,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "会議", "url": "https://uminomae.github.io/project-design-theory/reader/meeting.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-20",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-31",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "会議"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -91,6 +94,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="meeting.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="meeting-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -101,14 +108,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.6 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-31<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/meeting/READER-meeting.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>会議とは <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
+                <h1>会議とは <span class="reader-version" data-reader-version="1.015" title="版。直すたびに 0.001 上がります">ver. 1.015</span></h1>
                 <p class="reader-subtitle">会議とは、何をする場なのか</p>
             </header>
             <article class="reader-article prose-block">
@@ -119,7 +126,7 @@
 <p>骨格：一旦の定義を先に置き、言われ方と語の来歴を見てから、決めることと感情の動きが、どう並んで進むかを見ます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/meeting.png" width="1200" height="630" alt="「会議」のクラスの箱。性質の名は、すること・並んで動くもの" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/meeting.png" width="1200" height="630" alt="「会議」のクラスの箱。性質の名は、並んで動くもの。働きの名は、会議する" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>会議とは、何をする場なのでしょうか。</p>
@@ -128,14 +135,17 @@
 <p>会議は、人が集まり、言葉を交わして、物事を決めたり、分かち合ったりする場です（<a href="#mt-definition">一旦の定義</a>）。話が進むと、参加した人の間に張りつめたものが生まれ、笑いや、ねぎらいでほどけていくことがあります。会議は、組織が感情を処理する場の一つでもある、とこのページは見立てています（<a href="#mt-link">決めることと、感情の動き</a>）。</p>
 </div>
 
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">並んで動くもの → 感情</span></p>
+
 <details id="fig-meeting-definition-props" data-peek hidden><summary>会議のクラス図のプロパティ</summary>
 
 <ul>
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「会議」</li>
-<li>性質（属性）：「すること」「並んで動くもの」</li>
-<li>つながり（関連）：「感情処理」</li>
+<li>性質（属性）：「並んで動くもの」</li>
+<li>メソッド：「会議する」</li>
+<li>つながり（関連）：「感情」</li>
 <li>制約：「異議が出ないことを、合意ができたこととは読まない」「意識のたとえの会議室を、人の集まる会議とは読まない」</li>
 <li>下位の組（言い方）：「辞書」「議事の規則（ロバート）」「組織の論（フォレット）」「小集団の研究（ベイルズ）」「会議の研究」「このサイトの一旦の定義」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
@@ -147,9 +157,9 @@
 <p class="fig-title"><b>会議のクラス図</b> <a class="info-i" href="#fig-meeting-definition-props" aria-label="会議のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-meeting-definition" data-zoom data-zoom-title="会議のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 716" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="会議のクラス図。性質は二つ：することは、言葉を交わして、物事を決めたり、分かち合ったりする。並んで動くものは、参加した人の感情が、張りつめたり、ほどけたりする。言い方の下位は、辞書・議事の規則（ロバート）・組織の論（フォレット）・小集団の研究（ベイルズ）・会議の研究・このサイトの一旦の定義で、このサイトの一旦の定義を強めている。感情処理（決めながら、感情も処理する場になることがある、という見立て）につながる。制約は二つ：異議が出ないことを、合意ができたこととは読まない。意識のたとえの会議室を、人の集まる会議とは読まない。">
-<rect width="1440" height="716" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="238" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 777" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「会議」のクラスがあります。性質は、「並んで動くもの」（参加した人の感情が、張りつめたり、ほどけたりする）です。メソッドは、「会議する」（言葉を交わして、物事を決めたり、分かち合ったりする）です。下位の組「言い方」に、「辞書」「議事の規則（ロバート）」「組織の論（フォレット）」「小集団の研究（ベイルズ）」「会議の研究」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「感情」（並んで動くもの）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「異議が出ないことを、合意ができたこととは読まない」「意識のたとえの会議室を、人の集まる会議とは読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="777" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="299" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">会議</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -157,23 +167,26 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#会議を一旦どう定義するか" aria-label="性質「すること」の章へ"><title>性質「すること」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">すること = 言葉を交わして、物事を決めたり、分かち合ったりす</text>
-<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">る</text>
-</a>
+<rect x="541.5" y="268" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="292" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="541.5" y="373" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="397" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#会議を一旦どう定義するか" aria-label="性質「並んで動くもの」の章へ"><title>性質「並んで動くもの」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="265" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">並んで動くもの = 参加した人の感情が、張りつめたり、</text>
-<text class="uml-link__name" x="558.0" y="323" font-size="19" text-anchor="start" fill="#0f172a">ほどけたりする</text>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">並んで動くもの = 参加した人の感情が、張りつめたり、</text>
+<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">ほどけたりする</text>
 </a>
-<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
+<line x1="540.0" y1="304" x2="1140.0" y2="304" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#会議を一旦どう定義するか" aria-label="メソッド「会議する」の章へ"><title>メソッド「会議する」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="311" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="345" font-size="19" text-anchor="start" fill="#0f172a">会議する()</text>
+</a>
+<a class="uml-link" href="emotion.html" aria-label="感情のページへ"><title>感情のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">感情</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="44.0" font-size="13" text-anchor="start" fill="#334155">決めながら、感情も処理する場になる</text>
-<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">ことがある（見立て）</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">並んで動くもの</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -187,45 +200,45 @@
 <text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,384 840.0,364.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,348 L848.0,364.0 L832.0,364.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="376" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="384" x2="1275.0" y2="384" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="384" x2="405.0" y2="418" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,445 840.0,425.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,409 L848.0,425.0 L832.0,425.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="437" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="445" x2="1275.0" y2="445" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="445" x2="405.0" y2="479" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#会議はこれまでどう言われてきたか" aria-label="「辞書」の章へ"><title>「辞書」の章へ</title>
-<rect x="275.0" y="418" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="453" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
+<rect x="275.0" y="479" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="514" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
 </a>
-<line x1="695.0" y1="384" x2="695.0" y2="418" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="445" x2="695.0" y2="479" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#会議はこれまでどう言われてきたか" aria-label="「議事の規則（ロバート）」の章へ"><title>「議事の規則（ロバート）」の章へ</title>
-<rect x="565.0" y="418" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="453" font-size="17" text-anchor="middle" fill="#0f172a">議事の規則（ロバート）</text>
+<rect x="565.0" y="479" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="514" font-size="17" text-anchor="middle" fill="#0f172a">議事の規則（ロバート）</text>
 </a>
-<line x1="985.0" y1="384" x2="985.0" y2="418" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="445" x2="985.0" y2="479" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#会議はこれまでどう言われてきたか" aria-label="「組織の論（フォレット）」の章へ"><title>「組織の論（フォレット）」の章へ</title>
-<rect x="855.0" y="418" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="453" font-size="17" text-anchor="middle" fill="#0f172a">組織の論（フォレット）</text>
+<rect x="855.0" y="479" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="514" font-size="17" text-anchor="middle" fill="#0f172a">組織の論（フォレット）</text>
 </a>
-<line x1="1275.0" y1="384" x2="1275.0" y2="418" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="445" x2="1275.0" y2="479" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#会議はこれまでどう言われてきたか" aria-label="「小集団の研究（ベイルズ）」の章へ"><title>「小集団の研究（ベイルズ）」の章へ</title>
-<rect x="1145.0" y="418" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="453" font-size="17" text-anchor="middle" fill="#0f172a">小集団の研究（ベイルズ）</text>
+<rect x="1145.0" y="479" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="514" font-size="17" text-anchor="middle" fill="#0f172a">小集団の研究（ベイルズ）</text>
 </a>
-<line x1="12" y1="484" x2="985.0" y2="484" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="384" x2="12" y2="484" stroke="#6d28d9" stroke-width="2"/>
-<line x1="695.0" y1="484" x2="695.0" y2="518" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="545" x2="985.0" y2="545" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="445" x2="12" y2="545" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="545" x2="695.0" y2="579" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#会議はこれまでどう言われてきたか" aria-label="「会議の研究」の章へ"><title>「会議の研究」の章へ</title>
-<rect x="565.0" y="518" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="553" font-size="17" text-anchor="middle" fill="#0f172a">会議の研究</text>
+<rect x="565.0" y="579" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="614" font-size="17" text-anchor="middle" fill="#0f172a">会議の研究</text>
 </a>
-<line x1="985.0" y1="484" x2="985.0" y2="518" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="545" x2="985.0" y2="579" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#会議はこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="855.0" y="518" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="985.0" y="553" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="855.0" y="579" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="985.0" y="614" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 608H1408L1420 620V696H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 608V620H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="642" font-size="17" text-anchor="start" fill="#0f172a">{異議が出ないことを、合意ができたこととは読まない}</text>
-<text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{意識のたとえの会議室を、人の集まる会議とは読まない}</text>
-<polyline points="1140.0,328 1432,328 1432,652.0 1420,652.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 669H1408L1420 681V757H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 669V681H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="703" font-size="17" text-anchor="start" fill="#0f172a">{異議が出ないことを、合意ができたこととは読まない}</text>
+<text x="36" y="735" font-size="17" text-anchor="start" fill="#0f172a">{意識のたとえの会議室を、人の集まる会議とは読まない}</text>
+<polyline points="1140.0,389 1432,389 1432,713.0 1420,713.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>会議を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -244,7 +257,7 @@
 
 
 <p><a id="mt-definition"></a>このページは、会議を一旦、次のように置きます。</p>
-<p><strong>会議は、人が集まり、一つの事柄について言葉を交わして、物事を決めたり、分かち合ったりする場です。その間に、参加した人の感情も動き、張りつめたり、ほどけたりします。</strong></p>
+<p><strong>会議は、人が集まり、一つの事柄について言葉を交わして、物事を決めたり、分かち合ったりする場です。その間に、参加した人の<a href="emotion.html">感情</a>も動き、張りつめたり、ほどけたりします。</strong></p>
 <p>この定義は、Claude が、このあとの章に並べる原典から組みました。集まって言葉を交わすことと、決めることは、辞書から取りました。分かち合うことを足したのは、会議の研究のムロズたちが挙げた目的にならっています。二つめの文は、小集団の研究のベイルズから取りました。</p>
 <p>顔を合わせることは、定義に入れていません。会議の研究のオリエンたちは、離れた場所をつなぐ会議も、会議の形の一つに数えています。</p>
 <p>よい会議の条件も、定義に入れていません。</p>
@@ -254,7 +267,7 @@
 <p><a id="mt-sayings"></a>会議についての論は、どう決めるかを見るものと、集まった人の間で何が起きているかを見るものに、大きく分けて読めます。</p>
 <p><strong>辞書：集まって相談し、決める。</strong> 『デジタル大辞泉』は、関係者が集まって相談をし、物事を決定することと、その集まりを、会議と呼んでいます。『ブリタニカ国際大百科事典 小項目事典』は、範囲をもっと狭く取ります。上司が命令や情報を伝えるためだけに部下を集めた会合は、本来の意味の会議ではない、としています。</p>
 <p><strong>議事の規則：集まりの仕事を、助ける決まり。</strong> ヘンリー・ロバートは、議事の規則の本の 1915 年の版で、規則の目的を、集まりが、その目的の仕事を最もよい形で成し遂げるのを助けることだと書きました。そのためには、一人ひとりを、いくらか抑えることが要るとしています。</p>
-<p><strong>組織の論：一人では持てなかった考えを、一緒に作る。</strong> メアリー・パーカー・フォレットは、1918 年の本で、委員会の会議の目的は、まず、共通の考えを作ることだと論じました。自分の考えを伝えるだけなら、手紙を書けば足ります。A の話を聞いて B に浮かんだ考えは、A のものでも B のものでもなく、二つが混ざったものです。多数の意見も、この意味での集まりの考えとは違う、とフォレットは見ました。</p>
+<p><strong>組織の論：一人では持てなかった考えを、一緒に作る。</strong> メアリー・パーカー・フォレットは、1918 年の本で、委員会の会議の目的は、まず、共通の考えを作ることだと論じました。自分の考えを伝えるだけなら、手紙を書けば足ります。集まった人の考えは、めいめい違っていて、ただ足し合わせることはできません。A の話を聞いて B に浮かんだ考えは、A のものでも B のものでもなく、二つが混ざったものです。多数の意見も、この意味での集まりの考えとは違う、とフォレットは見ました。</p>
 <p><strong>小集団の研究：決めたあとに、張りをほどく。</strong> ロバート・ベイルズは、1950 年の本で、集まりの中の一つひとつのふるまいを、12 の種類に分けて数える方法を示しました。そこには、意見を言う・提案するといったふるまいと並んで、張りつめた様子を見せる、冗談を言って笑う、といったふるまいも入っています。</p>
 <p><strong>会議の研究：会議そのものを、調べる相手にする。</strong> オリエンたちの 2015 年の章は、それまでの研究の多くが、会議を、決定やまとまりを調べるための入れ物として使ってきたと書いています。会議の研究は、会議の前・間・後に起きることそのものを調べます。ムロズたちの 2018 年の総説は、会議の主な目的を四つ挙げました。情報を分かち合う、問題を解いて決める、組織の戦略を作って進める、終わったことを振り返る、の四つです。</p>
 <p>決めることを中心に置く論でも、人が同じ場にいて、互いの言葉を受けて動くことは前提になっています。</p>
@@ -301,7 +314,8 @@
 
 
 <p><a id="mt-link"></a>決めることと、感情の動きは、分けて書けますが、一つの会議の中で並んで進みます。三つの面から見ます。</p>
-<p><strong>決めることが、張りを生む。</strong> ベイルズは、問題を解く過程そのものが、参加した人の間に張りを作ると見ました。集まりがつり合いを保つには、伝え合うことや決めることだけでなく、張りをゆるめることと、結び直すことも要ります。ベイルズは、それまでの観察から、張りをほどくふるまいは、集まりの真ん中より、初めと終わりに多いと見込んでいます。</p>
+<p><a id="mt-strain"></a><strong>決めることが、張りを生む。</strong> ベイルズは、問題を解く過程そのものが、参加した人の間に張りを作ると見ました。始まりは、外の状況に合わせる必要です。それが、問題を解く動きを生み、その動きが、集まりのつながりに張りを生みます。張りが強まると、集まりは、感情を表し、結び直すほうへ向かいます。けれども、そのあいだは問題が進まないので、また問題のほうへ戻ります。</p>
+<p>集まりがつり合いを保つには、伝え合うことや決めることだけでなく、張りをゆるめることと、結び直すことも要ります。ベイルズは、それまでの観察から、張りをほどくふるまいは、集まりの真ん中より、初めと終わりに多いと見込んでいます。</p>
 <p><strong>感情を隠すと、会議の受け取り方も変わりうる。</strong> シャノックたちは、米国の働く人 178 人に、会議で本心と違う感情を見せることがどれくらいあるかを尋ねました。そうすることが多い人ほど、会議がうまくいっていないと答える傾向がありました。著者たちは、この調べ方からは、どちらが原因かは言えないと断っています。</p>
 <p><strong>会議を、感情が収まっていく場として見る。</strong> この面は、Claude の見立てです。このサイトの「<a href="emotional-processing.html">感情処理とは</a>」は、感情処理を、感情を受け止め、整理し、消化する流れとして見ています。会議の中でも、出された不安を誰かが受け止め、言葉にして、皆で扱えるものに変えていくことがあります。たとえば、締切に間に合わないのではという不安が口に出され、間に合わない場合の段取りが決まる、という運びです。そのとき会議は、決めながら、感情も処理している、と読めるかもしれません。</p>
 <p>どの会議もそうなるわけではありません。感情が出ないまま終わる会議も、張りつめたまま終わる会議もあります。</p>
@@ -313,28 +327,49 @@
 <a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
 </div>
 
-<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
 
-<p><a id="mt-five"></a>Claude の見立て：フォレットの描いた会議は、創造の5段階を一回りする過程として読めるのではないか。五人の会議で、仮に当ててみます。</p>
+<p><a id="mt-five"></a>会議は、どのように生まれるのでしょうか。<a href="#mt-strain">ベイルズの見方</a>と、<a href="#mt-sayings">フォレットの論</a>を、創造の5段階に並べてみます。</p>
+<p>Claude の見立て：会議は「渦」に当たる、と読めるのではないか。問題を解こうとする動きと、集まった人の間のつながりとがぶつかり、そこから、決めることと感情の動きとが並んで進む場が生まれます。</p>
 <ul>
-<li><strong>場</strong>：前の会議で決めたやり方のまま、仕事が進んでいます。</li>
-<li><strong>波</strong>：一人が、このやり方では困る、と感じ始めます。</li>
-<li><strong>縁</strong>：会議でそれが口に出され、今のままでよいという考えとぶつかります。</li>
-<li><strong>渦</strong>：A の話で B の考えが動き、B の話で A の考えも変わって戻ってきます。誰のものとも言えない考えが、言葉のやりとりの中に現れます。</li>
-<li><strong>束</strong>：新しいやり方が決まり、議事録に残ります。次の会議は、そこから始まります。</li>
+<li><strong>場</strong>：外の状況に合わせる必要は、まだ出ていません。考えの違いも、張りつめたものも、表に出ていません。</li>
+<li><strong>波</strong>：外の状況に合わせる必要が出て、人が集まります。一つの問題に、めいめい違う考えが出てきます。</li>
+<li><strong>縁</strong>：問題を解こうとする動きと、集まった人の間のつながりとがぶつかり、張りが生まれます。</li>
+<li><strong>渦</strong>：一つの事柄について言葉を交わして、物事を決めたり、分かち合ったりします。その間に、参加した人の感情も動き、張りつめたり、ほどけたりします。これが会議です。</li>
+<li><strong>束</strong>：方針が固まります。笑いや冗談が出て張りがゆるみ、互いにねぎらって、集まりが結び直されます。</li>
 </ul>
-<p>渦まで進まない会議もあります。初めから通したい案があって、賛成の数だけを確かめる会議は、縁のところで終わっている、と見ることもできます。</p>
+<p>渦まで進まないこともあります。初めから通したい案があって、賛成の数だけを確かめるとき、フォレットは、それを集まりの考えとは呼びませんでした。</p>
+<p>会議が張りつめたときの手がかりは、早く決めることのほかに、いま、問題のほうと、人の間のつながりのほうの、どちらに手が要るかを見ることにもあるのかもしれません。</p>
+<p>ベイルズの描いたのは、小さな集まりを理想化した図です。問題を解く動きと、つながりのぶつかりを縁と読んだのは、Claude です。</p>
 <p>五つの語で物事を見る手順と、『ブレーメンの音楽隊』でたどる例は、「<a href="creation-framework-use.html#cfu-walk">創造の現状分析フレームワーク（やり方）</a>」にあります。</p>
+<details class="acc"><summary>出典 — 五つの段を、どこから取ったか</summary>
+
+<ul>
+<li><strong>場</strong>：問題が出てくる前のようすを、下の波と縁の記述から、Claude が書いたもの</li>
+<li><strong>波</strong>：<a href="#mt-strain">決めることが、張りを生む</a>の段。ベイルズ（1950）p.10。考えがめいめい違うことは、<a href="#mt-sayings">これまでの言われ方</a>のフォレットの段。フォレット（1918）p.24</li>
+<li><strong>縁</strong>：<a href="#mt-strain">決めることが、張りを生む</a>の段。ベイルズ p.8・p.10</li>
+<li><strong>渦</strong>：<a href="#mt-definition">一旦の定義</a>の文</li>
+<li><strong>束</strong>：<a href="#mt-details">会議の中の段</a>の 4 から 6。ベイルズ pp.11–12</li>
+</ul>
+</details>
+
 </div></details><details class="sec" id="このサイトの中で会議は何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、会議は何を指すか</h2></summary><div class="secbody">
 
 
 <p><a id="mt-site"></a>このサイトでは、会議を、三つの所で取り上げています。</p>
 <ul>
-<li><strong>感情を処理するしくみとして</strong>：「<a href="interpersonal-skills.html#is-conflict">人間関係のスキルの案内</a>」は、会議を、根回し・交渉・<a href="conflict.html">葛藤</a>と並べています。四つを、組織が感情を処理するしくみとして読めないか、という見立てによる並びです。</li>
+<li><strong>感情を処理するしくみとして</strong>：「<a href="interpersonal-skills.html#is-conflict">人間関係のスキルの目次</a>」は、会議を、根回し・交渉・<a href="conflict.html">葛藤</a>と並べています。四つを、組織が感情を処理するしくみとして読めないか、という見立てによる並びです。</li>
 <li><strong>問題と解が出会う所として</strong>：「<a href="decision-making.html#dm-garbage">意思決定とは</a>」では、問題と解と人が、別々に流れてきて会議で出会う、という組織の論を見ています。</li>
 <li><strong>意識のたとえとして</strong>：「<a href="consciousness-hypothesis.html#ch-fig-1">心と身体の間の仮説</a>」の図では、脳を一つの企業に見立て、意識の座を会議室として描いています。</li>
 </ul>
 <p>この三つのうち、このページの定義が当たるのは、はじめの二つです。三つめの会議室は、たとえです。</p>
+</div></details><details class="sec" id="やり方" open><summary><h2 class="sec-h2">やり方</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>会議する</strong>：言葉を交わして、物事を決めたり、分かち合ったりする。</li>
+</ul>
+<p>どの順で何をするかは、🚧 工事中です。</p>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
@@ -372,12 +407,12 @@
 </tr>
 <tr>
 <td data-label="段階">多元</td>
-<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>（p.57）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li></ul></td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>（p.57）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 行き過ぎると、誰も先に立って決めなくなる</a>（p.59）</li></ul></td>
 <td data-label="会議の受け取られ方（推測）"><ul class="cell-list"><li>会議は、どの声にも場を作るためのものとして受け取られるのかもしれない</li><li>結論よりも進み方と関係に関心が向き、誰も先に立って決めなくなることもあるのかもしれない</li></ul></td>
 </tr>
 <tr>
 <td data-label="段階">戦略家</td>
-<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">15 強い気持ちは手がかり</a>（p.69）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">21 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-stake">35 誰を関わらせるかを選ぶ</a>（p.66）</li></ul></td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">16 強い気持ちは手がかり</a>（p.69）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-stake">37 誰を関わらせるかを選ぶ</a>（p.66）</li></ul></td>
 <td data-label="会議の受け取られ方（推測）"><ul class="cell-list"><li>会議は、誰の声が要るかを選びながら、違う見方を比べてまとめる場として受け取られるのかもしれない</li><li>強い気持ちが出たときは、見るべきものの手がかりとして扱うのかもしれない</li></ul></td>
 </tr>
 <tr>
@@ -387,7 +422,7 @@
 </tr>
 <tr>
 <td data-label="段階">ユニティブ</td>
-<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">13 目標に執着しない</a>（p.88）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">14 ぶつかり合いを見届ける</a>（p.88）</li></ul></td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">14 目標に執着しない</a>（p.88）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">15 ぶつかり合いを見届ける</a>（p.88）</li></ul></td>
 <td data-label="会議の受け取られ方（推測）">会議は、決まることも決まらないことも、過度に張りつめずに見届ける場として受け取られるのかもしれない</td>
 </tr>
 </tbody>
@@ -403,7 +438,7 @@
 <p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
 </details>
 
-<p>他の単語は、<a href="mind-state-words.html#msw-word-meeting">心の状態で誤解される言葉の案内</a>で見られます。</p>
+<p>他の単語は、<a href="mind-state-words.html#msw-word-meeting">心の状態で誤解される言葉の目次</a>で見られます。</p>
 </div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 
 
@@ -423,8 +458,8 @@
 <li>『改訂新版 世界大百科事典』（平凡社）「<a href="https://kotobank.jp/word/%E5%AF%84%E5%90%88-146512">寄合</a>」（コトバンクの本文で照合済。村の寄合の決め方は福田アジオの執筆）</li>
 <li>『日本書紀』巻第二十二、推古天皇 12 年の条、<a href="https://zh.wikisource.org/wiki/%E6%97%A5%E6%9C%AC%E6%9B%B8%E7%B4%80/%E5%8D%B7%E7%AC%AC%E5%BB%BF%E4%BA%8C">十七条憲法の第十七条</a>（ウィキソースの本文で照合済）原文：「夫事不可獨断，必與衆宜論。少事是輕，不可必衆。」</li>
 <li>Robert, H. M. (1915). <a href="https://archive.org/details/robertsrulesord00robegoog"><em>Robert's Rules of Order Revised for Deliberative Assemblies</em></a>. Scott, Foresman.（書籍で DOI は無い。Internet Archive の写しで本文照合済。規則の目的は p.13）</li>
-<li>Follett, M. P. (1918). <a href="https://archive.org/details/newstategrouporg00folluoft"><em>The New State: Group Organization the Solution of Popular Government</em></a>. Longmans, Green.（書籍で DOI は無い。Internet Archive にある 1923 年の刷の写しで本文照合済。共通の考えを作ることは p.24、考えが混ざることは p.25、多数の意見は pp.27–28）原文：「The object of a committee meeting is first of all to create a common idea.」（p.24）</li>
-<li>Bales, R. F. (1950). <a href="https://archive.org/details/interactionproce00bale"><em>Interaction Process Analysis: A Method for the Study of Small Groups</em></a>. Addison-Wesley.（書籍で DOI は無い。Internet Archive にある 1951 年の刷の写しで本文照合済。会議の段は pp.11–12、張りをほどくふるまいの現れ方は p.16）</li>
+<li>Follett, M. P. (1918). <a href="https://archive.org/details/newstategrouporg00folluoft"><em>The New State: Group Organization the Solution of Popular Government</em></a>. Longmans, Green.（書籍で DOI は無い。Internet Archive にある 1923 年の刷の写しで本文照合済。共通の考えを作ることと、考えがめいめい違い、足し合わせられないことは p.24、考えが混ざることは p.25、多数の意見は pp.27–28）原文：「The object of a committee meeting is first of all to create a common idea.」（p.24）</li>
+<li>Bales, R. F. (1950). <a href="https://archive.org/details/interactionproce00bale"><em>Interaction Process Analysis: A Method for the Study of Small Groups</em></a>. Addison-Wesley.（書籍で DOI は無い。Internet Archive にある 1951 年の刷の写しで本文照合済。問題と感情のあいだを行き来することは p.8 と p.10、会議の段は pp.11–12、張りをほどくふるまいの現れ方は p.16）</li>
 <li>Olien, J. L., Rogelberg, S. G., Lehmann-Willenbrock, N., &amp; Allen, J. A. (2015). <a href="https://research.vu.nl/ws/files/1075502/Chapter%202%20Olien%20et%20al%20Exploring%20Meeting%20Science.pdf">Exploring meeting science</a>. In <em>The Cambridge Handbook of Meeting Science</em>, pp. 12–19. Cambridge University Press.（アムステルダム自由大学の機関リポジトリにある著者稿で本文照合済。頁は稿のもので、定義は p.20、入れ物としての会議は pp.21–22）</li>
 <li>Mroz, J. E., Allen, J. A., Verhoeven, D. C., &amp; Shuffler, M. L. (2018). <a href="https://doi.org/10.1177/0963721418776307">Do we really need another meeting? The science of workplace meetings</a>. <em>Current Directions in Psychological Science</em> 27(6), 484–491.（<a href="https://par.nsf.gov/servlets/purl/10086888">米国国立科学財団の公開の写し</a>で本文照合済。四つの目的は表 1）</li>
 <li>Shanock, L. R., Allen, J. A., Dunn, A. M., Baran, B. E., Scott, C. W., &amp; Rogelberg, S. G. (2013). <a href="https://doi.org/10.1111/joop.12037">Less acting, more doing: How surface acting relates to perceived meeting effectiveness and other employee outcomes</a>. <em>Journal of Occupational and Organizational Psychology</em> 86(4), 457–476.（<a href="https://digitalcommons.unomaha.edu/psychfacpub/110">ネブラスカ大学オマハ校の公開の写し</a>を、Wayback の記録で読んで本文照合済）</li>
@@ -435,8 +470,8 @@
             </article>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
-                <a href="interpersonal-skills.html">人間関係のスキルの案内</a> ・
-                <a href="interpersonal-abilities.html">人と関わる力は、どう研究されてきたか</a> ・
+                <a href="interpersonal-skills.html">人間関係のスキルの目次</a> ・
+                <a href="interpersonal-abilities.html">人と関わる力の研究を、人間関係のスキルにつなぐ</a> ・
                                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>
         </div>

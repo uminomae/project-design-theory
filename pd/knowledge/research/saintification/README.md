@@ -1,4 +1,4 @@
-# 聖人化：良い意味だけが残った言葉を集める
+# 聖人化：良い意味だけで使われる言葉を集める
 
 正本は `READER-saintification.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-saintification-template.html`）→ `pd/reader/saintification.html`。2026-12-26 に検索に出した（随時更新中）。
 

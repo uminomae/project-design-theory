@@ -6,12 +6,13 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 lack-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「欠けとは」のページです。何が足りないのかを言えないまま感じる「欠け」を、pjdhiro の見方から見る概念ページ（工事中）。考えや心と体で湧く信号とが別々になるとき、記号の上では 0 と出るのに体が何かを受け取っている、という感じを、一つの文で定めずに、いくつもの言い方を面として並べる。火事の現場で、何が合わないのかを言えないまま退避を命じた隊長の例（クラインほか 1988）から始める。pjdhiro はその体感を「虚軸に値があって、しかも、認知上は 0 の直観」とたとえる。欠損駆動思考は欠けを欠損と呼び、予測との誤差で気づかれるものでもある、と補う（脳が瞬間ごとに行う予測とのずれとは別の話）。欠けは、生存と信頼の信号の見込みと経験がずれたときに感じられるのかもしれない。構想や計画はここから始まり、すぐに答えを出さず持ち続けることを抱持と呼ぶ。欠けが創ることから逸れる例は、リソとハドソン（1996）の性格の型の記述で、駆動源と重ねたのは Claude の類推。語の来歴・切り出されたわけ・創造の5段階・段階の受け取られ方は工事中。
+この文書は「欠けとは」のページです。何が足りないのかを言えないまま感じる「欠け」を、pjdhiro の見方から見る概念ページ（工事中）。考えや心と体で湧く信号とが別々になるとき、記号の上では 0 と出るのに体が何かを受け取っている、という感じを、一つの文で定めずに、いくつもの言い方を面として並べる。シェイクスピアの『ハムレット』で、損得では困ることがほとんど無いのに、王子が試合の前にいやな感じを漏らす場面から始める。信頼の軸が反していたと読むのは Claude。pjdhiro はその体感を「虚軸に値があって、しかも、認知上は 0 の直観」とたとえる。欠損駆動思考は欠けを欠損と呼び、予測との誤差で気づかれるものでもある、と補う（脳が瞬間ごとに行う予測とのずれとは別の話）。欠けは、生存と信頼の信号の見込みと経験がずれたときに感じられるのかもしれない。構想や計画はここから始まり、すぐに答えを出さず持ち続けることを抱持と呼ぶ。欠けが創ることから逸れる例は、リソとハドソン（1996）の性格の型の記述で、駆動源と重ねたのは Claude の類推。語の来歴・切り出されたわけ・創造の5段階・段階の受け取られ方は工事中。
   本人の見方は pjdhiro の公開の文から取り、研究の言われ方は Claude が原典の本文で確かめた範囲で書いた。
   文責は Claude。
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>欠けとは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/lack.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/lack.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/lack-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="何が足りないのかを言えないまま感じる「欠け」を、pjdhiro の見方から見る概念ページ（工事中）。考えや心と体で湧く信号とが別々になるとき、記号の上では 0 と出るのに体が何かを受け取っている、という感じを、一つの文で定めずに、いくつもの言い方を面として並べる。">
@@ -51,13 +54,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/lack.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「欠け」のクラスの箱。性質の名は、体感・感じやすくなるとき">
+    <meta property="og:image:alt" content="「欠け」のクラスの箱。性質の名は、体感・感じやすくなるとき・ずれるもの。働きの名は、感じてしまう">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/lack.png">
     <meta name="twitter:title" content="欠けとは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-23">
-    <meta property="article:modified_time" content="2026-12-23">
+    <meta property="article:modified_time" content="2027-01-01">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -78,7 +81,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "欠け", "url": "https://uminomae.github.io/project-design-theory/reader/lack.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-23",
-          "dateModified": "2026-12-23",
+          "dateModified": "2027-01-01",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "欠け"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -92,24 +95,28 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="lack.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="lack-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「欠けとは」のページです。何が足りないのかを言えないまま感じる「欠け」を、pjdhiro の見方から見る概念ページ（工事中）。考えや心と体で湧く信号とが別々になるとき、記号の上では 0 と出るのに体が何かを受け取っている、という感じを、一つの文で定めずに、いくつもの言い方を面として並べる。火事の現場で、何が合わないのかを言えないまま退避を命じた隊長の例（クラインほか 1988）から始める。pjdhiro はその体感を「虚軸に値があって、しかも、認知上は 0 の直観」とたとえる。欠損駆動思考は欠けを欠損と呼び、予測との誤差で気づかれるものでもある、と補う（脳が瞬間ごとに行う予測とのずれとは別の話）。欠けは、生存と信頼の信号の見込みと経験がずれたときに感じられるのかもしれない。構想や計画はここから始まり、すぐに答えを出さず持ち続けることを抱持と呼ぶ。欠けが創ることから逸れる例は、リソとハドソン（1996）の性格の型の記述で、駆動源と重ねたのは Claude の類推。語の来歴・切り出されたわけ・創造の5段階・段階の受け取られ方は工事中。</p>
+        <p>これは「欠けとは」のページです。何が足りないのかを言えないまま感じる「欠け」を、pjdhiro の見方から見る概念ページ（工事中）。考えや心と体で湧く信号とが別々になるとき、記号の上では 0 と出るのに体が何かを受け取っている、という感じを、一つの文で定めずに、いくつもの言い方を面として並べる。シェイクスピアの『ハムレット』で、損得では困ることがほとんど無いのに、王子が試合の前にいやな感じを漏らす場面から始める。信頼の軸が反していたと読むのは Claude。pjdhiro はその体感を「虚軸に値があって、しかも、認知上は 0 の直観」とたとえる。欠損駆動思考は欠けを欠損と呼び、予測との誤差で気づかれるものでもある、と補う（脳が瞬間ごとに行う予測とのずれとは別の話）。欠けは、生存と信頼の信号の見込みと経験がずれたときに感じられるのかもしれない。構想や計画はここから始まり、すぐに答えを出さず持ち続けることを抱持と呼ぶ。欠けが創ることから逸れる例は、リソとハドソン（1996）の性格の型の記述で、駆動源と重ねたのは Claude の類推。語の来歴・切り出されたわけ・創造の5段階・段階の受け取られ方は工事中。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-23<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2027-01-01<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/lack/READER-lack.md">GitHub の原稿</a><br>
                 注記：まだ中途半端なページです。語の来歴や段階の受け取られ方などの章は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>欠けとは <span class="reader-version" data-reader-version="1.005" title="版。直すたびに 0.001 上がります">ver. 1.005</span></h1>
+                <h1>欠けとは <span class="reader-version" data-reader-version="1.006" title="版。直すたびに 0.001 上がります">ver. 1.006</span></h1>
                 <p class="reader-subtitle">何が足りないのかを、言えないまま感じる</p>
             </header>
             <article class="reader-article prose-block">
@@ -117,10 +124,10 @@
 <p>このページは、pjdhiro の見方を Claude がまとめ、「何かが足りない」という感じが何なのかを解説しています。</p>
 <p>問い：何が足りないのかを言えないまま感じる欠けは、何なのでしょうか。</p>
 <p>今のところの答え：記号や考えの上では 0 と出るのに、体が何かを受け取っている、という感じなのかもしれません。</p>
-<p>骨格：言葉にできないまま退避を決めた隊長の例から始め、欠けの言い方、数直線の外の引き算、構想の始まり、創ることから逸れるときへ進みます。</p>
+<p>骨格：損得では困らないのに、いやな感じを漏らしたハムレットの例から始め、欠けの言い方、数直線の外の引き算、構想の始まり、創ることから逸れるときへ進みます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/lack.png" width="1200" height="630" alt="「欠け」のクラスの箱。性質の名は、体感・感じやすくなるとき" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/lack.png" width="1200" height="630" alt="「欠け」のクラスの箱。性質の名は、体感・感じやすくなるとき・ずれるもの。働きの名は、感じてしまう" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>人は、何かが足りない、合わない、と内側から感じることがあります。何が足りないのかを言えないまま感じる欠けは、何なのでしょうか。</p>
@@ -136,7 +143,8 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
 <li>クラス：「欠け」</li>
-<li>性質（属性）：「体感」「感じやすくなるとき」</li>
+<li>性質（属性）：「体感」「感じやすくなるとき」「ずれるもの」</li>
+<li>メソッド：「感じてしまう」</li>
 <li>つながり（関連）：「生存と信頼の信号」「Love と呼びたいもの」「抱持」</li>
 <li>区別するもの：「予測とのずれ」</li>
 <li>制約：「一つの文で定めず、面として並べる」</li>
@@ -149,9 +157,9 @@
 <p class="fig-title"><b>欠けのクラス図</b> <a class="info-i" href="#fig-lack-definition-props" aria-label="欠けのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-lack-definition" data-zoom data-zoom-title="欠けのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 512" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「欠け」のクラスがあります。性質は、「体感」（虚軸に値があって、認知上は 0 の直観）、「感じやすくなるとき」（考えや心と、体で湧く信号とが別々になるとき）です。つながりの線が、「生存と信頼の信号」（見込みと経験がずれたときに感じられるのかもしれない）、「Love と呼びたいもの」（駆動しているから、受け身で感じてしまうのかもしれない）、「抱持」（すぐに答えを出さず、問いのまま持ち続ける）へ伸びます。区別の線が、「予測とのずれ」（瞬間ごとの脳の働きを説明するために、モデルが置く量）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「一つの文で定めず、面として並べる」。">
-<rect width="1440" height="512" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="214" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 701" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「欠け」のクラスがあります。性質は、「体感」（虚軸に値があって、認知上は 0 の直観）、「感じやすくなるとき」（考えや心と、体で湧く信号とが別々になるとき）、「ずれるもの」（生存と信頼の信号の、見込みと経験（ずれたときに感じられるのかもしれない））です。メソッドは、「感じてしまう」（しようとしなくても、欠けを感じてしまう。Love と呼びたいものが駆動しているからかもしれない）です。つながりの線が、「生存と信頼の信号」（見込みと経験がずれたときに感じられるのかもしれない）、「Love と呼びたいもの」（駆動しているから、受け身で感じてしまうのかもしれない）、「抱持」（すぐに答えを出さず、問いのまま持ち続ける）へ伸びます。区別の線が、「予測とのずれ」（瞬間ごとの脳の働きを説明するために、モデルが置く量）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「一つの文で定めず、面として並べる」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="701" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="435" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">欠け</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -159,6 +167,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="404" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="428" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<rect x="541.5" y="509" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="533" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#何が合わないのかを言えないまま感じる" aria-label="性質「体感」の章へ"><title>性質「体感」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«たとえ» 体感 = 虚軸に値があって、認知上は 0 の直観</text>
@@ -167,6 +179,16 @@
 <rect class="uml-link__hit" x="546.0" y="241" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 感じやすくなるとき = 考えや心と、</text>
 <text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">体で湧く信号とが別々になるとき</text>
+</a>
+<a class="uml-link" href="#欠けを一旦どう定義するか" aria-label="性質「ずれるもの」の章へ"><title>性質「ずれるもの」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="321" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">ずれるもの = 生存と信頼の信号の、見込みと経験（ずれたときに</text>
+<text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">感じられるのかもしれない）</text>
+</a>
+<line x1="540.0" y1="440" x2="1140.0" y2="440" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#欠けを一旦どう定義するか" aria-label="メソッド「感じてしまう」の章へ"><title>メソッド「感じてしまう」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="447" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="481" font-size="19" text-anchor="start" fill="#0f172a">感じてしまう()</text>
 </a>
 <a class="uml-link" href="survival-trust-signals.html" aria-label="生存と信頼の信号のページへ"><title>生存と信頼の信号のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -195,20 +217,22 @@
 <text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">予測とのずれ</text>
 <text x="256" y="296.0" font-size="13" text-anchor="start" fill="#334155">«区別» 瞬間ごとの脳の働きを説明</text>
 <text x="256" y="311.0" font-size="13" text-anchor="start" fill="#334155">するために、モデルが置く量</text>
-<polyline points="540.0,310 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="540.0,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,68 1179.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,68 L1179.0,76.0 L1179.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1195.0" y="120" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<path class="uml-link__edge" d="M20 436H1408L1420 448V492H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 436V448H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="470" font-size="17" text-anchor="start" fill="#0f172a">{一つの文で定めず、面として並べる}</text>
-<polyline points="1140.0,304 1432,304 1432,464.0 1420,464.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<path class="uml-link__edge" d="M20 625H1408L1420 637V681H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 625V637H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="659" font-size="17" text-anchor="start" fill="#0f172a">{一つの文で定めず、面として並べる}</text>
+<polyline points="1140.0,525 1432,525 1432,653.0 1420,653.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>欠けを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -235,7 +259,7 @@
 </tr>
 <tr>
 <td data-label="項目">固さ</td>
-<td data-label="中身">pjdhiro の見立てとたとえです。隊長の例は、聞き取りの報告書で確かめています</td>
+<td data-label="中身">pjdhiro の見立てとたとえです。ハムレットの例は、戯曲の英語の本文で確かめています</td>
 </tr>
 </tbody>
 </table></div>
@@ -247,14 +271,16 @@
 <details class="sec" id="何が合わないのかを言えないまま感じる" open><summary><h2 class="sec-h2">何が合わないのかを、言えないまま感じる</h2></summary><div class="secbody">
 
 
-<p>人は、何かが足りない、合わない、と内側から感じることがあります。何が合わないのかを言葉にできないまま、退避を決めた例があります。</p>
-<p>1980 年代に、クラインたちは、火事の現場で指揮をとる消防士に、どう判断したのかを聞き取りました。ある隊長は、家の一階で、見えている炎に水をかけても思ったように効かず、部屋が異様に熱く、異様に静かなことに気づきました。何が起きているのかは分からないまま、隊に家から出るよう命じました。出て一分もしないうちに、床が抜けました。火元は、隊長が思ってもいなかった地下にありました。隊長は、この判断を「第六感」によるものだと話しています。隊長の考えの中には、地下の火はありませんでした。それでも、何かが合わないことは受け取られていた、とこのページは読みます。</p>
+<p>人は、何かが足りない、合わない、と内側から感じることがあります。損得で見れば困ることが無いのに、合わないと感じるときもあります。</p>
+<p>シェイクスピアの『ハムレット』の終わり近くで、王子ハムレットは剣の試合を申し込まれます。相手のレアティーズは、父をハムレットに殺されています。賭けをしているのは、レアティーズと、ハムレットの叔父である王です。ハムレットは、負けても恥と余分な突きを受けるだけだと言い、勝てるとも見ています。それなのに、友人のホレイショーに、胸のあたりがひどくいやな感じだ、と漏らします。何がいやなのかは言いません。</p>
+<p>ホレイショーは、心が嫌がるなら従ってください、と止めます。ハムレットは試合に出ます。レアティーズは、差し出された愛を愛として受け取り、それに背かない、と言って剣を取りました。その剣には毒が塗ってありました。王と仕組んだことでした。</p>
+<p>損得の軸で見れば、試合を断るほどのわけは見当たりません。反していたのは、相手を信じてよいのかという、人との関わりの軸のほうだった、とこのページは読みます。ハムレットがそう言っているわけではありません。</p>
 <p>その欠けを、pjdhiro は体でどう感じているのでしょうか。</p>
 <blockquote class="reader-callout reader-request">
 <p><a id="ldd-kesson"></a><strong>pjdhiro のたとえ：</strong>欠損駆動思考と呼んでいる私の体感をたとえるなら、虚軸に値があって、しかも、認知上は 0 の直観です。</p>
 </blockquote>
 <p>虚軸は、もとの数直線と直角に立つ軸で、その値は、もとの軸の上で測ると 0 になります。地図の上から高さを測ると、どれほど高い山でも 0 と出るのと似ています。言葉や数値で測ると 0 なのに、体は何かを受け取っている、というのが、このたとえの形です。</p>
-<p>隊長の頭の中の家の地図には、地下からの火がありませんでした。その地図の上で、炎と水と熱を見比べても、地下の火はどこにも出てきません。地図の上では 0 です。それでも、熱さと静けさは、地図に無い向きから届いていました。体の感じがいつも当たる、という話ではありません。ここで見ているのは、受け取ったものに、考えの地図の上で置き場が無かった、という形です。</p>
+<p>試合の損得をいくら見比べても、ハムレットの感じたいやな感じは出てきません。損得の軸の上では、ほとんど 0 です。それでも、いやな感じは、その軸に無い向きから届いていました。体の感じがいつも当たる、という話ではありません。ここで見ているのは、受け取ったものに、損得の軸の上で置き場が無かった、という形です。</p>
 <details class="acc"><summary>詳しく — 虚軸と、存在の軸</summary>
 
 <p><a id="lk-imaginary"></a>虚軸がなぜもとの数直線と直角に立つのかは、前提知識のページ「<a href="rotation-multiplication.html">回転の掛け算とは</a>」にあります。直角に立つ軸の値は、もとの軸の上で測ると 0 になります。</p>
@@ -269,9 +295,13 @@
 <p>考えや心と、体で湧く信号とが別々になるとき、人は何かが欠けていると感じやすくなる、と pjdhiro は見ています。</p>
 <p><a href="https://uminomae.github.io/project-design-theory/ks/">「欠損駆動思考」</a>は、この欠けを欠損と呼んでいます。欠損は一つの文で定めず、pjdhiro の言い方を、欠損の面として並べています。前の章のたとえもその一つで、ほかに「実軸で認知したものの中に、ゼロだからゼロと定義されて、無意味・無価値のように扱われたものが、実は虚軸で意味があった。そんなことが　欠損だと思います」「違和感や欠けを感じること。その一つとして誤差がある。」などがあります。欠損は、予測との誤差で気づかれるものでもあります。</p>
 <p>欠けは、生存と信頼の信号の見込みと経験がずれたときに感じられるのかもしれません。Love と呼びたいものが駆動しているから、人は受け身でこの欠けを感じてしまう、のかもしれません。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">ずれるもの → 生存と信頼の信号</span></p>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">Love と呼びたいもの.Love と呼びたいものをしてしまう() → 欠け</span></p>
+
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/ks/">
-<img class="reader-linkcard__thumb" src="../assets/thumbs/kesson-space.jpg" alt="" width="720" height="378" loading="lazy">
+<img class="reader-linkcard__thumb" src="../ks/assets/ogp/ks.jpg" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">欠損駆動思考</span><span class="reader-linkcard__sub">違和感・未定義要件・弱いシグナルを、問いとして扱う思考。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ks</span></span>
 </a>
 </div>
@@ -321,7 +351,7 @@
 </table></div>
 </div>
 
-<p>同じ章を、創造を何が動かすかの面から読んだところは、創造とはの読み物「<a href="https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search">創造の駆動源は何？</a>」にあります。エニアグラムがどんな分類かは「エニアグラムとは」にまとめています。</p>
+<p>同じ章を、創造を何が動かすかの面から読んだところは、創造の探索の読み物「<a href="https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search">創造の駆動源は何？</a>」にあります。エニアグラムがどんな分類かは「エニアグラムとは」にまとめています。</p>
 </details>
 
 </div></details><details class="sec" id="欠けという語はどこから来たか" open><summary><h2 class="sec-h2">欠けという語は、どこから来たか</h2></summary><div class="secbody">
@@ -343,9 +373,17 @@
 <a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
 </div>
 
-<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
 
-<p>🚧 工事中です。</p>
+<p><a id="lk-five"></a>Claude の見立て：欠けは、創造の5段階の「波」に当たる、と読めるのではないか。<a href="#何が合わないのかを言えないまま感じる">初めの章の試合の場面</a>で、仮に当ててみます。</p>
+<ul>
+<li><strong>場</strong>：試合の支度が整います。負けても失うものは少なく、勝てる見込みもあります。</li>
+<li><strong>波</strong>：胸のあたりが、ひどくいやな感じです。何がいやなのかは、言えません。ここが欠けです。</li>
+<li><strong>縁</strong>：断るほどのわけは無いという見込みと、いやな感じとが、ぶつかるように並びます。ホレイショーは、感じのほうに従うよう言います。</li>
+<li><strong>渦</strong>：ハムレットは「覚悟がすべてだ」と言って、試合に出ます。いやな感じは消えないまま、決めることと一つになっています。</li>
+<li><strong>束</strong>：剣の毒と、王の仕組んだことが明るみに出ます。死にぎわのハムレットは、この話を語り伝えるようホレイショーに頼みます。</li>
+</ul>
+<p>欠けの感じに気づいても、よい結末になるとは限りません。ハムレットは、感じたことを口に出し、そのうえで従いませんでした。言葉にならない感じでも、口に出せば、受け取る人がいます。</p>
 </div></details><details class="sec" id="このサイトの中で欠けは何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、欠けは何を指すか</h2></summary><div class="secbody">
 
 
@@ -353,11 +391,82 @@
 <li><a href="../ks/">欠損駆動思考</a>：欠けている感じや違和感などを駆動源にする、思考や精神の構えです。ここでは、欠けを欠損と呼んでいます。</li>
 <li><a href="ldd-love.html#ldd-conclusion">Love と呼びたいもの</a>：プロジェクトの駆動源を、Love と自分とのギャップとしての欠けに見ています。</li>
 </ul>
+</div></details><details class="sec" id="falling" open><summary><h2 class="sec-h2">Falling</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>感じてしまう</strong>：しようとしなくても、欠けを感じてしまう。Love と呼びたいものが駆動しているからかもしれない。</li>
+</ul>
+<p>ここでは、なってしまう側（<a href="falling.html">Falling</a>）を書いています。感じたあとに始められることは、「<a href="#欠けから構想や計画が始まる">欠けから、構想や計画が始まる</a>」の章にあります。</p>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中です。</p>
-<p>他の単語は、<a href="mind-state-words.html">心の状態で誤解される言葉の案内</a>で見られます。</p>
+<p>欠けという語は、心の発達の段階によって、違う向きで受け取られうると推測できます。「何かが足りない」という同じ一言が、奪われたことにも、責められていることにも、これから始まるものの知らせにも聞こえうる、ということです。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述（番号と見出し）</th>
+<th>欠けの受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-dep">15 欲しいものが手に入らない</a>（p.27）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a>（p.27）</li></ul></td>
+<td data-label="欠けの受け取られ方（推測）"><ul class="cell-list"><li>欠けは、欲しいものが手に入らないこととして受け取られるのかもしれない</li><li>足りないのは誰かが取ったか、邪魔をしているからだ、と感じるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-4">8 人に認められることにかかる値打ち</a>（p.34）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>（p.34）</li></ul></td>
+<td data-label="欠けの受け取られ方（推測）"><ul class="cell-list"><li>欠けは、人並みでないことや、仲間に入れないこととして受け取られるのかもしれない</li><li>違和感があっても、口にせずに合わせるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">16 物事を正しくする</a>（p.37）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-detail">24 細部に目が向く</a>（p.37）</li></ul></td>
+<td data-label="欠けの受け取られ方（推測）"><ul class="cell-list"><li>欠けは、直すべき誤りや、詰めの甘さとして受け取られるのかもしれない</li><li>何が足りないのかを言えない違和感は、取り上げる値打ちが無いように見えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-urgent">16 時間が過ぎていく切迫</a>（p.47）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-dep">23 理想を果たせなかった罪悪感</a>（p.50）</li></ul></td>
+<td data-label="欠けの受け取られ方（推測）"><ul class="cell-list"><li>欠けは、目標と今との差として受け取られるのかもしれない</li><li>埋める手だてを急いで立て、埋まらないと自分を責めるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">19 何を問題とするかを見定める</a>（p.56）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-c">24 自分の定義を見つけられない</a>（p.58）</li></ul></td>
+<td data-label="欠けの受け取られ方（推測）"><ul class="cell-list"><li>欠けは、これまでの枠では言えなかった、大切な違和感として受け取られるのかもしれない</li><li>本当の自分がまだ見つかっていない、という感じに重なることもあるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">16 強い気持ちは手がかり</a>（p.69）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">27 逆説と解けない問いを抱える</a>（p.71）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-dep">28 可能性を果たせていない</a>（p.71）</li></ul></td>
+<td data-label="欠けの受け取られ方（推測）"><ul class="cell-list"><li>欠けは、自分の可能性をまだ果たせていないこととして受け取られるのかもしれない</li><li>解けない問いのまま抱え、手がかりにすることもできるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-seeds">14 分からない種をまく</a>（p.84）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-futile">19 地図で描くことの虚しさ</a>（p.78）</li></ul></td>
+<td data-label="欠けの受け取られ方（推測）"><ul class="cell-list"><li>欠けは、言葉や地図で描ききれないところが残ることとして受け取られるのかもしれない</li><li>埋めようとする自分の動きのほうが、目に入るのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-uni-emo-2">9 境の無い所に境を作る</a>（p.88）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">15 ぶつかり合いを見届ける</a>（p.88）</li></ul></td>
+<td data-label="欠けの受け取られ方（推測）">欠けと満ちているところを分けていたのは自分の引いた線だった、と受け取られるのかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「欠け」の受け取られ方の表について</summary>
+
+<p>この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「欠け」という語の受け取られ方を推測したものです。</p>
+<p>根拠には、おそれ・自分の見方・統制と不確かさなどの記述を使いました。原典が、欠けという語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。</p>
+<p>推測の列は、同じ行の根拠を欠けに当てた Claude の推測です。原典にこの形の表はありません。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html#msw-word-lack">心の状態で誤解される言葉の目次</a>で見られます。</p>
 </div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 
 
@@ -375,21 +484,21 @@
 </div></details><details class="sec" id="このページの作り方" open><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
 
 
-<p>このページは、読み物「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」の第三部の章「信号と考えがずれると、欠けを感じる」と、第六部の畳みを移して、概念ページの部品の順に組み直したものです。欠損の言い方の全部は、「<a href="../ks/#ks-felt">欠損駆動思考</a>」に並べています。</p>
+<p>このページは、読み物「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」の第三部の章「信号と考えがずれると、欠けを感じる」と、第五部の畳みを移して、概念ページの部品の順に組み直したものです。欠損の言い方の全部は、「<a href="../ks/#ks-felt">欠損駆動思考</a>」に並べています。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
-<p>初めの章の隊長の例について、報告書は、熱と音と水がふだん連れ立って動く形からのずれが手がかりだった、と読んでいます。</p>
 
 
-<p>出典：<a href="https://apps.dtic.mil/sti/pdfs/ADA199492.pdf">Klein, Calderwood &amp; Clinton-Cirocco (1988)</a> <em>Rapid Decision Making on the Fire Ground</em>, Technical Report 796, U.S. Army Research Institute（<a href="https://web.archive.org/web/20240216151226/https://apps.dtic.mil/sti/pdfs/ADA199492.pdf">Internet Archive の Wayback にある DTIC の PDF の記録</a>（2024 年 2 月 16 日）で本文照合済。隊長が家から出るよう命じ、床が抜け、火元が地下だったこと、「第六感」、熱と音と水の形からのずれが手がかりだったという読みは p.13、聞き取りの要約は付録 B の Incident Summary #4 p.B-8）。</p>
+<p>出典：シェイクスピア『ハムレット』第 5 幕第 2 場（<a href="https://shakespeare.mit.edu/hamlet/full.html">MIT が公開している英語の全文</a>で本文照合済。賭け、負けても恥と余分な突きだけという言葉、「how ill all's here about my heart」、ホレイショーの止める言葉、「the readiness is all」、レアティーズの受け答え、剣の毒と王のたくらみ、死にぎわの頼み）。訳は Claude。</p>
 
 
 <p>出典：Riso with Hudson (1996) <em>Personality Types: Using the Enneagram for Self-Discovery</em>, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では <a href="https://archive.org/details/personalitytypes0000riso">Internet Archive の貸し出し</a>で読める。頁は、電子書籍に埋められた印刷版の頁の印で書き、Internet Archive の印刷版の走査で照らし直した。pp.139・144–145・149–150・164・166–167）。訳は Claude。</p>
 
 </div></details>
             </article>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-mind.html">心の動きの目次</a><a class="reader-trail__prev" rel="prev" href="negative-capability.html">← 前へ：ネガティブ・ケイパビリティとは</a><a class="reader-trail__next" rel="next" href="holding.html">次へ：抱持とは →</a></p></nav>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
-                <a href="site-architecture.html">ページの種類の案内</a> ・
+                <a href="site-architecture.html">ページの種類の目次</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>
         </div>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/dita-en.html directly.
+  Source: knowledge/research/dita/READER-dita-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of dita.html (translated by Claude, 2026-12-29). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: dita.html, "DITA とは") of "What Is DITA?". A concept page (under construction) that defines DITA (Darwin Information Typing Architecture), a system for writing technical documents as topics that have types, in XML, and for bundling the topics with a map and reusing them. OASIS issues its specification. It is checked against the text of DITA 1.3. Its application to this site is taken care of by “Connecting This Site to DITA”.
+  It covers DITA itself, as written in the DITA 1.3 specification. How this site assigns DITA types to its pages is on a separate page (site-dita-en.html).
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="ext-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>What Is DITA? | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/dita-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/dita.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/dita-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="A concept page (under construction) that defines DITA (Darwin Information Typing Architecture), a system for writing technical documents as topics that have types, in XML, and for bundling the topics with a map and reusing them. OASIS issues its specification. It is checked against the text of DITA 1.3. Its application to this site is taken care of by “Connecting This Site to DITA”.">
+    <meta property="og:title" content="What Is DITA?">
+    <meta property="og:description" content="A concept page (under construction) that defines DITA (Darwin Information Typing Architecture), a system for writing technical documents as topics that have types, in XML, and for bundling the topics with a map and reusing them. OASIS issues its specification. It is checked against the text of DITA 1.3. Its application to this site is taken care of by “Connecting This Site to DITA”.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/dita-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:title" content="What Is DITA?">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is DITA?",
+          "description": "A concept page (under construction) that defines DITA (Darwin Information Typing Architecture), a system for writing technical documents as topics that have types, in XML, and for bundling the topics with a map and reusing them. OASIS issues its specification. It is checked against the text of DITA 1.3. Its application to this site is taken care of by “Connecting This Site to DITA”.",
+          "keywords": "DITA, Darwin Information Typing Architecture, OASIS, topic, information type, specialization, concept page, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/dita-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/dita-en.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "DITA", "url": "https://uminomae.github.io/project-design-theory/reader/dita-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Concept pages of Project Design Theory", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "en",
+          "datePublished": "2026-12-29",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "DITA"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/dita.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="dita.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="dita-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: dita.html, "DITA とは") of "What Is DITA?". A concept page (under construction) that defines DITA (Darwin Information Typing Architecture), a system for writing technical documents as topics that have types, in XML, and for bundling the topics with a map and reusing them. OASIS issues its specification. It is checked against the text of DITA 1.3. Its application to this site is taken care of by “Connecting This Site to DITA”. It covers DITA itself, as written in the DITA 1.3 specification. How this site assigns DITA types to its pages is on a separate page (site-dita-en.html). Claude is responsible for the text and the translation.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
+                Last review: ChatGPT (GPT-6.2 Sol), 2026-12-30, of this English version <a href="https://github.com/uminomae/project-design-theory/blob/feda8abf48fe0eb483eed7965d130e8d1c427dd7/pd/knowledge/research/dita/READER-dita-en.md">ver. feda8abf4</a>. There have been updates since.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/dita/READER-dita-en.md">the English manuscript on GitHub</a><br>
+                Note: This page is still in progress. Many of its parts are under construction. <b>Translated by Claude on 2026-12-29 and brought up to date on 2027-01-01, from the Japanese version last updated on 2026-12-31.</b> The original is <a href="dita.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>What Is DITA?</h1>
+                <p class="reader-subtitle">A system for writing technical documents divided into parts that have types</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="dita-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude, at pjdhiro's request, has looked into the original sources and explains DITA, a system whose specification is issued by OASIS, for writing technical documents divided into parts that have types.</p>
+<p>Question: what kind of system is DITA, and what does it lay down rules for?</p>
+<p>Answer for now: it is a system for writing technical documents divided into small parts that have types, then bundling them and reusing them.</p>
+<p>Outline: the page first sets down a provisional definition, then looks at how it has been described, the history of the term, why it was needed and what is hidden in its shadow, and goes on to the five stages, what it shows within this site, and the stages of development.</p>
+</div>
+
+<p>The result of applying DITA's types to the pages of this site is on the following page.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="site-dita-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/site-dita-en.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Connecting This Site to DITA</span><span class="reader-linkcard__sub">The result of reading the public pages of this site with the types of DITA 1.3 and assigning one main type to each page.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-dita-en.html</span></span>
+</a>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>What kind of system is DITA, and what does it lay down rules for?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>It is a system for writing technical documents in XML. OASIS issues its specification. Each unit of information on one subject (a topic) is written as one of several types, such as concept, reference and task. Topics are bundled with a map and reused. New types can also be derived from existing types.</p>
+</div>
+
+<details class="acc"><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
+
+<p>🚧 Under construction</p>
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="how-can-dita-be-provisionally-defined" open><summary><h2 class="sec-h2">How can DITA be provisionally defined?</h2></summary><div class="secbody">
+
+
+<div><p>This page provisionally defines DITA as a system for writing technical documents as topics that have types, in XML, and for bundling the topics with a map and reusing them. This is a shortened form of the definition in the specification and of the table of parts.</p></div>
+
+</div></details><details class="sec" id="how-has-dita-been-described" open><summary><h2 class="sec-h2">How has DITA been described?</h2></summary><div class="secbody">
+
+
+<div><p>The specification (DITA 1.3) defines DITA as follows.</p><blockquote class="reader-callout">"The Darwin Information Typing Architecture (DITA) is an XML-based architecture for authoring, producing, and delivering topic-oriented, information-typed content that can be reused and single-sourced in a variety of ways." (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/introduction-to-dita.html">§2.1</a>)</blockquote><p>The definition says that it is a system based on XML for writing, producing and delivering content that is gathered by subject and has information types, and that this content can be reused in various forms and more than one output can be made from a single source.</p><p>🚧 How it is described outside the specification is under construction</p></div>
+
+</div></details><details class="sec" id="where-did-the-term-dita-come-from" open><summary><h2 class="sec-h2">Where did the term DITA come from?</h2></summary><div class="secbody">
+
+
+<div><p>DITA is short for Darwin Information Typing Architecture (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/introduction-to-dita.html">§2.1</a>). The specification is issued by OASIS, a standards organization, and what was read for this page is DITA 1.3 (errata02).</p><p>🚧 The origin of the name and the history of the versions before 1.3 are under construction</p></div>
+
+</div></details><details class="sec" id="why-was-the-term-dita-needed" open><summary><h2 class="sec-h2">Why was the term DITA needed?</h2></summary><div class="secbody">
+
+
+<div><p>The specification writes that DITA was designed to meet demands such as typing information, markup that expresses meaning, dividing into parts, reuse, and interchange (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/basic-concepts.html">§2.1.2</a>). It also mentions making outputs in several formats from a single source.</p><p>It is also designed so that new document types and new domains of information can be made from existing types (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/introduction-to-dita.html">§2.1</a>). The specification as a whole sets down a set of document types for writing and organizing information by subject, and the mechanisms for combining, extending and constraining types (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/introduction/dita-release-overview.html">§1</a>).</p></div>
+
+</div></details><details class="sec" id="fine-points-hidden-in-the-shadow-of-dita" open><summary><h2 class="sec-h2">Fine points hidden in the shadow of DITA</h2></summary><div class="secbody">
+
+
+<div><p>DITA assumes the following parts.</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>Part</th><th>What it is</th><th>Source</th></tr><tr><td data-label="Part">topic</td><td data-label="What it is">A unit of information that has a title. Typically it can be understood by itself and used in many settings, though some topics depend on a parent topic. The body is optional. It is kept short enough to deal with one subject or answer one question</td><td data-label="Source"><a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/topicdefined.html">§2.2.1.1</a></td></tr><tr><td data-label="Part">Information type</td><td data-label="What it is">The type given to a topic (concept, reference, task and so on), so that different kinds of information are clearly distinguished</td><td data-label="Source"><a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/information-typing.html">§2.2.1.4</a></td></tr><tr><td data-label="Part">map</td><td data-label="What it is">A document that gathers topics and other resources into a structured collection. It sets down the hierarchy and the relationships between topics</td><td data-label="Source"><a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/definition-of-ditamaps.html">§2.2.2.1</a></td></tr><tr><td data-label="Part">Specialization</td><td data-label="What it is">A mechanism for formally deriving new element types and attributes from existing types (see “Rules for adding types” below)</td><td data-label="Source"><a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/specialization.html">§2.5.3</a>, <a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/specialization-overview.html">§2.5.3.1</a></td></tr><tr><td data-label="Part">Reuse (conref, keys)</td><td data-label="What it is">conref is a mechanism for reusing content, and can pull in content from another place. keys are a mechanism for referring to something indirectly, through a key that stands for it, and a key need not be defined before it is referred to</td><td data-label="Source"><a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/conref.html">§2.4.2</a>, <a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/keys-core-concepts.html">§2.3.4.1</a></td></tr><tr><td data-label="Part">Conditional processing</td><td data-label="What it is">Attributes such as @audience (the reader) put conditions on elements, and at processing time it is decided whether to include them, leave them out or flag them. Which of these is done is specified by a conditional processing profile</td><td data-label="Source"><a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/condproc.html">§2.4.3</a>, <a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/conditional-processing-attributes.html">§2.2.4.2.1</a></td></tr><tr><td data-label="Part">subject scheme</td><td data-label="What it is">A map that sets down the values allowed in attributes, and the definitions of subjects</td><td data-label="Source"><a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/subject-scheme-maps-and-usage.html">§2.2.3</a></td></tr><tr><td data-label="Part">Language (@xml:lang)</td><td data-label="What it is">Shows the language of the content of an element and (optionally) the region</td><td data-label="Source"><a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/xmllang.html">§2.4.6.1</a></td></tr></table></div></div><p>The definitions of each type, and the way of adding types that the specification describes, are placed below. In the Japanese original, the translations are by Claude.</p></div>
+
+<h3 id="definitions-of-each-type">Definitions of each type</h3>
+<div><p>These are the main ones among the topic types that the specification has. The types other than <code>topic</code> are made either by specializing the type each is based on or by putting constraints on it. A map is not a topic; it is a document that bundles topics.</p><div class="tablefit cols-5 ks-stack"><div class="tablewrap"><table><tr><th>Type</th><th>Base</th><th>Parts it has</th><th>Definition (original text)</th><th>In brief</th></tr><tr><td data-label="Type"><code>topic</code></td><td data-label="Base">The base of all types</td><td data-label="Parts it has">Title, short description, body, related links, nested topics</td><td data-label="Definition (original text)">&quot;The element type &lt;topic&gt; is the base topic type from which all other topic types are specialized.&quot; (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/generictopics.html">§2.2.1.5</a>)</td><td data-label="In brief">The specification writes that it is to be used only when the writer has no training in dividing information by type, or when no specialized type fits</td></tr><tr><td data-label="Type"><code>concept</code></td><td data-label="Base">topic</td><td data-label="Parts it has">The body (conbody). Paragraphs, lists, tables, figures and so on are placed, and after them sections and examples can be lined up. Once one section or example has been placed, only sections and examples can follow. These two cannot be nested</td><td data-label="Definition (original text)">&quot;Concept topics are specialized from topic.&quot; / On the body: &quot;The &lt;conbody&gt; element holds the main body-level elements of the concept topic.&quot; (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/technicalContent/dita-concept-topic.html">§2.7.1.1</a>)</td><td data-label="In brief">Background explanation for understanding</td></tr><tr><td data-label="Type"><code>reference</code></td><td data-label="Base">topic</td><td data-label="Parts it has">The body (refbody). Only tables, lists of properties of the thing described (properties), syntax (refsyn), sections and examples</td><td data-label="Definition (original text)">&quot;Reference topics limit the body to tables (both simple and complex), property lists, syntax sections, generic sections, and examples.&quot; (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/technicalContent/dita-reference-topic.html">§2.7.1.2</a>)</td><td data-label="In brief">Data to be looked up and used</td></tr><tr><td data-label="Type"><code>general task</code></td><td data-label="Base">topic</td><td data-label="Parts it has">The body (taskbody). Prerequisites, context, procedure (steps / a procedure without order / steps-informal, a procedure of looser form), result, example, and what follows afterwards. Prerequisites, context and sections can come in any order and any number. There can be at most one result, and it is placed before the example</td><td data-label="Definition (original text)">&quot;It provides a less-strict content model for task-oriented information than was available previously.&quot; (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/technicalContent/dita-generic-task-topic.html">§2.7.1.3</a>)</td><td data-label="In brief">A way of doing something, a procedure. The base of the strict task</td></tr><tr><td data-label="Type"><code>task (strict)</code></td><td data-label="Base">General task with a constraint (strict taskbody) put on it. It is not a specialization</td><td data-label="Parts it has">The parts come in a set order, such as prerequisites, context, procedure, result. The procedure (steps) has one or more step elements, and each step has a command (cmd). A procedure without order can also be used</td><td data-label="Definition (original text)">&quot;The strict task-document type supports the development of instructions for the completion of a procedure.&quot; / &quot;The strict-task document type is built using the general-task information type combined with the strict taskbody constraint.&quot; (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/technicalContent/dita-task-topic.html">§2.7.1.4</a>)</td><td data-label="In brief">A procedure whose parts are placed in a set order</td></tr><tr><td data-label="Type"><code>troubleshooting</code></td><td data-label="Base">(this section does not state the base type)</td><td data-label="Parts it has">The state (condition) → pairs of a cause and a remedy (troubleSolution: cause and remedy)</td><td data-label="Definition (original text)">&quot;The troubleshooting topic type provides markup for corrective action information such as troubleshooting and alarm clearing.&quot; (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/technicalContent/dita-troubleshooting-topic.html">§2.7.1.6</a>)</td><td data-label="In brief">The condition, cause and remedy of a problem</td></tr><tr><td data-label="Type"><code>glossentry</code></td><td data-label="Base">(this section does not state the base type)</td><td data-label="Parts it has">The term (glossterm) and the definition (glossdef)</td><td data-label="Definition (original text)">&quot;Each glossary entry &lt;glossentry&gt; topic defines a single sense of one term.&quot; (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/technicalContent/dita-glossary-topic.html">§2.7.1.7</a>)</td><td data-label="In brief">One meaning of one term</td></tr><tr><td data-label="Type"><code>glossgroup</code></td><td data-label="Base">concept</td><td data-label="Parts it has">Puts one or more glossentry topics in one file</td><td data-label="Definition (original text)">&quot;The glossary group topic is a specialization of concept.&quot; (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/technicalContent/dita-glossarygroup-topic.html">§2.7.1.8</a>)</td><td data-label="In brief">A bundle of glossary entries</td></tr><tr><td data-label="Type"><code>map</code></td><td data-label="Base">(not a topic)</td><td data-label="Parts it has">Nested topicref elements, topichead (a heading with only a title), and reltable (a table of relationships)</td><td data-label="Definition (original text)">&quot;DITA maps are documents that organize topics and other resources into structured collections of information.&quot; (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/definition-of-ditamaps.html">§2.2.2.1</a>)</td><td data-label="In brief">Lines up topics, and gives them hierarchy and relationships</td></tr></table></div></div><p>In the Japanese original, the translations are by Claude.</p></div>
+
+<h3 id="rules-for-adding-types">Rules for adding types</h3>
+<div><p>A new type is added by specializing an existing type. The specification sets down the way of adding types as follows.</p><ul><li>An added type is a kind of its base type (an "is a" relationship), and takes over the meaning and the default processing of the base type. A type derived from task is still a task (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/specialization-overview.html">§2.5.3.1</a>).</li><li>An added element may contain what the base element may contain, or a narrower range of it. Its attributes too are the same as those of the base, or a part of them (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/specialization-rules-elements.html">§2.5.3.4</a>). From this, this site reads the rules as follows: one does not make a place that the base type does not have, but gives a new name with a meaning to a place within the base type.</li><li>If one is only reducing the elements that are allowed, one uses a constraint, not a specialization (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/specialization-overview.html">§2.5.3.1</a>).</li><li>None of the existing types has to be used. But if one fits the content, the specification recommends using it, either as it is or as the base of a specialization (<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/information-typing.html">§2.2.1.4</a>).</li></ul></div>
+
+</div></details><details class="sec" id="applied-to-the-five-stages-of-creation" open><summary><h2 class="sec-h2">Applied to the five stages of creation</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction. <a id="dita-five"></a>How DITA came about cannot be written yet. It can be read up to the point where writing so that each piece can be read by itself, and bundling the pieces into one flow, face each other, but no statement of what happens to the people who write or read has been found in the specification.</p>
+</div></details><details class="sec" id="what-does-dita-show-within-this-site" open><summary><h2 class="sec-h2">What does DITA show within this site?</h2></summary><div class="secbody">
+
+
+<div><p>This site sees one public HTML page as something that bundles several topics with types and puts them out as one page, and it assigns one main type to each page. It does not rewrite them in XML. The definitions of the types that this site derived from the base types by specialization, and their application to each page, are in "<a href="site-dita-en.html">Connecting This Site to DITA</a>".</p></div>
+
+</div></details><details class="sec" id="how-to-do-it" open><summary><h2 class="sec-h2">How to do it</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>Bundle and reuse</strong>: bundle with a map and reuse.</li>
+<li><strong>Derive a type</strong>: derive it from an existing type.</li>
+</ul>
+<p>What to do in what order is 🚧 under construction.</p>
+</div></details><details class="sec" id="how-might-it-be-received-depending-on-the-stage-of-development" open><summary><h2 class="sec-h2">How might it be received, depending on the stage of development?</h2></summary><div class="secbody">
+
+
+<p>It can be inferred that the term DITA may be received in different directions depending on the stage of development of the mind. The same phrase, "Let's write it in separate pieces, as in DITA", can sound like a mold that restricts freedom, like a format that is safe as long as one keeps to it, or like a way of opening more paths for the reader. The table below pairs, stage by stage, the statements of the original source with an inference from them.</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis (Cook-Greuter) (short headings and pages)</th>
+<th>How DITA may be received (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">Self-protective</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Rules and rightness: Rules mostly followed for immediate advantage or to avoid punishment (p.25). Anxiety and fear: Being destroyed or enslaved (p.27)</td>
+<td data-label="How DITA may be received (inference)">To be told to write in separate types may be received as having the freedom to write as one likes taken away</td>
+</tr>
+<tr>
+<td data-label="Stage">Conformist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: Keep to the rules and one is protected (p.28). Rules and rightness: Following the rules without questioning them (p.32); Clear instructions preferred (p.34)</td>
+<td data-label="How DITA may be received (inference)">DITA may be received as a rule for everyone to write in the same form. When the types are fixed, the person may be spared from hesitating</td>
+</tr>
+<tr>
+<td data-label="Stage">Expert</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Rules and rightness: Doing things right (p.37); Refining procedures, raising efficiency (p.38). Organizations: Attention goes to detail (p.37)</td>
+<td data-label="How DITA may be received (inference)">Whether the types are told apart correctly, whether this is a concept or a task, may become a concern</td>
+</tr>
+<tr>
+<td data-label="Stage">Achiever</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Feelings: Rewarded by good results (p.45). Time: Proceeding by plan, and reviewing (p.42). Control and uncertainty: Control through knowledge, measurement and prediction (p.50)</td>
+<td data-label="How DITA may be received (inference)">DITA may be received as a system for using what was written once many times over and reducing the work</td>
+</tr>
+<tr>
+<td data-label="Stage">Pluralist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: From outcomes to process and relationships (p.57); One’s own view is one interpretation too (p.59). Control and uncertainty: Working out what to treat as the problem (p.56)</td>
+<td data-label="How DITA may be received (inference)">Whether the writer's voice, or the connection with what comes before and after, drops out when a text is divided into parts may become a concern</td>
+</tr>
+<tr>
+<td data-label="Stage">Strategist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Rules and rightness: Weighing several views and bringing them together (p.66). Control and uncertainty: Two values that depend on each other (pp.66–67). Organizations: Choosing whom to involve (p.66)</td>
+<td data-label="How DITA may be received (inference)">It may be received as a way of assembling that makes use of both: each piece can be read by itself, and the whole has a flow</td>
+</tr>
+<tr>
+<td data-label="Stage">Construct-aware / Ego-aware</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Control and uncertainty: Making maps that take in the whole (pp.77–78); Taking apart what was just built (p.83). Anxiety and fear: The futility of describing things with maps (p.78)</td>
+<td data-label="How DITA may be received (inference)">Dividing documents into types may be received as ending up deciding the range of what can be written as well</td>
+</tr>
+<tr>
+<td data-label="Stage">Unitive</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Time: A moment that holds past and future (p.89). Rules and rightness: No distinctions at the source (p.88)</td>
+<td data-label="How DITA may be received (inference)">Both the parts and the bundle may be received as things that become one at the moment they are read</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — about the table of How "DITA" is received</summary>
+
+<p>This table infers how the term "DITA" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).</p>
+<p>The basis uses statements about frames for seeing, control and uncertainty, how people are seen, and so on. The original source does not directly describe how the term DITA is received. The facet name at the head of the basis column shows which feature was used as the basis.</p>
+<p>The inference column is Claude's inference, applying the basis in the same row to DITA. The original source has no table of this form.</p>
+<p>The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.</p>
+</details>
+
+</div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction</p>
+</div></details><details class="sec" id="about-this-page"><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+<div><p>The name, the purpose for which it was made and the parts were checked by opening the text of the sections given in the source column of the table, in the OASIS specification DITA 1.3 (errata02, part3 all-inclusive) (2026-12-17). The definitions of each type and the rules for adding types were moved from the adapter "<a href="site-dita-en.html">Connecting This Site to DITA</a>", and were checked again against the text of each section on 2026-12-18. In the Japanese original, the translations are by Claude. Claude is responsible for the text.</p></div>
+
+</div></details><details class="sec" id="sources"><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+<div><ul><li>OASIS. Darwin Information Typing Architecture (DITA) Version 1.3, Errata 02, Part 3: All-Inclusive Edition. <a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/introduction/dita-release-overview.html">§1</a>, <a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/introduction-to-dita.html">§2.1</a>, <a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/basic-concepts.html">§2.1.2</a> (for the other sections, see the source column of the table of parts, the definitions of each type, and the rules for adding types; read on 2026-12-17 and 12-18)</li></ul></div>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="site-architecture-en.html">Contents: Types of Pages</a> ・
+                <a href="site-dita-en.html">Connecting This Site to DITA</a> ・
+                <a href="dita.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

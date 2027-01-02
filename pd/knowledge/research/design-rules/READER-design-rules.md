@@ -1,4 +1,4 @@
-# プロジェクトデザインの方法の案内
+# プロジェクトデザインの方法の目次
 
 <!-- 工事中（2026-12-25）。reader/design-rules.html に組み立てる（noindex）。種類は目次。範囲はプロジェクトデザインの方法のデザインで、デザイン全般には広げない。三段のループ図の 3（見直し方の見直し）に当たるやり方を集める。章は、作り方の図に沿って分ける（全体・それは何か・どう関わるか・二つを助ける外の手法・記録）。章の題は、図の動きの名でなく、そこで答える問いで付ける。章の分け方の物差しは一つにする。論はここに書かず、項目には行き先と案内の文だけを置く。 -->
 
@@ -21,7 +21,7 @@
 
 どの管理手法を選び、どう組み合わせるかを探していた方には、「[プロジェクトの進め方をデザインする](method-design.html)」があります。
 
-困りごとから、使えるやり方を探していた方には、「[困りごとから引く、このサイトの案内](what-to-use-when.html)」があります。
+困りごとから、使えるやり方を探していた方には、「[困りごとから引く目次](what-to-use-when.html)」があります。
 
 デザインの進め方のデザインを指す語、メタデザインの意味を探していた方には、「[メタデザインとは](metadesign.html)」があります。
 
@@ -33,13 +33,16 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="design-flow.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインのフローの案内</span><span class="reader-linkcard__sub">構想・設計・実行の流れを描いた図。このサイトでは、これが、作り方を問われている方法です。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-flow.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインのフローの目次</span><span class="reader-linkcard__sub">構想・設計・実行の流れを描いた図。このサイトでは、これが、作り方を問われている方法です。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-flow.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="asis-tobe-loops.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインフローの作り方</span><span class="reader-linkcard__sub">上の図そのものを、どうやって作り、どう作り直すか。指し示す、つなぐ、名付ける、をくり返します。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="project-pattern-facade.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：ファサード</span><span class="reader-linkcard__sub">何が大事かがまだ見えていないとき、一つずつ指し示し、線で結び、名前を付けて、入口になる言葉を見つけます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-facade.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="tdd-guide.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインのテスト駆動開発の目次（🚧 工事中）</span><span class="reader-linkcard__sub">一つ決めて、人が見て確かめ、次を決める。その進め方の意味と、手順と、例へ案内します。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/tdd-guide.html</span></span>
 </a>
 </div>
 
@@ -97,7 +100,7 @@
 
 - [一筆書き的に42日間書いたものを、オブジェクト指向っぽく繋いでみた](https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html)（ブログの記事）：pjdhiro が、書きためた概念をつないでいったときの話です。つなげた所と、つまずいた所が書かれています。
 - [AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする](../ai-collab/ai-42days-1.html)（記録）：作るものと作り方を並べて直していくうちに、何がどの順に形になったかを、時期を追って見ます。
-- [このサイトで、デザインパターンはどこでどのように使われているか](site-design-patterns.html)（読み替え・工事中）：このサイトの作りを、デザインパターンの名前で読みます。
+- [このサイトを、デザインパターンにつなぐ](site-design-patterns.html)（読み替え・工事中）：このサイトの作りを、デザインパターンの名前で読みます。
 
 ## このページについて
 

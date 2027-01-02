@@ -2,7 +2,7 @@
 
 - 正本はページの head の印 pd-knowledge-type（層 2 の働き）と pd-knowledge-place（層 1 の置き場）。原稿に数を手で書くと、ページが増えたり分かれたりするたびに古くなる。
 - <!--KIND-LEAD-->：今の答えの数。<!--KIND-FIGURE-->：図。<!--KIND-PLACES-->・<!--KIND-ROLES-->：層ごとの表。<!--KIND-TOTAL-->・<!--KIND-OUTSIDE-->・<!--KIND-OTHER-->：枚数だけ。
-- <!--KIND-CROSS-->：ナレッジタイプと DITA を重ねた数の一行（site-multiview）。範囲は dita_table_markup と同じ、pd・cs・as・ks・blog の日本語の公開ページ。
+- <!--KIND-CROSS-->（英語版は <!--KIND-CROSS-EN-->）：ナレッジタイプと DITA を重ねた数の一行（site-multiview）。範囲は dita_table_markup と同じ、pd・cs・as・ks・blog の日本語の公開ページ。
 - ほかの印が数えるのは pd の日本語の公開ページ。対象のファイルは scripts/check-page-kinds.py と同じ。種類の外（転送・404 など）は分けて数え、英語版は日本語版と同じ種類なので数えない。
 - 読み替えた図（site-grimoire・site-game-world）も、build-grimoire-figure.py がここの figure() から作る。
 - claims()：原稿の地の文が数の言葉（いちばん多い・一割より少ない）で言っていることが、今の印でも成り立つか。scripts/check-page-kinds.py が知らせる。
@@ -12,6 +12,9 @@ import os
 import sys
 from collections import Counter
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from unlinked_pages import is_held  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[2]
 # 層 1（置き場）と層 2（働き）の呼び名と並び（DESIGN-page-kinds.md §4・§4.0）
@@ -36,7 +39,7 @@ def counts():
         os.chdir(cwd)
         k, p = Counter(), Counter()
         for f in fs:
-            if f.endswith("-en.html"):
+            if f.endswith("-en.html") or is_held("pd/" + f):
                 continue
             s = (REPO / "pd" / f).read_text(encoding="utf-8")
             r = cpk.roles(s)
@@ -84,6 +87,20 @@ def cross_line():
             f"アダプタ {len(ad)} 枚は、DITA では {len(set(ad))} 種類の型に分かれます。中に別の型の節を持つページは {sum(i for *_, i in x)} 枚です。</p>")
 
 
+def cross_line_en():
+    """cross_line() の英語（site-multiview-en）。数えるのは同じ、日本語の公開ページ"""
+    x = cross()
+    ad = [t for r, t, _ in x if r == "adapter"]
+
+    def part(name, t):
+        rs = [r in LIBS for r, tt, _ in x if tt == t]
+        return ("Of the {n} pages that are {name}, all are libraries." if all(rs) else "Of the {n} pages that are {name}, {m} are libraries.").format(name=name, n=len(rs), m=sum(rs))
+    return "<p>Number of pages: counted from the marks on the {total} public Japanese pages of this site (leaving out what is outside the kinds, such as redirects). There are {libs} library pages, not counting adapters. {part_pdTerm} {part_pdTranslation} The {adapters} adapter pages divide into {types} types in DITA. {inner} pages have sections of another type inside them.</p>".format(
+        total=len(x), libs=sum(r in LIBS for r, _, _ in x), part_pdTerm=part("explanations of terms", "pdTerm"),
+        part_pdTranslation=part("translations of original texts", "pdTranslation"),
+        adapters=len(ad), types=len(set(ad)), inner=sum(i for *_, i in x))
+
+
 def table(head, rows, n):
     return ('<div class="tablefit ks-stack"><table><tr><th>' + head + "</th><th>印の値</th><th>数</th></tr>"
             + "".join(f"<tr><td>{name}</td><td><code>{v}</code></td><td>{n[v]}</td></tr>" for name, v in rows) + "</table></div>")
@@ -127,10 +144,12 @@ def expand(body_md):
     """印を数・図・表に置き換える。印が無ければそのまま返す。"""
     if "<!--KIND-" not in body_md:
         return body_md
+    from markup_en import english  # 英語版の印（-EN）
+    body_md = english(body_md, "KIND", expand)
     k, p, total = counts()
     for name, value in (("LEAD", lead), ("FIGURE", figure), ("PLACES", lambda: table("置き場", PLACES, p)),
                         ("ROLES", lambda: table("ナレッジタイプ", ROLES, k)), ("TOTAL", lambda: str(total)),
-                        ("OUTSIDE", lambda: str(k["outside"])), ("OTHER", lambda: str(k["other"])), ("CROSS", cross_line)):
+                        ("OUTSIDE", lambda: str(k["outside"])), ("OTHER", lambda: str(k["other"])), ("CROSS", cross_line), ("CROSS-EN", cross_line_en)):
         if f"<!--KIND-{name}-->" in body_md:
             body_md = body_md.replace(f"<!--KIND-{name}-->", value())
     if "<!--KIND-" in body_md:

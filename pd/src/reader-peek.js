@@ -22,7 +22,7 @@
  *    節の題で見せる（2026-12-28。やり方を見ている間は、移動もスクロールもさせずに読めるようにする）。
  * 1e. 小窓の中のリンクで次の小窓を開いたときは、題の左の「←」で、一つ前の小窓へ戻れる（2026-12-28）。
  * 1d. 小窓へのリンク：小窓の題の横の「リンク」ボタンで、その小窓を開いた形のページの URL（?peek=跳び先）を写す。
- *    その URL を開くと、ページを読み込んだあとに同じ小窓を開く（2026-12-05・構想とはの「心の状態で誤解される言葉の案内」の小窓）。
+ *    その URL を開くと、ページを読み込んだあとに同じ小窓を開く（2026-12-05・構想とはの「心の状態で誤解される言葉の目次」の小窓）。
  * 2. 戻るボタン：それ以外のページ内リンク（目次を除く）で跳んだら、左下に「元の所へ戻る」を出す。
  *    押すと、跳ぶ前のリンクの所へ戻る。跳ぶのは reader-flow.js の jumpTo（閉じた畳みを開いて着地する）。
  *    小窓の中のリンクで跳んだときは、小窓を開いたリンクの所へ戻る。
@@ -38,14 +38,20 @@
   var T = EN
     ? { close: 'Close', prev: 'Back to the previous window', back: 'Back to where you were', dismiss: 'Hide', go: 'Go to this section',
         src: 'Source: ', look: 'Figure: ', from: 'From: ',
-        link: 'Copy link', linkLabel: 'Copy a link that opens this window', copied: 'Copied' }
+        linkLabel: 'Copy a link that opens this window', copied: 'Copied' }
     : { close: '閉じる', prev: '一つ前の小窓へ戻る', back: '元の所へ戻る', dismiss: '隠す', go: 'この章へ移る',
         src: '参照元：', look: '図表：', from: '図表のもと：',
-        link: 'リンクをコピー', linkLabel: 'この小窓を開くリンクをコピーする', copied: 'コピーしました' };
-  /* スマートフォンの共有の画面で「リンクをコピー」に使われる鎖の印と、写した後のチェックの印。印だけでは分かりにくいので文字を添える（2026-12-06） */
+        linkLabel: 'この小窓を開くリンクをコピーする', copied: 'コピーしました' };
+  /* スマートフォンの共有の画面で「リンクをコピー」に使われる鎖の印と、写した後のチェックの印。文字は出さず、印だけにする（2026-12-27）。読み上げと、重ねたときの説明は aria-label と title が持つ */
   var ICON_LINK = '<svg class="peek__link-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>';
   var ICON_DONE = '<svg class="peek__link-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-  function linkFace(done) { return (done ? ICON_DONE : ICON_LINK) + '<span>' + (done ? T.copied : T.link) + '</span>'; }
+  function linkFace(done) { return done ? ICON_DONE : ICON_LINK; }
+  function linkState(done) {
+    var label = done ? T.copied : T.linkLabel;
+    linkBtn.innerHTML = linkFace(done);
+    linkBtn.setAttribute('aria-label', label);
+    linkBtn.title = label;
+  }
 
   var host = document.querySelector('.reader-article') || document.body;
 
@@ -74,10 +80,18 @@
   /* 小窓の下の帯：ページの中の段なら「この章へ移る」、ほかのページのものなら参照元（2026-12-28）。
      参照元を押すと、そのページの概要を小窓で重ねて開く。ページへ移るボタンは、その概要の小窓にある（src/ui/page-summary.js） */
   var goBtn = dlg.querySelector('.peek__go'), srcEl = dlg.querySelector('.peek__src'), srcLink = srcEl.querySelector('a');
-  function setSource(href, name) {
+  /* more のとき：参照元の代わりに、写した中身の続き（data-peek-more。もとにした見方など）を、同じ小窓で開くリンクを出す（2026-12-29） */
+  function setSource(href, name, more) {
     srcLink.textContent = href ? name : '';
+    srcEl.firstChild.textContent = more ? '' : T.src;
+    srcLink.removeAttribute('data-peek-remote');
+    srcLink.removeAttribute('data-peek-page');
     if (href) srcLink.setAttribute('href', href); else srcLink.removeAttribute('href');
-    if (href) markPages(srcEl);
+    if (more) {
+      srcLink.setAttribute('data-peek-remote', '');
+      srcLink.classList.add('peek-link');
+      srcLink.setAttribute('aria-haspopup', 'dialog');
+    } else if (href) markPages(srcEl);
     srcEl.hidden = !href;
     goBtn.hidden = !!href;
     footEl.hidden = !href && !leadTarget;
@@ -106,7 +120,7 @@
   /* 1d. 小窓へのリンク：今開いている小窓の跳び先（'#id' か 'ページ.html#id'）を覚え、URL にして写す */
   var linkBtn = dlg.querySelector('.peek__link');
   var peekKey = null;
-  function setKey(k) { peekKey = k; linkBtn.hidden = !k; linkBtn.innerHTML = linkFace(false); }
+  function setKey(k) { peekKey = k; linkBtn.hidden = !k; linkState(false); }
   function peekUrl(k) {
     var u = new URL(location.href);
     u.hash = '';
@@ -117,8 +131,8 @@
     if (!peekKey) return;
     var url = peekUrl(peekKey);
     var done = function () {
-      linkBtn.innerHTML = linkFace(true);
-      setTimeout(function () { linkBtn.innerHTML = linkFace(false); }, 1600);
+      linkState(true);
+      setTimeout(function () { linkState(false); }, 1600);
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(url).then(done, function () { window.prompt(T.linkLabel, url); });
@@ -134,7 +148,7 @@
     if (!dlg.open) trail = [];
     else if (moved) trail = [];
     else {
-      var s = { title: titleEl.textContent, key: peekKey, lead: leadTarget, src: srcLink.getAttribute('href'), name: srcLink.textContent, top: bodyEl.scrollTop, frag: document.createDocumentFragment() };
+      var s = { title: titleEl.textContent, key: peekKey, lead: leadTarget, src: srcLink.getAttribute('href'), name: srcLink.textContent, more: srcLink.hasAttribute('data-peek-remote'), top: bodyEl.scrollTop, frag: document.createDocumentFragment() };
       while (bodyEl.firstChild) s.frag.appendChild(bodyEl.firstChild);
       trail.push(s);
     }
@@ -147,7 +161,7 @@
     setKey(s.key);
     titleEl.textContent = s.title;
     leadTarget = s.lead;
-    setSource(s.src, s.name);
+    setSource(s.src, s.name, s.more);
     bodyEl.innerHTML = '';
     bodyEl.appendChild(s.frag);
     bodyEl.scrollTop = s.top;
@@ -201,7 +215,7 @@
     var title, nodes = [];
     if (el.tagName === 'DETAILS') {
       var sum = el.querySelector(':scope > summary');
-      title = sum ? sum.textContent.replace(/^詳しく\s*[—–-]\s*/, '') : '';
+      title = el.hasAttribute('data-peek-more') && el.getAttribute('data-peek-title') || (sum ? sum.textContent : '').replace(/^詳しく\s*[—–-]\s*/, '');
       Array.prototype.forEach.call(el.children, function (c) { if (c !== sum) nodes.push(c); });
     } else {
       /* 見出しの題は data-peek-title があればそれを使う（仮定・仮説の小窓に「このページの仮説」を付ける・2026-12-13） */
@@ -255,6 +269,8 @@
       bodyEl.appendChild(k);
     });
     markPages(bodyEl);
+    var next = el.getAttribute('data-peek-more') && document.getElementById(el.getAttribute('data-peek-more').slice(1));
+    if (next) setSource(location.pathname.split('/').pop() + '#' + next.id, next.querySelector('summary').textContent.trim(), true);
     opener = a;
     if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
     document.documentElement.classList.add('peek-open');
@@ -365,6 +381,8 @@
       if (to && to.hasAttribute('data-peek')) { x.setAttribute('data-peek-remote', ''); x.classList.add('peek-link'); x.setAttribute('aria-haspopup', 'dialog'); }
       x.setAttribute('href', url.pathname.split('/').pop() + x.getAttribute('href'));
     });
+    /* もとから小窓で開く印のあるリンクにも、小窓の見た目を付ける。無いと、ページを移るリンクに見える（2026-12-29） */
+    Array.prototype.forEach.call(k.querySelectorAll('a[data-peek-remote]'), function (x) { x.classList.add('peek-link'); x.setAttribute('aria-haspopup', 'dialog'); });
   }
 
   function pageTitle(doc) {
@@ -440,6 +458,14 @@
           sib = sib.nextElementSibling;
         }
         if (!titleEl.textContent) titleEl.textContent = el.textContent.trim();
+      } else if (el.tagName === 'A' && !el.textContent.trim() && el.parentElement.tagName === 'P') {
+        /* 跳び先が段落の頭の印（中身の無い <a id>）なら、その段落から次の見出しの手前までを写す。題は、それを含む章の題（2026-12-29） */
+        var pg = el.parentElement, inSec = pg.closest('details'), sm = inSec && inSec.querySelector(':scope > summary');
+        k = document.createElement('div');
+        for (; pg && !/^H[1-6]$/.test(pg.tagName) && !pg.classList.contains('sec'); pg = pg.nextElementSibling) {
+          if (!pg.classList.contains('reader-listening')) k.appendChild(document.importNode(pg, true));
+        }
+        if (!titleEl.textContent && sm) titleEl.textContent = sm.textContent.trim();
       } else k = document.importNode(el, true);
       /* data-peek-mark="<id>"：写した中の、その id の所に印を付け、開いたらそこまで送る。
          周りも読めるよう、指した所を含む一段上を開き、読む人が番号で探せるようにする（2026-12-11・段階の特徴の記述） */
@@ -452,9 +478,10 @@
       /* 畳み（段階の特徴の段階ごとなど）を小窓で開いたときは、開いて見せる（2026-12-11・まとめのページの根拠の列） */
       if (k.tagName === 'DETAILS') k.open = true;
       /* 本文に出さない説明（hidden の <details>。図の読み方など）は、畳みの枠と題を外して中身だけを見せる。題は小窓の頭にある（2026-12-25） */
+      var more = el.getAttribute('data-peek-more');
       /* 題を渡されていない畳みは、畳みの題を小窓の題にし、同じく中身だけを見せる（小さなやり方の呼び出し・2026-12-28） */
-      var bare = k.tagName === 'DETAILS' && !titleEl.textContent && k.querySelector(':scope > summary');
-      if (bare) titleEl.textContent = bare.textContent.trim().replace(/^詳しく\s*[—–-]\s*/, '');
+      var bare = k.tagName === 'DETAILS' && (!titleEl.textContent || more !== null) && k.querySelector(':scope > summary');
+      if (bare && !titleEl.textContent) titleEl.textContent = bare.textContent.trim().replace(/^詳しく\s*[—–-]\s*/, '');
       if (k.tagName === 'DETAILS' && titleEl.textContent && (el.hidden || bare)) {
         var plain = document.createElement('div');
         Array.prototype.slice.call(k.children).forEach(function (c) { if (c.tagName !== 'SUMMARY') plain.appendChild(c); });
@@ -464,7 +491,10 @@
       bodyEl.appendChild(k);
       fillLooks(bodyEl, a);
       markPages(bodyEl);
-      if (url.pathname !== location.pathname) setSource(url.pathname.split('/').pop(), pageTitle(doc));
+      /* data-peek-more="#id"：やり方の小窓からは、ページの概要でなく、そのやり方の続き（もとにした見方）を開く。空なら何も出さない（2026-12-29） */
+      var moreEl = more && doc.getElementById(more.slice(1));
+      if (moreEl) setSource(url.pathname.split('/').pop() + more, moreEl.querySelector('summary').textContent.trim(), true);
+      else if (more === null && url.pathname !== location.pathname) setSource(url.pathname.split('/').pop(), pageTitle(doc));
       opener = from;
       if (typeof dlg.showModal === 'function') { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', '');
       document.documentElement.classList.add('peek-open');
@@ -588,6 +618,8 @@
  * 図は右上に拡大のボタンを置き、図そのものを押しても拡大しない（DESIGN-RULES §16・2026-12-19）。
  * data-zoom の付いた図（<figure data-zoom><img …> か、ページに直に置いた <svg>。div などに包まれた SVG も、並んだ複数の SVG も開く）に「拡大する」ボタンを置き、押すとウィンドウいっぱいの
  * モーダルで画像を開く。見た目は HOME のデザインフローの図の「拡大する」（src/ui/design-flow.js の df-zoom）にそろえる。
+ * 行き先のある図（data-zoom-href。アプリの画面の写しなど）は、図を押しても開き、画面いっぱいでなく小窓で見せ、右下に行き先へ移るボタンを置く。
+ * ボタンの文字は data-zoom-go（2027-01-01）。
  * 題は data-zoom-title。JS の無い画面にはボタンを出さない。小窓に写された図には置き直さない。
  * 図の中のリンク（概念ページのクラス図の箱 a.uml-link ほか・2026-12-19）：拡大は図を押すのでなくボタンで開くので、箱を押すとリンクへ行く。
  * 拡大の中では ZOOM_LINKS で決める。'follow'：押せる。ページの中へのリンク（#…）は、拡大を閉じてから、ページに置いた元の図の同じリンクで跳ぶ
@@ -597,7 +629,7 @@
   'use strict';
   if (typeof document === 'undefined' || typeof HTMLDialogElement === 'undefined') return;
   var EN = (document.documentElement.lang || '').slice(0, 2) === 'en';
-  var T = EN ? { zoom: 'Enlarge', close: 'Close' } : { zoom: '拡大する', close: '閉じる' };
+  var T = EN ? { zoom: 'Enlarge', close: 'Close', go: 'Open the page' } : { zoom: '拡大する', close: '閉じる', go: 'ページを開く' };
   var figs = document.querySelectorAll('figure[data-zoom]');
   if (!figs.length) return;
   var ZOOM_LINKS = 'follow';
@@ -611,8 +643,15 @@
     dlg.setAttribute('aria-labelledby', 'fig-zoom-title');
     dlg.innerHTML = '<div class="fig-zoom-modal__head"><h2 class="fig-zoom-modal__title" id="fig-zoom-title"></h2>' +
       '<button type="button" class="fig-zoom-modal__x" aria-label="' + T.close + '">×</button></div>' +
-      '<div class="fig-zoom-modal__body"><img alt=""></div>';
+      '<div class="fig-zoom-modal__body"><img alt=""></div>' +
+      '<div class="fig-zoom-modal__foot" hidden><a class="fig-zoom-modal__go"></a></div>';
     dlg.querySelector('.fig-zoom-modal__x').addEventListener('click', function () { dlg.close(); });
+    /* 小窓の形のときは、外側を押しても閉じる */
+    dlg.addEventListener('click', function (e) {
+      if (e.target !== dlg || !dlg.classList.contains('fig-zoom-modal--go')) return;
+      var r = dlg.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close();
+    });
     dlg.addEventListener('close', function () { if (opener) opener.focus({ preventScroll: !!dlg.leaving }); dlg.leaving = false; });
     /* 拡大の中のページ内リンク：拡大を閉じ、元の図の同じリンクを押し直す（ZOOM_LINKS が 'follow' のとき） */
     dlg.addEventListener('click', function (e) {
@@ -664,9 +703,21 @@
   function own(x) {
     return !x.closest('button') && !x.closest('figcaption') && !(x.parentElement && x.parentElement.closest('svg'));
   }
+  /* 行き先のある図なら、右下のボタンに行き先を入れる */
+  function setGo(d, fig) {
+    var href = fig.getAttribute('data-zoom-href');
+    var go = d.querySelector('.fig-zoom-modal__go');
+    d.classList.toggle('fig-zoom-modal--go', !!href);
+    d.querySelector('.fig-zoom-modal__foot').hidden = !href;
+    if (href) { go.setAttribute('href', href); go.textContent = (fig.getAttribute('data-zoom-go') || T.go) + ' →'; }
+    else go.removeAttribute('href');
+  }
   function open(fig, btn) {
     var src = Array.prototype.filter.call(fig.querySelectorAll('img'), function (x) { return own(x); })[0] || null;
     var svgs = Array.prototype.filter.call(fig.querySelectorAll('svg'), function (x) { return own(x); });
+    /* 幅ごとに描き分けた図（.fig-wide と .fig-narrow）は、いま見えているほうだけを写す（2026-12-30） */
+    var seen = Array.prototype.filter.call(svgs, function (x) { return getComputedStyle(x).display !== 'none'; });
+    if (seen.length) svgs = seen;
     var svg = svgs[0] || null;
     if (!src && !svg) return;
     /* img と SVG の両方があれば、先に置かれたほうを開く */
@@ -675,6 +726,7 @@
       else { svgs = []; svg = null; }
     }
     var d = ensure();
+    setGo(d, fig);
     var img = d.querySelector('.fig-zoom-modal__body img');
     var old = d.querySelector('.fig-zoom-modal__body > svg, .fig-zoom-modal__body > .fig-zoom-modal__many');
     if (old) old.remove();
@@ -727,5 +779,10 @@
     btn.textContent = T.zoom;
     btn.addEventListener('click', function () { open(fig, btn); });
     fig.insertBefore(btn, first);
+    if (fig.hasAttribute('data-zoom-href')) {
+      Array.prototype.forEach.call(fig.querySelectorAll('img'), function (x) {
+        if (own(x)) x.addEventListener('click', function () { open(fig, btn); });
+      });
+    }
   });
 })();

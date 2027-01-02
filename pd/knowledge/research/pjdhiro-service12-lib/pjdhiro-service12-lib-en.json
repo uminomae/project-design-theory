@@ -1,0 +1,144 @@
+{
+  "_about": "pjdhiro-service12-lib.json の英語版（Claude の訳・2027-01-01）。日本語を直したら、同じ作業で合わせる。印は <!--S12-INDEX-EN-->・<!--S12-ITEM-EN:id-->・<!--S12-EN:id-->。リンクの -en.html がまだ無いあいだは、組む道具が日本語の JSON の同じ順のリンクへ張る",
+  "items": [
+    {
+      "id": "guess",
+      "name": "Write down the conjecture behind a feeling",
+      "when": "When you feel that you want to move ahead quickly, that you want to explain a proposal, or that you have already understood.",
+      "do": [
+        "Write one thing about what kind of person you see the other as, behind the feeling you have now.",
+        "Write “conjecture” beside it."
+      ],
+      "keep": "One sentence about the other person, marked “conjecture”.",
+      "basis": "A feeling does not tell you whether a conjecture is right. It is a clue for noticing that there is a conjecture. On holding the reasons as candidates, without settling on one, in a situation where a strong reaction has welled up, see “[Checks for Using the Map of Fear](fear-stages-use-en.html#clues-for-using-it)”."
+    },
+    {
+      "id": "source",
+      "name": "Add the source, and set conjectures apart",
+      "when": "When you feel that you already understand the other person. When “it must be like this” keeps coming up in a discussion.",
+      "do": [
+        "Add the source, one by one, to what you wrote (saw it yourself, heard it from the person, saw it in a record, your own experience, heard it from someone else).",
+        "Write “conjecture” on what comes from your own experience or from someone else."
+      ],
+      "keep": "A list with sources attached, and a list of conjectures.",
+      "basis": "Conjectures are not thrown away as mistakes. They are used later as [hypotheses](hypothesis-thinking-en.html#ht-dewey). The disagreement among answers may come from their [touching different places](blind-men-elephant-en.html#be-definition) of the same thing."
+    },
+    {
+      "id": "missing",
+      "name": "Write “not asked yet” beside the people you added",
+      "when": "When you think the list of the people involved is finished.",
+      "do": [
+        "Write “not asked yet” beside the people you added.",
+        "Leave what you do not know blank, without filling it in by imagination.",
+        "Write beside it whom to ask in order to find out."
+      ],
+      "keep": "A list of the people involved, with “not asked yet” marked on it.",
+      "basis": "The voices that arrived are the voices of those who raised them. If you fill in by imagination the people who have not been asked yet, you can no longer tell it from what you heard."
+    },
+    {
+      "id": "widen",
+      "name": "Line up what is possible",
+      "when": "When you want to settle on one answer.",
+      "do": [
+        "Next to the present conjecture, add one other thing that is possible.",
+        "Think how someone in a different position would see it, and add one more.",
+        "Keep all of them until they have been checked."
+      ],
+      "keep": "A list of what is possible.",
+      "basis": "With only one conjecture, going to look tells you only whether it was right or wrong. When there is something else next to it, there are also more places to go and look."
+    },
+    {
+      "id": "revise",
+      "name": "Rewrite the list of what is possible",
+      "when": "When you have come back from seeing and hearing.",
+      "do": [
+        "Add what has increased through what you saw and heard.",
+        "Mark what no longer seems likely.",
+        "To what remains, add how likely each seems."
+      ],
+      "keep": "A list of what is possible, with an estimate of how likely each is.",
+      "basis": "The other person's situation is moving too, so an answer that was right just now will not necessarily be right next time. When you act, you choose one, but if you keep the others, you can compare again when the situation changes."
+    },
+    {
+      "id": "name",
+      "name": "Connect the findings, and give the problem a provisional name",
+      "when": "When what you have looked into is at hand in scattered pieces.",
+      "do": [
+        "Copy what you wrote down, briefly, one thing on each slip of paper.",
+        "Join with lines the ones that seem related, and add a word on how they are related.",
+        "Where lines gather, put a provisional name for what people are having trouble with.",
+        "Keep to one side the ones that did not connect."
+      ],
+      "keep": "A problem with a provisional name, and its diagram.",
+      "basis": "The order of writing things one by one, joining them with lines and lifting up the places where lines gather was taken from “[A Design Pattern for Projects: Facade](project-pattern-facade-en.html)”. There it is used for choosing the words that become the entrance. The Digital Agency's guidebook (DS-120), too, writes, within its steps for making a picture of a user (a persona), that it is good to group the information collected by how closely it is related, and to give each group a name that shows from what viewpoint it was grouped (PDF pp.142–143).",
+      "look": {
+        "to": "project-pattern-facade-en.html#ppf-six",
+        "title": "The six steps of Facade, on which this is based",
+        "note": "The next figure shows six steps, and four of them are used here. Step 2 corresponds to “one thing on each slip”, steps 3 and 4 to “join with lines”, and step 6 to “give a name”."
+      }
+    },
+    {
+      "id": "whom",
+      "name": "Give it another name, and compare what would be fixed",
+      "when": "When you have given a problem a name.",
+      "do": [
+        "Write what of whose would be fixed under that name.",
+        "Line up other names under which what is to be fixed changes.",
+        "Keep the names that fit what you found out. It does not matter how many remain."
+      ],
+      "keep": "Provisional names, and what is to be fixed under each.",
+      "basis": "What is made next changes with how the name is given. If you go ahead with only one name, what is to be fixed is also settled as one."
+    },
+    {
+      "id": "split",
+      "name": "Write what happened, words heard and interpretation separately",
+      "when": "When you write down what you saw and heard.",
+      "do": [
+        "What happened: write when, where, who did what, just as you saw it.",
+        "Words heard: write them without rewording.",
+        "Interpretation: if a reason comes to mind, write it here.",
+        "What you do not know: put a “?” on it and leave it, without deciding the reason."
+      ],
+      "keep": "Notes written separately, and the places marked “?”.",
+      "basis": "The Digital Agency's guidebook (DS-120) writes that one should observe without preconceptions, and cautions that the better people know the work, the more they supply explanations in their heads (PDF pp.146–147). Interpretations are not thrown away but become the basis of [hypotheses](hypothesis-thinking-en.html#ht-dewey). Words heard sometimes contain the interpretation of the person who spoke them.",
+      "ordered": false
+    },
+    {
+      "id": "outlier",
+      "name": "Look for the one case hidden in the average",
+      "when": "When you have looked at averages or totals and feel you have understood.",
+      "do": [
+        "Take out the records, one by one, that the figures were made from.",
+        "Line them up in descending order, for example of the number of days taken. Look at them divided by time of day, day of the week, place, the people who use the service and so on, too.",
+        "Choose one case from a place that is far from the rest."
+      ],
+      "keep": "The places that are far from the rest, and the one case you chose.",
+      "basis": "This was taken from the passage of the Digital Agency's guidebook (DS-120) on looking at variation rather than at averages and totals (PDF pp.151–152). In the guidebook's example, a place where the number of days is extremely long is chosen, and the reason is asked (same, p.153). Why it is far from the rest is not decided until you have gone to look at the one case."
+    },
+    {
+      "id": "cause",
+      "name": "Write causes separately: the people side and the system side",
+      "when": "When you think about the causes of a problem. When it has looked like a matter of someone's motivation or ability.",
+      "do": [
+        "Beside the problem, write possible causes one by one.",
+        "Add to each “people side” or “system side”. The system side includes rules, documents, waiting time, how work piles up in one place, and so on.",
+        "If the system side is empty, look for one and add it.",
+        "Join the causes and the problem with lines."
+      ],
+      "keep": "A diagram in which the causes of the two sides are joined to the problem with lines.",
+      "basis": "This applies “[splitting into internal and external factors](psyche-asis-en.html#pa-load)”, from the People Side of Current State Analysis, to problems of work. The Digital Agency's guidebook (DS-120) has an example in which something that looks like a problem of someone's motivation came from rules that were tangled underneath (PDF p.153). Causes are divided into two so as not to stop at the people side alone."
+    },
+    {
+      "id": "lines",
+      "name": "Set checked lines apart from lines of conjecture",
+      "when": "When you have joined events with lines of cause and effect.",
+      "do": [
+        "Beside each line, write what you looked at to join them so.",
+        "Make the lines you saw or checked in records solid, and the others dotted.",
+        "Beside the dotted lines, write what to look at in order to check them."
+      ],
+      "keep": "A diagram divided into solid and dotted lines, and what to go and look at next.",
+      "basis": "Things that happened one after another are not necessarily cause and effect. Lines of conjecture are not erased but kept as [hypotheses](hypothesis-thinking-en.html#ht-dewey). The way of dividing the lines is Claude's proposal."
+    }
+  ]
+}

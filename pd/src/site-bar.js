@@ -8,6 +8,7 @@
 //     両方あれば、その先へ行く JA/EN をここで作る。どちらかが無いページ（英語版の無いページ）は出さない
 //     ページの中で言語を替えるページ（cs・as・ks のトップ・ks の読み物）は、<html data-site-bar-lang="query"> を付けると
 //     JA/EN のボタンを作り、押すと ?lang= を付け替えて読み直す
+//   - 使う画面（アプリの形）：<html data-site-bar-nofind data-site-bar-noask> を付けると、探す・Claude に質問する を置かず、☰ だけにする（2027-01-01）
 //   - 右の目次：<html data-page-toc="本文の選択子"> を付けると page-toc.js が作る（cs・ks の読み物）
 // 項目の正本は site-data.mjs の getMenuItems。描画と開閉は ui/menu.js。
 import { getMenuItems, TRANSLATIONS } from './content/site-data.mjs';

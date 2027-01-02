@@ -39,6 +39,8 @@ AI と組むと、書く量が人の読める量を超えます。このサイ�
 
 <details><summary>注 — 数の出どころ</summary><p>ページの数は、ノート「<a href="ai-42days-1.html">AI 協働 42 日の記録</a>」にあります。</p></details>
 
+<a id="cd-stages"></a>同じ「理解負債」でも、人の発達の段階によって、受け止められ方は違いそうです。推測の表が二つあります。<a href="../reader/comprehension-debt-term.html#cdt-stages-table" data-peek-remote>「理解負債」の語の受け取られ方</a>と、<a href="../reader/comprehension-debt-term.html#cdt-gap-stages-table" data-peek-remote>理解が追いつかない差の扱われ方</a>です。
+
 読み物「[昔から積もった理解負債は、AI で清算されるのか](../reader/comprehension-debt.html)」は、負債という語に二つの面を見ています。いつか返す面と、先へ進むための面です。借りれば、元手より大きく動けます。その代わりに、返す約束が残ります。
 
 このノートでは、理解負債を借りとして見ます。問うのは、どこで借りて、どこで返すかです。
@@ -167,19 +169,6 @@ AI は矛と盾の両方だ、と pjdhiro は見ています。AI は負債を�
 
 読者が多い場や、ほかの人と一緒に持つ repo、毎回同じ結果が要る業務では、外れたときに払う人が増えるので、借りる量を減らし、返す所を増やすことになるのかもしれません。どこまで当てはまるかは、まだ確かめていません。
 
-## 段階によって、このやり方はどう読まれるか
-
-<!--OPEN-->
-
-<a id="cd-stages"></a>発達の段階ごとに、このやり方がどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="../reader/developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。右の二列は Claude の推測です。どの段階の読みも、そのまま使えます。
-
-<!--右の二列は Claude の下書きで、pjdhiro がこのままでよいとした（2026-12-20）-->
-<div class="tablefit cols-3">
-
-<!--STAGE-TABLE:method-ai-comprehension-debt-->
-
-</div>
-
 ## AI がこのページを使うとき
 
 <!--OPEN-->
@@ -241,7 +230,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の案内</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の目次</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
 </a>
 </div>
 

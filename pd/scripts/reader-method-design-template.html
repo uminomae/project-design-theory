@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 method-design-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="robots" content="noindex">
     <title>プロジェクトの進め方をデザインする — どの管理手法を採るか | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/method-design.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/method-design.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/method-design-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="プロジェクトデザインで、プロジェクトの進め方（管理手法）は、どう選び、どう組めばよいのか。プロジェクトを設計するとき必ず出会う「どの管理手法を採るか」を、総論として見渡す。進め方をデザインすることを、作業の区切り・計画・決まり・決め方の型を、状況に合わせて選び、組み、進めながら直すこと、と置く。手法の大まかな系譜（計画を先に立てる・くり返して少しずつ作る・環境に合わせて選び、組み合わせる）、一つの型で選ばず組み合わせる見方、状況を見立てる面（環境の側＝要求の変わりやすさ・規模・高い確かさ・安全・因果の分かり方、生産の形と人数の制約＝生成 AI が仕事に入ったあとの調査、人の側＝知識と技能・協働・経験・裁量、関わる人との合意、進み具合の測り方）、経営学の分析の枠組みの使いどころを、論文で示し、詳しい中身は視点ごとのページ（プロジェクト手法の適用条件・メンバーの自我の発達段階から、進め方をデザインする・経営学の分析の枠組みを、いつ・どう使うか）へ送る。">
     <meta property="og:title" content="プロジェクトの進め方をデザインする — どの管理手法を採るか">
@@ -87,11 +90,15 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="method-design.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="method-design-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「プロジェクトの進め方をデザインする」のページです（工事中）。プロジェクトデザインで、プロジェクトの進め方（管理手法）は、どう選び、どう組めばよいのか。プロジェクトを設計するとき必ず出会う「どの管理手法を採るか」を、総論として見渡す。進め方をデザインすることを、作業の区切り・計画・決まり・決め方の型を、状況に合わせて選び、組み、進めながら直すこと、と置く。手法の大まかな系譜（計画を先に立てる・くり返して少しずつ作る・環境に合わせて選び、組み合わせる）、一つの型で選ばず組み合わせる見方、状況を見立てる面（環境の側＝要求の変わりやすさ・規模・高い確かさ・安全・因果の分かり方、生産の形と人数の制約＝生成 AI が仕事に入ったあとの調査、人の側＝知識と技能・協働・経験・裁量、関わる人との合意、進み具合の測り方）、経営学の分析の枠組みの使いどころを、論文で示し、詳しい中身は視点ごとのページ（プロジェクト手法の適用条件・メンバーの自我の発達段階から、進め方をデザインする・経営学の分析の枠組みを、いつ・どう使うか）へ送る。</p>
+        <p>これは「プロジェクトの進め方をデザインする」のページです（工事中）。プロジェクトデザインで、プロジェクトの進め方（管理手法）は、どう選び、どう組めばよいのか。プロジェクトを設計するとき必ず出会う「どの管理手法を採るか」を、総論として見渡す。進め方をデザインすることを、作業の区切り・計画・決まり・決め方の型を、状況に合わせて選び、組み、進めながら直すこと、と置く。手順は、状況を見立てる・候補を知る・部品ごとに組む・進めながら直す、の四つ（番号はおおよその順番）。手法の大まかな系譜（計画を先に立てる・くり返して少しずつ作る・環境に合わせて選び、組み合わせる）、一つの型で選ばず組み合わせる見方、状況を見立てる面（環境の側＝要求の変わりやすさ・規模・高い確かさ・安全・因果の分かり方、生産の形と人数の制約＝生成 AI が仕事に入ったあとの調査、人の側＝知識と技能・協働・経験・裁量、関わる人との合意、進み具合の測り方）、経営学の分析の枠組みの使いどころを、論文で示し、詳しい中身は視点ごとのページ（プロジェクト手法の適用条件・メンバーの自我の発達段階から、進め方をデザインする・経営学の分析の枠組みを、いつ・どう使うか）へ送る。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">

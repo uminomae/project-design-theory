@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/letting-design-en.html directly.
+  Source: knowledge/research/letting-design/READER-letting-design-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of letting-design.html (translated by Claude, 2026-12-29). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: letting-design.html, "デザインさせる方法") of "How to Have Others Design — What to Hand Over When Entrusting Design to People or AI". When entrusting design to people or to AI, what should be handed over? After looking at how this differs from designing oneself, the page lines up six moves: separating what to entrust, handing over the aim and the scope of the work, handing over the method at a level of detail that suits the other side, handing over clues for reviewing the method, taking in what comes back, and correcting the way of handing over. Examples from making this site with AI are added.
+  "Have others design" means entrusting the designing itself to people, AI or readers. The six moves are Claude's provisional division, not an established method, and the page does not say that following them makes one able to entrust, or that something good comes back. Do not fill in the parts under construction by guessing. The table of clues for reviewing is at asis-tobe-loops-en.html#atl-when. The rates of 15% and 71% come from a single case.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：デザインを任せるときにすることを六つの動きに分け、動きごとに渡すものと例を並べる">
+    <meta name="robots" content="noindex">
+    <title>How to Have Others Design — What to Hand Over When Entrusting Design to People or AI | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/letting-design-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/letting-design.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/letting-design-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="When entrusting design to people or to AI, what should be handed over? After looking at how this differs from designing oneself, the page lines up six moves: separating what to entrust, handing over the aim and the scope of the work, handing over the method at a level of detail that suits the other side, handing over clues for reviewing the method, taking in what comes back, and correcting the way of handing over. Examples from making this site with AI are added.">
+    <meta property="og:title" content="How to Have Others Design — What to Hand Over When Entrusting Design to People or AI">
+    <meta property="og:description" content="When entrusting design to people or to AI, what should be handed over? After looking at how this differs from designing oneself, the page lines up six moves: separating what to entrust, handing over the aim and the scope of the work, handing over the method at a level of detail that suits the other side, handing over clues for reviewing the method, taking in what comes back, and correcting the way of handing over. Examples from making this site with AI are added.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/letting-design-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/letting-design-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="How to Have Others Design. A single line crossing two groups">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/letting-design-en.png">
+    <meta name="twitter:title" content="How to Have Others Design — What to Hand Over When Entrusting Design to People or AI">
+    <meta name="twitter:description" content="When entrusting design to people or to AI, what should be handed over? After looking at how this differs from designing oneself, the page lines up six moves: separating what to entrust, handing over the aim and the scope of the work, handing over the method at a level of detail that suits the other side, handing over clues for reviewing the method, taking in what comes back, and correcting the way of handing over. Examples from making this site with AI are added.">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Project Design", "item": "https://uminomae.github.io/project-design-theory/"},
+            {"@type": "ListItem", "position": 2, "name": "What Is Metadesign? — Designing How Design Proceeds, and Environments That Users Can Remake", "item": "https://uminomae.github.io/project-design-theory/reader/metadesign-en.html"},
+            {"@type": "ListItem", "position": 3, "name": "How to Have Others Design — What to Hand Over When Entrusting Design to People or AI", "item": "https://uminomae.github.io/project-design-theory/reader/letting-design-en.html"}
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "How to Have Others Design — What to Hand Over When Entrusting Design to People or AI",
+          "description": "When entrusting design to people or to AI, what should be handed over? After looking at how this differs from designing oneself, the page lines up six moves: separating what to entrust, handing over the aim and the scope of the work, handing over the method at a level of detail that suits the other side, handing over clues for reviewing the method, taking in what comes back, and correcting the way of handing over. Examples from making this site with AI are added.",
+          "keywords": "entrusting, delegation, metadesign, AI collaboration, design, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/letting-design-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/letting-design-en.html",
+          "inLanguage": "en",
+          "datePublished": "2026-12-29",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="letting-design.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="letting-design-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: letting-design.html, "デザインさせる方法") of "How to Have Others Design — What to Hand Over When Entrusting Design to People or AI". When entrusting design to people or to AI, what should be handed over? After looking at how this differs from designing oneself, the page lines up six moves: separating what to entrust, handing over the aim and the scope of the work, handing over the method at a level of detail that suits the other side, handing over clues for reviewing the method, taking in what comes back, and correcting the way of handing over. Examples from making this site with AI are added. "Have others design" means entrusting the designing itself to people, AI or readers. The six moves are Claude's provisional division, not an established method, and the page does not say that following them makes one able to entrust, or that something good comes back. Do not fill in the parts under construction by guessing. The table of clues for reviewing is at asis-tobe-loops-en.html#atl-when. The rates of 15% and 71% come from a single case. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
+                Last review: ChatGPT (GPT-6.2 Sol), 2026-12-29, of this English version <a href="https://github.com/uminomae/project-design-theory/blob/bda670058a62fd35405919aa9309a622cabcce01/pd/knowledge/research/letting-design/READER-letting-design-en.md">ver. bda670058</a>. There have been updates since.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/letting-design/READER-letting-design-en.md">the English manuscript on GitHub</a><br>
+                Note: The division into six moves is provisional. <b>Translated by Claude on 2026-12-29 and brought up to date on 2027-01-01, from the Japanese version last updated on 2026-12-30.</b> The original is <a href="letting-design.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>How to Have Others Design</h1>
+                <p class="reader-subtitle">What to hand over when entrusting design to people or AI</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="lt-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude, starting from pjdhiro's view, lines up what one does when entrusting design to people or to AI, together with examples from how this site is made.</p>
+<p>Question: when entrusting design to people or to AI, what should be handed over?</p>
+<p>Answer for now: in addition to the aim and the scope of the work, hand over clues to when the method should be reviewed, take in what comes back, and correct the way of handing over as well.</p>
+<p>Outline: after looking at how this differs from designing oneself, the page follows six moves in order and goes on to cautions before use.</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/letting-design-en.png" width="1200" height="630" alt="How to Have Others Design. A single line crossing two groups" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>When, instead of doing the design oneself, one has people who report to one, colleagues or AI do it, what should be handed over?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>Separate what is entrusted from what one keeps for oneself, and hand over the aim and the scope of the work. Hand over the method at a level of detail that suits the one receiving it. If clues to when the method should be reviewed are handed over too, the other side can notice more things for themselves, even when the person who entrusted the work is not always there. Take in what comes back, and correct the way of handing over as well.</p>
+</div>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="how-does-having-others-design-differ-from-designing" open><summary><h2 class="sec-h2">How does having others design differ from designing?</h2></summary><div class="secbody">
+
+
+<p><a id="lt-differ"></a>When designing oneself, one acts on the thing being made. When having others design, one acts on the ones who design. For this reason, a person who is good at design is not necessarily good at entrusting it.</p>
+<p>The developmental researcher Cook-Greuter writes that people at the Expert stage, even when they entrust work to others, want it done in their own way, and that if it is not, they soon take the work back and do it themselves (2013, p.38). It is an example of how having skill can also make it hard to entrust. Cook-Greuter also writes that at the Achiever stage people more often become able to truly entrust work, trusting that others can do good work even if they go about it in a different way (p.48).</p>
+<p>The two are written about separately, but they cannot be cut apart. Thinking about how to have others design is also a kind of design. How the subjects are separated on this site is in "<a href="metadesign-names-en.html#mdn-let">Telling Kinds of Metadesign Apart by Name</a>".</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: <a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Cook-Greuter (2013)</a> "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making" (prepublication manuscript released by the author. Checked in the text). Page numbers are the printed pages of this manuscript.</p>
+</details>
+
+</div></details><details class="sec" id="the-steps-from-before-entrusting-to-correcting-the-way-of-handing-over" open><summary><h2 class="sec-h2">The steps, from before entrusting to correcting the way of handing over</h2></summary><div class="secbody">
+
+
+<p><a id="lt-steps"></a>The numbers are an order for reading. In practice the moves overlap and go back and forth. The division into six is Claude's provisional proposal.</p>
+<h3 id="1-separate-what-to-entrust-from-what-to-keep--do-not-hand-over-everything">1. Separate what to entrust from what to keep — do not hand over everything</h3>
+<p><a id="lt-1"></a>First, separate the work to entrust from what one keeps for oneself. When this site was made with AI, pjdhiro wrote the core of the theory personally and entrusted the periphery to AI.</p>
+<p>How easy it was to entrust differed by the kind of work. When the records of 42 days of work were counted, the rate at which the AI's recommendation and pjdhiro's judgment diverged was roughly 15% for the work of executing and 71% for the work of conceiving the project ("<a href="../ai-collab/ai-42days-2-en.html">42 Days of AI Collaboration, the Approach</a>"). This is a single case, so it cannot be said that the rates would be the same in other projects.</p>
+<h3 id="2-hand-over-the-aim-and-the-scope--what-it-is-for-and-how-far">2. Hand over the aim and the scope — what it is for, and how far</h3>
+<p><a id="lt-2"></a>Next, put the aim and the scope into words and hand them over. There are three things: what the work is for, how far the other side may change things, and from what point one wants them to ask first.</p>
+<p>On this site, operations that cannot be undone and operations that involve a judgment of value go ahead only after pjdhiro approves them. What can be settled from the rules and the material, AI decides and carries forward.</p>
+<p>Even when something is handed over in words, the same thing does not necessarily get across. Even a single word such as "design" or "plan" may sound like different things to different people ("<a href="susumekata-en.html#ps-words">Project Design Theory: Contents</a>").</p>
+<h3 id="3-hand-over-the-method-at-a-level-of-detail-that-suits-the-other-side--a-written-procedure-or-only-a-goal">3. Hand over the method at a level of detail that suits the other side — a written procedure, or only a goal?</h3>
+<p><a id="lt-3"></a>How finely the method is handed over changes with who receives it. Someone who prefers clear instructions may be at a loss if told only "You are free to do it your way". Someone who wants to work things out for themselves may feel confined if handed a detailed procedure. An example of putting together a way forward from what one sees of the other person is in "<a href="method-stages-en.html">Designing the Way Forward from Members' Developmental Stages</a>".</p>
+<p>There is also the way of handing something over without fully making it. Fischer and Giaccardi named, as a characteristic of metadesign, deliberately leaving places not fully made so that users can create solutions themselves. When this is done, the makers give up some of their power to decide ("<a href="metadesign-en.html#md-why">What Is Metadesign?</a>").</p>
+<p>When handing things over to AI, it also happens that too much gets written. The rules of this site came to about 760,000 characters as of December 15, 2026, and cutting back became more of a challenge than adding ("<a href="../ai-collab/ai-cherny-12-en.html#ch-give">AI Collaboration Status Test</a>").</p>
+<h3 id="4-hand-over-clues-for-reviewing--when-to-doubt-the-method">4. Hand over clues for reviewing — when to doubt the method</h3>
+<p><a id="lt-4"></a>If only the method is handed over, the other side may go on as they are even when it no longer fits. Then the person who entrusted the work has to be there all the time in the role of the one who spots that the method no longer fits. pjdhiro sees this as the same challenge whether one is entrusting to people or to AI.</p>
+<p>What can be handed over is clues for noticing. Such things as the same mismatch appearing again, not finding where to connect something, and a lingering sense that something is off are lined up in "<a href="asis-tobe-loops-en.html#atl-when">When to review the method itself</a>". How long to hold on to the sense that something is off changes with the situation, so it cannot be handed over with a time fixed in advance.</p>
+<h3 id="5-take-in-what-comes-back--look-without-taking-the-work-back">5. Take in what comes back — look without taking the work back</h3>
+<p><a id="lt-5"></a>When the finished thing comes back, look at it in the light of the aim. Look separately at whether it differs from one's own way of doing it and whether it has strayed from the aim. If one takes the work back at once and corrects it, the other side is left without knowing what differed and how.</p>
+<p>On this site, pjdhiro reviews what the AI has written, and the places where the judgments diverged are written down together with the reasons. What is written down goes into the instructions that the AI reads before it next starts to write ("<a href="../ai-collab/ai-collab-en.html#ac-eval">How the Collaboration with AI Proceeds</a>").</p>
+<h3 id="6-correct-the-way-of-handing-over--look-at-what-was-handed-over-not-at-the-other-side">6. Correct the way of handing over — look at what was handed over, not at the other side</h3>
+<p><a id="lt-6"></a>When the same mismatch appears again and again, do not only say it again to the other side; look at what was handed over. Search for what did not fit: how the scope was divided, the words of the aim, the level of detail, or the clues.</p>
+<p>On this site, clues such as how many times an error of the same type should occur before the way is looked at again are lined up in "<a href="asis-tobe-loops-en.html#atl-when">When to review the method itself</a>". Once it is corrected, entrust again. This going back and forth has the same shape as the loop in "<a href="design-flow-en.html">The Flow of Project Design</a>".</p>
+</div></details><details class="sec" id="when-the-other-side-is-a-reader" open><summary><h2 class="sec-h2">When the other side is a reader</h2></summary><div class="secbody">
+
+
+<p><a id="lt-readers"></a>The pages of this site, too, are written from the side that entrusts design to readers. With readers, it is almost never possible to look together at what comes back. To that extent, how to use the page, and where it stops fitting, have to be written beforehand.</p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Move</th>
+<th>When the other side is right there</th>
+<th>When the other side is a reader</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Move">1 Separate what to entrust</td>
+<td data-label="When the other side is right there">The one handing over can decide together with the other side</td>
+<td data-label="When the other side is a reader">The reader decides which parts to use</td>
+</tr>
+<tr>
+<td data-label="Move">2 Hand over the aim and the scope</td>
+<td data-label="When the other side is right there">It can be checked while talking</td>
+<td data-label="When the other side is a reader">What the page is for, and what it is not saying, are written beforehand</td>
+</tr>
+<tr>
+<td data-label="Move">3 Hand over the method</td>
+<td data-label="When the other side is right there">The level of detail can be changed to suit the other side</td>
+<td data-label="When the other side is a reader">Since it is not known who will read, a note is added that ways of receiving it will differ</td>
+</tr>
+<tr>
+<td data-label="Move">4 Hand over clues for reviewing</td>
+<td data-label="When the other side is right there">Even if one forgets to hand them over, one can notice from close by</td>
+<td data-label="When the other side is a reader">If they are not written, they do not get across</td>
+</tr>
+<tr>
+<td data-label="Move">5 Take in what comes back</td>
+<td data-label="When the other side is right there">The finished thing can be looked at together</td>
+<td data-label="When the other side is a reader">Almost nothing comes back</td>
+</tr>
+<tr>
+<td data-label="Move">6 Correct the way of handing over</td>
+<td data-label="When the other side is right there">The way of handing over can be corrected from the mismatches that appear</td>
+<td data-label="When the other side is a reader">The writer looks for places likely to be misread and corrects them</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>What changes most is the fifth. To the extent that nothing comes back, the clues of the fourth weigh more. The how-to pages of this site have a chapter called "Before use" so that readers themselves can notice when something does not fit. The table is Claude's arrangement.</p>
+</div></details><details class="sec" id="how-might-this-method-be-read-depending-on-the-stage-of-development" open><summary><h2 class="sec-h2">How might this method be read, depending on the stage of development?</h2></summary><div class="secbody">
+
+
+<p><a id="lt-stages"></a>How entrusting is received may also change with the stage of development of each side, the one who entrusts and the one who is entrusted. The table lines up Claude's conjectures, row by row, with the statements of the developmental researcher Cook-Greuter that they are based on. All the features of each stage are in "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>".</p>
+<div id="lt-stages-table" data-peek-title="How &quot;entrusting&quot; is received">
+
+<div class="tablefit ks-stack cases even">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>What is likely to happen when entrusting and when being entrusted, with examples (inference)</th>
+<th>Source statements used as the basis (Cook-Greuter)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote>Self-protective</a></td>
+<td data-label="What is likely to happen when entrusting and when being entrusted, with examples (inference)">When entrusting, the person may read what the other side wants and try to steer them skillfully. When entrusted, they are likely to look first at whether there is something in it for them. If they see a gain, they are likely to be quick to start.<br>Example: The person asks, "And what do I gain from it?"</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">If one understands others, one can get them to act as one likes</a> (p.25)<br><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">Rules mostly followed for immediate advantage or to avoid punishment</a> (p.25)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote>Conformist</a></td>
+<td data-label="What is likely to happen when entrusting and when being entrusted, with examples (inference)">When entrusting, the person is likely to ask for things to be done according to rules and precedent. When entrusted, they may find it easier to act if there are clear instructions, and being asked for corrections may sound like being blamed.<br>Example: The person checks, "Is the same form as before all right?"</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">Clear instructions preferred</a> (p.34)<br><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-feedback">Taking feedback as criticism</a> (p.31)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote>Expert</a></td>
+<td data-label="What is likely to happen when entrusting and when being entrusted, with examples (inference)">When entrusting, the person is likely to want it done in their own way, and to take it back if it is not. When entrusted, it may become a place to show their skill, and corrections may sound like criticism of that skill.<br>Example: The person redraws, by themselves and overnight, the drawing that was handed over</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-delegate">Delegating, yet asking for one’s own way of doing it</a> (p.38)<br><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-crit">Criticism as a rebuke to the whole person</a> (p.37)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote>Achiever</a></td>
+<td data-label="What is likely to happen when entrusting and when being entrusted, with examples (inference)">When entrusting, the person is likely to agree on the goal and leave the method to the other side. With that, they may also think that they foresee things well, and forget to hand over clues for reviewing.<br>Example: The person hands over only the goal and the deadline, and notices only later that things drifted along the way</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-6">Able to truly entrust work to others</a> (p.48)<br><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">A high estimate of what can be controlled</a> (p.48)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote>Pluralist</a></td>
+<td data-label="What is likely to happen when entrusting and when being entrusted, with examples (inference)">Both when entrusting and when entrusted, the person may value the process of deciding together. It may also stay vague who decides.<br>Example: The person says "Let's all decide together", and there is no one who decides</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">From outcomes to process and relationships</a> (p.57)<br><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">Taken too far, no one steps forward to decide any more</a> (p.59)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote>Strategist</a></td>
+<td data-label="What is likely to happen when entrusting and when being entrusted, with examples (inference)">When entrusting, the person is likely to be able to wait for the other side to find their own way. The wish for them to grow may come first, and a request for instructions right now may also be overlooked.<br>Example: The person asks back, "What would you like to do?", and the other side is at a loss</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-7">Recognizing the other’s autonomy</a> (p.71)<br><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-recipient">May make light of what the receiver asks for</a> (p.69)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote>Construct-aware / Ego-aware</a></td>
+<td data-label="What is likely to happen when entrusting and when being entrusted, with examples (inference)">The person may see things running without them as a sign that the entrusting is complete. The six moves handed over are also likely to look like just one of the ways of provisionally drawing lines.<br>Example: While handing over the written procedure, the person adds, "If it does not fit, please throw it away"</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dispensable">When one is no longer needed</a> (p.83)<br><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-maps">Making maps that take in the whole</a> (pp.77–78)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — about the table of How "entrusting" is received</summary>
+
+<p>The basis column shows the headings given to the statements and the pages of the original source. Pressing one opens, in a small window, a short summary of that stage and the list of its headings. The examples were made up by Claude to help picture the scene, and they too are inference.</p>
+<p>The basis column takes, from the stage-by-stage descriptions of Cook-Greuter (2013), statements on entrusting work to others, how instructions and feedback are taken, and control, and lines them up by number and heading. The headings were given by Claude. Among these, the stages for which the original source has statements about entrusting work to others are the Expert and the Achiever. The author cautions that the description of the Construct-aware stage is more provisional than those up to the Strategist, because few people are at that stage and it relies on a sentence-completion test (p.74). The inference column is Claude's inference, applying the basis in the same row to situations of entrusting. The examples are made up. Even within one stage there can be many ways of receiving it.</p>
+<p>The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.</p>
+</details>
+
+</div>
+
+<p>The table is not for sorting the other side into a stage and deciding how to hand things over. The psychologist Graves, while arguing for fitting the way of leading to the other person's stage, did not recommend sorting working people into stages by a test, and recommended a mechanism by which people can choose and show their own preferences ("<a href="method-stages-en.html#research-that-has-linked-stages-and-organizations">Research that has linked stages and organizations</a>"). What way of handing over is good can be asked of the other side.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: <a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Cook-Greuter (2013)</a> "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making" (prepublication manuscript released by the author. Checked in the text). Page numbers are the printed pages of this manuscript.</p>
+</details>
+
+</div></details><details class="sec" id="before-use" open><summary><h2 class="sec-h2">Before use</h2></summary><div class="secbody">
+
+
+<p><a id="lt-caution"></a>What is lined up here is where to look when entrusting. It does not mean that following it makes one able to entrust, or that something good comes back. Many of the examples are from when one site was made by one person and AI. Whether it is the same when entrusting to people has not been checked.</p>
+</div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+
+
+<ul>
+<li>How can what cannot be fully put into words be entrusted?</li>
+<li>Does the power to notice that something is off grow if clues are handed over? Or does it take time spent looking together?</li>
+<li>When the one entrusted begins to doubt the aim itself, what does the one who entrusted do?</li>
+</ul>
+</div></details><details class="sec" id="about-this-page" open><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+
+
+<p>Separating "how to design" from "how to have others design", and the view that one cannot entrust without also handing over how to see when it is time to review, are pjdhiro's. The division into six moves, and the way outside theories and the examples from this site are applied, are Claude's proposals. Claude is responsible for the text.</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="metadesign-names-en.html">Telling Kinds of Metadesign Apart by Name</a> ・
+                <a href="asis-tobe-loops-en.html">How the Project Design Flow Is Made</a> ・
+                <a href="letting-design.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

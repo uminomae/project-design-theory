@@ -6,12 +6,13 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 随時更新中のページ。index する（sitemap.xml・llms.txt に入れた。pjdhiro 2026-11-22）
+  - 英語版 metacognition-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  この文書は「メタ認知とは」のページです。メタ認知とは何か。フラベルの定義（認知についての認知）から始め、メタ認知の芯にある自己の対象化（その中から見ていたものが、対象として見えるようになること）と、他者視点取得（相手の立場から見ること）を分けて並べる。ミードの、他者の態度を取って自分を対象にする、という見方から、二つが混ざりやすい理由を見て、他者の視点を取ることが、発達の段階によって成長にも停滞にもなる、という pjdhiro の見方を置く。
+  この文書は「メタ認知とは」のページです。メタ認知とは、自分の考えや感情を対象として見ること。一旦の定義から始め、フラベルとキーガンの論、語の来歴、何の役に立つか、誤解されやすいところ、止観をやり方にする手順、発達の段階ごとの受け取られ方を、出典を確かめながら平易に解説する。
   研究の説明は Claude が原典から書いた要約。載せた出典は、本文で照合し、各章の「出典：」行に頁と読んだ版を添えている。英語の訳は Claude。
   pjdhiro 本人の言葉は「pjdhiro の問い：」「pjdhiro の見方：」で引用。
   文責は Claude。
@@ -38,27 +39,29 @@
     <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="std-lib">
     <meta name="pd-dita-type" content="pdTerm">
-    <meta name="pd-dita-note" content="機械：pdTerm：「自分の中にあるものを対象にすること」「向きの違う働き」「段階で成長にも停滞にも」「よくある取り違え」で語を説明（台帳に載る）／reference：「原典と、読む順」。内側の topic：reference（原典と、読む順）">
+    <meta name="pd-dita-note" content="機械：pdTerm：「自分の中にあるものを対象にすること」「これまでどう言われてきたか」「誤解されやすいところ」で語を説明（台帳に載る）／reference：「原典と、読む順」。内側の topic：reference（原典と、読む順）">
     <meta name="robots" content="noindex" data-scope="search-out">
     <title>メタ認知とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/metacognition.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/metacognition.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/metacognition-en.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="メタ認知とは何か。フラベルの定義（認知についての認知）から始め、メタ認知の芯にある自己の対象化（その中から見ていたものが、対象として見えるようになること）と、他者視点取得（相手の立場から見ること）を分けて並べる。ミードの、他者の態度を取って自分を対象にする、という見方から、二つが混ざりやすい理由を見て、他者の視点を取ることが、発達の段階によって成長にも停滞にもなる、という pjdhiro の見方を置く。">
+    <meta name="description" content="メタ認知とは、自分の考えや感情を対象として見ること。一旦の定義から始め、フラベルとキーガンの論、何の役に立つか、誤解されやすいところ、止観をやり方にする手順を、出典を確かめながら平易に解説する。">
     <meta property="og:title" content="メタ認知とは">
-    <meta property="og:description" content="メタ認知とは何か。フラベルの定義（認知についての認知）から始め、メタ認知の芯にある自己の対象化（その中から見ていたものが、対象として見えるようになること）と、他者視点取得（相手の立場から見ること）を分けて並べる。ミードの、他者の態度を取って自分を対象にする、という見方から、二つが混ざりやすい理由を見て、他者の視点を取ることが、発達の段階によって成長にも停滞にもなる、という pjdhiro の見方を置く。">
+    <meta property="og:description" content="メタ認知とは、自分の考えや感情を対象として見ること。一旦の定義から始め、フラベルとキーガンの論、何の役に立つか、誤解されやすいところ、止観をやり方にする手順を、出典を確かめながら平易に解説する。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/metacognition.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/metacognition.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「メタ認知」のクラスの箱。性質の名は、芯・動き・効く範囲">
+    <meta property="og:image:alt" content="「メタ認知」のクラスの箱。性質の名は、どこまでできるか・見る対象。働きの名は、自分の考えや感情を対象として見る・気持ちに、名前を付ける">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/metacognition.png">
     <meta name="twitter:title" content="メタ認知とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-22">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2027-01-01">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -72,16 +75,16 @@
         {
           "@type": "Article",
           "headline": "メタ認知とは",
-          "description": "メタ認知とは何か。フラベルの定義（認知についての認知）から始め、メタ認知の芯にある自己の対象化（その中から見ていたものが、対象として見えるようになること）と、他者視点取得（相手の立場から見ること）を分けて並べる。ミードの、他者の態度を取って自分を対象にする、という見方から、二つが混ざりやすい理由を見て、他者の視点を取ることが、発達の段階によって成長にも停滞にもなる、という pjdhiro の見方を置く。",
-          "keywords": "メタ認知, metacognition, 自己の対象化, 主体と客体, subject-object, 他者視点取得, perspective taking, 役割取得, フラベル, ミード, キーガン, 自我の発達段階, Love駆動開発",
+          "description": "メタ認知とは、自分の考えや感情を対象として見ること。一旦の定義から始め、フラベルとキーガンの論、何の役に立つか、誤解されやすいところ、止観をやり方にする手順を、出典を確かめながら平易に解説する。",
+          "keywords": "メタ認知, metacognition, 自己の対象化, 主体と客体, subject-object, フラベル, キーガン, 自我の発達段階, Love駆動開発",
           "url": "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
           "mainEntity": {"@type": "DefinedTerm", "name": "メタ認知", "url": "https://uminomae.github.io/project-design-theory/reader/metacognition.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-22",
-          "dateModified": "2026-12-28",
+          "dateModified": "2027-01-01",
           "creativeWorkStatus": "Published",
-          "about": [{"@type": "Thing", "name": "メタ認知"}, {"@type": "Thing", "name": "視点取得"}],
+          "about": [{"@type": "Thing", "name": "メタ認知"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -94,45 +97,45 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="metacognition.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="metacognition-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「メタ認知とは」のページです（随時更新中・ベータ版）。メタ認知とは何か。フラベルの定義（認知についての認知）から始め、メタ認知の芯にある自己の対象化（その中から見ていたものが、対象として見えるようになること）と、他者視点取得（相手の立場から見ること）を分けて並べる。ミードの、他者の態度を取って自分を対象にする、という見方から、二つが混ざりやすい理由を見て、他者の視点を取ることが、発達の段階によって成長にも停滞にもなる、という pjdhiro の見方を置く。</p>
+        <p>これは「メタ認知とは」のページです（随時更新中・ベータ版）。メタ認知とは、自分の考えや感情を対象として見ること。一旦の定義から始め、フラベルとキーガンの論、語の来歴、何の役に立つか、誤解されやすいところ、止観をやり方にする手順、発達の段階ごとの受け取られ方を、出典を確かめながら平易に解説する。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2027-01-01<br>
                 最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-03・<a href="https://github.com/uminomae/project-design-theory/blob/793557989180cf30ca0a80af15d0ae80d4716678/pd/knowledge/research/metacognition/READER-metacognition.md">ver. 1.010</a>／差分だけ：ChatGPT（GPT-6.2 Sol）・2026-12-21・<a href="https://github.com/uminomae/project-design-theory/compare/793557989180...85816ef78684">ver. 1.010→1.041 の変わった所</a>。そのあとに更新があります。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/metacognition/READER-metacognition.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>メタ認知とは <span class="reader-version" data-reader-version="1.052" title="版。直すたびに 0.001 上がります">ver. 1.052</span></h1>
+                <h1>メタ認知とは <span class="reader-version" data-reader-version="1.053" title="版。直すたびに 0.001 上がります">ver. 1.053</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="mc-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が出典を調べて答え、メタ認知という概念を解説しています。</p>
-<p>問い：自分を見ることと、相手の目で見ることは、同じ働きでしょうか。</p>
-<p>今のところの答え：自分を対象にする働きと相手の目で見る働きは別ですが、育つ道すじでは、相手の目を通って自分が見えるようになります。</p>
-<p>骨格：メタ認知を自分の中にあるものを対象にすることと置いて始め、他者視点取得との向きの違い、段階で成長にも停滞にもなること、よくある取り違えへと進みます。</p>
+<p>問い：メタ認知とは、何をすることでしょうか。</p>
+<p>今のところの答え：自分の考えや感情に気づき、それを対象として見ることです。</p>
+<p>骨格：一旦の定義から始め、これまでの言われ方、語の来歴、何の役に立つか、誤解されやすいところ、やり方、段階ごとの受け取られ方へと進みます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/metacognition.png" width="1200" height="630" alt="「メタ認知」のクラスの箱。性質の名は、芯・動き・効く範囲" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/metacognition.png" width="1200" height="630" alt="「メタ認知」のクラスの箱。性質の名は、どこまでできるか・見る対象。働きの名は、自分の考えや感情を対象として見る・気持ちに、名前を付ける" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
-<p>「メタ認知」は、自分を客観的に見る力として、よく勧められます。pjdhiro は、善いとされることが条件付きの正解である例に、メタ認知と他者視点取得を挙げていました（<a href="ldd-input.html#ldd-use-3">入力を整える</a>）。</p>
+<p>人は、怒りながら「自分はいま怒っている」と気づくことがあります。本を読みながら「分かったつもりでいた」と気づくこともあります。このように、自分の考えや感情に気づく働きを、メタ認知と呼びます。</p>
 
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>例えば　メタ認知は自己の対象化であり他者視点取得はとある自我の発達段階にとって成長を意味するが、その段階に到達している人は停滞を意味する。などの既存理論の効く範囲を特定していけますね。</p>
-</blockquote>
-
-<p class="reader-lead"><span class="reader-lead__label">問い</span>自分を見ることと、相手の目で見ることは、同じ働きなのでしょうか。</p>
+<p class="reader-lead"><span class="reader-lead__label">問い</span>メタ認知とは、何をすることなのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-自己の対象化と他者視点取得は、見分けられますが、切り離されてはいない、とこのページは読みます。メタ認知の芯は、自分が考えていること・感じていることを、考えの対象として見ることにあります。他者視点取得は、相手の立場に身を置いて、相手から見える物事を見る働きで、自己の対象化とは別の働きです。それでも二つは混ざりやすく、育つ道すじでは、相手の目を通って自分が見えるようになります。だから、他者の視点を取ることは、まだ自分を対象にできない段階の人には、自分を見る入口になります。いくつもの視点がすでに見えている人には、同じことが、今いるところにとどまる理由にもなりえます。
+メタ認知は、自分が考えていること・感じていることを、対象として見ることです。気づかないうちは、人は考えや感情の中から物事を見ています。気づくと、考えや感情そのものが見えるようになり、次にどうするかを選びやすくなります。
 </div>
 
 <details id="fig-metacognition-definition-props" data-peek hidden><summary>メタ認知のクラス図のプロパティ</summary>
@@ -141,13 +144,12 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「メタ認知」</li>
-<li>性質（属性）：「芯」「動き」「効く範囲」</li>
-<li>操作（やり方）：「気持ちに、名前を付ける」</li>
-<li>この概念を部分に持つもの（集約の全体）：「感情処理」（感情メタ認知の段）</li>
+<li>性質（属性）：「どこまでできるか」「見る対象」</li>
+<li>メソッド：「自分の考えや感情を対象として見る」「気持ちに、名前を付ける」</li>
 <li>つながり（関連）：「自我の発達段階」「止観」</li>
 <li>区別するもの：「他者視点取得」</li>
-<li>制約：「誰にとっても成長になる力と読まない」「他者の視点を、自分を指さす代わりと読まない」「周りの目に留まることを、メタ認知と読まない」</li>
 <li>下位の組（言い方）：「フラベル」「キーガンの主体と客体」「止観の指さし」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
 </ul>
@@ -156,9 +158,9 @@
 <p class="fig-title"><b>メタ認知のクラス図</b> <a class="info-i" href="#fig-metacognition-definition-props" aria-label="メタ認知のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-metacognition-definition" data-zoom data-zoom-title="メタ認知のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 714" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「メタ認知」を一つのクラスとして描き、対象として見る芯・対象になる動き・効く範囲の三つの属性と、フラベル・キーガン・止観と一旦の定義を並べた言い方の下位、他者視点取得との区別、自我の発達段階・止観への線、感情処理の部分（感情メタ認知の段）であること、三つの制約を添えた図。">
-<rect width="1440" height="714" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="273" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 671" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「メタ認知」のクラスがあります。性質は、「どこまでできるか」（自我の発達段階の一つや、できること（感情に名前を付ける、など）で表す）、「見る対象」（自分の考えや感情）です。メソッドは、「自分の考えや感情を対象として見る」（止観をやり方にして、その中から見ていた考えや感情を、眺められるものとして見る）、「気持ちに、名前を付ける」です。下位の組「言い方」に、「フラベル」「キーガンの主体と客体」「止観の指さし」が並びます。つながりの線が、「自我の発達段階」（何を対象にできるかが段階で違う）、「止観」（心で指さしていく）へ伸びます。区別の線が、「他者視点取得」（相手から見える物事を見る）へ伸びます。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="671" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="411" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">メタ認知</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -166,68 +168,81 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="558.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">芯 = 自分の考えや感情を対象として見る</text>
-<text x="558.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">動き = 中から見ていたものが対象になる</text>
-<text x="558.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">効く範囲 = 他者の視点を取ることは段階で成長にも停滞にもなり</text>
-<text x="558.0" y="300" font-size="19" text-anchor="start" fill="#0f172a">うる（pjdhiro の見方）</text>
-<line x1="540.0" y1="314" x2="1140.0" y2="314" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#やり方" aria-label="やり方「気持ちに、名前を付ける」の章へ"><title>やり方「気持ちに、名前を付ける」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="321" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">気持ちに、名前を付ける()</text>
+<rect x="541.5" y="324" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="348" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="541.5" y="485" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="509" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<a class="uml-link" href="#メタ認知は自分の中にあるものを対象にすること" aria-label="性質「どこまでできるか」の章へ"><title>性質「どこまでできるか」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">どこまでできるか = 自我の発達段階の一つや、できること（感情</text>
+<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">に名前を付ける、など）で表す</text>
 </a>
-<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
-<rect x="20" y="98.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="131.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
-<path transform="translate(210 102.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<a class="uml-link" href="#メタ認知は自分の中にあるものを対象にすること" aria-label="性質「見る対象」の章へ"><title>性質「見る対象」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="265" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">見る対象 = 自分の考えや感情</text>
 </a>
-<text x="256" y="117.0" font-size="15" text-anchor="start" fill="#334155">感情メタ認知の段として持つ</text>
-<polyline points="254,124.0 476,124.0 540.0,124.0" fill="none" stroke="#15803d" stroke-width="2"/><path d="M230,124.0 L242,116.0 L254,124.0 L242,132.0 Z" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<line x1="540.0" y1="360" x2="1140.0" y2="360" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#メタ認知は自分の中にあるものを対象にすること" aria-label="メソッド「自分の考えや感情を対象として見る」の章へ"><title>メソッド「自分の考えや感情を対象として見る」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="367" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="401" font-size="19" text-anchor="start" fill="#0f172a">自分の考えや感情を対象として見る()</text>
+</a>
+<a class="uml-link" href="#やり方" aria-label="メソッド「気持ちに、名前を付ける」の章へ"><title>メソッド「気持ちに、名前を付ける」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="423" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="457" font-size="19" text-anchor="start" fill="#0f172a">気持ちに、名前を付ける()</text>
+</a>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
-<rect x="20" y="182.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="215.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<path transform="translate(210 186.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="201.0" font-size="15" text-anchor="start" fill="#334155">何を対象にできるかが段階で違う</text>
-<polyline points="230,208.0 476,208.0 540.0,208.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">何を対象にできるかが段階で違う</text>
+<polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="shikan.html" aria-label="止観のページへ"><title>止観のページへ</title>
-<rect x="20" y="266.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="299.0" font-size="20" text-anchor="middle" fill="#0f172a">止観</text>
-<path transform="translate(210 270.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">止観</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="285.0" font-size="15" text-anchor="start" fill="#334155">心で指さしていく</text>
-<polyline points="230,292.0 476,292.0 540.0,292.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="350.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="383.0" font-size="20" text-anchor="middle" fill="#0f172a">他者視点取得</text>
-<text x="256" y="369.0" font-size="13" text-anchor="start" fill="#334155">«区別» 相手から見える物事を見る</text>
-<polyline points="540.0,369 476,376.0 230,376.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,368.0 L230,376.0 L246.0,384.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<polyline points="840,450.0 840.0,399.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,383 L848.0,399.0 L832.0,399.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="442.0" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="570.0" y1="450.0" x2="1110.0" y2="450.0" stroke="#6d28d9" stroke-width="2"/>
-<line x1="570.0" y1="450.0" x2="570.0" y2="484.0" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#メタ認知は自分の中にあるものを対象にすること" aria-label="「フラベル」の章へ"><title>「フラベル」の章へ</title>
-<rect x="450.0" y="484.0" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="570.0" y="519.0" font-size="17" text-anchor="middle" fill="#0f172a">フラベル</text>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">心で指さしていく</text>
+<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">他者視点取得</text>
+<text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">«区別» 相手から見える物事を見る</text>
+<polyline points="540.0,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<line x1="840.0" y1="450.0" x2="840.0" y2="484.0" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#メタ認知は自分の中にあるものを対象にすること" aria-label="「キーガンの主体と客体」の章へ"><title>「キーガンの主体と客体」の章へ</title>
-<rect x="720.0" y="484.0" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="840.0" y="519.0" font-size="17" text-anchor="middle" fill="#0f172a">キーガンの主体と客体</text>
+<polyline points="1140.0,134 1155.0,134 1155.0,68 1179.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,68 L1179.0,76.0 L1179.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="1195.0" y="120" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<line x1="1110.0" y1="450.0" x2="1110.0" y2="484.0" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#メタ認知は自分の中にあるものを対象にすること" aria-label="「止観の指さし」の章へ"><title>「止観の指さし」の章へ</title>
-<rect x="990.0" y="484.0" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1110.0" y="519.0" font-size="17" text-anchor="middle" fill="#0f172a">止観の指さし</text>
+<polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="840,557 840.0,537.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,521 L848.0,537.0 L832.0,537.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="549" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="570.0" y1="557" x2="1110.0" y2="557" stroke="#6d28d9" stroke-width="2"/>
+<line x1="570.0" y1="557" x2="570.0" y2="591" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#メタ認知はこれまでどう言われてきたか" aria-label="「フラベル」の章へ"><title>「フラベル」の章へ</title>
+<rect x="450.0" y="591" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="570.0" y="626" font-size="17" text-anchor="middle" fill="#0f172a">フラベル</text>
 </a>
-<path class="uml-link__edge" d="M20 574.0H1408L1420 586.0V694.0H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 574.0V586.0H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="608.0" font-size="17" text-anchor="start" fill="#0f172a">{誰にとっても成長になる力と読まない}</text>
-<text x="36" y="640.0" font-size="17" text-anchor="start" fill="#0f172a">{他者の視点を、自分を指さす代わりと読まない}</text>
-<text x="36" y="672.0" font-size="17" text-anchor="start" fill="#0f172a">{周りの目に留まることを、メタ認知と読まない}</text>
-<polyline points="1140.0,363 1432,363 1432,634.0 1420,634.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<line x1="840.0" y1="557" x2="840.0" y2="591" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#メタ認知はこれまでどう言われてきたか" aria-label="「キーガンの主体と客体」の章へ"><title>「キーガンの主体と客体」の章へ</title>
+<rect x="720.0" y="591" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="626" font-size="17" text-anchor="middle" fill="#0f172a">キーガンの主体と客体</text>
+</a>
+<line x1="1110.0" y1="557" x2="1110.0" y2="591" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#メタ認知はこれまでどう言われてきたか" aria-label="「止観の指さし」の章へ"><title>「止観の指さし」の章へ</title>
+<rect x="990.0" y="591" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1110.0" y="626" font-size="17" text-anchor="middle" fill="#0f172a">止観の指さし</text>
+</a>
 </svg>
 <figcaption>メタ認知を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
 
-<details class="acc"><summary>要点 — 語の定義・混ざる理由・効く範囲</summary>
+<details class="acc"><summary>要点 — 元の語と、このページの範囲</summary>
 
 <div class="tablefit cols-2">
 
@@ -240,24 +255,20 @@
 </thead>
 <tbody>
 <tr>
-<td data-label="項目">メタ認知</td>
-<td data-label="中身">認知の現象についての知識と認知（フラベル 1979。自分の認知に限らず、人一般・課題・方略についての知識も入る）。このページは、そのうち自分が考えていること・感じていることを対象として見る働きに注目する</td>
+<td data-label="項目">元の語</td>
+<td data-label="中身">metacognition。「メタ」は「〜についての」にあたり、語の全体で「認知についての認知」になる（Claude の説明）</td>
 </tr>
 <tr>
-<td data-label="項目">自己の対象化</td>
-<td data-label="中身">その中から見ていて見えなかったものが、対象として見えるようになること（キーガンの主体と客体）</td>
+<td data-label="項目">広い意味</td>
+<td data-label="中身">認知（覚える・分かる・考えるなどの頭の働き）についての知識と認知（フラベル 1979）</td>
 </tr>
 <tr>
-<td data-label="項目">他者視点取得</td>
-<td data-label="中身">相手の立場に身を置き、相手から物事がどう見えるかを見ようとすること（デイヴィス 1980 の尺度が測るもの）</td>
+<td data-label="項目">このページの範囲</td>
+<td data-label="中身">そのうち、自分の考えに向く働きを取り、自分の感情にも広げる。感情に広げるのは、フラベルではなくこのページ</td>
 </tr>
 <tr>
-<td data-label="項目">混ざる理由</td>
-<td data-label="中身">人は、自分に向けられた他者の態度を取ることで、自分を対象にできるようになる（ミード 1934）。二つが混ざるのはそのためではないか、がこのページの仮説</td>
-</tr>
-<tr>
-<td data-label="項目">効く範囲</td>
-<td data-label="中身">他者の視点を取ることは、ある段階には成長、その段階にすでに到達している人には停滞にもなる（pjdhiro の見方）</td>
+<td data-label="項目">やり方</td>
+<td data-label="中身"><a href="shikan.html">止観</a>（自分の中を観ていく修行）、気持ちに名前を付ける</td>
 </tr>
 </tbody>
 </table></div>
@@ -269,12 +280,68 @@
 <details class="sec" id="メタ認知は自分の中にあるものを対象にすること" open><summary><h2 class="sec-h2">メタ認知は、自分の中にあるものを対象にすること</h2></summary><div class="secbody">
 
 
-<p><a id="mc-definition"></a>発達心理学者のフラベルは、1979 年の論文を、子どもが自分の記憶をどれだけ見張れるかの研究から書き起こしています。そのうえで、こうした課題の結果から、幼い子どもは、認知の現象についての知識と認知、つまりメタ認知が限られていて、自分の記憶や理解を見張ることも比較的少ないことが示唆されてきた、と書きました。フラベルのメタ認知は、自分の認知だけでなく、人一般の認知や課題・方略についての知識も含む広い語です。考えることそのものを、もう一段上から見る働き、という意味で「メタ」と呼ばれます。</p>
-<p><a id="mc-self-object"></a>pjdhiro の言う自己の対象化を、発達の研究は、主体と客体の語で書いてきました。キーガンは、客体とは、私たちが眺め、責任を持ち、振り返り、扱える物事で、主体とは、私たちがそれに動かされ、それと一体になっていて、その影響の下にある物事だ、と書きます。私たちは客体を「持って」いて、主体で「ある」、とも書きます。そのうえでキーガンは、発達を、知ることの中で主体だったものが、少しずつ客体になっていく過程として見ます。</p>
-<p>たとえば、怒っているとき、人は怒りの中から物事を見ていて、怒りそのものは見えていません。あとで「さっきは怒っていた」と言えたとき、怒りは対象になっています。考えや価値観も同じで、その中から見ているあいだは見えず、対象になったときに見えるようになります。段階ごとに何が対象として見えるようになるかは、<a href="developmental-stages.html#何を対象にできるかできないか">自我の発達段階とは</a>の表に並べています（キーガンの表ではなく、オファロンとバルタの段階の記述をもとに、クック＝グロイターの記述も使って、このサイトで整理した表です）。</p>
+<p><a id="mc-definition"></a>このページは、メタ認知を、一旦次のように置きます。</p>
+<p><strong>メタ認知は、自分の考えや感情を、対象として見ることです。</strong></p>
+<p><a id="mc-self-object"></a>「対象として見る」は、その中から見ていたものを、眺められるものとして見ることです。たとえば、相手が間違っていると思い込んでいるあいだ、その思い込みは見えません。「相手が間違っている、と私は思っている」と気づいたとき、思い込みは対象になっています。</p>
+</div></details><details class="sec" id="メタ認知はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">メタ認知は、これまでどう言われてきたか</h2></summary><div class="secbody">
+
+
+<p><a id="mc-sayings"></a>近いことを、別の言葉で書いた論があります。名を押すと、解説が開きます。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>論</th>
+<th>書かれていること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="論"><a href="#mc-flavell">フラベル</a>（心理学・1979）</td>
+<td data-label="書かれていること">認知（覚える・分かる・考えるなどの頭の働き）についての知識と認知</td>
+</tr>
+<tr>
+<td data-label="論"><a href="#mc-baker">ベイカーとブラウン</a>（読むことの心理学・1980）</td>
+<td data-label="書かれていること">分かっていないことに気づいて、読む速さを落とし、手を打つ</td>
+</tr>
+<tr>
+<td data-label="論"><a href="#mc-kegan">キーガンの主体と客体</a>（発達心理学・2000）</td>
+<td data-label="書かれていること">自分がそれと一体だったもの（主体）が、眺めて扱えるもの（客体）になる</td>
+</tr>
+<tr>
+<td data-label="論"><a href="#mc-pjdhiro">pjdhiro の止観</a>（自分の中を観ていく修行）</td>
+<td data-label="書かれていること">自分の中に湧いたものを、心で指さしていく</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>何が対象として見えるかは、人の育ちの段階でも変わります（<a href="developmental-stages.html#何を対象にできるかできないか">自我の発達段階とは</a>）。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">どこまでできるか → 自我の発達段階</span></p>
+
+<details class="acc"><summary>詳しく — 認知についての知識と認知（フラベル）</summary>
+
+<p><a id="mc-flavell"></a>発達心理学者のフラベルは、1979 年の論文を、子どもが自分の記憶をどれだけ見張れるかの研究から書き起こしています。そのうえで、こうした課題の結果から、幼い子どもは、認知の現象についての知識と認知、つまりメタ認知が限られていて、自分の記憶や理解を見張ることも比較的少ないことが示唆されてきた、と書きました。フラベルのメタ認知は、自分の認知だけでなく、人一般の認知や課題・方略についての知識も含む広い語です。このページは、そのうち、自分の考えに向く働きを取り、同じ見方を感情にも当てます。感情に当てるのは、フラベルではなく、このページです。</p>
+<p>フラベルが挙げる例は、身近なものです。自分は綴りより算数が得意だ、と思っていること。相手の言ったことが分かっていない、と急に感じること（p.906）。</p>
+</details>
+
+<details class="acc"><summary>詳しく — つまずきが、気づくきっかけになる（ベイカーとブラウン）</summary>
+
+<p><a id="mc-baker"></a>心理学者のベイカーとブラウンは、1980 年の報告で、読むときのメタ認知を、自分が分かっているかどうかを見張る働きから説明しました。慣れた読み手にとって、この見張りは、ふだんは意識に上りません。二人はブラウンの区別を引き、慣れた読み手は自動操縦のように読み進めていて、きっかけになる出来事が、分かっていないことを知らせる、と書きます（p.9）。</p>
+<p>きっかけの例は、二つ挙がっています。こうだろうと思っていたことが、外れそうだと気づいたとき。知らない概念が、放っておけないほど続いたとき。すると読み手は、読む速さを落とし、分からない所をはっきりさせることに、時間と手間を回します（p.10）。</p>
+<p>二人が書いているのは、本を読む場面です。</p>
+</details>
+
+<details class="acc"><summary>詳しく — 主体だったものが、客体になる（キーガン）</summary>
+
+<p><a id="mc-kegan"></a>pjdhiro の言う自己の対象化に近い動きを、発達の研究は、主体と客体の語で書いてきた、とこのページは読みます。キーガンは、客体とは、私たちが眺め、責任を持ち、振り返り、扱える物事で、主体とは、私たちがそれに動かされ、それと一体になっていて、その影響の下にある物事だ、と書きます。私たちは客体を「持って」いて、主体で「ある」、とも書きます。そのうえでキーガンは、発達を、知ることの中で主体だったものが、少しずつ客体になっていく過程として見ます。</p>
+<p>考えや価値観も同じで、その中から見ているあいだは見えず、対象になったときに見えるようになります。段階ごとに何が対象として見えるようになるかは、<a href="developmental-stages.html#何を対象にできるかできないか">自我の発達段階とは</a>の表に並べています（キーガンの表ではなく、オファロンとバルタの段階の記述をもとに、クック＝グロイターの記述も使って、このサイトで整理した表です）。</p>
+</details>
+
 <details class="acc"><summary>詳しく — pjdhiro が止観で説明するメタ認知</summary>
 
-<p>pjdhiro は、メタ認知を、止観（自分の中を観ていく修行。「<a href="shikan.html">止観とは</a>」）を例に、次のように説明しています（<a href="gravity-love.html#gl-shikan">愛は、重力に似ていないか</a>）。</p>
+<p><a id="mc-pjdhiro"></a>pjdhiro は、メタ認知を、止観（自分の中を観ていく修行。「<a href="shikan.html">止観とは</a>」）を例に、次のように説明しています（<a href="gravity-love.html#gl-shikan">愛は、重力に似ていないか</a>）。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>メタ認知とは、自分を分けていく作業でもあるはずです。止観して、自分の中を対象として指さすように観ていくと、最後に観察する私が残る。それすらも観ようとするところから、観る私と観られる私が同じになる。分けられなくなる。</p>
 </blockquote>
@@ -283,15 +350,71 @@
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>湧いた思いや感情や思考、認知した音や映像など、キャッチしてはオブジェクトとして対象化していく作業です。認知した音や映像などの感覚的な刺激は対象化というよりは、キャッチした私を眺める感じですね。そのまま感じ、感じてる私がいることを確認する。オブジェクト化するとか難しいことではなく、心で指さしていく。</p>
 </blockquote>
-<p>日々の止観で、湧いたものを一つずつ心で指さすことは、キーガンが段階（意味の発達段階）の移り変わりとして書く、主体が客体になる動きのたとえとして読める、とこのページは読みます。似ているのは、それまでその中から見ていたものと、距離を取って関われるようになるところです。キーガンの書く移り変わりは、他者の視点や期待との関わりの中でも起き、相手の目を借りないことを条件にはしていません。止観の「自分で指さす」は、pjdhiro の実践の説明です。</p>
+<p>日々の止観で、湧いたものを一つずつ心で指さすことは、キーガンが段階（意味の発達段階）の移り変わりとして書く、主体が客体になる動きのたとえとして読める、とこのページは読みます。似ているのは、それまでその中から見ていたものと、距離を取って関われるようになるところです。</p>
+</details>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">自分の考えや感情を対象として見る() → 止観</span></p>
+
+<details class="acc"><summary>出典</summary>
+
+<p>出典：Flavell (1979) "<a href="https://doi.org/10.1037/0003-066X.34.10.906">Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry</a>", <em>American Psychologist</em> 34(10):906–911（ジョージア大学の授業の頁に置かれた<a href="https://jwilson.coe.uga.edu/emat7050/Students/Wilson/Flavell%20(1979).pdf">誌面の走査</a>で本文照合済。p.906 の「young children are quite limited in their knowledge and cognition about cognitive phenomena, or in their metacognition」）。／Kegan (2000) "What 'form' transforms? A constructive-developmental approach to transformative learning", Mezirow &amp; Associates <em>Learning as Transformation</em>, Jossey-Bass（Illeris (ed.) (2009) <em>Contemporary Theories of Learning</em>, Routledge の第 3 章の再録で本文照合済。再録は、章の頭の紹介に「a slightly abridged version」とあるとおり、少し縮めた版。バース大学の教員の頁に置かれていた本の写しの <a href="https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf">Wayback の記録</a>〔2025 年 1 月 21 日〕。再録の版の p.45 の「That which is "object" we can look at, take responsibility for, reflect upon, exercise control over」「That which is "subject" we are run by, identified with, fused with, at the effect of」「We "have" object; we "are" subject」と、発達を「what was "subject" in our knowing becomes "object"」の過程とする段。2000 年の初出の版の頁は確かめていない）。／Baker &amp; Brown (1980) "<a href="https://files.eric.ed.gov/fulltext/ED195932.pdf">Metacognitive Skills and Reading</a>", Technical Report No. 188, Center for the Study of Reading, University of Illinois（ERIC ED195932。報告書の走査で本文照合済。p.9 の「proceed merrily on automatic pilot, until a triggering event alerts him to a comprehension failure」と、p.10 のきっかけの二つの例）。</p>
+</details>
+
+</div></details><details class="sec" id="メタ認知という語はどこから来たか" open><summary><h2 class="sec-h2">メタ認知という語は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p><a id="mc-origin"></a>メタ認知は、英語の metacognition を日本語にした語です。英語では、先に「メタ記憶」（metamemory）という語が作られました。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>年</th>
+<th>語の動き</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="年">1971</td>
+<td data-label="語の動き">フラベルが、記憶の発達の研究で「メタ記憶」という名を付ける</td>
+</tr>
+<tr>
+<td data-label="年">1975</td>
+<td data-label="語の動き">フラベルとウェルマンが、メタ記憶を、記憶についての知識と気づきと説明する。名は「メタ言語」（metalanguage）にならって付けた、と書く</td>
+</tr>
+<tr>
+<td data-label="年">1976</td>
+<td data-label="語の動き">フラベルが、メタ認知を、自分の認知の過程やその結果などについての知識、と書く。例の一つは、B より A を学ぶのに手こずっている、と気づくこと</td>
+</tr>
+<tr>
+<td data-label="年">1977</td>
+<td data-label="語の動き">ブラウンが、「メタ」の付く語が増えて戸惑う人に共感する、と書く。語を足すわけは、認知そのものから、自分の認知についての知識へ、重心が移ったことに置く</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>メタ言語は、言葉について語るための言葉です。同じ形で、記憶についての知識がメタ記憶になり、認知についての知識がメタ認知になった、と読めます。ブラウンは、メタ認知の領域は見かけほど新しくない、とも書いています。勉強のしかたとして、前から扱われてきたことと似ているからです。</p>
+<p>🚧 日本語の「メタ認知」を、いつ、だれが使い始めたかは、まだ確かめていません。</p>
+<details class="acc"><summary>詳しく — 「メタ」の元の意味</summary>
+
+<p>ギリシャ語の meta には「あとに」の意味があります。アリストテレスの『形而上学』（The Metaphysics）の名は、『自然学』のあとに置かれたことから付きました。それが、自然を超えたものの学、と受け取られ、「メタ」は、もとの学問より根本の問題を扱う学問に付くようになりました。1940 年ごろからは、メタ言語のように、基本の原理を扱うことを示すのにも広く使われた、とアロンソンは書いています。</p>
 </details>
 
 <details class="acc"><summary>出典</summary>
 
-<p>出典：Flavell (1979) "<a href="https://doi.org/10.1037/0003-066X.34.10.906">Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry</a>", <em>American Psychologist</em> 34(10):906–911（ジョージア大学の授業の頁に置かれた<a href="https://jwilson.coe.uga.edu/emat7050/Students/Wilson/Flavell%20(1979).pdf">誌面の走査</a>で本文照合済。p.906 の「young children are quite limited in their knowledge and cognition about cognitive phenomena, or in their metacognition」）。／Kegan (2000) "What 'form' transforms? A constructive-developmental approach to transformative learning", Mezirow &amp; Associates <em>Learning as Transformation</em>, Jossey-Bass（Illeris (ed.) (2009) <em>Contemporary Theories of Learning</em>, Routledge の第 3 章の再録で本文照合済。再録は、章の頭の紹介に「a slightly abridged version」とあるとおり、少し縮めた版。バース大学の教員の頁に置かれていた本の写しの <a href="https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf">Wayback の記録</a>〔2025 年 1 月 21 日〕。再録の版の p.45 の「That which is "object" we can look at, take responsibility for, reflect upon, exercise control over」「That which is "subject" we are run by, identified with, fused with, at the effect of」「We "have" object; we "are" subject」と、発達を「what was "subject" in our knowing becomes "object"」の過程とする段。2000 年の初出の版の頁は確かめていない）。</p>
+<p>出典：Flavell &amp; Wellman (1975) "<a href="https://files.eric.ed.gov/fulltext/ED115405.pdf">Metamemory</a>"、アメリカ心理学会の大会の発表（ERIC ED115405。原稿の走査で本文照合済。p.4 の「One of us has christened it "metamemory" (Flavell, 1971a), in analogy with "metalanguage."」）。／Brown (1977) "<a href="https://files.eric.ed.gov/fulltext/ED146562.pdf">Knowing when, where, and how to remember: A problem of metacognition</a>", Technical Report No. 47, University of Illinois（ERIC ED146562。走査で本文照合済。pp.3–5）。／Aronson (2002) "<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1122956/">Meta-</a>", <em>BMJ</em> 324:1022（本文照合済）。1971 年の行は 1975 年の発表から、1976 年の行はブラウンの引用（フラベル 1976, p.232）から取りました。1971 年と 1976 年の原典は読めていないので、1976 年が最初の用例かどうかは、ここでは決めていません。訳は Claude です。</p>
 </details>
 
-<details class="ps-sub" id="mc-labeling" open data-peek-title="感情に名前を付ける、どこまで細かく見分ける（メタ認知とは）"><summary>感情に名前を付ける、どこまで細かく見分ける</summary>
+</div></details><details class="sec" id="メタ認知は何の役に立つか" open><summary><h2 class="sec-h2">メタ認知は、何の役に立つか</h2></summary><div class="secbody">
+
+
+<p><a id="mc-use"></a>気づくと、次にすることを選びやすくなります。</p>
+<ul>
+<li><strong>考えに気づく</strong>：明日の試験に通るほどには、教科書のある章がまだ分かっていないと気づけば、もう一度読める（フラベル 1979, pp.908–909 の例）。</li>
+<li><strong>感情に気づく</strong>：嫌な気分が、怒りなのか不安なのかを見分けられると、次の手を選びやすい。感情を言葉で見分けることは、その場面と、取りうる行動についての情報になる、とカシュダンたちは書いている（2015, p.10）。</li>
+</ul>
+<details class="ps-sub" id="mc-labeling" data-peek-title="感情に名前を付ける、どこまで細かく見分ける（メタ認知とは）"><summary>感情に名前を付ける、どこまで細かく見分ける</summary>
 
 <p>「<a href="emotional-processing.html#感情メタ認知">感情処理とは</a>」は、感情を外から観る段を、感情メタ認知と呼んでいます。ここでは、その段を研究がどう調べてきたかを見ます。</p>
 <p><strong>感情に名前を付けると、何が起きるか</strong><br>自分の中にあるものを対象として見ることの一つに、いま感じている感情に、言葉で名前を付けることがあります。心理学では、これを感情のラベリング（affect labeling）と呼んで調べてきました。この語は、自分の感情に名前を付けることのほかに、写真の人の表情など、感情を呼ぶものに名前を付けることも含みます。</p>
@@ -300,7 +423,7 @@
 <p>ただし、名前を付けることに手間がかからないわけではありません。体の中の感じや目の前のものを、言葉という記号に置き換えるからです。あとになってからだけ効き目が出た研究のほとんどは、参加者が自分で言葉を探して名前を付ける形で、その場ではつらさが一時強まった例もその形だった、とも二人は書いています。なぜそう分かれるのかは、まだ確かめられていない、とも書いています。</p>
 <p><strong>どこまで細かく見分けられるか</strong><br>同じ嫌な気分でも、怒りなのか、不安なのか、恥ずかしさなのか、悔いなのかを分けられる人と、ひとまとめにする人がいます。この見分けの細かさを、心理学では感情の分化（emotion differentiation）、または感情の粒度（emotional granularity）と呼んできました。</p>
 <p>カシュダンとバレットとマクナイトは 2015 年の総説で、感情の分化を、感じていることを細かく区別して言葉にする技能と書いています。見分けの細かい人は、場面ごとに違う言葉で感情を書き表します。細かくない人は、いくつもの言葉を、少しの大まかな気分だけに使います。</p>
-<p>三人は、強いつらさのさなかでも、見分けの細かい人は、深酒や攻撃や自分を傷つけるような、場当たりのやり方に頼りにくい、とまとめています。感情の言葉を増やし、場面に合わせて使う練習が効くという、予備的な証拠がある、とも書いています。この技能は、まわりの人が感情の言葉を使うのを聞いて、育つうちに自然に身につくので、見落とされやすい、とも書いています。</p>
+<p>三人は、強いつらさのさなかでも、見分けの細かい人は、深酒や攻撃や自分を傷つけるような、自分に合わないやり方に頼りにくい、とまとめています。感情の言葉を増やし、場面に合わせて使う練習が効くという、予備的な証拠がある、とも書いています。この技能は、親が日々の会話で感情の言葉を使うなかで、育つうちに自然に身につくので、見落とされやすい、とも書いています。</p>
 <p>なぜ効くのかは、まだ分かっていない、と三人は書いています。推測として挙げているのは、見分けの細かい人は、湧いてきた感情や体の感じに注意を占められず、そこから少し距離を取れるのではないか、ということです。感情の言葉は、感情を組み立てる概念とつながっている、とも三人は見ています。感情を脳が組み立てる、というバレットの考えは「<a href="emotion-history.html#emo-constructed">感情とは：感情は、どう言われてきたか</a>」にあります。</p>
 <details class="acc"><summary>詳しく — 原文の鍵の文</summary>
 
@@ -352,49 +475,63 @@
 
 </details>
 
-</div></details><details class="sec" id="自己の対象化と他者視点取得は向きの違う働き" open><summary><h2 class="sec-h2">自己の対象化と他者視点取得は、向きの違う働き</h2></summary><div class="secbody">
+</div></details><details class="sec" id="誤解されやすいところ" open><summary><h2 class="sec-h2">誤解されやすいところ</h2></summary><div class="secbody">
 
 
-<p><a id="mc-perspective"></a>自分を客観的に見る、と言うとき、もう一つ並べて語られるのが、相手の立場に立って見ることです。心理学では、視点取得（perspective taking）と呼ばれます。心理学者のデイヴィスは、1980 年に、共感を四つの面から測る尺度を作り、その一つの視点取得の尺度を、ほかの人の視点を自分から取り、相手の側から物事を見ようとすることを測るもの、と書きました。</p>
-<p>視点取得で見ようとするのは、相手から見た物事です。そこには、相手から見た自分も入りえます（デイヴィスの尺度の項目が聞くのは、相手の側から物事を見ようとすることまでです）。自分の中に湧いたものを自分で指さす自己の対象化とは、向きが違います。視点取得は、自分が相手と同じ気持ちになることとも分けられてきました。共感との区別は、<a href="empathy.html#em-tom">共感とは</a>の「相手の心を推し量る、心の理論と視点取得」の章に書いています。</p>
-<p>それでも二つが一つのように語られやすいのは、育つ道すじの中で、二つが重なっているからではないか、というのがこのページの仮説です。社会学者のミードは、人は、自分に向けられたほかの人の態度を取ることで、はじめて自分を対象にできる、と書きました。相手の目を借りて、自分が見えはじめる、ということです。二つの働きは、見分けられますが、切り離されてはいません。</p>
-<details class="acc"><summary>詳しく — 二つは、なぜ混ざるのか（ミード）</summary>
+<p><a id="mc-confusion"></a>上の定義に照らすと、次の三つはメタ認知とは別のことです。</p>
+<ul>
+<li><strong>考えや感情を消すこと</strong>：消えなくてよい。怒りが残っていても、「いま怒っている」と気づいていれば、怒りを対象として見ている。</li>
+<li><strong>自分を責めること</strong>：「また怒った、だめな自分だ」と裁くのは、もう一つの考えである。その考えに気づくことが、メタ認知にあたる。</li>
+<li><a id="mc-perspective"></a><strong>相手の立場に立って物事を見ること（他者視点取得）</strong>：見ているのは相手の見え方で、自分の考えや感情ではない。</li>
+</ul>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
 
-<p><a id="mc-mead"></a>社会学者のミードは、1934 年に出た講義録『精神・自我・社会』で、自己がどう生まれるかを、こう書いています。人は、自分を直接に経験するのでなく、同じ集団のほかの人の立場から、あるいは集団の全体の立場から、間接に経験する。人は、自分を主体として経験するのでなく、まず、ほかの人が自分にとって対象であるのと同じように、自分にとっての対象になる。そして、自分が対象になるのは、自分に向けられたほかの人の態度を、自分で取ることによってだけだ、と。ミードは、個人に自己のまとまりを与える、組織された共同体や集団を、一般化された他者（the generalized other）と呼び、その態度を、共同体の全体の態度だと書きました。</p>
-<p>ミードの書き方では、自分を対象にすることは、他者の視点を取ることを通って起きます。人は、相手の目を借りて、はじめて自分を見られるようになる、ということです。だから、自分を見ることと、相手の目で見ることは、育ちの始まりのところでは、一つの動きのように重なっています。</p>
-<p>ただし、相手の目を借りて見えた自分は、相手から見た自分です。その見え方そのものも、まだその中にいて、対象になっていないことがあります。キーガンの語を当てると、相手の目が主体のまま残っている状態、と言えそうです。相手の目で見た自分を、さらに自分で指さすことができたとき、自己の対象化がもう一段進む、とこのページは仮に置きます。</p>
-<p>出典：Mead (1934) <em>Mind, Self, and Society</em>, University of Chicago Press（ブロック大学の Mead Project の文字起こしで本文照合済。頁は文字起こしに入っている本の頁の印による。「The Self and the Organism」の章の p.138 は <a href="https://web.archive.org/web/20230324170239/https://brocku.ca/MeadProject/Mead/pubs2/mindself/Mead_1934_18.html">Wayback の記録</a>〔2023 年 3 月 24 日〕で、「The individual experiences himself as such, not directly, but only indirectly, from the particular standpoints of other individual members of the same social group」「he becomes an object to himself only by taking the attitudes of other individuals toward himself」。「Play, the Game, and the Generalized Other」の章の p.154 は <a href="https://web.archive.org/web/20261005153911/https://brocku.ca/MeadProject/Mead/pubs2/mindself/Mead_1934_20.html">Wayback の記録</a>〔2026 年 10 月 5 日〕で、「The organized community or social group which gives to the individual his unity of self may be called "the generalized other."」）。</p>
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
+
+<p><a id="mc-five"></a>メタ認知は、どのように生まれるのでしょうか。<a href="#mc-kegan">キーガンの主体と客体</a>と、<a href="#mc-baker">ベイカーとブラウンの、つまずきのきっかけ</a>の記述を、創造の5段階に並べてみます。</p>
+<p>Claude の見立て：メタ認知は「渦」に当たる、と読めるのではないか。考えや感情と一体になっていた自分と、眺められるようになった考えや感情とが出会う所から、現れるからです。</p>
+<ul>
+<li><strong>場</strong>：自分と、自分の考えや感情とが、まだ分かれて見えていません。考えずに、すらすらと進んでいます。</li>
+<li><strong>波</strong>：考えずに進めていたことが、つまずきで止まります。</li>
+<li><strong>縁</strong>：考えや感情と一体になって動かされている自分と、眺めて扱える物事になりかけた考えや感情とが、向かい合います。</li>
+<li><strong>渦</strong>：メタ認知は、自分の考えや感情を、対象として見ることです。</li>
+<li><strong>束</strong>：対象として見られるものが、少しずつ増えていきます。</li>
+</ul>
+<p>キーガンが書いたのは、年の単位で進む発達の話です。ベイカーとブラウンが書いたのは、本を読んでいる、その場の話です。時間の幅の違う二つを一つの流れに並べ、怒りに気づくような感情の場面にも同じ形を読んだのは、Claude です。</p>
+<details class="acc"><summary>出典 — 段を、どこから取ったか</summary>
+
+<ul>
+<li><strong>場</strong>：「<a href="#mc-kegan">主体だったものが、客体になる</a>」の段の、その中から見ているあいだは見えないこと。すらすらと進むようすは「<a href="#mc-baker">つまずきが、気づくきっかけになる</a>」の段。ベイカーとブラウン（1980）p.9</li>
+<li><strong>波</strong>：同じ「つまずきが、気づくきっかけになる」の段。pp.9–10</li>
+<li><strong>縁</strong>：「<a href="#mc-kegan">主体だったものが、客体になる</a>」の段。キーガン（2000）の再録の版 p.45</li>
+<li><strong>渦</strong>：<a href="#mc-definition">一旦の定義</a>の文</li>
+<li><strong>束</strong>：「主体だったものが、客体になる」の段の、少しずつ客体になっていく過程。キーガン（2000）の再録の版 p.45</li>
+</ul>
 </details>
 
-<details class="acc"><summary>出典</summary>
-
-<p>出典：Davis (1980) "A multidimensional approach to individual differences in empathy", <em>JSAS Catalog of Selected Documents in Psychology</em> 10:85（バレンシア大学の教員の頁に置かれた<a href="https://www.uv.es/friasnav/Davis_1980.pdf">著者の原稿の打ち直し</a>で本文照合済。要旨 p.2 の「the perspective-taking scale, contains items which assess spontaneous attempts to adopt the perspectives of other people and see things from their point of view」）。</p>
-</details>
-
-</div></details><details class="sec" id="同じ働きが段階で成長にも停滞にもなる" open><summary><h2 class="sec-h2">同じ働きが、段階で成長にも停滞にもなる</h2></summary><div class="secbody">
-
-
-<p><a id="mc-stages"></a>冒頭の pjdhiro の見方は、他者の視点を取ることが、ある段階には成長で、その段階に到達している人には停滞だ、というものでした。前の章で見た、相手の目を借りて自分が見えはじめる、という書き方を当てると、この見方は次のように読めます。</p>
-<p>自分をまだ対象にできない人にとって、他者の視点を取ることは、自分を見る入口です。相手の目を借りて、自分が見えはじめます。けれども、他者の視点をすでにいくつも取れる人にとって、さらに他者の視点を取ることは、相手の目の中にとどまり、自分で自分を指さす一歩を遠ざけることにもなりえます。発達の研究にも、多元的な見方を重んじる人が集まる会議では、誰の声も等しく尊重しようとするあまり、集団として決められなくなることがある、という記述があります（クック＝グロイター 2013）。その記述と、段階ごとの他者の見方の扱いは、<a href="developmental-stages.html#ds-growth">自我の発達段階とは</a>の「理論や常識の効く範囲も、段階で変わる」の章に並べています。</p>
-<p>pjdhiro は、精神が育つために大切なことを、二つ挙げています（<a href="defense-mechanisms.html#ldd-holding">心理的防衛機制とは</a>）。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>認知行動療法や止観やメタ認知のような心に指差しするような能動的なことと、共感や信頼関係のような防衛を解くような状況にあることの 2 点が精神成長に大切だと思っています。その二つだけで良いと思うほどに。</p>
-</blockquote>
-<p>自分を指さすことと、相手との関わりの中で守りがゆるむことは、別の働きとして挙がっています。どちらかでもう一方の代わりをさせない、という読みが、この二つの並べ方から立ちます。他者の視点を取ることは、相手との関わりの側の働きで、自分を指さすことの代わりにはなりません。</p>
-</div></details><details class="sec" id="よくある取り違え" open><summary><h2 class="sec-h2">よくある取り違え</h2></summary><div class="secbody">
-
-
-<p><a id="mc-confusion"></a>メタ認知の解説の中で、二つの働きが一つの節に並ぶ型は、よく見かけます。たとえば、メタ認知を「自分が考えていること・感じていることを客観的に把握すること」と定義したうえで、その鍛え方として、自分の傾向を振り返ることと並べて、「これを読んだ人はどう思うだろう」と考えながら書くことや、ほかの人を交えたグループで振り返ることが挙がる、という型です。</p>
-<p>この型の中では、自分を客観的に見ることと、相手の目で自分を見ることとが、同じ「客観視」の語でまとめられています。前の章で見たように、相手の目で自分を見ることは、まだ自分を対象にできない人には入口になります。けれども、周りからどう見えるかがすでに気になっている人に、この鍛え方を勧めると、周りの目の中にとどまることを、メタ認知を鍛えていることだと思えてしまうのではないでしょうか。取り違えは、良い言葉の数を数えても見えず、文章が人にどの働きを求めているかを見て、はじめて見えます。</p>
-<p>文章の弱いところから、その文章を支えている見方の全体を知る見方は、<a href="via-vulnerability.html">脆弱性から、全体を知る</a>に書いています。</p>
 </div></details><details class="sec" id="やり方" open><summary><h2 class="sec-h2">やり方</h2></summary><div class="secbody">
 
 
-<p>やり方だけを短く置きます。わけは、このページのほかの章にあります。文は、このページの中身から Claude が切り出した案です。</p>
+<ul>
+<li><strong>自分の考えや感情を対象として見る</strong>：その中から見ていた考えや感情を、眺められるものとして見る。</li>
+</ul>
+<p>このサイトでは、止観を、メタ認知のやり方と見ています。次の二つは、pjdhiro がしていることを Claude が手順に並べたもので、「<a href="shikan.html#やり方">止観とは</a>」と同じ中身です。</p>
+<p><strong><a href="shikan.html#howto-calm">心の動きを静める</a></strong>（止）</p>
+<ol><li>足裏が床に触れる感覚、呼吸とともに動く内臓、顔に触れる空気を、ただ感じます。</li><li>雑念が湧いたら、それを受け入れたうえで、意識を元に戻します。</li><li>いまの自分の状態を覚えておきます。心を無にする必要はありません。覚えた状態が、変化を見分ける基準になります。</li></ol>
+
+<p><strong><a href="shikan.html#howto-observe">ありのままに観る</a></strong>（観）</p>
+<ol><li>思考や感情が湧いたら、そのまま感じます。</li><li>湧いたものを、「ソレ」と心で指さします。</li><li>覚えておいた状態と比べて、何が変わったかを見ます。</li><li>感じている私がいることを、確認します。</li></ol>
+
+<p>湧いた気持ちに名前を付けるやり方もあります。自分で言葉を探して名前を付けると、その場ではつらさが一時強まることもあります（<a href="#mc-labeling">感情に名前を付ける研究</a>）。</p>
 <details class="ps-sub" id="howto-name" data-peek><summary>気持ちに、名前を付ける</summary><ol><li>湧いているものを、一語で言ってみます。「焦り」「面倒」のように、近い言葉でかまいません。</li><li>もう少し細かい言葉に替えられるかを見ます。「焦り」なら、間に合わない怖さか、早く認められたい気持ちかを比べます。</li><li>合う言葉が無ければ、名前を付けずに置いておきます。</li></ol><p><strong>手に残るもの</strong><br>いまの気持ちに近い、一語か二語。</p></details>
 
 </div></details><details class="sec" id="原典と読む順"><summary><h2 class="sec-h2">原典と、読む順</h2></summary><div class="secbody">
-<p><a id="mc-reading"></a>このページで読んだ文献を、自分で読むときの順と置き場を並べます。どれも、無料で読める写しがあります。</p>
+<p><a id="mc-reading"></a>どれも、無料で読める写しがあります。</p>
 <div class="tablefit cols-2">
 
 <div class="tablewrap"><table>
@@ -407,37 +544,96 @@
 <tbody>
 <tr>
 <td data-label="項目">1. メタ認知の始まりを読む</td>
-<td data-label="中身">フラベル 1979（<a href="https://jwilson.coe.uga.edu/emat7050/Students/Wilson/Flavell%20(1979).pdf">誌面の走査</a>）。6 頁の短い論文で、p.906 の書き出しに定義があります</td>
+<td data-label="中身">フラベル 1979（<a href="https://jwilson.coe.uga.edu/emat7050/Students/Wilson/Flavell%20(1979).pdf">誌面の走査</a>）。6 頁の短い論文で、p.906 の、研究の紹介のあとの段落に、メタ認知を言い換えた一句があります</td>
 </tr>
 <tr>
 <td data-label="項目">2. 主体と客体を読む</td>
 <td data-label="中身">キーガン 2000（再録の <a href="https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf">Wayback の記録</a>）の第 3 章、再録の版の p.45 前後</td>
 </tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p><a id="mc-stages"></a>メタ認知という語は、心の発達の段階によって、違う向きで受け取られうると推測できます。「自分を対象として見てみましょう」という同じ一言が、責められたことにも、身に付ける技術にも、ふだんのありようにも聞こえうる、ということです。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
 <tr>
-<td data-label="項目">3. 他者の態度と自己を読む</td>
-<td data-label="中身">ミード 1934 の「The Self and the Organism」（<a href="https://web.archive.org/web/20230324170239/https://brocku.ca/MeadProject/Mead/pubs2/mindself/Mead_1934_18.html">Wayback の記録</a>）と「Play, the Game, and the Generalized Other」（<a href="https://web.archive.org/web/20261005153911/https://brocku.ca/MeadProject/Mead/pubs2/mindself/Mead_1934_20.html">Wayback の記録</a>）</td>
+<th>段階</th>
+<th>根拠にした原典の記述（番号と見出し）</th>
+<th>メタ認知の受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-emo-1">6 気持ちを外へ投影する</a>（p.26）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a>（p.27）</li></ul></td>
+<td data-label="メタ認知の受け取られ方（推測）"><ul class="cell-list"><li>「自分を見てみて」と言われると、責められている、弱みを認めさせられる、と受け取られるのかもしれない</li><li>気持ちは自分の中でなく、相手のせいで起きたこととして見えるのかもしれない</li></ul></td>
 </tr>
 <tr>
-<td data-label="項目">4. 視点取得の測り方を読む</td>
-<td data-label="中身">デイヴィス 1980（<a href="https://www.uv.es/friasnav/Davis_1980.pdf">著者の原稿の打ち直し</a>）の要旨と尺度の項目</td>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-4">8 人に認められることにかかる値打ち</a>（p.34）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 否定的な気持ちを打ち消す</a>（p.33）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-2">11 「受け入れられる」気持ちを言う</a>（p.34）</li></ul></td>
+<td data-label="メタ認知の受け取られ方（推測）"><ul class="cell-list"><li>メタ認知は、みんなから浮いていないかを確かめることとして受け取られるのかもしれない</li><li>いてほしくない気持ちに気づくと、無かったことにするのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-self-1">2 自分を対象として見始める</a>（p.35）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 専門の知識で際立つ</a>（p.37）</li></ul></td>
+<td data-label="メタ認知の受け取られ方（推測）"><ul class="cell-list"><li>メタ認知は、正しく身に付ける技術として受け取られるのかもしれない</li><li>自分を見ているつもりで、自分について理屈で説明しているのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-self-1">4 自分の内を省みる</a>（p.45）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-2">7 気持ちや動機を目標に生かす</a>（p.49）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li></ul></td>
+<td data-label="メタ認知の受け取られ方（推測）"><ul class="cell-list"><li>メタ認知は、目標に届くために、自分の考え方のくせを見つけて直すこととして受け取られるのかもしれない</li><li>成果につながらない気づきは、後回しになるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-self-1">1 文化を見る側へ移る</a>（p.55）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-self-2">2 自分の信じることを吟味する</a>（p.55）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-2">11 気持ちと考えと体の感覚</a>（p.57）</li></ul></td>
+<td data-label="メタ認知の受け取られ方（推測）"><ul class="cell-list"><li>メタ認知は、自分の見方が、育った文化の中で形づくられたと気づくこととして受け取られるのかもしれない</li><li>考えだけでなく、体の感覚にも目が向くのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-self-1">4 広がった気づき</a>（p.64）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-1">14 両価的な気持ちは自然</a>（p.67）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">16 強い気持ちは手がかり</a>（p.69）</li></ul></td>
+<td data-label="メタ認知の受け取られ方（推測）"><ul class="cell-list"><li>メタ認知は、相反する気持ちを持つ自分を、そのまま見ていることとして受け取られるのかもしれない</li><li>強い気持ちを、自分を知る手がかりとして読むのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dismantle">18 建てたそばから崩す</a>（p.83）</li></ul></td>
+<td data-label="メタ認知の受け取られ方（推測）"><ul class="cell-list"><li>見ている自分も、言葉で組み立てたものとして受け取られるのかもしれない</li><li>見ることを、またその外から見ようとして、きりがないと感じるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-uni-emo-2">9 境の無い所に境を作る</a>（p.88）</li></ul></td>
+<td data-label="メタ認知の受け取られ方（推測）">メタ認知は、わざわざすることではなく、とらわれずに見届けている、ふだんのありようとして受け取られるのかもしれない</td>
 </tr>
 </tbody>
 </table></div>
 </div>
 
+<details class="acc"><summary>詳しく — 「メタ認知」の受け取られ方の表について</summary>
+
+<p>この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「メタ認知」という語の受け取られ方を推測したものです。</p>
+<p>根拠には、自分の見方・感情の扱い・守り方などの記述を使いました。専門家・達成者・構成への気づき・ユニティブの行は、自分の内をどう見るかをじかに述べた記述も根拠にしています。ただし、原典が、メタ認知という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。</p>
+<p>推測の列は、同じ行の根拠をメタ認知に当てた Claude の推測です。原典にこの形の表はありません。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html#msw-word-metacognition">心の状態で誤解される言葉の目次</a>で見られます。</p>
 </div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 <ul>
-<li>観る私と観られる私が同じになり、分けられなくなるところは、主体が客体になる動きの延長にあるのか、それとも別の動きなのか。</li>
-<li>相手の目で見た自分を、さらに自分で指さす一歩は、キーガンの段階（意味の発達段階）の、どの移り変わりにあたるのか。</li>
-<li>他者の視点を取ることが停滞になるのは、どんな時か。段階だけでなく、その時の状態でも変わるのか。</li>
+<li>止観で、観る私と観られる私が同じになり、分けられなくなるところは、主体が客体になる動きの延長にあるのか、それとも別の動きなのか。</li>
 </ul>
 <details class="acc"><summary>出典の確かめ方</summary>
 
-<p>このページは Claude が原典を読んで書いた要約です。英語の訳は Claude です。フラベル 1979 は授業の頁に置かれた誌面の走査で、キーガン 2000 は 2009 年の論集に再録された版の写しで、ミード 1934 は Mead Project の文字起こしの Wayback の記録で、デイヴィス 1980 は著者の原稿の打ち直しで読みました。キーガンの段は、2000 年の章を少し縮めて再録した版の頁で引いています。</p>
+<p>このページは Claude が原典を読んで書いた要約です。語の来歴と、段階ごとの受け取られ方の章は、2026-12-29 に足しました。「気持ちに、名前を付ける」の手順は、このページの中身をもとに Claude が書いた案です。英語の訳は Claude です。フラベル 1979 は授業の頁に置かれた誌面の走査で、キーガン 2000 は 2009 年の論集に再録された版の写しで、ベイカーとブラウン 1980 は報告書の走査で読みました。キーガンの段は、2000 年の章を少し縮めて再録した版の頁で引いています。</p>
 </details>
 </div></details>
             </article>
-            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-self.html">自我の案内</a><a class="reader-trail__prev" rel="prev" href="self-realization.html">← 前へ：自己実現とは</a><a class="reader-trail__next" rel="next" href="stages-screener.html">次へ：ものの見方の広さスクリーナー →</a></p></nav>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-self.html">自我の目次</a><a class="reader-trail__prev" rel="prev" href="self-realization.html">← 前へ：自己実現とは</a><a class="reader-trail__next" rel="next" href="stages-screener.html">次へ：ものの見方の広さスクリーナー →</a></p></nav>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・

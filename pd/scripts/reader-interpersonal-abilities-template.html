@@ -6,12 +6,13 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 interpersonal-abilities-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「人と関わる力は、どう研究されてきたか」のページです（工事中）。人と関わる力が、どう分けられ、どう研究されてきたかを、原典から並べる。読んだ原典：Kihlstrom・Cantor 2011（社会的知能の総説・著者のサイトの版）、Salovey・Mayer 1990（情動知能・頁の画像で読んだ）、Woolley ほか 2010（集団の知能の c 因子）、Riedl ほか 2021（PNAS・メタ分析）、CASEL の枠組みの頁、OECD Beyond Academic Learning 2021。どれも本文で照合した。Thorndike 1920・R. L. Thorndike と Stein 1937・Wechsler・Gardner・Goleman は、載せてよい無料の写しが見つからなかったので Kihlstrom・Cantor 2011 と Salovey・Mayer 1990 が引いた形で書いた。四つの見方（頭の知能・感情を読む知能・技能と性格の特性・集まりの性質）の並べ方と、結びの表の四つの問い（一旦の定義の四つの段から取った）と、信頼を信じる側と信頼に値する側に分けた見立ては Claude のもの。社会的スキルの値打ち（デミング 2017）と社会人基礎力は emerging-abilities.html、多重知能の全体と批判は unsupported-ability-models.html、心の理論・共感は empathy.html、視点取得は metacognition.html、心理的安全性（場で共有されるもので、それを場に提供する力は一人ひとりの内にある）は psychological-safety.html に任せ、写していない。
+この文書は「人と関わる力の研究を、人間関係のスキルにつなぐ」のページです（工事中）。人と関わる力が、どう分けられ、どう研究されてきたかを、原典から並べる。読んだ原典：Kihlstrom・Cantor 2011（社会的知能の総説・著者のサイトの版）、Salovey・Mayer 1990（情動知能・頁の画像で読んだ）、Woolley ほか 2010（集団の知能の c 因子）、Riedl ほか 2021（PNAS・メタ分析）、CASEL の枠組みの頁、OECD Beyond Academic Learning 2021。どれも本文で照合した。Thorndike 1920・R. L. Thorndike と Stein 1937・Wechsler・Gardner・Goleman は、載せてよい無料の写しが見つからなかったので Kihlstrom・Cantor 2011 と Salovey・Mayer 1990 が引いた形で書いた。四つの見方（頭の知能・感情を読む知能・技能と性格の特性・集まりの性質）の並べ方と、結びの表の四つの問い（一旦の定義の四つの段から取った）と、信頼を信じる側と信頼に値する側に分けた見立ては Claude のもの。社会的スキルの値打ち（デミング 2017）と社会人基礎力は emerging-abilities.html、多重知能の全体と批判は unsupported-ability-models.html、心の理論・共感・視点取得は empathy.html、心理的安全性（場で共有されるもので、それを場に提供する力は一人ひとりの内にある）は psychological-safety.html に任せ、写していない。
   文責は Claude。
   ============================================================================
 -->
@@ -40,18 +41,20 @@
     <meta name="pd-adapts-hub" content="人間関係のスキル">
     <meta name="pd-adapts-members" content="社会的知能の研究 | 情動知能の研究 | CASEL・OECD の技能の枠組み | 集団の知能の研究 | reader/what-is-interpersonal-skills.html">
     <meta name="pd-adapts-ground" content="same-object | 外の研究が別々の名で測ってきた人と関わる力と、人間関係のスキルは、同じ所を指す。ただし中身は全部は一致しない">
-    <title>人と関わる力は、どう研究されてきたか | Project Design</title>
+    <title>人と関わる力の研究を、人間関係のスキルにつなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="人と関わる力は、これまでどう分けられ、どう研究されてきたのか（このサイトの人間関係のスキルにつなぐページ）。頭の知能の一つとして（ソーンダイク 1920 の社会的知能と、測る試みの百年）、感情を読んで使う知能として（サロベイとメイヤー 1990 の情動知能）、学校と職場の技能・性格の特性として（CASEL の社会的な気づきと関係のスキル・OECD 2021 の協働と他者と関わること）、集まりの性質として（ウーリーら 2010 の集団の知能・リードルら 2021）の四つの見方と、社会的知能を持っている知識として見る立場（キールストロムとキャンター）を、原典で並べる。人間関係のスキルの一旦の定義の四つの段（関係が内容を枠づける・受け取る人が読む・相手が、関係と時間の中で判定する・信頼が生まれる）で読み直すと、はじめの二つの段にはどの見方も触れていた。相手が判定する段は、情動知能に近い記述があるだけだった。信頼の段では、人を信じる度合いは OECD の調査が一人ずつ測っていたが、信頼に値する側は、このページで読んだ能力の研究にはその語で書いた力として見当たらない。">
-    <meta property="og:title" content="人と関わる力は、どう研究されてきたか">
+    <meta property="og:title" content="人と関わる力の研究を、人間関係のスキルにつなぐ">
     <meta property="og:description" content="人と関わる力は、これまでどう分けられ、どう研究されてきたのか（このサイトの人間関係のスキルにつなぐページ）。頭の知能の一つとして（ソーンダイク 1920 の社会的知能と、測る試みの百年）、感情を読んで使う知能として（サロベイとメイヤー 1990 の情動知能）、学校と職場の技能・性格の特性として（CASEL の社会的な気づきと関係のスキル・OECD 2021 の協働と他者と関わること）、集まりの性質として（ウーリーら 2010 の集団の知能・リードルら 2021）の四つの見方と、社会的知能を持っている知識として見る立場（キールストロムとキャンター）を、原典で並べる。人間関係のスキルの一旦の定義の四つの段（関係が内容を枠づける・受け取る人が読む・相手が、関係と時間の中で判定する・信頼が生まれる）で読み直すと、はじめの二つの段にはどの見方も触れていた。相手が判定する段は、情動知能に近い記述があるだけだった。信頼の段では、人を信じる度合いは OECD の調査が一人ずつ測っていたが、信頼に値する側は、このページで読んだ能力の研究にはその語で書いた力として見当たらない。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="人と関わる力は、どう研究されてきたか">
+    <meta name="twitter:title" content="人と関わる力の研究を、人間関係のスキルにつなぐ">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-26">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -67,7 +70,7 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "人と関わる力は、どう研究されてきたか",
+          "headline": "人と関わる力の研究を、人間関係のスキルにつなぐ",
           "description": "人と関わる力は、これまでどう分けられ、どう研究されてきたのか（このサイトの人間関係のスキルにつなぐページ）。頭の知能の一つとして（ソーンダイク 1920 の社会的知能と、測る試みの百年）、感情を読んで使う知能として（サロベイとメイヤー 1990 の情動知能）、学校と職場の技能・性格の特性として（CASEL の社会的な気づきと関係のスキル・OECD 2021 の協働と他者と関わること）、集まりの性質として（ウーリーら 2010 の集団の知能・リードルら 2021）の四つの見方と、社会的知能を持っている知識として見る立場（キールストロムとキャンター）を、原典で並べる。人間関係のスキルの一旦の定義の四つの段（関係が内容を枠づける・受け取る人が読む・相手が、関係と時間の中で判定する・信頼が生まれる）で読み直すと、はじめの二つの段にはどの見方も触れていた。相手が判定する段は、情動知能に近い記述があるだけだった。信頼の段では、人を信じる度合いは OECD の調査が一人ずつ測っていたが、信頼に値する側は、このページで読んだ能力の研究にはその語で書いた力として見当たらない。",
           "keywords": "人と関わる力, 社会的知能, social intelligence, 情動知能, emotional intelligence, 対人的知能, 社会的スキル, 社会情動的学習, SEL, CASEL, 社会情動的スキル, 集団の知能, collective intelligence, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html",
@@ -89,11 +92,15 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="interpersonal-abilities.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="interpersonal-abilities-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「人と関わる力は、どう研究されてきたか」のページです（工事中）。人と関わる力は、これまでどう分けられ、どう研究されてきたのか（このサイトの人間関係のスキルにつなぐページ）。頭の知能の一つとして（ソーンダイク 1920 の社会的知能と、測る試みの百年）、感情を読んで使う知能として（サロベイとメイヤー 1990 の情動知能）、学校と職場の技能・性格の特性として（CASEL の社会的な気づきと関係のスキル・OECD 2021 の協働と他者と関わること）、集まりの性質として（ウーリーら 2010 の集団の知能・リードルら 2021）の四つの見方と、社会的知能を持っている知識として見る立場（キールストロムとキャンター）を、原典で並べる。人間関係のスキルの一旦の定義の四つの段（関係が内容を枠づける・受け取る人が読む・相手が、関係と時間の中で判定する・信頼が生まれる）で読み直すと、はじめの二つの段にはどの見方も触れていた。相手が判定する段は、情動知能に近い記述があるだけだった。信頼の段では、人を信じる度合いは OECD の調査が一人ずつ測っていたが、信頼に値する側は、このページで読んだ能力の研究にはその語で書いた力として見当たらない。</p>
+        <p>これは「人と関わる力の研究を、人間関係のスキルにつなぐ」のページです（工事中）。人と関わる力は、これまでどう分けられ、どう研究されてきたのか（このサイトの人間関係のスキルにつなぐページ）。頭の知能の一つとして（ソーンダイク 1920 の社会的知能と、測る試みの百年）、感情を読んで使う知能として（サロベイとメイヤー 1990 の情動知能）、学校と職場の技能・性格の特性として（CASEL の社会的な気づきと関係のスキル・OECD 2021 の協働と他者と関わること）、集まりの性質として（ウーリーら 2010 の集団の知能・リードルら 2021）の四つの見方と、社会的知能を持っている知識として見る立場（キールストロムとキャンター）を、原典で並べる。人間関係のスキルの一旦の定義の四つの段（関係が内容を枠づける・受け取る人が読む・相手が、関係と時間の中で判定する・信頼が生まれる）で読み直すと、はじめの二つの段にはどの見方も触れていた。相手が判定する段は、情動知能に近い記述があるだけだった。信頼の段では、人を信じる度合いは OECD の調査が一人ずつ測っていたが、信頼に値する側は、このページで読んだ能力の研究にはその語で書いた力として見当たらない。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -105,7 +112,7 @@
                 <!--SOURCE-->
             </div>
             <header class="reader-hero">
-                <h1>人と関わる力は、どう研究されてきたか</h1>
+                <h1>人と関わる力の研究を、人間関係のスキルにつなぐ</h1>
                 <p class="reader-subtitle">知能・感情・技能・集まりの、四つの見方から</p>
             </header>
             <article class="reader-article prose-block">
@@ -113,10 +120,10 @@
             </article>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
-                <a href="abilities.html">能力の案内</a> ・
+                <a href="abilities.html">能力の目次</a> ・
                 <a href="emerging-abilities.html">能力とは：新しく注目されている能力</a> ・
                 <a href="soft-skills.html">ソフトスキル・非認知能力とは</a> ・
-                <a href="cognitive-abilities.html">頭脳の能力の案内</a> ・
+                <a href="cognitive-abilities.html">頭脳の能力の目次</a> ・
                 <a href="empathy.html">共感とは</a> ・
                 <a href="psychological-safety.html">心理的安全性とは</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>

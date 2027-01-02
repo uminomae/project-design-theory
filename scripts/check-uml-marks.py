@@ -54,6 +54,10 @@
    ページ（reader/uml-overview.html）の静的な一覧が、同じ JSON から作ったものか。引用が本文に無いときは、知らせるだけ。
 19. HOME の章「言葉から探す」の文（2026-12-27）：データ（pd/src/content/home-words.json）が今のページと合い、文の無い言葉と、
    ひらがなの読み（pd/src/content/word-readings.json）の無い言葉が無いか。
+20. メソッドの章（§8.5「メソッドの決め方」7・2026-12-28）：op の印のあるページに、章「やり方」か「Falling」か「働き」（段の並びが
+   そのままやり方のページは「作り方の流れ」）があり、メソッドの名が全部出ているか。
+21. クラス・プロパティ・メソッドの一覧（2026-12-29）：pd/knowledge/research/uml-map/CLASSES.md が今の印と合い、手で直されていないか。
+22. 未完成のタグ（wip・§8.5・2026-12-29）：「名の無い線 N 本」と書いた数が、そのページの三つ目の欄の無い関連の数と合うか。タグの無いクラスに名の無い線があれば、止めずに知らせる。
 
 見るのは uml_pages.files() の原稿（pd/knowledge/ の下の READER-*.md は、まだ add していない新しいものも）。
 """
@@ -69,7 +73,9 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 PD = REPO / "pd"
 sys.path.insert(0, str(PD / "scripts"))
+import howto_lib_markup  # noqa: E402
 import svg_text_fit  # noqa: E402
+import uml_class_list  # noqa: E402
 import uml_class_marks  # noqa: E402
 import uml_practice_marks  # noqa: E402
 import uml_relations  # noqa: E402
@@ -78,6 +84,7 @@ import uml_model  # noqa: E402
 import uml_overview  # noqa: E402
 home_words = importlib.import_module("build-home-words")  # noqa: E402
 import uml_pages  # noqa: E402
+import uml_refs  # noqa: E402
 import uml_system_map  # noqa: E402
 import uml_trunk  # noqa: E402
 
@@ -88,6 +95,10 @@ KTYPE = re.compile(r'<meta name="pd-knowledge-type" content="([^"]+)"')
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧）。描く道具と同じ表を引く
 FIELDS = uml_class_marks.FIELDS
 FORM = ("interface", "tests", "results", "instances")
+
+
+# メソッドの名を、段の見出しで言い換えているページ（段の並びがそのままやり方）
+OPS_ELSEWHERE = {"asis-tobe-loops"}
 
 
 def md_files():
@@ -138,10 +149,10 @@ def main():
                 bad = True
         page = uml_pages.slug_of(p)
         if "<!--UML:operations " in md:
-            # やり方のページ：印は operations の一行だけ。章と表から操作と線を読む
+            # やり方のページ：印は operations の一行と、呼び出し元の印（caller）だけ。章と表から操作と線を読む
             if bad:
                 continue
-            if re.search(r"<!--UML:(?!operations |on |flow |out |frame |system |nolink )", md):
+            if re.search(r"<!--UML:(?!operations |on |flow |out |frame |system |nolink |caller )", md):
                 errs.append(f"{rel}：operations の印のあるページに、ほかの印がある（やり方のページは表から読む）")
                 continue
             others[page] = (rel, md)
@@ -170,17 +181,27 @@ def main():
         if "<!--UML:slot " in md:
             errs.append(f"{rel}：slot の印は、記録のページ（instances の印）だけに置く")
             continue
-        if md.count("<!--UML:class ") != 1:
-            errs.append(f"{rel}：class の印が {md.count('<!--UML:class ')} 個（ページに一つ）")
+        heads = md.count("<!--UML:class ") + md.count("<!--UML:define ")
+        if heads != 1:
+            errs.append(f"{rel}：class の印（か define の印）が {heads} 個（ページに一つ）")
             bad = True
         marked[page] = (rel, md, bad)
+        # メソッドの章（20）
+        ops = re.findall(r"<!--UML:op ([^|>]*?) *\|", md)
+        if ops:
+            sec = "\n".join(re.findall(r"^## (?:やり方|Falling|働き|作り方の流れ)[^\n]*\n(.*?)(?=^## |\Z)", md, re.M | re.S))
+            sec = re.sub(r"<!--.*?-->", "", sec, flags=re.S)
+            if not sec:
+                errs.append(f"{rel}：メソッドの印（op）があるのに、章「やり方」（なってしまうことは「Falling」、環境の側の現象は「働き」）が無い（設計書 §8.5「メソッドの決め方」7）")
+            elif gone := [o for o in ops if o not in sec and page not in OPS_ELSEWHERE]:
+                errs.append(f"{rel}：章「やり方」に、メソッドの名が無い：{'・'.join(gone)}")
         # 中身の印（§8.5・2026-12-20）：class の一行だけでは、箱一つと «manifest» の矢の空の図になる。
         # 工事中のページ（noindex で、章の見出しが 🚧 工事中）は知らせるだけ
         html = PD / "reader" / f"{page}.html"
         wip = (re.search(r"^#+ 🚧", md, re.M) and html.exists()
                and '<meta name="robots" content="noindex">' in html.read_text(encoding="utf-8"))
         # 「該当無し」の印は、中身の印に数えない
-        if not set(re.findall(r"<!--UML:([a-z]+) ", re.sub(r"<!--UML:genset 該当無し .*?-->", "", md))) - {"class"}:
+        if not set(re.findall(r"<!--UML:([a-z]+) ", re.sub(r"<!--UML:genset 該当無し .*?-->", "", md))) - {"class", "define"}:
             msg = f"{rel}：class の印だけで、性質・下位・関連・制約の印が無い（図が空になる。設計書 §8.5「中身の印」）"
             (notes if wip else errs).append(msg + ("。工事中なので止めない" if wip else ""))
         # 種類と形（§8.5・2026-12-18）：種類から引く形は、§6 の書き方の決まりの写しだけ
@@ -236,7 +257,8 @@ def main():
         if f"<!--FIGURE:{fid}-->" not in md:
             errs.append(f"{rel}：<!--FIGURE:{fid}--> の印が無い")
         try:
-            svg = uml_form_marks.draw_page(md, f.get("page"))
+            # 組み立てと同じに、小さなやり方の印（HOWTO）をリンクに開いてから描く。手順の中の印も、図の線になる（2026-12-31）
+            svg = uml_form_marks.draw_page(howto_lib_markup.expand(md)[0], f.get("page"))
         except ValueError as e:
             errs.append(f"{rel}：印から図を描けない：{e}")
             continue
@@ -292,14 +314,23 @@ def main():
         if f.get("from_uml") and f.get("page") not in marked and f.get("page") not in others:
             errs.append(f"concept-figures.json：{fid} は from_uml だが、ページ {f.get('page')} に UML の印が無い")
 
-    classes = {uml_class_marks.parse(md)["class"] for _, md, bad in marked.values() if not bad}
+    owners = {k: [] for k in ("class", "define")}
+    for _, (rel, md, bad) in marked.items():
+        if not bad:
+            c = uml_class_marks.parse(md)
+            owners["define" if c["define"] else "class"].append((c["class"], rel))
+    classes = {n for n, _ in owners["class"]}
+    for n, rel in owners["define"]:  # 定義のページは、クラスのページがあるときだけ立つ（§8.5・試し・2026-12-28）
+        if n not in classes:
+            errs.append(f"{rel}：define の印のクラス「{n}」を、どのページも <!--UML:class …--> で形にしていない")
     # 全体と部分（part・§8.5・2026-12-23）：同じ相手を部分と関連の両方に置かない。部分の向きは一方だけ
     parts = {}
     for _, (rel, md, bad) in marked.items():
         if not bad:
             c = uml_class_marks.parse(md)
-            parts[c["class"]] = (rel, {n for n, _ in c["part"]})
-            both = parts[c["class"]][1] & {n for k in ("general", "assoc", "distinct") for n, _ in c[k]}
+            mine = {n for n, _ in c["part"]}
+            parts[c["class"]] = (rel, mine | parts.get(c["class"], ("", set()))[1])
+            both = mine & {n for k in ("general", "assoc", "distinct") for n, _ in c[k]}
             if both:
                 errs.append(f"{rel}：部分（part）の相手を、一般化・関連・区別にも置いている（{'・'.join(sorted(both))}）")
     # 関連の読みは、概念どうしの関わり。ページの案内を書かない（2026-12-24・§8.5）
@@ -308,6 +339,17 @@ def main():
             for n, v in uml_class_marks.parse(md)["assoc"]:
                 if v.endswith(("ページ", "読み物")) or "元の読み物" in v:
                     errs.append(f"{rel}：関連（assoc）「{n}」の読み「{v}」が、ページの案内になっている（概念どうしがどう関わるかを書く）")
+    # 接続の印（関連の三つ目の欄・2026-12-28・§8.5）：名指しした所が実際にあり、もう一方のクラスを参照している
+    linked = [(rel, c["class"], to, ref) for rel, md, bad in marked.values() if not bad for c in [uml_class_marks.parse(md)] for to, ref in c["refs"]]
+    if linked:
+        site = uml_refs.site()
+        errs += [f"{rel}：関連（assoc）「{to}」の接続の印：{why}" for rel, me, to, ref in linked for why in [uml_refs.fault(site, me, to, ref)] if why]
+    # 未完成のタグ（wip・2026-12-29・§8.5）：書いた「名の無い線 N 本」が、今の印と合っているか
+    errs += [f"{rel}：{why}" for rel, md, bad in marked.values() if not bad for why in [uml_class_marks.wip_fault(uml_class_marks.parse(md))] if why]
+    # タグを外したあと（または新しいページ）に、名の無い線があるクラス。止めずに知らせる
+    notes += [f"§8.5：{rel}：プロパティの未完成のタグが無いのに、名の無い線が {n} 本ある（接続の印を置くか、<!--UML:wip プロパティ | 名の無い線 {n} 本--> を戻す）"
+              for rel, md, bad in marked.values() if not bad for c in [uml_class_marks.parse(md)]
+              for n in [len(c["assoc"]) - len(c["refs"])] if n and "プロパティ" not in dict(c["wip"])]
     # 部分の側から全体へ、関連などを重ねて置かない（部分の側の図の線は、全体の側の part の印から道具が引く）
     for _, (rel, md, bad) in marked.items():
         if not bad:
@@ -357,6 +399,9 @@ def main():
     old = uml_relations.behind()
     if old:
         errs.append(f"クラスと関連の線：{old}")
+    old = uml_class_list.behind()
+    if old:
+        errs.append(old)
     old = uml_overview.behind()
     if old:
         errs.append(f"UML全体図：{old}")
@@ -382,7 +427,7 @@ def main():
     return 0
 
 
-NEED = {"std-lib": "class", "own-lib": "class", "ext-lib": "class", "proc": "operations",
+NEED = {"std-lib": "class か define", "own-lib": "class か define", "ext-lib": "class か define", "proc": "operations",
         "adapter": "interface", "test": "tests", "log": "instances か results"}
 STOP = ("std-lib", "own-lib", "ext-lib", "proc", "adapter", "test", "log")  # pd の正本 md で、印の無いページが 0 になった種類（2026-12-24）。戻ったら止める
 KPLACE = re.compile(r'<meta name="pd-knowledge-place" content="([^"]+)"')
@@ -531,7 +576,8 @@ def map_notes():
                 out.add(rp)
         return out
 
-    maps = [x for x, (k, pl, h) in pages.items() if k == "map" and pl != "outside" and own(x)]
+    # クラスと入口を兼ねるページ（§8.5・試し）も、案内の目次の型なら、中身を並べるものとして読む
+    maps = [x for x, (k, pl, h) in pages.items() if (k == "map" or '<meta name="pd-dita-type" content="pdGuideMap">' in h) and pl != "outside" and own(x)]
     listed = set()
     for m in maps:
         listed |= members(m, pages[m][2])

@@ -5,7 +5,7 @@
 <p>This page is Claude's answer to pjdhiro's question, researched in the original sources; it explains the word insight, and places this site's use of the word as a provisional definition.</p>
 <p>Question: What does insight point to, as this site uses the word?</p>
 <p>Answer for now: Provisionally, a way of pointing to a place that cannot be put into words.</p>
-<p>Outline: The page first places a provisional definition, looks at how insight has been described, where the word came from, why it was cut out and the fine points in its shadow, and goes on to what it points to within this site.</p>
+<p>Outline: The page first places a provisional definition, looks at how insight has been described, where the word came from, why it was singled out and the fine points in its shadow, and goes on to what it points to within this site.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -77,21 +77,34 @@ Set side by side, the first sense in the Japanese dictionaries describes a power
 
 <a id="is-origin"></a>The Japanese word for insight, 洞察 (dōsatsu), was in use by the late Edo period. The *Nihon Kokugo Daijiten* gives, as the oldest use in the sense of seeing through things, a letter by Takizawa Bakin of 1836. For the psychological sense (solving a problem without the method of trial and error), it gives a book of 1964.
 
-The English insight is made of in and sight. The Online Etymology Dictionary gives innsihht of about 1200 first, and describes it as seeing with the mind's eye, understanding from within. It says that the word later came to be taken as "a looking into something else", and that by the 1580s it had moved to the sense of an understanding that sees into character or hidden nature. It adds that Dutch inzigt and German Einsicht are made the same way.
+The English insight is made of in and sight. The Online Etymology Dictionary gives innsihht of about 1200 first, and describes it as seeing with the mind's eye, understanding from within.
+
+It says that the word later came to be taken as "a looking into something else", and that by the 1580s it had moved to the sense of an understanding that sees into character or hidden nature. It adds that Dutch inzigt and German Einsicht are made the same way.
 
 Insight as a term of psychology translates the German Einsicht. The translator's note in the English edition of Köhler states that in this book Einsicht has been rendered both as intelligence and as insight (p. 219). The Japanese encyclopedia also gives insight and Einsicht side by side under its entry (*Nihon Daihyakka Zensho*).
 
-## Why the word insight was cut out
+## Why was the word insight singled out?
 
 <!--OPEN-->
 
 <a id="is-why"></a>Psychology needed the word insight because there was a view that explained animals' problem solving only as the piling up of chance attempts.
 
-Köhler writes of the theory that explains solutions by chance combinations and of insight as opposed to each other. In the chance theory, each part of the solution has no unity with the structure of the situation, and the parts have none with one another. For insight, he writes, the course of the solution itself must be a whole, and a whole with the situation as seen (pp. 190–191). He also writes that to accept the chance theory is to admit that animals have no insight at all (p. 218).
+Köhler writes of the theory that explains solutions by chance combinations and of insight as opposed to each other. In the chance theory, each part of the solution has no unity with the structure of the situation, and the parts have none with one another.
+
+For insight, he writes, the course of the solution itself must be a whole, and a whole with the situation as seen (pp. 190–191). He also writes that to accept the chance theory is to admit that animals have no insight at all (p. 218).
 
 The *Nihon Daihyakka Zensho* explains the same contrast with Köhler's detour experiments with chimpanzees and Thorndike's puzzle-box experiments. The course by which a cat, repeating attempts and failures, comes out of the box by what looks like chance, is called trial-and-error learning. It adds, however, that this distinction is descriptive: depending on the structure and difficulty of the problem situation, one or the other stands out.
 
 The first sense in the Japanese dictionaries (seeing through) was in use before the psychological term. Psychology can be seen as giving that word the content of grasping the structure of the whole field (this page's reading).
+
+## What became hard to see when insight was singled out?
+
+<!--OPEN-->
+
+<a id="is-hidden"></a>With the word insight, the place where the structure of the whole is grasped and a solution appears became visible. Behind it, two places can be read as having become hard to see (this page's reading).
+
+- **The build-up until it appears**: once the place where the solution appears <span class="onomatopoeia">〈aha〉</span> has a name, the attempts and failures on the way there <span class="onomatopoeia">〈hmm〉</span> look as if they were outside insight.
+- **The continuity with trial and error**: once the two have separate names, they look like two separate kinds of working. As seen in the previous chapter, the *Nihon Daihyakka Zensho* takes the distinction between the two to be descriptive, and writes that which of them stands out changes with the problem situation.
 
 ## Fine points in the shadow of insight
 
@@ -102,7 +115,7 @@ The first sense in the Japanese dictionaries (seeing through) was in use before 
 - **Learning and insight are different**: The *Sekai Daihyakka Jiten* writes that complex learning cannot do without the process of insight, but that learning itself differs from insight. It also writes that insight is a kind of leaping process of understanding that presupposes memories of past trial and error. It does not say that insight alone appears where there has been no trial and error.
 - **How one got there may stay unsaid**: The APA dictionary writes that the means by which a solution is discerned in insight may not become clear, even when one thinks hard about it afterwards. Being able to say where one pointed and being able to say how one could point there are different.
 - **Impasse, and the turn of a way of seeing**: Experimental research on problems that need insight proposes that an impasse is broken when the way of seeing the problem changes. The content is on "[What Is Creative Thinking?](creative-thinking-en.html)".
-- **Piled-up insight still stays within words**: Cook-Greuter writes of the view at one stage of ego development (Construct-aware) that, within the meaning-making of reasoning through words and symbols, however much abstraction and insight one piles up, one is always cut off from the nondual (p. 76). She goes on that people at this stage see truth through understanding by representation as always partial and bound to a viewpoint. The content is on "[自我の発達段階とは](developmental-stages.html)" (in Japanese).
+- **Piled-up insight still stays within words**: Cook-Greuter writes of the view at one stage of ego development (Construct-aware) that, within the meaning-making of reasoning through words and symbols, however much abstraction and insight one piles up, one is always cut off from the nondual (p. 76). She goes on that people at this stage see truth through understanding by representation as always partial and bound to a viewpoint. The content is on "[What Are Developmental Stages?](developmental-stages-en.html)".
 
 🚧 Other fine points are under construction.
 
@@ -119,13 +132,33 @@ Applying it is on hold. Whether insight can be seen as a process in one of the f
 <a id="is-in-site"></a>This site uses the word insight in the following places.
 
 - [An AI sounding board for research](../ai-collab/ai-kabeuchi-en.html#kb-insight): when theories and AI answers are layered as sides, places sometimes come out where one can point and ask whether the core of the shape might be here. It is the current way of working out, by trial and error, whether AI can be prompted toward insight.
-- [三つの軸で照らすとは](three-axes.html) (What is illuminating with three axes; in Japanese): a way of choosing the sides to layer as three that are as far from one another as possible, and pointing to where the three pull on one another. It is one way of choosing sides when trying whether insight can be prompted.
+- [What Is Illuminating with Three Axes?](three-axes-en.html): a way of choosing the sides to layer as three that are as far from one another as possible, and pointing to where the three pull on one another. It is one way of choosing sides when trying whether insight can be prompted.
+
+## How to do it
+
+<!--OPEN-->
+
+- **Having insight**: pointing provisionally, without stating it as final, to a place that cannot be put into words.
+
+This page's [provisional definition](#is-definition) is on the side of doing: a way of pointing. What to do in what order is 🚧 under construction.
+
+Insight also has a side of ending up. It is placed separately in the next chapter.
+
+## Falling
+
+<!--OPEN-->
+
+- **Coming into view**: without trying to, one comes to see the structure of the whole, or a solution.
+
+What is written here is the side of ending up ([Falling](falling-en.html)). Close ways of putting it are, among those set out in [the descriptions so far](#is-sayings), Köhler's "appearance of a complete solution" and the APA dictionary's "often sudden discernment of a solution". Neither of them uses the word Falling.
 
 ## How it may be received at different stages of development
 
 <!--OPEN-->
 
-🚧 Under construction
+It can be inferred that the word insight may be received in different directions depending on the stage of development of the mind. The same remark, "that's a sharp insight", may be heard as having one's hidden thoughts seen through, as praise for one's knowledge, or as the start of a new question. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:insight-en-->
 
 ## Open questions
 
@@ -135,9 +168,9 @@ Applying it is on hold. Whether insight can be seen as a process in one of the f
 - Where do insight and a mere idea, or a snap judgment, part?
 - Does a place that cannot be put into words stay so forever, or can it simply not be put into words yet?
 
-## How this page was made
+## About this page
 
-This page is a concept page that defines the word insight, into which Claude wrote the descriptions so far, the origin of the word and the fine points after reading the original sources. Köhler was checked in the text of the second English edition (pp. 190–191, 218–219), and the dictionaries in the text of their public pages. The research on problems that need insight and Cook-Greuter's description of the stage are cited as checked against the text on "What Is Creative Thinking?" and "自我の発達段階とは". The translations and the arrangement of the descriptions are Claude's, and are marked "this page's reading" where that applies. The provisional definition places this site's use of the word for now. The English edition was translated by Claude from the Japanese page; the paraphrases of the Japanese dictionaries are Claude's translations.
+This page is a concept page that defines the word insight, into which Claude wrote the descriptions so far, the origin of the word and the fine points after reading the original sources. Köhler was checked in the text of the second English edition (pp. 190–191, 218–219), and the dictionaries in the text of their public pages. The research on problems that need insight and Cook-Greuter's description of the stage are cited as checked against the text on "What Is Creative Thinking?" and "What Are Developmental Stages?". The translations and the arrangement of the descriptions are Claude's, and are marked "this page's reading" where that applies. The provisional definition places this site's use of the word for now. The English edition was translated by Claude from the Japanese page; the paraphrases of the Japanese dictionaries are Claude's translations.
 
 ## Sources
 

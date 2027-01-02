@@ -47,6 +47,7 @@ def graph(model):
     classes, pages = model["classes"], {p["slug"]: p for p in model["pages"]}
     listed = json.loads((HERE.parent / "pages.json").read_text(encoding="utf-8"))["pages"]
     title = {Path(p["path"]).stem: short(p["title"]) for p in listed if p["lang"] == "ja" and not p["path"].endswith("index.html")}
+    title.update({p["path"][:2]: short(p["title"]) for p in listed if p["path"] in ("cs/index.html", "as/index.html", "ks/index.html")})  # 入口は、フォルダーの名で引く
     by_slug = {c["slug"]: n for n, c in classes.items()}
     nodes, edges = {}, {}
 
@@ -57,7 +58,7 @@ def graph(model):
 
     for n, c in classes.items():
         cl = (pages.get(c["slug"]) or {}).get("class") or {}
-        add(n, "concept", n, [f'{a["name"]} = {a["body"]}' if a.get("body") else a["name"] for a in cl.get("attr", []) if "工事中" not in (a.get("body") or "")])
+        add(n, "concept", n, [f'{a["name"]} = {a["body"]}' if a.get("body") else a["name"] for a in cl.get("attr", []) if "工事中" not in (a.get("body") or "")] + [o["name"] + "()" for o in cl.get("op", [])])
 
     def page(slug):
         if slug in by_slug:

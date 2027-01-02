@@ -1,4 +1,4 @@
-# 能力の案内
+# 能力の目次
 
 <div class="reader-lead glow-card" id="abl-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、能力にまつわるページを集めて並べ、どこから読むかを案内しています。</p>
@@ -23,13 +23,13 @@
 
 </details>
 
-ほかの並びは、[心の動きの案内](shelf-mind.html)・[自我の案内](shelf-self.html)・[Love と駆動源の案内](shelf-love.html)・[数と回転の案内](shelf-number.html)・[経営学と金融の案内](shelf-org.html)・[AI 社会の諸問題の案内](shelf-ai-society.html)・[原典の日本語訳の案内](shelf-translations.html)です。
+ほかの並びは、[心の動きの目次](shelf-mind.html)・[自我の目次](shelf-self.html)・[Love と駆動源の目次](shelf-love.html)・[数と回転の目次](shelf-number.html)・[経営学と金融の目次](shelf-org.html)・[AI 社会の諸問題の目次](shelf-ai-society.html)・[原典の日本語訳の目次](shelf-translations.html)です。
 
 ## 頭脳の能力とされてきたもの
 
 <!--OPEN-->
 
-- [頭脳の能力の案内](cognitive-abilities.html)（工事中）：頭の能力とされてきたものは、どう分けられてきたのでしょうか。思考と知能は、どう違うのでしょうか。次のページへの道案内です。
+- [頭脳の能力の目次](cognitive-abilities.html)（工事中）：頭の能力とされてきたものは、どう分けられてきたのでしょうか。思考と知能は、どう違うのでしょうか。次のページへの道案内です。
   - [思考とは](thinking.html)（工事中）：「考える」の語は、哲学の歴史と心理学で、何を指す言葉として使われてきたのでしょうか。
     - [推論とは](reasoning.html)（工事中）：推論は、いくつの種類に数えられてきたのでしょうか。演繹・帰納・仮説（アブダクション）・類推は、どういう関係に置かれてきたのでしょうか。
       - [類推とは](analogy.html)（工事中）：離れたものの構造を重ねる働きは、どう研究されてきたのでしょうか。
@@ -52,9 +52,9 @@
 - [意思決定とは](decision-making.html)（工事中）：意思決定とは、何をすることなのでしょうか。人は、実際にはどう決めているのでしょうか。
 - 共役のベクトルを当てる力（工事中）：ずれに合った向きと大きさの逆を当てる力とは、何でしょうか。
 - [ソフトスキル・非認知能力とは](soft-skills.html)（工事中）：テストで測る頭の能力の外にあるものを、研究はどう名づけ、どう測ろうとしてきたのでしょうか。
-- [人と関わる力は、どう研究されてきたか](interpersonal-abilities.html)（工事中）：人と関わる力は、これまでどう分けられ、どう研究されてきたのでしょうか。
+- [人と関わる力の研究を、人間関係のスキルにつなぐ](interpersonal-abilities.html)（工事中）：人と関わる力は、これまでどう分けられ、どう研究されてきたのでしょうか。
 - [人間関係のスキルとは](what-is-interpersonal-skills.html)（随時更新中）：人と付き合い、関わり合うときに要る力は、何と呼ばれてきて、なぜ重要なのでしょうか。
-  - [人間関係のスキルの案内](interpersonal-skills.html)（工事中）：人間関係のスキルを扱うページは、どこから読めばよいのでしょうか。
+  - [人間関係のスキルの目次](interpersonal-skills.html)（工事中）：人間関係のスキルを扱うページは、どこから読めばよいのでしょうか。
 - [能力とは：思考を動かす構えと体力](thinking-dispositions.html)（工事中）：能力があっても働かないのは、なぜでしょうか。
 - [能力とは：思考・心理・身体知が分けられないところ](inseparable-abilities.html)（工事中）：頭の働きを、心や身体から切り離せないと見てきた論は、何を言ってきたのでしょうか。
 - [能力とは：新しく注目されている能力](emerging-abilities.html)（工事中）：テストで測られてきたもののほかに、いま何が能力として呼ばれ始めたのでしょうか。なぜ今なのでしょうか。
@@ -64,10 +64,10 @@
 
 <!--OPEN-->
 
-- [メタ認知とは](metacognition.html)（随時更新中）：自分を見ることと、相手の目で見ることは、同じ働きなのでしょうか。
+- [メタ認知とは](metacognition.html)（随時更新中）：メタ認知とは、何をすることなのでしょうか。
 - [AI の時代に、差になるスキルは何か](capacity-after-ai.html)（工事中）：道具の変化と、人の差になるスキルには、どんな関係が見えるでしょうか。AI の時代には、何が差になりそうでしょうか。
 
-能力の受け取り方や働き方に関わるページには、ほかに、[心理的防衛機制とは](defense-mechanisms.html)・[自我の発達段階とは](developmental-stages.html)・[脆弱性から、全体を知る](via-vulnerability.html)・[パースの創造的な愛とアブダクションを、Love と呼びたいもので読む](peirce-love-abduction.html)・[欠損駆動思考](../ks/)があります。
+能力の受け取り方や働き方に関わるページには、ほかに、[心理的防衛機制とは](defense-mechanisms.html)・[自我の発達段階とは](developmental-stages.html)・[脆弱性から、全体を知る](via-vulnerability.html)・[パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ](peirce-love-abduction.html)・[欠損駆動思考](../ks/)があります。
 
 2026-11-26 の時点のこのサイトの公開ページが、どの能力の項目を扱っているかを、公的な能力の枠組みを物差しにして測った結果は、「[公的な能力の枠組みで測った、このサイトの範囲](competency-frameworks.html)」にあります。
 

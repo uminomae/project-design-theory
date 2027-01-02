@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 beauty-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>美とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/beauty.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/beauty.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/beauty-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="美とは何か。美しさは物にあるのか見る人にあるのか（ヒューム 1757「趣味の基準について」）。数学者がいちばん美しいと呼んできたオイラーの等式（デブリン 2002・クリース 2007）と、数学の美を感じるときの脳（ゼキら 2014）。美の感覚が考えを選び、引き寄せる（ポアンカレ 1908・パース 1908）。愛を何でないかで語るシェイクスピアのソネット 116 番と注釈書・アキリーナ 2011。寂びと侘びの辞書と事典の説明。最後に、三つの美を一つの語で括れるかという pjdhiro の問いに、pjdhiro の見方と Claude の見立てを置く。探索して追記していくページ。">
     <meta property="og:title" content="美とは">
@@ -52,13 +55,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/beauty.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「美」のクラスの箱。性質の名は、ありか・脳の働き・考えへの働き">
+    <meta property="og:image:alt" content="「美」のクラスの箱。性質の名は、ありか・脳の働き・考えへの働き・基準・語られ方">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/beauty.png">
     <meta name="twitter:title" content="美とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-17">
-    <meta property="article:modified_time" content="2026-12-23">
+    <meta property="article:modified_time" content="2026-12-31">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -79,7 +82,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "美", "url": "https://uminomae.github.io/project-design-theory/reader/beauty.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-17",
-          "dateModified": "2026-12-23",
+          "dateModified": "2026-12-31",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "美"}, {"@type": "Thing", "name": "オイラーの等式"}, {"@type": "Thing", "name": "寂び"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -94,6 +97,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="beauty.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="beauty-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -104,13 +111,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-23<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-31<br>
                 最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-02・<a href="https://github.com/uminomae/project-design-theory/blob/eb09e8883b663b24918d9227b1d7adc98f429294/pd/knowledge/research/beauty/READER-beauty.md">ver. 1.006</a>／差分だけ：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/compare/eb09e8883b66...13860dd2c62a">ver. 1.006→1.018 の変わった所</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/beauty/READER-beauty.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>美とは <span class="reader-version" data-reader-version="1.047" title="版。直すたびに 0.001 上がります">ver. 1.047</span></h1>
+                <h1>美とは <span class="reader-version" data-reader-version="1.048" title="版。直すたびに 0.001 上がります">ver. 1.048</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="be-gist"><span class="reader-lead__label">ざっくりいうと</span>
@@ -120,7 +127,7 @@
 <p>骨格：美が物と見る人のどちらにあるかから始め、オイラーの等式、考えを選ぶ美の感覚、否定で語る詩、寂びへと進み、三つの美を一つの語で括れるかを問います。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/beauty.png" width="1200" height="630" alt="「美」のクラスの箱。性質の名は、ありか・脳の働き・考えへの働き" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/beauty.png" width="1200" height="630" alt="「美」のクラスの箱。性質の名は、ありか・脳の働き・考えへの働き・基準・語られ方" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p>数学者たちが「いちばん美しい」と呼んできた式に、オイラーの等式があります。pjdhiro は、この式の美しさを、漫画『チ。―地球の運動について―』の理論の美しさと、日本の美の言葉「寂び」と並べて、次のように問いました。</p>
@@ -142,9 +149,9 @@
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「美」</li>
 <li>性質（属性）：「ありか」「脳の働き」「考えへの働き」「基準」「語られ方」</li>
-<li>つながり（関連）：「美駆動思考」「Love駆動開発」</li>
 <li>区別するもの：「理解」</li>
 <li>下位の組（三つの美）：「数式の美」「理論の美」「寂び」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
 </ul>
@@ -153,9 +160,9 @@
 <p class="fig-title"><b>美のクラス図</b> <a class="info-i" href="#fig-beauty-definition-props" aria-label="美のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-beauty-definition" data-zoom data-zoom-title="美のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 618" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「美」のクラスがあります。性質は、「ありか」（物か、見る人か（古い問い））、「脳の働き」（絵や音楽の美と同じ所）、「考えへの働き」（新しい考えを選び、引き寄せる）、「基準」（批評家たちの一致した評決）、「語られ方」（言い当てられない所を指す）です。下位の組「三つの美」に、「数式の美」「理論の美」「寂び」が並びます。つながりの線が、「美駆動思考」（美の感覚が向かう先を決める）、「Love駆動開発」（何でないかで語る・引き寄せる力）へ伸びます。区別の線が、「理解」（理解の度合いと別）へ伸びます。">
-<rect width="1440" height="618" fill="#ffffff"/>
-<rect x="612.9" y="110" width="454.2" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 690" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「美」のクラスがあります。性質は、「ありか」（物か、見る人か（古い問い））、「脳の働き」（絵や音楽の美と同じ所）、「考えへの働き」（新しい考えを選び、引き寄せる）、「基準」（批評家たちの一致した評決）、「語られ方」（言い当てられない所を指す）です。下位の組「三つの美」に、「数式の美」「理論の美」「寂び」が並びます。区別の線が、「理解」（理解の度合いと別）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="690" fill="#ffffff"/>
+<rect x="612.9" y="110" width="454.2" height="430" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">美</text>
 <rect x="612.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="687.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -163,9 +170,22 @@
 <polyline points="687.9,70 687.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M679.9,94.0 L687.9,110 L695.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="697.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="612.9" y1="178" x2="1067.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="630.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">ありか = 物か、見る人か（古い問い）</text>
-<text x="630.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">脳の働き = 絵や音楽の美と同じ所</text>
-<text x="630.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">考えへの働き = 新しい考えを選び、引き寄せる</text>
+<rect x="614.4" y="468" width="451.2" height="34.5" fill="#fff1c2"/>
+<text x="630.9" y="492" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="614.4" y="504" width="451.2" height="34.5" fill="#fff1c2"/>
+<text x="630.9" y="528" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
+<a class="uml-link" href="#美を一旦どう定義するか" aria-label="性質「ありか」の章へ"><title>性質「ありか」の章へ</title>
+<rect class="uml-link__hit" x="618.9" y="185" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="630.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">ありか = 物か、見る人か（古い問い）</text>
+</a>
+<a class="uml-link" href="#美を一旦どう定義するか" aria-label="性質「脳の働き」の章へ"><title>性質「脳の働き」の章へ</title>
+<rect class="uml-link__hit" x="618.9" y="241" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="630.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">脳の働き = 絵や音楽の美と同じ所</text>
+</a>
+<a class="uml-link" href="#美を一旦どう定義するか" aria-label="性質「考えへの働き」の章へ"><title>性質「考えへの働き」の章へ</title>
+<rect class="uml-link__hit" x="618.9" y="297" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="630.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">考えへの働き = 新しい考えを選び、引き寄せる</text>
+</a>
 <a class="uml-link" href="#美は物にあるのか見る人にあるのか" aria-label="性質「基準」の章へ"><title>性質「基準」の章へ</title>
 <rect class="uml-link__hit" x="618.9" y="353" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="630.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">基準 = 批評家たちの一致した評決</text>
@@ -174,38 +194,40 @@
 <rect class="uml-link__hit" x="618.9" y="409" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="630.9" y="443" font-size="19" text-anchor="start" fill="#0f172a">語られ方 = 言い当てられない所を指す</text>
 </a>
+<line x1="612.9" y1="504" x2="1067.1" y2="504" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">美駆動思考</text>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">美の感覚が向かう先を決める</text>
-<polyline points="230,66.0 476,66.0 612.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">理解</text>
+<text x="256" y="59.0" font-size="15" text-anchor="start" fill="#334155">«区別» 理解の度合いと別</text>
+<polyline points="612.9,124 476,66.0 230,66.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">何でないかで語る・引き寄せる力</text>
-<polyline points="230,150.0 476,150.0 612.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">理解</text>
-<text x="256" y="227.0" font-size="15" text-anchor="start" fill="#334155">«区別» 理解の度合いと別</text>
-<polyline points="612.9,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<polyline points="840,504 840.0,484.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,468 L848.0,484.0 L832.0,484.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="496" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 三つの美</text>
-<line x1="570.0" y1="504" x2="1110.0" y2="504" stroke="#6d28d9" stroke-width="2"/>
-<line x1="570.0" y1="504" x2="570.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="1067.1,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="1170" y="120" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
+<polyline points="1067.1,134 1130,134 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="840,576 840.0,556.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,540 L848.0,556.0 L832.0,556.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="568" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 三つの美</text>
+<line x1="570.0" y1="576" x2="1110.0" y2="576" stroke="#6d28d9" stroke-width="2"/>
+<line x1="570.0" y1="576" x2="570.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#三つの美を一つの語で括れるか" aria-label="「数式の美」の章へ"><title>「数式の美」の章へ</title>
-<rect x="450.0" y="538" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="570.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">数式の美</text>
+<rect x="450.0" y="610" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="570.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">数式の美</text>
 </a>
-<line x1="840.0" y1="504" x2="840.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="576" x2="840.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#三つの美を一つの語で括れるか" aria-label="「理論の美」の章へ"><title>「理論の美」の章へ</title>
-<rect x="720.0" y="538" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="840.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">理論の美</text>
+<rect x="720.0" y="610" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">理論の美</text>
 </a>
-<line x1="1110.0" y1="504" x2="1110.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1110.0" y1="576" x2="1110.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#寂びは古さのことではない" aria-label="「寂び」の章へ"><title>「寂び」の章へ</title>
-<rect x="990.0" y="538" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1110.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">寂び</text>
+<rect x="990.0" y="610" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1110.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">寂び</text>
 </a>
 </svg>
 <figcaption>美を一つのクラスとして見る（ページの印から描いた図）</figcaption>
@@ -248,13 +270,20 @@
 
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<div class="reader-part" id="part-1"><p class="reader-part__no">第一部</p><p class="reader-part__title">美は、どこにあるか</p></div><details class="sec" id="美は物にあるのか見る人にあるのか" open><summary><h2 class="sec-h2">美は、物にあるのか、見る人にあるのか</h2></summary><div class="secbody">
+<div class="reader-part" id="part-1"><p class="reader-part__no">第一部</p><p class="reader-part__title">美は、どこにあるか</p></div><details class="sec" id="美を一旦どう定義するか" open><summary><h2 class="sec-h2">美を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="美は物にあるのか見る人にあるのか" open><summary><h2 class="sec-h2">美は、物にあるのか、見る人にあるのか</h2></summary><div class="secbody">
 
 
 <p><a id="bt-hume"></a>たとえば、美しさは人それぞれだ、と思えます。同じ曲を、ある人は美しいと感じ、別の人は退屈だと感じます。どちらかが間違っているとは言いにくいものです。</p>
-<p>スコットランドの哲学者デイヴィッド・ヒュームは、1757 年の論文「趣味の基準について」で、この見方を、ある種の哲学の考えとして紹介しています。判断は、自分の外にある事実と合うかどうかで、正しいか誤りかが決まります。けれど感じは、自分の外の何かを指していないので、どれも正しい、という考えです。そこから、美は物そのものの性質ではなく、それを眺める心の中にだけあり、心ごとに違う美を感じる、と続きます。</p>
-<p>ヒュームは、この見方で止まりません。論文の始めには、人々のいろいろな感じを和解させる規則を探すのは自然なことだ、と書いています。そのうえで、強い良識と細やかな感じを持ち、練習で鍛え、比べることで磨き、偏見を除いた批評家たちが一致して下す評決が、趣味と美の本当の基準だ、と論じます。美は見る人の心にある、という見方は、この論文の中では、そこから先へ進むための出発点に置かれています。</p>
-<p>ヒューム自身も、そうした批評家がどこにいて、どう見分ければよいのかを、すぐあとで問いとして書いています。そして、それは感じの問いでなく事実の問いだ、と答えています。ある人がその資質を持つかで意見が分かれたときは、ほかの議論の分かれる問いと同じく、それぞれが最善の論拠を出し、事実という基準があることを認め、異なる判断をする人を寛く扱うほかない、と書いています。</p>
+<p>スコットランドの哲学者デイヴィッド・ヒュームは、1757 年の論文「趣味の基準について」で、この見方を、ある種の哲学の考えとして紹介しています。</p>
+<p>判断は、自分の外にある事実と合うかどうかで、正しいか誤りかが決まります。けれど感じは、自分の外の何かを指していないので、どれも正しい、という考えです。そこから、美は物そのものの性質ではなく、それを眺める心の中にだけあり、心ごとに違う美を感じる、と続きます。</p>
+<p>ヒュームは、この見方で止まりません。論文の始めには、人々のいろいろな感じを和解させる規則を探すのは自然なことだ、と書いています。</p>
+<p>そのうえで、強い良識と細やかな感じを持ち、練習で鍛え、比べることで磨き、偏見を除いた批評家たちが一致して下す評決が、趣味と美の本当の基準だ、と論じます。美は見る人の心にある、という見方は、この論文の中では、そこから先へ進むための出発点に置かれています。</p>
+<p>ヒューム自身も、そうした批評家がどこにいて、どう見分ければよいのかを、すぐあとで問いとして書いています。そして、それは感じの問いでなく事実の問いだ、と答えています。</p>
+<p>ある人がその資質を持つかで意見が分かれたときは、ほかの議論の分かれる問いと同じく、それぞれが最善の論拠を出し、事実という基準があることを認め、異なる判断をする人を寛く扱うほかない、と書いています。</p>
 <details class="acc"><summary>詳しく — 原文の鍵の文</summary>
 
 <div class="tablefit cols-2">
@@ -291,13 +320,26 @@
 <p>出典：Hume, D. (1757) "Of the Standard of Taste", <em>Four Dissertations</em>, pp.203–240（パブリックドメイン。<a href="https://en.wikisource.org/wiki/Four_Dissertations/Of_the_Standard_of_Taste">1757 年の初版の Wikisource の翻刻</a>で本文照合済。pp.208–209・229）。訳は Claude。</p>
 </details>
 
+</div></details><details class="sec" id="美という語はどこから来たか" open><summary><h2 class="sec-h2">美という語は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="なぜ美という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、美という語が切り出されたのか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
 </div></details><details class="sec" id="数学者がいちばん美しいと呼んできた式"><summary><h2 class="sec-h2">数学者が、いちばん美しいと呼んできた式</h2></summary><div class="secbody">
 <p><a id="bt-euler"></a>たとえば、数学は正しいか間違いかの学問で、美しいかどうかとは関わりがない、とよく思われています。</p>
-<p>オイラーの等式は、e<sup>iπ</sup> + 1 = 0 と書かれます。ここには、高校までに習う五つの数がそろっています。数えることの始まりの 1、何も無いことを表す 0、円周率の π、自然対数の底の e、二乗すると −1 になる虚数単位の i です。e<sup>ix</sup> = cos x + i sin x という式はオイラーが 1748 年の本に載せましたが、+1 = 0 で閉じるこの形は、オイラーの本の中にははっきりとは出てきません。</p>
-<p>数学者のキース・デブリンは、2002 年の記事で、この式を、愛の本質をとらえるシェイクスピアのソネットにたとえました。そのうえで、美しいわけを書いています。出どころも、もとの考え方も、向き合った問題も違う五つの数が、一つの式の中で溶け合い、どの部分よりも大きな全体をなす。そして、この式は、つなぎ結ぶものは分けるものより美しい、ということを思い出させる、と書きます。</p>
-<p>ロバート・クリースは、物理学の雑誌『Physics World』の 2007 年の記事で、電気技術者のポール・ネイヒンがこの式を「数学的な美の手本（gold standard）」と呼んだことを引いています。クリースは、こうした式の値打ちを、ばらばらに見えるものが一つのまとまりの中に結ばれていることを、少ない部品で短く示すところに置きました。</p>
-<p>美しさは、脳の働きでも測られています。神経科学者のセミール・ゼキと数学者のマイケル・アティヤらは、2014 年の研究で、数学者 15 人に 60 の式の美しさを評してもらい、評しているときの脳を調べました。最も一貫して美しいとされたのは、オイラーの等式でした。60 の式を通して見ると、美しいと感じた度合いに応じて、目の上の奥にある脳の所（内側眼窩前頭皮質）がより強く働きました。これまでの研究で、絵や音楽の美しさを感じるときに働くと分かっていた所です。</p>
-<p>この研究では、式を理解している度合いも聞いています。理解と美しさの評価はおおむね相関しましたが（人によってはほとんど相関しませんでした）、一致はしませんでした。理解していても美しいとしない式がありました。そして、その脳の所の働きは、理解の度合いでは説明できず、美しさの経験だけで説明できました。数学の美しさも、理解とは別の、感じとして起きていると読めます。</p>
+<p>オイラーの等式は、e<sup>iπ</sup> + 1 = 0 と書かれます。ここには、高校までに習う五つの数がそろっています。数えることの始まりの 1、何も無いことを表す 0、円周率の π、自然対数の底の e、二乗すると −1 になる虚数単位の i です。</p>
+<p>e<sup>ix</sup> = cos x + i sin x という式はオイラーが 1748 年の本に載せましたが、+1 = 0 で閉じるこの形は、オイラーの本の中にははっきりとは出てきません。</p>
+<p>数学者のキース・デブリンは、2002 年の記事で、この式を、愛の本質をとらえるシェイクスピアのソネットにたとえました。そのうえで、美しいわけを書いています。</p>
+<p>出どころも、もとの考え方も、向き合った問題も違う五つの数が、一つの式の中で溶け合い、どの部分よりも大きな全体をなす。そして、この式は、つなぎ結ぶものは分けるものより美しい、ということを思い出させる、と書きます。</p>
+<p>ロバート・クリースは、物理学の雑誌『Physics World』の 2007 年の記事で、電気技術者のポール・ネイヒンがこの式を「数学的な美の手本（gold standard）」と呼んだことを引いています。</p>
+<p>クリースは、こうした式の値打ちを、ばらばらに見えるものが一つのまとまりの中に結ばれていることを、少ない部品で短く示すところに置きました。</p>
+<p>美しさは、脳の働きでも測られています。神経科学者のセミール・ゼキと数学者のマイケル・アティヤらは、2014 年の研究で、数学者 15 人に 60 の式の美しさを評してもらい、評しているときの脳を調べました。最も一貫して美しいとされたのは、オイラーの等式でした。</p>
+<p>60 の式を通して見ると、美しいと感じた度合いに応じて、目の上の奥にある脳の所（内側眼窩前頭皮質）がより強く働きました。これまでの研究で、絵や音楽の美しさを感じるときに働くと分かっていた所です。</p>
+<p>この研究では、式を理解している度合いも聞いています。理解と美しさの評価はおおむね相関しましたが（人によってはほとんど相関しませんでした）、一致はしませんでした。理解していても美しいとしない式がありました。</p>
+<p>そして、その脳の所の働きは、理解の度合いでは説明できず、美しさの経験だけで説明できました。数学の美しさも、理解とは別の、感じとして起きていると読めます。</p>
 <details class="acc"><summary>詳しく — 原文の鍵の文と、外れた例</summary>
 
 <div class="tablefit cols-2">
@@ -346,10 +388,14 @@
 
 </div></details><div class="reader-part" id="part-2"><p class="reader-part__no">第二部</p><p class="reader-part__title">美は、考えを動かすか</p></div><details class="sec" id="美の感覚が考えを選び引き寄せる"><summary><h2 class="sec-h2">美の感覚が、考えを選び、引き寄せる</h2></summary><div class="secbody">
 <p><a id="bt-sieve"></a>たとえば、考えは論理で選ぶもので、美しいかどうかは、できあがったあとの飾りだ、と思えます。</p>
-<p>フランスの数学者アンリ・ポアンカレは、1908 年の本『科学と方法』で、自分の数学上の発見を振り返りました。無意識は、たくさんの組み合わせを作ります。そのうち意識に上がってくるのは、数学者が知っている特別な美の感覚に触れるものだけだ、という仮説を置き、その美の感覚が細かなふるいの役を果たす、と書いています。美しいかどうかが、考えが意識に上る前に、考えを選んでいる、という見方です。この本の話は「<a href="creative-thinking.html#ct-incubation">創造的思考とは</a>」の章で詳しく見ています。</p>
-<p>アメリカの哲学者チャールズ・サンダース・パースは、同じ 1908 年の論文で、目的を持たない心の遊び（Pure Play）を書いています。その遊びは、美を眺める形をとることもあれば、経験の三つの世界のどれかにある不思議や、そのうち二つの世界の結びつきに目を留めて、その原因を思いめぐらす形をとることもあります。パースは、この思いめぐらす形をミュージングと名付け、その中で仮説が生まれると書きました。ミュージングの中で、ある考えは、まず惹かれる空想として見つかります。考えを進めるほど、その美しさのゆえに、心のあらゆる所から応えが返ってきます。やがて人は、考えの美しさと、その気高い実際の役立ちによって、本性の深みまで揺り動かされる、と書いています。ここでは、美しさが、論証より先に、人を考えへ引き寄せています。この論文は「<a href="peirce-love-abduction.html#pa-musement">パースの創造的な愛とアブダクションを、Love と呼びたいもので読む</a>」でも読んでいます。</p>
+<p>フランスの数学者アンリ・ポアンカレは、1908 年の本『科学と方法』で、自分の数学上の発見を振り返りました。</p>
+<p>無意識は、たくさんの組み合わせを作ります。そのうち意識に上がってくるのは、数学者が知っている特別な美の感覚に触れるものだけだ、という仮説を置き、その美の感覚が細かなふるいの役を果たす、と書いています。美しいかどうかが、考えが意識に上る前に、考えを選んでいる、という見方です。この本の話は「<a href="creative-thinking.html#ct-incubation">創造的思考とは</a>」の章で詳しく見ています。</p>
+<p>アメリカの哲学者チャールズ・サンダース・パースは、同じ 1908 年の論文で、目的を持たない心の遊び（Pure Play）を書いています。その遊びは、美を眺める形をとることもあれば、経験の三つの世界のどれかにある不思議や、そのうち二つの世界の結びつきに目を留めて、その原因を思いめぐらす形をとることもあります。</p>
+<p>パースは、この思いめぐらす形をミュージングと名付け、その中で仮説が生まれると書きました。ミュージングの中で、ある考えは、まず惹かれる空想として見つかります。考えを進めるほど、その美しさのゆえに、心のあらゆる所から応えが返ってきます。やがて人は、考えの美しさと、その気高い実際の役立ちによって、本性の深みまで揺り動かされる、と書いています。</p>
+<p>ここでは、美しさが、論証より先に、人を考えへ引き寄せています。この論文は「<a href="peirce-love-abduction.html#pa-musement">パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ</a>」でも読んでいます。</p>
 <p>二人とも、美の感覚を、どの考えに向かうかが決まるところで働くものとして書いています。</p>
-<p><a id="bt-beauty-driven"></a>このサイトでは、この働きを芯に置いた考え方を、美駆動思考（Beauty-Driven Thinking）と呼んできました。創造の過程で、美しさの感覚が向かう先を決める役を果たす、という仮説に立つ考え方です。論理の正しさだけでなく、直感で感じる美しさが、作るときの判断を導く、と見ます。ポアンカレのふるいとパースの惹かれは、この仮説が指す働きを、古典の側から書いたものとして読めます（この読みは Claude のものです）。</p>
+<p><a id="bt-beauty-driven"></a>このサイトでは、この働きを芯に置いた考え方を、美駆動思考（Beauty-Driven Thinking）と呼んできました。創造の過程で、美しさの感覚が向かう先を決める役を果たす、という仮説に立つ考え方です。</p>
+<p>論理の正しさだけでなく、直感で感じる美しさが、作るときの判断を導く、と見ます。ポアンカレのふるいとパースの惹かれは、この仮説が指す働きを、古典の側から書いたものとして読めます（この読みは Claude のものです）。</p>
 <details class="acc"><summary>詳しく — 原文の鍵の文</summary>
 
 <div class="tablefit cols-2">
@@ -396,9 +442,12 @@
 </div></details><div class="reader-part" id="part-3"><p class="reader-part__no">第三部</p><p class="reader-part__title">言い当てられないものの美</p></div><details class="sec" id="愛を何でないかで語る詩"><summary><h2 class="sec-h2">愛を、何でないかで語る詩</h2></summary><div class="secbody">
 <p><a id="bt-sonnet"></a>デブリンが引き合いに出した、愛の本質をとらえるシェイクスピアのソネットに、よく読まれてきた 116 番があります。</p>
 <p>たとえば、116 番は、真の愛とは何かを定義した詩だ、と読まれてきました。フォルジャー・シェイクスピア図書館の本文も、各番の頭の一行で、話し手はそうした結びつきを変わらず永遠のものと定義する、と紹介しています。</p>
-<p>詩の言葉を追うと、愛を何かだと言う前に、何でないかを言っています。相手が変わるのを見て変わる愛、離れる者にならって離れる愛は、愛ではない。そのうえで、愛を比喩で言います。嵐を見下ろして揺るがない標であり、さまよう船にとっての星である。その星は、高さは測れても、値打ちは知れない。続けて、愛は時の道化ではない、と否定に戻ります。</p>
-<p>1881 年から 1924 年に出た六つの注釈書は、測れる高さと、知れない値打ちを分け、愛を測れない側に置く読みでそろっています。ただ、何の高さか（星か、灯台か）と、値打ちをどんな力と読むかは、注釈書で分かれます。1918 年の注釈書は、知れない値打ちとは、導くだけでなく引き寄せる力、つまり星の全き影響かもしれない、とし、それを知っているのは愛する者だけだ、と注しています。</p>
-<p>今の研究には、この詩を、定義そのものでなく、定義できないことを演じる詩として読むものがあります。マルタ大学のマリオ・アキリーナは、2011 年の論文で、話し手は否定を重ねて愛の本質を示そうとするが、否定されたものは消えずに残る、と書きます。愛は「定義できないものとして変わらずにあること」でしか定義できず、この詩は愛の定義の不可能さの上演だ、と読みます。終わりの二行（これが誤りで、私に対して証されるなら、私は何も書かなかったし、誰も愛したことがない）は、論理の証明でなく、証言として真を差し出す、としています。</p>
+<p>詩の言葉を追うと、愛を何かだと言う前に、何でないかを言っています。相手が変わるのを見て変わる愛、離れる者にならって離れる愛は、愛ではない。</p>
+<p>そのうえで、愛を比喩で言います。嵐を見下ろして揺るがない標であり、さまよう船にとっての星である。その星は、高さは測れても、値打ちは知れない。続けて、愛は時の道化ではない、と否定に戻ります。</p>
+<p>1881 年から 1924 年に出た六つの注釈書は、測れる高さと、知れない値打ちを分け、愛を測れない側に置く読みでそろっています。ただ、何の高さか（星か、灯台か）と、値打ちをどんな力と読むかは、注釈書で分かれます。</p>
+<p>1918 年の注釈書は、知れない値打ちとは、導くだけでなく引き寄せる力、つまり星の全き影響かもしれない、とし、それを知っているのは愛する者だけだ、と注しています。</p>
+<p>今の研究には、この詩を、定義そのものでなく、定義できないことを演じる詩として読むものがあります。</p>
+<p>マルタ大学のマリオ・アキリーナは、2011 年の論文で、話し手は否定を重ねて愛の本質を示そうとするが、否定されたものは消えずに残る、と書きます。愛は「定義できないものとして変わらずにあること」でしか定義できず、この詩は愛の定義の不可能さの上演だ、と読みます。終わりの二行（これが誤りで、私に対して証されるなら、私は何も書かなかったし、誰も愛したことがない）は、論理の証明でなく、証言として真を差し出す、としています。</p>
 <p>愛の本質をとらえる詩の例としてこの章で読んだ 116 番は、愛を一つの性質で言い当てるのでなく、言い当てられないところを指して語っています。</p>
 <details class="acc"><summary>詳しく — 原文の鍵の文と、ソネット集のほかの愛</summary>
 
@@ -449,8 +498,10 @@
 <p><strong>pjdhiro の問い：</strong>「チ。」の美は、侘び寂びの「サビ」の美と関係あるか。</p>
 </blockquote>
 <p>寂びは、中世の歌論から芭蕉の俳諧へと育った、日本の美の言葉です。理論の美を指してきた言葉ではありません。けれど、事典の説明を読むと、寂びは、古いものやさびしいものそのものを指す言葉でもありません。</p>
-<p>たとえば、寂びは、古びたもの、さびしく静かなものの美しさだ、とよく思われています。『日本大百科全書』は、寂びを、単なるさびしさや古さではない、と書きます。さびしく静かなものがいっそう静まり、古くなったものがさらに枯れ、その中に、かすかで奥深いものや、豊かで華やかなものが現れてくる美だ、と説明します。老いて枯れたものと、豊かで華やかなものは、相反する要素です。それらが一つの世界の中で引き合い、その世界を活性化する。寂びは、そうして動いてやまない心の働きから生まれる、二重の構造の美とも捉えられる、としています。</p>
-<p>『ブリタニカ国際大百科事典』は、芭蕉の弟子の向井去来の言葉を引いています。寂びは句の色であり、閑寂な句を言うのではない。老人が甲冑を着けて戦場で働いても、錦を飾って宴に連なっても、老いの姿がある、というたとえです。『去来抄』には、去来の句「花守や白きかしらをつき合せ」（花の番をする人が、白い頭を寄せ合う）を、芭蕉が、寂びの色がよく表れている、とほめた話が載っている、と『日本大百科全書』は書いています。</p>
+<p>たとえば、寂びは、古びたもの、さびしく静かなものの美しさだ、とよく思われています。</p>
+<p>『日本大百科全書』は、寂びを、単なるさびしさや古さではない、と書きます。さびしく静かなものがいっそう静まり、古くなったものがさらに枯れ、その中に、かすかで奥深いものや、豊かで華やかなものが現れてくる美だ、と説明します。老いて枯れたものと、豊かで華やかなものは、相反する要素です。それらが一つの世界の中で引き合い、その世界を活性化する。寂びは、そうして動いてやまない心の働きから生まれる、二重の構造の美とも捉えられる、としています。</p>
+<p>『ブリタニカ国際大百科事典』は、芭蕉の弟子の向井去来の言葉を引いています。寂びは句の色であり、閑寂な句を言うのではない。老人が甲冑を着けて戦場で働いても、錦を飾って宴に連なっても、老いの姿がある、というたとえです。</p>
+<p>『去来抄』には、去来の句「花守や白きかしらをつき合せ」（花の番をする人が、白い頭を寄せ合う）を、芭蕉が、寂びの色がよく表れている、とほめた話が載っている、と『日本大百科全書』は書いています。</p>
 <p>侘びも、もとは、気落ちすることや思いわずらうことを指した言葉です。中世の草庵の暮らしや茶の湯の中で、簡素の中にある閑寂な趣を指す、積極的な美の言葉になりました。侘びは、Love駆動開発の「<a href="business-words.html#ldd-wabi">侘び</a>」の段で、忍耐との関わりから見ています。</p>
 <details class="acc"><summary>詳しく — 事典の言葉</summary>
 
@@ -496,15 +547,113 @@
 
 
 </div></details><div class="reader-part" id="part-4"><p class="reader-part__no">第四部</p><p class="reader-part__title">三つの美を括る</p></div><details class="sec" id="三つの美を一つの語で括れるか"><summary><h2 class="sec-h2">三つの美を、一つの語で括れるか</h2></summary><div class="secbody">
-<p><a id="bt-myo"></a>最初の問いに、対話の相手の Claude は、三つの共通の候補を挙げました。少ない原理が多くを束ねること、欠けや余白が本質を見せること、自分の外の秩序に触れる感じ、の三つです。そのうえで、美は対象の性質でなく、認識の中で起きる出来事だとし、近い言葉として「妙」を出しました。その答えの中の一句を取り上げて、pjdhiro は次のように答えています。</p>
+<p><a id="bt-myo"></a>最初の問いに、対話の相手の Claude は、三つの共通の候補を挙げました。少ない原理が多くを束ねること、欠けや余白が本質を見せること、自分の外の秩序に触れる感じ、の三つです。</p>
+<p>そのうえで、美は対象の性質でなく、認識の中で起きる出来事だとし、近い言葉として「妙」を出しました。その答えの中の一句を取り上げて、pjdhiro は次のように答えています。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>「認識主体が複雑性の崩落と本質の露出を同時に体験する」という部分が重要に感じた。そして「妙」は良い。中庸・バランス・原点0をも表す気がする。</p>
 </blockquote>
 <p>ここまでの章を並べると、三つの見立てが立ちます。どれも Claude の見立てで、原典がそう言っているわけではありません。</p>
-<p><b>一つめ：結び合うこと。</b>デブリンは、出どころの違う五つの数が結び合い、部分より大きな全体になることを美と呼びました。事典は、寂びを、老いて枯れたものと豊かなものとが一つの世界で引き合う美と説明しています。『チ。』の登場人物たちが感じている理論の美と寂びは、出どころの違うものですが、違うものが一つの中で引き合う、という形は似て見えます。</p>
-<p><b>二つめ：言い当てられないところを指すこと。</b>ソネット 116 番は、愛を否定と、測れない値打ちで囲いました。美も、一つの性質で言い当てるより、言い当てられないところを指して語られることがあるように見えます。並べて見えるものとして、ゼキらの研究があります。数学の美しさと結びつく脳の働きは、理解の度合いでは説明できませんでした。Love駆動開発も、駆動源を「<a href="ldd-love.html#ldd-love-not">Love と呼びたいものは、何でないか</a>」の章で、何でないかから語っています。116 番と、語り方の形が似ているかもしれません。</p>
+<p><b>一つめ：結び合うこと。</b>デブリンは、出どころの違う五つの数が結び合い、部分より大きな全体になることを美と呼びました。事典は、寂びを、老いて枯れたものと豊かなものとが一つの世界で引き合う美と説明しています。</p>
+<p>『チ。』の登場人物たちが感じている理論の美と寂びは、出どころの違うものですが、違うものが一つの中で引き合う、という形は似て見えます。</p>
+<p><b>二つめ：言い当てられないところを指すこと。</b>ソネット 116 番は、愛を否定と、測れない値打ちで囲いました。美も、一つの性質で言い当てるより、言い当てられないところを指して語られることがあるように見えます。</p>
+<p>並べて見えるものとして、ゼキらの研究があります。数学の美しさと結びつく脳の働きは、理解の度合いでは説明できませんでした。Love駆動開発も、駆動源を「<a href="ldd-love.html#ldd-love-not">Love と呼びたいものは、何でないか</a>」の章で、何でないかから語っています。116 番と、語り方の形が似ているかもしれません。</p>
 <p><b>三つめ：引き寄せること。</b>ポアンカレの美の感覚は、意識に上る前の考えを選びました。パースの考えは、美しさのゆえに人を引き寄せ、本性の深みまで揺り動かしました。Love駆動開発は、<a href="ldd-concept.html#ldd-answer">Love を、引き寄せられるように感じる力の面と、場の性質の面の両方で見ています</a>。美の引き寄せは、その力の面と並べて見られるかもしれません。</p>
 <p>pjdhiro の言う原点 0 と、これらの見立てがどう関わるかは、まだ見ていません。</p>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
+
+<p><a id="bt-five"></a>美の定義はまだ置いていないので、ここでは、<a href="#bt-sieve">美の感覚が考えを選ぶ</a>という働きに限って見ます。</p>
+<p>Claude の見立て：美の感覚が選ぶ働きは、創造の5段階の「縁」に当たる、と読めるのではないか。縁は、異質なものが出会い、ぶつかる境目です。どの言葉を置けば、出会った二つがどちらも残るかを、美の感覚が選んでいるのかもしれません。芭蕉の「古池や蛙飛びこむ水の音」ができたときの話を、弟子の支考が『葛の松原』に書いています。この話で、仮に当ててみます。</p>
+<ul>
+<li><strong>場</strong>：春の終わりの、江戸の北の庵です。静かで、鳩の声が深く、花はゆっくり落ちています。</li>
+<li><strong>波</strong>：蛙が水に落ちる音が、たまに聞こえます。</li>
+<li><strong>縁</strong>：「蛙飛びこむ水の音」という七五ができます。頭の五文字は、まだ決まりません。庵の静けさと、それを破る水の音とが、向かい合っています。</li>
+<li><strong>渦</strong>：芭蕉は、ただ「古池」と定めます。古い池の静けさと、蛙の立てる音が、どちらも消えないまま、一つの句の中にあります。</li>
+<li><strong>束</strong>：句が残ります。</li>
+</ul>
+<p>別の行き先もありました。弟子の其角は、頭の五文字を「山吹や」ではどうかと言っています。支考は、山吹は風流で華やかだが、古池は質素で実がある、と書き、山吹のうれしい五文字を捨てた心の深さをたたえます。山吹を置けば、また別の句になったのでしょう。</p>
+<p>山吹も、悪い言葉として退けられたのではありません。よい案が二つあって決められないときの手がかりは、どちらが優れているかのほかに、それを置いたときに、もう一方の言葉から何が聞こえてくるかにもあるのかもしれません。</p>
+<p>この話は、弟子が書き残したものです。芭蕉が何を感じて選んだかは、書かれていません。美の感覚で選んだ、というのは、支考の褒め方から Claude が読んだものです。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：各務支考『葛の松原』、佐々醒雪・巌谷小波 校『俳論作法集』（俳諧叢書 第 4 冊、博文館、1914）p.653（<a href="https://dl.ndl.go.jp/pid/950166">国立国会図書館デジタルコレクション</a>の誌面で確認）。今の言葉への言い換えは Claude。原文では、其角は「晋子」と書かれています。</p>
+</details>
+
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>美という語は、心の発達の段階によって、違う向きで受け取られうると推測できます。「これは美しい」という同じ一言が、見せびらかしにも、お手本の話にも、その人の感じ方の話にも聞こえうる、ということです。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述（番号と見出し）</th>
+<th>美の受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-things">3 力の位置を示す「物」</a>（p.25）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-dep">15 欲しいものが手に入らない</a>（p.27）</li></ul></td>
+<td data-label="美の受け取られ方（推測）"><ul class="cell-list"><li>美しいものは、持っていれば強く見える物として受け取られるのかもしれない</li><li>欲しいかどうかが、先に立つのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-model">6 上司と同じ車</a>（p.31）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-appear">16 服装や話し方で判断する</a>（p.32）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules-2">17 自分たちのやり方が正しい</a>（p.34）</li></ul></td>
+<td data-label="美の受け取られ方（推測）"><ul class="cell-list"><li>美しさは、みなが美しいと言うかどうかとして受け取られるのかもしれない</li><li>身なりや持ち物が整っていることが、美しさの目印になるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-1">1 自分の考えと基準に見合うか</a>（p.35）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 専門の知識で際立つ</a>（p.37）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-detail">24 細部に目が向く</a>（p.37）</li></ul></td>
+<td data-label="美の受け取られ方（推測）"><ul class="cell-list"><li>美しさは、技の確かさと、細部の仕上がりとして受け取られるのかもしれない</li><li>美しくないと感じる人は、見る目が無いように見えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul></td>
+<td data-label="美の受け取られ方（推測）"><ul class="cell-list"><li>美しさは、成果に役立つかどうかで受け取られるのかもしれない</li><li>整った見た目は、信用や売れ行きを上げるものとして値打ちを持つのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules-2">17 急進的な多元主義の支持者の多くは、どの序列も抑圧と見る</a>（p.59）</li></ul></td>
+<td data-label="美の受け取られ方（推測）"><ul class="cell-list"><li>美しさは、人や文化ごとに違う感じ方として受け取られるのかもしれない</li><li>よいと決めてきたのは誰か、と問いたくなるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-history">20 歴史の視野と一生の見通し</a>（pp.62–63）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">27 逆説と解けない問いを抱える</a>（p.71）</li></ul></td>
+<td data-label="美の受け取られ方（推測）"><ul class="cell-list"><li>美しさは、逆向きのものが一つに収まっている様子に感じられるのかもしれない</li><li>自分の好みも育ってきたものだと見ながら、それでも選ぶのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li></ul></td>
+<td data-label="美の受け取られ方（推測）">美しいと言ったとたんに、美しくないものを作っている自分に気づくのかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-grain">11 一粒の砂に世界を見る</a>（p.87）</li></ul></td>
+<td data-label="美の受け取られ方（推測）">美しさは、選び取るものでなく、どの小さなものにも見えてくるものとして受け取られるのかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「美」の受け取られ方の表について</summary>
+
+<p>この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「美」という語の受け取られ方を推測したものです。</p>
+<p>根拠には、規則との関わり方・自分と他人の見方・感情の見方などの記述を使いました。原典が、美という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。</p>
+<p>推測の列は、同じ行の根拠を美に当てた Claude の推測です。原典にこの形の表はありません。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html#msw-word-beauty">心の状態で誤解される言葉の目次</a>で見られます。</p>
 
 
 </div></details><div class="reader-part" id="part-5"><p class="reader-part__no">巻末</p></div><details class="sec" id="原典と読む順"><summary><h2 class="sec-h2">原典と、読む順</h2></summary><div class="secbody">
@@ -556,13 +705,13 @@
 </details>
 </div></details>
             </article>
-            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-love.html">Love と駆動源の案内</a><a class="reader-trail__prev" rel="prev" href="good-self-destruction.html">← 前へ：良いの自滅</a><a class="reader-trail__next" rel="next" href="falling.html">次へ：Falling とは →</a></p></nav>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-love.html">Love と駆動源の目次</a><a class="reader-trail__prev" rel="prev" href="good-self-destruction.html">← 前へ：良いの自滅</a><a class="reader-trail__next" rel="next" href="falling.html">次へ：Falling とは →</a></p></nav>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
-                <a href="shelf-love.html">Love と駆動源の案内</a> ・
+                <a href="shelf-love.html">Love と駆動源の目次</a> ・
                 <a href="creative-thinking.html">創造的思考とは</a> ・
-                <a href="peirce-love-abduction.html">パースの創造的な愛とアブダクションを、Love と呼びたいもので読む</a> ・
+                <a href="peirce-love-abduction.html">パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>
         </div>

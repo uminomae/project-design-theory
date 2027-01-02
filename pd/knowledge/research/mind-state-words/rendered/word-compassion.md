@@ -1,0 +1,28 @@
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 慈悲の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-3">5 味方か敵か</a>（p.27）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a>（p.27）</li></ul> | 慈悲は、弱い者が見せる隙か、あとで見返りを求められる手として受け取られるのかもしれない |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-2">4 仲間か敵か</a>（p.31）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-love-ex">9 愛する人の世話に喜ぶ</a>（p.35）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 否定的な気持ちを打ち消す</a>（p.33）</li></ul> | <ul class="cell-list"><li>慈悲は、善い人なら持つはずの優しさとして受け取られるのかもしれない</li><li>向ける先は身近な仲間に寄り、苛立ちを感じた自分には気づきにくいのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-1">1 自分の考えと基準に見合うか</a>（p.35）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-1">13 「〜すべき」と恥や罪悪感</a>（p.39）</li></ul> | <ul class="cell-list"><li>慈悲は、感情に流されて、正しい判断を曲げることのように受け取られるのかもしれない</li><li>自分にも人にも、まず基準を満たすことを求めるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-2">7 気持ちや動機を目標に生かす</a>（p.49）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-society">19 社会は統制でき、良くできる</a>（p.47）</li></ul> | <ul class="cell-list"><li>慈悲は、困りごとを解いて、結果を出すこととして受け取られるのかもしれない</li><li>助けても変わらない相手の前では、続ける意味を見失いやすいのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-3">5 裁くことが少なくなる</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-5">8 共感し、受け容れる力が増す</a>（p.60）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules-2">17 急進的な多元主義の支持者の多くは、どの序列も抑圧と見る</a>（p.59）</li></ul> | <ul class="cell-list"><li>慈悲は、相手の感じ方を裁かずに受け止めることとして受け取られるのかもしれない</li><li>助ける側と助けられる側に分かれることが、上下をつくるように感じられるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-3">5 人が育つのを助けたい</a>（p.65）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-recipient">9 受け手の求めを軽んじうる</a>（p.69）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-7">12 相手の自律を認める</a>（p.71）</li></ul> | <ul class="cell-list"><li>慈悲は、相手が自分で育つのを助けることとして受け取られるのかもしれない</li><li>その分、相手がいま求めているものを、軽く見てしまうこともあるのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-3">4 深く共感的に共にいる</a>（p.83）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-5">8 傷を負った癒し手</a>（p.85）</li></ul> | <ul class="cell-list"><li>慈悲は、助ける側の自分も傷を負っていると知りながら、共にいることとして受け取られるのかもしれない</li><li>「慈悲深い私」という像に、すぐ気づくのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-3">7 生きるもの全てとつながる</a>（p.89）</li></ul> | 慈悲は、誰かが誰かに向けるものというより、生きるもの全てとのつながりの中で、おのずと起きるはたらきとして受け取られるのかもしれない |
+
+</div>
+
+<details><summary>詳しく — 「慈悲」の受け取られ方の表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「慈悲」という語の受け取られ方を推測したものです。
+
+根拠には、自分と他人の見方・規則との関わり方・感情の扱いなどの記述を使いました。原典が、慈悲という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を慈悲に当てた Claude の推測です。原典にこの形の表はありません。
+
+段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。
+
+段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。
+
+</details>

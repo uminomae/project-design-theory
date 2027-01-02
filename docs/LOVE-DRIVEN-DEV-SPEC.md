@@ -58,11 +58,11 @@ Love駆動開発は、プロジェクト（事業・人生・家族・社会を�
 | 欠損駆動思考 | 違和感を問いとして抱える型 | `ks/` |
 | 心理的防衛機制とは | 防衛の種類と成熟の水準 | `pd/reader/defense-mechanisms.html` |
 | 自我の発達段階とは | 段階ごとの見え方と言葉の受け取られ方 | `pd/reader/developmental-stages.html` |
-| 自我の発達段階と心理的防衛機制を、海の像で読む | 段階 × 防衛の翻訳テーブル | `pd/reader/stages-defense.html` |
+| 自我の発達段階と心理的防衛機制を、海の像につなぐ | 段階 × 防衛の翻訳テーブル | `pd/reader/stages-defense.html` |
 | 心理的安全性とは | 防衛の成熟としての心理的安全性 | `pd/reader/psychological-safety.html` |
 | 不安とは | 不安の定義の並び | `pd/reader/anxiety.html` |
 | 共感とは | 共感と近い現象の区別 | `pd/reader/empathy.html` |
-| メタ認知とは | 自己の対象化と他者視点取得の区別 | `pd/reader/metacognition.html` |
+| メタ認知とは | 自分の考えや感情を対象として見ることの定義 | `pd/reader/metacognition.html` |
 | 脆弱性から、全体を知る | 弱い所から全体を知る手法 | `pd/reader/via-vulnerability.html` |
 | 起業家の漸化式と、ジュリア集合 | 駆動源の数学的なたとえ（仮説） | `pd/reader/julia-potential.html` |
 

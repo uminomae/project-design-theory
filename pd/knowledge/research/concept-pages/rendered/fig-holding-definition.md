@@ -1,15 +1,14 @@
 <details id="fig-holding-definition-props" data-peek hidden><summary>抱持のクラス図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
-- ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
+- ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「抱持」
-- 何の一種か（汎化）：「欠損駆動思考の働き」
-- 性質（属性）：「違和感」「支え」
-- 操作（やり方）：「分からないことを、分からないまま置く」
-- つながり（関連）：「欠け」「不二（非二元）」「自我の発達段階」
+- 性質（属性）：「抱える人」「抱えるもの」「抱え方」「支え」
+- メソッド：「抱持する」「分からないことを、分からないまま置く」
+- つながり（関連）：「不二（非二元）」「自我の発達段階」「欠け」
 - 区別するもの：「抱えられること」「気づくこと」
 - 制約：「区別が消えると読まない」
-- 下位の組（場合）：「二軸のまま同時に見る」「識別できないまま包む」
+- 言い方の組：該当無し（抱持の名で書いているのは辞書だけで、並べる言い方が無い）
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -19,89 +18,92 @@
 <p class="fig-title"><b>抱持のクラス図</b> <a class="info-i" href="#fig-holding-definition-props" aria-label="抱持のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-holding-definition" data-zoom data-zoom-title="抱持のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 685" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「抱持」のクラスがあります。一般の語「欠損駆動思考の働き」の下位に立ちます。性質は、「違和感」（反射的に処理せず、問いとして保つ）、「支え」（環境や関係と精神性）です。下位の組「場合」に、「二軸のまま同時に見る」「識別できないまま包む」が並びます。つながりの線が、「欠け」（欠けから構想が始まる所）、「不二（非二元）」（非二元という意味でもある）、「自我の発達段階」（低次では難しくなると pjdhiro は見る）へ伸びます。区別の線が、「抱えられること」（相手や環境に抱えられる側）、「気づくこと」（持ち続けるのとは別）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「区別が消えると読まない」。">
-<rect width="1440" height="685" fill="#ffffff"/>
-<rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">欠損駆動思考の働き</text>
-<text x="982" y="52" font-size="15" text-anchor="start" fill="#334155">一般の語</text>
-<rect x="622.4" y="190" width="435.2" height="259" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="840" y="234" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">抱持</text>
-<rect x="622.4" y="104" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="697.4" y="121" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="697.4" y="141" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="697.4,150 697.4,190" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M689.4,174.0 L697.4,190 L705.4,174.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="707.4" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="622.4" y1="258" x2="1057.6" y2="258" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#抱持を一旦どう定義するか" aria-label="性質「違和感」の章へ"><title>性質「違和感」の章へ</title>
-<rect class="uml-link__hit" x="628.4" y="265" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="640.4" y="299" font-size="19" text-anchor="start" fill="#0f172a">違和感 = 反射的に処理せず、問いとして保つ</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 833" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「抱持」のクラスがあります。性質は、「抱える人」（本人・相手・環境）、「抱えるもの」（体・感情・満たされなさ・不確かさ）、「抱え方」（受け取って返す・吐き出さずに持つ・手を伸ばさずにいる）、「支え」（環境や関係と精神性）です。メソッドは、「抱持する」（抱えて、持ち続ける）、「分からないことを、分からないまま置く」です。つながる相手に「欠け」「不二（非二元）」「自我の発達段階」、区別に「抱えられること」「気づくこと」が並びます。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="833" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="523" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">抱持</text>
+<rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="615.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="436" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="460" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
+<rect x="541.5" y="597" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="621" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<a class="uml-link" href="#抱持は何で分かれるか" aria-label="性質「抱える人」の章へ"><title>性質「抱える人」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">抱える人 = 本人・相手・環境</text>
 </a>
-<a class="uml-link" href="#抱持を一旦どう定義するか" aria-label="性質「支え」の章へ"><title>性質「支え」の章へ</title>
-<rect class="uml-link__hit" x="628.4" y="321" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="640.4" y="355" font-size="19" text-anchor="start" fill="#0f172a">支え = 環境や関係と精神性</text>
+<a class="uml-link" href="#抱持は何で分かれるか" aria-label="性質「抱えるもの」の章へ"><title>性質「抱えるもの」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">抱えるもの = 体・感情・満たされなさ・不確かさ</text>
 </a>
-<line x1="622.4" y1="380" x2="1057.6" y2="380" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#やり方" aria-label="やり方「分からないことを、分からないまま置く」の章へ"><title>やり方「分からないことを、分からないまま置く」の章へ</title>
-<rect class="uml-link__hit" x="628.4" y="387" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="640.4" y="421" font-size="19" text-anchor="start" fill="#0f172a">分からないことを、分からないまま置く()</text>
+<a class="uml-link" href="#抱持は何で分かれるか" aria-label="性質「抱え方」の章へ"><title>性質「抱え方」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="297" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">抱え方 = 受け取って返す・吐き出さずに持つ・手を伸ばさずにい</text>
+<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">る</text>
 </a>
-<polyline points="840,190 840.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M840,90 L848.0,106.0 L832.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
-<text x="856" y="148" font-size="16" text-anchor="start" fill="#1d4ed8">その働きの一つ</text>
-<a class="uml-link" href="lack.html" aria-label="欠けのページへ"><title>欠けのページへ</title>
+<a class="uml-link" href="#抱えておくことを支えるもの" aria-label="性質「支え」の章へ"><title>性質「支え」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="377" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">支え = 環境や関係と精神性</text>
+</a>
+<line x1="540.0" y1="472" x2="1140.0" y2="472" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#抱持を一旦どう定義するか" aria-label="メソッド「抱持する」の章へ"><title>メソッド「抱持する」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="479" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="513" font-size="19" text-anchor="start" fill="#0f172a">抱持する()</text>
+</a>
+<a class="uml-link" href="#やり方" aria-label="メソッド「分からないことを、分からないまま置く」の章へ"><title>メソッド「分からないことを、分からないまま置く」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="535" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="569" font-size="19" text-anchor="start" fill="#0f172a">分からないことを、分からないまま置く()</text>
+</a>
+<a class="uml-link" href="nondual.html" aria-label="不二（非二元）のページへ"><title>不二（非二元）のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">欠け</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">不二（非二元）</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">欠けから構想が始まる所</text>
-<polyline points="230,66.0 476,66.0 622.4,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="nondual.html" aria-label="不二（非二元）のページへ"><title>不二（非二元）のページへ</title>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">非二元という意味でもある</text>
+<polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">不二（非二元）</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">非二元という意味でもある</text>
-<polyline points="230,150.0 476,150.0 622.4,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
+<text x="238" y="143.0" font-size="12" text-anchor="start" fill="#334155">低次では難しくなると pjdhiro は見る</text>
+<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="lack.html" aria-label="欠けのページへ"><title>欠けのページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">欠け</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="227.0" font-size="12" text-anchor="start" fill="#334155">低次では難しくなると pjdhiro は見る</text>
-<polyline points="230,234.0 476,234.0 622.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">欠けから構想が始まる所</text>
+<polyline points="230,234.0 476,234.0 540.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">抱えられること</text>
 <text x="256" y="311.0" font-size="13" text-anchor="start" fill="#334155">«区別» 相手や環境に抱えられる側</text>
-<polyline points="622.4,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="540.0,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">気づくこと</text>
 <text x="256" y="395.0" font-size="15" text-anchor="start" fill="#334155">«区別» 持ち続けるのとは別</text>
-<polyline points="622.4,402.0 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="540.0,402.0 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
+<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
-<polyline points="1057.6,234 1144,234 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1195.0" y="100" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1057.6,234 1144,234 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<polyline points="840,485 840.0,465.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,449 L848.0,465.0 L832.0,465.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="477" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 場合</text>
-<line x1="705.0" y1="485" x2="975.0" y2="485" stroke="#6d28d9" stroke-width="2"/>
-<line x1="705.0" y1="485" x2="705.0" y2="519" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#抱持の二つの場合" aria-label="「二軸のまま同時に見る」の章へ"><title>「二軸のまま同時に見る」の章へ</title>
-<rect x="585.0" y="519" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="554" font-size="17" text-anchor="middle" fill="#0f172a">二軸のまま同時に見る</text>
-</a>
-<line x1="975.0" y1="485" x2="975.0" y2="519" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#抱持の二つの場合" aria-label="「識別できないまま包む」の章へ"><title>「識別できないまま包む」の章へ</title>
-<rect x="855.0" y="519" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="554" font-size="17" text-anchor="middle" fill="#0f172a">識別できないまま包む</text>
-</a>
-<path class="uml-link__edge" d="M20 609H1408L1420 621V665H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 609V621H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="643" font-size="17" text-anchor="start" fill="#0f172a">{区別が消えると読まない}</text>
-<polyline points="1057.6,429 1432,429 1432,637.0 1420,637.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,128 1179.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,128 L1179.0,136.0 L1179.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="840,633 840,683" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M410 683H1258L1270 695V727H410Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1258 683V695H1270" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="426" y="709" font-size="16" text-anchor="start" fill="#334155">言い方の組：該当無し（抱持の名で書いているのは辞書だけで、並べる言い方が無い）</text>
+<path class="uml-link__edge" d="M20 757H1408L1420 769V813H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 757V769H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="791" font-size="17" text-anchor="start" fill="#0f172a">{区別が消えると読まない}</text>
+<polyline points="1140.0,613 1432,613 1432,785.0 1420,785.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>抱持を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

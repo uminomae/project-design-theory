@@ -56,7 +56,7 @@ ROLE_PENDING = set()
 DITA_PENDING = set()
 # 日本語版を目次と部品に分けたあとも、分ける前の形（全部の章の本文）を持つ英語版。訳した版の日本語のページと同じ型のまま置き、
 # 今の日本語版の型とは照らさず、知らせる。訳し直して目次の形にしたら外す（2026-12-23）
-EN_BEFORE_SPLIT = {"pd/reader/love-driven-dev-en.html"}
+EN_BEFORE_SPLIT = set()
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
 
@@ -83,7 +83,7 @@ def files():
     os.chdir(ROOT)
     out = ["index.html", "404.html"]
     # AI協働のノートは ai-collab/ にある（2026-12-18）
-    for pat in ("reader/**/*.html", "ai-collab/*.html", "translations/*.html", "redirects/reader/*.html", "src/**/*.html", "content/**/*.html"):
+    for pat in ("reader/**/*.html", "ai-collab/*.html", "joushiki/*.html", "translations/*.html", "redirects/reader/*.html", "src/**/*.html", "content/**/*.html"):
         out += sorted(glob.glob(pat, recursive=True))
     hidden = ("reader/archive/", "src/backgrounds/", "src/shaders/diag.html")
     return [f for f in out if not f.startswith(hidden) and is_tracked(os.path.join("pd", f))]
@@ -307,10 +307,10 @@ def dita_errs(paths):
     - 種類の外（outside）のページは、型の印を持たない。
     - ほかのページは、型の印 pd-dita-type（§6 の型のどれか）と根拠の印 pd-dita-note（文の頭に決め手：機械・読む・pjdhiro）を一つずつ持つ（DITA_PENDING は知らせだけ）。
     - 英語版（-en.html）は、日本語版と同じ型（EN_BEFORE_SPLIT は、訳した版の型のまま。知らせだけ）。
-    - 概念ページの台帳（concept-pages.json）で type が concept のページは pdTerm。"""
+    - 概念ページの台帳（concept-pages.json）で type が concept のページは pdTerm（根拠の印の頭が「読む」「pjdhiro」のページは、本文で決めた型のまま。2026-12-29）。"""
     sys.path.insert(0, os.path.join(REPO, "pd", "scripts"))
     from dita_table_markup import TYPE_NAMES
-    errs, warns, val = [], [], {}
+    errs, warns, val, why = [], [], {}, {}
     # 足した型の一覧は、設計書 §6 の型の表（| 型 | 元の型 | 定義 | …）の一列目と同じでなければ止める。元の型は DITA の型だけ
     d = open(os.path.join(REPO, "pd", "knowledge", "research", "site-about", "DESIGN-page-kinds.md"), encoding="utf-8").read()
     m = re.search(r"^\| 型 \| 元の型 \| 定義 \|.*?\n((?:\|.*\n)+)", d, re.M)
@@ -355,7 +355,7 @@ def dita_errs(paths):
             continue
         if len(n) != 1 or not re.match(r"(機械|読む|pjdhiro)：.", n[0]):
             errs.append(f"{rel}：DITA の根拠の印（pd-dita-note）が一つでないか、文の頭に決め手（機械・読む・pjdhiro）が無い")
-        val[rel] = t[0]
+        val[rel], why[rel] = t[0], n[0].split("：")[0] if n else "機械"
     for rel, v in val.items():
         if rel.endswith("-en.html"):
             ja = rel[: -len("-en.html")] + ".html"
@@ -367,7 +367,7 @@ def dita_errs(paths):
         cp = json.load(open(os.path.join(REPO, "pd", "knowledge", "research", "concept-pages", "concept-pages.json"), encoding="utf-8"))
         for p in cp.get("pages", []):
             h = p.get("html")
-            if p.get("type") == "concept" and h and h in val and val[h] != "pdTerm":
+            if p.get("type") == "concept" and h and h in val and val[h] != "pdTerm" and why[h] == "機械":
                 errs.append(f"{h}：概念ページの台帳に載るのに、DITA の型が pdTerm でない（{val[h]}）")
     except (OSError, ValueError):
         errs.append("概念ページの台帳（concept-pages.json）が読めない")

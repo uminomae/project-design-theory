@@ -49,7 +49,7 @@ def page_meta():
     d = json.loads((PD / "pages.json").read_text(encoding="utf-8"))
     out = {}
     for p in d["pages"]:
-        m = re.fullmatch(r"pd/(?:reader|ai-collab)/([a-z0-9-]+)\.html", p.get("path", ""))
+        m = re.fullmatch(r"pd/(?:reader|ai-collab|joushiki)/([a-z0-9-]+)\.html", p.get("path", ""))
         if m:
             out[m.group(1)] = p
     at = {html: k for k, (_, html) in uml_pages.SPECIAL.items()}
@@ -89,16 +89,22 @@ def collect():
                "url": mp.get("url"), "title": (mp.get("title") or "").split(" | ")[0] or None,
                "knowledgeType": mp.get("knowledgeType"), "form": []}
         try:
-            if "<!--UML:class " in md:
+            if from_ := uml_class_marks.callers(md):
+                rec["callers"] = from_
+            if "<!--UML:class " in md or "<!--UML:define " in md:
                 c = uml_class_marks.parse(md)
-                rec["form"].append("class")
-                rec["class"] = {
+                # define：ほかのページが形にするクラスの、定義の中身を書くページ（設計書 §8.5・試し・2026-12-28）
+                form = "define" if c["define"] else "class"
+                rec["form"].append(form)
+                rec[form] = {
                     "name": c["class"],
                     "general": [{"to": a, "label": b} for a, b in c["general"]],
                     "individual": [{"to": a, "label": b} for a, b in c["individual"]],
                     "attr": [{"name": a, "body": b, "stereo": t} for a, b, t in c["attr"]],
+                    **({"op": [{"name": a, "body": b} for a, b in c["op"]]} if c["op"] else {}),
+                    **({"wip": dict(c["wip"])} if c["wip"] else {}),
                     "part": [{"to": a, "label": b} for a, b in c["part"]],
-                    "assoc": [{"to": a, "label": b} for a, b in c["assoc"]],
+                    "assoc": [{"to": a, "label": b, **({"ref": c["named"][(a, b)]} if (a, b) in c["named"] else {})} for a, b in c["assoc"]],
                     "distinct": [{"to": a, "label": b} for a, b in c["distinct"]],
                     "constraint": c["constraint"],
                     "genset": [{"name": a, "subs": b, "strong": t} for a, b, t in c["genset"]],
@@ -156,7 +162,7 @@ def collect():
 
     by_slug = {r["slug"]: r for r in pages}
     for r in pages:
-        c = r.get("class")
+        c = r.get("class") or r.get("define")
         if c:
             for g in c["general"]:
                 add("general", c["name"], g["to"], g["label"], r["slug"])
@@ -187,12 +193,13 @@ def collect():
         # アダプタの束ねる約束と、つなぐもの（head の印）。公開のページはその名に、クラスを形にするページならクラスの名に寄せる
         for ad in [r["adapts"]] if r.get("adapts") else []:
             for mem in ad["members"]:
-                ms = re.fullmatch(re.escape(BASE) + r"(?:reader|ai-collab)/([a-z0-9-]+)\.html", mem)
+                ms = re.fullmatch(re.escape(BASE) + r"(?:(?:reader|ai-collab|joushiki|(?:cs|as|ks)(?:/reader)?)/([a-z0-9-]+)\.html|(cs|as|ks)/)", mem)
+                aim = (ms.group(1) or ms.group(2)) if ms else ""  # cs/ のような入口は、フォルダーの名で呼ぶ
                 to = mem
-                if ms and ms.group(1) in by_slug and "class" in by_slug[ms.group(1)]:
-                    to = by_slug[ms.group(1)]["class"]["name"]
-                elif ms:
-                    to = "page:" + ms.group(1)
+                if aim in by_slug and "class" in by_slug[aim]:
+                    to = by_slug[aim]["class"]["name"]
+                elif aim:
+                    to = "page:" + aim
                 edges.append({"kind": "adapts", "from": r["slug"], "to": to, "label": ad["hub"], "page": r["slug"],
                               "resolved": to in classes})
         for kind in ("tests", "results"):
@@ -242,7 +249,7 @@ def collect():
                   "toPagePath は、クラスに合わない名が、サイトのページの題（「とは」と副題を除く）に一字ずつ合うか、書いたページのリンクの字の頭に合うときの、そのページ。"
                   "why は、関連と区別の行き先がクラスに合わない理由（WHY の三つ）。",
         "counts": {"pages": len(pages), "classes": len(classes),
-                   "byForm": {f: sum(f in r["form"] for r in pages) for f in ("class", "operations", "interface", "tests", "results", "instances")},
+                   "byForm": {f: sum(f in r["form"] for r in pages) for f in ("class", "define", "operations", "interface", "tests", "results", "instances")},
                    "why": {k: {w: sum(e["kind"] == k and e.get("why") == w for e in edges) for w in WHY} for k in ("part", "assoc", "distinct")},
                    "byEdge": {k: sum(e["kind"] == k for e in edges) for k in sorted({e["kind"] for e in edges})}},
         "classes": classes,

@@ -1,4 +1,4 @@
-# 数学の関数を、man の書き方で読む
+# 数学の関数を、man の書き方につなぐ
 
 <div class="reader-lead glow-card" id="man-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で、Claude が数学の関数を、man（コンピュータの命令の説明書）の書き方につないで、関数ごとの説明書を作っています。</p>
@@ -53,7 +53,9 @@ man は、コンピュータで「man exp」のように打つと、その命令
 
 <a id="man-exp"></a>複素数の指数関数です。オイラーの等式 e<sup>iπ</sup> + 1 = 0 は、この関数に iπ を入れると −1 が返る、という一行にあたります。
 
-この説明書は、元になったものに書き足した形です。元は、数学のライブラリや教科書の厚めの説明（Wolfram Language の Exp・C の man exp(3)・複素解析の教科書など）に、分かれて書かれている中身です。そこに、読み物「[オイラーの等式が、たたんだもの](euler-unfolded.html#eo-help)」で開いたものを書き足しました。<span class="help-add">色の付いた行</span>が、書き足した所です。
+この説明書は、元になったものに書き足した形です。元は、数学のライブラリや教科書の厚めの説明（Wolfram Language の Exp・C の man exp(3)・複素解析の教科書など）に、分かれて書かれている中身です。
+
+そこに、読み物「[オイラーの等式が、たたんだもの](euler-unfolded.html#eo-help)」で開いたものを書き足しました。<span class="help-add">色の付いた行</span>が、書き足した所です。
 
 <pre class="help-doc" id="man-exp-doc"><b>exp(z)</b>
   複素数 z を受け取り、e の z 乗を返す。

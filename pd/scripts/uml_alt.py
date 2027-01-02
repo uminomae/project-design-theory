@@ -42,7 +42,7 @@ def alt(m):
     if m["attr"]:
         out.append(f"性質は、{noted(m['attr'])}です")
     if m["op"]:
-        out.append(f"操作（やり方）は、{names(m['op'])}です")
+        out.append(f"メソッドは、{noted(m['op'])}です")
     for name, subs, strong in m["genset"]:
         out.append(f"下位の組「{name}」に、{names(subs)}が並びます" + (f"（「{strong}」を強めて描きます）" if strong else ""))
     if m["genset_none"]:

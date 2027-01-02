@@ -1,4 +1,4 @@
-# いつ止めて、決めて、見直すか — 記録
+# 意思決定の五つの論を、止め時の問いにつなぐ — 記録
 
 原稿は `READER-decision-stopping.md`（公開は `reader/decision-stopping.html`・工事中・noindex・アダプタ）。Issue #293。
 

@@ -285,7 +285,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D15-aesth
 
 **一次情報**：
 
-- Eco, U. (1989). *The Open Work*. A. Cancogni 訳. Cambridge, MA: Harvard University Press。第 1〜6 章は『Opera aperta』（初版 1962）から。台帳に行が無い（台帳に足す案）。原典を探す道具は Internet Archive の貸し出し（https://archive.org/details/openwork0000ecou ）と、OpenAlex が挙げた Monoskop の写し（http://monoskop.org/images/6/6b/Eco_Umberto_The_Open_Work.pdf ）を出しました。Monoskop の写しを取り、扉と著作権の頁で Harvard 1989 年版の写しと確かめました（318 面。頁の画像でなく、文字に起こして組み直した写しで、字の誤りが混じります）。序文（D. Robey）は、第 2・3 章に後の版で足された論が入り（pp.xi–xii）、第 6 章は初版のすぐ後に出て後の版に収められた論だと書いています（p.xiii）。著作権の頁は、第 1 章と第 11 章を B. Merry の訳と書いています（写しでは「1」の字が崩れています）。上げた人と権利は未確認です。頁は本の頁（頁の頭の番号）。読んだ頁：pp.19–20・60・64–67。
+- Eco, U. (1989). *The Open Work*. A. Cancogni 訳. Cambridge, MA: Harvard University Press。第 1〜6 章は『Opera aperta』（初版 1962）から。台帳に行がある。原典を探す道具は Internet Archive の貸し出し（https://archive.org/details/openwork0000ecou ）と、OpenAlex が挙げた Monoskop の写し（http://monoskop.org/images/6/6b/Eco_Umberto_The_Open_Work.pdf ）を出しました。Monoskop の写しを取り、扉と著作権の頁で Harvard 1989 年版の写しと確かめました（318 面。頁の画像でなく、文字に起こして組み直した写しで、字の誤りが混じります）。序文（D. Robey）は、第 2・3 章に後の版で足された論が入り（pp.xi–xii）、第 6 章は初版のすぐ後に出て後の版に収められた論だと書いています（p.xiii）。著作権の頁は、第 1 章と第 11 章を B. Merry の訳と書いています（写しでは「1」の字が崩れています）。上げた人と権利は未確認です。頁は本の頁（頁の頭の番号）。読んだ頁：pp.19–20・60・64–67。
 
 **照合の状態**：未照合（上げた人の分からない写しで読んだ。英訳 pp.19–20・60・64–67）。読者が開ける写しは http://monoskop.org/images/6/6b/Eco_Umberto_The_Open_Work.pdf で、2026-12-04 に開いて本文が読めることを確かめました（Internet Archive の版は貸し出しだけです）。
 

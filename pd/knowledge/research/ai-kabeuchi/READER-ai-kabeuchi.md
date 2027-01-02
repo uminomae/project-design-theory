@@ -40,7 +40,7 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 
 <!--UML:operations AI 壁打ちでの調べもの | pjdhiro | このページ | | 本文のリンク-->
 
-<!--UML:nolink デザイン・信頼・思考・時間 | 論文が調べた作業の名・答えの当てになる度合い・発散思考という段の名・時間に追われる場面で、概念ページの語の使い方と違う-->
+<!--UML:nolink デザイン・信頼・思考・時間・注意 | 枠の題としての注意書き・論文が調べた作業の名・答えの当てになる度合い・発散思考という段の名・時間に追われる場面で、概念ページの語の使い方と違う-->
 
 <!--FIGURE:ai-kabeuchi-uml-->
 
@@ -91,7 +91,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 こう見ると、AI の答えに外れた所があっても、それだけで捨てる理由にはなりません。一つの答えで決めず、ほかの面と並べて見ればよいからです。
 
-この見方で、実際に多くの分野の論を並べてみた例は、創造とはの「[調査の経緯](../cs/reader/research-history.html)」にあります。
+この見方で、実際に多くの分野の論を並べてみた例は、創造の探索の「[調査の経緯](../cs/reader/research-history.html)」にあります。
 
 ### 論文も、視点の足場として置く
 
@@ -273,17 +273,17 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 - **原典へ辿れるようにしておく**：外れた所を読む人が見分けられるのは、出典から原典へ辿れるときです。
 - **言葉の中身がそろっている**：Sato 2026<sup class="reader-ref"><a href="#kb-ref-7">[7]</a></sup> では、課題の基本の概念が AI とそろっていなかった一人には、鏡の働きが起きませんでした。話が噛み合わないときは、先に言葉の中身をすり合わせる必要がありそうです（「[話が噛み合わないとき、先に言葉の中身をすり合わせる](../reader/vibe-to-code.html#vc-align)」）。
 
-## 段階によって、このやり方はどう読まれるか
-
-<!--OPEN-->
-
-🚧 工事中です。
-
 ## AI がこのページを使うとき
 
 <!--OPEN-->
 
-<a id="kb-ai"></a>このページは、AI に読ませて使うこともできます。たとえば、このページの URL や原稿を Claude や ChatGPT に渡して、調べものの壁打ちの相手をさせるときです。そのとき AI に守ってほしいことを、本文から抜き出して、次の畳みに並べています。
+<a id="kb-ai"></a>このページは、AI に読ませて使うこともできます。<a class="info-i" href="#kb-ai-howto" aria-label="AI に読ませる使い方について"></a>
+
+<details id="kb-ai-howto" data-peek hidden><summary>AI に読ませる使い方</summary>
+
+たとえば、このページの URL や原稿を Claude や ChatGPT に渡して、調べものの壁打ちの相手をさせるときです。そのとき AI に守ってほしいことを、本文から抜き出して、次の畳みに並べています。
+
+</details>
 
 <details><summary>AI に守ってほしいこと</summary>
 
@@ -330,7 +330,7 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">私というアプリを、読めるようにした一年</span><span class="reader-linkcard__sub">AI が膨らませたものを原典で削り、普通の言葉に直していった一年の軌跡。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="../reader/about.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトの案内</span><span class="reader-linkcard__sub">サイトの原稿を、AI の知識ベースとして読み込ませて使う方法。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトについて - 目次</span><span class="reader-linkcard__sub">サイトの原稿を、AI の知識ベースとして読み込ませて使う方法。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html</span></span>
 </a>
 </div>
 
@@ -338,7 +338,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html?cat=ai-kabeuchi">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の案内</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html?cat=ai-kabeuchi</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の目次</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html?cat=ai-kabeuchi</span></span>
 </a>
 </div>
 

@@ -7,6 +7,7 @@
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
   - サイトの歩みの記事（記録・2026-12-17）。日本語だけ。短い文だけで組み、細かな材料は出さない
+  - 英語版 site-history-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="pd-dita-note" content="読む：11 月 7 日からの一か月を、出来事と量で時の順にたどる">
     <title>このサイトの歩み：一つにまとめてからの一か月 | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/ai-collab/site-history.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/ai-collab/site-history.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/ai-collab/site-history-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="2026 年 11 月 7 日に四つのサイトを一つにまとめてから、12 月 6 日までの最初の一か月の作業を、出来事と量で短くたどるページ。書き手の主力は Claude Opus 5.5。読み物と原典の訳のページは 13 本から 133 本になった。">
@@ -93,6 +96,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="site-history.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="site-history-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -119,7 +126,7 @@
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="../reader/love-trajectory.html">私というアプリを、読めるようにした一年</a> ・
                 <a href="site-history-2.html">このサイトの歩み：12 月 7 日から</a> ・
-                <a href="shelf-ai-collab.html">AI協働のやり方の案内</a> ・
+                <a href="shelf-ai-collab.html">AI協働のやり方の目次</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>
         </div>

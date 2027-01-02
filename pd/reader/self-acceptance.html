@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 self-acceptance-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="機械：一つだけ：概念ページの章の順（多くが工事中）。台帳に載る">
     <title>自己受容とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/self-acceptance.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/self-acceptance.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/self-acceptance-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="「自己受容」という語が何を指すかの概念ページ（工事中）。良い面も悪い面も含めて、ありのままの自分を受け入れること。見かけだけのものと、腹に落ちたものを何が分けるかを、ロジャーズ・上田琢哉・ユングなどの論から見る。">
@@ -50,13 +53,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/self-acceptance.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「自己受容」のクラスの箱。性質の名は、受け入れるもの・このサイトが思い描くもの・不安（成熟した受容として定義するとき）">
+    <meta property="og:image:alt" content="「自己受容」のクラスの箱。性質の名は、受け入れるもの・このサイトが思い描くもの・不安（成熟した受容として定義するとき）・受容の向き。働きの名は、自分を受け容れる">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/self-acceptance.png">
     <meta name="twitter:title" content="自己受容とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-26">
-    <meta property="article:modified_time" content="2026-12-26">
+    <meta property="article:modified_time" content="2026-12-31">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +80,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "自己受容", "url": "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-26",
-          "dateModified": "2026-12-26",
+          "dateModified": "2026-12-31",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "自己受容"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -91,6 +94,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="self-acceptance.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="self-acceptance-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -101,14 +108,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-26<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-31<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/self-acceptance/READER-self-acceptance.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。🚧 の章は、工事中です。
             </div>
             <header class="reader-hero">
-                <h1>自己受容とは <span class="reader-version" data-reader-version="1.007" title="版。直すたびに 0.001 上がります">ver. 1.007</span></h1>
+                <h1>自己受容とは <span class="reader-version" data-reader-version="1.008" title="版。直すたびに 0.001 上がります">ver. 1.008</span></h1>
                 <p class="reader-subtitle">見かけだけのものと、腹に落ちたものは、どう違うのか</p>
             </header>
             <article class="reader-article prose-block">
@@ -127,11 +134,11 @@
 </a>
 <a class="reader-linkcard glow-link" href="acceptance-names.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/acceptance-names.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">受容と呼ばれるものを、深さで読み替える</span><span class="reader-linkcard__sub">死の受容、期待外れの受容、ACT の受容、自己受容、諦めを、現実逃避から腹に落ちるまでのグラデーションに合わせて読む。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/acceptance-names.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">受容と呼ばれるものを、深さのグラデーションにつなぐ</span><span class="reader-linkcard__sub">死の受容、期待外れの受容、ACT の受容、自己受容、諦めを、現実逃避から腹に落ちるまでのグラデーションに合わせて読む。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/acceptance-names.html</span></span>
 </a>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/self-acceptance.png" width="1200" height="630" alt="「自己受容」のクラスの箱。性質の名は、受け入れるもの・このサイトが思い描くもの・不安（成熟した受容として定義するとき）" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/self-acceptance.png" width="1200" height="630" alt="「自己受容」のクラスの箱。性質の名は、受け入れるもの・このサイトが思い描くもの・不安（成熟した受容として定義するとき）・受容の向き。働きの名は、自分を受け容れる" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>「自己受容」という言葉は、何を指しているのでしょうか。</p>
@@ -146,7 +153,9 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「自己受容」</li>
-<li>性質（属性）：「受け入れるもの」「このサイトが思い描くもの」「不安（成熟した受容として定義するとき）」</li>
+<li>性質（属性）：「受け入れるもの」「このサイトが思い描くもの」「不安（成熟した受容として定義するとき）」「受容の向き」</li>
+<li>メソッド：「自分を受け容れる」</li>
+<li>この概念を部分に持つもの（集約の全体）：「心理的ウェルビーイング」（六つの面の一つ）</li>
 <li>つながり（関連）：「受容」「自己実現」</li>
 <li>区別するもの：「自尊心」</li>
 <li>制約：「自信があることを、自己受容と読まない」</li>
@@ -160,9 +169,9 @@
 <p class="fig-title"><b>自己受容のクラス図</b> <a class="info-i" href="#fig-self-acceptance-definition-props" aria-label="自己受容のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-self-acceptance-definition" data-zoom data-zoom-title="自己受容のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 640" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「自己受容」のクラスがあります。性質は、「受け入れるもの」（良い面も悪い面も含めた、ありのままの自分）、「このサイトが思い描くもの」（見かけや頭の中だけでなく、腹に落ちている）、「不安（成熟した受容として定義するとき）」（出ても、共にいられる）です。下位の組「自己受容を何と見るか」に、「気づきがひとまとまりになること」「低い評価を認めること」「良い面も悪い面も認めること」「姿勢や過程」が並びます。つながりの線が、「受容」（自分に向く受容）、「自己実現」（最初の位置に置かれる）へ伸びます。区別の線が、「自尊心」（自分を高く評価すること）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「自信があることを、自己受容と読まない」。">
-<rect width="1440" height="640" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="294" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 837" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「自己受容」のクラスがあります。性質は、「受け入れるもの」（良い面も悪い面も含めた、ありのままの自分）、「このサイトが思い描くもの」（見かけや頭の中だけでなく、腹に落ちている）、「不安（成熟した受容として定義するとき）」（出ても、共にいられる）、「受容の向き」（自分に向く受容）です。メソッドは、「自分を受け容れる」（良い面も悪い面も含めて、ありのままの自分を受け入れる）です。下位の組「自己受容を何と見るか」に、「気づきがひとまとまりになること」「低い評価を認めること」「良い面も悪い面も認めること」「姿勢や過程」が並びます。つながりの線が、「受容」（自分に向く受容）、「自己実現」（最初の位置に置かれる）へ伸びます。区別の線が、「自尊心」（自分を高く評価すること）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「自信があることを、自己受容と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="837" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="491" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">自己受容</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -170,6 +179,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="460" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="484" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="541.5" y="565" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="589" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#自己受容を一旦どう定義するか" aria-label="性質「受け入れるもの」の章へ"><title>性質「受け入れるもの」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">受け入れるもの = 良い面も悪い面も含めた、ありのままの自分</text>
@@ -184,60 +197,78 @@
 <text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">不安（成熟した受容として定義するとき） = 出ても、</text>
 <text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">共にいられる</text>
 </a>
+<a class="uml-link" href="#成熟した受容とどこまで重なるか" aria-label="性質「受容の向き」の章へ"><title>性質「受容の向き」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="401" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="435" font-size="19" text-anchor="start" fill="#0f172a">受容の向き = 自分に向く受容</text>
+</a>
+<line x1="540.0" y1="496" x2="1140.0" y2="496" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#自己受容を一旦どう定義するか" aria-label="メソッド「自分を受け容れる」の章へ"><title>メソッド「自分を受け容れる」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="503" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="537" font-size="19" text-anchor="start" fill="#0f172a">自分を受け容れる()</text>
+</a>
+<a class="uml-link" href="psychological-well-being.html" aria-label="心理的ウェルビーイングのページへ"><title>心理的ウェルビーイングのページへ</title>
+<rect x="20" y="98.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="131.0" font-size="14" text-anchor="middle" fill="#0f172a">心理的ウェルビーイング</text>
+<path transform="translate(210 102.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="256" y="117.0" font-size="15" text-anchor="start" fill="#334155">六つの面の一つとして持つ</text>
+<polyline points="254,124.0 476,124.0 540.0,124.0" fill="none" stroke="#15803d" stroke-width="2"/><path d="M230,124.0 L242,116.0 L254,124.0 L242,132.0 Z" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
 <a class="uml-link" href="acceptance.html" aria-label="受容のページへ"><title>受容のページへ</title>
-<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">受容</text>
-<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="182.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="215.0" font-size="20" text-anchor="middle" fill="#0f172a">受容</text>
+<path transform="translate(210 186.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">自分に向く受容</text>
-<polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="201.0" font-size="15" text-anchor="start" fill="#334155">自分に向く受容</text>
+<polyline points="230,208.0 476,208.0 540.0,208.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="self-realization.html" aria-label="自己実現のページへ"><title>自己実現のページへ</title>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">自己実現</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="266.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="299.0" font-size="20" text-anchor="middle" fill="#0f172a">自己実現</text>
+<path transform="translate(210 270.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">最初の位置に置かれる</text>
-<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">自尊心</text>
-<text x="256" y="227.0" font-size="14" text-anchor="start" fill="#334155">«区別» 自分を高く評価すること</text>
-<polyline points="540.0,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="238" y="285.0" font-size="15" text-anchor="start" fill="#334155">最初の位置に置かれる</text>
+<polyline points="230,292.0 476,292.0 540.0,292.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="350.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="383.0" font-size="20" text-anchor="middle" fill="#0f172a">自尊心</text>
+<text x="256" y="369.0" font-size="14" text-anchor="start" fill="#334155">«区別» 自分を高く評価すること</text>
+<polyline points="540.0,376.0 476,376.0 230,376.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,368.0 L230,376.0 L246.0,384.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,68 1179.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,68 L1179.0,76.0 L1179.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1195.0" y="120" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<polyline points="840,440 840.0,420.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,404 L848.0,420.0 L832.0,420.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="432" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 自己受容を何と見るか</text>
-<line x1="435.0" y1="440" x2="1245.0" y2="440" stroke="#6d28d9" stroke-width="2"/>
-<line x1="435.0" y1="440" x2="435.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="840,637 840.0,617.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,601 L848.0,617.0 L832.0,617.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="629" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 自己受容を何と見るか</text>
+<line x1="435.0" y1="637" x2="1245.0" y2="637" stroke="#6d28d9" stroke-width="2"/>
+<line x1="435.0" y1="637" x2="435.0" y2="671" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#自己受容はこれまでどう言われてきたか" aria-label="「気づきがひとまとまりになること」の章へ"><title>「気づきがひとまとまりになること」の章へ</title>
-<rect x="315.0" y="474" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="435.0" y="509" font-size="14" text-anchor="middle" fill="#0f172a">気づきがひとまとまりになること</text>
+<rect x="315.0" y="671" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="435.0" y="706" font-size="14" text-anchor="middle" fill="#0f172a">気づきがひとまとまりになること</text>
 </a>
-<line x1="705.0" y1="440" x2="705.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="637" x2="705.0" y2="671" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#自己受容はこれまでどう言われてきたか" aria-label="「低い評価を認めること」の章へ"><title>「低い評価を認めること」の章へ</title>
-<rect x="585.0" y="474" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="509" font-size="17" text-anchor="middle" fill="#0f172a">低い評価を認めること</text>
+<rect x="585.0" y="671" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="706" font-size="17" text-anchor="middle" fill="#0f172a">低い評価を認めること</text>
 </a>
-<line x1="975.0" y1="440" x2="975.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<line x1="975.0" y1="637" x2="975.0" y2="671" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#自己受容はこれまでどう言われてきたか" aria-label="「良い面も悪い面も認めること」の章へ"><title>「良い面も悪い面も認めること」の章へ</title>
-<rect x="855.0" y="474" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="509" font-size="16" text-anchor="middle" fill="#0f172a">良い面も悪い面も認めること</text>
+<rect x="855.0" y="671" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="706" font-size="16" text-anchor="middle" fill="#0f172a">良い面も悪い面も認めること</text>
 </a>
-<line x1="1245.0" y1="440" x2="1245.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1245.0" y1="637" x2="1245.0" y2="671" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#自己受容はこれまでどう言われてきたか" aria-label="「姿勢や過程」の章へ"><title>「姿勢や過程」の章へ</title>
-<rect x="1125.0" y="474" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1245.0" y="509" font-size="17" text-anchor="middle" fill="#0f172a">姿勢や過程</text>
+<rect x="1125.0" y="671" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1245.0" y="706" font-size="17" text-anchor="middle" fill="#0f172a">姿勢や過程</text>
 </a>
-<path class="uml-link__edge" d="M20 564H1408L1420 576V620H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 564V576H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="598" font-size="17" text-anchor="start" fill="#0f172a">{自信があることを、自己受容と読まない}</text>
-<polyline points="1140.0,384 1432,384 1432,592.0 1420,592.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 761H1408L1420 773V817H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 761V773H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="795" font-size="17" text-anchor="start" fill="#0f172a">{自信があることを、自己受容と読まない}</text>
+<polyline points="1140.0,581 1432,581 1432,789.0 1420,789.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>自己受容を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -308,7 +339,7 @@
 <tr>
 <td data-label="論">リフ（2014）</td>
 <td data-label="自己受容を何と見るか">良い面も悪い面も含めて、自分のいろいろな面を認めること</td>
-<td data-label="目を留めたこと">心のよい状態の六つの面の一つ</td>
+<td data-label="目を留めたこと"><a href="psychological-well-being.html">心のよい状態の六つの面</a>の一つ</td>
 </tr>
 <tr>
 <td data-label="論">中村梓希と篠田直子（2023）</td>
@@ -362,9 +393,18 @@
 <a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
 </div>
 
-<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
 
-<p>🚧 工事中です。</p>
+<p><a id="sa-five"></a>Claude の見立て：自己受容は、創造の5段階の「渦」に当たる、と読めるのではないか。渦は、二つが見分けられるのに、一つであるかのようなまとまりです。<a href="#sa-apparent">ロジャーズの講演に出てくる学生</a>で、仮に当ててみます。</p>
+<ul>
+<li><strong>場</strong>：学生は、自分を、考えがたくさんあり、とても自信のある人だと思っています。</li>
+<li><strong>波</strong>：課題の論文を書こうとすると、手が止まります。自分にはできない、という感じが下にあります。</li>
+<li><strong>縁</strong>：面接で、とても自信がある自分と、何かをするのが怖いほどの自分とを、並べて話します。どれも自分の一部だと分かるのに、どう並べればよいのか分からない、と言います。</li>
+<li><strong>渦</strong>：次の面接で、この二つが溶け合った、と話します。能力はあるが、完全ではない、一人の自分です。</li>
+<li><strong>束</strong>：何かを試したり証明したりするためでなく、ただ、することとして課題に向かえる、と言います。</li>
+</ul>
+<p>先に起きたのは、二つを同じ時に口にして、並べられない、と言ったことでした。自信が増え、怖さが無くなったと話すのは、そのあとです。自分を受け容れられないときの手がかりは、良い所を探すことのほかに、食い違う二つの自分を、そのまま並べて言ってみることにもあるのかもしれません。</p>
+<p>ロジャーズは、続く二つの面接のあいだの変化として書いています。一方で、中村と篠田が書いたように、受け入れられる時と、受け入れられない時を行き来する人もいます。渦が一度起きれば済む、とは言えません。また、学生のそばには、聞いている面接者がいました。</p>
 </div></details><details class="sec" id="成熟した受容とどこまで重なるか" open><summary><h2 class="sec-h2">成熟した受容と、どこまで重なるか</h2></summary><div class="secbody">
 
 
@@ -416,11 +456,86 @@
 
 <p>いちばんはっきりしたずれは、不安です。面接のあとの一人は、不安がずっと少なくなったと書き、ロジャーズはそれを、不安から解かれた、とまとめています。pjdhiro も、弱さの守りが無いため不安は少ないと見ていますが、その先に、不安は出る、その不安と共にいられる、と続けています（「<a href="self-realization.html#sr-anxiety">自己実現とは</a>」）。</p>
 <p>このサイトは、不安と共にいられる所まで含めて定義するときの自己受容を、成熟した受容に入れています（「<a href="acceptance-names.html#acn-self">リフの自己受容</a>」）。表の当て方は、Claude の読みです。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">受容の向き → 受容</span></p>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">自己実現.始まり → 自己受容</span></p>
+
+</div></details><details class="sec" id="やり方" open><summary><h2 class="sec-h2">やり方</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>自分を受け容れる</strong>：良い面も悪い面も含めて、ありのままの自分を受け入れる。</li>
+</ul>
+<p>どの順で何をするかは、🚧 工事中です。</p>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中です。</p>
-<p>他の単語は、<a href="mind-state-words.html">心の状態で誤解される言葉の案内</a>で見られます。</p>
+<p>自己受容という語は、心の発達の段階によって、違う向きで受け取られうると推測できます。「自分を受け入れよう」という同じ一言が、開き直りにも、努力の放棄にも、次の目標にも聞こえうる、ということです。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述（番号と見出し）</th>
+<th>自己受容の受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-causal">9 失敗に責任を感じない</a>（p.26）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a>（p.27）</li></ul></td>
+<td data-label="自己受容の受け取られ方（推測）"><ul class="cell-list"><li>自己受容は、自分は悪くない、と言い切ることとして受け取られるのかもしれない</li><li>弱さを認めることは、つけこまれる隙に見えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-4">8 人に認められることにかかる値打ち</a>（p.34）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 否定的な気持ちを打ち消す</a>（p.33）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main-3">23 受け入れられている私を失う</a>（p.34）</li></ul></td>
+<td data-label="自己受容の受け取られ方（推測）"><ul class="cell-list"><li>自己受容は、みなに受け入れられている自分を、よしとすることとして受け取られるのかもしれない</li><li>受け入れられそうにない面は、自分にも見えにくいのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-6">5 特別であるから受け入れられたい</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-crit">6 批判は人の全体への叱責</a>（p.37）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-1">13 「〜すべき」と恥や罪悪感</a>（p.39）</li></ul></td>
+<td data-label="自己受容の受け取られ方（推測）"><ul class="cell-list"><li>自己受容は、足りない自分に甘くすることのように受け取られるのかもしれない</li><li>「こうあるべき」に届かない恥のほうが、先に立つのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-self-1">4 自分の内を省みる</a>（p.45）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-dep">23 理想を果たせなかった罪悪感</a>（p.50）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-def">26 知性化・合理化・影の抑え込み</a>（p.49）</li></ul></td>
+<td data-label="自己受容の受け取られ方（推測）"><ul class="cell-list"><li>自己受容は、成果を出すために整えておく心の状態として受け取られるのかもしれない</li><li>理想に届かない自分への罪悪感と、折り合いがつきにくいのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-parts">21 自分の中の違う部分</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-c">24 自分の定義を見つけられない</a>（p.58）</li></ul></td>
+<td data-label="自己受容の受け取られ方（推測）"><ul class="cell-list"><li>自己受容は、自分の中の食い違ういくつもの面を、そのまま感じることとして受け取られるのかもしれない</li><li>どれが本当の自分なのか、かえって迷うこともあるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-1">14 両価的な気持ちは自然</a>（p.67）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-4">19 ありのままの全部の受け容れは、まだ途中</a>（p.70）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-2">31 自分を実現できない</a>（p.72）</li></ul></td>
+<td data-label="自己受容の受け取られ方（推測）"><ul class="cell-list"><li>自己受容は、良い面も困った面も持つ一人として、自分を引き受けることとして受け取られるのかもしれない</li><li>もっと自分を実現しなければ、という気持ちが残ることもあるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li></ul></td>
+<td data-label="自己受容の受け取られ方（推測）">受け容れる自分と、受け容れられる自分という分け方そのものが、気になり始めるのかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-2">3 自分も、変えようとせずに受け容れる</a>（pp.87–88）</li></ul></td>
+<td data-label="自己受容の受け取られ方（推測）">自己受容は、努めてすることでなく、自分を変えようとせずにいる、いまのありようとして受け取られるのかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「自己受容」の受け取られ方の表について</summary>
+
+<p>この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「自己受容」という語の受け取られ方を推測したものです。</p>
+<p>根拠には、自分の見方・守り方・感情の扱いなどの記述を使いました。原典が、自己受容という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。</p>
+<p>推測の列は、同じ行の根拠を自己受容に当てた Claude の推測です。原典にこの形の表はありません。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html#msw-word-self-acceptance">心の状態で誤解される言葉の目次</a>で見られます。</p>
 </div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 
 
@@ -445,7 +560,7 @@
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="self-realization.html">自己実現とは</a> ・
-                <a href="acceptance-names.html">受容と呼ばれるものを、深さで読み替える</a> ・
+                <a href="acceptance-names.html">受容と呼ばれるものを、深さのグラデーションにつなぐ</a> ・
                 <a href="acceptance.html">受容とは</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>

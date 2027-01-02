@@ -12,7 +12,7 @@
   - カラーは src/styles/tokens.css の CSS 変数経由。生 rgba(数値) 直書き禁止
   - ページ固有 semantic 色（--green/--amber）は dashboard.html の page-local palette を踏襲
 -->
-<html lang="ja" data-site-bar-site="creation" data-site-bar-theme="dark" data-page-toc="article.reader-article">
+<html lang="<!--PAGE_LANG-->" data-site-bar-site="creation" data-site-bar-theme="dark" data-page-toc="article.reader-article">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,15 +21,17 @@
 <meta name="pd-knowledge-type" content="<!--PAGE_FACET_ROLE-->">
 <meta name="pd-dita-type" content="<!--PAGE_DITA_TYPE-->">
 <meta name="pd-dita-note" content="<!--PAGE_DITA_NOTE-->">
-<title><!--PAGE_TITLE--> | 創造とは</title>
+<title><!--PAGE_TITLE--> | <!--PAGE_SITE--></title>
 <link rel="canonical" href="https://uminomae.github.io/project-design-theory/cs/reader/<!--PAGE_SLUG-->.html">
+<!--PAGE_HREFLANG-->
 <meta name="description" content="<!--PAGE_DESCRIPTION-->">
 <meta property="og:title" content="<!--PAGE_TITLE-->">
 <meta property="og:description" content="<!--PAGE_DESCRIPTION-->">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://uminomae.github.io/project-design-theory/cs/reader/<!--PAGE_SLUG-->.html">
-<meta property="og:site_name" content="創造とは">
-<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="<!--PAGE_SITE-->">
+<meta property="og:locale" content="<!--PAGE_LOCALE-->">
+<!--PAGE_LOCALE_ALT-->
 <meta property="article:modified_time" content="<!--UPDATED-->">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="<!--PAGE_TITLE-->">
@@ -180,7 +182,7 @@
     border-left:3px solid var(--link);border-radius:var(--radius);margin:1.4em 0;padding:0;}
   details.reader-quiz summary{cursor:pointer;padding:11px 16px;
     font-size:.95em;font-weight:700;color:var(--ink);list-style-position:inside;}
-  details.reader-quiz summary::before{content:"たしかめ  ";font-size:.8em;font-weight:700;
+  details.reader-quiz summary::before{content:"<!--PAGE_QUIZ_LABEL-->  ";font-size:.8em;font-weight:700;
     color:var(--link);letter-spacing:var(--ds-letter-ui-wide);}
   details.reader-quiz summary:hover{color:var(--link);}
   details.reader-quiz[open] summary{border-bottom:1px solid var(--line);}
@@ -250,7 +252,7 @@
     <h1><!--PAGE_H1--></h1>
     <p class="reader-subtitle"><!--PAGE_SUBTITLE--></p>
     <p class="reader-meta">
-      <a href="../index.html">創造とは</a>
+<!--PAGE_META_LINKS-->
     </p>
   </header>
 
@@ -260,9 +262,7 @@
 
   <footer>
 <!--PAGE_FOOTER-->
-    <a href="../index.html">創造とは</a> ・
-    <a href="../sources.html">原典の台帳</a> ・
-    <a href="https://github.com/uminomae/project-design-theory/tree/main/cs">GitHub</a>
+<!--PAGE_FOOT_LINKS-->
   </footer>
 </div>
 <script type="module" src="../../src/page-top.js"></script>

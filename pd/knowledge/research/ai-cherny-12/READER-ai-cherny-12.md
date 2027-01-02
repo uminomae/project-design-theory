@@ -66,7 +66,7 @@ auto mode は、この記事を書いたセッションでも使っています�
 
 Cherny は、12 番目の項目を、多くの人がいちばん取り違えている所だと書きます。モデルは数か月ごとに賢くなるのに、頼む大きさは使い始めた頃のままだ、という指摘です。
 
-この repo にも、大きく頼んだ作業はあります。「創造とは」では、30 の分野の論を、一次の文献に当たって確かめる作業を Claude に頼んできました。ただ、前のモデルでできなかったことを記録し、新しいモデルで頼み直した跡は、見つけられませんでした。
+この repo にも、大きく頼んだ作業はあります。「創造の探索」では、30 の分野の論を、一次の文献に当たって確かめる作業を Claude に頼んできました。ただ、前のモデルでできなかったことを記録し、新しいモデルで頼み直した跡は、見つけられませんでした。
 
 手順を細かく指示しない、という 6 番目の項目は、この repo に足りない所でした。<a href="#ch-copy">6 章</a>で見ます。
 
@@ -114,7 +114,7 @@ Cherny は、レビューと承認の多くを Claude が行う、と書きま�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/site-uml.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、UML で読む</span><span class="reader-linkcard__sub">ページの種類と、論の流れを、図で見せるページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-uml.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、UML につなぐ</span><span class="reader-linkcard__sub">ページの種類と、論の流れを、図で見せるページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-uml.html</span></span>
 </a>
 </div>
 
@@ -184,18 +184,6 @@ Cherny は、古いモデルには一歩ずつ指示が要ったが、今は目�
 
 直し残しの検査は、誤りを種類ごとに記録していたので、何を見つければよいかが決まりました。記録の無い所では、まず、くり返している誤りを書き留めることから始めることになります。
 
-## 段階によって、このやり方はどう読まれるか
-
-<!--OPEN-->
-
-<a id="bc-stages"></a>発達の段階ごとに、このやり方がどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="../reader/developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。右の二列は Claude の推測です。どの段階の読みも、そのまま使えます。
-
-<div class="tablefit cols-3">
-
-<!--STAGE-TABLE:method-ai-cherny-12-->
-
-</div>
-
 ## AI がこのページを使うとき
 
 <!--OPEN-->
@@ -251,7 +239,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の案内</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の目次</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
 </a>
 </div>
 
@@ -265,6 +253,6 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 - [Addy Osmani・Morgan Westlee Lunt・Qing Wang「How the Claude Code team does code review」（claude.dev・2026 年 10 月 15 日）](https://claude.dev/blog/solving-code-review-at-anthropic/)
 - [AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方](ai-collab.html)
 - [AI と理解負債：どこで借りて、どこで返すかを、全体で見る](ai-comprehension-debt.html)
-- [このサイトを、UML で読む](../reader/site-uml.html)
+- [このサイトを、UML につなぐ](../reader/site-uml.html)
 - [規約の見直しの計画（規約の量と、誤りの数え方）](https://github.com/uminomae/project-design-theory/blob/main/docs/rules-rework/PLAN.md)
 - [プロジェクトデザイン論の repo（git の記録・規約・検査）](https://github.com/uminomae/project-design-theory)

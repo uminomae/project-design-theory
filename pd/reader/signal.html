@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 signal-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="機械：一つだけ：概念ページの章の順（多くが工事中）。台帳に載る">
     <title>信号とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/signal.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/signal.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/signal-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="このサイトが、身体の中を流れ、信号のように扱えるもの全部を信号と呼ぶときの、信号を定義する概念ページ（工事中・骨組みだけ）。神経伝達物質・ホルモン・脳や神経の働きも、視覚や聴覚の情報を伝える信号も含む。記号は、脳がその信号を解釈したものと見る。信号の処理は、広い意味の情報処理に当たる。">
@@ -50,13 +53,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/signal.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「信号」のクラスの箱。性質の名は、指すもの・例・記号とのつながり">
+    <meta property="og:image:alt" content="「信号」のクラスの箱。性質の名は、定義・例・記号とのつながり">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/signal.png">
     <meta name="twitter:title" content="信号とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-20">
-    <meta property="article:modified_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-30">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +80,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "信号", "url": "https://uminomae.github.io/project-design-theory/reader/signal.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-20",
-          "dateModified": "2026-12-24",
+          "dateModified": "2026-12-30",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "信号"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -91,6 +94,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="signal.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="signal-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -101,14 +108,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-24<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/signal/READER-signal.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。🚧 の章は、工事中です。
             </div>
             <header class="reader-hero">
-                <h1>信号とは <span class="reader-version" data-reader-version="1.013" title="版。直すたびに 0.001 上がります">ver. 1.013</span></h1>
+                <h1>信号とは <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
                 <p class="reader-subtitle">身体の中を流れ、信号のように扱えるもの</p>
             </header>
             <article class="reader-article prose-block">
@@ -135,7 +142,7 @@
 </a>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/signal.png" width="1200" height="630" alt="「信号」のクラスの箱。性質の名は、指すもの・例・記号とのつながり" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/signal.png" width="1200" height="630" alt="「信号」のクラスの箱。性質の名は、定義・例・記号とのつながり" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>このサイトで信号と呼ぶものは、何を指すのでしょうか。</p>
@@ -150,7 +157,7 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「信号」</li>
-<li>性質（属性）：「指すもの」「例」「記号とのつながり」</li>
+<li>性質（属性）：「定義」「例」「記号とのつながり」</li>
 <li>つながり（関連）：「情報処理」</li>
 <li>制約：「例の一覧は閉じない」</li>
 <li>下位の組（分野ごとの言い方）：「通信の工学」「神経の生理」「ホルモン」「生物の伝え合い」「経済学」「このサイトの一旦の定義」</li>
@@ -163,9 +170,9 @@
 <p class="fig-title"><b>信号のクラス図</b> <a class="info-i" href="#fig-signal-definition-props" aria-label="信号のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-signal-definition" data-zoom data-zoom-title="信号のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 740" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="信号のクラス図。性質は三つ：指すものは、身体の中を流れ、信号のように扱えるもの全部。例は神経伝達物質・ホルモン・脳や神経の働き・視覚や聴覚の情報を伝える信号。記号とのつながりは、脳が視覚や聴覚の信号を記号として解釈する。分野ごとの言い方の下位は、通信の工学・神経の生理・ホルモン・生物の伝え合い・経済学・このサイトの一旦の定義で、このサイトの一旦の定義を強めている。情報処理（信号を受けて処理する）につながる。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いてある。制約は、例の一覧は閉じない。">
-<rect width="1440" height="740" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="294" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 812" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「信号」のクラスがあります。性質は、「定義」（身体の中を流れ、信号のように扱えるもの全部）、「例」（神経伝達物質・ホルモン・脳や神経の働き・視覚や聴覚の情報を伝える信号）、「記号とのつながり」（脳が、視覚や聴覚の信号を記号として解釈する）です。下位の組「分野ごとの言い方」に、「通信の工学」「神経の生理」「ホルモン」「生物の伝え合い」「経済学」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「情報処理」（信号を受けて処理する）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「例の一覧は閉じない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="812" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="366" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">信号</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -173,9 +180,13 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#信号を一旦どう定義するか" aria-label="性質「指すもの」の章へ"><title>性質「指すもの」の章へ</title>
+<rect x="541.5" y="404" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="428" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="541.5" y="440" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="464" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
+<a class="uml-link" href="#信号を一旦どう定義するか" aria-label="性質「定義」の章へ"><title>性質「定義」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">指すもの = 身体の中を流れ、信号のように扱えるもの全部</text>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">定義 = 身体の中を流れ、信号のように扱えるもの全部</text>
 </a>
 <a class="uml-link" href="#信号を一旦どう定義するか" aria-label="性質「例」の章へ"><title>性質「例」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="241" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
@@ -187,6 +198,7 @@
 <text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">記号とのつながり = 脳が、視覚や聴覚の信号を記号として解釈す</text>
 <text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">る</text>
 </a>
+<line x1="540.0" y1="440" x2="1140.0" y2="440" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="information-processing.html" aria-label="情報処理のページへ"><title>情報処理のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">情報処理</text>
@@ -195,53 +207,55 @@
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">信号を受けて処理する</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,68 1179.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,68 L1179.0,76.0 L1179.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1195.0" y="120" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<polyline points="840,440 840.0,420.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,404 L848.0,420.0 L832.0,420.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="432" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 分野ごとの言い方</text>
-<line x1="12" y1="440" x2="1275.0" y2="440" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="440" x2="405.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="840,512 840.0,492.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,476 L848.0,492.0 L832.0,492.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="504" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 分野ごとの言い方</text>
+<line x1="12" y1="512" x2="1275.0" y2="512" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="512" x2="405.0" y2="546" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#信号はこれまでどう言われてきたか" aria-label="「通信の工学」の章へ"><title>「通信の工学」の章へ</title>
-<rect x="275.0" y="474" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="509" font-size="17" text-anchor="middle" fill="#0f172a">通信の工学</text>
+<rect x="275.0" y="546" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="581" font-size="17" text-anchor="middle" fill="#0f172a">通信の工学</text>
 </a>
-<line x1="695.0" y1="440" x2="695.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="512" x2="695.0" y2="546" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#信号はこれまでどう言われてきたか" aria-label="「神経の生理」の章へ"><title>「神経の生理」の章へ</title>
-<rect x="565.0" y="474" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="509" font-size="17" text-anchor="middle" fill="#0f172a">神経の生理</text>
+<rect x="565.0" y="546" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="581" font-size="17" text-anchor="middle" fill="#0f172a">神経の生理</text>
 </a>
-<line x1="985.0" y1="440" x2="985.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="512" x2="985.0" y2="546" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#信号はこれまでどう言われてきたか" aria-label="「ホルモン」の章へ"><title>「ホルモン」の章へ</title>
-<rect x="855.0" y="474" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="509" font-size="17" text-anchor="middle" fill="#0f172a">ホルモン</text>
+<rect x="855.0" y="546" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="581" font-size="17" text-anchor="middle" fill="#0f172a">ホルモン</text>
 </a>
-<line x1="1275.0" y1="440" x2="1275.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="512" x2="1275.0" y2="546" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#信号はこれまでどう言われてきたか" aria-label="「生物の伝え合い」の章へ"><title>「生物の伝え合い」の章へ</title>
-<rect x="1145.0" y="474" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="509" font-size="17" text-anchor="middle" fill="#0f172a">生物の伝え合い</text>
+<rect x="1145.0" y="546" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="581" font-size="17" text-anchor="middle" fill="#0f172a">生物の伝え合い</text>
 </a>
-<line x1="12" y1="540" x2="985.0" y2="540" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="440" x2="12" y2="540" stroke="#6d28d9" stroke-width="2"/>
-<line x1="695.0" y1="540" x2="695.0" y2="574" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="612" x2="985.0" y2="612" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="512" x2="12" y2="612" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="612" x2="695.0" y2="646" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#信号はこれまでどう言われてきたか" aria-label="「経済学」の章へ"><title>「経済学」の章へ</title>
-<rect x="565.0" y="574" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="609" font-size="17" text-anchor="middle" fill="#0f172a">経済学</text>
+<rect x="565.0" y="646" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="681" font-size="17" text-anchor="middle" fill="#0f172a">経済学</text>
 </a>
-<line x1="985.0" y1="540" x2="985.0" y2="574" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="612" x2="985.0" y2="646" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#信号はこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="855.0" y="574" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="985.0" y="609" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="855.0" y="646" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="985.0" y="681" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 664H1408L1420 676V720H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 664V676H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="698" font-size="17" text-anchor="start" fill="#0f172a">{例の一覧は閉じない}</text>
-<polyline points="1140.0,384 1432,384 1432,692.0 1420,692.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 736H1408L1420 748V792H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 736V748H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="770" font-size="17" text-anchor="start" fill="#0f172a">{例の一覧は閉じない}</text>
+<polyline points="1140.0,456 1432,456 1432,764.0 1420,764.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>信号を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -313,19 +327,100 @@
 <a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
 </div>
 
-<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
 
-<p>🚧 工事中</p>
+<p><a id="sg-five"></a>Claude の見立て：信号は、創造の5段階の「波」に当たる、と読めるのではないか。波は、差が生まれ、揺れが伝わっていくところです。神経の働きが次へ伝わる仕組みを、生理学者のオットー・レーヴィがカエルの心臓で確かめた話で、仮に当ててみます。</p>
+<ul>
+<li><strong>場</strong>：カエルの心臓が、液を満たされて打っています。</li>
+<li><strong>波</strong>：心臓につながる神経を刺激します。心臓の働きが変わります。</li>
+<li><strong>縁</strong>：その心臓の液を、もう一つの、試すための心臓に移します。一つめの心臓で起きた神経の働きと、その神経とつながっていない心臓とが、液の中で向かい合います。</li>
+<li><strong>渦</strong>：試すための心臓が、同じ神経を刺激されたときと、まったく同じように応じます。神経は触れていないのに、神経の働きがそこにあるかのようです。</li>
+<li><strong>束</strong>：神経は心臓にじかに働くのでなく、化学の物質を出し、その物質が心臓の働きを変える、と示されます。のちに、ほかの所でも同じ仕組みが見つかっていきます。</li>
+</ul>
+<p>この話では、信号は、神経から物質へ形を変えながら渡っていきました。伝わらないと感じるときの手がかりは、強く送り直すことのほかに、途中で何に形を変えて渡っているかを見ることにもあるのかもしれません。</p>
+<p>二つが出会わなければ、渦は起きません。液を移さなければ、試すための心臓は、もとのまま打ち続けたのでしょう。</p>
+<p>この話は、体の中の決まった仕組みの実験で、何かを新しく作る過程ではありません。五つの段に当てたのは、伝わっていく道のりを見るためです。渦と束の段は、心臓でなく、確かめた人の側の出来事とも読めます。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：Loewi, O. (1936). <a href="https://www.nobelprize.org/prizes/medicine/1936/loewi/lecture/">The chemical transmission of nerve action</a>. Nobel Lecture, December 12, 1936（ノーベル賞の公式サイトの本文で確認。頁の番号の無い版。1921 年に、カエルの心臓の神経を刺激すると物質が出て、心臓の液とともに試すための心臓へ移すと同じ応じ方をした、という記述と、神経はじかに働くのでない、という結論は、始めの方の「In the year 1921」の段）。訳は Claude。</p>
+</details>
+
 </div></details><details class="sec" id="このサイトの中で信号は何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、信号は何を指すか</h2></summary><div class="secbody">
 
 
 <p><a id="sg-site"></a>信号を受けて、解き、ほかの形に変えて渡す処理を、このサイトでは広い意味の情報処理と呼びます。その処理には、記号情報処理と感情処理の二つの側面があります。処理の側は、概念ページ「<a href="information-processing.html#ip-definition">情報処理とは</a>」にあります。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">情報処理.流れるもの → 信号</span></p>
+
 <p>🚧 ほかは工事中</p>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中</p>
-<p>他の単語は、<a href="mind-state-words.html">心の状態で誤解される言葉の案内</a>で見られます。</p>
+<p>信号という語は、心の発達の段階によって、違う向きで受け取られうると推測できます。「体が信号を出している」という同じ一言が、弱さを見られたことにも、直すべき不調にも、大事な知らせにも聞こえうる、ということです。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述（番号と見出し）</th>
+<th>信号の受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>（p.25）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-tm-sp">8 行動の人</a>（pp.24–25）</li></ul></td>
+<td data-label="信号の受け取られ方（推測）"><ul class="cell-list"><li>体の信号は、弱みとして相手に見られてはいけないものとして受け取られるのかもしれない</li><li>相手の出す信号のほうは、つけ入る隙として読むのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 否定的な気持ちを打ち消す</a>（p.33）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>（p.34）</li></ul></td>
+<td data-label="信号の受け取られ方（推測）"><ul class="cell-list"><li>体の信号は、みなと同じようにできなくなる困りごととして受け取られるのかもしれない</li><li>つらさに気づいても、打ち消して周りに合わせるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">16 物事を正しくする</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 専門の知識で際立つ</a>（p.37）</li></ul></td>
+<td data-label="信号の受け取られ方（推測）"><ul class="cell-list"><li>信号は、仕組みを正しく説明できる、体の働きとして受け取られるのかもしれない</li><li>数値に出ない不調は、気のせいにしやすいのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-urgent">16 時間が過ぎていく切迫</a>（p.47）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul></td>
+<td data-label="信号の受け取られ方（推測）"><ul class="cell-list"><li>信号は、目標に向けて体を整えるための知らせとして受け取られるのかもしれない</li><li>締め切りが近いと、後回しにしやすいのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-body-1">12 体と心のつながり</a>（p.57）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-distrust">16 常識と理屈を信頼しにくい</a>（p.55）</li></ul></td>
+<td data-label="信号の受け取られ方（推測）">信号は、頭より先に体が知っている、大事な声として受け取られるのかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">16 強い気持ちは手がかり</a>（p.69）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-body-1">17 感覚と感情に感じ入る</a>（p.69）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-lead-2">38 知ったうえで決める</a>（p.66）</li></ul></td>
+<td data-label="信号の受け取られ方（推測）"><ul class="cell-list"><li>信号は、いま何が起きているかの手がかりとして受け取られるのかもしれない</li><li>そのまま従うのでも、抑え込むのでもなく、意味を確かめてから動くのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-body-1">11 体の状態も知の源</a>（p.81）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-2">12 感情の確かさを問い直す</a>（p.83）</li></ul></td>
+<td data-label="信号の受け取られ方（推測）"><ul class="cell-list"><li>信号に意味を付けている自分のほうにも、目が向くのかもしれない</li><li>確かだと感じた読みも、問い直すのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）</li></ul></td>
+<td data-label="信号の受け取られ方（推測）">信号は、自分のものか外のものかを分ける前の、起きては移る動きとして受け取られるのかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「信号」の受け取られ方の表について</summary>
+
+<p>この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「信号」という語の受け取られ方を推測したものです。</p>
+<p>根拠には、感情の扱い・感情の見方・統制と不確かさなどの記述を使いました。原典が、信号という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。</p>
+<p>推測の列は、同じ行の根拠を信号に当てた Claude の推測です。原典にこの形の表はありません。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html#msw-word-signal">心の状態で誤解される言葉の目次</a>で見られます。</p>
 </div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 
 
@@ -334,7 +429,7 @@
 <li>身体の外から来るもの（光や音）は、どこから身体の中の信号になるのか。</li>
 <li>脳が信号を記号として解釈する所と、解釈しない所の境は、どこにあるのか。</li>
 </ul>
-</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 <p>🚧 工事中</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <p>「これまでどう言われてきたか」の章の出典です。訳は Claude です。</p>

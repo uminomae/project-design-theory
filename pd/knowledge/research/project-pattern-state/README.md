@@ -1,12 +1,32 @@
-# プロジェクトのデザインパターン：ステート
+# やめたページ：プロジェクトのデザインパターン：ステート
 
-- 正本：`READER-project-pattern-state.md`（`pd/reader/project-pattern-state.html`・工事中・noindex・題は仮）
-- 図：`pd/scripts/build-project-pattern-state-svg.py`。物語の事例の値と図の言葉の正本は `state-core.json`。直したら `python3 -I pd/scripts/build-state-core-svg.py` で、図と、READER の CORE の印の間の表（「状態」は `state-loop`、事例はこのページ）を書き直す。手では直さない。`--check` で食い違いを見る
-- Claude に渡す文：`ask-state.txt`（ボタンと全文の畳みは `pd/scripts/ask_claude_markup.py` が組む）。もとの手順は `docs/tools/state-judge-prompt.md`
-- 段階の表：`mind-state-words.json` の `method-project-pattern-state`
+2026-12-30 に、中身をほかのページへ移して、やめた。`pd/reader/project-pattern-state.html` は、手で書いた転送のページ。このフォルダーには、いまも使う正本と、戻さない決めを残す。
+
+- `state-core.json`：物語の事例の値と、図の言葉の正本。直したら `python3 -I pd/scripts/build-state-core-svg.py` で、図と、`state-loop`・`state-loop-cases` の CORE の印の間の表を書き直す。手では直さない。`--check` で食い違いを見る
+- `ask-state.txt`：Claude に渡す文（2027-01-01 に `psyche-asis-loop` のボタンを `state-figure` への入口に替えたので、いまはどのページにも出していない。値の見分け方の控え）。もとの手順は `docs/tools/state-judge-prompt.md`
+- `RECORD-kept-parts.md`：移し先の決まっていない部分（AI との協働の記録・ほかのパターンとの組み方）
+- 図「人と、いまの状態を分ける」：`pd/scripts/build-project-pattern-state-svg.py`（`site-design-patterns` の `#sdp-state` に置く）
+- 段階の表：`mind-state-words.json` の `method-project-pattern-state`（`psyche-asis-loop` に置く）
 - 材料：`../class-model/STATE-parts.md`・`../class-model/RECORD-collaboration.md`
 
 状態の名前は「いつも通り・揺れる・守る・抱える・変わる」（2026-12-27 に一つめの名を決めた）。`state-loop` で名前が替わったら、本文・表・図（`cards` と、`state-core.json`）を合わせる。
+
+## 移した先（2026-12-30）
+
+| 中身 | 移した先 |
+|---|---|
+| 六つの書く所・六つの手順・判定の表・Claude に頼む入口・足りない場面・段階の表 | `psyche-asis-loop` |
+| 五つのプロパティを決めていった過程 | `state-loop`（`#sl-props`） |
+| 二つの物語 | `state-loop-cases`（新しいページ・記録） |
+| デザインパターンとしての説明 | `site-design-patterns`（`#sdp-state`） |
+| AI との協働の記録 | まだ決めていない（`RECORD-kept-parts.md` に写した） |
+
+全文は commit `bb7b625c8` にある。下の「このページ」は、やめた元のページを指す。
+
+ページをやめたときに外した UML の線（クラス「ステート」が無くなったため）。新しいステートのページができたら、戻すかを確かめる。
+
+- 恐れと囚われの状態遷移モデル → ステート：「五つの値の、どれが変わったかを書く」（ステート.間を書く()）
+- デザインパターン → ステート：「状態ごとに、応じ方を分けて書く」（デザインパターン.当てはめる()）
 
 ## ゴールと、戻さない決め（2026-12-28。直すたびに、ここに照らす）
 
@@ -16,7 +36,7 @@
 2. 心の現状分析手法につなぐ（`psyche-asis-loop`）。手法は、ある時の心を見る正本。状態遷移は、その「力動で見る」の先に、時間を足す。
 3. ステートパターンでやってみた、という結果を見せる（このページ・長期）。
 
-**行き着く先は、「このサイトで、デザインパターンはどこでどのように使われているか」（`site-design-patterns`）の表につなぐこと。** State の行の「③ 論とやり方」の欄に、Facade の行と同じ形で、やり方（このページ）と成果事例を置く。いまの State は「一部だけ重なる 2」の表にあり、③は創造の5段階だけを指す（2026-12-28 の時点）。「使っている」の表へ移すかと、いつつなぐかは、このページの中身が決まってから pjdhiro が決める。それまで表は直さない。
+**行き着く先は、「このサイトを、デザインパターンにつなぐ」（`site-design-patterns`）の表につなぐこと。** State の行の「③ 論とやり方」の欄に、Facade の行と同じ形で、やり方（このページ）と成果事例を置く。いまの State は「一部だけ重なる 2」の表にあり、③は創造の5段階だけを指す（2026-12-28 の時点）。「使っている」の表へ移すかと、いつつなぐかは、このページの中身が決まってから pjdhiro が決める。それまで表は直さない。
 
 | 種類 | ページ | 持つもの | 持たないもの |
 |---|---|---|---|
@@ -42,6 +62,8 @@
 - 『葬送のフリーレン』は、アニメの第 1・2 話だけを使い、筋の説明は書かず、畳みの中に置く。畳みの外（二つを並べる表など）には、筋の分かることを書かない。細部は、材料がそろうまで空ける。
 
 まだ決めていないこと：判定の手順を hook にするか skill にするか。Falling を手順に入れるか。守りの向き（自と他）と、防衛か制御かを、どの値で受け取るか。
+
+上の「種類・ページ・持つもの」の表は、移す前の分担。いまの分担は「移した先」の表で見る。
 
 ## 独立したページに分けるもの（案・Claude・2026-12-27）
 

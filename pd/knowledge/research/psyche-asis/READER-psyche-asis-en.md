@@ -33,15 +33,15 @@ What goes on the As-Is side is a guess, written as a guess. It does not settle w
 
 <p>It deals not with a lofty ability, but with a plain ability that all people share and use in everyday life.</p>
 <p>Because it cannot be fully described in words, the page lights it from three viewpoints, like the blind men describing an elephant: Eastern books of the ninja arts, Western research in psychiatry and clinical psychology, and an anime song that wishes for the growth of young children.<!--出どころ:decisions 2026-12-11--></p>
-<p>pjdhiro chose three sources that are as uncorrelated and far apart as possible. The space between them is left to the reader's analogy; views that fill it can be found through the guide (<a href="interpersonal-skills.html">Interpersonal Skills</a>, in Japanese).<!--出どころ:付箋 i20261212033931rgz--></p>
+<p>pjdhiro chose three sources that are as uncorrelated and far apart as possible. The space between them is left to the reader's analogy; views that fill it can be found through the guide (<a href="interpersonal-skills-en.html">Interpersonal Skills</a>).<!--出どころ:付箋 i20261212033931rgz--></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-flow" data-zoom>
-<img src="../assets/img/concept-psyche-asis-flow.svg" alt="Figure of the method, with labels in Japanese. The vertical axis is the layers of the mind: from the bottom, signals of body and mind, processing of feeling and cognition, and thought and words. The horizontal axis puts the self (the one who looks) on the left and the other person (the one looked at) on the right, with a dotted line for the boundary between them. On the self's side, 1 initialize (shikan: settle the looking mind to its baseline; looking first is the base) is a vertical band that covers mainly the signal and processing layers and reaches a little into the layer of thought and words. In the thought-and-words layer, from the left, sit 5 look at the dynamics (the three axes: evil and weakness, defense and control, self and other), 4 split into factors (holes and tolerance inside, pressure outside) and 3 match (Enneagram: type = the hole one wants to protect, level = how strongly one is caught), handled as symbols. An arrow goes from the type in 3 to the holes in 4, an equals sign joins 4 and 5, and a dotted arrow from the band of 1 to 4 says it overlaps with tolerance. An arrow marked “look with 3” goes from 3 to the other person's words and actions (what can be seen) in the thought layer, and a dotted arrow marked “look with 4” goes from 4 to what is happening in the other person's mind (holes → defense and control → self and other) in the processing layer. 2 merge sits in the self's signal layer; an arc crosses the boundary into the other person's signals and returns, labelled “being able to come back → tolerance” (only when looking at another person). Pressure arrives from the outside (situations and events) on the right. At the bottom: the five views are not steps but are laid over one another; when looking at one's own mind, use the four without 2; ways of dealing with it are on the related pages." loading="lazy">
+<img src="../assets/img/concept-psyche-asis-flow.svg" alt="Figure of the method, with labels in Japanese. The vertical axis is the layers of the mind: from the bottom, signals of body and mind, processing of feeling and cognition, and thought and words. The horizontal axis puts the self (the one who looks) on the left and the other person (the one looked at) on the right, with a dotted line for the boundary between them. On the self's side, 1 initialize (shikan: settle the looking mind to its baseline; looking first is the base) is a vertical band that covers mainly the signal and processing layers and reaches a little into the layer of thought and words. In the thought-and-words layer, from the left, sit 5 look at the dynamics (split into factors such as pressure and the grip of protecting, and seen in combination), 4 split into factors (holes and tolerance inside, pressure outside) and 3 match (Enneagram: type = the hole one wants to protect, level = how strongly one is caught), handled as symbols. An arrow goes from the type in 3 to the holes in 4, an equals sign joins 4 and 5, and a dotted arrow from the band of 1 to 4 says it overlaps with tolerance. An arrow marked “look with 3” goes from 3 to the other person's words and actions (what can be seen) in the thought layer, and a dotted arrow marked “look with 4” goes from 4 to what is happening in the other person's mind (holes → defense and control → self and other) in the processing layer. 2 merge sits in the self's signal layer; an arc crosses the boundary into the other person's signals and returns, labelled “being able to come back → tolerance” (only when looking at another person). Pressure arrives from the outside (situations and events) on the right. At the bottom: the five views are not steps but are laid over one another; when looking at one's own mind, use the four without 2; ways of dealing with it are on the related pages." loading="lazy">
 </figure>
 
 <details open><summary>Figure notes</summary>
 
-<ul><li>The vertical axis is the layers of the mind. From the bottom: signals of body and mind, processing of feeling and cognition, and thought and words. The horizontal axis puts the self (the one who looks) on the left and the other person (the one looked at) on the right.</li><li><a href="#pa-zero">1 Initialize</a> (shikan) is the vertical band on the self's side. It settles the observer's mind into a calm baseline, and sees changes as departures from it. It is the base for the other four.</li><li><a href="#pa-merge">2 Merge</a> is used only when looking at another person. Thin the boundary and merge into the other, then come back and look at the two separately. Being able to come back is one part of tolerance.</li><li><a href="#pa-81">3 Match</a> holds what can be seen, such as the other person's words and actions, up against developmental stages and against the holes one wants to protect in personality.</li><li><a href="#pa-load">4 Split into factors</a> guesses what cannot be seen, happening in the other person's mind (holes → defense and control → self and other). The guess is split into the inside (holes, tolerance) and the outside (pressure).</li><li><a href="#pa-axes">5 Look at the dynamics</a> simplifies how what was guessed moves into the three axes (evil and weakness, defense and control, self and other).</li><li>The five are not steps but are laid over one another. When looking at one's own mind, use the four without 2. Then what is looked at is also oneself.</li></ul>
+<ul><li>The vertical axis is the layers of the mind. From the bottom: signals of body and mind, processing of feeling and cognition, and thought and words. The horizontal axis puts the self (the one who looks) on the left and the other person (the one looked at) on the right.</li><li><a href="#pa-zero">1 Initialize</a> (shikan) is the vertical band on the self's side. It settles the observer's mind into a calm baseline, and sees changes as departures from it. It is the base for the other four.</li><li><a href="#pa-merge">2 Merge</a> is used only when looking at another person. Thin the boundary and merge into the other, then come back and look at the two separately. Being able to come back is one part of tolerance.</li><li><a href="#pa-81">3 Match</a> holds what can be seen, such as the other person's words and actions, up against developmental stages and against the holes one wants to protect in personality.</li><li><a href="#pa-load">4 Split into factors</a> guesses what cannot be seen, happening in the other person's mind (holes → defense and control → self and other). The guess is split into the inside (holes, tolerance) and the outside (pressure).</li><li><a href="#pa-axes">5 Look at the dynamics</a> splits how what was guessed moves into factors, and sees them in combination.</li><li>The five are not steps but are laid over one another. When looking at one's own mind, use the four without 2. Then what is looked at is also oneself.</li></ul>
 
 </details>
 
@@ -55,13 +55,13 @@ What goes on the As-Is side is a guess, written as a guess. It does not settle w
 | Merge | Only when looking at another person. Thin the boundary between oneself and the other, and merge into the other. Something like forming rapport. Merge once, then return later and look at the two separately |
 | Match | Match events, such as words and actions, against views of personality and development. The axis is the 81 situations made by crossing the nine Enneagram types (root fears and fixations) with the nine levels of health within each type. As a simpler version that can be tried without the book, Cook-Greuter's stages of adult development are used. The classification of personality disorders is added as another view. The close situations are not limited to one. See through the desires and fears that could be called gaps in the mind, including the defenses against them |
 | Split into factors | The core of the analysis. Split the phenomenon into internal factors, such as the kinds of fear (holes one wants to protect) and tolerance, and external factors, such as the environment, and guess the current situation. What is guessed is stated as a guess |
-| Look at the dynamics | See how the mind moves when force falls on the hole. Simplify and abstract it into a model of three axes, "evil and weakness", "defense and control" and "self and other", to make it easier to handle |
+| Look at the dynamics | See how the mind moves when force falls on the hole. Split the dynamics into factors and see them through their combination. Three dynamics are listed: the grip of protecting, the means of protecting, and two signals |
 
 </div>
 
 <p><strong>Cautions for use</strong></p>
 <ul>
-<li>Merging, matching and splitting into factors need <a href="holding.html">holding</a> (in Japanese): bearing ambiguity and not knowing.</li>
+<li>Merging, matching and splitting into factors need <a href="holding-en.html">holding</a>: bearing ambiguity and not knowing.</li>
 </ul>
 
 <p><strong>Responses</strong></p>
@@ -69,21 +69,21 @@ What goes on the As-Is side is a guess, written as a guess. It does not settle w
 
 </details>
 
-This page deals with looking at the current state of a person's mind. In <a href="design-flow.html">the flow of project design</a> (in Japanese), this corresponds to Analyze.
+This page deals with looking at the current state of a person's mind. In <a href="design-flow-en.html">the flow of project design</a>, this corresponds to Analyze.
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-views" data-zoom data-zoom-title="The five views of analyzing the mind's current state, placed on the skeleton of the design flow">
-<img src="../assets/img/concept-psyche-asis-views-en.svg" alt="The five views placed on the skeleton of the design flow. Inside the Self frame, the head-heart-body circles for input, processing and output stand in a column, with a vertical band for each view to their right. 1 initialize (shikan) covers input to processing, 4 split into factors (holes, tolerance, pressure) covers processing, and 3 match (Enneagram, developmental stages) and 5 look at the dynamics (three axes) cover processing to output. 2 merge (self–other border) sits on the input arrow at the border between the Self and the environment, where the other person is. A thick arrow runs from the bands to Analyze in the work box, marked This page. In the legend below, a bracket groups 2, 3 and 4 with the note Holding: bear not knowing. A dashed line around Envision to Execute is marked Responses (related links)." loading="lazy">
+<img src="../assets/img/concept-psyche-asis-views-en.svg" alt="The five views placed on the skeleton of the design flow. Inside the Self frame, the head-heart-body circles for input, processing and output stand in a column, with a vertical band for each view to their right. 1 initialize (shikan) covers input to processing, 4 split into factors (holes, tolerance, pressure) covers processing, and 3 match (Enneagram, developmental stages) and 5 look at the dynamics (factors in combination) cover processing to output. 2 merge (self–other border) sits on the input arrow at the border between the Self and the environment, where the other person is. A thick arrow runs from the bands to Analyze in the work box, marked This page. In the legend below, a bracket groups 2, 3 and 4 with the note Holding: bear not knowing. A dashed line around Conceive to Execute is marked Responses (related links)." loading="lazy">
 </figure>
 
 <details><summary>Figure notes</summary>
 
-<ul><li>The whole flow can be seen on the page <a href="design-flow.html">the flow of project design</a> (in Japanese).</li><li>This page deals with the first step of the work, Analyze, where it looks at the current state of a person's mind.</li><li>All of the looking happens inside the self; dealings with the other person belong to the environment.</li><li>Each vertical band shows where a view applies.</li><li>Views 2 to 4 need <a href="holding.html">holding</a> (in Japanese), which bears not knowing. While the details cannot yet be separated and made clear, one faces the urge to ease the discomfort quickly.</li><li>Responses apply to the later steps, Envision to Execute.</li></ul>
+<ul><li>The whole flow can be seen on the page <a href="design-flow-en.html">the flow of project design</a>.</li><li>This page deals with the first step of the work, Analyze, where it looks at the current state of a person's mind.</li><li>All of the looking happens inside the self; dealings with the other person belong to the environment.</li><li>Each vertical band shows where a view applies.</li><li>Views 2 to 4 need <a href="holding-en.html">holding</a>, which bears not knowing. While the details cannot yet be separated and made clear, one faces the urge to ease the discomfort quickly.</li><li>Responses apply to the later steps, Conceive to Execute.</li></ul>
 
 </details>
 
 <details><summary>More — laid directly on the circle of self–other and cognition</summary>
 
-Laying the five views from the figure above on the circle of <a href="self-stage-circle.html">Active, Passive, and Falling on the Circle of Self–Other and Cognition</a> (in Japanese) gives the following. The skeleton (axes, layers, the observing self, the input and output arrows) is the same as in the circle figure of <a href="design-flow.html">the design flow</a> (in Japanese).
+Laying the five views from the figure above on the circle of <a href="self-stage-circle-en.html">Active, Passive, and Falling on the Circle of Self–Other and Cognition</a> gives the following. The skeleton (axes, layers, the observing self, the input and output arrows) is the same as in the circle figure of <a href="design-flow-en.html">the design flow</a>.
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-circle" data-zoom data-zoom-title="The five views of analyzing the mind's current state, laid on the circle of self–other and cognition">
 <img src="../assets/img/psyche-asis-circle.svg" alt="Figure with labels in Japanese. The five views laid on the circle of self–other and cognition. The horizontal axis is the self on the left and what is not the self on the right; the vertical axis is hard to notice, inside and small at the top, and easy to notice, outside and large at the bottom. The skeleton of the design flow (the layers of the self, the observing self, the work box, and the input and output arrows) is drawn as in the design-flow circle figure. Numbered badges 1 to 5, each in its own color, mark where each view is used, and arrows in the same color point to what it looks at." loading="lazy">
@@ -99,8 +99,8 @@ Laying the five views from the figure above on the circle of <a href="self-stage
 </details>
 
 <div class="reader-lead" id="pa-aim"><span class="reader-lead__label">Scope</span>
-<p><strong>In other fields:</strong> this is a way of analyzing the current state where people are involved. When entrepreneurs and executives, and the consultants who support them, set the current state (As-Is) beside where they want to be (To-Be) and look at the gap, this way works on the As-Is side: it can be added to frameworks such as SWOT and Porter's five forces, which look at the business and the market, as one more that looks at the current state of the minds of the people involved and of one's own. On the To-Be side, the same way of looking may also help to check whether the observer's self-interest has crept into the picture of where to go, like a cloud over the mind (when stepping on the brakes against going too far, in <a href="#pa-caution">the chapter on aims and cautions</a>). While the gap is being closed, it may also help to see how the people involved take a change, and to lead into <a href="#pa-response">what to do after the analysis</a> (accepting, and supporting someone in living with anxiety). The way of setting the current state beside where one wants to be is on the page <a href="situation-analysis.html#今の姿とありたい姿を並べる">How to analyze the current state of a project: setting the current state beside where one wants to be</a> (in Japanese).<!--出どころ:decisions 2026-12-21--> It corresponds to what project management calls interpersonal skills (PMBOK Guide, 7th edition, 2.2.4.4) (<a href="interpersonal-skills.html">Interpersonal Skills</a>, in Japanese),<!--出どころ:decisions 2026-12-12--> and it is pjdhiro's way of empathizing, in the sense of empathy in design thinking (<a href="empathy.html">What Is Empathy</a>, in Japanese).<!--出どころ:decisions 2026-12-12--></p>
-<p><strong>In this site's theory:</strong> pjdhiro sees this method as Love-driven communication. pjdhiro also sees it as development in the sense of self-renewal, as organizational development with others, and as the Edge stage of creation (<a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development</a>; <a href="../cs/">What Is Creation</a>, in Japanese).<!--出どころ:付箋 i20261212040447hpy--> Even the symbols and information we think we handle with our heads may be flowing on an emotion called trust (<a href="knowledge-trust.html">What Is Trust in Knowledge</a>, in Japanese).<!--出どころ:decisions 2026-12-11--></p>
+<p><strong>In other fields:</strong> this is a way of analyzing the current state where people are involved. When entrepreneurs and executives, and the consultants who support them, set the current state (As-Is) beside where they want to be (To-Be) and look at the gap, this way works on the As-Is side: it can be added to frameworks such as SWOT and Porter's five forces, which look at the business and the market, as one more that looks at the current state of the minds of the people involved and of one's own. On the To-Be side, the same way of looking may also help to check whether the observer's self-interest has crept into the picture of where to go, like a cloud over the mind (when stepping on the brakes against going too far, in <a href="#pa-caution">the chapter on aims and cautions</a>). While the gap is being closed, it may also help to see how the people involved take a change, and to lead into <a href="#pa-response">what to do after the analysis</a> (accepting, and supporting someone in living with anxiety). The way of setting the current state beside where one wants to be is on the page <a href="situation-analysis-en.html#put-the-current-state-alongside-where-one-wants-to-be">How to analyze the current state of a project: setting the current state beside where one wants to be</a>.<!--出どころ:decisions 2026-12-21--> It corresponds to what project management calls interpersonal skills (PMBOK Guide, 7th edition, 2.2.4.4) (<a href="interpersonal-skills-en.html">Interpersonal Skills</a>),<!--出どころ:decisions 2026-12-12--> and it is pjdhiro's way of empathizing, in the sense of empathy in design thinking (<a href="empathy-en.html">What Is Empathy</a>).<!--出どころ:decisions 2026-12-12--></p>
+<p><strong>In this site's theory:</strong> pjdhiro sees this method as Love-driven communication. pjdhiro also sees it as development in the sense of self-renewal, as organizational development with others, and as the Edge stage of creation (<a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development</a>; <a href="../cs/">Exploring Creation</a>, in Japanese).<!--出どころ:付箋 i20261212040447hpy--> Even the symbols and information we think we handle with our heads may be flowing on an emotion called trust (<a href="knowledge-trust-en.html">What Is Trust in Knowledge</a>).<!--出どころ:decisions 2026-12-11--></p>
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">Please note</span>
@@ -138,11 +138,11 @@ pjdhiro places the foundation of this analysis on metacognition.<!--出どころ
 - First, observe what one is feeling and what one has thought, as if pointing at it
 - Then handle what is happening intellectually, as symbols, information and knowledge
 
-Metacognition is the ability to grasp the movements of one's own mind as an object, as if looking at them from outside. <a href="self-stage-circle.html">How far one can grasp them differs with the stage of development</a> (in Japanese), pjdhiro sees. Even pointing at one's own feelings needs this ability to some degree. Shikan trains this ability, and within a mind calmed by shikan, one becomes able to notice the movements of one's own mind.<!--出どころ:decisions 2026-12-11-->
+Metacognition is the ability to grasp the movements of one's own mind as an object, as if looking at them from outside. <a href="self-stage-circle-en.html">How far one can grasp them differs with the stage of development</a>, pjdhiro sees. Even pointing at one's own feelings needs this ability to some degree. Shikan trains this ability, and within a mind calmed by shikan, one becomes able to notice the movements of one's own mind.<!--出どころ:decisions 2026-12-11-->
 
 When the mind is kept calm, the changes that arise in it become easier to see. When a change can be seen, it gives a clue for guessing what is happening. From the next step on, the page looks with that calmed mind.<!--出どころ:発言 2026-12-11-->
 
-More: [What Is Shikan](shikan.html#sk-pjdhiro) (in Japanese).
+More: [What Is Shikan](shikan-en.html#sk-pjdhiro).
 
 ## pjdhiro merges into the other — thinning the self–other boundary
 
@@ -161,6 +161,8 @@ This step is only for looking at another person's mind. When looking at one's ow
 - First merge, and feel from the other's side
 - Later return, and look at one's own feelings and the other's feelings separately
 - Being able to return after merging is one part of tolerance ("how far one can separate oneself from others", in [what makes up tolerance](#pa-load))
+- Even if there is a way to do the merging itself, it cannot yet be put into words. In pjdhiro's case, what one can do is about as much as paying attention to whether one has merged
+- Whether this merging is called empathy depends on how broadly the word is used ([What Is Empathy?](empathy-en.html#em-width)). Empathy that has both merging deeply and a clear boundary between oneself and the other person is on a page of its own: [What Is “Empathy That Melts In and Holds”?](empathy-holding-en.html)
 
 ## pjdhiro matches events against personality and development — with the Enneagram as the axis
 
@@ -185,13 +187,13 @@ pjdhiro matches events against the 81 situations of Riso's Enneagram. The close 
 
 </div>
 
-<div class="ennea-grid" data-ennea-grid="../src/content/enneagram-81-en.json"><noscript><p><a href="enneagram.html#型の中の健全さの九つのレベル">The table of 81 is also on What Is the Enneagram (in Japanese).</a></p></noscript></div>
+<div class="ennea-grid" data-ennea-grid="../src/content/enneagram-81-en.json"><noscript><p><a href="enneagram-en.html#the-nine-levels-of-health-within-a-type">The table of 81 is also on What Is the Enneagram.</a></p></noscript></div>
 
 ### As a simpler version — looking at stages of development
 
-Trying Riso's Enneagram in detail takes the book. So, as a simpler version, this page introduces Cook-Greuter's stages of adult development.<!--出どころ:decisions 2026-12-14--> pjdhiro sees that the features of cognition at each stage of development can also look like personality, as ways in which fear appears, so a view that sorts fears by stage is also useful.<!--出どころ:発言 2026-12-10-->
+Trying Riso's Enneagram in detail takes the book. So, as a simpler version, this page introduces Cook-Greuter's stages of adult development.<!--出どころ:decisions 2026-12-14--> They are a different yardstick from the Enneagram's types and levels, and do not correspond to them one by one. pjdhiro sees that the features of cognition at each stage of development can also look like personality, as ways in which fear appears, so a view that sorts fears by stage is also useful.<!--出どころ:発言 2026-12-10-->
 
-More: [What Are Developmental Stages: anxiety and defense at each stage](developmental-stages.html#ds-threat) and [Cook-Greuter's stage descriptions: features of each stage](stage-descriptions.html#段階の特徴) (both in Japanese).
+More: [What Are Developmental Stages: anxiety and defense at each stage](developmental-stages-en.html#ds-threat) and [Cook-Greuter's stage descriptions: features of each stage](stage-descriptions-en.html#features-of-the-stages).
 
 ### Matching stops at clues
 
@@ -222,7 +224,7 @@ Sources: [Sutton (2012)](https://repository.mmu.ac.uk/articles/journal_contribut
 
 </details>
 
-More: [What Is the Enneagram](enneagram.html) (in Japanese).
+More: [What Is the Enneagram?](enneagram-en.html).
 
 ## pjdhiro splits the phenomenon into internal and external factors — holes, pressure, tolerance
 
@@ -234,7 +236,7 @@ More: [What Is the Enneagram](enneagram.html) (in Japanese).
 
 | Clue | Inside or outside | What it is |
 |---|---|---|
-| Hole | Internal factor | The weak spot the mind unconsciously tries to protect. A kind of fear. The types in the previous step differ in which hole they guard most strongly |
+| Hole | Internal factor | The weak spot the mind unconsciously tries to protect. Being unable to protect it is seen as fear. The types in the previous step differ in which hole they guard most strongly |
 | Tolerance | Internal factor | Not one single power, but many things layered together (pjdhiro's view) |
 | Pressure | External factor | A load that falls on the mind from the environment, like stress |
 
@@ -256,13 +258,35 @@ pjdhiro lists things such as these.<!--出どころ:発言 2026-12-10-->
 - Words that stimulate the hole a person is protecting may arrive like blame or a threat, even when they are the same words
 - If pressure exceeds tolerance, both the way words are received and the way feelings are handled may lean toward defense
 
-## pjdhiro looks at the dynamics — three axes
+## pjdhiro looks at the dynamics
 
 <!--OPEN-->
 
-<a id="pjdhiro-models-with-three-axes--psychodynamics"></a><a id="pa-axes"></a>The fifth is looking at the dynamics. Dynamics here (psychodynamics) means the movement that arises as many forces struggle with one another in the mind.<!--出どころ:decisions 2026-12-28--> How the mind moves when force falls on the holes seen in the previous step is simplified and abstracted into a model of three axes, to make it easier to handle.<!--出どころ:decisions 2026-12-11--> The three axes are a tool for looking at the dynamics. They come from [a prototype that traces the movement of feelings on a 3D sphere](../content/experiments/emotion-sphere.html#visual-trial-title) (in Japanese). Its starting point is the psychoanalytic integration theory of the psychiatrist Shinya Nitta ([his website](https://www.seishin-bunseki.jp/category/2010409.html), in Japanese).
+<a id="pjdhiro-looks-at-the-dynamics--three-axes"></a><a id="pjdhiro-models-with-three-axes--psychodynamics"></a><a id="pa-axes"></a>The fifth is looking at the dynamics. Dynamics here (psychodynamics) means the movement within the mind or between people as a number of forces struggle with one another.<!--出どころ:decisions 2026-12-28--> This view looks at how the mind moves when force falls on the factors separated in the previous step. The dynamics are split into factors, and seen through their combination.<!--出どころ:decisions 2026-12-28-->
 
-### Reading the three axes as one flow
+### Which dynamics are being looked at
+
+The factors to use, and the movement that comes into view, change with the struggle one looks at. This page looks at three.
+
+<div class="tablefit cols-3">
+
+| Which dynamics | What struggles | What happens when it moves |
+|---|---|---|
+| Being caught up in protecting | The pressure that falls, against the tolerance and support that hold up | The grip of protecting tightens or loosens, and the state of the mind shifts |
+| The means of protecting | Whether the holes one wants to protect (evil and weakness) are guarded by defense or handled by control | It is directed toward oneself or toward others |
+| Two signals | The signal of survival and the signal of trust | They work at the same time and are mistaken for each other |
+
+</div>
+
+Splitting them into three and naming them is Claude's arrangement. The three see the same movement of the mind through different factors, and there are other dynamics too.
+
+### In pjdhiro's case: seeing the grip of protecting as shifts of state
+
+pjdhiro sees the first dynamics as shifts in the state of the mind. There are five factors: fear, pressure, tolerance, support, and the grip of protecting. Pressure pushes; tolerance and support hold up. When that balance changes, the grip tightens or loosens, and the way of responding can change. The details are in "[What are the state transitions of the mind?](state-loop-en.html)" (under construction).
+
+### The means of protecting: three axes
+
+The factors of the second are three axes: "evil and weakness", "defense and control" and "self and other". They come from [a prototype that traces the movement of feelings on a 3D sphere](../content/experiments/emotion-sphere.html#visual-trial-title) (in Japanese). Its starting point is the psychoanalytic integration theory of the psychiatrist Shinya Nitta ([his website](https://www.seishin-bunseki.jp/category/2010409.html), in Japanese). pjdhiro reads the three axes as one flow.
 
 <strong>pjdhiro's interpretation (translated by Claude):</strong> Evil and weakness are the holes one wants to protect. Not being able to protect them is seen as fear. To protect them, one uses psychological defense mechanisms or healthy control. These are directed toward oneself or toward others.<!--出どころ:発言 2026-12-10-->
 
@@ -276,6 +300,10 @@ pjdhiro lists things such as these.<!--出どころ:発言 2026-12-10-->
 
 </div>
 
+### Two signals: two switches
+
+The third uses the fewest factors: two switches, the signal of survival and the signal of trust. pjdhiro's figure of the two switches and Plutchik's wheel of emotions is in the [Japanese edition](psyche-asis.html#pa-axes).
+
 ### A comparison with program code
 
 <strong>pjdhiro's comparison (translated by Claude):</strong> In terms of program code, evil and weakness are the parts of the specifications that cannot be removed which are felt to be bad, and the parts felt to be weak. They are not only bad, but they are parts that tend to produce bugs and vulnerabilities. For example, a web server is weaker than a closed system. Defense is processing that gets through the moment, but later builds up or causes trouble for other processes. Healthy control is processing that closes the process on the spot, without letting it build up and without pushing it onto others. When defense becomes excessive and the system stops functioning, it becomes pathology.<!--出どころ:発言 2026-12-11-->
@@ -288,7 +316,7 @@ pjdhiro sees it as follows.<!--出どころ:発言 2026-12-10-->
 
 - For example, defense can also take in the energy of a love-like feeling, called transference. As with love, it cannot be understood just by knowing about it; it is understood by feeling it<!--出どころ:発言 2026-12-11-->
 - So processing information with symbols alone is not enough<!--出どころ:発言 2026-12-11-->
-- Thinking, too, runs on top of signals from the body and mind that have been processed first. In terms of the <a href="emotional-processing.html#ep-layers">OSI reference model</a> (in Japanese) of networking, thinking is the application layer, and it is affected by the processing of signals close to the physical layer<!--出どころ:発言 2026-12-11-->
+- Thinking, too, runs on top of signals from the body and mind that have been processed first. In terms of the <a href="emotional-processing-en.html#ep-layers">OSI reference model</a> of networking, thinking is the application layer, and it is affected by the processing of signals close to the physical layer<!--出どころ:発言 2026-12-11-->
 - Even when one tries to deal with things through words and knowledge alone, the lower layers may stay unchanged. The defense called intellectualization is one example<!--出どころ:発言 2026-12-11-->
 
 ## pjdhiro's aim, and cautions for use
@@ -309,7 +337,7 @@ pjdhiro sees it as follows.<!--出どころ:発言 2026-12-10-->
 
 This method may look as if it deals only with the mind. Yet it does not run separately from thinking with the head and solving problems with symbols.<!--出どころ:decisions 2026-12-12-->
 
-- **Within one person**: thinking runs on top of the results of processing signals from the body and mind (<a href="emotional-processing.html#ep-layers" data-peek-remote>the layers of the mind</a>, in Japanese)
+- **Within one person**: thinking runs on top of the results of processing signals from the body and mind (<a href="emotional-processing-en.html#ep-layers" data-peek-remote>the layers of the mind</a>)
 - **Between people**: knowledge is carried from person to person on trust (trust in knowledge, touched on in the scope at the top)
 - **Two metaphors**: both are metaphors. They face different directions, but in both the supporting side is hard for the person to see
 - **This method itself**: it is work with symbols: splitting into factors, telling specification from processing on the three axes, and training it like debugging
@@ -319,14 +347,14 @@ This method may look as if it deals only with the mind. Yet it does not run sepa
 - **Love-driven communication**: as in the card above, it is used as the core of communication, including care for the other person's psychology and feelings, not only symbols and information (<a href="ldd-input-en.html#ldd-communication">Love-Driven Development: Arranging the Input, "In communication"</a>)
 - **Development as self-renewal**: in Love-Driven Development, pjdhiro sees the steps of checking and fixing, such as testing and debugging, as aimed not only at what was made but also at the self-renewal of the person who makes it. Training this method is one of those steps (<a href="ldd-concept-en.html#ldd-debug">Definition of Love-Driven Development: Checking and fixing, and self-renewal</a>)<!--出どころ:decisions 2026-12-12-->
 - **Organizational development with others**: pjdhiro sees self-renewal as not ending inside oneself, but happening at the same time in the other person involved<!--出どころ:decisions 2026-12-12-->
-- **The Edge stage of creation**: when a relationship between two people carries closeness, pjdhiro sees it becoming the Edge stage of the five stages of creation (Field, Wave, Edge, Vortex, Bundle; the definitions are provisional), where the phenomenon we want to call empathy wells up as a vortex (<a href="../cs/">What Is Creation</a>, in Japanese)<!--出どころ:decisions 2026-12-12-->
+- **The Edge stage of creation**: when a relationship between two people carries closeness, pjdhiro sees it becoming the Edge stage of the five stages of creation (Field, Wave, Edge, Vortex, Bundle; the definitions are provisional), where the phenomenon we want to call empathy wells up as a vortex (<a href="../cs/">Exploring Creation</a>, in Japanese)<!--出どころ:decisions 2026-12-12-->
 
 ### How to face it
 
 <strong>pjdhiro's view (translated by Claude):</strong> When my child was a baby, I was delighted by the poop they passed, as if it were a treasure. I think this method of analysis is close to that kind of work.<!--出どころ:発言 2026-12-12-->
 
 - As the ninja book says, for the clouds over the mind to clear, one ends up letting go of selfish desire. That also means accepting what one most wants to avoid, and it requires enduring<!--出どころ:decisions 2026-12-11-->
-- Merging, matching and splitting into factors need <a href="holding.html">holding</a>: bearing ambiguity and not knowing. While the details of the object cannot yet be separated and made clear, one faces the urge to ease the discomfort quickly<!--出どころ:decisions 2026-12-12-->
+- Merging, matching and splitting into factors need <a href="holding-en.html">holding</a>: bearing ambiguity and not knowing. While the details of the object cannot yet be separated and made clear, one faces the urge to ease the discomfort quickly<!--出どころ:decisions 2026-12-12-->
 
 ### How to train
 
@@ -349,12 +377,12 @@ This method may look as if it deals only with the mind. Yet it does not run sepa
 
 <a id="pa-response"></a>For responding after the analysis, there are, for example, accepting, and supporting being with anxiety.<!--出どころ:発言 2026-12-10--> These pages are in Japanese.
 
-- [What Is Anxiety: returning to protection, or continuing to face it](anxiety.html#守りに戻るか向き合い続けるか) (in Japanese)
-- [What Is Emotional Processing](emotional-processing.html#ep-flow-table) (in Japanese)
-- [What Is Trust in Knowledge](knowledge-trust.html) (in Japanese)
-- [How words are misunderstood depending on the state of the mind](mind-state-words.html) (in Japanese)
+- [What Is Anxiety: returning to protection, or continuing to face it](anxiety-en.html#going-back-to-protection-or-going-on-facing-it)
+- [What Is Emotional Processing?](emotional-processing-en.html#ep-flow-table)
+- [What Is Trust in Knowledge?](knowledge-trust-en.html)
+- [How words are misunderstood depending on the state of the mind](mind-state-words-en.html)
 
-There are more pages that help, beyond those above. They can be followed from the guide [Interpersonal skills](interpersonal-skills.html) (in Japanese).
+There are more pages that help, beyond those above. They can be followed from the guide [Interpersonal skills](interpersonal-skills-en.html).
 
 The full version of this page, with more on the ninja books and clinical research, is [in Japanese](psyche-asis.html).
 
@@ -373,7 +401,7 @@ When you paste an instruction into an AI project's instruction field (system pro
 - When it works like stepping on the brake against going too far. It does not suit being used as a tool to quickly satisfy status or honor (the chapter on aim and cautions)
 - When entrepreneurs and executives, and the consultants who support them, are doing an As-Is/To-Be analysis (the scope at the top). On the As-Is side, add it to frameworks that look at the business and the market, such as SWOT and Porter's five forces, as one more that looks at the current state of the minds of the people involved and of one's own. On the To-Be side, it may help to check whether the observer's self-interest has crept into the picture of where to go, and to see how the people involved take a change while the gap is closed. Do not use it as a procedure for drawing the To-Be, do not fill in the people involved with personality types, and answer in the three forms under "What to return"<!--出どころ:decisions 2026-12-21-->
 
-### Do not fold it into one
+### Do not merge them into one
 
 - The three sources (the ninja books, clinical research, and anime songs) are placed as poles as far apart and as little correlated as possible. Do not lean toward one of them and read the page only as shikan or mindfulness, as a clinical observation method, or as an interpersonal analysis for spotting the other's openings
 - The three sources are not the same as the three axes in the chapter on looking at the dynamics (evil and weakness, defense and control, self and other)
@@ -400,8 +428,8 @@ The page also says that acceptance, inclusion and empathy often seem to work bet
 | What you want to see | Page |
 |---|---|
 | The present state of a person's mind | This page |
-| The technique of initializing the observer's mind itself | [What is shikan](shikan.html) (in Japanese) |
-| The structure of receiving, digesting and passing on emotions that arise | [The process of emotional processing](emotional-processing-mine.html) (in Japanese) |
-| What the term emotional processing means | [What is emotional processing](emotional-processing.html) (in Japanese) |
+| The technique of initializing the observer's mind itself | [What is shikan](shikan-en.html) |
+| The structure of receiving, digesting and passing on emotions that arise | [The Process of Emotional Processing](emotional-processing-mine-en.html) |
+| What the term emotional processing means | [What Is Emotional Processing?](emotional-processing-en.html) |
 | A way of thinking driven by the lack or discomfort felt in the body | [Kesson-driven thinking](../ks/) (in Japanese) |
-| Other pages that fill the space between | The guide [Interpersonal skills](interpersonal-skills.html) (in Japanese) |
+| Other pages that fill the space between | The guide [Interpersonal skills](interpersonal-skills-en.html) |

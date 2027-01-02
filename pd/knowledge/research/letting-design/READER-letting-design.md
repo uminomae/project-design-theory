@@ -31,7 +31,11 @@
 
 二つは、分けて書きますが、切り離せるものではありません。させる方法を考えるのも、一つのデザインです。このサイトでの話題の分け方は「[メタデザインを、名前で読み分ける](metadesign-names.html#mdn-let)」にあります。
 
+<details><summary>出典</summary>
+
 出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。
+
+</details>
 
 ## 任せる前から、渡し方を直すまでの手順
 
@@ -57,7 +61,7 @@
 
 このサイトでは、取り消せない操作と、価値の判断を伴う操作は、pjdhiro が承認してから進めることにしています。決まりと材料から決まることは、AI が決めて進めます。
 
-言葉で渡しても、同じものが伝わるとは限りません。「デザイン」や「計画」の一語でも、受け取る人によって違うものに聞こえるかもしれません（「[プロジェクトデザイン論の案内](susumekata.html#ps-words)」）。
+言葉で渡しても、同じものが伝わるとは限りません。「デザイン」や「計画」の一語でも、受け取る人によって違うものに聞こえるかもしれません（「[プロジェクトデザイン論の目次](susumekata.html#ps-words)」）。
 
 ### 3　やり方を、相手に合う細かさで渡す — 手順書か、目標だけか
 
@@ -91,7 +95,7 @@ AI に渡すときは、書いたものを増やしすぎることも起きま�
 
 <a id="lt-6"></a>同じずれがくり返し出るときは、相手に言い直すだけでなく、渡したもののほうを見ます。範囲の分け方、狙いの言葉、細かさ、手がかりの、どこが合っていなかったのかを探します。
 
-このサイトでは、同じ型の誤りが 3 回を超えたら、注意の文を直すのでなく、確かめる仕組みか、作業の順番を直す案を出すことにしています。直したら、また任せます。この行き来は「[プロジェクトデザインのフロー](design-flow.html)」の輪と同じ形です。
+何回出たら見直すかなどの手がかりは「[いつ、方法のほうを見直すか](asis-tobe-loops.html#atl-when)」に並べています。直したら、また任せます。この行き来は「[プロジェクトデザインのフロー](design-flow.html)」の輪と同じ形です。
 
 ## 相手が読者のとき
 
@@ -128,7 +132,11 @@ AI に渡すときは、書いたものを増やしすぎることも起きま�
 
 表は、相手を段階に分けて、渡し方を決めるためのものではありません。心理学者グレイヴズは、率い方を相手の段階に合わせることを説きながら、働く人を検査で段階に分けることは勧めず、本人が好みを選んで示せる仕組みを勧めました（「[段階と組織を結んできた研究](method-stages.html#段階と組織を結んできた研究)」）。どんな渡し方がよいかは、相手に聞けます。
 
+<details><summary>出典</summary>
+
 出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。
+
+</details>
 
 ## 使う前に
 

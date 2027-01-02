@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/quantum-field-theory-en.html directly.
+  Source: knowledge/research/quantum-field-theory/READER-quantum-field-theory-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of quantum-field-theory.html (translated by Claude, 2026-12-29). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: quantum-field-theory.html, "場の量子論とは") of "What Is Quantum Field Theory?". A concept page that defines quantum field theory. Where do particles come from? Drawing on David Tong's lecture notes, it explains the framework of physics that takes fields spread out through space as its starting point, quantizes the fields, and pictures particles as excitations of a field.
+  The outside source cited is David Tong's lecture notes “Quantum Field Theory” (chapters 0, 2 and 5), whose text Claude checked. The embedded Royal Institution talk is not used as a source for the text. The defining sentences are Claude's proposal, and Claude's application of the account to the five stages of creation is provisional. Where this site draws on the theory, it only sees the structures as similar, and does not say that the same law is at work.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="ext-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>What Is Quantum Field Theory? | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/quantum-field-theory-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/quantum-field-theory.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/quantum-field-theory-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="A concept page that defines quantum field theory. Where do particles come from? Drawing on David Tong&#x27;s lecture notes, it explains the framework of physics that takes fields spread out through space as its starting point, quantizes the fields, and pictures particles as excitations of a field.">
+    <meta property="og:title" content="What Is Quantum Field Theory?">
+    <meta property="og:description" content="A concept page that defines quantum field theory. Where do particles come from? Drawing on David Tong&#x27;s lecture notes, it explains the framework of physics that takes fields spread out through space as its starting point, quantizes the fields, and pictures particles as excitations of a field.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/quantum-field-theory-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:title" content="What Is Quantum Field Theory?">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2027-01-02">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is Quantum Field Theory?",
+          "description": "A concept page that defines quantum field theory. Where do particles come from? Drawing on David Tong's lecture notes, it explains the framework of physics that takes fields spread out through space as its starting point, quantizes the fields, and pictures particles as excitations of a field.",
+          "keywords": "quantum field theory, QFT, field, particle, excitation, David Tong, concept page, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/quantum-field-theory-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/quantum-field-theory-en.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "Quantum field theory", "url": "https://uminomae.github.io/project-design-theory/reader/quantum-field-theory-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Concept pages of Project Design Theory", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "en",
+          "datePublished": "2026-12-29",
+          "dateModified": "2027-01-02",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "quantum field theory"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/quantum-field-theory.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="quantum-field-theory.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="quantum-field-theory-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: quantum-field-theory.html, "場の量子論とは") of "What Is Quantum Field Theory?". A concept page that defines quantum field theory. Where do particles come from? Drawing on David Tong's lecture notes, it explains the framework of physics that takes fields spread out through space as its starting point, quantizes the fields, and pictures particles as excitations of a field. The outside source cited is David Tong's lecture notes “Quantum Field Theory” (chapters 0, 2 and 5), whose text Claude checked. The embedded Royal Institution talk is not used as a source for the text. The defining sentences are Claude's proposal, and Claude's application of the account to the five stages of creation is provisional. Where this site draws on the theory, it only sees the structures as similar, and does not say that the same law is at work. Claude is responsible for the text and the translation.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-02<br>
+                Last review: ChatGPT (GPT-6.2 Sol), 2026-12-30, of this English version <a href="https://github.com/uminomae/project-design-theory/blob/d51e29264ba3f7ba0370f6ac38d4a7ec502944d3/pd/knowledge/research/quantum-field-theory/READER-quantum-field-theory-en.md">ver. d51e29264</a>. There have been updates since.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/quantum-field-theory/READER-quantum-field-theory-en.md">the English manuscript on GitHub</a><br>
+                Note: This page is still half-finished. The defining sentences are provisional. The history of the name and how it may be received at each stage are under construction. <b>Translated by Claude on 2026-12-29 and brought up to date on 2027-01-01, from the Japanese version last updated on 2026-12-29.</b> The original is <a href="quantum-field-theory.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>What Is Quantum Field Theory?</h1>
+                <p class="reader-subtitle">Particles appear from fields</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="qft-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude, at pjdhiro's request, has read David Tong's lecture notes in the original and explains where, in quantum field theory, particles are thought to come from.</p>
+<p>Question: where do particles such as electrons and photons (the particles of light) come from?</p>
+<p>Answer for now: quantum field theory takes as its starting point fields that are spread out through space, and pictures particles as ripples (excitations) of a quantized field.</p>
+<p>Outline: the page first sets down a provisional definition, then looks at how the theory has been described and named, why this framework was needed and its fine points, and goes on to the five stages of creation and how the theory is used within this site.</p>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Note</span>This page briefly introduces the standard account found in physics textbooks, without using formulas.</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>Where do particles such as electrons and photons (the particles of light) come from?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>In quantum field theory, the field comes first, and particles are seen as something derived from the field. Only when the field is quantized does the concept of a particle emerge (Tong's lecture notes, chapter 0).</p>
+<p>Photons, the particles of light, appear from the electromagnetic field, and electrons appear from the electron field. There is one field for each type of fundamental particle that appears in nature (same place).</p>
+</div>
+
+<details class="acc"><summary>Key points — definition, this page's viewpoint, degree of certainty</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">Definition on this page</td>
+<td data-label="Content">A framework of physics that takes fields spread out through space as its starting point, quantizes the fields, and pictures particles as excitations of a field</td>
+</tr>
+<tr>
+<td data-label="Item">This page's viewpoint</td>
+<td data-label="Content">It looks only at where particles come from, and presents the standard textbook account, checked against the relevant sections of the original source</td>
+</tr>
+<tr>
+<td data-label="Item">Degree of certainty</td>
+<td data-label="Content">The statements on physics in the text are the standard textbook account. Claude's application of that account to the five stages of creation is provisional</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="how-can-quantum-field-theory-be-provisionally-defined" open><summary><h2 class="sec-h2">How can quantum field theory be provisionally defined?</h2></summary><div class="secbody">
+
+
+<p><a id="qft-definition"></a>This page provisionally places quantum field theory as follows. The defining sentences are a proposal that Claude put together from chapter 0 and section 2.4 of the lecture notes.</p>
+<p><strong>Quantum field theory is a framework of physics that takes fields spread out through space as its starting point, quantizes the fields, and pictures particles as excitations of a field. There is one field for each type of fundamental particle. It can handle states in which the number of particles is not fixed.</strong></p>
+</div></details><details class="sec" id="how-has-quantum-field-theory-been-described-until-now" open><summary><h2 class="sec-h2">How has quantum field theory been described until now?</h2></summary><div class="secbody">
+
+
+<p><a id="qft-sayings"></a>David Tong, who wrote the lecture notes, has given a talk for a general audience. The title of the talk is "Quantum Fields: The Real Building Blocks of the Universe".</p>
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/zNVQfWC_evg" title="Video: Quantum Fields: The Real Building Blocks of the Universe - with David Tong (The Royal Institution, YouTube)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Video: “<a href="https://www.youtube.com/watch?v=zNVQfWC_evg">Quantum Fields: The Real Building Blocks of the Universe - with David Tong</a>” (The Royal Institution, YouTube)</figcaption></figure>
+
+<p>The lecture notes begin from the difference between how electrons and light are treated in classical physics (physics before quantum theory). In classical physics, electrons were postulated to be the smallest parts of nature. Light was something derived from a field, as a ripple of the electromagnetic field (chapter 0).</p>
+<p>In the quantum world, both electrons and light behave like waves and also like particles. Which, then, should be taken as the starting point, the particle or the field? Tong asks this question (chapter 0). The answer of the lecture notes is that the view that takes the field as the starting point is the most useful (chapter 0).</p>
+<p>The lecture notes also quote the physicist Julian Schwinger: "When you begin with field equations, you operate on a level where the particles are not there from the start. It is when you solve the field equations that you see the emergence of particles" (section 5.3).</p>
+</div></details><details class="sec" id="where-did-the-name-quantum-field-theory-come-from" open><summary><h2 class="sec-h2">Where did the name quantum field theory come from?</h2></summary><div class="secbody">
+
+
+<p><a id="qft-origin"></a>In English it is called quantum field theory, abbreviated as QFT (chapter 0). In Japanese it is <em>ba no ryōshiron</em> (場の量子論).</p>
+<p>As the name says, it is a theory that quantizes fields. Quantization is a procedure for making a quantum theory from the equations of classical physics. Chapter 2 of the lecture notes applies to fields the procedure that replaces the quantities of classical physics with operators (canonical quantization) (section 2.1).</p>
+<p>🚧 When the name was first used, and by whom, is under construction.</p>
+</div></details><details class="sec" id="why-was-quantum-field-theory-needed" open><summary><h2 class="sec-h2">Why was quantum field theory needed?</h2></summary><div class="secbody">
+
+
+<p><a id="qft-why"></a>Tong gives, as a motive continuing from classical physics, that a force is passed on through a field from what is near (locality). On top of that, Tong adds two answers to the question of why quantum field theory (chapter 0).</p>
+<p>The first is that when quantum mechanics and special relativity are put together, the number of particles is no longer conserved. Particles are not things that were made at the beginning of the universe and have remained ever since. Particles are born and disappear. Attempts to rewrite the Schrödinger equation for a single particle so that it fits relativity all fail. A new framework was needed to handle states in which the number of particles is not fixed. That framework is quantum field theory (chapter 0).</p>
+<p>The second is that particles of the same type are all exactly the same. Suppose we could compare a proton that came from a supernova 8 billion light years away with a proton made in an accelerator on Earth: the two would be exactly the same. Tong raises the explanation that they are the same because they are made from the same stuff filling the universe, and writes that something close to this is what happens. That stuff is the field of the proton. Seen in more detail, it is the quark field and the gluon field (chapter 0).</p>
+</div></details><details class="sec" id="fine-points-hidden-in-the-shadow-of-quantum-field-theory" open><summary><h2 class="sec-h2">Fine points hidden in the shadow of quantum field theory</h2></summary><div class="secbody">
+
+
+<p><a id="qft-details"></a>Beneath the single phrase that particles appear from a field, there are fine distinctions. Here are five that were checked in the lecture notes. The first and second below are about fields without interaction.</p>
+<ul>
+<li><strong>A field can be written as a superposition of countless oscillations.</strong> The simplest field, one without interaction (a free field), can be written as a superposition of countless simple harmonic oscillations, one for each momentum, whose frequency depends on that momentum. To quantize the field is to quantize those countless oscillations (section 2.1).</li>
+<li><strong>The vacuum is the state of lowest energy, with not a single particle in it.</strong> When an operator that creates one particle (a creation operator) is applied to it, it becomes a state with one particle. When the operator is applied many times, it becomes a state with several particles (sections 2.3–2.4).</li>
+<li><strong>The spin of the field determines the nature of the particle.</strong> When a field of spin 0 is quantized, particles of spin 0 appear (section 2.4). A field of spin 1/2 must be quantized as fermions. There is a theorem that fields of integer spin are quantized as bosons, and fields of half-integer spin as fermions (the spin-statistics theorem, section 5.2).</li>
+<li><strong>If the wrong way of quantizing is used, the theory does not hold up.</strong> When a field of spin 1/2 is quantized in the same way as a field of spin 0, the energy no longer has a lowest level (sections 5.1–5.2). When it is quantized as fermions, two particles of the same kind can no longer enter the same state (the Pauli exclusion principle, section 5.2.1). It can be confirmed that a particle of this field, even at rest, has an intrinsic angular momentum of 1/2 (same place). This 1/2 is the value in the units ħ = c = 1, which the lecture notes set in section 0.1.</li>
+<li><strong>There is an unsolved question about the energy of the vacuum.</strong> When it is calculated, the energy of the vacuum comes out infinite, and it is usually handled by resetting it to zero (section 2.3). But gravity should feel that energy too. The energy of the vacuum should show up as the cosmological constant. What corresponds to the observed cosmological constant is a value much smaller than the other scales of particle physics. Why does the zero-point energy of fields not act there, or, if it does, what cancels it so very precisely? Tong writes that no one knows the answer (the cosmological constant problem, section 2.3.1). On the other hand, differences in the energy of vacuum fluctuations can be measured as a force between two plates (the Casimir force). It was predicted in 1948 and observed 10 years later (section 2.3.2).</li>
+</ul>
+<p>🚧 Other fine points are under construction.</p>
+</div></details><details class="sec" id="applied-to-the-five-stages-of-creation" open><summary><h2 class="sec-h2">Applied to the five stages of creation</h2></summary><div class="secbody">
+
+
+<p><a id="qft-five-stages"></a>In the analogy "Quantum field theory" on the concept page "<a href="creation-framework-en.html#cf-qft">Current State Analysis Framework for Creation</a>", the textbook account of an electron being born from a field is applied to the five words field, wave, edge, vortex and bundle. Nothing in the account has been found that would correspond to the edge, and so that place is left empty. The lecture notes themselves are not written in five stages; it was Claude who matched the account to the five words.</p>
+</div></details><details class="sec" id="how-is-quantum-field-theory-used-within-this-site" open><summary><h2 class="sec-h2">How is quantum field theory used within this site?</h2></summary><div class="secbody">
+
+
+<p><a id="qft-in-site"></a>This site draws on quantum field theory in the following places. In each case the site only sees the structures as similar, and does not say that the same law is at work.</p>
+<ul>
+<li><a href="creation-framework-en.html#cf-qft">Current State Analysis Framework for Creation</a>: in the analogy "Quantum field theory", the account of an electron being born from a field is applied to the five words</li>
+<li><a href="ldd-creation-en.html">Love-Driven Development: What shape does creation take?</a>: the point that the name electron is a word people applied to a certain way a field vibrates is added to a passage on how names come to be given</li>
+<li><a href="looking-closer-en.html">What Is a Gravity Well: What Happens When You Look Ever Closer?</a>: it draws on the account of how pairs of electrons and positrons around an electric charge screen that charge</li>
+</ul>
+</div></details><details class="sec" id="how-might-it-be-received-depending-on-the-stage-of-development" open><summary><h2 class="sec-h2">How might it be received, depending on the stage of development?</h2></summary><div class="secbody">
+
+
+<p>It can be inferred that the term quantum field theory may be received in different directions depending on the stage of development of the mind. The same explanation, "particles appear from a field", can sound like something that has nothing to do with daily life, like the territory of experts, or like a change in the way of seeing things. The table below pairs, stage by stage, the statements of the original source with an inference from them.</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis (Cook-Greuter) (short headings and pages)</th>
+<th>How quantum field theory may be received (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">Self-protective</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Time: A person of action (pp.24–25). Anxiety and fear: Fear of being dominated, controlled or deceived (p.27)</td>
+<td data-label="How quantum field theory may be received (inference)">Quantum field theory may be received as talk that is of no use to oneself right now. At times the person may brace themselves, feeling pressed with words of authority</td>
+</tr>
+<tr>
+<td data-label="Stage">Conformist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Time: What is concrete and visible (p.34). Rules and rightness: Following the rules without questioning them (p.32)</td>
+<td data-label="How quantum field theory may be received (inference)">Quantum field theory may be received as something correct that great scholars have decided. Talk of a field that cannot be seen may be hard to grasp</td>
+</tr>
+<tr>
+<td data-label="Stage">Expert</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Rules and rightness: Standing out by expert knowledge; Doing things right (p.37). Organizations: Attention goes to detail (p.37)</td>
+<td data-label="How quantum field theory may be received (inference)">Quantum field theory may be received as a territory that requires specialist knowledge. When it is used in a metaphor, its correctness may become a concern</td>
+</tr>
+<tr>
+<td data-label="Stage">Achiever</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Feelings: Rewarded by good results (p.45). Control and uncertainty: Control through knowledge, measurement and prediction (p.50)</td>
+<td data-label="How quantum field theory may be received (inference)">Quantum field theory may be received as a well-made theory that has been confirmed by measurement. Attention may turn to what it can explain and what it can be used for</td>
+</tr>
+<tr>
+<td data-label="Stage">Pluralist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: One’s own view is one interpretation too (p.59); From outcomes to process and relationships (p.57)</td>
+<td data-label="How quantum field theory may be received (inference)">Whether to take particles as the basis or fields as the basis may be received as a difference in ways of seeing. At times it may be laid over the idea that relations come first</td>
+</tr>
+<tr>
+<td data-label="Stage">Strategist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Rules and rightness: Weighing several views and bringing them together (p.66). Control and uncertainty: Two values that depend on each other (pp.66–67)</td>
+<td data-label="How quantum field theory may be received (inference)">It may be received as a clue for looking at both the individual things and the field in which they appear</td>
+</tr>
+<tr>
+<td data-label="Stage">Construct-aware / Ego-aware</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Control and uncertainty: Making maps that take in the whole (pp.77–78). Anxiety and fear: The futility of describing things with maps (p.78)</td>
+<td data-label="How quantum field theory may be received (inference)">Both field and particle may be received as among the words that draw the world. Even a map that fits well may be seen as not being the world itself</td>
+</tr>
+<tr>
+<td data-label="Stage">Unitive</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Feelings: A drop in the pool of life’s workings (p.88). Rules and rightness: No distinctions at the source (p.88)</td>
+<td data-label="How quantum field theory may be received (inference)">The explanation that a particle is a vibration of a field may be received as overlapping with the relation between a drop and the pond</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — about the table of How "quantum field theory" is received</summary>
+
+<p>This table infers how the term "quantum field theory" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).</p>
+<p>The basis uses statements about frames for seeing, control and uncertainty, how people are seen, and so on. The original source does not directly describe how the term quantum field theory is received. The facet name at the head of the basis column shows which feature was used as the basis.</p>
+<p>The inference column is Claude's inference, applying the basis in the same row to quantum field theory. The original source has no table of this form.</p>
+<p>The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.</p>
+</details>
+
+</div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+
+
+<ul>
+<li>Why does the energy of the vacuum not show up in the cosmological constant at the size estimated?</li>
+<li>When the account that particles appear from a field is borrowed for looking at things outside physics, how far can one say the two are similar?</li>
+</ul>
+</div></details><details class="sec" id="how-this-page-was-made"><summary><h2 class="sec-h2">How this page was made</h2></summary><div class="secbody">
+<p>Claude read and checked, in the text itself, chapter 0, section 2.1, sections 2.3–2.4 and sections 5.1–5.3 of David Tong's lecture notes "Quantum Field Theory". In the Japanese original, the translations from the English of the lecture notes are by Claude. The title and channel of the video were checked against the video's information on YouTube. The content of the video is not used as a source for the text of this page. How the theory is used within this site was compiled by Claude from the public pages. The defining sentences are Claude's proposal and are waiting for pjdhiro's judgment.</p>
+</div></details><details class="sec" id="sources"><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+<details class="acc"><summary>Sources</summary>
+
+<ul>
+<li>Tong, D. (2006–2007). <em>Quantum Field Theory</em> (lecture notes for the University of Cambridge Part III Mathematical Tripos). <a href="https://davidtong.org/teaching/quantum-field-theory/">Page of the lecture notes</a>. Places drawn on: chapter 0, Introduction (at the start of the PDF of chapter 1); section 2.1; section 2.3; section 2.3.1; section 2.3.2; section 2.4; sections 5.1–5.3</li>
+<li>The Royal Institution. "<a href="https://www.youtube.com/watch?v=zNVQfWC_evg">Quantum Fields: The Real Building Blocks of the Universe - with David Tong</a>" (YouTube)</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="This series"><p class="reader-trail__row"><span class="reader-trail__label">This series</span><a class="reader-trail__up" href="shelf-number-en.html">Contents: Numbers and Rotation</a><a class="reader-trail__prev" rel="prev" href="looking-closer-en.html">← Previous：What Is a Gravity Well: What Happens When You Look Ever Closer?</a><a class="reader-trail__next" rel="next" href="zen-circle-hs-en.html">Next：Reading the Zen Circle with High-School Math →</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="site-architecture-en.html">Contents: Types of Pages</a> ・
+                <a href="quantum-field-theory.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

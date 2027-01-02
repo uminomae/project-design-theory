@@ -112,7 +112,8 @@ def interface(md):
         if not firsts:  # 章に表が無ければ、どの章にも出る、段の頭の太字の札＝操作（感情は何に駆られて動くのか・2026-12-24）
             tags = [re.findall(r"<p[^>]*><strong>([^<]+)</strong>", c) for c in chs[1::2]]
             ops = [t for t in tags[0] if all(t in x for x in tags)] if tags else []
-        real = [re.sub(r"\s*\{#[^{}]+\}$", "", r) for r in real]
+        # 見出しの頭の目次の印（<span class="toc-sec"></span>）は、名に入れない（2026-12-29）
+        real = [re.sub(r"<[^>]+>", "", re.sub(r"\s*\{#[^{}]+\}$", "", r)).strip() for r in real]
         if not ops:
             raise ValueError("interface の印（章の形）のあとの ### の章に、どれにも出る行を持つ表が無い")
         return {"name": name, "ops": ops, "realizations": real, "tables": [[r[0] for r in b if r] for _, b in tables(md)],
@@ -596,16 +597,19 @@ def draw_instance_groups(r, L=None):
 def draw_instances(r, L=None):
     """同じ型の、時ごとの姿（左から時の順。手で置いた枠の値を添える）。章が時の順でなければ、印の二つ目の欄の並び"""
     from uml_class_marks import blue, wrap as link
-    W, cols, bw = 1200, 5, 220
     n = len(r["instances"])
+    # 箱の幅は型の名の長さに合わせる（16px の太字）。短い名は 220 のまま（2026-12-30）
+    ems = max(sum(0.55 if ord(c) < 0x2E80 else 1 for c in f"{i + 1} : {r['name']}") for i in range(n))
+    W, bw = 1200, max(220, int(ems * 16) + 20)
+    cols, tw = min(5, (W - 25) // (bw + 15)), (bw - 24) // 14
     L = L or {"items": [None] * n}
     rows = (n + cols - 1) // cols
     wrap = lambda x, w: [x[j:j + w] for j in range(0, len(x), w)]
     body = [wrap(h, 13)[:8 if r.get("from_items") else 3] for h, _ in r["instances"]]
-    slots = [[ln for a, v in sl for ln in wrap(f"{a} = {v}", 14)] for _, sl in r["instances"]]
+    slots = [[ln for a, v in sl for ln in wrap(f"{a} = {v}", tw)] for _, sl in r["instances"]]
     top = 50 + 20 * max(len(x) for x in body) + 8
     o = r.get("order")
-    new = bool(o) or bool(r.get("from_items")) or any(len(f"{a} = {v}") > 14 for _, sl in r["instances"] for a, v in sl)
+    new = bool(o) or bool(r.get("from_items")) or any(len(f"{a} = {v}") > tw for _, sl in r["instances"] for a, v in sl)
     bh = max(120, top + 20 * max((len(x) for x in slots), default=0) + 4) if new else 120
     head = (f"名前に下線：実例（同じ型「{r['name']}」の姿）。番号は{o}。橙の「=」は枠の値" if o
             else f"名前に下線：実例（同じ型「{r['name']}」の時ごとの姿）。番号は時の順。橙の「=」は枠の値")
@@ -629,7 +633,7 @@ def draw_page(md, page=None):
     箱はリンクで包む（uml_class_marks.links・places・2026-12-25）。page（ページの名）は、別のページへの道の起点"""
     import uml_class_marks
     uml_class_marks.check_near(md)
-    if "<!--UML:class " in md:
+    if "<!--UML:class " in md or "<!--UML:define " in md:
         return uml_class_marks.render(md, page)
     if "<!--UML:operations " in md:
         import uml_practice_marks
@@ -661,11 +665,11 @@ def props(md, ktype=None):
     check_kind = f"ページの種類（ナレッジタイプ）：{KIND_NAMES.get(ktype, ktype)}（{ktype}）" if ktype else None
     import uml_class_marks
     uml_class_marks.check_near(md)
-    if "<!--UML:class " in md:
+    if "<!--UML:class " in md or "<!--UML:define " in md:
         c = uml_class_marks.parse(md)
         out = ["図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）",
                check_kind or "ページの種類（ナレッジタイプ）：概念ページ（class の印）",
-               f"クラス：「{c['class']}」"]
+               f"クラス：「{c['class']}」" + ("（このページは、このクラスの「定義」の中身を書く）" if c["define"] else "")]
         if c["general"]:
             out.append("何の一種か（汎化）：" + _q(g if isinstance(g, str) else g[0] for g in c["general"]))
         if c.get("individual"):
@@ -674,7 +678,7 @@ def props(md, ktype=None):
         if c["attr"]:
             out.append("性質（属性）：" + _q(a[0] for a in c["attr"]))
         if c["op"]:
-            out.append("操作（やり方）：" + _q(c["op"]))
+            out.append("メソッド：" + _q(n for n, _ in c["op"]))
         if c["part"]:
             out.append("部分（集約。部分は、それだけでも成り立つ）：" + _q(a[0] for a in c["part"]))
         whole = uml_class_marks.wholes(c["class"])
@@ -694,7 +698,7 @@ def props(md, ktype=None):
             out.append("実例：" + _q(i if isinstance(i, str) else i[0] for i in c["instance"]))
         if c.get("interfaces"):
             out.append("満たす約束（«interface»）：" + _q(i[0] for i in c["interfaces"]))
-        src = "ページに置いた class の印"
+        src = "ページに置いた " + ("define" if c["define"] else "class") + " の印"
     elif "<!--UML:operations " in md:
         import uml_practice_marks
         p = uml_practice_marks.parse(md)

@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 anshin-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>安心とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/anshin.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/anshin.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/anshin-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="安心とは何かを、語の来歴と、安心にあたる心理学の概念とで見る。禅の達磨安心（心を探しても得られないと知る）、浄土のあんじん（救いを信じて定まる心）、日常語の安心（気がかりが無く落ち着く・安堵との違い）、文部科学省 2004 の報告書の安全と安心の区別（客観と主観・信頼が導く安心）、山岸俊男の安心と信頼（裏切る誘因の有無で分けた二つの期待）、安心にあたる心理学の概念（マズローの安全の欲求・愛着の felt security と安全基地・ウィニコットの抱えること・ポージェスの安全の合図）。そのうえで、安心が守りをほどく足場にも守りを固める働きにもなることを見る。">
     <meta property="og:title" content="安心とは">
@@ -52,13 +55,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/anshin.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「安心」のクラスの箱。性質の名は、日常の意味・支えるもの・二つの向き">
+    <meta property="og:image:alt" content="「安心」のクラスの箱。性質の名は、日常の意味・支えるもの・二つの向き。働きの名は、心を安んじる・安心する">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/anshin.png">
     <meta name="twitter:title" content="安心とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-12">
-    <meta property="article:modified_time" content="2026-12-25">
+    <meta property="article:modified_time" content="2027-01-02">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -79,7 +82,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "安心", "url": "https://uminomae.github.io/project-design-theory/reader/anshin.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-12",
-          "dateModified": "2026-12-25",
+          "dateModified": "2027-01-02",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "安心"}, {"@type": "Thing", "name": "信頼"}, {"@type": "Thing", "name": "心理防衛機制"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -94,6 +97,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="anshin.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="anshin-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -104,13 +111,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-25<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2027-01-02<br>
                 最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-02・<a href="https://github.com/uminomae/project-design-theory/blob/eb09e8883b663b24918d9227b1d7adc98f429294/pd/knowledge/research/anshin/READER-anshin.md">ver. 1.007</a>／差分だけ：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/compare/eb09e8883b66...13860dd2c62a">ver. 1.007→1.017 の変わった所</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/anshin/READER-anshin.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>安心とは <span class="reader-version" data-reader-version="1.048" title="版。直すたびに 0.001 上がります">ver. 1.048</span></h1>
+                <h1>安心とは <span class="reader-version" data-reader-version="1.049" title="版。直すたびに 0.001 上がります">ver. 1.049</span></h1>
                 <p class="reader-subtitle">語の来歴から、何が安心を支えているかを見る</p>
             </header>
             <article class="reader-article prose-block">
@@ -121,7 +128,7 @@
 <p>骨格：語の来歴から日常語、安全や信頼との違い、心理学へと進み、安心が守りをほどくのか固めるのかを見ます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/anshin.png" width="1200" height="630" alt="「安心」のクラスの箱。性質の名は、日常の意味・支えるもの・二つの向き" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/anshin.png" width="1200" height="630" alt="「安心」のクラスの箱。性質の名は、日常の意味・支えるもの・二つの向き。働きの名は、心を安んじる・安心する" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <blockquote class="reader-callout reader-request">
@@ -145,10 +152,11 @@
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「安心」</li>
 <li>性質（属性）：「日常の意味」「支えるもの」「二つの向き」</li>
-<li>つながり（関連）：「不安」「心理的安全性」「Love駆動開発」</li>
+<li>メソッド：「心を安んじる」「安心する」</li>
 <li>区別するもの：「安堵」「安全」「信頼」</li>
 <li>制約：「外の脅威が無いことと同じと読まない」「安心なら良いことが起きると読まない」</li>
 <li>下位の組（言い方）：「禅」「浄土」「日常語」「社会の報告」「山岸」「愛着の研究」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
 </ul>
@@ -157,84 +165,82 @@
 <p class="fig-title"><b>安心のクラス図</b> <a class="info-i" href="#fig-anshin-definition-props" aria-label="安心のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-anshin-definition" data-zoom data-zoom-title="安心のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に Class「安心」（日常の意味・支えるもの・二つの向き）があり、下位の分け方として禅・浄土・日常語・社会の報告・山岸・愛着の研究の言い方が並びます。安堵・安全・信頼との区別の線、不安・心理的安全性・Love駆動開発とのつながりの線、二つの制約の注があります。">
-<rect width="1440" height="748" fill="#ffffff"/>
-<rect x="631.9" y="130.0" width="416.2" height="180" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="840" y="174.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">安心</text>
-<rect x="631.9" y="44.0" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="706.9" y="61.0" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="706.9" y="81.0" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="706.9,90.0 706.9,130.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M698.9,114.0 L706.9,130.0 L714.9,114.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="716.9" y="114.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="631.9" y1="198.0" x2="1048.1" y2="198.0" stroke="#2e3a6e" stroke-width="2"/>
-<text x="649.9" y="228.0" font-size="19" text-anchor="start" fill="#0f172a">日常の意味 = 気がかりが無く落ち着く</text>
-<text x="649.9" y="262.0" font-size="19" text-anchor="start" fill="#0f172a">支えるもの = 出典ごとに違う</text>
-<text x="649.9" y="296.0" font-size="19" text-anchor="start" fill="#0f172a">二つの向き = 向き合う足場にも、守りにも</text>
-<a class="uml-link" href="anxiety.html" aria-label="不安のページへ"><title>不安のページへ</title>
-<rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">不安</text>
-<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="55.0" font-size="15" text-anchor="start" fill="#334155">守りの働き</text>
-<polyline points="230,62.0 476,62.0 631.9,144.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="psychological-safety.html" aria-label="心理的安全性のページへ"><title>心理的安全性のページへ</title>
-<rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">心理的安全性</text>
-<path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="115.0" font-size="15" text-anchor="start" fill="#334155">心を守るしくみ</text>
-<polyline points="230,122.0 476,122.0 631.9,144.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
-<rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
-<path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="175.0" font-size="15" text-anchor="start" fill="#334155">観る私の先の安定の感覚</text>
-<polyline points="230,182.0 476,182.0 631.9,182.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">安堵</text>
-<text x="256" y="235.0" font-size="13" text-anchor="start" fill="#334155">«区別» 瞬間でなく、続く落ち着き</text>
-<polyline points="631.9,242.0 476,242.0 230,242.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,234.0 L230,242.0 L246.0,250.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">安全</text>
-<text x="256" y="295.0" font-size="13" text-anchor="start" fill="#334155">«区別» 外の状態と、人の側の判断</text>
-<polyline points="631.9,296.0 476,302.0 230,302.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,294.0 L230,302.0 L246.0,310.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 811" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「安心」のクラスがあります。性質は、「日常の意味」（気がかりが無く落ち着く）、「支えるもの」（出典ごとに違う）、「二つの向き」（向き合う足場にも、守りにも）です。メソッドは、「心を安んじる」（求めることをやめ、移り変わりに任せて、心を安んじる）、「安心する」（気がかりが無くなり、落ち着く）です。下位の組「言い方」に、「禅」「浄土」「日常語」「社会の報告」「山岸」「愛着の研究」が並びます。区別の線が、「安堵」（瞬間でなく、続く落ち着き）、「安全」（外の状態と、人の側の判断）、「信頼」（つながり方が違う）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「外の脅威が無いことと同じと読まない」「安心なら良いことが起きると読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="811" fill="#ffffff"/>
+<rect x="631.9" y="110" width="416.2" height="333" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">安心</text>
+<rect x="631.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="706.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="706.9" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="706.9,70 706.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M698.9,94.0 L706.9,110 L714.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="716.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="631.9" y1="178" x2="1048.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="633.4" y="290" width="413.2" height="34.5" fill="#fff1c2"/>
+<text x="649.9" y="314" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="633.4" y="407" width="413.2" height="34.5" fill="#fff1c2"/>
+<text x="649.9" y="431" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<text x="649.9" y="208" font-size="19" text-anchor="start" fill="#0f172a">日常の意味 = 気がかりが無く落ち着く</text>
+<text x="649.9" y="242" font-size="19" text-anchor="start" fill="#0f172a">支えるもの = 出典ごとに違う</text>
+<text x="649.9" y="276" font-size="19" text-anchor="start" fill="#0f172a">二つの向き = 向き合う足場にも、守りにも</text>
+<line x1="631.9" y1="326" x2="1048.1" y2="326" stroke="#2e3a6e" stroke-width="2"/>
+<text x="649.9" y="356" font-size="19" text-anchor="start" fill="#0f172a">心を安んじる()</text>
+<text x="649.9" y="390" font-size="19" text-anchor="start" fill="#0f172a">安心する()</text>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">安堵</text>
+<text x="256" y="59.0" font-size="13" text-anchor="start" fill="#334155">«区別» 瞬間でなく、続く落ち着き</text>
+<polyline points="631.9,124 476,66.0 230,66.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">安全</text>
+<text x="256" y="143.0" font-size="13" text-anchor="start" fill="#334155">«区別» 外の状態と、人の側の判断</text>
+<polyline points="631.9,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
-<rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">信頼</text>
-<path transform="translate(210 344) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">信頼</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="256" y="355.0" font-size="15" text-anchor="start" fill="#334155">«区別» つながり方が違う</text>
-<polyline points="631.9,296.0 476,362.0 230,362.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,354.0 L230,362.0 L246.0,370.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<polyline points="840,416 840.0,326.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,310.0 L848.0,326.0 L832.0,326.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="408" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="416" x2="1275.0" y2="416" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="416" x2="405.0" y2="450" stroke="#6d28d9" stroke-width="2"/>
-<rect x="275.0" y="450" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="405.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">禅</text>
-<line x1="695.0" y1="416" x2="695.0" y2="450" stroke="#6d28d9" stroke-width="2"/>
-<rect x="565.0" y="450" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="695.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">浄土</text>
-<line x1="985.0" y1="416" x2="985.0" y2="450" stroke="#6d28d9" stroke-width="2"/>
+<text x="256" y="227.0" font-size="15" text-anchor="start" fill="#334155">«区別» つながり方が違う</text>
+<polyline points="631.9,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+</a>
+<polyline points="1048.1,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
+<rect x="1170" y="120" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
+<polyline points="1048.1,134 1130,134 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="840,479 840.0,459.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,443 L848.0,459.0 L832.0,459.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="471" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="479" x2="1275.0" y2="479" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="479" x2="405.0" y2="513" stroke="#6d28d9" stroke-width="2"/>
+<rect x="275.0" y="513" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="405.0" y="548" font-size="17" text-anchor="middle" fill="#0f172a">禅</text>
+<line x1="695.0" y1="479" x2="695.0" y2="513" stroke="#6d28d9" stroke-width="2"/>
+<rect x="565.0" y="513" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="695.0" y="548" font-size="17" text-anchor="middle" fill="#0f172a">浄土</text>
+<line x1="985.0" y1="479" x2="985.0" y2="513" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#日常語の安心は何を指すか" aria-label="「日常語」の章へ"><title>「日常語」の章へ</title>
-<rect x="855.0" y="450" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">日常語</text>
+<rect x="855.0" y="513" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="548" font-size="17" text-anchor="middle" fill="#0f172a">日常語</text>
 </a>
-<line x1="1275.0" y1="416" x2="1275.0" y2="450" stroke="#6d28d9" stroke-width="2"/>
-<rect x="1145.0" y="450" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1275.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">社会の報告</text>
-<line x1="12" y1="516" x2="985.0" y2="516" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="416" x2="12" y2="516" stroke="#6d28d9" stroke-width="2"/>
-<line x1="695.0" y1="516" x2="695.0" y2="550" stroke="#6d28d9" stroke-width="2"/>
-<rect x="565.0" y="550" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="695.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">山岸</text>
-<line x1="985.0" y1="516" x2="985.0" y2="550" stroke="#6d28d9" stroke-width="2"/>
-<rect x="855.0" y="550" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="985.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">愛着の研究</text>
-<path class="uml-link__edge" d="M20 640H1408L1420 652V728H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 640V652H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{外の脅威が無いことと同じと読まない}</text>
-<text x="36" y="706" font-size="17" text-anchor="start" fill="#0f172a">{安心なら良いことが起きると読まない}</text>
-<polyline points="1048.1,290.0 1432,290.0 1432,684.0 1420,684.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<line x1="1275.0" y1="479" x2="1275.0" y2="513" stroke="#6d28d9" stroke-width="2"/>
+<rect x="1145.0" y="513" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1275.0" y="548" font-size="17" text-anchor="middle" fill="#0f172a">社会の報告</text>
+<line x1="12" y1="579" x2="985.0" y2="579" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="479" x2="12" y2="579" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="579" x2="695.0" y2="613" stroke="#6d28d9" stroke-width="2"/>
+<rect x="565.0" y="613" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="695.0" y="648" font-size="17" text-anchor="middle" fill="#0f172a">山岸</text>
+<line x1="985.0" y1="579" x2="985.0" y2="613" stroke="#6d28d9" stroke-width="2"/>
+<rect x="855.0" y="613" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="985.0" y="648" font-size="17" text-anchor="middle" fill="#0f172a">愛着の研究</text>
+<path class="uml-link__edge" d="M20 703H1408L1420 715V791H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 703V715H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="737" font-size="17" text-anchor="start" fill="#0f172a">{外の脅威が無いことと同じと読まない}</text>
+<text x="36" y="769" font-size="17" text-anchor="start" fill="#0f172a">{安心なら良いことが起きると読まない}</text>
+<polyline points="1048.1,423 1432,423 1432,747.0 1420,747.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>安心を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -277,8 +283,10 @@
 <details class="sec" id="達磨は何を安心させたのか" open><summary><h2 class="sec-h2">達磨は、何を安心させたのか</h2></summary><div class="secbody">
 
 
-<p>国語辞典は、安心の語は儒教の「安心立命」から出て、禅僧の菩提達磨が仏教徒として初めて用いた、と書いています。事典は、最も早く安心の語を用いたのは禅宗で、その例として、道宣が書いた『続高僧伝』の菩提達磨の伝を挙げています。ただ、安心の二字が並ぶ句は、達磨より前の漢訳の経典にも見えます。3 世紀の竺法護が訳した『持人菩薩経』は、志を堅く保つ四つの事の一つに「方便安心順一切法」（手立てによって心を安んじ、すべての法に従う）を挙げています。</p>
-<p>その伝で、達磨は、弟子の道育と慧可に教えを授けます。伝は、その教えを「このように心を安んじることを壁観という」と書いています。続けて伝は、道に入る四つの行いを挙げます。その三つめの「求めるところの無い行い」の段に、心を安んじて何もはからず、身は移り変わりに任せる、という句があります。三界（迷いの世界のすべて）はみな苦しく、誰が安らかでいられるか、と続き、経を引いて、求めることがあればすべて苦しく、求めることが無ければ楽しい、と結んでいます。</p>
+<p>国語辞典は、安心の語は儒教の「安心立命」から出て、禅僧の菩提達磨が仏教徒として初めて用いた、と書いています。事典は、最も早く安心の語を用いたのは禅宗で、その例として、道宣が書いた『続高僧伝』の菩提達磨の伝を挙げています。</p>
+<p>ただ、安心の二字が並ぶ句は、達磨より前の漢訳の経典にも見えます。3 世紀の竺法護が訳した『持人菩薩経』は、志を堅く保つ四つの事の一つに「方便安心順一切法」（手立てによって心を安んじ、すべての法に従う）を挙げています。</p>
+<p>その伝で、達磨は、弟子の道育と慧可に教えを授けます。伝は、その教えを「このように心を安んじることを壁観という」と書いています。</p>
+<p>続けて伝は、道に入る四つの行いを挙げます。その三つめの「求めるところの無い行い」の段に、心を安んじて何もはからず、身は移り変わりに任せる、という句があります。三界（迷いの世界のすべて）はみな苦しく、誰が安らかでいられるか、と続き、経を引いて、求めることがあればすべて苦しく、求めることが無ければ楽しい、と結んでいます。</p>
 <p>禅の問答集『無門関』には、「達磨安心」という一則があります。</p>
 <details open><summary>『無門関』第四十一則「達磨安心」の筋</summary>
 
@@ -288,9 +296,14 @@
 <p>達磨は言います。「おまえのために、心を安んじ終えた」。</p>
 </details>
 
-<p>慧可は、安らかでない心を安んじてほしいと頼みました。達磨は、その心を差し出すように言いました。慧可は、差し出そうとして探したが、心はつかめるものとして見つからなかった、と答えます。達磨は、そこで安心はもう済んだ、と言っています。この問答では、安心は、不安な心を取り除いたり、落ち着いた心を足したりすることとしては書かれていません。安んじる対象の心を探しても得られないと知るところで、安心が起きている、と読めます。</p>
+<p>慧可は、安らかでない心を安んじてほしいと頼みました。達磨は、その心を差し出すように言いました。慧可は、差し出そうとして探したが、心はつかめるものとして見つからなかった、と答えます。達磨は、そこで安心はもう済んだ、と言っています。</p>
+<p>この問答では、安心は、不安な心を取り除いたり、落ち着いた心を足したりすることとしては書かれていません。安んじる対象の心を探しても得られないと知るところで、安心が起きている、と読めます。</p>
 <p>『続高僧伝』の「求めることが無ければ楽しい」と並べると、禅の安心は、何かを手に入れて得る安らかさとは向きが違う、と読めます（Claude の読み）。</p>
+<details class="acc"><summary>出典</summary>
+
 <p>出典：道宣『続高僧伝』巻十六「菩提達摩」大正蔵 T50 No.2060（<a href="https://cbetaonline.dila.edu.tw/zh/T2060_016">CBETA の頁</a>で原文を確認。壁観の句 p.551c、無所求行 p.551c）／無門慧開『無門関』第四十一則「達磨安心」大正蔵 T48 No.2005（<a href="https://cbetaonline.dila.edu.tw/zh/T2005_001">CBETA の頁</a>で原文を確認。p.298a）／竺法護訳『持人菩薩経』巻一 大正蔵 T14 No.481（<a href="https://cbetaonline.dila.edu.tw/zh/T0481_001">CBETA の頁</a>で原文を確認。p.625c）／『精選版 日本国語大辞典』「安心」の語誌と、『改訂新版 世界大百科事典』「安心（あんじん）」（薗田香融）（<a href="https://kotobank.jp/word/%E5%AE%89%E5%BF%83-29217">コトバンクの「安心」の頁</a>で確認）</p>
+</details>
+
 <details class="acc"><summary>詳しく — 原文</summary>
 
 <p>『続高僧伝』の該当の句は次のとおりです。</p>
@@ -313,9 +326,18 @@
 
 
 <p>禅のあと、安心の語は、仏教の多くの宗派で使われるようになりました。事典は、安心を、仏法によって心の安定を得ること、と書き、宗派の定める教えや行いによって信仰を確立すること、あるいはその道筋を指す、と書いています。そのため、宗派によって中身が違う、とも書いています。</p>
-<p>事典によると、天台宗では、智顗が止観（「<a href="shikan.html">止観とは</a>」）を成し遂げて、ものごとの本性の理に安住することを指しました。浄土の教えでは、善導以後、阿弥陀仏の救いを信じて往生を願う心を指すようになりました。真宗では、阿弥陀仏をたのむ信の一念が起こるところを「安心決定」と呼びます。国語辞典も、仏語の安心（あんじん）を、信仰によって心が動かない境地に達すること、浄土教では特に阿弥陀仏を信じて疑わないこと、と書いています。</p>
+<p>事典によると、天台宗では、智顗が止観（「<a href="shikan.html">止観とは</a>」）を成し遂げて、ものごとの本性の理に安住することを指しました。浄土の教えでは、善導以後、阿弥陀仏の救いを信じて往生を願う心を指すようになりました。真宗では、阿弥陀仏をたのむ信の一念が起こるところを「安心決定」と呼びます。</p>
+<p>国語辞典も、仏語の安心（あんじん）を、信仰によって心が動かない境地に達すること、浄土教では特に阿弥陀仏を信じて疑わないこと、と書いています。</p>
 <p>禅の安心が、心を探しても得られないと知るところにあったのに対して、浄土の安心は、救いを信じることで心が定まるところにあります。どちらも、外の状況が整って得る安心としては書かれていない、と読めます。</p>
+<details class="acc"><summary>出典</summary>
+
 <p>出典：『改訂新版 世界大百科事典』「安心（あんじん）」（薗田香融）、『精選版 日本国語大辞典』「安心」、『デジタル大辞泉』「安心」（いずれも<a href="https://kotobank.jp/word/%E5%AE%89%E5%BF%83-29217">コトバンクの「安心」の頁</a>で確認）</p>
+</details>
+
+</div></details><details class="sec" id="なぜ安心という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、安心という語が切り出されたのか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
 </div></details><details class="sec" id="日常語の安心は何を指すか" open><summary><h2 class="sec-h2">日常語の安心は、何を指すか</h2></summary><div class="secbody">
 
 
@@ -323,7 +345,11 @@
 <p>国語辞典は、中世から近世には「あんじん」の読みが広く使われていた、と書いています。</p>
 <p>国語辞典は、安心と安堵の違いも書いています。安心は、より長く続く状態を表し、安堵は、かなり瞬間的な状態を表す、という違いです。一つの心配ごとが片づいてほっとするのが安堵で、気がかりの無い落ち着きが続いているのが安心、と言い分けられます。</p>
 <p>辞書の類語には、「安全」「大丈夫」「無事」と並んで、「気休め」も入っています。辞書の定義は、心が落ち着いていることです。類語に「安全」と「気休め」が並ぶのは、外の状況の安全さを見ての落ち着きにも、根拠の薄い落ち着きにも、この語が使われるからだと読めます。</p>
+<details class="acc"><summary>出典</summary>
+
 <p>出典：『デジタル大辞泉』「安心」、『精選版 日本国語大辞典』「安心」（いずれも<a href="https://kotobank.jp/word/%E5%AE%89%E5%BF%83-29217">コトバンクの「安心」の頁</a>で確認）</p>
+</details>
+
 </div></details><details class="sec" id="安全と安心はどう分けられてきたか" open><summary><h2 class="sec-h2">安全と安心は、どう分けられてきたか</h2></summary><div class="secbody">
 
 
@@ -332,26 +358,44 @@
 <p>報告書は、安心の見方として、懇談会で出た二つを挙げています。人が知識や経験から予測している状況と大きく異なる状況にならないと信じていること。自分が予想していないことは起きないと信じ、何かあっても受け入れられると信じていること、です。</p>
 <p>報告書は、さらに、安心を得るための前提として、安全を確保する組織と人々のあいだに信頼を育てることが必要だ、と書いています。互いの信頼がなければ、安全を確保して、それをいくら伝えても、相手が安心することは難しいからだ、という理由です。</p>
 <p>この報告書では、安全は外の状態、安心は人の側の判断で、二つは別のものです。そして、安全から安心へは、信頼を通って届く、と置かれています。</p>
+<details class="acc"><summary>出典</summary>
+
 <p>出典：文部科学省「安全・安心な社会の構築に資する科学技術政策に関する懇談会」報告書（2004 年 4 月）<a href="https://www.mext.go.jp/a_menu/kagaku/anzen/houkoku/04042302/1242079.htm">第 2 章 安全・安心な社会の概念</a>（本文で確認。2‐1・2‐2）</p>
+</details>
+
 </div></details><details class="sec" id="安心と信頼はどちらが先か" open><summary><h2 class="sec-h2">安心と信頼は、どちらが先か</h2></summary><div class="secbody">
 
 
 <p>前の章の報告書は、信頼が安心を導く、と書いていました。同じ二つの語を、別の向きで置いた研究があります。</p>
 <p>社会心理学者の山岸俊男は、安心と信頼を、どちらも「相手は自分を裏切らない」という期待としたうえで、期待の根拠で分けました（1998 年）。相手に裏切りの誘因が無い場合の、相手の協力への期待を「安心」と呼び、相手に裏切りの誘因がある場合の、相手の協力への期待を「信頼」と呼びます。</p>
-<p>たとえば、関係が長く固定されていて、裏切れば損をする仕組みの中にいるなら、相手の人柄を見込まなくても、裏切られないと期待できます。これが山岸の安心です。そうした仕組みが無いところで、相手の人柄を見込んで期待するのが、山岸の信頼です。山岸の安心は、気持ちの落ち着きの語ではなく、相手の意図を読まずに済む社会の仕組みの側の語です。英語の論文では、安心に assurance の語を当てています。</p>
+<p>たとえば、関係が長く固定されていて、裏切れば損をする仕組みの中にいるなら、相手の人柄を見込まなくても、裏切られないと期待できます。これが山岸の安心です。そうした仕組みが無いところで、相手の人柄を見込んで期待するのが、山岸の信頼です。</p>
+<p>山岸の安心は、気持ちの落ち着きの語ではなく、相手の意図を読まずに済む社会の仕組みの側の語です。英語の論文では、安心に assurance の語を当てています。</p>
 <p>寺井・森田・山岸（2003）がこの区別で行った実験では、仕組みの中で協力し合った相手を、仕組みが外れたあとの取引でも多くの人が信頼し、半数ほどが裏切られました。論文は、参加者の多くが、続く関係が与えていた安心と、相手の人柄の判断に基づく信頼を、区別していなかった可能性が強い、と書いています。</p>
 <p>報告書では、信頼が先にあって安心を導きます。山岸の区別では、安心と信頼は、根拠の違う二つの期待として並び、人はその二つを取り違えやすい、とされます。どちらの出典も、安心と信頼を分けて書いている点は同じです。違うのは、二つのつながり方です。</p>
+<details class="acc"><summary>出典</summary>
+
 <p>出典：<a href="https://doi.org/10.14966/jssp.KJ00004224827">寺井・森田・山岸 (2003)</a>「信頼と継続的関係における安心」『社会心理学研究』18(3):172–179（本文で確認。山岸 (1998) の定義を引いた所 p.173・区別 p.178）</p>
+</details>
+
 </div></details><details class="sec" id="心理学は安心をどう書いてきたか" open><summary><h2 class="sec-h2">心理学は、安心をどう書いてきたか</h2></summary><div class="secbody">
 
 
 <p>心理学では、安心は、身の安全とは別の、人の側の感じとして書かれてきました。</p>
-<p>マズローは 1943 年に、安全の欲求を、子どもの観察から書き始めています。子どもは、決まった流れやリズムを好み、予測できて秩序のある世界を求めているように見える、と書きました。平穏に回っている社会で暮らす、境遇に恵まれた健康な大人では、社会が危険から守ってくれるので、この欲求はおおむね満たされていて、動機としては表に出ない、とも書いています。健康な大人と、神経症に近い人や経済的・社会的に弱い立場の人とのあいだでは、この欲求は、保障のある仕事や貯金や保険を望むことに現れ、もっと広くは、慣れたもの、知られたものを好むことにも見られる、と書いています。報告書の「予測と大きく違う状況にならないと信じる」安心と、重なるところがあります。</p>
-<p>愛着の研究で、スルーフとウォーターズは 1977 年に、子どもが養育する人のそばにいることそのものより、安心の感じ（felt security）を目標と見る見方を示しました。そう見ると、子どもが近づくかどうかは、安心か不安かという主観の評価で決まる、と書いています。安心は、子どもが養育する人を拠点にして、周りを探りに出られることから読み取れる、とも書いています。この拠点を、愛着の研究は安全基地と呼んできました。安心があることで、離れて探ることができる、という見方です。</p>
-<p>ウィニコットは 1960 年に、乳児を実際に抱くことだけでなく、母と別の者として共に暮らすようになる前の、周りからの世話の全体を「抱えること」と呼び、あてにできるが、機械のようにではなく、相手への共感を含んであてにできるもの、と書きました。その世話の記憶が積み重なって、環境をあてにできる感じが育つ、とも書いています。</p>
-<p>ポリヴェーガル理論のポージェスは、2022 年の論文で、安全だと感じることは、客観的に測った安全（実用上は、脅威が取り除かれていることと定義できるもの）と同じではない、と書きました。これまでの考え方は、脅威を取り除けば安全だと感じられると想定し、取り除けば足りると暗に置いてきた、とも書いています。声や表情のような安全の合図があるとき、人は安全だと感じる、とされます。</p>
+<p>マズローは 1943 年に、安全の欲求を、子どもの観察から書き始めています。子どもは、決まった流れやリズムを好み、予測できて秩序のある世界を求めているように見える、と書きました。</p>
+<p>平穏に回っている社会で暮らす、境遇に恵まれた健康な大人では、社会が危険から守ってくれるので、この欲求はおおむね満たされていて、動機としては表に出ない、とも書いています。</p>
+<p>健康な大人と、神経症に近い人や経済的・社会的に弱い立場の人とのあいだでは、この欲求は、保障のある仕事や貯金や保険を望むことに現れ、もっと広くは、慣れたもの、知られたものを好むことにも見られる、と書いています。報告書の「予測と大きく違う状況にならないと信じる」安心と、重なるところがあります。</p>
+<p>愛着の研究で、スルーフとウォーターズは 1977 年に、子どもが養育する人のそばにいることそのものより、安心の感じ（felt security）を目標と見る見方を示しました。そう見ると、子どもが近づくかどうかは、安心か不安かという主観の評価で決まる、と書いています。</p>
+<p>安心は、子どもが養育する人を拠点にして、周りを探りに出られることから読み取れる、とも書いています。この拠点を、愛着の研究は安全基地と呼んできました。安心があることで、離れて探ることができる、という見方です。</p>
+<p>ウィニコットは 1960 年に、乳児を実際に抱くことだけでなく、母と別の者として共に暮らすようになる前の、周りからの世話の全体を「抱えること」と呼び、あてにできるが、機械のようにではなく、相手への共感を含んであてにできるもの、と書きました。</p>
+<p>その世話の記憶が積み重なって、環境をあてにできる感じが育つ、とも書いています。</p>
+<p>ポリヴェーガル理論のポージェスは、2022 年の論文で、安全だと感じることは、客観的に測った安全（実用上は、脅威が取り除かれていることと定義できるもの）と同じではない、と書きました。</p>
+<p>これまでの考え方は、脅威を取り除けば安全だと感じられると想定し、取り除けば足りると暗に置いてきた、とも書いています。声や表情のような安全の合図があるとき、人は安全だと感じる、とされます。</p>
 <p>愛着の研究、ウィニコット、ポージェスは、安心を、外の脅威が無いことと同じものとしては書いていません。頼れる相手、あてにできる世話、安全の合図のように、関係の中で受け取るものとして書いている、と読めます。マズローの挙げた現れには、仕事や貯金のような暮らしの安定も入っています。</p>
+<details class="acc"><summary>出典</summary>
+
 <p>出典：<a href="https://doi.org/10.1037/h0054346">Maslow (1943)</a> <em>Psychological Review</em> 50(4):370–396（<a href="http://psychclassics.yorku.ca/Maslow/motivation.htm">York University の Classics in the History of Psychology の HTML</a> で本文を確認。pp.377, 379）／<a href="https://doi.org/10.2307/1128475">Sroufe &amp; Waters (1977)</a> <em>Child Development</em> 48:1184–1199（共著者ウォーターズのストーニーブルック大学の愛着研究のサイトにあった写しの <a href="https://web.archive.org/web/20250325050040/http://www.psychology.sunysb.edu/attachment/online/Sroufe%20articles/Sroufe%20Waters%201977%20CD%20Attach%20as%20organizational%20construct%20%281%29.pdf">Wayback の記録</a>で本文を確認。p.1186）／<a href="https://doi.org/10.1037/0003-066X.46.4.333">Ainsworth &amp; Bowlby (1991)</a> <em>American Psychologist</em> 46(4):333–341（同じサイトにあった<a href="https://web.archive.org/web/20050514233234/http://www.psychology.sunysb.edu:80/attachment/online/ainsworth_bowlby_1991.pdf">打ち直しの写しの Wayback の記録</a>で本文を確認。安全基地は写しの pp.2・6）／Winnicott (1960) "The theory of the parent-infant relationship", <em>International Journal of Psycho-Analysis</em> 41:585–595（西ベンガル州政府の教育研究訓練評議会が走査した<a href="https://archive.org/details/dli.scoerat.1853theinternationaljournalofpsychoanalysisvolxll1960">同じ巻</a>の写しで本文を確認。抱えることは p.588、世話の記憶と環境への信頼は p.590、あてにできるが機械のようにではない、は p.591。権利は確かめていない）／<a href="https://doi.org/10.3389/fnint.2022.871227">Porges (2022)</a> <em>Frontiers in Integrative Neuroscience</em> 16:871227（本文で確認。p.2・pp.8–9）</p>
+</details>
+
 </div></details><details class="sec" id="安心は守りをほどくのか固めるのか" open><summary><h2 class="sec-h2">安心は、守りをほどくのか、固めるのか</h2></summary><div class="secbody">
 
 
@@ -361,10 +405,34 @@
 <p><strong>pjdhiro の見方：</strong>いいえ。保身や日和見の精神で求められる安心・安全は、心理防衛機制による依存のような状態もあります。</p>
 </blockquote>
 <p>一方で、前の章のウィニコットは、頼って抱えられることを、あてにできる感じが育つ足場として書いていました。安全基地の見方でも、安心は、離れて探りに出るための拠点でした。</p>
-<p>同じ安心が、向き合うための足場にもなり、向き合わずに済むための守りにもなる、と読めます。見分ける手がかりの一つは、その安心が、課題や現実や異論に向き合うことと一緒にあるか、向き合わずに済む代わりに得られているか、かもしれません。マズローが安全の欲求の現れとして挙げた、慣れたものを好むことや、神経症の大人の現れとして挙げた、頼れる強い人を探すことは、どちらの向きにもなりえます。</p>
+<p>同じ安心が、向き合うための足場にもなり、向き合わずに済むための守りにもなる、と読めます。見分ける手がかりの一つは、その安心が、課題や現実や異論に向き合うことと一緒にあるか、向き合わずに済む代わりに得られているか、かもしれません。</p>
+<p>マズローが安全の欲求の現れとして挙げた、慣れたものを好むことや、神経症の大人の現れとして挙げた、頼れる強い人を探すことは、どちらの向きにもなりえます。</p>
 <p>山岸の安心も、この見方から読むことができます。仕組みが裏切りを防いでいるあいだは、相手の人柄を見込まなくても済みます。実験で、人が安心と信頼を区別していなかった可能性が見えたのは、その仕組みの中で過ごしたあと、仕組みが外れた取引でした。</p>
 <p>守りの働きそのものは、「<a href="anxiety.html">不安とは</a>」と、「心理的安全性とは」の章「<a href="psychological-safety.html#心は自分を守るしくみを持っている">心は、自分を守るしくみを持っている</a>」で見ています。</p>
+<details class="acc"><summary>出典</summary>
+
 <p>出典：Winnicott (1960) <em>International Journal of Psycho-Analysis</em> 41:585–595（西ベンガル州政府の教育研究訓練評議会が走査した<a href="https://archive.org/details/dli.scoerat.1853theinternationaljournalofpsychoanalysisvolxll1960">同じ巻の写し</a>で本文を確認。p.591）／<a href="https://doi.org/10.1037/h0054346">Maslow (1943)</a> pp.379–380／<a href="https://doi.org/10.14966/jssp.KJ00004224827">寺井・森田・山岸 (2003)</a> p.178</p>
+</details>
+
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
+
+<p><a id="as-five"></a>Claude の見立て：安心は、創造の5段階の「束」が、次の「場」になる所に当たる、と読めるのではないか。場は、波が立つ前の、安定した海のような状態です。<a href="#達磨は何を安心させたのか">達磨と慧可の問答</a>で、仮に当ててみます。</p>
+<ul>
+<li><strong>場</strong>：達磨が、壁に向かって座っています。</li>
+<li><strong>波</strong>：慧可が来て、心がまだ安らかでない、と言います。</li>
+<li><strong>縁</strong>：安んじてほしいという願いに、達磨は「心を持って来なさい」と返します。頼んだことと、返ってきたことがぶつかります。</li>
+<li><strong>渦</strong>：慧可は、差し出すはずの心を探します。探している自分と、探されている心とが、分けられなくなります。得られません、と慧可は言います。</li>
+<li><strong>束</strong>：「安んじ終えた」と達磨が言います。慧可は、のちに二祖になります。</li>
+</ul>
+<p>慧可が先に求められたのは、不安な心とはどれのことかを、探してみることでした。気がかりが消えないときの手がかりは、安心できる材料を集めることのほかに、何が落ち着かないのかを一度指さそうとしてみることにもあるのかもしれません。</p>
+<p>探せば必ず落ち着く、とは言えません。また、ここで当てたのは禅の安心です。相手を信じて定まる心や、裏切られない仕組みがあるときの安心は、別の道のりをたどるのでしょう。慧可の心の中を渦と読んだのは Claude で、原文には、探したが得られない、とだけあります。</p>
 </div></details><details class="sec" id="観る私を観ようとした先の安定の感覚" open><summary><h2 class="sec-h2">観る私を観ようとした先の、安定の感覚</h2></summary><div class="secbody">
 
 
@@ -379,13 +447,102 @@
 <p><strong>pjdhiro の見方：</strong>私にとっての AI 協働のこの一年は、まさに、私と限りのない AI という世界の頭脳との安心感でした。臍の緒でつながり、安心して論を預ける。</p>
 </blockquote>
 <p>この安定の感覚が、どういう面を持つかは、「<a href="gravity-love.html#gl-stable">愛は、重力に似ていないか</a>」の 4 章に書いています。</p>
+</div></details><details class="sec" id="やり方" open><summary><h2 class="sec-h2">やり方</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>心を安んじる</strong>：求めることをやめ、移り変わりに任せて、心を安んじる。</li>
+</ul>
+<p>心を安んじることを、することとして教えた記録から取りました。『続高僧伝』の達磨の伝にある、壁観と「求めるところの無い行い」です（「達磨は、何を安心させたのか」の章）。</p>
+<p>どの順で何をするかは、🚧 工事中です。</p>
+<p>安心には、なってしまう側もあります。次の章に分けて置きます。</p>
+</div></details><details class="sec" id="falling" open><summary><h2 class="sec-h2">Falling</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>安心する</strong>：気がかりが無くなり、落ち着く。</li>
+</ul>
+<p>ここでは、なってしまう側（<a href="falling.html">Falling</a>）を書いています。『無門関』の「達磨安心」も、安んじる心を探しても得られない所で安心が起きた話として、こちらに近いと読めます。</p>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>安心という語は、心の発達の段階によって、違う向きで受け取られうると推測できます。「ご安心ください」という同じ一言が、守ってもらえる約束にも、疑わなくてよいという合図にも、確かめる手間を省く言葉にも聞こえうる、ということです。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述（番号と見出し）</th>
+<th>安心の受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 だれかに支配され、操られ、だまされるおそれ</a>（p.27）</li></ul></td>
+<td data-label="安心の受け取られ方（推測）"><ul class="cell-list"><li>安心は、相手より強い側にいて、つけこまれずに済むこととして受け取られるのかもしれない</li><li>「安心して」と言われると、だまされるのではないかと身構えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-ro-trust">1 決まりに従えば守られる</a>（p.28）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>（p.34）</li></ul></td>
+<td data-label="安心の受け取られ方（推測）"><ul class="cell-list"><li>安心は、決まりに従い、みなに受け入れられていることとして受け取られるのかもしれない</li><li>不安だと言い出すことのほうが、波風を立てるように感じられるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main-3">21 確かさを失う</a>（p.40）</li></ul></td>
+<td data-label="安心の受け取られ方（推測）"><ul class="cell-list"><li>安心は、正しいやり方で確かめ、間違いが無いと言えることとして受け取られるのかもしれない</li><li>根拠を示さない「大丈夫」では、かえって落ち着かないのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li></ul></td>
+<td data-label="安心の受け取られ方（推測）"><ul class="cell-list"><li>安心は、測って見通しを立て、先を統制できていることとして受け取られるのかもしれない</li><li>安心していると、前へ進む力が落ちるように感じられることもあるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-distrust">16 常識と理屈を信頼しにくい</a>（p.55）</li></ul></td>
+<td data-label="安心の受け取られ方（推測）"><ul class="cell-list"><li>安心は、人それぞれに違う、いまここの感じとして受け取られるのかもしれない</li><li>みなに同じ安心を約束する言葉は、疑わしく聞こえるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-trust-emo">18 ふたたび確かさを持つ</a>（p.69）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">27 逆説と解けない問いを抱える</a>（p.71）</li></ul></td>
+<td data-label="安心の受け取られ方（推測）">安心は、思いどおりにできないことが残ったままでも、落ち着いていられることとして受け取られるのかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）</li></ul></td>
+<td data-label="安心の受け取られ方（推測）"><ul class="cell-list"><li>安心したい気持ちそのものが、分からなさを言葉で埋めようとする癖として見えてくるのかもしれない</li><li>安心と不安のあいだを行き来する気持ちを、見届けることに関心が向くのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">14 目標に執着しない</a>（p.88）</li></ul></td>
+<td data-label="安心の受け取られ方（推測）">安心は、手に入れて守るものでなく、起きていることをとらわれずに見届けている、いまのありようとして受け取られるのかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「安心」の受け取られ方の表について</summary>
+
+<p>この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「安心」という語の受け取られ方を推測したものです。</p>
+<p>根拠には、不確かさへの構え・守り方・自分と他人の見方などの記述を使いました。原典が、安心という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。</p>
+<p>推測の列は、同じ行の根拠を安心に当てた Claude の推測です。原典にこの形の表はありません。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html#msw-word-anshin">心の状態で誤解される言葉の目次</a>で見られます。</p>
 </div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 <ul>
 <li>何に安心するかは、精神の発達の段階で変わるのか。</li>
 </ul>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
 </div></details>
             </article>
-            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-mind.html">心の動きの案内</a><a class="reader-trail__prev" rel="prev" href="self-other-boundary.html">← 前へ：自他境界とは</a><a class="reader-trail__next" rel="next" href="trust.html">次へ：信頼とは →</a></p></nav>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-mind.html">心の動きの目次</a><a class="reader-trail__prev" rel="prev" href="self-other-boundary.html">← 前へ：自他境界とは</a><a class="reader-trail__next" rel="next" href="trust.html">次へ：信頼とは →</a></p></nav>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・

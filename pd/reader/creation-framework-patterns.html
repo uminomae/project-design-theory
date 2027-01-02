@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 creation-framework-patterns-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="読む：pdPractice：設計の困りごとに合うデザインパターンを探すため、見る範囲を決める・縁を一文で書く・表を引く・渦で確かめる・気づきを置く、の五つの手順を順に進む">
     <title>創造の現状分析フレームワークの使い方：情報のデザインパターン | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="設計で困ったときに、いま何と何がぶつかっているかを五つの語（場・波・縁・渦・束）で見て、合いそうなデザインパターンを探すやり方。五つの手順と二つの例、GoF の 23 のパターンを困りごとから引く表を置いています。">
@@ -91,6 +94,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="creation-framework-patterns.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="creation-framework-patterns-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -108,7 +115,7 @@
                 注記：まだ途中のページです。人の校閲はまだです。
             </div>
             <header class="reader-hero">
-                <h1>創造の現状分析フレームワークの使い方：情報のデザインパターン <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
+                <h1>創造の現状分析フレームワークの使い方：情報のデザインパターン <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
                 <p class="reader-subtitle">何と何がぶつかっているかから、パターンを探す</p>
             </header>
             <article class="reader-article prose-block">
@@ -119,6 +126,7 @@
 <p>骨格：五つの語を短く見てから、探す手順と二つの例、23 のパターンを引く表へ進み、最後に、この枠とパターンの似た所を見ます。</p>
 </div>
 
+<figure class="reader-og"><img src="../assets/ogp/creation-framework-patterns.png" width="1200" height="630" alt="「創造の現状分析フレームワークの使い方：情報のデザインパターン」。二つの群を、一本の線が渡る図" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>デザインパターンは、くり返し出会う設計の問題と、その解き方の組に、名前を付けたものです。名前を覚えていても、目の前の困りごとにどれが合うかは、名前からは分かりません。困りごとの側から、パターンを探すには、どうすればよいのでしょうか。</p>

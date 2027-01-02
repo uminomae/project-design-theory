@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。人や AI にデザインを任せるときのやり方のページ（2026-12-26）
+  - 英語版 letting-design-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="robots" content="noindex">
     <title>デザインさせる方法 — 人や AI に任せるとき、何を渡すか | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/letting-design.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/letting-design.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/letting-design-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="デザインを人や AI に任せるとき、何を渡せばよいのか。自分でデザインすることとの違いを見てから、任せる所を分け、狙いと範囲、相手に合う細かさのやり方、見直す手がかりを渡し、返ってきたものを受けて渡し方を直すまでの、六つの動きに並べます。このサイトを AI と作ったときの例を添えています。">
     <meta property="og:title" content="デザインさせる方法 — 人や AI に任せるとき、何を渡すか">
@@ -57,7 +60,7 @@
     <meta name="twitter:description" content="デザインを人や AI に任せるとき、何を渡せばよいのか。自分でデザインすることとの違いを見てから、任せる所を分け、狙いと範囲、相手に合う細かさのやり方、見直す手がかりを渡し、返ってきたものを受けて渡し方を直すまでの、六つの動きに並べます。このサイトを AI と作ったときの例を添えています。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-26">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-30">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -85,7 +88,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-26",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-30",
           "creativeWorkStatus": "Draft",
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -98,6 +101,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="letting-design.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="letting-design-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -109,14 +116,14 @@
         <div class="reader-wrap">
             <div class="draft-banner">
                 <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
-                <b>この記事は AI（Claude Opus 5.6）が調査し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、執筆しています。</b>最終更新：2026-12-30<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/letting-design/READER-letting-design.md">GitHub の原稿</a><br>
                 注記：六つの動きの分け方は仮のものです。
             </div>
             <header class="reader-hero">
-                <h1>デザインさせる方法 <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
+                <h1>デザインさせる方法 <span class="reader-version" data-reader-version="1.004" title="版。直すたびに 0.001 上がります">ver. 1.004</span></h1>
                 <p class="reader-subtitle">人や AI に任せるとき、何を渡すか</p>
             </header>
             <article class="reader-article prose-block">
@@ -127,6 +134,7 @@
 <p>骨格：自分でデザインすることとの違いを見てから、六つの動きを順にたどり、使う前の注意へ進みます。</p>
 </div>
 
+<figure class="reader-og"><img src="../assets/ogp/letting-design.png" width="1200" height="630" alt="「デザインさせる方法」。二つの群を、一本の線が渡る図" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>自分でデザインするのでなく、部下や仲間や AI にデザインしてもらうとき、何を渡せばよいのでしょうか。</p>
@@ -261,7 +269,11 @@
 <p><a id="lt-differ"></a>自分でデザインするときは、作るものに働きかけます。させるときは、デザインする相手に働きかけます。そのため、デザインが上手な人が、任せるのも上手とは限りません。</p>
 <p>発達の研究者クック＝グロイターは、専門家の段階の人について、人に任せるときも自分のやり方でしてほしいと望み、そうならないと仕事をすぐ引き取って自分でやってしまう、と書いています（2013 年、p.38）。腕があることが、任せにくさにもなる例です。達成者の段階では、相手が自分と違うやり方で進めても、よい仕事ができると信じて、本当に任せられることが多くなる、とも書いています（p.48）。</p>
 <p>二つは、分けて書きますが、切り離せるものではありません。させる方法を考えるのも、一つのデザインです。このサイトでの話題の分け方は「<a href="metadesign-names.html#mdn-let">メタデザインを、名前で読み分ける</a>」にあります。</p>
+<details class="acc"><summary>出典</summary>
+
 <p>出典：<a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Cook-Greuter (2013)</a> "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。</p>
+</details>
+
 </div></details><details class="sec" id="任せる前から渡し方を直すまでの手順" open><summary><h2 class="sec-h2">任せる前から、渡し方を直すまでの手順</h2></summary><div class="secbody">
 
 
@@ -272,7 +284,7 @@
 <h3 id="2-狙いと範囲を渡す--何のためかどこまでか">2　狙いと範囲を渡す — 何のためか、どこまでか</h3>
 <p><a id="lt-2"></a>次に、狙いと範囲を言葉にして渡します。何のためにするのか、どこまで変えてよいのか、どこからは相談してほしいのか、の三つです。</p>
 <p>このサイトでは、取り消せない操作と、価値の判断を伴う操作は、pjdhiro が承認してから進めることにしています。決まりと材料から決まることは、AI が決めて進めます。</p>
-<p>言葉で渡しても、同じものが伝わるとは限りません。「デザイン」や「計画」の一語でも、受け取る人によって違うものに聞こえるかもしれません（「<a href="susumekata.html#ps-words">プロジェクトデザイン論の案内</a>」）。</p>
+<p>言葉で渡しても、同じものが伝わるとは限りません。「デザイン」や「計画」の一語でも、受け取る人によって違うものに聞こえるかもしれません（「<a href="susumekata.html#ps-words">プロジェクトデザイン論の目次</a>」）。</p>
 <h3 id="3-やり方を相手に合う細かさで渡す--手順書か目標だけか">3　やり方を、相手に合う細かさで渡す — 手順書か、目標だけか</h3>
 <p><a id="lt-3"></a>やり方をどこまで細かく渡すかは、相手によって変わります。はっきりした指示を好む人に「自由にやってよい」とだけ言うと、戸惑うかもしれません。自分で工夫したい人に細かい手順を渡すと、狭く感じるかもしれません。相手の様子から組み立てる例は「<a href="method-stages.html">メンバーの自我の発達段階から、進め方をデザインする</a>」にあります。</p>
 <p>作りきらずに渡すやり方もあります。フィッシャーとジャカルディは、使う人が自分で解を作れるように、わざと作りきらない所を残すことを、メタデザインの特徴に挙げました。そのとき作る人は、決める力をいくらか手放すことになります（「<a href="metadesign.html#md-why">メタデザインとは</a>」）。</p>
@@ -285,7 +297,7 @@
 <p>このサイトでは、AI の書いたものを pjdhiro がレビューし、判断がずれた所を、その理由と一緒に書き留めています。書き留めたものは、AI が次に書き始める前に読む指示に入れます（「<a href="../ai-collab/ai-collab.html#ac-eval">AI協働の進め方</a>」）。</p>
 <h3 id="6-渡し方のほうを直す--相手でなく渡したものを見る">6　渡し方のほうを直す — 相手でなく、渡したものを見る</h3>
 <p><a id="lt-6"></a>同じずれがくり返し出るときは、相手に言い直すだけでなく、渡したもののほうを見ます。範囲の分け方、狙いの言葉、細かさ、手がかりの、どこが合っていなかったのかを探します。</p>
-<p>このサイトでは、同じ型の誤りが 3 回を超えたら、注意の文を直すのでなく、確かめる仕組みか、作業の順番を直す案を出すことにしています。直したら、また任せます。この行き来は「<a href="design-flow.html">プロジェクトデザインのフロー</a>」の輪と同じ形です。</p>
+<p>何回出たら見直すかなどの手がかりは「<a href="asis-tobe-loops.html#atl-when">いつ、方法のほうを見直すか</a>」に並べています。直したら、また任せます。この行き来は「<a href="design-flow.html">プロジェクトデザインのフロー</a>」の輪と同じ形です。</p>
 </div></details><details class="sec" id="相手が読者のとき" open><summary><h2 class="sec-h2">相手が読者のとき</h2></summary><div class="secbody">
 
 
@@ -376,7 +388,7 @@
 <tr>
 <td data-label="段階"><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote>多元</a></td>
 <td data-label="任せるとき・任されるときに起こりそうなことと例（推測）">任せるときも、任されるときも、一緒に決める過程を大事にするのかもしれない。だれが決めるのかが、あいまいなままになることも起こりそう。<br>例：「みんなで決めよう」と言って、決める人がいない</td>
-<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">成果から過程と関係へ</a>（p.57）<br><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">誰も先に立って決めなくなる</a>（p.59）</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">成果から過程と関係へ</a>（p.57）<br><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">行き過ぎると、誰も先に立って決めなくなる</a>（p.59）</td>
 </tr>
 <tr>
 <td data-label="段階"><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote>戦略家</a></td>
@@ -400,11 +412,15 @@
 <p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
 </details>
 
-<p>他の単語は、<a href="mind-state-words.html#msw-word-letting-design">心の状態で誤解される言葉の案内</a>で見られます。</p>
+<p>他の単語は、<a href="mind-state-words.html#msw-word-letting-design">心の状態で誤解される言葉の目次</a>で見られます。</p>
 </div>
 
 <p>表は、相手を段階に分けて、渡し方を決めるためのものではありません。心理学者グレイヴズは、率い方を相手の段階に合わせることを説きながら、働く人を検査で段階に分けることは勧めず、本人が好みを選んで示せる仕組みを勧めました（「<a href="method-stages.html#段階と組織を結んできた研究">段階と組織を結んできた研究</a>」）。どんな渡し方がよいかは、相手に聞けます。</p>
+<details class="acc"><summary>出典</summary>
+
 <p>出典：<a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Cook-Greuter (2013)</a> "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。</p>
+</details>
+
 </div></details><details class="sec" id="使う前に" open><summary><h2 class="sec-h2">使う前に</h2></summary><div class="secbody">
 
 

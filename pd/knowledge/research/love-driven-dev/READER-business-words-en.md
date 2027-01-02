@@ -1,5 +1,5 @@
 ---
-title: Love-Driven Development: Where are the words of business misunderstood?
+title: Love-Driven Development: Connecting the Words of Business to the Words of the Mind
 issue: 付箋帳 i20261212192438z2i
 status: A chapter of Part 7 of the English Love-Driven Development page, split off without changing its content because the page was too long to load (2026-12-13). The three sections of the chapter (vision, the words of the mind, value creation) are the chapters of this page
 date: 2026-12-13
@@ -16,7 +16,7 @@ date: 2026-12-13
 
 <p class="reader-lead"><span class="reader-lead__label">Question</span>Where are words often used in business settings, such as vision, the words of the mind and value creation, misunderstood?</p>
 
-This page is the chapter "[Where are the words of business misunderstood?](love-driven-dev-en.html#where-are-the-words-of-business-misunderstood)" of Part 7 of "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)", moved to a separate page.
+This page is the chapter "[Where are the words of business misunderstood?](love-driven-dev-en.html#where-are-the-words-of-business-misunderstood)" of Part 6 of "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)", moved to a separate page.
 
 The use of checking the words one has received is looked at with three words often used in business settings: vision, the words of the mind, and value creation.
 
@@ -30,9 +30,11 @@ Words of the mind such as psychological safety and GRIT are often written about,
 
 Where does vision come from?
 
-The order often shown as the way to run a business is to first research the market and draw up a vision, and then start moving. There is research that looked at how experienced entrepreneurs proceed. Dew, Sarasvathy and colleagues gave 27 entrepreneurs, who had founded a company, stayed with it for more than ten years and taken it to a public offering, and 37 students at a business school (MBA), the same task of starting a business with a new product, and asked them to think aloud. Many of the entrepreneurs rejected methods of market research such as questionnaires. Those who said they did not believe the market forecast figures written in the task were 15 of the 27 entrepreneurs and 2 of the 37 students. One entrepreneur, answering the task, said that instead of research such as questionnaires, he would first go and sell, making the selling itself the market research, even before the machine existed.
+The order often shown as the way to run a business is to first research the market and draw up a vision, and then start moving. There is research that looked at how experienced entrepreneurs proceed. Dew, Sarasvathy and colleagues gave 27 entrepreneurs, who had founded companies alone or with others, worked at one or more of them for more than ten years and taken it to a public offering, and 37 students at a business school (MBA), the same task of starting a business with a new product, and asked them to think aloud.
 
-The view this study rests on is called effectuation (it is also placed in the table of "[What has management studies seen as the driving source?](ldd-drivers-en.html#ldd-management)"). It is the view of starting from the means at hand and producing new ends. Dew and colleagues compare it to the difference between a cook who makes a dish by following a recipe and a cook who imagines what dishes can be made from the ingredients at hand, and see the thinking of experienced entrepreneurs as the latter form.
+Many of the entrepreneurs rejected methods of market research such as questionnaires. Those who said they did not believe the market forecast figures written in the task were 15 of the 27 entrepreneurs and 2 of the 37 students. One entrepreneur, answering the task, said that instead of research such as questionnaires, he would first go and sell, making the selling itself the market research, even before the machine existed.
+
+The view this study rests on is called effectuation (it is also placed in the table of "[Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory](ldd-drivers-en.html)"). It is the view of starting from the means at hand and producing new ends. Dew and colleagues compare it to the difference between a cook who makes a dish by following a recipe and a cook who imagines what dishes can be made from the ingredients at hand, and see the thinking of experienced entrepreneurs as the latter form.
 
 pjdhiro says something close to this form in self-introductions.
 
@@ -40,7 +42,7 @@ pjdhiro says something close to this form in self-introductions.
 
 <a id="ldd-housekeeper"></a><strong>pjdhiro's experience (translated by Claude):</strong> When I introduce myself, I often say that I'm good at the kind of things a housekeeper does. I think there is an image of people who lead projects as strong people who have a vision of the future, have a conception and a plan for getting there, and have forecasts and convictions that pierce through uncertainty, and I'm not that kind of person, so please don't misunderstand. Against uncertainty, it may be a simple process of just doing (going to the site + judging and adapting) as a post-order recursion.
 
-A post-order recursion goes ahead first and puts things together on the way back. The formula and an example are in [About this site (in Japanese)](about.html#ab-pjdhiro).
+A post-order recursion goes ahead first and puts things together on the way back. The formula and an example are in [About this site](about-en.html#ab-pjdhiro).
 
 A housekeeper puts together what can be done from the ingredients and tools in the house they visit and from how life is going there that day. This can be read as the work of the cook who imagines what dishes can be made from the ingredients at hand. The way of proceeding by repeatedly going to the site, judging and adapting also overlaps with what one entrepreneur in the study by Dew and colleagues said: first go and sell, making the selling itself the market research. It is one aspect: a vision may also take shape at the end of moving. About where vision comes from, pjdhiro also lines up other aspects.
 
@@ -48,9 +50,11 @@ A housekeeper puts together what can be done from the ingredients and tools in t
 
 </div>
 
-This page asks where, why and how vision arises (the chapter "[What drives a project?](love-driven-dev-en.html#ldd-question)"). pjdhiro sees that until the driving source working before it, what I want to call Love, is understood, what vision is may not be understood either. If one fixes its source as one thing while the 5W1H, structure and process of what is taken as vision are not understood, one thinks one understands, and the searching stops. In the terms of the chapter "[How do expectation and trust differ?](love-driven-dev-en.html#ldd-expect)", expectation rides on the image of the future that a vision holds. This may be where vision moves people. Whether that image foresees what lies ahead or is maintained to protect oneself from anxiety is hard to tell apart from the content of the image alone.
+Love-Driven Development asks where, why and how vision arises (the chapter "[What drives a project?](love-driven-dev-en.html#ldd-question)"). pjdhiro sees that until the driving source working before it, what I want to call Love, is understood, what vision is may not be understood either. If one fixes its source as one thing while the 5W1H, structure and process of what is taken as vision are not understood, one thinks one understands, and the searching stops.
 
-pjdhiro's view on the word business conception being called disappointing is in the chapter "[How do expectation and trust differ?](love-driven-dev-en.html#ldd-uncertain-practice)". How the word vision (*kōsō*) itself is written in dictionaries and research, and how it may be received differently at different developmental stages, is looked at in "[What is vision?](kousou.html)" (in Japanese).
+In the terms of the chapter "[How do expectation and trust differ?](love-driven-dev-en.html#ldd-expect)", expectation rides on the image of the future that a vision holds. This may be where vision moves people. Whether that image foresees what lies ahead or is maintained to protect oneself from anxiety is hard to tell apart from the content of the image alone.
+
+pjdhiro's view on the word business conception being called disappointing is in the chapter "[How do expectation and trust differ?](love-driven-dev-en.html#ldd-uncertain-practice)". How the word vision (*kōsō*) itself is written in dictionaries and research, and how it may be received differently at different developmental stages, is looked at in "[What is vision?](kousou-en.html)".
 
 <details class="pd-column"><summary>If we had called it understood with the atom</summary>
 
@@ -67,7 +71,7 @@ That uncertainty about future threat makes preparation hard, and that this leads
 Clues for telling apart come from the difference between expectation and trust.
 
 - In pjdhiro's view, expectation is not something that sharpens estimates. If so, estimating is done with another tool. Kahneman and Tversky (1977) separated the view from the content of the plan at hand from the view from the distribution of outcomes of similar cases, and wrote that relying on the former tends to make plans optimistic. Whether the vision stays as it is when set beside the numbers of similar cases is one clue.
-- Whether the image is made only of good things, or includes what does not fit. In the terms of the chapter "When signals and thoughts part, one feels a lack", a vision that keeps what does not fit held as a kesson can be read as holding good and bad together. Whether it can be called trust is not decided here, since what trust is is still being searched for. In idealization, the good aspects are heightened and the aspects that do not fit the image are made light of.
+- Whether the image is made only of good things, or includes what does not fit. In the terms of the page "[What Is Lack?](lack-en.html)", a vision that keeps what does not fit held as a kesson can be read as holding good and bad together. Whether it can be called trust is not decided here, since what trust is is still being searched for. In idealization, the good aspects are heightened and the aspects that do not fit the image are made light of.
 
 If expectation is the energy to start moving, then a vision working as defense may also keep moving people. Taylor and Brown (1988), summarizing research, argued that the tendency to see oneself and the future as better than they are is a feature of ordinary thinking, and seems to support other aspects of mental health. There is also the aspect that without expectation one could not have started. In the sequence of recovery from social withdrawal that pjdhiro cites (the chapter "[How do expectation and trust differ?](love-driven-dev-en.html#ldd-expect)"), expectation and conceit are also placed first. The person telling them apart also stands in the same uncertainty. So telling apart is not done once; it is repeated while moving.
 
@@ -85,7 +89,7 @@ Sources: Kahneman & Tversky (1977) *Intuitive Prediction: Biases and Corrective 
 
 <!--REF:Management studies and entrepreneurship research-->
 
-Sources: The study of the task given to entrepreneurs and MBA students: [Dew, Read, Sarasvathy & Wiltbank (2009)](https://doi.org/10.1016/j.jbusvent.2008.02.002) "Effectual versus predictive logics in entrepreneurial decision-making: Differences between experts and novices", *Journal of Business Venturing* 24(4):287–309 (full text checked against [the PDF of the journal pages](https://effectuation.org/hubfs/Journal%20Articles/Other%20Unfiled%20Articles/Effectual-versus-predictive-logics-copy-1.pdf) placed on effectuation.org, the base of the authors' research; the 27 and 37 people in the abstract on p.287, an overview of the entrepreneurs p.288, the conditions for choosing them (having founded a company, stayed with it for more than ten years and taken it to a public offering) and the sample numbers in section 5.2 and Table 2 on p.294, the rejection of traditional market research and the numbers of those who did not believe the forecast figures p.298, the entrepreneur's words about first going to sell in Table 5 on p.298, calling the entrepreneurs' thinking effectual p.288, the logic of starting from means to produce new ends and the comparison with cooks p.293).
+Sources: The study of the task given to entrepreneurs and MBA students: [Dew, Read, Sarasvathy & Wiltbank (2009)](https://doi.org/10.1016/j.jbusvent.2008.02.002) "Effectual versus predictive logics in entrepreneurial decision-making: Differences between experts and novices", *Journal of Business Venturing* 24(4):287–309 (full text checked against [the PDF of the journal pages](https://effectuation.org/hubfs/Journal%20Articles/Other%20Unfiled%20Articles/Effectual-versus-predictive-logics-copy-1.pdf) placed on effectuation.org, the base of the authors' research; the 27 and 37 people in the abstract on p.287, an overview of the entrepreneurs p.288, the conditions for choosing them (having founded companies alone or with others, worked at one or more of them for more than ten years and taken it to a public offering) and the sample numbers in section 5.2 and Table 2 on p.294, the rejection of traditional market research and the numbers of those who did not believe the forecast figures p.298, the entrepreneur's words about first going to sell in Table 5 on p.298, calling the entrepreneurs' thinking effectual p.288, the logic of starting from means to produce new ends and the comparison with cooks p.293).
 
 </details>
 
@@ -95,21 +99,23 @@ Sources: The study of the task given to entrepreneurs and MBA students: [Dew, Re
 
 Then where else, besides vision, can the view of Love-Driven Development be used?
 
-When Google's people operations department studied more than 180 teams inside the company, the people doing the analysis expected to find the combination of individual traits and skills that makes an excellent team. The result was different: how members interact, how they structure their work and how they view their contributions were more strongly related to the team's results than who is on the team, and what stood out far above the rest was psychological safety. That term, psychological safety, is now sometimes received in workplaces as if it were a quality inside each individual. It can be read that a way of receiving that sees the goodness of a team as a combination of what lies inside each individual shows both in the researchers' initial expectation and in how the term came to be received once it spread.
+When Google's people operations department studied more than 180 teams inside the company, the people doing the analysis expected to find the combination of individual traits and skills that makes an excellent team. The result was different: how members interact, how they structure their work and how they view their contributions were more strongly related to the team's results than who is on the team, and what stood out far above the rest was psychological safety.
+
+That term, psychological safety, is now sometimes received in workplaces as if it were a quality inside each individual. It can be read that a way of receiving that sees the goodness of a team as a combination of what lies inside each individual shows both in the researchers' initial expectation and in how the term came to be received once it spread.
 
 <a id="ldd-words"></a><strong>pjdhiro's view (translated by Claude):</strong> I feel that the misunderstandings likely to arise around management buzzwords about the mind could be explained by differences in viewpoint. I think that is a use of Love-Driven Development.
 
 Words about the mind, such as psychological safety, GRIT, intrinsic motivation and negative capability, are often used in management settings. Many are written on the theory side as matters of groups and relationships, yet in the field they tend to be received as abilities, qualities or states inside the person, things to be cultivated, measured or drawn out. In the view of Love-Driven Development, reassurance, perseverance and motivation are all names given to vortices that field and fluctuation produce, with feet both inside people and between people. Each word works as it is in situations that suit it, and misunderstanding arises at differences in viewpoint.
 
-<details><summary>More — word by word (definition, common misunderstandings, interpretation from the viewpoint of Love-Driven Development, conditions under which it works)</summary>
+From here, for each word, the definition, common misunderstandings, interpretation from the viewpoint of Love-Driven Development, and conditions under which it works are lined up.
 
-### Psychological safety
+### <span class="toc-sec"></span>Psychological safety
 
 <div class="tablefit cols-2">
 
 | Item | Content |
 |---|---|
-| Definition | Schein writes of it as a condition that lowers learning anxiety so that disconfirming information can be received. Learning anxiety is the feeling that admitting errors may cost us our effectiveness, our self-esteem and maybe even our identity (Schein, 1995). Research on teams has also defined it as a shared belief that the team is safe for interpersonal risk taking (1999) |
+| Definition | Schein writes of it as a condition that lowers learning anxiety so that disconfirming information can be received. Learning anxiety is the feeling that admitting errors may cost us our effectiveness, our self-esteem and maybe even our identity (Schein, 1995). Research on teams has also defined it as a shared belief that the team is safe for interpersonal risk taking (Edmondson, 1999) |
 | Common misunderstandings | Getting along well; having no strictness. A system in which one is not punished. Something that can be made by declaring "please say anything" and putting systems in place. Something that is better the higher it is, in any organization |
 | Interpretation from the viewpoint of Love-Driven Development | The definition in research on teams encompasses both not having to fear punishment or ridicule, and being trusted and respected. In the field, only the former, which is easy to confirm with mechanisms and systems, is sometimes used. In the words of pjdhiro's question: hasn't it turned, before we knew it, into something with the nuance of caring only for lower-order needs? |
 | Conditions under which it works | pjdhiro sees it as perhaps working in work that deals with intangible things, such as services and design |
@@ -120,11 +126,11 @@ Then, if one is psychologically safe and reassured, do good things happen?
 
 <strong>pjdhiro's view (translated by Claude):</strong> No. Reassurance and safety sought in a spirit of self-protection or opportunism can also be a state like dependence through psychological defense mechanisms.
 
-The reassurance Schein wrote of was a condition for being able to receive disconfirming information. When reassurance of the same name is sought as a condition for continuing to be protected from that information, it works on the side of keeping defense up rather than letting it down (see also: [The mind has mechanisms to protect itself](love-driven-dev-en.html#ldd-defense)).
+The reassurance Schein wrote of was a condition for being able to receive disconfirming information. When reassurance of the same name is sought as a condition for continuing to be protected from that information, it works on the side of keeping defense up rather than letting it down (see also: [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)).
 
 To read the theory of psychological safety, you can go from [What Is Psychological Safety](psychological-safety-en.html) to the papers of Schein and others.
 
-### GRIT
+### <span class="toc-sec"></span>GRIT
 
 <div class="tablefit cols-2">
 
@@ -141,13 +147,17 @@ In reading GRIT, what pjdhiro is concerned with first is what kind of endurance 
 
 <strong>pjdhiro's view (translated by Claude):</strong> GRIT is perseverance, isn't it. The thing called endurance hasn't been broken down much. I think it's close to wabi. Resignation and acceptance.
 
-The definition above says maintaining effort and interest over years despite failure, adversity and plateaus. Within the same behavior of maintaining, different states of mind can be present. There is a hard endurance that pushes back with gritted teeth, and there is also a soft endurance that keeps going while accepting that things do not go as one wishes. Where it overlaps with the process of recovering after adversity (the [resilience](#ldd-resilience) entry below) cannot be told from the definition either. If one measures perseverance and tries to cultivate it without separating what workings of the mind support that endurance, it may easily drift toward "endurance or guts" in the common misunderstandings row. The resignation and acceptance pjdhiro named in the card are the states of mind of the soft side of endurance.
+The definition above says maintaining effort and interest over years despite failure, adversity and plateaus. Within the same behavior of maintaining, different states of mind can be present. There is a hard endurance that pushes back with gritted teeth, and there is also a soft endurance that keeps going while accepting that things do not go as one wishes. Where it overlaps with the process of recovering after adversity (the [resilience](#ldd-resilience) entry below) cannot be told from the definition either.
+
+If one measures perseverance and tries to cultivate it without separating what workings of the mind support that endurance, it may easily drift toward "endurance or guts" in the common misunderstandings row. The resignation and acceptance pjdhiro named in the card are the states of mind of the soft side of endurance.
 
 <a id="ldd-wabi"></a>pjdhiro describes that soft endurance with the image of wabi.
 
 <strong>pjdhiro's view (translated by Claude):</strong> For me, wabi has the image of endurance beyond resignation.
 
-According to dictionaries and encyclopedias, the word *wabi* originally pointed to being dispirited and to worrying. In the life of medieval grass hermitages and the tea ceremony, it also came to be valued positively as a word for the quiet, lonely taste found in simplicity. The Edo-period tea book *Zencharoku*, quoted by the encyclopedia, writes that wabi is not giving rise to the thought of being constrained even when constrained, and not raising the thought of lack even when lacking (the fold below). This can be read as a form of endurance that, in a different direction from pushing back against lack and bearing it, receives the lack as it is and carries on. Bearing not knowing without hurrying to fill it is also treated in the chapter "[What is anxiety?](love-driven-dev-en.html#ldd-uncertain)" and in the entry on [negative capability](#ldd-negative-capability) below.
+According to dictionaries and encyclopedias, the word *wabi* originally pointed to being dispirited and to worrying. In the life of medieval grass hermitages and the tea ceremony, it also came to be valued positively as a word for the quiet, lonely taste found in simplicity. The Edo-period tea book *Zencharoku*, quoted by the encyclopedia, writes that wabi is not giving rise to the thought of being constrained even when constrained, and not raising the thought of lack even when lacking (the fold below).
+
+This can be read as a form of endurance that, in a different direction from pushing back against lack and bearing it, receives the lack as it is and carries on. Bearing not knowing without hurrying to fill it is also treated in the chapter "[What is anxiety?](love-driven-dev-en.html#ldd-uncertain)" and in the entry on [negative capability](#ldd-negative-capability) below.
 
 <details><summary>More — how wabi is written in dictionaries and encyclopedias</summary>
 
@@ -171,7 +181,7 @@ Sources: (in Japanese) *Seisenban Nihon kokugo daijiten*, ["わび【侘・詫�
 
 <a id="ldd-resilience"></a>
 
-### Resilience
+### <span class="toc-sec"></span>Resilience
 
 <div class="tablefit cols-2">
 
@@ -179,16 +189,16 @@ Sources: (in Japanese) *Seisenban Nihon kokugo daijiten*, ["わび【侘・詫�
 |---|---|
 | Definition | A process in which positive adaptation occurs within significant adversity (Luthar et al., 2000) |
 | Common misunderstandings | An unbreakable mind. Individual strength acquired by training. What people who could not recover did not have |
-| Interpretation from the viewpoint of Love-Driven Development | In research, resilience is written as a process of keeping, or regaining, positive adaptation while exposed to significant adversity, and it occurs through both the person's own strength and the support around them. In workplaces, only the aspect of strength the person has tends to be taken out of it. In pjdhiro's view, recovery is close to a process of self-renewal in which a new self is created. Its key lies in self-acceptance of a kind that removes psychological defense mechanisms. Fluctuations and inner oppositions born in adversity swirl into a vortex, and from there the next self takes shape. The same shape as fluctuations opposing within one person and conflict producing something, seen in the value creation section of the chapter "[Where are the words of business misunderstood?](#ldd-creation)" |
+| Interpretation from the viewpoint of Love-Driven Development | In research, resilience is written as a process of keeping, or regaining, positive adaptation while exposed to significant adversity, and it occurs through both the person's own strength and the support around them. In workplaces, only the aspect of strength the person has tends to be taken out of it. In pjdhiro's view, recovery is close to a process of self-renewal in which a new self is created. Its key lies in [self-acceptance](self-acceptance-en.html) of a kind that removes psychological defense mechanisms. Fluctuations and inner oppositions born in adversity swirl into a vortex, and from there the next self takes shape. The same shape as fluctuations opposing within one person and conflict producing something, seen in the chapter "[Value creation](#ldd-creation)" below |
 | Conditions under which it works | When looking, after adversity, at both the person and the field that supports them |
 
 </div>
 
-<strong>pjdhiro's view (translated by Claude):</strong> …Perseverance is resignation and acceptance, and resilience too is, I think, a stage of development, or rather a state, produced by a state with few psychological defense mechanisms in the same way.
+<strong>pjdhiro's view (translated by Claude):</strong> …Perseverance is resignation and acceptance, and resilience too is, I think, a stage of ego development, or rather a state, produced by a state with few psychological defense mechanisms in the same way.
 
 <a id="ldd-intrinsic"></a>
 
-### Intrinsic motivation
+### <span class="toc-sec"></span>Intrinsic motivation
 
 <div class="tablefit cols-2">
 
@@ -201,7 +211,9 @@ Sources: (in Japanese) *Seisenban Nihon kokugo daijiten*, ["わび【侘・詫�
 
 </div>
 
-Then where does intrinsic motivation well up from? The theory does not ask that; it treats it as a tendency acquired in evolution, and studies the conditions that draw it out and sustain it and the conditions that weaken it. The view of Love-Driven Development has looked one step further there. The view is that people, within the distortion of the field we want to call Love, feel in the body the gap between Love and me as a lack, and are moved by that lack (the chapter "[That is the driving source of projects](ldd-love-en.html#ldd-conclusion)"). In this view, being moved by the interest of the activity itself is also a name given to one of the vortices that this driving produces. pjdhiro sees the same driving as drifting toward results, toward money, fame or power, or toward things that do not turn into money, such as knowledge ([the viewpoint added on the entrepreneur's mind](ldd-drivers-en.html#ldd-drift)). The misunderstanding of intrinsic motivation can be read as lying in taking out from all of this only the ideal direction of growing and learning.
+Then where does intrinsic motivation well up from? Ryan and Deci's theory treats this motivation as a tendency people acquired in evolution, and studies the conditions under which it is drawn out, sustained and weakened. The view of Love-Driven Development has looked for what is at work before a person finds an activity interesting and starts to move. The view is that people, within the distortion of the field we want to call Love, feel in the body the gap between Love and me as a lack, and are moved by that lack (the section "[That is the driving source of projects](ldd-love-en.html#ldd-conclusion)").
+
+In this view, being moved by the interest of the activity itself is also a name given to one of the vortices that this driving produces. pjdhiro sees the same driving as drifting toward results, toward money, fame or power, or toward things that do not turn into money, such as knowledge ([the viewpoint added on the entrepreneur's mind](ldd-drivers-en.html#ldd-drift)). The misunderstanding of intrinsic motivation can be read as lying in taking out from all of this only the ideal direction of growing and learning.
 
 <details><summary>More — one aspect of an ideal state, and a psychological state</summary>
 
@@ -211,9 +223,9 @@ The "Interpretation from the viewpoint of Love-Driven Development" row of the ta
 
 Ryan and Deci (2000) depict intrinsic motivation as an expression of the positive potential of human nature, seeking novelty and challenge and wanting to learn. pjdhiro sees this as one aspect of a certain ideal state. In workplaces, it is received as a psychological state that is in everyone and works the same way if drawn out (the "Common misunderstandings" row of the table). What pjdhiro calls a misunderstanding is this mix-up.
 
-What pjdhiro names as expressing the ideal state is the stages of adult development theory. From stage to stage, what looks most threatening and how one protects the mind against it change (the chapter "[What looks threatening changes with the stage of development](love-driven-dev-en.html#ldd-stages)").
+What pjdhiro names as expressing the ideal state is the stages of adult development theory. From stage to stage, what looks most threatening and how one protects the mind against it change (the chapter "[What looks threatening, and how one protects oneself, changes with the stage](developmental-stages-en.html#what-looks-threatening-and-how-one-protects-oneself-changes-with-the-stage)" of "What Are Developmental Stages?").
 
-The theory also describes ways of moving that, even though driven from within, are not felt as part of oneself. Ryan and Deci called acting to avoid guilt or anxiety, or to attain ego enhancements such as pride, introjection. The mind's moves to protect itself from anxiety were seen in the chapter "[The mind has mechanisms to protect itself](love-driven-dev-en.html#ldd-defense)". About psychological defense mechanisms and intrinsic motivation, pjdhiro says the following.
+The theory also describes ways of moving that, even though driven from within, are not felt as part of oneself. Ryan and Deci called acting to avoid guilt or anxiety, or to attain ego enhancements such as pride, introjection. The mind's moves to protect itself from anxiety are looked at in "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)". About psychological defense mechanisms and intrinsic motivation, pjdhiro says the following.
 
 <strong>pjdhiro's view (translated by Claude):</strong> People end up feeling along their psychological defense mechanisms, and even go as far as acting out. That can't be stopped by strong motivation. Like mental illness or personality disorders. So measures taken to "use intrinsic motivation in a convenient direction" are probably close to psychiatry or treatment
 
@@ -221,19 +233,19 @@ The theory also describes ways of moving that, even though driven from within, a
 
 <!--REF:Psychology-->
 
-Sources: [Ryan & Deci (2000)](https://doi.org/10.1037/0003-066X.55.1.68) *American Psychologist* 55(1):68 (positive potential pp.69–70, introjection p.73; the full text was checked on the page "[What is intrinsic motivation?](intrinsic-motivation-en.html)"). pjdhiro's two remarks are also placed on that page.
+Sources: [Ryan & Deci (2000)](https://doi.org/10.1037/0003-066X.55.1.68) *American Psychologist* 55(1):68 (positive potential pp.69–70, introjection p.72; the full text was checked on the page "[What is intrinsic motivation?](intrinsic-motivation-en.html)"). pjdhiro's two remarks are also placed on that page.
 
 </details>
 
 </details>
 
-To read the theory of intrinsic motivation, you can go from [What is intrinsic motivation?](intrinsic-motivation-en.html) to the paper of Ryan and Deci. The theory of stages can be followed from [What are developmental stages?](developmental-stages.html) (in Japanese).
+To read the theory of intrinsic motivation, you can go from [What is intrinsic motivation?](intrinsic-motivation-en.html) to the paper of Ryan and Deci. The theory of stages can be followed from [What Are Developmental Stages?](developmental-stages-en.html).
 
 <a id="ldd-negative-capability"></a>
 
-### Negative capability
+### <span class="toc-sec"></span>Negative capability
 
-The letter of Keats, who named this word, can be read in "[What is negative capability?](negative-capability.html)" (in Japanese).
+The letter of Keats, who named this word, can be read in "[What Is Negative Capability?](negative-capability-en.html)".
 
 <div class="tablefit cols-2">
 
@@ -241,13 +253,13 @@ The letter of Keats, who named this word, can be read in "[What is negative capa
 |---|---|
 | Definition | Being capable of being in uncertainties, mysteries and doubts without any irritable reaching after fact and reason. The poet Keats named it, in a letter to the poet's brothers in December 1817, as the quality that goes to form a man of achievement, especially in literature, and which Shakespeare possessed so enormously (Keats, 1817). In later research, for example, a paper studying public health nurses in Japanese local governments introduces it as the ability to stay in uncertainty and ambiguity without rushing to conclusions (Ujihara et al., 2026). 🚧 How the word has been used in psychoanalysis and clinical practice is under construction |
 | Common misunderstandings | It is taken as the endurance of gritting one's teeth and bearing what has no answer. It is also sometimes taken as indecision that puts off deciding, or as an individual ability to be trained and increased |
-| Interpretation from the viewpoint of Love-Driven Development | This passage of Keats's letter has no words of enduring or effort. The poet Coleridge, given as the opposite example, is written of as one who cannot remain content with half-knowledge. What anxiety is is looked at in the chapter "[What is anxiety?](love-driven-dev-en.html#ldd-uncertain)" and on the separate page "[What is anxiety?](anxiety.html)" (in Japanese). 🚧 How this word relates to the [holding](holding.html) of Kesson-Driven Thinking and to pjdhiro's view in the GRIT entry (endurance as resignation and acceptance) is under construction |
+| Interpretation from the viewpoint of Love-Driven Development | This passage of Keats's letter has no words of enduring or effort. The poet Coleridge, given as the opposite example, is written of as one who cannot remain content with half-knowledge. What anxiety is is looked at in the chapter "[What is anxiety?](love-driven-dev-en.html#ldd-uncertain)" and on the separate page "[What is anxiety?](anxiety-en.html)". 🚧 How this word relates to the [holding](holding-en.html) of Kesson-Driven Thinking and to pjdhiro's view in the GRIT entry (endurance as resignation and acceptance) is under construction |
 | Conditions under which it works | Keats writes this as the case of a great poet. He closes this passage of the letter by saying that, pursued through, it would perhaps take one no further than this: that with a great poet the sense of Beauty overcomes every other consideration, or rather obliterates all consideration (Keats, 1817) |
 
 </div>
 
 <a id="ldd-conflict"></a>
-### Conflict
+### <span class="toc-sec"></span>Conflict
 
 <div class="tablefit cols-2">
 
@@ -264,7 +276,11 @@ Having read the conflict table, pjdhiro says the following about the good and ba
 
 <strong>pjdhiro's view (translated by Claude):</strong> Conflict has no good or bad. While giving examples of bad cases, it also has a positive side, exactly as the collision just before creation. Like "a crisis is a chance!" With double binds and cognitive dissonance and so on, people judge an opposition of two things as good or bad by psychological impression, so I feel there is a lot of misunderstanding.
 
-Research on team conflict does not settle conflict as one of good or bad either. According to the review, conflict over personality and relationships consistently tends to lower performance, and conflict over task procedures and roles tends to lower performance and satisfaction even more. For example, if an anesthesiologist speaks ill of a surgeon's character or competence in the middle of an operation, the tension produced only gets in the way of the work (the review's illustration). On the other hand, conflict over the content of the task showed, in a meta-analysis combining 116 studies, no relation to performance overall, and in studies where task conflict was less tied to relationship conflict, it was positively related to performance (Greer et al. 2012). "[What Is Creation](https://uminomae.github.io/project-design-theory/cs/)" writes the edge of the five stages of creation as "the border where heterogeneous things meet and collide".
+Research on team conflict does not settle conflict as one of good or bad either. According to the review, conflict over personality and relationships consistently tends to lower performance, and conflict over task procedures and roles tends to lower performance and satisfaction even more. For example, if an anesthesiologist speaks ill of a surgeon's character or competence in the middle of an operation, the tension produced only gets in the way of the work (the review's illustration).
+
+On the other hand, de Wit and colleagues, in an analysis bringing together 116 studies, found no strong negative relation overall between conflict over the content of the task and team performance. The less task conflict was tied to relationship conflict in a study, the more its relation to performance leaned toward the positive.
+
+"[Exploring Creation](https://uminomae.github.io/project-design-theory/cs/)" writes the edge of the five stages of creation as "the border where heterogeneous things meet and collide".
 
 <details><summary>More — how do conflict, cognitive dissonance and the double bind differ?</summary>
 
@@ -276,7 +292,7 @@ All three look like two things in opposition. What differs is where, and what co
 
 </details>
 
-### Entrepreneurship
+### <span class="toc-sec"></span>Entrepreneurship
 
 🚧 Under construction
 
@@ -284,28 +300,22 @@ All three look like two things in opposition. What differs is where, and what co
 
 | Item | Content |
 |---|---|
-| Definition | The "entrepreneur's mind" row of the management studies table (vision, desire, instinct). Entrepreneurship research has two views: that opportunities are found, or that they are created (Alvarez and Barney, 2007) |
+| Definition | The "entrepreneur's mind" row of [the management studies table](ldd-drivers-en.html) (vision, desire, instinct). Entrepreneurship research has two views: that opportunities are found, or that they are created (Alvarez and Barney, 2007) |
 | Common misunderstandings | Something to be given to people through education |
-| Interpretation from the viewpoint of Love-Driven Development | What moves that mind lies beyond the reach of the table. It connects to the hypothesis in "[Is being itself the source?](ldd-love-en.html#ldd-love-being)" in the open questions of "What I Want to Call Love", that managers too may be one point orbiting a center |
+| Interpretation from the viewpoint of Love-Driven Development | What moves that mind lies beyond the reach of the table. It connects to the hypothesis in "[Is being itself the source?](ldd-love-en.html#ldd-love-being)" of "Love-Driven Development: What I Want to Call Love", that managers too may be one point orbiting a center |
 | Conditions under which it works | As a description of situations in which a vision brings people together |
 
 </div>
 
 <details><summary>Sources</summary>
 
-<!--REF:Psychology-->
-
-Sources: [Edmondson (1999)](https://doi.org/10.2307/2666999) *Administrative Science Quarterly* 44(2):350 (full text checked against a scan of the journal pages placed on a university server as reading for an MIT course; definition p.354) / [Schein (1995)](https://hdl.handle.net/1721.1/2576) "Kurt Lewin's Change Theory in the Field and in the Classroom: Notes Toward a Model of Managed Learning", MIT Sloan Working Paper 3821 (full text checked against the Wayback Machine record (22 June 2025) of the PDF in MIT's institutional repository; pp.3–5) / [Duckworth, Peterson, Matthews & Kelly (2007)](https://doi.org/10.1037/0022-3514.92.6.1087) *Journal of Personality and Social Psychology* 92(6):1087 (full text checked against the Wayback Machine record (26 July 2014) of the PDF of the journal pages that was on the author's University of Pennsylvania page; definition pp.1087–1088) / [Luthar, Cicchetti & Becker (2000)](https://doi.org/10.1111/1467-8624.00164) *Child Development* 71(3):543 (full text checked against the authors' manuscript PMC1885202 in the US National Library of Medicine's PMC; p.543) / [Ryan & Deci (2000)](https://doi.org/10.1037/0003-066X.55.1.68) *American Psychologist* 55(1):68 (full text checked against the PDF of the journal pages on the site of the authors' Center for Self-Determination Theory; pp.70–72) / [Keats, letter to George and Thomas Keats (December 1817)](https://www.gutenberg.org/ebooks/35698) (full text checked against Letter XXIV of Colvin (ed.) *Letters of John Keats to His Family and Friends*, Macmillan, first edition 1891, 1925 printing, in the Project Gutenberg public version; the sentence of the definition and the sentences on Coleridge and the sense of Beauty p.48) / [Ujihara, Onashi, Suzuki et al. (2026)](https://doi.org/10.7759/cureus.101208) "Negative Capability-Related Dimensions Among Local Government Public Health Nurses in Japan and Their Associated Factors", *Cureus* 18(1):e101208 (full text checked against the publisher's public version [CC BY]; the introducing sentence p.2) / [Kilmann & Thomas (1977)](https://doi.org/10.1177/001316447703700204) "Developing a forced-choice measure of conflict-handling behavior: The 'MODE' instrument", *Educational and Psychological Measurement* 37(2):309–325 (full text checked against the PDF of the journal pages on the site of co-author Kilmann's company; the five modes in the abstract on p.309, Thomas and Kilmann's 1974 questionnaire p.313 and p.325, the two axes p.310) / [Greer, Saygi, Aaldering & de Dreu (2012)](https://doi.org/10.1111/j.1365-2923.2012.04321.x) "Conflict in medical teams: opportunity or danger?", *Medical Education* 46(10):935–942 (full text checked against the publisher's free public version; sections Introduction, Conflict types, Effective conflict management) / [Festinger & Carlsmith (1959)](https://doi.org/10.1037/h0041593) "Cognitive consequences of forced compliance", *Journal of Abnormal and Social Psychology* 58:203–210 (full text checked against the retyped version in York University's Classics in the History of Psychology; pp.203–204, 207–208; checked in the psychology record of "What Is Creation") / [*Saishin shinrigaku jiten*, "葛藤 (conflict)"](https://kotobank.jp/word/%E8%91%9B%E8%97%A4) (written by Kenji Satō and Ken'ichi Ōbuchi; full text checked against the public version on Kotobank; in Japanese) / [*Dejitaru Daijisen*, "認知的不協和 (cognitive dissonance)"](https://kotobank.jp/word/%E8%AA%8D%E7%9F%A5%E7%9A%84%E4%B8%8D%E5%8D%94%E5%92%8C) (Shogakukan; full text checked against the public version on Kotobank; in Japanese) / [Alvarez & Barney (2007)](https://doi.org/10.1002/sej.4) "Discovery and creation: alternative theories of entrepreneurial action", *Strategic Entrepreneurship Journal* 1(1–2):11–26 (full text checked against the PDF of the journal pages placed on effectuation.org, a base of the research; the abstract on p.11, which sets out the views that opportunities are found and that they are created as two theories). Apart from the conflict table, the examples of common misunderstandings are things seen and heard, without sources.
-
-</details>
-
-</details>
-
-<details><summary>Sources</summary>
-
 <!--REF:Organization theory-->
 
 Sources: Google's study of teams: Julia Rozovsky "The five keys to a successful Google team", re:Work (the site of Google's people operations department), 17 November 2015 (full text checked against [the Wayback Machine record](https://web.archive.org/web/20160113235433/https://rework.withgoogle.com/blog/five-keys-to-a-successful-google-team/) (13 January 2016); two years, more than 200 interviews and more than 180 teams; the expectation of finding a combination of individual traits and skills; that how people interact mattered more than who is on the team; the five factors, and psychological safety being by far the most important).
+
+<!--REF:Psychology-->
+
+Sources: [Edmondson (1999)](https://doi.org/10.2307/2666999) *Administrative Science Quarterly* 44(2):350 (full text checked against a scan of the journal pages placed on a university server as reading for an MIT course; definition p.354) / [Schein (1995)](https://hdl.handle.net/1721.1/2576) "Kurt Lewin's Change Theory in the Field and in the Classroom: Notes Toward a Model of Managed Learning", MIT Sloan Working Paper 3821 (full text checked against the Wayback Machine record (22 June 2025) of the PDF in MIT's institutional repository; pp.3–5) / [Duckworth, Peterson, Matthews & Kelly (2007)](https://doi.org/10.1037/0022-3514.92.6.1087) *Journal of Personality and Social Psychology* 92(6):1087 (full text checked against the Wayback Machine record (26 July 2014) of the PDF of the journal pages that was on the author's University of Pennsylvania page; definition pp.1087–1088) / [Luthar, Cicchetti & Becker (2000)](https://doi.org/10.1111/1467-8624.00164) *Child Development* 71(3):543 (full text checked against the authors' manuscript PMC1885202 in the US National Library of Medicine's PMC; p.543) / [Ryan & Deci (2000)](https://doi.org/10.1037/0003-066X.55.1.68) *American Psychologist* 55(1):68 (full text checked against the PDF of the journal pages on the site of the authors' Center for Self-Determination Theory; pp.70–72) / [Keats, letter to George and Thomas Keats (December 1817)](https://www.gutenberg.org/ebooks/35698) (full text checked against Letter XXIV of Colvin (ed.) *Letters of John Keats to His Family and Friends*, Macmillan, first edition 1891, 1925 printing, in the Project Gutenberg public version; the sentence of the definition and the sentences on Coleridge and the sense of Beauty p.48) / [Ujihara, Onashi, Suzuki et al. (2026)](https://doi.org/10.7759/cureus.101208) "Negative Capability-Related Dimensions Among Local Government Public Health Nurses in Japan and Their Associated Factors", *Cureus* 18(1):e101208 (full text checked against the publisher's public version [CC BY]; the introducing sentence p.2) / [Kilmann & Thomas (1977)](https://doi.org/10.1177/001316447703700204) "Developing a forced-choice measure of conflict-handling behavior: The 'MODE' instrument", *Educational and Psychological Measurement* 37(2):309–325 (full text checked against the PDF of the journal pages on the site of co-author Kilmann's company; the five modes in the abstract on p.309, Thomas and Kilmann's 1974 questionnaire p.313 and p.325, the two axes p.310) / [Greer, Saygi, Aaldering & de Dreu (2012)](https://doi.org/10.1111/j.1365-2923.2012.04321.x) "Conflict in medical teams: opportunity or danger?", *Medical Education* 46(10):935–942 (full text checked against the publisher's free public version; sections Introduction, Conflict types, Effective conflict management) / [Festinger & Carlsmith (1959)](https://doi.org/10.1037/h0041593) "Cognitive consequences of forced compliance", *Journal of Abnormal and Social Psychology* 58:203–210 (full text checked against the retyped version in York University's Classics in the History of Psychology; pp.203–204, 207–208; checked in the psychology record of "Exploring Creation") / [*Saishin shinrigaku jiten*, "葛藤 (conflict)"](https://kotobank.jp/word/%E8%91%9B%E8%97%A4) (written by Kenji Satō and Ken'ichi Ōbuchi; full text checked against the public version on Kotobank; in Japanese) / [*Dejitaru Daijisen*, "認知的不協和 (cognitive dissonance)"](https://kotobank.jp/word/%E8%AA%8D%E7%9F%A5%E7%9A%84%E4%B8%8D%E5%8D%94%E5%92%8C) (Shogakukan; full text checked against the public version on Kotobank; in Japanese) / [Alvarez & Barney (2007)](https://doi.org/10.1002/sej.4) "Discovery and creation: alternative theories of entrepreneurial action", *Strategic Entrepreneurship Journal* 1(1–2):11–26 (full text checked against the PDF of the journal pages placed on effectuation.org, a base of the research; the abstract on p.11, which sets out the views that opportunities are found and that they are created as two theories). Apart from the conflict table, the examples of common misunderstandings are things seen and heard, without sources. The meta-analysis of conflict is [de Wit, Greer & Jehn (2012)](https://doi.org/10.1037/a0024844) "The paradox of intragroup conflict: A meta-analysis", *Journal of Applied Psychology* 97(2):360–390 (checked against the abstract; the full text has not been read).
 
 </details>
 
@@ -315,7 +325,9 @@ Sources: Google's study of teams: Julia Rozovsky "The five keys to a successful 
 
 The saying that business is value creation is everywhere, in management studies and in business practice. Then where is that value born, and who does that "creation"?
 
-In an experiment by Norton, Mochon and Ariely, people who had folded origami while looking at instructions were asked how much they would pay for their own work, and they put a value of 23 cents on average. The value that people who had not folded put on the same works was 5 cents; they saw them as almost scrap paper. The value the folders put on their works was almost the same as the 27 cents other people put on works folded by people skilled at origami. What the experiment measured is how much people would pay. The value put on the same works differed between those who folded them and those who did not. In this page's view, the value of the same paper can be read as born not in the paper but on the side of the person who folded it. As seen in the chapter "[Value is born in the consciousness of the one who receives](love-driven-dev-en.html#ldd-value)", the state of feeling value is in the consciousness of the one who receives it. In this experiment, the folder was that one who receives. What the maker put in becomes a trigger for signals to well up in the one who receives.
+In an experiment by Norton, Mochon and Ariely, people who had folded origami while looking at instructions were asked how much they would pay for their own work, and they put a value of 23 cents on average. The value that people who had not folded put on the same works was 5 cents; they saw them as almost scrap paper. The value the folders put on their works was almost the same as the 27 cents other people put on works folded by people skilled at origami. What the experiment measured is how much people would pay. The value put on the same works differed between those who folded them and those who did not.
+
+In this page's view, the value of the same paper can be read as born not in the paper but on the side of the person who folded it. As seen in the chapter "[Value is born in the consciousness of the one who receives](value-en.html#ldd-value)" of "What Is Value?", the state of feeling value is in the consciousness of the one who receives it. In this experiment, the folder was that one who receives. What the maker put in becomes a trigger for signals to well up in the one who receives.
 
 Then who does creation? pjdhiro sees it this way.
 

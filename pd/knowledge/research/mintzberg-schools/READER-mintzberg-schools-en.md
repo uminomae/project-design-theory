@@ -1,13 +1,13 @@
 ---
-title: Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation
-status: English edition of READER-mintzberg-schools.md, translated by Claude (2026-12-25) from the Japanese version last updated on 2026-12-26. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+title: Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation
+status: English edition of READER-mintzberg-schools.md, translated by Claude (2026-12-25, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-26
 ---
 
-# Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation
+# Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation
 
 <div class="reader-lead glow-card" id="ms-gist"><span class="reader-lead__label">In short</span>
-<p>With pjdhiro's view (where and how is one slicing?) as the yardstick, Claude read and summarized Mintzberg's papers, and this page connects the ten schools to the driving source of Love-Driven Development and to the flow of creation of "What Is Creation".</p>
+<p>With pjdhiro's view (where and how is one slicing?) as the yardstick, Claude read and summarized Mintzberg's papers, and this page connects the ten schools to the driving source of Love-Driven Development and to the flow of creation of "Exploring Creation".</p>
 <p>Question: When the two slices of driving source and flow of creation are laid over Mintzberg's ten schools, how do the schools line up?</p>
 <p>Answer for now: The ten schools line up along the flow of creation from field to bundle, and the driving source is not yet known for two of them, the cognitive and the configuration schools.</p>
 <p>Outline: The page lines up the ten schools in one table with three ways of cutting, looks school by school at the definition, misunderstandings, pjdhiro's impressions and conditions under which it works, and goes on to Mintzberg's own ways of cutting.</p>
@@ -27,7 +27,7 @@ Each of the ten schools is also one slice. This page lays two slices over them f
 
 The first slice is the driving source. It looks at what gives rise to the movement that the school is looking at. What is not yet known is written "Not known".
 
-The second slice is the five stages of creation of "[What Is Creation](https://uminomae.github.io/project-design-theory/cs/?lang=en)". "What Is Creation" places the five as follows.
+The second slice is the five stages of creation of "[Exploring Creation](https://uminomae.github.io/project-design-theory/cs/?lang=en)". "Exploring Creation" places the five as follows.
 
 <div class="tablefit cols-2">
 
@@ -100,7 +100,9 @@ This is the view that the same flow from field to bundle is happening within one
 
 ## School by school — definition, common misunderstandings, pjdhiro's impressions, conditions under which it works
 
-<a id="school-by-school--definition-common-misunderstandings-interpretation-from-the-viewpoint-of-love-driven-development-conditions-under-which-it-works"></a>The order is the same as in the table above, which also holds the span of creation and the driving source of each school. For the seven whose school chapters had not yet been written at the time of Mintzberg's 1993 retrospective (environmental, learning, political, entrepreneurial, cognitive, cultural, configuration), Claude has assigned papers close to them.
+<a id="school-by-school--definition-common-misunderstandings-interpretation-from-the-viewpoint-of-love-driven-development-conditions-under-which-it-works"></a>The order is the same as in the table above, which also holds the span of creation and the driving source of each school.
+
+For the seven whose school chapters had not yet been written at the time of Mintzberg's 1993 retrospective (environmental, learning, political, entrepreneurial, cognitive, cultural, configuration), Claude has assigned papers close to them.
 
 ### The environmental school
 
@@ -184,7 +186,7 @@ The president visited a company in France and learned that what women wanted see
 
 Mintzberg (in the 1983 paper co-authored with Waters) writes of this story as an example in which, before the strategy changed, the president's mindset changed first. The president also speaks of there being a period of confusion before one knows what to do. Mintzberg writes that it is important to endure that uncertainty and discomfort.
 
-Seen by the five stages of pjdhiro's "What Is Creation", it can be read that, within one person's mind, the bundle of an old mindset came undone, a vortex swirled amid the fluctuation, and it came together into the bundle of a new mindset.
+Seen by the five stages of pjdhiro's "Exploring Creation", it can be read that, within one person's mind, the bundle of an old mindset came undone, a vortex swirled amid the fluctuation, and it came together into the bundle of a new mindset.
 
 </details>
 
@@ -238,7 +240,7 @@ Steinberg's, a supermarket company in Montreal, began in 1917 as a single grocer
 
 Mintzberg (in the 1983 paper co-authored with Waters) writes of this company as an example in which a way of deciding by one person and a simple organization form a single whole. Mintzberg calls such a grouping a configuration. This grouping lasted until around the time the company began to diversify.
 
-Seen by the five stages of pjdhiro's "What Is Creation", it can be read that the way of deciding, the organization and the business came together into one bundle, and that the bundle was kept for a long time.
+Seen by the five stages of pjdhiro's "Exploring Creation", it can be read that the way of deciding, the organization and the business came together into one bundle, and that the bundle was kept for a long time.
 
 </details>
 
@@ -259,7 +261,7 @@ The paper of 1991 depicted strategic thinking as "seeing", and slices by the dir
 
 <!--REF:Management studies-->
 
-Sources (each checked by reading the text in the copies placed on the author's site, mintzberg.org): Mintzberg (1973) "Strategy-Making in Three Modes", *California Management Review* 16(2):44–53 (the entrepreneurial mode, p. 45; the adaptive mode, p. 46) / Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva (ed.) *The Executive Mind*, Jossey-Bass / Mintzberg (1984) "A Typology of Organizational Structure", in D. Miller & P. Friesen *Organizations: A Quantum View*, Prentice-Hall / Mintzberg (1985) "The Organization as Political Arena", *Journal of Management Studies* 22(2):133–154 / Mintzberg (1991) "Strategic Thinking as 'Seeing'", in J. Näsi (ed.) *Arenas of Strategic Thinking* / Mintzberg (1993) "25 Years Later... The Illusive Strategy", in A.G. Bedeian (ed.) *Management Laureates* Vol. II / Mintzberg (1994) "Rethinking Strategic Planning, Part I and II", *Long Range Planning* 27(3). The blind men and the elephant is from the opening of Mintzberg, Ahlstrand & Lampel (1998) *Strategy Safari* (checked in the publisher's reading sample of the German translation) and Saxe, "The Blind Men and the Elephant" (Wikisource). The five stages of creation follow the top page of "What Is Creation".
+Sources (each checked by reading the text in the copies placed on the author's site, mintzberg.org): Mintzberg (1973) "Strategy-Making in Three Modes", *California Management Review* 16(2):44–53 (the entrepreneurial mode, p. 45; the adaptive mode, p. 46) / Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva (ed.) *The Executive Mind*, Jossey-Bass / Mintzberg (1984) "A Typology of Organizational Structure", in D. Miller & P. Friesen *Organizations: A Quantum View*, Prentice-Hall / Mintzberg (1985) "The Organization as Political Arena", *Journal of Management Studies* 22(2):133–154 / Mintzberg (1991) "Strategic Thinking as 'Seeing'", in J. Näsi (ed.) *Arenas of Strategic Thinking* / Mintzberg (1993) "25 Years Later... The Illusive Strategy", in A.G. Bedeian (ed.) *Management Laureates* Vol. II / Mintzberg (1994) "Rethinking Strategic Planning, Part I and II", *Long Range Planning* 27(3). The blind men and the elephant is from the opening of Mintzberg, Ahlstrand & Lampel (1998) *Strategy Safari* (checked in the publisher's reading sample of the German translation) and Saxe, "The Blind Men and the Elephant" (Wikisource). The five stages of creation follow the top page of "Exploring Creation".
 
 </details>
 

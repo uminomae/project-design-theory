@@ -6,12 +6,13 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 uml-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「UML とは」のページです。UML（Unified Modeling Language）を定義する概念ページ（工事中）。OMG が仕様を出している、システムをモデルとして描く言語。仕様の本文で照らした所だけを置き、ほかは工事中。このサイトへの当てはめは「このサイトを、UML で読む：論の概念と、ファイルと使われ方」が受け持つ。
+この文書は「UML とは」のページです。UML（Unified Modeling Language）を定義する概念ページ（工事中）。OMG が仕様を出している、システムをモデルとして描く言語。仕様の本文で照らした所だけを置き、ほかは工事中。このサイトへの当てはめは「このサイトを、UML につなぐ」が受け持つ。
   文責は Claude。
   ============================================================================
 -->
@@ -39,24 +40,26 @@
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>UML とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/uml.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/uml.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/uml-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
-    <meta name="description" content="UML（Unified Modeling Language）を定義する概念ページ（工事中）。OMG が仕様を出している、システムをモデルとして描く言語。仕様の本文で照らした所だけを置き、ほかは工事中。このサイトへの当てはめは「このサイトを、UML で読む：論の概念と、ファイルと使われ方」が受け持つ。">
+    <meta name="description" content="UML（Unified Modeling Language）を定義する概念ページ（工事中）。OMG が仕様を出している、システムをモデルとして描く言語。仕様の本文で照らした所だけを置き、ほかは工事中。このサイトへの当てはめは「このサイトを、UML につなぐ」が受け持つ。">
     <meta property="og:title" content="UML とは">
-    <meta property="og:description" content="UML（Unified Modeling Language）を定義する概念ページ（工事中）。OMG が仕様を出している、システムをモデルとして描く言語。仕様の本文で照らした所だけを置き、ほかは工事中。このサイトへの当てはめは「このサイトを、UML で読む：論の概念と、ファイルと使われ方」が受け持つ。">
+    <meta property="og:description" content="UML（Unified Modeling Language）を定義する概念ページ（工事中）。OMG が仕様を出している、システムをモデルとして描く言語。仕様の本文で照らした所だけを置き、ほかは工事中。このサイトへの当てはめは「このサイトを、UML につなぐ」が受け持つ。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/uml.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/uml.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「UML」のクラスの箱。性質の名は、描くもの・三つの部分・目的">
+    <meta property="og:image:alt" content="「UML」のクラスの箱。性質の名は、三つの部分・目的・出どころ・借りる版・狙い・広げ方。働きの名は、モデルを描く">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/uml.png">
     <meta name="twitter:title" content="UML とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-17">
-    <meta property="article:modified_time" content="2026-12-23">
+    <meta property="article:modified_time" content="2027-01-02">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -71,14 +74,14 @@
           "@type": "Article",
           "headline": "UML とは",
           "image": "https://uminomae.github.io/project-design-theory/assets/ogp/uml.png",
-          "description": "UML（Unified Modeling Language）を定義する概念ページ（工事中）。OMG が仕様を出している、システムをモデルとして描く言語。仕様の本文で照らした所だけを置き、ほかは工事中。このサイトへの当てはめは「このサイトを、UML で読む：論の概念と、ファイルと使われ方」が受け持つ。",
+          "description": "UML（Unified Modeling Language）を定義する概念ページ（工事中）。OMG が仕様を出している、システムをモデルとして描く言語。仕様の本文で照らした所だけを置き、ほかは工事中。このサイトへの当てはめは「このサイトを、UML につなぐ」が受け持つ。",
           "keywords": "UML, Unified Modeling Language, OMG, モデリング言語, stereotype, 概念ページ, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/uml.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/uml.html",
           "mainEntity": {"@type": "DefinedTerm", "name": "UML", "url": "https://uminomae.github.io/project-design-theory/reader/uml.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-17",
-          "dateModified": "2026-12-23",
+          "dateModified": "2027-01-02",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "UML"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -92,24 +95,28 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="uml.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="uml-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「UML とは」のページです。UML（Unified Modeling Language）を定義する概念ページ（工事中）。OMG が仕様を出している、システムをモデルとして描く言語。仕様の本文で照らした所だけを置き、ほかは工事中。このサイトへの当てはめは「このサイトを、UML で読む：論の概念と、ファイルと使われ方」が受け持つ。</p>
+        <p>これは「UML とは」のページです。UML（Unified Modeling Language）を定義する概念ページ（工事中）。OMG が仕様を出している、システムをモデルとして描く言語。仕様の本文で照らした所だけを置き、ほかは工事中。このサイトへの当てはめは「このサイトを、UML につなぐ」が受け持つ。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-23<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2027-01-02<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/uml/READER-uml.md">GitHub の原稿</a><br>
                 注記：まだ部品の多くが工事中のページです。
             </div>
             <header class="reader-hero">
-                <h1>UML とは <span class="reader-version" data-reader-version="1.032" title="版。直すたびに 0.001 上がります">ver. 1.032</span></h1>
+                <h1>UML とは <span class="reader-version" data-reader-version="1.033" title="版。直すたびに 0.001 上がります">ver. 1.033</span></h1>
                 <p class="reader-subtitle">システムをモデルとして描く言語</p>
             </header>
             <article class="reader-article prose-block">
@@ -124,11 +131,11 @@
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="site-uml.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/site-uml.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、UML で読む：論の概念と、ファイルと使われ方</span><span class="reader-linkcard__sub">このサイトを論の概念のモデルと読み、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-uml.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、UML につなぐ</span><span class="reader-linkcard__sub">このサイトを論の概念のモデルと読み、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-uml.html</span></span>
 </a>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/uml.png" width="1200" height="630" alt="「UML」のクラスの箱。性質の名は、描くもの・三つの部分・目的" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/uml.png" width="1200" height="630" alt="「UML」のクラスの箱。性質の名は、三つの部分・目的・出どころ・借りる版・狙い・広げ方。働きの名は、モデルを描く" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>UML とは、何を決める、どんな言語なのでしょうか。</p>
@@ -138,6 +145,8 @@
 <p>仕様は、この言語を三つの部分で決めています。モデルの語とその組み合わせ方（抽象構文）・一つずつの語の意味（意味論）・人が読む記号と図の描き方（記法）です。目的は、ソフトウェアのシステムの分析・設計・実装や、業務の流れを描く道具を、設計する人と開発する人に渡すことです。</p>
 </div>
 
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">アダプタ「決めて、確かめて、次を決める」 → 素朴なテスト駆動開発</span></p>
+
 <details id="fig-uml-definition-props" data-peek hidden><summary>UMLのクラス図のプロパティ</summary>
 
 <ul>
@@ -146,8 +155,9 @@
 <li>クラス：「UML」</li>
 <li>何の一つか（実例・モデルの層）：「モデルの言語」</li>
 <li>二つの層（試し）：真ん中の箱は一つの物（実例）。つながり・区別・読みの並びは、語と概念の網の層で、下位クラスではない</li>
-<li>性質（属性）：「描くもの」「三つの部分」「目的」「出どころ」「借りる版」「狙い」「広げ方」</li>
-<li>つながり（関連）：「このサイトを、UML で読む」</li>
+<li>性質（属性）：「三つの部分」「目的」「出どころ」「借りる版」「狙い」「広げ方」</li>
+<li>メソッド：「モデルを描く」</li>
+<li>つながり（関連）：「素朴なテスト駆動開発」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
@@ -157,56 +167,60 @@
 <p class="fig-title"><b>UMLのクラス図</b> <a class="info-i" href="#fig-uml-definition-props" aria-label="UMLのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-uml-definition" data-zoom data-zoom-title="UMLのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 676" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に、UML という一つの言語を、モデルの言語の一つ（実例）として描きます（性質：描くもの・三つの部分・目的・出どころ・借りる版・狙い・広げ方）。このサイトの「このサイトを、UML で読む」とのつながりの線があります。">
-<rect width="1440" height="676" fill="#ffffff"/>
-<rect x="650.0" y="110" width="380" height="470" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 761" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「UML」のクラスがあります。「モデルの言語」の実例として描きます。性質は、「三つの部分」（抽象構文・意味論・記法）、「目的」（分析・設計・実装の道具）、「出どころ」（Booch・OMT・OOSE）、「借りる版」（2.5.1 版）、「狙い」（道具どうしのモデルの交換）、「広げ方」（プロファイルと標準の印）です。メソッドは、「モデルを描く」（システムをモデルとして描く）です。つながりの線が、「素朴なテスト駆動開発」（線がルールに合うかを確かめる、テストになる）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="761" fill="#ffffff"/>
+<rect x="650.0" y="110" width="380" height="555" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">UML : モデルの言語</text>
 <line x1="719" y1="162" x2="961" y2="162" stroke="#0f172a" stroke-width="2"/>
 <text x="1030.0" y="100" font-size="15" text-anchor="end" fill="#2e3a6e">モデルの層：一つの物（実例）</text>
-<text x="852" y="604" font-size="15" text-anchor="start" fill="#334155">システムをモデルとして描く言語の一つ</text>
+<text x="852" y="689" font-size="15" text-anchor="start" fill="#334155">システムをモデルとして描く言語の一つ</text>
 <rect x="650.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="725.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
 <text x="725.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="725.0,70 725.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M717.0,94.0 L725.0,110 L733.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="735.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="650.0" y1="178" x2="1030.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#uml-を一旦どう定義するか" aria-label="性質「描くもの」の章へ"><title>性質「描くもの」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="185" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">描くもの = システムのモデル</text>
-</a>
+<rect x="651.5" y="524" width="377" height="34.5" fill="#fff1c2"/>
+<text x="668.0" y="548" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="651.5" y="629" width="377" height="34.5" fill="#fff1c2"/>
+<text x="668.0" y="653" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#uml-を一旦どう定義するか" aria-label="性質「三つの部分」の章へ"><title>性質「三つの部分」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="241" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">三つの部分 = 抽象構文・意味論・記法</text>
+<rect class="uml-link__hit" x="656.0" y="185" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">三つの部分 = 抽象構文・意味論・記法</text>
 </a>
 <a class="uml-link" href="#uml-を一旦どう定義するか" aria-label="性質「目的」の章へ"><title>性質「目的」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="297" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">目的 = 分析・設計・実装の道具</text>
+<rect class="uml-link__hit" x="656.0" y="241" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">目的 = 分析・設計・実装の道具</text>
 </a>
 <a class="uml-link" href="#uml-という語はどこから来たか" aria-label="性質「出どころ」の章へ"><title>性質「出どころ」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="353" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">出どころ = Booch・OMT・OOSE</text>
+<rect class="uml-link__hit" x="656.0" y="297" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">出どころ = Booch・OMT・OOSE</text>
 </a>
 <a class="uml-link" href="#uml-という語はどこから来たか" aria-label="性質「借りる版」の章へ"><title>性質「借りる版」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="409" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">借りる版 = 2.5.1 版</text>
+<rect class="uml-link__hit" x="656.0" y="353" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">借りる版 = 2.5.1 版</text>
 </a>
 <a class="uml-link" href="#なぜuml-という語が切り出されたのか" aria-label="性質「狙い」の章へ"><title>性質「狙い」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="465" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="499" font-size="19" text-anchor="start" fill="#0f172a">狙い = 道具どうしのモデルの交換</text>
+<rect class="uml-link__hit" x="656.0" y="409" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">狙い = 道具どうしのモデルの交換</text>
 </a>
 <a class="uml-link" href="#uml-の陰に隠れる細かな事柄" aria-label="性質「広げ方」の章へ"><title>性質「広げ方」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="521" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="555" font-size="19" text-anchor="start" fill="#0f172a">広げ方 = プロファイルと標準の印</text>
+<rect class="uml-link__hit" x="656.0" y="465" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="499" font-size="19" text-anchor="start" fill="#0f172a">広げ方 = プロファイルと標準の印</text>
+</a>
+<line x1="650.0" y1="560" x2="1030.0" y2="560" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#uml-を一旦どう定義するか" aria-label="メソッド「モデルを描く」の章へ"><title>メソッド「モデルを描く」の章へ</title>
+<rect class="uml-link__hit" x="656.0" y="567" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="601" font-size="19" text-anchor="start" fill="#0f172a">モデルを描く()</text>
 </a>
 <text x="20" y="26" font-size="15" text-anchor="start" fill="#334155">網の層：語と概念のつながり</text>
-<a class="uml-link" href="site-uml.html" aria-label="このサイトを、UML で読むのページへ"><title>このサイトを、UML で読むのページへ</title>
+<a class="uml-link" href="naive-tdd.html" aria-label="素朴なテスト駆動開発のページへ"><title>素朴なテスト駆動開発のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="63.0" font-size="14" text-anchor="middle" fill="#0f172a">このサイトを、UML</text>
-<text class="uml-link__name" x="125.0" y="80.0" font-size="14" text-anchor="middle" fill="#0f172a">で読む</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="16" text-anchor="middle" fill="#0f172a">素朴なテスト駆動開発</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="256" y="44.0" font-size="13" text-anchor="start" fill="#334155">«つながり» 論の概念と、</text>
-<text x="256" y="59.0" font-size="13" text-anchor="start" fill="#334155">ファイルと使われ方を描く</text>
+<text x="256" y="44.0" font-size="13" text-anchor="start" fill="#334155">«つながり» 線がルールに合うかを</text>
+<text x="256" y="59.0" font-size="13" text-anchor="start" fill="#334155">確かめる、テストになる</text>
 <polyline points="650.0,124 476,66.0 230,66.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
@@ -214,10 +228,11 @@
 </a>
 <polyline points="1030.0,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="100" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1030.0,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1030.0,134 1130,134 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 </svg>
 <figcaption>UML を、モデルの言語の一つとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -268,25 +283,96 @@
 <a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
 </div>
 
-<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
 
-<p>🚧 工事中</p>
+<p>🚧 工事中です。<a id="uml-five"></a>UML が、どのように生まれたのかは、まだ書けません。仕様は、三つの方法がもとになったと書いていますが、三つがどうぶつかり、どうまとまったのかは書いていないためです。</p>
 </div></details><details class="sec" id="このサイトの中でuml-は何を描くか" open><summary><h2 class="sec-h2">このサイトの中で、UML は何を描くか</h2></summary><div class="secbody">
 
 
-<div><p>このサイトは、論の概念を UML のクラスで描いています。一つの概念が一つのクラスで、概念ページがそれを形にします。あわせて、サイトと repo を、文書を作って公開するシステムと見て、ファイルの関係・使われ方・ページどうしの関係の三つの面も描いています。repo はシステムを作る場所、公開サイトは動いているシステムです。使う人（Actor）は、読み手・LLM・pjdhiro・Claude です。使う要素と印、一枚ずつのページへの当てはめは「<a href="site-uml.html">このサイトを、UML で読む：論の概念と、ファイルと使われ方</a>」にあります。</p></div>
+<div><p>このサイトは、論の概念を UML のクラスで描いています。一つの概念が一つのクラスで、概念ページがそれを形にします。あわせて、サイトと repo を、文書を作って公開するシステムと見て、ファイルの関係・使われ方・ページどうしの関係の三つの面も描いています。repo はシステムを作る場所、公開サイトは動いているシステムです。使う人（Actor）は、読み手・LLM・pjdhiro・Claude です。使う要素と印、一枚ずつのページへの当てはめは「<a href="site-uml.html">このサイトを、UML につなぐ</a>」にあります。</p></div>
 
+</div></details><details class="sec" id="やり方" open><summary><h2 class="sec-h2">やり方</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>モデルを描く</strong>：システムをモデルとして描く。</li>
+</ul>
+<p>どの順で何をするかは、🚧 工事中です。</p>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中</p>
-<p>他の単語は、<a href="mind-state-words.html">心の状態で誤解される言葉の案内</a>で見られます。</p>
+<p>UMLという語は、心の発達の段階によって、違う向きで受け取られうると推測できます。「UML で描いておいて」という同じ一言が、面倒な決まりの押し付けにも、正しい記法の試験にも、話し合うための下書きの頼みにも聞こえうる、ということです。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述（番号と見出し）</th>
+<th>UMLの受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 だれかに支配され、操られ、だまされるおそれ</a>（p.27）</li></ul></td>
+<td data-label="UMLの受け取られ方（推測）"><ul class="cell-list"><li>UML は、分かる人だけが得をする記号として受け取られるのかもしれない</li><li>描かされる手間のわりに、自分に得が無いと見えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>（p.32）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li></ul></td>
+<td data-label="UMLの受け取られ方（推測）"><ul class="cell-list"><li>UML は、決まりだから描くものとして受け取られるのかもしれない</li><li>図が読めないことは、周りに言い出しにくいのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">16 物事を正しくする</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 専門の知識で際立つ</a>（p.37）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-detail">24 細部に目が向く</a>（p.37）</li></ul></td>
+<td data-label="UMLの受け取られ方（推測）"><ul class="cell-list"><li>UML は、記号を正しく使えるかが問われる、専門の技として受け取られるのかもしれない</li><li>矢印の種類の誤りが、まず目に入るのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-rules">17 理由を添えて規則を曲げる</a>（pp.48–49）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul></td>
+<td data-label="UMLの受け取られ方（推測）"><ul class="cell-list"><li>UML は、設計を伝えて、手戻りを減らすための道具として受け取られるのかもしれない</li><li>役に立つ図だけを描けばよい、と決めるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>（p.57）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">19 何を問題とするかを見定める</a>（p.56）</li></ul></td>
+<td data-label="UMLの受け取られ方（推測）"><ul class="cell-list"><li>UML は、ものの見方の一つとして受け取られるのかもしれない</li><li>箱と線に収まらない人や場の事情が、気になるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-stake">37 誰を関わらせるかを選ぶ</a>（p.66）</li></ul></td>
+<td data-label="UMLの受け取られ方（推測）">UML は、立場の違う人が、同じものを見て話すための仮の足場として受け取られるのかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-maps">17 全体を包む地図を作る</a>（pp.77–78）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dismantle">18 建てたそばから崩す</a>（p.83）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-futile">19 地図で描くことの虚しさ</a>（p.78）</li></ul></td>
+<td data-label="UMLの受け取られ方（推測）"><ul class="cell-list"><li>UML も、世界を箱に切り分ける言葉の一つとして受け取られるのかもしれない</li><li>切り分けたことで見えなくなったものに、目が向くのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-uni-emo-2">9 境の無い所に境を作る</a>（p.88）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">13 源に区別は無い</a>（p.88）</li></ul></td>
+<td data-label="UMLの受け取られ方（推測）">箱と線は、もともと一つのものに、描くあいだだけ付けた境として受け取られるのかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「UML」の受け取られ方の表について</summary>
+
+<p>この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「UML」という語の受け取られ方を推測したものです。</p>
+<p>根拠には、見方の枠・統制と不確かさ・人の見方などの記述を使いました。原典が、UMLという語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。</p>
+<p>推測の列は、同じ行の根拠をUMLに当てた Claude の推測です。原典にこの形の表はありません。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html#msw-word-uml">心の状態で誤解される言葉の目次</a>で見られます。</p>
 </div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 
 
 <p>🚧 工事中</p>
-</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
-<div><p>仕様の本文は、OMG が出している 2.5.1 版の PDF（OMG Document Number: formal/2017-12-05）を手元に置いて照らしました。頁は、仕様に刷られた番号です。標準の印の組は、機械で読める版（StandardProfile.xmi）でも照らしました。要素ごとの定義・拡張の考え・標準の印は、アダプタ「<a href="site-uml.html">このサイトを、UML で読む</a>」から移し、2026-12-18 に PDF の本文で一文ずつ照らし直しました。文責は Claude です。</p></div>
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+<div><p>仕様の本文は、OMG が出している 2.5.1 版の PDF（OMG Document Number: formal/2017-12-05）を手元に置いて照らしました。頁は、仕様に刷られた番号です。標準の印の組は、機械で読める版（StandardProfile.xmi）でも照らしました。要素ごとの定義・拡張の考え・標準の印は、アダプタ「<a href="site-uml.html">このサイトを、UML につなぐ</a>」から移し、2026-12-18 に PDF の本文で一文ずつ照らし直しました。文責は Claude です。</p></div>
 
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <div><ul><li>Object Management Group. Unified Modeling Language, Version 2.5.1. <a href="https://www.omg.org/spec/UML/2.5.1/About-UML">https://www.omg.org/spec/UML/2.5.1/About-UML</a></li><li>Object Management Group (2017). OMG Unified Modeling Language (OMG UML), Version 2.5.1. OMG Document Number: formal/2017-12-05. <a href="https://www.omg.org/spec/UML/2.5.1/PDF">https://www.omg.org/spec/UML/2.5.1/PDF</a></li><li>Object Management Group. UML（機械で読める版）. <a href="https://www.omg.org/spec/UML/20161101/UML.xmi">https://www.omg.org/spec/UML/20161101/UML.xmi</a></li><li>Object Management Group. UML StandardProfile（機械で読める版）. <a href="https://www.omg.org/spec/UML/20161101/StandardProfile.xmi">https://www.omg.org/spec/UML/20161101/StandardProfile.xmi</a></li></ul></div>
@@ -294,8 +380,8 @@
             </article>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
-                <a href="site-architecture.html">ページの種類の案内</a> ・
-                <a href="site-uml.html">このサイトを、UML で読む：論の概念と、ファイルと使われ方</a> ・
+                <a href="site-architecture.html">ページの種類の目次</a> ・
+                <a href="site-uml.html">このサイトを、UML につなぐ</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>
         </div>

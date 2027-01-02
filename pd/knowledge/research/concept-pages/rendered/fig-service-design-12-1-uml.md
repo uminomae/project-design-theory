@@ -3,7 +3,7 @@
 - 図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの
 - ページの種類（ナレッジタイプ）：やり方（proc）
 - クラス：「サービス設計12箇条」
-- 操作：「1. 自分の側に気づき、利用者の側に立つ」「2. 知っていることと、推測を分ける」「3. まだ入れていない利用者を足す」「4. 推測を、ありうることに広げて、見に行く」「5. 課題に名前を付けて、確かめてもらう」
+- 操作：「1. 自分の側に気づき、利用者の側に立つ」「2. 知っていることと、推測を分ける」「3. まだ入れていない利用者を足す」「4. ほかにありうることも並べて、見に行く」「5. 課題に名前を付けて、確かめてもらう」
 - 行う人：「サービスを作る人」
 - 順に渡すもの：「二つの側からの推測」→「推測の一覧」→「利用者の一覧」→「ありうることの幅」→「名前の付いた課題」。一巡：違うと言われた、知らない人が出た
 - 読み取り元：operations の印と、章・表
@@ -14,7 +14,7 @@
 <p class="fig-title"><b>第1条を実際にやる手順の図</b> <a class="info-i" href="#fig-service-design-12-1-uml-props" aria-label="第1条を実際にやる手順の図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-service-design-12-1-uml" data-zoom data-zoom-title="第1条を実際にやる手順の図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 840" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="サービス設計12箇条の箱の中に、第1条の手順が順に並ぶ図。知っていることと、推測を分ける・まだ入れていない利用者を足す・推測を、ありうることに広げて、見に行く・課題に名前を付けて、確かめてもらう。知らない人や、違う困りごとが出たら、一つめに戻る。行う人は、サービスを作る人。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 840" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="サービス設計12箇条の箱の中に、第1条の手順が順に並ぶ図。知っていることと、推測を分ける・まだ入れていない利用者を足す・ほかにありうることも並べて、見に行く・課題に名前を付けて、確かめてもらう。知らない人や、違う困りごとが出たら、一つめに戻る。行う人は、サービスを作る人。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <g transform="translate(0 130)">
 <rect x="20" y="16" width="860" height="678" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -58,11 +58,11 @@
 <text x="367.5" y="376.8" font-size="18" text-anchor="middle" fill="#0f172a">利用者の</text>
 <text x="367.5" y="400.2" font-size="18" text-anchor="middle" fill="#0f172a">一覧</text>
 <path d="M415.5,382 H435.5 M426.5,376 L435.5,382 L426.5,388" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="#4-推測をありうることに広げて見に行く" aria-label="「4. 推測を、ありうることに広げて、見に行く」の章へ"><title>「4. 推測を、ありうることに広げて、見に行く」の章へ</title>
+<a class="uml-link" href="#4-ほかにありうることも並べて見に行く" aria-label="「4. ほかにありうることも並べて、見に行く」の章へ"><title>「4. ほかにありうることも並べて、見に行く」の章へ</title>
 <rect x="437.5" y="323.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text class="uml-link__name" x="524.8" y="366.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4. 推測を、</text>
-<text class="uml-link__name" x="524.8" y="388.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">ありうることに広げ</text>
-<text class="uml-link__name" x="524.8" y="410.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">て、見に行く()</text>
+<text class="uml-link__name" x="524.8" y="367.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">4.</text>
+<text class="uml-link__name" x="524.8" y="387.8" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">ほかにありうることも</text>
+<text class="uml-link__name" x="524.8" y="408.6" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">並べて、見に行く()</text>
 </a>
 <path d="M612.0,382 H632.0 M623.0,376 L632.0,382 L623.0,388" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="634.0" y="350.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
@@ -91,5 +91,5 @@
 <path d="M450.0,120 V144 M444.0,133 L450.0,144 L456.0,133" fill="none" stroke="#0f766e" stroke-width="1.6"/>
 <text x="464.0" y="139.0" font-size="15" fill="#0f766e">行う</text>
 </svg>
-<figcaption>第1条の手順。5 のあとは、企画の案を考える検討に渡します（手順の節から描いた図）</figcaption>
+<figcaption>第1条の手順。5 のあとは、企画の検討に渡します（手順の節から描いた図）</figcaption>
 </figure>

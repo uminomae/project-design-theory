@@ -57,7 +57,7 @@ A paper by researchers at OpenAI and elsewhere (Kalai et al. 2025)<sup class="re
 
 ### What this page calls an AI sounding board
 
-<a id="kb-what"></a>Even so, to build a theory of project design, this site has gathered theories from psychology, management, physics and elsewhere through a sounding board with AI.
+<a id="kb-what"></a>Even so, to build a theory of [project design](../reader/what-is-project-design-en.html), this site has gathered theories from psychology, management, physics and elsewhere through a sounding board with AI.
 
 On this page, an AI sounding board means throwing a question at an AI, taking what comes back, and throwing the next question, again and again. Its use is less in polishing text than in researching and coming to know things.
 
@@ -77,17 +77,17 @@ So why can an AI that makes mistakes be used for research?
 
 ### Do not derive a conclusion from one theory
 
-Each of [the blind men in the parable](../reader/blind-men-elephant.html) (in Japanese; under construction) is not wrong about the part he touched. Yet each is wrong somewhere, in saying that the whole elephant has that shape. Theories and AI answers are seen in the same way.
+Each of [the blind men in the parable](../reader/blind-men-elephant-en.html) is not wrong about the part he touched. Yet each is wrong somewhere, in saying that the whole elephant has that shape. Theories and AI answers are seen in the same way.
 
 Seen this way, a miss in an AI's answer is not in itself a reason to throw the answer away. One does not decide on one answer; one lines it up with other sides and looks.
 
-An example of actually lining up theories from many fields in this way is the "[Research history](../cs/reader/research-history.html)" of What Is Creation (in Japanese).
+An example of actually lining up theories from many fields in this way is the "[How the Research Has Gone: Where the Five Stages of Creation Came From, and How They Have Been Examined](../cs/reader/research-history-en.html)" of Exploring Creation.
 
 ### Papers too are placed as scaffolding for viewpoints
 
 <a id="kb-papers"></a>A sounding board with AI brings back many related papers and studies. This site's readers cite a great many of them. pjdhiro says this about what they are placed there for.
 
-<strong>pjdhiro's view (translated by Claude):</strong> I refer to various papers, but not for argument; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.
+<strong>pjdhiro's view (translated by Claude):</strong> I refer to various papers, but not to prove a claim; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.
 
 ("[How the collaboration with AI proceeds](ai-collab-en.html)")
 
@@ -105,7 +105,13 @@ The same view is used to split checks. This site's reviews of its readers keep t
 
 Because several sides are layered, this page expects the point indicated not to move much even when one side misses (this has not been checked).
 
-The way of choosing distant sides and pointing to one point between them, likened to factor analysis in statistics, is set out on another page: "[What is shedding light from three axes?](../reader/three-axes.html)" (in Japanese).
+The way of choosing distant sides and pointing to one point between them is set out on another page.
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/three-axes-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Illuminating with Three Axes?</span><span class="reader-linkcard__sub">A way of shedding light from three views far from one another, and pointing to the place where they pull on each other. Factor analysis in statistics is used as the analogy.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/three-axes-en.html</span></span>
+</a>
+</div>
 
 ## What to do with what misses
 
@@ -120,13 +126,13 @@ The way of choosing distant sides and pointing to one point between them, likene
 Put in other terms, it corresponds to the following two.
 
 - **In the language of LLMs**: a framework with no grounding in the originals is a hallucination. This is the work of checking it against an outside source of information, the cited sources.
-- **In information-processing terms**: it is close to input validation, matching imported data against the master ledger and discarding records the ledger does not have.
+- **In [information-processing](../reader/information-processing-en.html) terms**: it is close to input validation, matching imported data against the master ledger and discarding records the ledger does not have.
 
 On this site too, there is a case of removing frameworks with plausible names.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/love-trajectory.html#lt-cut" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable: cutting back what AI had inflated against the originals (in Japanese)</span><span class="reader-linkcard__sub">How frameworks such as "five pillars" and "a four-layer model" were checked against the originals and removed.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html#lt-cut</span></span>
+<a class="reader-linkcard glow-link" href="../reader/love-trajectory-en.html#lt-cut">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable: cutting back what AI had inflated against the originals</span><span class="reader-linkcard__sub">How frameworks such as "five pillars" and "a four-layer model" were checked against the originals and removed.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory-en.html#lt-cut</span></span>
 </a>
 </div>
 
@@ -187,11 +193,11 @@ Students in the plain-AI arm often used it by asking for answers and copying the
 
 Even so, the students in that arm did not perceive that they had done worse or learned less.
 
-In the tutor-AI arm, this drop largely disappeared (a table that sets this beside other studies is in "[Is the comprehension debt piled up since long ago settled by AI?](../reader/comprehension-debt.html#cd-ai-evidence)", in Japanese).
+In the tutor-AI arm, this drop largely disappeared (a table that sets this beside other studies is in "[Is the comprehension debt piled up since long ago settled by AI?](../reader/comprehension-debt-en.html#cd-ai-evidence)").
 
 This paragraph is Claude's reading. A confident, specific answer may satisfy the wish to seize an answer quickly, before the problem is solved. Taking the feeling of being settled for having solved the problem may stop you short of checking what missed.
 
-The tendency to accept an AI's answer without checking it is also looked at in the concept page "[What is cognitive surrender](../reader/cognitive-surrender.html)" (under construction, in Japanese).
+The tendency to accept an AI's answer without checking it is also looked at in the concept page "[What Is Cognitive Surrender?](../reader/cognitive-surrender-en.html)" (under construction).
 
 ### How to take it that AI makes mistakes
 
@@ -201,11 +207,11 @@ The tendency to accept an AI's answer without checking it is also looked at in t
 
 One thing to watch for, though: an AI tends to return a confident, specific answer even when it does not know. The way on this page takes an AI's answers too, like answers from people or social media, as one side of the elephant.
 
-People do not check all the knowledge they use by themselves; they take it in by trusting those who pass it on. This is looked at, together with how research has put it, in a concept page (under construction, in Japanese).
+People do not check all the knowledge they use by themselves; they take it in by trusting those who pass it on. This is looked at, together with how research has put it, in a concept page (under construction).
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/knowledge-trust.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Trust in Knowledge (in Japanese)</span><span class="reader-linkcard__sub">For when you look again at whom what you have understood rests on trusting.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/knowledge-trust.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/knowledge-trust-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Trust in Knowledge?</span><span class="reader-linkcard__sub">For when you look again at whom what you have understood rests on trusting.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/knowledge-trust-en.html</span></span>
 </a>
 </div>
 
@@ -213,13 +219,13 @@ People do not check all the knowledge they use by themselves; they take it in by
 
 <!--OPEN-->
 
-<a id="kb-cue"></a>When what comes back from the sounding board differs from what you expected, it is not necessarily the AI's error. Sato 2026, "Vibe to Code"<sup class="reader-ref"><a href="#kb-ref-7">[7]</a></sup>, is a paper that studied experienced designers working while instructing a generative AI in Japanese. It writes that such deviations are not necessarily failures and can work as cues. It observed that when the mood or tone was off, people often looked again at their own words, asking what they had meant.
+<a id="kb-cue"></a>When what comes back from the sounding board differs from what you expected, it is not necessarily the AI's error. Sato 2026, "Vibe to Code"<sup class="reader-ref"><a href="#kb-ref-7">[7]</a></sup>, is a paper that studied five experienced designers working while instructing a generative AI in Japanese. It writes that such deviations are not necessarily failures and can work as cues. It observed that when the mood or tone was off, people often (7 times out of 10) looked again at their own words, asking what they had meant. The paper notes that this is a descriptive tendency from which causation cannot be claimed.
 
 What else the paper says (its view of AI as a "probabilistic mirror", and how the experienced designers behaved) is in the fold below.
 
 <details><summary>What else the paper says</summary>
 
-The paper also calls AI a "probabilistic mirror". The AI does not empathize and guess; it takes the words as they are and returns something, so the user is made to face the vagueness of their own words.
+The paper also calls AI a "probabilistic mirror". The AI does not [empathize](../reader/empathy-en.html) and guess; it takes the words as they are and returns something, so the user is made to face the vagueness of their own words.
 
 The experienced designers, after narrowing down to details, deliberately went back to vague words to search again, and even when they had the AI put forward options, they kept the deciding on their own side.
 
@@ -227,11 +233,11 @@ The experienced designers, after narrowing down to details, deliberately went ba
 
 In research too, when an answer comes back differing from what you expected, it can be a cue to look again at whether the words of your question were enough. But what the paper observed was design work, and this is a different kind of gap from a factual miss.
 
-A reading that sets this beside how this site is made is on another page (in Japanese).
+A reading that sets this beside how this site is made is on another page.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/vibe-to-code.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">pjdhiro's way, set beside Vibe to Code (in Japanese)</span><span class="reader-linkcard__sub">Six overlaps, such as using gaps as cues, moving between vague and concrete words, and keeping the decision on the human side.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/vibe-to-code.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/vibe-to-code-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">pjdhiro's Way, Set Beside Vibe to Code</span><span class="reader-linkcard__sub">Six overlaps, such as using gaps as cues, moving between vague and concrete words, and keeping the decision on the human side.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html</span></span>
 </a>
 </div>
 
@@ -247,19 +253,19 @@ What follows is Claude's reading of this site's material: the conditions for thi
 - **Do not just copy**: in Bastani et al. 2025<sup class="reader-ref"><a href="#kb-ref-6">[6]</a></sup>, even with an AI that solved only about half the problems correctly, the arm that got by copying answers scored lower on the exam taken without AI. Answers that include misses serve as scaffolding when they are used as material for thinking again oneself.
 - **The point indicated is one side too**: the one point indicated by layering is also one side of the elephant. If a theory against it is found, it wavers.
 - **Keep the path to the originals open**: readers can tell what misses apart only when they can follow the sources to the originals.
-- **Have the meanings of words aligned**: in Sato 2026<sup class="reader-ref"><a href="#kb-ref-7">[7]</a></sup>, for the one participant whose basic concepts of the task were not aligned with the AI's, the mirror did not work. When the conversation does not mesh, it seems necessary to align the meanings of the words first.
-
-## How this way of working may be read at each stage
-
-<!--OPEN-->
-
-🚧 Under construction.
+- **Have the meanings of words aligned**: in Sato 2026<sup class="reader-ref"><a href="#kb-ref-7">[7]</a></sup>, for the one participant whose basic concepts of the task were not aligned with the AI's, the mirror did not work. When the conversation does not mesh, it seems necessary to align the meanings of the words first ("[When a conversation does not mesh, aligning what the words mean first](../reader/vibe-to-code-en.html#vc-align)").
 
 ## When an AI uses this page
 
 <!--OPEN-->
 
-<a id="kb-ai"></a>This page can also be given to an AI to use. For example, you might hand this page's URL or manuscript to Claude or ChatGPT and have it act as a sounding board for your research. What the AI should keep to when it does is drawn from the main text and listed in the fold below.
+<a id="kb-ai"></a>This page can also be given to an AI to use. <a class="info-i" href="#kb-ai-howto" aria-label="About having an AI read this page"></a>
+
+<details id="kb-ai-howto" data-peek hidden><summary>Having an AI read this page</summary>
+
+For example, you might hand this page's URL or manuscript to Claude or ChatGPT and have it act as a sounding board for your research. What the AI should keep to when it does is drawn from the main text and listed in the fold below.
+
+</details>
 
 <details><summary>What the AI should keep to</summary>
 
@@ -269,7 +275,7 @@ What follows is Claude's reading of this site's material: the conditions for thi
 - When you gather theories from many fields and look for a common shape
 - When you handle an AI's answers across a range too wide to check in full
 
-#### Do not fold it into one
+#### Do not merge them into one
 
 - Do not derive a conclusion from one theory or one answer. Line up several sides
 - Do not push theories from different contexts into one average. Keep the differences between sides, and the directions in which they pull, as they are
@@ -296,17 +302,17 @@ What follows is Claude's reading of this site's material: the conditions for thi
 <a id="kb-links"></a>This page is cut out from the following pages.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../cs/reader/research-history.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Research History: Where the Five Stages of Creation Came From, and How They Have Been Examined (in Japanese)</span><span class="reader-linkcard__sub">How theories from 30 fields were gathered with AI, lined up as sides, and checked again against the original sources.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs/reader/research-history.html</span></span>
+<a class="reader-linkcard glow-link" href="../cs/reader/research-history-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Research Has Gone: Where the Five Stages of Creation Came From, and How They Have Been Examined</span><span class="reader-linkcard__sub">How theories from 30 fields were gathered with AI, lined up as sides, and checked again against the original sources.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs/reader/research-history-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-collab-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</span><span class="reader-linkcard__sub">The 60 percent scaffolding, how papers are placed, and making gaps in judgment into an evaluation set.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="../reader/love-trajectory.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable (in Japanese)</span><span class="reader-linkcard__sub">The record of a year of cutting back what AI had inflated against the originals, and rewriting it in plain words.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/love-trajectory-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable</span><span class="reader-linkcard__sub">The record of a year of cutting back what AI had inflated against the originals, and rewriting it in plain words.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="../reader/about.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">About this site (in Japanese)</span><span class="reader-linkcard__sub">How to load the site's manuscripts into an AI as a knowledge base.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/about-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">About This Site: Contents</span><span class="reader-linkcard__sub">How to load the site's manuscripts into an AI as a knowledge base.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about-en.html</span></span>
 </a>
 </div>
 
@@ -314,7 +320,7 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html?cat=ai-kabeuchi">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">Notes on how pjdhiro and an AI (Claude) have worked together in the project of building the site for the theory of project design. Filter them by category, search them, and sort them.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html?cat=ai-kabeuchi</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: Contents</span><span class="reader-linkcard__sub">Notes on how pjdhiro and an AI (Claude) have worked together in the project of building the site for the theory of project design. Filter them by category, search them, and sort them.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html?cat=ai-kabeuchi</span></span>
 </a>
 </div>
 
@@ -332,6 +338,6 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 - <a id="kb-ref-4"></a>[4] Suzuki, K., & Sakurai, S. (2003). The construction, reliability and validity of a Japanese Need for Closure Scale. The Japanese Journal of Psychology, 74(3), 270–275, in Japanese ([DOI](https://doi.org/10.4992/jjpsy.74.270); [full text on J-STAGE](https://www.jstage.jst.go.jp/article/jjpsy1926/74/3/74_3_270/_pdf); the definition on p.270, translated by Claude: "the desire for a firm answer to a problem, and a dislike of ambiguity"; this definition cites Kruglanski and Webster 1996)
 - <a id="kb-ref-5"></a>[5] Roets, A., & Van Hiel, A. (2011). Item selection and validation of a brief, 15-item version of the Need for Closure Scale. Personality and Individual Differences, 50(1), 90–94 ([DOI](https://doi.org/10.1016/j.paid.2010.09.004); text checked in the [Wayback Machine copy](https://web.archive.org/web/20170922094220/https://biblio.ugent.be/publication/1255265/file/6753166.pdf) of the author's version held in Ghent University's repository: p.4 of the author's version,  "the urgency tendency refers to the inclination to ‘seize’ on closure quickly whereas the permanence tendency refers to the desire to maintain or ‘freeze’ on closure. Both tendencies serve to avoid the aversive lack of closure", "NFC may be temporarily increased by situational manipulations (e.g., noise or time pressure)")
 - <a id="kb-ref-6"></a>[6] Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122(26), e2422633122 ([DOI](https://doi.org/10.1073/pnas.2422633122); text checked in the [full text on PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/): the introduction's "students often use GPT Base as a “crutch” by asking for and copying solutions", the abstract's "students actually perform worse than those who never had access (17% reduction in grades for GPT Base)", and, in the results' "Student Perception" paragraph, "they did not perceive that they performed worse or learned less"; in the "Experimental Design" paragraphs, "The study took place at a large high school in Turkey", "We conducted four 90-min sessions for about fifty 9th, 10th, and 11th-grade classes, comprising nearly 1,000 students", "We assigned each classroom to one of three treatment arms—control, GPT Base, and GPT Tutor"; and in "Potential Mechanism: Asking for Solutions", "GPT Base gives a correct answer only 51% of the time on average")
-- <a id="kb-ref-7"></a>[7] Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv ([DOI](https://doi.org/10.51094/jxiv.5731); pages and checking in "[pjdhiro's way, set beside Vibe to Code](../reader/vibe-to-code.html#vc-paper)", in Japanese)
+- <a id="kb-ref-7"></a>[7] Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv ([DOI](https://doi.org/10.51094/jxiv.5731); pages and checking in "[pjdhiro's way, set beside Vibe to Code](../reader/vibe-to-code-en.html#vc-paper)")
 
 </details>

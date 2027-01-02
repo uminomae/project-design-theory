@@ -6,12 +6,13 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 capacity-after-ai-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「AI の時代に、差になるスキルは何か」のページです（工事中）。道具の歴史（移動・文字・印刷・計算機・検索）で、道具が引き受けた量と、人の差が移った先を並べ、AI で身体・思考・心のどの量が差になるかを考える。今の答えは、受け止める側の量、とくに受容。歴史の事実は出典の畳みの資料で確かめたものだけで、見立てはこのページの仮説。pjdhiro の言葉は「pjdhiro の問い：」「pjdhiro の見方：」で引用。文責は Claude。
+この文書は「AI の時代に、差になるスキルは何か」のページです（工事中）。差になりそうなスキルとして、判断力と、それを支える七つの力（問う・確かめる・手放して組み直す・受容・抱えておく・立て直す・その場に身を置く）を冒頭に挙げる。第一部は、道具の歴史（移動・文字・印刷・計算機・検索）からの類推。第二部は、AI で変わる身体・思考・心の量。「ここまでのまとめ」で、受容が鍵かもしれないことと、受容が次の判断を直すことを挙げる。歴史の事実は出典の畳みの資料で確かめたものだけで、見立てはこのページの仮説。pjdhiro の言葉は「pjdhiro の問い：」「pjdhiro の見方：」で引用。文責は Claude。
   歴史の事実は出典の畳みの資料で確かめたもの。そこからの見立てはこのページの仮説。
   pjdhiro 本人の言葉は「pjdhiro の問い：」「pjdhiro の見方：」で引用。
   文責は Claude。
@@ -38,14 +39,16 @@
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="own-lib">
     <meta name="pd-dita-type" content="pdInquiry">
-    <meta name="pd-dita-note" content="読む：pdInquiry：「量で差がつく、とはどういうことか」で pjdhiro の問いを立て、道具の歴史・思考量で知られた人・身体と思考と心の量と答えを組み直し、「鍵は受容か」に至る。pdGuideMap：「この問いに関わる、このサイトのページ」。内側の topic：「この問いに関わる、このサイトのページ」を内側の pdGuideMap">
+    <meta name="pd-dita-note" content="読む：pdInquiry：冒頭と「差になるスキルを、一つずつ見る」で答え（判断力と七つの力）を先に置き、「量で差がつく、とはどういうことか」で pjdhiro の問いを立て、道具の歴史・思考量で知られた人・身体と思考と心の量を経て、「ここまでのまとめ」で一覧にして答える。pdGuideMap：「この問いに関わる、このサイトのページ」。内側の topic：「この問いに関わる、このサイトのページ」を内側の pdGuideMap">
     <title>AI の時代に、差になるスキルは何か | Project Design</title>
     <meta name="robots" content="noindex">
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/capacity-after-ai.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/capacity-after-ai.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/capacity-after-ai-en.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="道具が新しくなるたびに、人が担っていた量の一つを道具が引き受け、差になるスキルも移ってきたように見える（移動・記憶・書き写し・計算・検索）。AI が文章や推論の下書きを引き受け、確かめられずに通ってきた正解めいたものが照らされる中で、身体・思考・心のどの量が差になるのかを考える読み物。今の答えは、照らされたものを受け止める量、とくに自分の誤りを受け容れる量（受容）。注意は思考の手前にあるのかも見る。関わるページ（脆弱性から全体を知る・防衛機制・自我の発達段階・不安・止観）へリンクする。">
+    <meta name="description" content="AI の時代に差になりそうなスキルとして、判断力と、それを支える七つの力（問う・確かめる・手放して組み直す・受容・抱えておく・立て直す・その場に身を置く）を挙げ、過去の道具の変化（移動・記憶・書き写し・計算・検索）から類推した道すじをたどる読み物。道具が量を引き受けるたびに、差は何を選ぶかへ移ってきたように見える。AI で確かめる手間が下がると、自分の誤りも見えやすくなる。誤りを受け容れることが、次の判断を直す鍵になるのではないかと考える。">
     <meta property="og:title" content="AI の時代に、差になるスキルは何か">
-    <meta property="og:description" content="道具が新しくなるたびに、人が担っていた量の一つを道具が引き受け、差になるスキルも移ってきたように見える（移動・記憶・書き写し・計算・検索）。AI が文章や推論の下書きを引き受け、確かめられずに通ってきた正解めいたものが照らされる中で、身体・思考・心のどの量が差になるのかを考える読み物。今の答えは、照らされたものを受け止める量、とくに自分の誤りを受け容れる量（受容）。注意は思考の手前にあるのかも見る。関わるページ（脆弱性から全体を知る・防衛機制・自我の発達段階・不安・止観）へリンクする。">
+    <meta property="og:description" content="AI の時代に差になりそうなスキルとして、判断力と、それを支える七つの力（問う・確かめる・手放して組み直す・受容・抱えておく・立て直す・その場に身を置く）を挙げ、過去の道具の変化（移動・記憶・書き写し・計算・検索）から類推した道すじをたどる読み物。道具が量を引き受けるたびに、差は何を選ぶかへ移ってきたように見える。AI で確かめる手間が下がると、自分の誤りも見えやすくなる。誤りを受け容れることが、次の判断を直す鍵になるのではないかと考える。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/capacity-after-ai.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
@@ -67,15 +70,15 @@
         {
           "@type": "Article",
           "headline": "AI の時代に、差になるスキルは何か",
-          "description": "道具が新しくなるたびに、人が担っていた量の一つを道具が引き受け、差になるスキルも移ってきたように見える（移動・記憶・書き写し・計算・検索）。AI が文章や推論の下書きを引き受け、確かめられずに通ってきた正解めいたものが照らされる中で、身体・思考・心のどの量が差になるのかを考える読み物。今の答えは、照らされたものを受け止める量、とくに自分の誤りを受け容れる量（受容）。注意は思考の手前にあるのかも見る。関わるページ（脆弱性から全体を知る・防衛機制・自我の発達段階・不安・止観）へリンクする。",
-          "keywords": "AI, スキル, 道具の歴史, 身体, 思考, 心, 受容, 防衛機制, パイドロス, 注意の経済, 印刷と宗教改革, プロジェクトデザイン論",
+          "description": "AI の時代に差になりそうなスキルとして、判断力と、それを支える七つの力（問う・確かめる・手放して組み直す・受容・抱えておく・立て直す・その場に身を置く）を挙げ、過去の道具の変化（移動・記憶・書き写し・計算・検索）から類推した道すじをたどる読み物。道具が量を引き受けるたびに、差は何を選ぶかへ移ってきたように見える。AI で確かめる手間が下がると、自分の誤りも見えやすくなる。誤りを受け容れることが、次の判断を直す鍵になるのではないかと考える。",
+          "keywords": "AI, スキル, 判断力, 道具の歴史, 身体, 思考, 心, 受容, 防衛機制, パイドロス, 注意の経済, 印刷と宗教改革, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/capacity-after-ai.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/capacity-after-ai.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-25",
           "dateModified": "<!--UPDATED-->",
           "creativeWorkStatus": "Draft",
-          "about": [{"@type": "Thing", "name": "AI と人の能力"}, {"@type": "Thing", "name": "道具の歴史"}, {"@type": "Thing", "name": "受容"}],
+          "about": [{"@type": "Thing", "name": "AI と人の能力"}, {"@type": "Thing", "name": "道具の歴史"}, {"@type": "Thing", "name": "判断力"}, {"@type": "Thing", "name": "受容"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方の言葉"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -88,11 +91,15 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="capacity-after-ai.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="capacity-after-ai-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「AI の時代に、差になるスキルは何か」のページです（工事中）。道具の歴史（移動・文字・印刷・計算機・検索）で、道具が引き受けた量と、人の差が移った先を並べ、AI で身体・思考・心のどの量が差になるかを考える。今の答えは、受け止める側の量、とくに受容。歴史の事実は出典の畳みの資料で確かめたものだけで、見立てはこのページの仮説。pjdhiro の言葉は「pjdhiro の問い：」「pjdhiro の見方：」で引用。文責は Claude。</p>
+        <p>これは「AI の時代に、差になるスキルは何か」のページです（工事中）。差になりそうなスキルとして、判断力と、それを支える七つの力（問う・確かめる・手放して組み直す・受容・抱えておく・立て直す・その場に身を置く）を冒頭に挙げる。第一部は、道具の歴史（移動・文字・印刷・計算機・検索）からの類推。第二部は、AI で変わる身体・思考・心の量。「ここまでのまとめ」で、受容が鍵かもしれないことと、受容が次の判断を直すことを挙げる。歴史の事実は出典の畳みの資料で確かめたものだけで、見立てはこのページの仮説。pjdhiro の言葉は「pjdhiro の問い：」「pjdhiro の見方：」で引用。文責は Claude。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -105,7 +112,7 @@
             </div>
             <header class="reader-hero">
                 <h1>AI の時代に、差になるスキルは何か</h1>
-                <p class="reader-subtitle">身体・思考・心の量と、道具の歴史から</p>
+                <p class="reader-subtitle">判断力と、それを支える七つの力</p>
             </header>
             <article class="reader-article prose-block">
 <!--BODY-->

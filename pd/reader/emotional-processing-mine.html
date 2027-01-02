@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中＝noindex。概念ページ「感情処理とは」とは別の、やり方のページ（#282・2026-12-23）
+  - 英語版 emotional-processing-mine-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="robots" content="noindex">
     <title>感情処理のプロセス | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="湧いた感情を受け止めて渡すまでを、構造の順序として見ます。入力（整える、気づく、相手から受け取る）、処理（分けて知る、受け容れて抱える、消化する）、出力（渡す、溜まる・漏れる）の三つの枠に分け、止観のような行動が、構造のどこに当たるかを別に見ます。流れは pjdhiro の論です。消化と渡すことには、工事中の所があります。">
     <meta property="og:title" content="感情処理のプロセス">
@@ -57,7 +60,7 @@
     <meta name="twitter:description" content="湧いた感情を受け止めて渡すまでを、構造の順序として見ます。入力（整える、気づく、相手から受け取る）、処理（分けて知る、受け容れて抱える、消化する）、出力（渡す、溜まる・漏れる）の三つの枠に分け、止観のような行動が、構造のどこに当たるかを別に見ます。流れは pjdhiro の論です。消化と渡すことには、工事中の所があります。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-23">
-    <meta property="article:modified_time" content="2026-12-26">
+    <meta property="article:modified_time" content="2026-12-28">
     <meta name="pd-page-subject" content="pjdhiro-method">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -86,7 +89,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-23",
-          "dateModified": "2026-12-26",
+          "dateModified": "2026-12-28",
           "creativeWorkStatus": "Draft",
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -99,6 +102,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="emotional-processing-mine.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="emotional-processing-mine-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -110,24 +117,25 @@
         <div class="reader-wrap">
             <div class="draft-banner">
                 <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
-                <b>この記事は AI（Claude Opus 5.6）が調査し、執筆しています。</b>最終更新：2026-12-26<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、執筆しています。</b>最終更新：2026-12-28<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/emotional-processing-mine/READER-emotional-processing-mine.md">GitHub の原稿</a><br>
                 注記：消化することと渡すことの一部と、段階ごとの読まれ方の章は、まだ工事中です。
             </div>
             <header class="reader-hero">
-                <h1>感情処理のプロセス <span class="reader-version" data-reader-version="1.011" title="版。直すたびに 0.001 上がります">ver. 1.011</span></h1>
+                <h1>感情処理のプロセス <span class="reader-version" data-reader-version="1.012" title="版。直すたびに 0.001 上がります">ver. 1.012</span></h1>
                 <p class="reader-subtitle">湧いた感情を受け止めて渡すまでを、構造で見る</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="epm-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、湧いた感情を受け止めて渡すまでを、行動の手順としてでなく、構造の順序として見ます。流れは pjdhiro の論で、Claude が並べました。</p>
+<p>このページは、pjdhiro の論を Claude が並べ、湧いた感情を受け止めて渡すまでを、行動の手順としてでなく、構造の順序として見ています。</p>
 <p>問い：湧いた感情を受け止めて渡すまでに、心の中では、どんなことが、どんな順序で起きているのでしょうか。</p>
-<p>今のところの答え：入力・処理・出力の三つの枠に、整えることから、渡すこと、溜まったり漏れたりすることまでを置きます。止観のような行動は、この構造のいくつもの所にまたがります。</p>
+<p>今のところの答え：整えることから渡すこと、溜まったり漏れたりすることまでが、入力・処理・出力の三つの枠に並び、止観のような行動はそのいくつもの所にまたがります。</p>
 <p>骨格：構造の順序を枠ごとに見てから、人のする行動が、構造のどこに当たるかを見ます。</p>
 </div>
 
+<figure class="reader-og"><img src="../assets/ogp/emotional-processing-mine.png" width="1200" height="630" alt="「感情処理のプロセス」。二つの群を、一本の線が渡る図" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>湧いた感情を受け止めて渡すまでに、心の中では、どんなことが、どんな順序で起きているのでしょうか。</p>
@@ -197,9 +205,10 @@
 <text class="uml-link__name" x="40" y="597" font-size="15" fill="#0f172a">受容とは</text>
 <path transform="translate(310 572) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="acceptance-names.html" aria-label="「受容と呼ばれるものを、深さで読み替える」のページへ"><title>「受容と呼ばれるものを、深さで読み替える」のページへ</title>
+<a class="uml-link" href="acceptance-names.html" aria-label="「受容と呼ばれるものを、深さのグラデーションにつなぐ」のページへ"><title>「受容と呼ばれるものを、深さのグラデーションにつなぐ」のページへ</title>
 <rect x="30" y="622" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="651" font-size="13" fill="#0f172a">受容と呼ばれるものを、深さで読み替える</text>
+<text class="uml-link__name" x="40" y="642" font-size="13" fill="#0f172a">受容と呼ばれるものを、</text>
+<text class="uml-link__name" x="40" y="658" font-size="13" fill="#0f172a">深さのグラデーションにつなぐ</text>
 <path transform="translate(310 626) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <a class="uml-link" href="anxiety.html" aria-label="「不安とは」のページへ"><title>「不安とは」のページへ</title>
@@ -491,7 +500,7 @@
 </tr>
 <tr>
 <td data-label="起きること">弱さや悪さも、在るものとして受け容れる</td>
-<td data-label="概念"><a href="acceptance.html">受容とは</a>・<a href="self-acceptance.html">自己受容とは</a>・<a href="acceptance-names.html">受容と呼ばれるものを、深さで読み替える</a></td>
+<td data-label="概念"><a href="acceptance.html">受容とは</a>・<a href="self-acceptance.html">自己受容とは</a>・<a href="acceptance-names.html">受容と呼ばれるものを、深さのグラデーションにつなぐ</a></td>
 </tr>
 <tr>
 <td data-label="起きること">分からなさや不快を、抱えたままでいる</td>

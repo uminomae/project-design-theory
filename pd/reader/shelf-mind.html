@@ -6,12 +6,13 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 並べたページの多くが工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 shelf-mind-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  この文書は「心の動きの案内」です。モジュールの題と一行の説明を並べただけのページで、本文の主張はありません。一行の説明は、各ページの冒頭から Claude が書きました。
+  この文書は「心の動きの目次」です。モジュールの題と一行の説明を並べただけのページで、本文の主張はありません。一行の説明は、各ページの冒頭から Claude が書きました。
   文責は Claude。
   ============================================================================
 -->
@@ -38,25 +39,27 @@
     <meta name="pd-dita-type" content="pdGuideMap">
     <meta name="pd-dita-note" content="読む：心の動きのページを四つの節に並べ、一行の説明で案内する">
     <meta name="robots" content="noindex">
-    <title>心の動きの案内 | Project Design</title>
+    <title>心の動きの目次 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/shelf-mind.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/shelf-mind.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/shelf-mind-en.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="心の動きを一つずつ見るモジュールの並び。安心とは・心理的防衛機制とは・不安とは・心理的安全性とは・赦しと救いとは・共感とは・内発的動機とは。心の育ちと性格（自我の発達段階とは・自我の発達段階と心理的防衛機制を、海の像で読む・ものの見方の広さスクリーナー・性格とは）は自我の案内へ、考えることと能力のモジュールは能力の案内へ。">
-    <meta property="og:title" content="心の動きの案内">
-    <meta property="og:description" content="心の動きを一つずつ見るモジュールの並び。安心とは・心理的防衛機制とは・不安とは・心理的安全性とは・赦しと救いとは・共感とは・内発的動機とは。心の育ちと性格（自我の発達段階とは・自我の発達段階と心理的防衛機制を、海の像で読む・ものの見方の広さスクリーナー・性格とは）は自我の案内へ、考えることと能力のモジュールは能力の案内へ。">
+    <meta name="description" content="心の動きを一つずつ見るモジュールの並び。安心とは・心理的防衛機制とは・不安とは・心理的安全性とは・赦しと救いとは・共感とは・内発的動機とは。心の育ちと性格（自我の発達段階とは・自我の発達段階と心理的防衛機制を、海の像につなぐ・ものの見方の広さスクリーナー・性格とは）は自我の目次へ、考えることと能力のモジュールは能力の目次へ。">
+    <meta property="og:title" content="心の動きの目次">
+    <meta property="og:description" content="心の動きを一つずつ見るモジュールの並び。安心とは・心理的防衛機制とは・不安とは・心理的安全性とは・赦しと救いとは・共感とは・内発的動機とは。心の育ちと性格（自我の発達段階とは・自我の発達段階と心理的防衛機制を、海の像につなぐ・ものの見方の広さスクリーナー・性格とは）は自我の目次へ、考えることと能力のモジュールは能力の目次へ。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/shelf-mind.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/shelf-mind.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「心の動きの案内」。二つの群を、分かれる線がつなぐ図">
+    <meta property="og:image:alt" content="「心の動きの目次」。二つの群を、分かれる線がつなぐ図">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/shelf-mind.png">
-    <meta name="twitter:title" content="心の動きの案内">
+    <meta name="twitter:title" content="心の動きの目次">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-19">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2027-01-01">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -69,15 +72,15 @@
       "@graph": [
         {
           "@type": "CollectionPage",
-          "headline": "心の動きの案内",
-          "description": "心の動きを一つずつ見るモジュールの並び。安心とは・心理的防衛機制とは・不安とは・心理的安全性とは・赦しと救いとは・共感とは・内発的動機とは。心の育ちと性格（自我の発達段階とは・自我の発達段階と心理的防衛機制を、海の像で読む・ものの見方の広さスクリーナー・性格とは）は自我の案内へ、考えることと能力のモジュールは能力の案内へ。",
+          "headline": "心の動きの目次",
+          "description": "心の動きを一つずつ見るモジュールの並び。安心とは・心理的防衛機制とは・不安とは・心理的安全性とは・赦しと救いとは・共感とは・内発的動機とは。心の育ちと性格（自我の発達段階とは・自我の発達段階と心理的防衛機制を、海の像につなぐ・ものの見方の広さスクリーナー・性格とは）は自我の目次へ、考えることと能力のモジュールは能力の目次へ。",
           "keywords": "心の動き, モジュール, 安心, 防衛機制, 不安, 心理的安全性, 赦し, 救い, 自我の発達段階, 性格, 共感, 内発的動機, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-19",
-          "dateModified": "2026-12-28",
-                    "about": [{"@type": "Thing", "name": "心の動きの案内"}],
+          "dateModified": "2027-01-01",
+                    "about": [{"@type": "Thing", "name": "心の動きの目次"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -90,23 +93,27 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="shelf-mind.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="shelf-mind-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「心の動きの案内」です。心の動きを一つずつ見るモジュールの並び。安心とは・心理的防衛機制とは・不安とは・心理的安全性とは・赦しと救いとは・共感とは・内発的動機とは。心の育ちと性格（自我の発達段階とは・自我の発達段階と心理的防衛機制を、海の像で読む・ものの見方の広さスクリーナー・性格とは）は自我の案内へ、考えることと能力のモジュールは能力の案内へ。</p>
+        <p>これは「心の動きの目次」です。心の動きを一つずつ見るモジュールの並び。安心とは・心理的防衛機制とは・不安とは・心理的安全性とは・赦しと救いとは・共感とは・内発的動機とは。心の育ちと性格（自我の発達段階とは・自我の発達段階と心理的防衛機制を、海の像につなぐ・ものの見方の広さスクリーナー・性格とは）は自我の目次へ、考えることと能力のモジュールは能力の目次へ。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>モジュールを並べたページです。並べ方と一行の説明は AI（Claude Opus 5.5 ほか）が書いています。</b>最終更新：2026-12-28<br>
+                <b>モジュールを並べたページです。並べ方と一行の説明は AI（Claude Opus 5.5 ほか）が書いています。</b>最終更新：2027-01-01<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/blob/13860dd2c62ab687117d5e320c07e89e7f951a7c/pd/knowledge/research/reader-shelves/READER-shelf-mind.md">ver. 1.046</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/reader-shelves/READER-shelf-mind.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>心の動きの案内 <span class="reader-version" data-reader-version="1.071" title="版。直すたびに 0.001 上がります">ver. 1.071</span></h1>
+                <h1>心の動きの目次 <span class="reader-version" data-reader-version="1.072" title="版。直すたびに 0.001 上がります">ver. 1.072</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="sm-gist"><span class="reader-lead__label">ざっくりいうと</span>
@@ -114,12 +121,13 @@
 <p>骨格：不安と安心と心の守りから始め、人による違いと育ち、人とのあいだと動くこと、考えることと能力へと進みます。</p>
 </div>
 
+<figure class="reader-og"><img src="../assets/ogp/shelf-mind.png" width="1200" height="630" alt="「心の動きの目次」。二つの群を、分かれる線がつなぐ図" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>心は、何に反応し、どう自分を守り、どう動くのでしょうか。</p>
 
 <p>並べたページの多くは、<a href="love-driven-dev.html">Love駆動開発と呼びたいもの</a>の章から呼んでいます。一つずつ、単独で読めます。</p>
-<p>ほかの並びは、<a href="shelf-self.html">自我の案内</a>・<a href="abilities.html">能力の案内</a>・<a href="shelf-love.html">Love と駆動源の案内</a>・<a href="shelf-number.html">数と回転の案内</a>・<a href="shelf-org.html">経営学と金融の案内</a>・<a href="shelf-ai-society.html">AI 社会の諸問題の案内</a>・<a href="shelf-translations.html">原典の日本語訳の案内</a>です。</p>
+<p>ほかの並びは、<a href="shelf-self.html">自我の目次</a>・<a href="abilities.html">能力の目次</a>・<a href="shelf-love.html">Love と駆動源の目次</a>・<a href="shelf-number.html">数と回転の目次</a>・<a href="shelf-org.html">経営学と金融の目次</a>・<a href="shelf-ai-society.html">AI 社会の諸問題の目次</a>・<a href="shelf-translations.html">原典の日本語訳の目次</a>です。</p>
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="不安と安心心の守り" open><summary><h2 class="sec-h2">不安と安心、心の守り</h2></summary><div class="secbody">
 
@@ -137,7 +145,12 @@
 <li><a href="anshin.html">安心とは</a>（工事中）：安心という語を、禅・浄土・日常語での来歴から、行政の報告書・社会心理学での使い方までたどり、後半では安心にあたる心理学の概念と比べます。</li>
 <li><a href="trust.html">信頼とは</a>（工事中）：信頼という語が、分野ごとにどう定義されてきたかを、原典で並べて見ます。</li>
 <li><a href="negative-capability.html">ネガティブ・ケイパビリティとは</a>（工事中）：分からないことを、分からないまま置いておける力に名前を付けた、詩人キーツの手紙を見ます。</li>
-<li><a href="holding.html">抱持とは</a>（工事中）：違和感やわからなさを、すぐに答えにせず、問いのまま持ち続けることと、それを支えるものを見ます。</li>
+<li><a href="lack.html">欠けとは</a>（工事中）：何が足りないのかを言えないまま感じる「欠け」を、一つの文で定めずに、いくつもの言い方を面として並べます。</li>
+<li><a href="holding.html">抱持とは</a>（工事中）：抱持（いだき持つこと）という語を、辞書の説明と、心理学の近い論で見ます。
+<ul>
+<li><a href="holding-names.html">抱持を、「〇〇の抱持」につなぐ</a>（工事中）：違和感・わからなさ・自他・湧いた感情の、四つの抱持に、仮の名を付けて読み分けます。</li>
+<li><a href="holding-guide.html">抱持の目次</a>（工事中）：いま抱えているものから、読むページを選びます。</li>
+</ul></li>
 <li><a href="unconscious.html">無意識とは</a>（工事中）：心の働きのうち、意識に上らずに動いている側を、フロイトとユングの論文と、夢の体験・研究で見ます。</li>
 <li><a href="shadow.html">シャドーとは</a>（工事中）：自分では気づいていない自分の側を、ユングが影（シャドー）と呼んだ語として、英訳の原典と成人の発達の研究で読めるところから見ます。</li>
 <li><a href="defense-mechanisms.html">心理的防衛機制とは</a>（工事中）：心が自分を守る動きを、何から守るのかと、どう守るのかで見ます。
@@ -155,20 +168,27 @@
 </div></details><details class="sec" id="人による違いと育ち" open><summary><h2 class="sec-h2">人による違いと、育ち</h2></summary><div class="secbody">
 
 
-<p>心の育ちと、人による違い（自我の発達段階とは・自我の発達段階と心理的防衛機制を、海の像で読む・自我の発達段階とは：人類や社会に、発達段階はあるのか・ものの見方の広さスクリーナー・性格とは）は、<a href="shelf-self.html">自我の案内</a>に並べています。</p>
+<p>心の育ちと、人による違い（自我の発達段階とは・自我の発達段階と心理的防衛機制を、海の像につなぐ・自我の発達段階とは：人類や社会に、発達段階はあるのか・ものの見方の広さスクリーナー・性格とは）は、<a href="shelf-self.html">自我の目次</a>に並べています。</p>
 </div></details><details class="sec" id="人とのあいだと動くこと" open><summary><h2 class="sec-h2">人とのあいだと、動くこと</h2></summary><div class="secbody">
 
 
 <ul>
-<li><a href="empathy.html">共感とは</a>（工事中）：狭い共感と広い共感、情動伝染・心の理論・同情などを、原典の定義で並べます。</li>
-<li><a href="state-loop-guide.html">心の状態遷移の案内</a>（工事中）：同じ人の応じ方が変わるわけを、言葉の意味・事例・書き表す手順のどれから読むかを案内しています。</li>
+<li><a href="empathy.html">共感とは</a>（工事中）：狭い共感と広い共感、情動伝染・心の理論・同情などを、原典の定義で並べます。
+<ul>
+<li><a href="empathy-names.html">共感を、「溶け込んで、抱持する共感」につなぐ</a>（工事中）：相手の気持ちに深く溶け込みながら、自分と相手の境もはっきりしている共感を、六本の線で見ます。</li>
+<li><a href="empathy-holding.html">「溶け込んで、抱持する共感」とは</a>（工事中）：その共感が何でできているかを、「共感」のプロパティごとに見ます。</li>
+<li><a href="empathy-holding-howto.html">「溶け込んで、抱持する共感」のやり方</a>（工事中）：溶け込んでいるかを確かめ、だれのものかを疑い、決まらないものを持ち続ける、五つの手順の案です。</li>
+<li><a href="empathy-guide.html">共感の目次</a>（工事中）：共感かどうか迷う場面や、知りたいことから、読むページを選びます。</li>
+</ul></li>
+<li><a href="just-feeling.html">ただ感じるとは</a>（工事中）：湧いている感じに、名前も判断も足さず、変えようともせずに、そのまま感じていることを、原典の言い方と並べて見ます。</li>
+<li><a href="state-loop-guide.html">恐れと囚われの状態遷移モデルの目次</a>（工事中）：同じ人の応じ方が変わるわけを、言葉の意味・事例・書き表す手順のどれから読むかを案内しています。</li>
 <li><a href="intrinsic-motivation.html">内発的動機とは</a>（工事中）：内発的動機のよくある誤解を一つずつ取り上げ、原典の定義と、Love駆動開発の見方で見ます。</li>
 </ul>
 </div></details><details class="sec" id="考えること能力" open><summary><h2 class="sec-h2">考えること、能力</h2></summary><div class="secbody">
 
 
 <ul>
-<li><a href="abilities.html">能力の案内</a>（工事中）：思考とは・頭脳の能力の案内・能力とは：新しく注目されている能力・メタ認知とはなど、「考える」ことと能力に関わるモジュールは、能力とはの下に並べています。</li>
+<li><a href="abilities.html">能力の目次</a>（工事中）：思考とは・頭脳の能力の目次・能力とは：新しく注目されている能力・メタ認知とはなど、「考える」ことと能力に関わるモジュールは、能力とはの下に並べています。</li>
 <li><a href="creation-framework.html">創造の現状分析フレームワークとは</a>（随時更新中）：物事が生まれる動きを、場・波・縁・渦・束という五つの語で見る、pjdhiro の思考の枠組みを解説します。</li>
 </ul>
 </div></details>

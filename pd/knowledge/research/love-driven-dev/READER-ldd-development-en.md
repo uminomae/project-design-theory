@@ -1,5 +1,5 @@
 ---
-title: Love-Driven Development: How It Sees Development
+title: Love-Driven Development: Connecting the Word “Development” to This Theory
 issue: #277
 status: English edition of READER-ldd-development.md, translated by Claude (2026-12-23) from the Japanese version 1.005. Where the chapters already had an English translation in READER-love-driven-dev-en.md, that wording is used. The UML marks and the figure that connects the two views stay on the Japanese page only. Links to pages without an English edition go to the same chapter of the English reader where there is one, and otherwise to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-23
@@ -17,14 +17,14 @@ date: 2026-12-23
 <p class="reader-lead"><span class="reader-lead__label">Question</span>The words "business development" suggest the act of intentionally starting a business and moving it along as one wishes. Does development really proceed that way?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>The sequence of envisioning, planning and executing is a description that takes out, from what is happening, the parts people can consciously engage with. This page calls development the whole, including the processes not written in that sequence.</p>
+<p>The sequence of conceiving, planning and executing is a description that takes out, from what is happening, the parts people can consciously engage with. This page calls development the whole, including the processes not written in that sequence.</p>
 </div>
 
 ## Lining up two kinds of "development" at three places
 
 <!--OPEN-->
 
-The meaning of the word itself is looked at in the concept page "[What is development?](development.html)" (in Japanese). Here, "development" in the dictionary and the development of Love-Driven Development are lined up at the same three places.
+The meaning of the word itself is looked at in the concept page "[What Is Development?](development-en.html)". Here, "development" in the dictionary and the development of Love-Driven Development are lined up at the same three places.
 
 <div class="tablefit ks-stack">
 
@@ -59,7 +59,7 @@ Lined up like this, "business development" may have the aspect of being a name f
 
 What Mintzberg and Waters followed were the strategies of organizations. The range pjdhiro points to with the word development is not limited to organizations; it extends to change within one person, to families, and to the movements of society.
 
-The sequence of envisioning, planning and executing is a description that takes out, from what is happening, the parts people can consciously engage with. In the same time that sequence proceeds, processes not written in the sequence also proceed. Among them are things that have not yet happened: what will likely happen, and what may happen.
+The sequence of conceiving, planning and executing is a description that takes out, from what is happening, the parts people can consciously engage with. In the same time that sequence proceeds, processes not written in the sequence also proceed. Among them are things that have not yet happened: what will likely happen, and what may happen.
 
 ## In Love-Driven Development, one also stands on the side of being developed
 
@@ -75,7 +75,9 @@ This page includes in development both what is moved along intentionally and wha
 
 The "development" of this page places the driving source in what I want to call Love, and places people inside that field. Moving things along intentionally is included both in the dictionary's "development" and in this page's. The difference is whether one sees the part moved along intentionally as the whole of development, or as a part people have been able to take out of the whole.
 
-### How broad is development as this page uses it?
+## How broad is development as this page uses it?
+
+<!--OPEN-->
 
 <a id="ldd-development-scope"></a>The breadth of development as this page uses it is laid out in six: who, what, when, where, why and how.
 
@@ -85,7 +87,7 @@ The "development" of this page places the driving source in what I want to call 
 |---|---|
 | What | Not limited to businesses and products. Organizations, the projects of life and family, and oneself too |
 | Who | One person, a group of people, or society. Even the people making something sometimes cannot tell whether they are making it or it is arising from what surrounds them |
-| When | Neither its beginning nor its end is settled as one. Since before the vision is put into words. Beneath envisioning, planning and executing while they go on. Also toward what will likely happen and what may happen |
+| When | Neither its beginning nor its end is settled as one. Since before the vision is put into words. Beneath conceiving, planning and executing while they go on. Also toward what will likely happen and what may happen |
 | Where | In the workplace, at home, in communities and society. Between people, and within oneself |
 | Why | The question is the driving source. "Love-Driven Development: What I Want to Call Love" answered that it may be what I want to call Love ([That is the driving source of projects](ldd-love-en.html#ldd-conclusion)) |
 | How | It may be moved along intentionally, or grow and change without intention. It proceeds by procedures that can be written in words and numbers. It also proceeds by what one does unconsciously, what is tacit, what is irrational, by feelings and motivation, and by readiness of mind. Force majeure and events not well understood also pile up. It also proceeds by dealing with what cannot be known ahead (dealing with uncertainty) |
@@ -100,7 +102,7 @@ After reading this section, pjdhiro posed this question.
 
 <a id="ldd-grow-age"></a><strong>pjdhiro's view (translated by Claude):</strong> To begin with, have we been able to grow intentionally? All the time since we were born. Even as adults, we learn from raising children, learn from customers' complaints, and keep growing without intending to, and then age without wanting to.
 
-The body receives signals, feelings move, relationships between people change, and the field fluctuates. pjdhiro sees force majeure and events not well understood piling up there too. In the chapter "[Fine points in the shadow of Love-Driven Development](ldd-concept-en.html#ldd-four)" of "Definition of Love-Driven Development", it is written that something invisible keeps moving beneath the vision even after it is put into words.
+The body receives signals, feelings move, relationships between people change, and the field fluctuates. pjdhiro sees force majeure and events not well understood piling up there too. In the chapter "[Fine points in the shadow of Love-Driven Development](ldd-concept-en.html#ldd-four-sides)" of "Definition of Love-Driven Development", it is written that something invisible keeps moving beneath the vision even after it is put into words.
 
 </details>
 
@@ -108,15 +110,15 @@ The body receives signals, feelings move, relationships between people change, a
 
 <!--OPEN-->
 
-<a id="ldd-development-shadow"></a>The places that tend to spill out of the sequence of envisioning, planning and executing are looked at in three parts.
+<a id="ldd-development-shadow"></a>The places that tend to spill out of the sequence of conceiving, planning and executing are looked at in three parts.
 
 ### When does development begin, and when does it end?
 
-The sequence of envisioning, planning and executing can be given a beginning and an end. Setting deadlines and drawing divisions lets one check progress. But those divisions are cut out by people from what is happening and attached to it. Processes not written in the sequence begin before the divisions and continue after them.
+The sequence of conceiving, planning and executing can be given a beginning and an end. Setting deadlines and drawing divisions lets one check progress. But those divisions are cut out by people from what is happening and attached to it. Processes not written in the sequence begin before the divisions and continue after them.
 
 The beginning is in most cases seen afterward. As seen in "[What begins to move before a vision is put into words](ldd-concept-en.html#ldc-before)" of "Definition of Love-Driven Development", dots may connect looking back, as if preparation within one person had already begun. The field may fluctuate first, and one may start moving riding it.
 
-The end is not settled as one either. "What Is Creation" places the bundle as a gathering that remains as a new form as vortices influence one another, and writes that it in turn becomes the next field. pjdhiro, too, sees the bundle as having both aspects: completion or deliverables, and, as a direction or gathering, supporting the next field. pjdhiro also sees that a collision may not reach binding: one side may win, or things may return to the field and wait for the next opposition.
+The end is not settled as one either. "Exploring Creation" places the bundle as a gathering that remains as a new form as vortices influence one another, and writes that it in turn becomes the next field. pjdhiro, too, sees the bundle as having both aspects: completion or deliverables, and, as a direction or gathering, supporting the next field. pjdhiro also sees that a collision may not reach binding: one side may win, or things may return to the field and wait for the next opposition.
 
 Coming undone, drifting apart and going back are also included in development on this page.
 
@@ -134,7 +136,7 @@ For this stance, pjdhiro named one word to apply.
 
 <a id="ldd-taisho"></a><strong>pjdhiro's view (translated by Claude):</strong> On this, I think the word *taisho* (dealing with things) might be good. For now.
 
-Dealing with things is not directed only at what has already happened. pjdhiro sees envisioning as something done including not only what is happening but also what will likely happen and what may happen, and calls dealing with what has not yet happened dealing with uncertainty.
+Dealing with things is not directed only at what has already happened. pjdhiro sees conceiving as something done including not only what is happening but also what will likely happen and what may happen, and calls dealing with what has not yet happened dealing with uncertainty.
 
 ### In the projects of life and family too
 
@@ -156,7 +158,7 @@ About this placement, pjdhiro pointed out that the image of the word plan cannot
 
 <a id="ldd-plan-word"></a><strong>pjdhiro's view (translated by Claude):</strong> Whether "a plan with a beginning, an end and a goal" refers to the ideal when tackling something for the first time, or to a routine one has done for years — I think the term plan has something psychological in it. Wanting to control the environment, wanting to put responsibility somewhere, wanting agreement. What everyone was faintly aware of, PMBOK 7 brought in line with reality as predictive and adaptive. There must have been people for whom that was inconvenient. To give an analogy, in the project called life, how does each of us think about the significance of making plans? Some of us think they're unreliable, and for others, wishing it would be so becomes energy.
 
-On this page, people are both subjects of action and one vortex swirling within events. The divisions differ too. A project in general has a set beginning and end. In this page's table, neither the beginning nor the end of development is settled as one. In the five stages of "[What Is Creation](https://uminomae.github.io/project-design-theory/cs/)", the bundle becomes the next field again, and may return to the field without reaching integration. What Is Creation writes the five stages as the process by which beings come into being, not limited to human ideas or skills but including matter, phenomena and the mind.
+On this page, people are both subjects of action and one vortex swirling within events. The divisions differ too. A project in general has a set beginning and end. In this page's table, neither the beginning nor the end of development is settled as one. In the five stages of "[Exploring Creation](https://uminomae.github.io/project-design-theory/cs/)", the bundle becomes the next field again, and may return to the field without reaching integration. Exploring Creation writes the five stages as the process by which beings come into being, not limited to human ideas or skills but including matter, phenomena and the mind.
 
 </details>
 
@@ -180,7 +182,7 @@ Within the name "Love-Driven Development", the driving source is [what I want to
 
 <!--OPEN-->
 
-This page moves and rearranges the passages on how Love-Driven Development sees development, from the chapter "What does development point to?" in Part 7 of the reader "What I Want to Call Love-Driven Development β". In the English edition, the passages on dictionaries and strategy research remain in the original reader; in Japanese they are in the concept page "[What is development?](development.html)" (in Japanese).
+This page moves and rearranges the passages on how Love-Driven Development sees development, from the chapter "What does development point to?" in Part 6 of the reader "What I Want to Call Love-Driven Development β". The passages on dictionaries, on the history of the word and on strategy research were moved to the concept page "[What Is Development?](development-en.html)".
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="love-driven-dev-en.html">

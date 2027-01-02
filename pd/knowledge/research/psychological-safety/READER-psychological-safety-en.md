@@ -50,9 +50,9 @@ This chapter also looks at stages of psychological safety: the four stages set o
 
 For the side of the person who receives the term, there are descriptions of stages of ego development. Cook-Greuter described, stage by stage, what looks most threatening (the main fear) and how people protect themselves against it (defense). For some stages she also wrote about the kinds of organization people are drawn to.
 
-Each stage's anxiety and fear and its defenses are listed in <a href="stage-descriptions.html#stage-features" data-peek-remote>Stage features</a> (in Japanese). From these and from the descriptions of organizations, the next table infers how "Let's raise psychological safety" tends to sound.
+Each stage's anxiety and fear and its defenses are listed in <a href="stage-descriptions-en.html#stage-features" data-peek-remote>Stage features</a>. From these and from the descriptions of organizations, the next table infers how "Let's raise psychological safety" tends to sound.
 
-<a id="ps-stage-table"></a>The stages in the table below (Self-protective, Conformist, Expert…) are [stages of adult ego development](developmental-stages.html) (in Japanese). The same call to "raise psychological safety" may reach people as a request for different kinds of protection, depending on the stage of development of the person who hears it.
+<a id="ps-stage-table"></a>The stages in the table below (Self-protective, Conformist, Expert…) are [stages of adult ego development](developmental-stages-en.html). The same call to "raise psychological safety" may reach people as a request for different kinds of protection, depending on the stage of development of the person who hears it.
 
 <!--WORD-TABLE:psychological-safety-en-->
 
@@ -68,7 +68,7 @@ Cook-Greuter writes that, so that the stage names are not read as a ranking in w
 
 People are not fixed at one stage either. Nobody is 100% at one stage, and in the sentence-completion test she uses, a person's responses are said to span at least three stages (p.5). People may also fall back to earlier stages under stress, or because of life circumstances and environment (pp.5, 7).
 
-Stages are written about in more detail in [What Are Stages of Ego Development](developmental-stages.html) (in Japanese).
+Stages are written about in more detail in [What Are Stages of Ego Development](developmental-stages-en.html).
 
 Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) (checked in the text. pp.2, 4, 5, 6, 7, 9–10. Page numbers are those printed in the paper)
 
@@ -76,7 +76,7 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http:/
 
 Cook-Greuter also writes that how people relate to concepts such as power, time and love looks different at each stage. The inference column of the table above applies this to psychological safety.
 
-Stages and defenses do not line up on a single line. Cook-Greuter writes that the later the stage, the less need there is for defensive moves. She also writes that narcissistic tendencies appear at every stage. The stages in Stage features are arranged as differences in what looks threatening. The table of each stage's threats and defenses read from the side of Love-Driven Development is in the chapter of the same name in [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-stages).
+Stages and defenses do not line up on a single line. Cook-Greuter writes that the later the stage, the less need there is for defensive moves. She also writes that narcissistic tendencies appear at every stage. The stages in Stage features are arranged as differences in what looks threatening. The table of each stage's threats and defenses read from the side of Love-Driven Development is in the chapter of the same name in [What I Want to Call Love-Driven Development](developmental-stages-en.html#ldd-stages).
 
 Sources: Cook-Greuter, S. R. (2013). [*Nine Levels of Increasing Embrace in Ego Development*](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) (prepublication version; checked in the text) pp.9–10, 27, 34, 39–40, 49–50, 53, 58, 71–72, 84–85
 
@@ -120,7 +120,7 @@ The people who make and push measures and rules are also at some stage. The tabl
 
 <!--WORD-TABLE:psychological-safety-en-policy-->
 
-Other words can be seen in [How words are misread depending on the state of mind](mind-state-words.html#msw-word-psychological-safety) (in Japanese).
+Other words can be seen in [How words are misread depending on the state of mind](mind-state-words-en.html#msw-word-psychological-safety).
 
 At the Conformist stage, rules are something to follow without question, and things are divided into right and wrong. At the Expert stage, one's own way looks like the only right way. Whichever of these stages the people pushing a measure are at, the measure can be read as tending to take the shape of a single "right answer." At the Pluralist stage the direction reverses: every view is to be treated as equal. In groups that give everyone's voice an equal opportunity, Cook-Greuter writes, this can go so far that no one dares to take the lead and decide.
 
@@ -164,13 +164,13 @@ The term "psychological safety" was used by Rogers, of client-centered therapy, 
 
 ### 1995: Schein looks back on Lewin
 
-In 1995, in a paper looking back on Lewin's theory, Schein writes that he built his own theory of change on the foundation of Lewin's "unfreezing, changing, and refreezing" model. These three words are Schein's phrasing; in Lewin's original they were unfreezing, moving and freezing. When Schein studied the attitude change of military and civilian prisoners held by the Chinese Communists around the time of the Korean War, he says, this model became the foundation for explaining the deep changes that had occurred in the prisoners. According to Schein, many of the forces that stop change are individual psychological defenses or group norms. He writes that only after decades of encounters with resistance to change did he grasp what this meant, and that he then began to turn to cognitive psychology's studies of perceptual defense, to psychoanalysis and the Tavistock work dealing with denial, splitting and projection, and to Argyris's research on defensive routines. Schein unpacked the unfreezing step into three processes and placed psychological safety as one of them. The three processes are receiving disconfirming information, the arousal of survival anxiety or guilt (the feeling that unless we change we will fail to meet our needs or goals), and the creation of psychological safety. Without enough psychological safety, Schein writes, the information is denied or defended against in other ways, and no change occurs. The denial, splitting and projection that Schein lists are what psychoanalysis has called defense mechanisms, and they also appear in the table on the page [What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛の種類と水準) (in Japanese). The pair of learning anxiety and psychological safety is looked at later, in the chapter <a href="#how-has-the-literature-on-psychological-safety-written-about-anxiety-and-embarrassment">How has the literature on psychological safety written about anxiety and embarrassment?</a>, through a paper on organizational culture from the same year.
+In 1995, in a paper looking back on Lewin's theory, Schein writes that he built his own theory of change on the foundation of Lewin's "unfreezing, changing, and refreezing" model. These three words are Schein's phrasing; in Lewin's original they were unfreezing, moving and freezing. When Schein studied the attitude change of military and civilian prisoners held by the Chinese Communists around the time of the Korean War, he says, this model became the foundation for explaining the deep changes that had occurred in the prisoners. According to Schein, many of the forces that stop change are individual psychological defenses or group norms. He writes that only after decades of encounters with resistance to change did he grasp what this meant, and that he then began to turn to cognitive psychology's studies of perceptual defense, to psychoanalysis and the Tavistock work dealing with denial, splitting and projection, and to Argyris's research on defensive routines. Schein unpacked the unfreezing step into three processes and placed psychological safety as one of them. The three processes are receiving disconfirming information, the arousal of survival anxiety or guilt (the feeling that unless we change we will fail to meet our needs or goals), and the creation of psychological safety. Without enough psychological safety, Schein writes, the information is denied or defended against in other ways, and no change occurs. The denial, splitting and projection that Schein lists are what psychoanalysis has called defense mechanisms, and they also appear in the table on the page [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#kinds-and-levels-of-defense). The pair of learning anxiety and psychological safety is looked at later, in the chapter <a href="#how-has-the-literature-on-psychological-safety-written-about-anxiety-and-embarrassment">How has the literature on psychological safety written about anxiety and embarrassment?</a>, through a paper on organizational culture from the same year.
 
 Schein also introduces the view that an equilibrium is moved more easily by removing the forces that restrain change than by adding forces that push for it. If many of the restraining forces are psychological defenses, removing them has to do with defenses loosening (Claude's reading). pjdhiro reads reducing threat, and removing barriers to change, from the side of psychological defense as follows.
 
 <strong>pjdhiro's view (translated by Claude):</strong> Reducing threat is a state where psychological defense mechanisms aren't triggered; barriers to change means giving up psychological defense mechanisms and accepting reality. I think this has been reported a lot in counseling practice, by Shinya Nitta, Rogers and others. The methods and the difficulties.
 
-The methods and difficulties, on the counseling side, of the process in which defenses loosen and reality is accepted are looked at in the chapter "Going back to defense, or keeping on facing it" of [What Is Anxiety](anxiety.html#守りに戻るか向き合い続けるか) (in Japanese).
+The methods and difficulties, on the counseling side, of the process in which defenses loosen and reality is accepted are looked at in the chapter "Going back to defense, or keeping on facing it" of [What Is Anxiety](anxiety-en.html#going-back-to-protection-or-going-on-facing-it).
 
 pjdhiro sees the line of thought above, about disconfirming information and psychological safety, as also answering a question Shinya Nitta raised: "Are expectations bad?" Schein had written that information that disconfirms expectations becomes an entrance to change when there is enough psychological safety, and turns toward denial and defense when there is not. Nitta's question, and how people act after their expectations are disappointed, are looked at in the chapter "How do expectation and trust differ?" of [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-expect).
 
@@ -200,7 +200,7 @@ pjdhiro places this shame anxiety inside a wider view.
 
 <strong>pjdhiro's view (translated by Claude):</strong> The aspect of defense against anxiety is important. I put forward one viewpoint within it, the anxiety called shame anxiety, but to put it comprehensively, it's defense against anxiety. That's what a state without psychological safety is.
 
-In Part 2, following this view, we look at a state without psychological safety as a state of the movement of protecting the mind from anxiety (defense). Anxiety itself is looked at on the page [What Is Anxiety](anxiety.html) (in Japanese), starting from Shinya Nitta's definition, as a back-and-forth between anxiety and defense.
+In Part 2, following this view, we look at a state without psychological safety as a state of the movement of protecting the mind from anxiety (defense). Anxiety itself is looked at on the page [What Is Anxiety](anxiety-en.html), starting from Shinya Nitta's definition, as a back-and-forth between anxiety and defense.
 
 🚧 This chapter is under construction.
 
@@ -212,7 +212,7 @@ Then, if people are psychologically safe and reassured, do good things happen?
 
 <strong>pjdhiro's view (translated by Claude):</strong> No. The reassurance and safety sought in a spirit of self-protection or opportunism can also be a state like dependence produced by psychological defense mechanisms.
 
-Defenses have not been written about only as something bad. Vaillant writes that the choice of defenses is not something we can make intentionally. On that basis, he held that whether one uses "mature" defenses such as sublimation and humor or "immature" defenses such as projection makes a great difference to mental health. He also writes that when anxiety and loneliness are eased by empathy, "immature" defenses can come undone. The whole range of defense levels is written about in the chapter [Kinds and levels of defense](defense-mechanisms.html#防衛の種類と水準) of What Are Psychological Defense Mechanisms (in Japanese). Anna Freud described identification with the aggressor as one of the stages in the normal development of the superego.
+Defenses have not been written about only as something bad. Vaillant writes that the choice of defenses is not something we can make intentionally. On that basis, he held that whether one uses "mature" defenses such as sublimation and humor or "immature" defenses such as projection makes a great difference to mental health. He also writes that when anxiety and loneliness are eased by empathy, "immature" defenses can come undone. The whole range of defense levels is written about in the chapter [Kinds and levels of defense](defense-mechanisms-en.html#kinds-and-levels-of-defense) of What Are Psychological Defense Mechanisms (in Japanese). Anna Freud described identification with the aggressor as one of the stages in the normal development of the superego.
 
 Putting the sources so far side by side, the same "reassurance" can be read as appearing both on the side that loosens defenses and on the side that hardens them. One clue for telling them apart may be whether the reassurance comes together with facing the task, reality, dissent and shame, or is gained in exchange for not having to face them.
 
@@ -266,11 +266,11 @@ In the table of stages of development in Part 1, the later the stage, the more m
 
 ### Kinds and levels of defense
 
-The table arranging the kinds and levels of defense is on the page [What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛の種類と水準) (in Japanese). Perry's Defense Mechanism Rating Scales arrange 30 defenses into seven levels and group them into three categories: immature, neurotic and mature. Each level is described by what it protects the mind from. The level that protects against the imminent threat of being punished or abandoned, and the level that protects self-esteem from the feelings of shame or helplessness produced by failure or criticism, are in the immature category. The most mature level is described as taking in stress without distortion, acknowledging one's own limits, and relying on help when it is available.
+The table arranging the kinds and levels of defense is on the page [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#kinds-and-levels-of-defense). Perry's Defense Mechanism Rating Scales arrange 30 defenses into seven levels and group them into three categories: immature, neurotic and mature. Each level is described by what it protects the mind from. The level that protects against the imminent threat of being punished or abandoned, and the level that protects self-esteem from the feelings of shame or helplessness produced by failure or criticism, are in the immature category. The most mature level is described as taking in stress without distortion, acknowledging one's own limits, and relying on help when it is available.
 
 ### Immature defenses, personality disorders and workplace bullying
 
-Vaillant writes that immature defenses are common in personality disorders, and produce behavior that looks irritating to those around. There is also research that depicts workplace bullying as defenses such as splitting and projection operating among the people who bully, the people who are bullied, and the organization. The figures and limits of that research, and a view that sets the severity and type of personality side by side, are looked at on the page [What Are Psychological Defense Mechanisms](defense-mechanisms.html#未熟な防衛は周りの人にどう現れるか) (in Japanese).
+Vaillant writes that immature defenses are common in personality disorders, and produce behavior that looks irritating to those around. There is also research that depicts workplace bullying as defenses such as splitting and projection operating among the people who bully, the people who are bullied, and the organization. The figures and limits of that research, and a view that sets the severity and type of personality side by side, are looked at on the page [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#how-do-immature-defenses-appear-to-the-people-around).
 
 A paper reviewing research on the perpetration of bullying argues in its discussion that when a workplace's psychosocial safety climate (a shared perception that management prioritizes workers' psychological health) is strong, opportunities for aggression may be held down. Psychosocial safety climate is defined as a concept separate from team psychological safety (the belief that it is safe to take interpersonal risks). On the relation between the two, pjdhiro sees it as follows.
 
@@ -345,7 +345,7 @@ The word reptile appears in the debate around polyvagal theory (see the next "Mo
 
 In Japanese, "safety" is written *anzen* (安全), and "assurance" or "reassurance" *anshin* (安心). The two words share a character, and each source uses them for a different side.
 
-Porges's "safety" has its weight on the side of cues; Maslow's "safety" on the side of the absence of threat. Yamagishi's "anshin" (assurance) points to the side of systems, while the everyday Japanese word "anshin" points to a settled feeling. This may be one of the reasons what psychological safety points to keeps wavering. The view of survival signals and trust signals is written about in the chapter of [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-signals).
+Porges's "safety" has its weight on the side of cues; Maslow's "safety" on the side of the absence of threat. Yamagishi's "anshin" (assurance) points to the side of systems, while the everyday Japanese word "anshin" points to a settled feeling. This may be one of the reasons what psychological safety points to keeps wavering. The view of survival signals and trust signals is written about in the chapter of [What I Want to Call Love-Driven Development](survival-trust-signals-en.html#ldd-signals).
 
 Sources: [Porges (2022)](https://doi.org/10.3389/fnint.2022.871227) *Frontiers in Integrative Neuroscience* 16:871227 (checked in the text. p.2, pp.8–9) / [Porges (2021)](https://doi.org/10.1016/j.cpnec.2021.100069) *Comprehensive Psychoneuroendocrinology* 7:100069 (checked in the text. §5) / [Terai, Morita & Yamagishi (2003)](https://doi.org/10.14966/jssp.KJ00004224827) 「信頼と継続的関係における安心」 [Trust and assurance of cooperation in ongoing relations] *Japanese Journal of Social Psychology* 18(3):172–179, in Japanese (checked in the text. Definitions p.173; distinction p.177) / [Maslow (1943)](https://doi.org/10.1037/h0054346) *Psychological Review* 50(4):370–396 (checked in the text. pp.377, 379, 386, 388–389) / [Schein (1995)](https://hdl.handle.net/1721.1/2581) pp.5–7 / [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) p.9
 
@@ -377,7 +377,7 @@ The two can be written of separately, but they are not apart. The 1999 definitio
 
 Trust itself is looked at in Parts 4 and 5 of [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-discern), side by side with expectation, faith, idealization, assurance and dependence, and attachment.
 
-A page that sets the chapters of this page against the four steps in a working definition of interpersonal skills, and finds trust placed on the side of the foundation, is [Reading psychological safety through the four steps of interpersonal skills](psychological-safety-interpersonal.html) (in Japanese, under construction).
+A page that sets the chapters of this page against the four steps in a working definition of interpersonal skills, and finds trust placed on the side of the foundation, is [Connecting Psychological Safety to Interpersonal Skills](psychological-safety-interpersonal-en.html) (under construction).
 
 Sources: [Edmondson (2002)](https://www.hbs.edu/ris/Publication%20Files/02-062_0b5726a8-443d-4629-9e75-736679b870fc.pdf) *Managing the risk of learning: Psychological safety in work teams*. HBS Working Paper 02-062 (checked in the text. pp.8–10) / [Terai, Morita & Yamagishi (2003)](https://doi.org/10.14966/jssp.KJ00004224827) p.173 (in Japanese) / [Schein (1995)](https://hdl.handle.net/1721.1/2581) pp.6–7
 
@@ -386,6 +386,12 @@ Sources: [Edmondson (2002)](https://www.hbs.edu/ris/Publication%20Files/02-062_0
 In Part 4 we look at why workplace measures tend to miss the mark, one shift in how the term is received at a time.
 
 <!--/TURN-->
+
+## Applied to the five stages of creation
+
+<!--OPEN-->
+
+🚧 Under construction.
 
 <!--PART:Part 4|Why measures miss the mark-->
 
@@ -423,11 +429,11 @@ On where the misreading occurs when it is read toward punishment, pjdhiro sees i
 
 <strong>pjdhiro's view (translated by Claude):</strong> Edmondson puts weight on psychological defense against weakness and wretchedness. I think what causes the misunderstanding is that some people, from the word safety, take it at the entrance to be a matter of wrongdoing, sin, gratitude or apology.
 
-The view that separates wrongdoing from weakness is one pjdhiro took from Shinya Nitta's way of dividing them ([What Is Anxiety](anxiety.html), in Japanese).
+The view that separates wrongdoing from weakness is one pjdhiro took from Shinya Nitta's way of dividing them ([What Is Anxiety](anxiety-en.html)).
 
 In line with this view, the 1999 paper names appearing incompetent and losing face as reasons why people hesitate to admit errors. It has no words for sin, apology or wrongdoing. However, among the interviews it quotes are voices from a team where people are blamed for errors.
 
-Research on emotion has distinguished shame, in which one's whole self is negated, from guilt, in which a specific act is negated. Shame is said to be bound up with hiding, denying and turning blame outward; guilt with apologizing and making amends. The two can be distinguished, but it is also written that when guilt spreads to the whole self, it can fuse with shame. Defenses that protect self-esteem from shame are, in the table on the page [What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛の種類と水準) (in Japanese), in the immature category, at the level of minor image-distorting defenses.
+Research on emotion has distinguished shame, in which one's whole self is negated, from guilt, in which a specific act is negated. Shame is said to be bound up with hiding, denying and turning blame outward; guilt with apologizing and making amends. The two can be distinguished, but it is also written that when guilt spreads to the whole self, it can fuse with shame. Defenses that protect self-esteem from shame are, in the table on the page [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#kinds-and-levels-of-defense), in the immature category, at the level of minor image-distorting defenses.
 
 On the closeness of shame and guilt, pjdhiro sees it as follows.
 
@@ -510,6 +516,8 @@ pjdhiro's view of metacognition and stages of development also appears in the se
 In 1991 Bohm and colleagues wrote a proposal for dialogue. What is placed at the core of dialogue is the suspension of thoughts, impulses and judgments. Suspension is said to be neither repressing reactions nor postponing them. It is bringing reactions, feelings and opinions out where they can be seen, within oneself and by others, and continuing to attend to them. They write that the movement of thought then tends to slow down, and that this may let us begin to sense the structure of what we would otherwise do automatically.
 
 Bohm and colleagues also touch on the difficulty of holding dialogue in existing organizations. In an organization, they write, there may be a fear of voicing thoughts that could be seen as criticism of those above or of the culture's norms. So dialogue in an organization would begin by exploring the suspicion and fear that taking part arouses. They do not use the term psychological safety. Suspension runs in the opposite direction from a defense that keeps one from feeling anxiety, and in asking us to notice our reactions it can be read as close to the view of metacognition above (Claude's reading).
+
+How guides to carrying out projects write of the conditions of a setting and ways of behaving is compared in "[How Far Do Project Guides Write About the Side of the Mind?](guides-mind-en.html)" (🚧 under construction).
 
 Sources: Bohm, Factor & Garrett (1991). *Dialogue — A Proposal* (checked in the text of a [copy](https://www.capacitie.org/content/dialogue/DialogueProposal.pdf) whose non-commercial distribution the authors permitted. Suspension: section "How to start a Dialogue"; fear in organizations: section "Dialogue in Existing Organizations")
 

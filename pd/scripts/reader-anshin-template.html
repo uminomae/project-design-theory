@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 anshin-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>安心とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/anshin.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/anshin.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/anshin-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="安心とは何かを、語の来歴と、安心にあたる心理学の概念とで見る。禅の達磨安心（心を探しても得られないと知る）、浄土のあんじん（救いを信じて定まる心）、日常語の安心（気がかりが無く落ち着く・安堵との違い）、文部科学省 2004 の報告書の安全と安心の区別（客観と主観・信頼が導く安心）、山岸俊男の安心と信頼（裏切る誘因の有無で分けた二つの期待）、安心にあたる心理学の概念（マズローの安全の欲求・愛着の felt security と安全基地・ウィニコットの抱えること・ポージェスの安全の合図）。そのうえで、安心が守りをほどく足場にも守りを固める働きにもなることを見る。">
     <meta property="og:title" content="安心とは">
@@ -88,6 +91,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="anshin.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="anshin-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

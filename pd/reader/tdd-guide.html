@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/tdd-guide.html を直接編集しないでください。
+  正本:   knowledge/research/reader-shelves/READER-tdd-guide.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 並べたページの多くが工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 tdd-guide-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「プロジェクトデザインのテスト駆動開発の目次」です。モジュールの題と一行の説明を並べただけのページで、本文の主張はありません。一行の説明は、各ページの冒頭から Claude が書きました。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="map">
+    <meta name="pd-dita-type" content="pdGuideMap">
+    <meta name="pd-dita-note" content="読む：テスト駆動開発を扱うページを、知りたいことから選べるように並べ、一行の説明で案内する">
+    <meta name="robots" content="noindex">
+    <title>プロジェクトデザインのテスト駆動開発の目次 | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/tdd-guide.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/tdd-guide.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/tdd-guide-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="プロジェクトデザインのテスト駆動開発を扱うページの案内。語を知る、このサイトの言葉につなぐ、やってみる、使うページへ進む、の四つの段に分けて、行き先だけを並べています。">
+    <meta property="og:title" content="プロジェクトデザインのテスト駆動開発の目次">
+    <meta property="og:description" content="プロジェクトデザインのテスト駆動開発を扱うページの案内。語を知る、このサイトの言葉につなぐ、やってみる、使うページへ進む、の四つの段に分けて、行き先だけを並べています。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/tdd-guide.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/tdd-guide.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="「プロジェクトデザインのテスト駆動開発の目次」。二つの群を、分かれる線がつなぐ図">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/tdd-guide.png">
+    <meta name="twitter:title" content="プロジェクトデザインのテスト駆動開発の目次">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-29">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "headline": "プロジェクトデザインのテスト駆動開発の目次",
+          "description": "プロジェクトデザインのテスト駆動開発を扱うページの案内。語を知る、このサイトの言葉につなぐ、やってみる、使うページへ進む、の四つの段に分けて、行き先だけを並べています。",
+          "keywords": "テスト駆動開発, 素朴なテスト駆動開発, テスト, 目次, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/tdd-guide.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/tdd-guide.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-29",
+          "dateModified": "2026-12-29",
+                    "about": [{"@type": "Thing", "name": "プロジェクトデザインのテスト駆動開発の目次"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="tdd-guide.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="tdd-guide-en.html" hreflang="en" lang="en">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「プロジェクトデザインのテスト駆動開発の目次」です。プロジェクトデザインのテスト駆動開発を扱うページの案内。語を知る、このサイトの言葉につなぐ、やってみる、使うページへ進む、の四つの段に分けて、行き先だけを並べています。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>モジュールを並べたページです。並べ方と一行の説明は AI（Claude Opus 5.6）が書いています。</b>最終更新：2026-12-29<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/reader-shelves/READER-tdd-guide.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>プロジェクトデザインのテスト駆動開発の目次 <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="tdg-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、テスト駆動開発を扱うページを並べ、どこから読むかを案内しています。</p>
+<p>骨格：語の意味、このサイトの言葉とのつながり、やってみるための手順と例、使っているページの順に進みます。</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/tdd-guide.png" width="1200" height="630" alt="「プロジェクトデザインのテスト駆動開発の目次」。二つの群を、分かれる線がつなぐ図" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>どうなれば出来上がりかを、作る前には書けないものがあります。そういうものを、確かめながら作りたいとき、どのページから読めばよいのでしょうか。</p>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="語を知る" open><summary><h2 class="sec-h2">語を知る</h2></summary><div class="secbody">
+
+
+<ul>
+<li>言葉の意味と、種類を知りたい：<a href="test-driven-development.html">テスト駆動開発とは</a>（工事中）。語の来歴と、そこでいうテストの中身、三つの種類を解説しています。</li>
+</ul>
+</div></details><details class="sec" id="このサイトの言葉につなぐ" open><summary><h2 class="sec-h2">このサイトの言葉につなぐ</h2></summary><div class="secbody">
+
+
+<ul>
+<li>正解を先に書けないものも、テスト駆動開発と呼べるのかを知りたい：<a href="project-tdd.html">テスト駆動開発を、「素朴なテスト駆動開発」につなぐ</a>（工事中）。人の判断がテストになる進め方に名前を付け、弱い所も書いています。</li>
+</ul>
+</div></details><details class="sec" id="やってみる" open><summary><h2 class="sec-h2">やってみる</h2></summary><div class="secbody">
+
+
+<ul>
+<li>どう進めるのかを知りたい：<a href="naive-tdd.html">「素朴なテスト駆動開発」のやり方</a>（工事中）。一つ決め、見て確かめ、次を決める、三つの手順です。</li>
+</ul>
+<div class="reader-branch"><b>「素朴なテスト駆動開発」のやり方</b><a href="naive-tdd.html#ntd-case">事例 — 「推敲」の故事を、手順でたどる</a><span>詩の一字を決めかねた話を、三つの手順に当てる</span></div>
+
+<ul>
+<li>LLM に作ってもらいながら確かめたい：「テスト駆動開発とは」の中の章に、手順があります。</li>
+</ul>
+<div class="reader-branch"><b>テスト駆動開発とは</b><a href="test-driven-development.html#tdd-howto">やり方</a><span>LLM との対話で作るときの手順</span></div>
+
+</div></details><details class="sec" id="進め方手法を使うページ" open><summary><h2 class="sec-h2">「進め方・手法」を使うページ</h2></summary><div class="secbody">
+
+
+<ul>
+<li>込み入ったものの入口を作る：<a href="project-pattern-facade.html">プロジェクトのデザインパターン：ファサード</a>（工事中）。</li>
+</ul>
+<div class="reader-branch"><b>プロジェクトのデザインパターン：ファサード</b><a href="project-pattern-facade.html#ppf-tdd">一つずつ確かめながら進める</a><span>六つの手順を、「素朴なテスト駆動開発」で進めるとき</span></div>
+
+<ul>
+<li>「進め方」そのものを作り、作り直す：<a href="asis-tobe-loops.html">プロジェクトデザインフローの作り方</a>。</li>
+<li>作り方の全体を見る：<a href="design-rules.html">プロジェクトデザインの方法の目次</a>（工事中）。</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

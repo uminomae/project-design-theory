@@ -144,7 +144,9 @@ CSS/HTML を編集する際はこのルールに準拠すること。
 | .repo-card--feature の desc | --sans | 0.95rem | 300 |
 
 **補助テキストの可読性（2026-07-03 対話で確立）**: シェーダー背景上の補助テキストに `--mute` を使うと白黒どちらの背景でも沈む。**色は本文と同じ `--mid` に上げ（`.glow-link span` のグローと併用で両背景対応）、階層差は色でなく文字サイズで付ける**（例: repo-card--feature は title 1.1rem / desc 0.95rem）。半透過白パネルの追加は §2 禁止事項（グロークラス外の background 禁止）に抵触するため採らない。
-**読み物のリンクカード（2026-11-03 対話で確立）**: repo のメインページ（pd トップ・cs・ks・as）への導線は、ブログカード型の `.reader-linkcard.glow-link` をページ幅で一枚ずつ並べる（`.reader-linkcards` で包む）。中身はサムネイル（1.91:1＝OGP と同比率・`assets/thumbs/{repo}.jpg`・トップの hero のスクショ）＋タイトル＋サブタイトル＋URL。寸法は Zenn 等の一般的なリンクカードに合わせ、広い幅では横並び・サムネイルは固定幅 200px。本文幅に比例させると画像が大きすぎる（却下 2026-11-03）。640px 以下では、HOME のカードと同じく、画像を上に幅いっぱいで置き、題と説明を下に積む（説明は切らずに出し、URL は出さない・2026-12-25）。読み物どうし・節へのリンクは従来どおり本文リンク／箇条書きに残す。
+**読み物のリンクカード（2026-11-03 対話で確立・2026-12-30 改め）**: ほかのページへの導線は、ブログカード型の `.reader-linkcard.glow-link` をページ幅で一枚ずつ縦に並べる（`.reader-linkcards` で包む）。左から字下げする型は `.reader-linkcards--indent` で、`ai-collab/` のページに使う（決まりは `docs/rules/ai-collab.md` の §1）。中身はサムネイル（1.91:1）＋タイトル＋サブタイトル＋URL。**サムネイルは、行き先のページの og:image を出す**。手で書かず、`scripts/linkcard_thumbs.py` が組むときに入れ、`--check` が食い違いを止める。og:image の無い行き先は字だけにする。寸法は Zenn 等の一般的なリンクカードに合わせ、広い幅では横並び・サムネイルは固定幅 200px。本文幅に比例させると画像が大きすぎる（却下 2026-11-03）。640px 以下では、HOME のカードと同じく、画像を上に幅いっぱいで置き、題と説明を下に積む（説明は切らずに出し、URL は出さない・2026-12-25）。
+
+**章へのリンクの枝（2026-12-29・2026-12-30 に目次から全体へ広げた）**: リンクを並べて案内する所（目次・関連のページの一覧など）で、あるページの中の章へ送るときは、どのページでも `<div class="reader-branch"><b>ページの題</b><a href="…#章">章の題</a><span>そこで読めること</span></div>` を使う。ページへのリンクより一段下げ、ページの題を上に小さく出す。行き先が、ページの頭でなく中の章だと、押す前に分かるようにするため。同じページの章がいくつか続くときは、題を一度だけ書き、`a` と `span` の組を並べる。金の細い線が左から曲がって入る（`src/styles/reader-flow.css`）。文の中のリンクと、リンクカード（`docs/rules/writing.md` §6 の 11）はそのまま。今あるページは、次に直すときに替える。
 **HOME のリンクのカードの画像（2026-12-23）**: 行き先に og:image があるカードは、`.repo-card--thumb` を付け、`img.repo-card__thumb` でその画像を左に置く（幅は上のリンクカードと同じ 200px）。640px 以下では横に並べず、画像を上に幅いっぱいで置き、題と説明を下に積む。og:image の無い行き先は字だけのままにする。
 **読み物ページのコールアウト（2026-07-03 対話で確立）**: リード文・用語ほどき（📖）・仮説ボックス等の blockquote は、グローだけではシェーダーに輪郭が溶けるため、**`.glow-card` パネルに載せる**（ビルド時にクラス付与。§2 の枠内で背景を得る正規の方法）。
 
@@ -160,6 +162,7 @@ CSS 変数のみ使用。ハードコードされた色は禁止。
 | --gold | #8a7040 | カード見出し（Doing 系） |
 | --navy | #2e3a6e | Being 系アクセント |
 | --coral | #b04050 | Doing 系アクセント |
+| --green | #2e7d50 | テストの図の OK（NG は --coral）。暗い面は #7fd3a0 |
 
 ## 6. 構造ルール
 
@@ -313,7 +316,7 @@ pjdhiro 指示（2026-07-14、energy-flow READER の対話で確立）:
 | 草稿バナー | cs `.draft-banner` | 同名クラス。左ボーダーは `--gold` |
 | 章アコーディオン | garage `details.sec`（見出しタップで開閉・＋/−） | build script `fold_sections()` が h2 章を自動で畳む。id は h2 のものを details に移す（既存アンカー互換） |
 | 本文中の畳みカード | garage `details.acc` | MD の `<details>` に build が `.acc` を付与 |
-| 目次 | garage TOC（PC=**右**常設サイドバー〔本文の右に 242px 空くとき〕 / モバイル=右下「☰ 目次」＋右ドロワー・スクロール連動ハイライト・主/サブタイトル分解） | `src/reader-flow.js` がクライアント側で生成。目次タップで章を開いてスクロール。形は `src/styles/toc.css` 一か所で、HOME（`src/ui/home-toc.js`）と全部の読み物が共用する |
+| 目次 | garage TOC（PC=**右**常設サイドバー〔本文の右に 242px 空くとき〕 / モバイル=右下「☰ 目次」＋右ドロワー・スクロール連動ハイライト・主/サブタイトル分解） | `src/reader-flow.js` がクライアント側で生成。目次タップで章を開いてスクロール。形は `src/styles/toc.css` 一か所で、HOME（`src/ui/home-toc.js`）と全部の読み物が共用する。章へのリンク（`#…`）で開いたときは、読者が動かすまで `src/ui/hash-landing.js` が章に着け直す（棚を畳むと上の高さが変わるため・2026-12-31） |
 
 目次の置き場（pjdhiro 2026-11-26・付箋 i202611261132104un「目次を右に配置したい」「うまく配置できたらデザインシステムを変更し、同じデザインを採用しているページに反映したい」）:
 
@@ -352,7 +355,7 @@ pjdhiro 指示（2026-10-24、ものの見方の広さスクリーナーの対�
 | ページの型 | 対話して使うページも flow 型（§13）に載せる。章はすべて畳み、**操作する章だけ最初から開く** | 正本 MD の h2 直後に `<!--OPEN-->` を置く → `fold_sections()` が `details.sec` に `open` を付ける |
 | 目次 | 本文中の目次カードは使わない。§13 の garage 型 TOC（PC 右常設／モバイル右下「☰ 目次」） | `src/reader-flow.js` |
 | 冒頭のリンク | 「プロジェクトデザイン論」などの単発リンクを冒頭に置かない。**トップと同じ Menu**（右上の Menu ボタン＋ドロップダウン）を置く | ページに `.top-bar` の `[data-menu-toggle]` と `<nav class="site-menu" id="site-menu">`、`src/reader-menu.js` が `site-data.mjs` の `getMenuItems({context: "reader"})` を `ui/menu.js` で描画（項目の正本は一か所） |
-| 状態の表示 | 「監修中」「作成中」などの状態の札や注記を置かない。**最終更新日とバージョン**で示す | テンプレートの `<!--VERSION-->` を build がスクリーナーの正本 JSON の `version` から差し込む |
+| 状態の表示 | **最終更新日とバージョン**で示す。「工事中」「作成中」などの状態の札も置いてよい（工事中のまま、興味のある人に向けて公開しているページがあるため・2026-12-29） | テンプレートの `<!--VERSION-->` を build がスクリーナーの正本 JSON の `version` から差し込む |
 | トップの導線 | トップに「ツール」節（「問い」節と同じカード型）を置き、Menu にも「ツール」見出しとリンクを足す | `index.html` の `#tools`、`site-data.mjs` の `TOOL_MENU_LINKS` |
 | 冒頭の言葉 | 冒頭のリードとサブタイトルに、興味を引く語（視座・メタ認知・インクルーシブ（包摂）・非二元性）を置く。中身の三軸（視座・メタ認知・包摂）と一致する語に限る | 正本 MD の冒頭段落・テンプレートのサブタイトル・META/JSON-LD の keywords |
 
@@ -362,6 +365,18 @@ pjdhiro 指示（2026-10-24、ものの見方の広さスクリーナーの対�
 - 本文中の目次カード（glow 型の `<!--TOC-->`）は、答える章までの距離を伸ばすので、ツールページでは使わない
 
 追記（2026-11-03・love-driven-dev）: 読み物ページにも同じ Menu を置く場合、冒頭の草稿バナー（`.draft-banner`）が fixed の Menu ボタンの下に潜る。`reader-flow.css` で `.top-bar ~ #content .reader-wrap > .draft-banner:first-child` にだけ上余白を足して避ける（スクリーナーはバナーを持たないので影響なし）。
+
+## 14a. アプリの形の画面（`.sf-screen`・2026-12-31）
+
+読むページでなく、使う画面として作るもの（はじめは「心の状態遷移を描く」`reader/state-figure.html`）の決まり。
+
+- 画面に出すのは、入れる欄・ボタン・結果だけ。説明の文章は出さず、題の隣の i から開く窓の畳みにしまう（使い方だけ開いておく）。知らせの文は、うまくいかなかったときにだけ出す
+- 印に字を使わない。工事中・閉じるなど、絵だけで分かるものは絵（24×24 の線の SVG）にし、名前を `aria-label` と `title` に持たせる。右上の共通の部品も絵だけの形にする。主な操作と、絵だけでは行き先の分からないボタン（見本の小さな絵・青空文庫）は、短い字を残す。絵だけでは働きの分からないボタン（拡大・ダウンロード・やり直す）にも字を添え、こちらは枠を付けず、小さくして目立たせない。貼る欄には、何を貼るかを薄い字で書いておく。図の拡大は、窓の端まで使い、題の帯を重ねない。やり直しに要るボタンは、途中で隠さない
+- PC の幅は一画面に収め、左に入れる所、右に結果。900px 以下は縦に積む
+- 文責などの帯・版は窓の中。冒頭の「ざっくりいうと」・概要・目次・「ページの先頭へ」は置かない
+- 右上の共通の部品は ☰ だけにできる（`<html data-site-bar-nofind data-site-bar-noask>`・2027-01-01）
+- 「心の状態遷移を描く」だけの色・字・間・部品の決まりは `knowledge/research/state-figure/DESIGN-SYSTEM.md`（2027-01-01）
+- 実装：`scripts/reader-state-figure-template.html`・`src/styles/state-figure.css`・`src/reader-state-figure.js`
 
 ## 15. 右下の「ページの先頭へ」（`.page-top`・2026-12-01・#222）
 
@@ -413,11 +428,12 @@ HOME で試した控えめな書式（2026-11-29〜30）を、サイト全体の
 | 原文と出典の区切り | `p.ps-def-head` | `parts.css`（共有） | 畳みの中で論者ごとに段を分ける。段の上に `--glass-border-soft` の線と余白。最初の段の上には引かない。2026-12-04 に概論の埋め込みから移した |
 | こう読まれることもある | `details.ps-readings` | `reader.css`（素の「詳しく」の畳みの形） | 概論の章の終わりに置き、同じ定義の違う読まれ方を箇条で並べる。独自の CSS は持たない |
 | 寄り道・ⓘ 補足 | `details.pd-column`・`details.pd-info` | `reader.css` | §9a |
-| あわせて聴きたい | `aside.reader-listening.glow-card`・`.reader-listening__title`・`.reader-listening__audio` | `reader.css` | 本文と響き合う曲を紹介する。中身は、見出し「あわせて聴きたい」（英語版は「Listen along」）・一言・公式の埋め込みの三つだけ。配信元へのリンクの行、曲名・歌い手・作品名の添え書き、ジャケット画像は置かない。Spotify と YouTube は公式の埋め込みを使う（2026-12-11。読み物どうしで統一するため） |
+| あわせて聴きたい | `aside.reader-listening.glow-card`・`.reader-listening__title`・`.reader-listening__audio` | `reader.css` | 本文と響き合う曲を紹介する。中身は、見出し「あわせて聴きたい」（英語版は「Listen along」）・一言・公式の埋め込みの三つだけ。配信元へのリンクの行、曲名・歌い手・作品名の添え書き、ジャケット画像は置かない。Spotify と YouTube は公式の埋め込みを使う（2026-12-11。読み物どうしで統一するため）。縦の動画（YouTube ショート）は、すぐ下に同じ形の「あわせて見たい」を置き、`.reader-listening__short`（9:16・幅は 300px まで）で埋め込む（2027-01-01） |
 | 本人の言葉のカード | `blockquote.reader-callout.reader-request` | `reader.css`・`reader-flow.css` | §13。正本 MD は段落のまま書き、build が包む。`parts.css` へ移す候補（63 ページに効くので、移すときは読み物を数ページ並べて見る） |
 | 行を積む表（段階の表ほか） | `div.tablefit.ks-stack`（`td[data-label]`） | `reader-flow.css` | 狭い幅で一行を一枚に積み、列の名を `attr(data-label)` で出す。列の名を CSS に書かない |
 | 概要と本文の区切り | `.reader-overview-end` | `reader-flow.css` | 冒頭の概要が終わってすぐ本文が始まると、どこまでが概要か分からないので、概要と第1章（部があれば第一部）のあいだを、余白と、中央の短い金の線に挟んだ小さな「本文」（英語版は Main text）で区切る。build（`build-reader-lp.py` の `mark_overview_end`）が最初の部か章の前に一つだけ置き、正本 MD とページに手で足さない。手で作ったページ（gravity-love）だけは同じ要素を手で置く。検索の索引と概要のモーダルには入れない（2026-12-12・判断のページで余白だけ・余白と細い線・短い線と札の三案から選んだ） |
 | 転回点 | `.reader-turn` | `reader-flow.css` | §13。部と部のあいだに一つずつ |
+| 図の題 | `figure.reader-figure` ＞ `p.fig-title`（`b` と、読み方の `a.info-i`） | `reader.css` | 図の題は、図の枠の中の頭に置く。枠の外の本文に、段として置かない。画像の図は `concept-figures.json` の `title`・`title_peek` に書く（2026-12-27）。印から描く UML の図は、題がまだ枠の外にある |
 | 題の下の絵 | `figure.reader-og` ＞ `img` | `reader.css` | head の `og:image` を「ざっくりいうと」の後に見せる。組み立てが置き、手で書かない。どのページに置くかは設計書 `DESIGN-page-kinds.md` §6（2026-12-27） |
 | 小さな図の幅 | `figure.reader-figure` の中の `svg.fig-compact`・`img.fig-compact` | `reader.css` | 棒や数の少ない小さな図は、幅いっぱいに広げず 26rem までにして真ん中に置く。図の要素に `style="max-width:…"` を手で書かず、このクラスを付ける（2026-12-20・このサイトの歩みの二本） |
 | 図の幅の段 | `svg`・`img` の `fig-w12`・`fig-w12-5`・`fig-w13-5`・`fig-w15`・`fig-w16`・`fig-w17`・`fig-w18`・`fig-w24`・`fig-w30`、二枚並びの `fig-pair-sub`・`fig-pair-main` | `reader.css` | 26rem でない大きさの図の幅。中央に置く一枚は `fig-compact` と一緒に付ける。横に並べた図では一枚ずつに付ける。要る幅が無ければ段を足し、`style` で手で書かない（2026-12-20） |
@@ -426,14 +442,19 @@ HOME で試した控えめな書式（2026-11-29〜30）を、サイト全体の
 | 小さな図の添え書き | `figure.reader-figure` の中の `div.fig-note` | `reader.css` | 横に並べた小さな図の下に置く添え書き。0.8rem の字で、26rem までにして真ん中に置く。字の大きさと幅を `style` で手で書かず、このクラスを付ける（2026-12-20・オイラーの等式の読み物） |
 | 深さの帯 | `figure.reader-figure` ＞ `.reader-depth` ＞ `.reader-depth__side`（`__label`・`__row`）＞ `.reader-depth__step--1`〜`--5`（`__name`・`__words`） | `reader.css` | 手前から深い所までの幅を、暗い色から明るい色への帯で見せる。色は変数から取る。600px 以下では縦に積む。境目のある段に見えるので、行きつ戻りつすることを図の下に書く（2026-12-26・受容の深さ） |
 | その場で小窓を開くリンク | `a.peek-link`（`a[data-peek-remote]`・跳び先が `data-peek` のリンク・`a[data-source-note]` に JS が付ける） | `reader-flow.css`・印は `link-mark.css` の `--link-mark-peek` | 淡い地・下線なし・後ろに窓の印。ページが移るリンク（下線と紙の印）と分ける。図の箱（`.uml-link`）と i（`.info-i`）には付けない（§13・2026-12-28） |
-| 小窓の参照元・リンク・図表 | `.peek__src`・`a[data-peek-page]`・`.peek__look` | `reader-flow.css`・`reader-peek.js` の 1c | ほかのページのものを写した小窓は、下の帯に参照元の題を出す。参照元と、小窓の中のほかのページへのリンクは、どれも、押すとページを移らずに「ページの概要の小窓」（`page-summary.js`）を重ねて開く。ページへ移るのは、その小窓の「ページを開く」だけ。印は JS が付けるので、書く人は何も足さない。図表は、中身のリンクか呼ぶリンクに `data-peek-look="ページ.html#id"` を付けると、もとの図か表を写して見せる。付けるのは、やり方の箇条そのものを目で見せるときだけ（2026-12-28） |
-| 図の拡大 | `figure[data-zoom]` ＞ `.fig-zoom`・`dialog.fig-zoom-modal` | `reader-flow.css`・`reader-peek.js` の 3 | 図は右上に拡大のボタンを置き、図そのものを押しても拡大しない。図の中のリンクは、押せばそのリンク先へ飛ぶ（2026-12-19）。画像の図も、ページに置いた SVG（包まれたもの・並んだものも）も同じボタンとモーダルで開く（2026-12-12）。ボタンの文字は「拡大する」。HOME の流れの図（`df-zoom`）・エニアグラムの升（`eg-open`）・自他と認知の円（`ssc__zoom`）・cs の記録の窓の画像（`.md-img-zoom`）も同じ形のボタン。リンクの中の図にもボタンを置き（ボタンはリンクの外）、縦か横が 64px に満たない画像（アイコン・バッジ）は図でないので置かない。操作を持つ動く図（canvas・再生のボタン）と動画は写せないので除く。写真（ks の開発記録の表紙）は図でないので、この決まりの外に置く。拡大の中の図の大きさは、広い画面では全体が一画面に入る大きさ、狭い縦向き（700px 以下）では高さいっぱいで横に送り、低い横向き（高さ 500px 以下）では幅いっぱいで縦に送る。クラス図はどちらの狭い画面でも 1080px を下回らない（2026-12-22） |
+| 小窓の参照元・リンク・図表 | `.peek__src`・`a[data-peek-page]`・`.peek__look` | `reader-flow.css`・`reader-peek.js` の 1c | ほかのページのものを写した小窓は、下の帯に参照元の題を出す。参照元と、小窓の中のほかのページへのリンクは、どれも、押すとページを移らずに「ページの概要の小窓」（`page-summary.js`）を重ねて開く。ページへ移るのは、その小窓の「ページを開く」だけ。印は JS が付けるので、書く人は何も足さない。例外は二つで、どちらも書く人が印を付ける（2026-12-29）。やり方だけを集めたページのように、ページの概要を出しても読んでいる人の助けにならないものは、写す要素に `data-peek-more="#id"` を付け、参照元の代わりに、続きの畳み（もとにした見方など）を同じ小窓で開く（空なら帯に何も出さない）。小窓の中のリンクで章を指すものは、`data-peek-remote` を付けると、概要でなくその章を開く。図表は、中身のリンクか呼ぶリンクに `data-peek-look="ページ.html#id"` を付けると、もとの図か表を写して見せる。付けるのは、やり方の箇条そのものを目で見せるときだけ（2026-12-28） |
+| 小さな図を二枚並べる | `.fig-thumbs` ＞ `p.fig-title`＋`figure[data-zoom]` を二組 | `reader-flow.css` | 並べて眺める二枚を、見本の大きさで並べ、「拡大する」で読む。題と図の組を、その順に二つ置く。図の中のリンクは、拡大したほうで押す（2026-12-30・AI に OJT の概要） |
+| 図の拡大 | `figure[data-zoom]` ＞ `.fig-zoom`・`dialog.fig-zoom-modal` | `reader-flow.css`・`reader-peek.js` の 3 | 図は右上に拡大のボタンを置き、図そのものを押しても拡大しない。図の中のリンクは、押せばそのリンク先へ飛ぶ（2026-12-19）。画像の図も、ページに置いた SVG（包まれたもの・並んだものも）も同じボタンとモーダルで開く（2026-12-12）。ボタンの文字は「拡大する」。HOME の流れの図（`df-zoom`）・エニアグラムの升（`eg-open`）・自他と認知の円（`ssc__zoom`）・cs の記録の窓の画像（`.md-img-zoom`）も同じ形のボタン。リンクの中の図にもボタンを置き（ボタンはリンクの外）、縦か横が 64px に満たない画像（アイコン・バッジ）は図でないので置かない。操作を持つ動く図（canvas・再生のボタン）と動画は写せないので除く。写真（ks の開発記録の表紙）は図でないので、この決まりの外に置く。拡大の中の図の大きさは、広い画面では全体が一画面に入る大きさ、狭い縦向き（700px 以下）では高さいっぱいで横に送り、低い横向き（高さ 500px 以下）では幅いっぱいで縦に送る。クラス図はどちらの狭い画面でも 1080px を下回らない（2026-12-22）。アプリの画面の写しのように行き先のある図は、`data-zoom-href`（行き先）と `data-zoom-go`（ボタンの文字）を付ける。図を押しても開き、画面いっぱいでなく小窓で見せ、右下に行き先へ移るボタンを置く（2027-01-01） |
 | 出所の小窓（ほかのページの表を指す一文） | 本文の `a[data-source-note="鍵"]`・`dialog.peek.source-note`（`.peek__foot` の `a.peek__go`・`.source-note__cite`） | `reader-flow.css`（小窓の形は `.peek` を借りる）・`src/source-note.js`・`src/content/source-notes.json` | 「段階の呼び名は、読み物「自我の発達段階とは」の表によります。」のような、ほかのページの表を指す一文の、ページ名のリンクに付ける。押すと、その表を小窓で開き、題・表の前の一、二文・表・出典を出し、右下に「詳細はこちら」（元のページのその章）を置く。表の正本は指されるページの正本 md の表のままで、`pd/scripts/build-source-notes.py` が JSON にする（JSON を手で直さない。`--check` を check.sh が回す）。表を足すときは、その script の `NOTES` に一行足す。正本 MD では `<a href="行き先.html#章" data-source-note="鍵">ページ名</a>` と書く。読むのは `reader-menu.js` で、雛形に手で足さない。JavaScript の無い画面と読み込みの失敗では、ふつうのリンクとして元のページへ移る（2026-12-21） |
-| ページの概要の小窓（ほかのページの概要） | `dialog.psum-modal`（`.psum-modal__title`・`__img`・`__block`・`__label`・`__quote`・`__note`・`a.psum-modal__go`）、リンクカードの隅の `div.reader-linkcard-wrap` ＞ `button.reader-linkcard__peek` | 小窓の形は `src/ui/page-summary.js` の中、隅のボタンは `reader.css` | どのページも、ほかのページの小窓から呼ばれたときに出すのはそのページの「概要」（2026-12-09）。中身は生成物 `src/content/page-summaries.json`（`pd/scripts/build-page-summaries.py`。部品表と同じ全公開ページ。JSON を手で直さない。`--check` で食い違いを見る）。概要の段は切らずに全部出し、長ければ小窓の中でスクロールする。英語の画面は英語版の概要（JSON の `en`）を出し、英語版の無いページは日本語の概要に断りを添える。下の「ページを開く」で移り、章を指すリンクなら「この章を開く」。呼ぶのは二つ：HOME のデザインフローの図のリンク（`design-flow.js`。図を見せるページ・本人の言葉の札・素朴体験の短い形は図の側が渡す）と、リンクカードの右上の隅の「概要」（英語のページは Summary）。カードそのものは今どおり移り、ボタンはカードの縁に半分かけて置いて、カードの字に重ねない。読み込むのは `reader-menu.js` で、カードのあるページだけ。このサイトの外へのカードには置かない。JavaScript の無い画面には出ない（2026-12-22・#253・判断のページで、隅のボタン・切らずに全部・英語の概要を選んだ） |
+| ページの概要の小窓（ほかのページの概要） | `dialog.psum-modal`（`.psum-modal__title`・`__img`・`__block`・`__label`・`__quote`・`__note`・`a.psum-modal__go`）、リンクカードの隅の `div.reader-linkcard-wrap` ＞ `button.reader-linkcard__peek`。本文の流れを切りたくないカードは `a.reader-linkcard[data-psum-card]`（カードを押しても小窓が開く） | 小窓の形は `src/ui/page-summary.js` の中、隅のボタンは `reader.css` | どのページも、ほかのページの小窓から呼ばれたときに出すのはそのページの「概要」（2026-12-09）。中身は生成物 `src/content/page-summaries.json`（`pd/scripts/build-page-summaries.py`。部品表と同じ全公開ページ。JSON を手で直さない。`--check` で食い違いを見る）。概要の段は切らずに全部出し、長ければ小窓の中でスクロールする。英語の画面は英語版の概要（JSON の `en`）を出し、英語版の無いページは日本語の概要に断りを添える。下の「ページを開く」で移り、章を指すリンクなら「この章を開く」。呼ぶのは二つ：HOME のデザインフローの図のリンク（`design-flow.js`。図を見せるページ・本人の言葉の札・素朴体験の短い形は図の側が渡す）と、リンクカードの右上の隅の「概要」（英語のページは Summary）。カードそのものは今どおり移り、ボタンはカードの縁に半分かけて置いて、カードの字に重ねない。読み込むのは `reader-menu.js` で、カードのあるページだけ。このサイトの外へのカードには置かない。JavaScript の無い画面には出ない（2026-12-22・#253・判断のページで、隅のボタン・切らずに全部・英語の概要を選んだ） |
 | HOME の「言葉から探す」 | `div[data-home-words]`・`.hw` | `uml-overview.css` の終わり・`src/ui/home-words-entry.js`（章に近づいたら読む入口）・`src/ui/home-words.js`・`src/content/home-words.json`（`scripts/build-home-words.py` が作り、手で直さない）・`src/content/word-readings.json`（ひらがなの読み。手で直す） | UML全体図の一つ目の並べ方を、三次元の図と言葉の欄だけで見せる。並べ替えなどの道具は足さない（2026-12-27） |
-| UML全体図（図だけのページと、小窓） | `[data-uml-overview]`・開くカード `a.reader-linkcard[data-uml-overview-peek]`・`dialog.peek.uml-overview-dialog` | `uml-overview.css`・`src/ui/uml-overview.js`（描く部品）・`src/ui/uml-overview-parts.js`（点の形と三次元）・`src/ui/uml-overview-layout.js`（並べ方の計算）・`src/content/uml-overview.json`（並べ方）・`src/content/page-relations.json`（クラスと関連の線。`scripts/uml_relations.py` が UML の印から作り、手で直さない） | 並べ方の JSON の `views` の一つが「並べ替える」ボタン一つになる。`"auto": "lines"` の並べ方は、層を書かず、関連の線だけから計算する。三次元の図は、カメラが自動でゆっくり回る（一周 110 秒。さわるあいだは止まり、「回転を止める」で止められる。動きを減らす設定では止めて始める）。並べ方を足す・直すときは JSON だけを手で直し、`python3 pd/scripts/uml_overview.py --check` で名と引用を見てから、`build-reader-lp.py` で一覧を組み直す。`?view=falling&select=受容` で、並べ方と選ぶ点を決めて開ける。`uml-overview.html` へのリンクカードに `data-uml-overview-peek` を付けると、右上の「概要」が、字の概要の代わりに同じ図を小窓で開く（読み込みは押したとき。カードそのものはページへ移る）（2026-12-27） |
+| UML全体図（図だけのページと、小窓） | `[data-uml-overview]`・開くカード `a.reader-linkcard[data-uml-overview-peek]`・`dialog.peek.uml-overview-dialog` | `uml-overview.css`・`src/ui/uml-overview.js`（描く部品）・`src/ui/uml-overview-parts.js`（点の形と三次元）・`src/ui/uml-overview-layout.js`（並べ方の計算）・`src/content/uml-overview.json`（並べ方）・`src/content/page-relations.json`（クラスと関連の線。`scripts/uml_relations.py` が UML の印から作り、手で直さない） | 並べ方の JSON の `views` の一つが「並べ替える」ボタン一つになる。`"auto": "lines"` の並べ方は、層を書かず、関連の線だけから計算する。三次元の図は、カメラが自動でゆっくり回る（一周 110 秒。さわるあいだは止まり、「回転を止める」で止められる。動きを減らす設定では止めて始める）。並べ方を足す・直すときは JSON だけを手で直し、`python3 pd/scripts/uml_overview.py --check` で名と引用を見てから、`build-reader-lp.py` で一覧を組み直す。`?view=falling&select=受容` で、並べ方と選ぶ点を決めて開ける。`uml-overview.html` へのリンクカードに `data-uml-overview-peek` を付けると、右上の「概要」が、字の概要の代わりに同じ図を小窓で開く（読み込みは押したとき。カードそのものはページへ移る）（2026-12-27）。図の枠（`.uo-frame`）は、上端に「使い方と凡例」と、選んだ言葉の「ページを開く」、下端に印の凡例を持つ。箱は、一度めの押しで選び、もう一度の押しか Enter でページへ移る（続けた押し・スペース・三次元の点では移らない）。操作の説明は枠の中だけに書く（2026-12-29） |
+| 読み物の本文に埋め込む UML全体図 | `figure.glow-card.reader-figure` ＞ `div[data-uml-overview-embed="並べ方の id"]` | `uml-overview.css` の終わり・`src/ui/uml-overview-embed.js`（近づいてから図の部品を読む） | 三次元の図・選んだ言葉の一行・「回転を止める」だけ。並べ替えと線の中身は、図だけのページへ送る。使うページの雛形に script を一行足す（2026-12-29） |
+| プロパティの印（試し・2026-12-28） | 段落の下の `p.uml-props` ＞ `a.uml-prop`・`.uml-props__names`、章題の隣の `a.info-i.uml-props-i`（小窓の中身は `details[data-peek]`） | `reader-flow.css`・組むのは `scripts/uml_visible_marks.py` | 段落の下は、丸囲みの小さな札「プロパティ」と、その脇に名だけ。章題の隣は i だけ（図の読み方と同じ部品）。中身はどちらも、押すと小窓で開き、小窓の題は「「クラスの名」のプロパティ」（持つのはクラスで、段落や章は書いてある所）。色は `--gold` で下線を引かず、リンク（`--navy`・下線）と見分ける。札の字は CSS で描く。文の中には入れない。正本 md の UML の印から組み、手で書かない。当てるページは script の `PAGES` に名を足す |
+| 接続の印（2026-12-28） | 段落の下の `p.uml-props` ＞ `span.uml-joint`・`.uml-props__names` | `reader-flow.css`・組むのは `scripts/uml_visible_marks.py` | 札「接続」と、その脇に「参照している所 → 相手」。押せない印なので、ボタンやリンクに見せない。プロパティの札とは、色（`--mid`）と角の形で分ける。札の字は CSS で描く。正本 md の関連の印の三つ目の欄から組み、手で書かない。印のあるページには、どれにも出る |
 | 図の箱のリンク | SVG の `a.uml-link`（名の行 `.uml-link__name`・性質の行の帯 `.uml-link__hit`） | `reader-flow.css`・`uml-figure.css`（描くのは `scripts/uml_class_marks.py` の `wrap`。どの図の道具もこれを呼ぶ） | UML の図（概念・やり方・アダプタ・テストコード・記録）とつながりの地図の箱を、相手のページか同じページの章へのリンクで包む。UML の書き方は変えず、リンクを足すだけにする（実例の名の下線も残す・2026-12-25）。名の字の色（下線は UML の実例の書き方なので使わない）はいつも出し、hover と focus で縁を青く太くする。別のページへ飛ぶ箱は右上に紙の印（§13 の印と同じ線画）、ページの中へ飛ぶ箱は印なし。拡大の中でも押せ、ページの中へのリンクは拡大を閉じてから跳ぶ（`reader-peek.js` の 3）。「このページ」と、行き先の無い名は包まない（2026-12-19）。やり方・アダプタ・テストコード・記録の図で、箱の名に続く字は、10 字以上なら青にしない（`uml_class_marks.py` の `LONG`・2026-12-25） |
 | まとめのカード | `.sm-deck` ＞ `section.sm-slide.glow-card` | `summary-slides.css` | まとめのページ（`summary_markup.py`）。カードの中は `reader-lead`・`reader-lead__question`・`reader-lead__list`・`reader-linkcard` を使い、縦に並べる。スライドで一枚ずつ見せる切り替えは置かない（ページを送るのと変わらない）。図の説明は図の下の畳み「図の解説」に置く。並べ方だけを持ち、色・字・枠を足さない（2026-12-12） |
+| 章へのリンクの枝 | `.reader-branch` ＞ `b`（ページの題）・`a`（章の題）・`span`（読めること） | `reader-flow.css` | リンクを並べて案内する所で、ほかのページの中の章へ送るときに使う。決まりは §4 の「章へのリンクの枝」 |
 | 並びの案内（棚へ戻る・前へ・次へ） | `nav.reader-trail` ＞ `p.reader-trail__row`（`.reader-trail__label`・`a.reader-trail__up`・`a.reader-trail__prev`・`a.reader-trail__next`） | `reader.css` | 棚（`READER-shelf-*.md`）の箇条に載るページの、本文の後・footer の前に、build（`build-reader-lp.py` の `mark_trail`）が棚ごとに一行置く。DITA の map が作る parent・previous・next のリンクに当たる（2026-12-16）。並びの順は棚の箇条の順。ノート集の棚は、箇条の代わりに `ai-collab-articles.json` の `articles` の順（2026-12-24）。正本 MD と雛形に手で書かない。中身でないので、変わっても最終更新の日付を進めない |
 | 項目のカードと絞り込み（影響を受けた論） | `section.ef-entry`（`.ef-tags` ＞ `button.ef-tag`）・`form.ac-controls.ef-controls` | `entry-filter.css`＋`article-cards.css` | 影響を受けた論（`reader/influences.html`・`-en.html`）だけが読む。`src/entry-filter.js` が、正本の章「## 分野：細かい分野」と項目「### 名前 — 論・本」から組む。正本に部品の印を書かない。状態は URL のクエリ（cat・said・q）。JavaScript の無い画面では、項目がそのまま並ぶ |
 | スキルから読むページを引くカードと絞り込み | `form.ac-controls.sf-controls`・`ul.ac-cards.sf-cards` ＞ `li.sf-card`・`div.sf-about` | `skill-finder.css`＋`article-cards.css`＋`entry-filter.css` | 2032 年に求められるスキル（`reader/wef-2027-skills.html`・`-en.html`）だけが読む。`src/skill-finder.js` が、正本の三列の表（`.wf-skills`）の「読むページ」の一行ずつから組む。スキルのボタンには、報告の順位・数・棒を入れ（`.sf-rank`）、並びも順位にそろえる（既定は 2032 年までに伸びる順、`sort=core` で 2027 年の中核の順）。600px 以下は、上位の五つと選んだものだけを出し、残りは押して開き、もう一度押すと戻る。順位と数は `.wf-skills` の `data-rise`・`data-core`。状態は URL のクエリ（skill・judge・view・sort・q）。JavaScript の無い画面では、表がそのまま出る |
@@ -455,6 +476,33 @@ HOME で試した控えめな書式（2026-11-29〜30）を、サイト全体の
 | 起業家の漸化式と、ジュリア集合・前に道はない | 動く図と操作のボタン（`.jp-fig` ほか。二つの雛形で 60 行ほど同じ） | 共通にする候補（図の部品として一つの CSS に） |
 | ジュリア集合をやさしく | 動く図（`.jh-figure` ほか） | ページ固有。色を直に書いている所（`#0f1628` など）が §5 から外れている |
 | Love の歴史 | ギリシャ文字の字体の差し替え | ページ固有のまま |
+
+## 16a. joushiki の部品（シリーズ「私の常識を疑ってみる」・2026-12-29）
+
+`pd/joushiki/` のページだけの層。HOME の明朝と、墨・紺・金を継ぎ、共通の三つの CSS と `parts.css` の上に `src/styles/joushiki.css` を載せる。効くのは `body.reader-flow.joushiki` の中だけ。部品の HTML は `scripts/joushiki_markup.py` が正本 MD の印から組み、手で書かない。文の側の決まりは `docs/rules/joushiki.md`。見本は一本め（`joushiki/think-and-decide.html`）と目次（`joushiki/shelf-joushiki.html`）で、見本帳には写しを置かない。
+
+原則：
+
+- **字は明朝だけ**。強弱は、太さでなく大きさと余白で付ける。題は 300、ほかは 400〜500。
+- **色は墨・紺・金**（`--ink`・`--mid`・`--navy`・`--gold`）。金は、線・札・アイコンに使う。区切りの線は `--jo-line`（金を薄めたもの）。
+- **面でなく線**。塗りの面・影・角の丸い箱を、本文に置かない。
+- **一行は 35rem まで**（`--jo-measure`）。行間は 2 倍ほどに広く取る。
+
+| 部品 | クラス・印 | 決まり |
+|---|---|---|
+| シリーズの名 | `p.jo-series` | 題の上に金の小さな字で置き、目次へ戻る。目次のページには置かない |
+| 章の役 | `.jo-role`・`<!--JO-ROLE:scene ほか-->` | 章題の上に、線のアイコン（20px・線 1.1）と言葉と短い線。右の目次では、題の下に役の言葉が出る |
+| 章 | `details.sec` | 開いて置く。＋／− は、触れたときと閉じているときだけ見せる |
+| 問いのカード | `blockquote.reader-request` | 箱にせず、左に金の線を一本。本文より一回り大きい字 |
+| 枝 | `aside.jo-branch`・`<!--JO-BRANCH:行き先 \| 抜粋 \| そこで読めること-->` | ページの題を小さく上に、章の題をリンクにして出す。近い所がほかにもあれば、金の細い線で区切って下に並べる（`.jo-branch__more`・二つまで）。本文の下から金の細い線が曲がって分かれ、右に寄る。幅は 25rem まで（狭い幅では 88%） |
+| 点の図 | `svg.jo-dots`・`<!--JO-DOTS:全体 \| 数 \| 絵の説明 \| 下の一文-->` | 全体の中の数を、点で見せる。目立たせる点は紺。同じ全体で二つの組を比べるときは `<!--JO-DOTS:全体 \| 数 \| 札 \| 数 \| 札 \| 下の一文-->` で上下に並べる |
+| くぼみの図 | `svg.jo-well`・`<!--JO-WELL:絵の説明 \| 下の一文-->` | 動かない中心がくぼみをつくり、まわりがその形に沿って回ることを見せる。中心は紺、まわりは金。模式図であることを、下の一文で断る |
+| 層の図 | `ol.jo-layers`・`<!--JO-LAYERS:上 / 中 / 下 \| 下の一文-->` | 重なる層を、細い線で区切って並べる |
+| 添え書き | `p.jo-note` | 表や図の下の断りと、終わりの案内。0.85rem |
+| 表・畳み | `.tablewrap`・`details.acc` | 枠と面を外し、横の線だけにする |
+| 目次の絞り込み | `.ac-controls`・`.ac-chip` | `article-cards.css` の上に載せる。ボタンは面でなく、選んだものに金の下線。PC では三行まで（検索と並べ替え・カテゴリ・件数） |
+| 目次の一件 | `.ac-card`・`.ac-card__thumb`・`.ac-card__trail`・`.ac-item--coming` | 問いを縦に並べる。題の右に、記事の共有画像を小さく置く（幅は PC で 9.5rem・狭い幅で 6rem）。新しい絵は作らず、題は文字で出し、絵の alt は空にする。箱や影でなく、金の細い線で区切る。カテゴリと日付は題の上の一行、説明は二行まで、高さは PC で 200px ほどまで。「たどれるページ」を添える。これから書く問いはリンクにしない |
+| 本文で当たった所 | `.ac-card__hit`・`data-ac-fulltext` | 説明の下に一行。当たった語に金の下線を引く。本文まで探すのは `data-ac-fulltext` のある目次だけ |
 
 ## 17. Menu の隣の「Claude に質問する」（`.ask-page`・2026-12-14・付箋 i20261214025035bq8）
 
@@ -492,7 +540,7 @@ HOME の「Claude に質問する」（サイト全体への問い・`src/ui/sit
 | 地 | 本文の上に重なるページ（HOME 以外）は、四つの後ろに淡い地を一枚敷く（`.site-bar--plate`） | 同上 |
 | Menu の中身 | `site-data.mjs` の `getMenuItems` の一つ。スライドの項目は HOME だけ（窓が HOME にしか無い） | 同上 |
 | JA/EN | repo の全ページで同じ決まり（2026-12-19）。英語版があるかは、日本語のページの head のメタデータ `<link rel="alternate" hreflang="ja">`・`hreflang="en"` の対が持つ（正本）。英語版のページにも同じ対を置く。対があるページには必ず JA/EN を出し、無いページには出さない。別のファイルの対は、雛形の `.lang-toggle` のリンクがあればそれを、無ければ頭の部品がメタデータから作る（`data-site-bar-lang="link"` は要らない）。ページの中で言語を替えるページは `<html data-site-bar-lang="query">`（`?lang=en` を付け替える）。英語版のファイルと alternate の対・JA/EN の行き先の食い違いは `scripts/check-lang-toggle.py` が見る | 同上・`scripts/check-lang-toggle.py` |
-| サイト内を探す | wiki を除く全ページ（wiki は Quartz の検索）。HOME は `#find-modal`、ほかは `<dialog>`。中は `ui/site-find.js` | 同上 |
+| サイト内を探す | wiki と、アプリの形の画面（§14a。Claude に質問する も置かない）を除く全ページ（wiki は Quartz の検索）。HOME は `#find-modal`、ほかは `<dialog>`。中は `ui/site-find.js` | 同上 |
 | JavaScript の無い画面 | 働かないボタンを出さない | HOME は `<noscript>`、ほかは JS が作る |
 
 どこから入るか：HOME は `index.html` の静的な HTML に `.site-bar` を付ける（動きは `app.js`）。読み物と訳は `reader-menu.js` が `site-bar.js` を読み、雛形の `.top-bar` を整えて使う。`.top-bar` の無いページは `site-bar.js` の `<script type="module">` を置けば作る。

@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 society-stages-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>自我の発達段階とは：人類や社会に、発達段階はあるのか | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/society-stages.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/society-stages.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/society-stages-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="個人の心で起きる、分けて、前のものを残して抱える動きは、人類や社会のような集まりでも起きているのかを見る。ベラー（宗教の象徴の分化と、前の段階が後の段階と共に、しばしばその中に残ること）・ウィルバー（超えて含む系列と四つの象限の段）を足場にし、ハーバーマスとストリドム（個体発生の誤り）が付けた留保と並べる。段階の並びも細胞と組織のような関係でくり返しているのではないか、という pjdhiro の着眼点の仮説と、論者の留保を並べる。">
     <meta property="og:title" content="自我の発達段階とは：人類や社会に、発達段階はあるのか">
@@ -71,6 +74,7 @@
           "keywords": "発達段階, 社会の発達段階, 社会進化, 分化, ベラー, ウィルバー, 四象限, ホロン, ストリドム, 個体発生の誤り, ハーバーマス, バーガーとルックマン, フラクタル, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/society-stages.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/society-stages.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "社会の発達段階", "url": "https://uminomae.github.io/project-design-theory/reader/society-stages.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-05",
           "dateModified": "<!--UPDATED-->",
@@ -88,6 +92,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="society-stages.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="society-stages-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

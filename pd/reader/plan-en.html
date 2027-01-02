@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/plan-en.html directly.
+  Source: knowledge/research/plan/READER-plan-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of plan.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: plan.html, "計画とは") of "What Is a Plan?". What is a plan? This page follows the descriptions of dictionaries and an encyclopedia (Digital Daijisen, Seisenban Nihon Kokugo Daijiten, the Japanese edition of the Britannica) and of researchers (Mintzberg 1994; Rittel and Webber 1973). It lines up what is called a plan and why plans are said to miss (including the habits of mind that make estimates too optimistic). It also lines up what has been written about things not going according to plan in the interaction of people and machines (Suchman), the strategy of organizations (Mintzberg and Waters), architectural design (Schön), software development (the Agile Manifesto) and research on projects (Cicmil et al.). It provisionally defines a plan as thinking out, before doing, what one aims at and the means and order for getting there, and also the content of that thinking. An inference of how the word may be received at each stage of development is placed in pairs with the descriptions in the original source.
+  The descriptions of the dictionaries, the encyclopedia and the researchers are summaries Claude wrote from the original texts, with the pages checked given in the sources. The provisional definition was put together by Claude from them. The table of how the word may be received at each stage is this page's inference, based on Cook-Greuter (2013); it is not a tool for judging people.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：台帳に載る。「何を計画と呼ぶか」「なぜ外れるとされているか」「どう書かれてきたか」が語の説明。「段階によって、どう受け取られうるか」が段階×原典×受け取られ方の表。内側の topic：reference（段階によって、どう受け取られうるか）">
+    <meta name="robots" content="noindex">
+    <title>What Is a Plan? | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/plan-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/plan.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/plan-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="What is a plan? This page follows the descriptions of dictionaries and an encyclopedia (Digital Daijisen, Seisenban Nihon Kokugo Daijiten, the Japanese edition of the Britannica) and of researchers (Mintzberg 1994; Rittel and Webber 1973). It lines up what is called a plan and why plans are said to miss (including the habits of mind that make estimates too optimistic). It also lines up what has been written about things not going according to plan in the interaction of people and machines (Suchman), the strategy of organizations (Mintzberg and Waters), architectural design (Schön), software development (the Agile Manifesto) and research on projects (Cicmil et al.). It provisionally defines a plan as thinking out, before doing, what one aims at and the means and order for getting there, and also the content of that thinking. An inference of how the word may be received at each stage of development is placed in pairs with the descriptions in the original source.">
+    <meta property="og:title" content="What Is a Plan?">
+    <meta property="og:description" content="What is a plan? This page follows the descriptions of dictionaries and an encyclopedia (Digital Daijisen, Seisenban Nihon Kokugo Daijiten, the Japanese edition of the Britannica) and of researchers (Mintzberg 1994; Rittel and Webber 1973). It lines up what is called a plan and why plans are said to miss (including the habits of mind that make estimates too optimistic). It also lines up what has been written about things not going according to plan in the interaction of people and machines (Suchman), the strategy of organizations (Mintzberg and Waters), architectural design (Schön), software development (the Agile Manifesto) and research on projects (Cicmil et al.). It provisionally defines a plan as thinking out, before doing, what one aims at and the means and order for getting there, and also the content of that thinking. An inference of how the word may be received at each stage of development is placed in pairs with the descriptions in the original source.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/plan-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:title" content="What Is a Plan?">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-02">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is a Plan?",
+          "description": "What is a plan? This page follows the descriptions of dictionaries and an encyclopedia (Digital Daijisen, Seisenban Nihon Kokugo Daijiten, the Japanese edition of the Britannica) and of researchers (Mintzberg 1994; Rittel and Webber 1973). It lines up what is called a plan and why plans are said to miss (including the habits of mind that make estimates too optimistic). It also lines up what has been written about things not going according to plan in the interaction of people and machines (Suchman), the strategy of organizations (Mintzberg and Waters), architectural design (Schön), software development (the Agile Manifesto) and research on projects (Cicmil et al.). It provisionally defines a plan as thinking out, before doing, what one aims at and the means and order for getting there, and also the content of that thinking. An inference of how the word may be received at each stage of development is placed in pairs with the descriptions in the original source.",
+          "keywords": "plan, planning, what is a plan, Mintzberg, emergent strategy, wicked problems, Suchman, situated action, agile, not going according to plan, planning fallacy, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/plan-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/plan-en.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "Plan", "url": "https://uminomae.github.io/project-design-theory/reader/plan-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Concept pages of Project Design Theory", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-02",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "plan"}, {"@type": "Thing", "name": "project management"}, {"@type": "Thing", "name": "project design"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "Partner in the dialogue. The direction of the page and the decisions"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/plan.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="plan.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="plan-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: plan.html, "計画とは") of "What Is a Plan?". What is a plan? This page follows the descriptions of dictionaries and an encyclopedia (Digital Daijisen, Seisenban Nihon Kokugo Daijiten, the Japanese edition of the Britannica) and of researchers (Mintzberg 1994; Rittel and Webber 1973). It lines up what is called a plan and why plans are said to miss (including the habits of mind that make estimates too optimistic). It also lines up what has been written about things not going according to plan in the interaction of people and machines (Suchman), the strategy of organizations (Mintzberg and Waters), architectural design (Schön), software development (the Agile Manifesto) and research on projects (Cicmil et al.). It provisionally defines a plan as thinking out, before doing, what one aims at and the means and order for getting there, and also the content of that thinking. An inference of how the word may be received at each stage of development is placed in pairs with the descriptions in the original source. The descriptions of the dictionaries, the encyclopedia and the researchers are summaries Claude wrote from the original texts, with the pages checked given in the sources. The provisional definition was put together by Claude from them. The table of how the word may be received at each stage is this page's inference, based on Cook-Greuter (2013); it is not a tool for judging people. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-02<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/plan/READER-plan-en.md">the English manuscript on GitHub</a><br>
+                Note: <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-31.</b> The original is <a href="plan.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>What Is a Plan?</h1>
+                <p class="reader-subtitle">Is it thinking, or a set procedure?</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="pl-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude, asked by pjdhiro, looks into the sources and explains the concept of a plan.</p>
+<p>Question: What is a plan?</p>
+<p>Answer for now: A plan is taken to be thinking out methods and order in advance, and the reasons given for why plans miss have been changes that cannot be predicted, a lack of agreement, and habits of mind that tend to make estimates too optimistic.</p>
+<p>Outline: The page starts from what is called a plan, goes through why plans are said to miss, the habits of mind that get involved in plans, and what has been written about things not going according to plan, and moves on to how the word is received at different stages.</p>
+</div>
+
+<p>Where this word is placed within project design as a whole is in the introduction.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="susumekata-en.html#ps-plan">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Project Design Theory: Contents: what is a plan</span><span class="reader-linkcard__sub">Where the word plan is placed within project design.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata-en.html#ps-plan</span></span>
+</a>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>What is a plan?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+Japanese dictionaries write that a plan (<em>keikaku</em>) is thinking out methods, order and so on in advance in order to do something, and also the content of that thinking. An encyclopedia writes that it is a combination of a goal and the main means or stages for reaching it. Mintzberg, who studied strategy in management, writes, as a narrow definition for the sake of argument, that planning is a formalized procedure that divides a process into clear steps. As reasons why plans miss, it has been given that changes in the environment cannot be predicted, and that the people concerned have not agreed on goals and means. It is also written that the problems of social planning are “wicked” problems that cannot be clearly defined. Psychology has shown that the estimates in plans tend to be too optimistic. The fact that things do not go according to plan has been written about separately in the interaction of people and machines, in the strategy of organizations, in architectural design, in software development and in research on projects. Taking these in, this page provisionally defines a plan as follows.
+</div>
+
+<p class="reader-lead" id="pl-definition"><span class="reader-lead__label">Provisional definition</span>A plan is thinking out, before doing, what one aims at and the means and order for getting there, and also the content of that thinking. A formalized procedure divided into steps is seen as one form of plan.</p>
+
+<details class="acc"><summary>Key points — definition, this page's viewpoint, conditions under which it works</summary>
+
+<p>🚧 Under construction.</p>
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="what-is-called-a-plan" open><summary><h2 class="sec-h2">What is called a plan?</h2></summary><div class="secbody">
+
+
+<p>Here is how dictionaries, an encyclopedia and a researcher write about the word plan.</p>
+<div class="ps-sub">
+
+<p><strong>Dictionaries</strong><br>Digital Daijisen writes that it is thinking out methods, order and so on in advance in order to do something, and also the content of that thinking. The Seisenban Nihon Kokugo Daijiten, too, writes that it is thinking out the methods and so on beforehand in order to do something.</p>
+<p><strong>Encyclopedia</strong><br>The Japanese edition of the Britannica International Encyclopaedia writes that it is a combination of a goal one is trying to realize in the future and the main means or stages for reaching that goal. As important characteristics of a plan it gives that the time and content of the goal are clear, and that the means that achieve the goal most efficiently have been chosen.</p>
+<p><strong>A narrow definition</strong><br>Mintzberg, who has studied strategy and organization in management, defines planning as a formalized procedure for producing an articulated result, in the form of an integrated system of decisions, and writes that, in other words, it is dividing a process into clear steps (1994). Mintzberg notes that this is a narrow definition needed for the argument, and asks: if the word planning is taken so broadly that it becomes the same as management, why is a separate word needed?</p>
+</div>
+
+</div></details><details class="sec" id="where-did-the-word-plan-come-from" open><summary><h2 class="sec-h2">Where did the word plan come from?</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="why-was-the-word-plan-singled-out" open><summary><h2 class="sec-h2">Why was the word plan singled out?</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="why-are-plans-said-to-miss" open><summary><h2 class="sec-h2">Why are plans said to miss?</h2></summary><div class="secbody">
+
+
+<div class="ps-sub">
+
+<p><strong>Three reasons why plans are not carried out</strong><br>The Britannica gives three reasons why a plan is not carried out, or cannot fully achieve its goal: the development of the ability to operate on the object lags behind, changes in the environment cannot be predicted, and the people concerned have not agreed on goals and means. As a measure for the second, it calls preparing several plans that assume the environments that may arise a contingency plan.</p>
+<p><strong>Problems that do not settle</strong><br>The design researcher Rittel and the city planning researcher Webber write that the problems of social planning are inherently “wicked” problems (1973). The contrast is that many of the problems scientists and engineers have usually worked on can be defined and may have solutions that can be found, whereas the problems of social planning cannot be clearly defined.</p>
+</div>
+
+<details class="acc"><summary>How dictionaries and researchers write about plans (original texts and sources)</summary>
+
+<p class="ps-def-head"><strong>Digital Daijisen</strong>: Thinking out methods, order and so on in advance in order to do something. Also, the content of that thinking. (translated by Claude)</p>
+
+<p>As examples of use it gives “to make a plan” and “to work out a plan”. As related words it lines up scheme, planning of a proposal, <em>kōsō</em> (conceiving), design, <em>puran</em> (plan), project and others.</p>
+<p>Source: 『デジタル大辞泉』 (Digital Daijisen), entry “計画” (<em>keikaku</em>, plan) (text checked on <a href="https://kotobank.jp/word/%E8%A8%88%E7%94%BB-58597">the page for “計画” on Kotobank</a>, in Japanese).</p>
+<p class="ps-def-head"><strong>Seisenban Nihon Kokugo Daijiten</strong>: Thinking out the methods and so on beforehand in order to do something. A scheme, an attempt, an arrangement, a proposal. (translated by Claude)</p>
+
+<p>As the earliest example it gives Rai San'yō's <em>Nihon Gaishi</em> (1827).</p>
+<p>Source: 『精選版 日本国語大辞典』 (Seisenban Nihon Kokugo Daijiten), entry “計画” (text checked on <a href="https://kotobank.jp/word/%E8%A8%88%E7%94%BB-58597">the page for “計画” on Kotobank</a>, in Japanese).</p>
+<p class="ps-def-head"><strong>Britannica International Encyclopaedia (Japanese edition)</strong>: A combination of a goal one is trying to realize in the future and the main means or stages for reaching that goal. (translated by Claude)</p>
+
+<p>Source: 『ブリタニカ国際大百科事典 小項目事典』 (Britannica International Encyclopaedia, concise entries), entry “計画” (text checked on <a href="https://kotobank.jp/word/%E8%A8%88%E7%94%BB-58597">the page for “計画” on Kotobank</a>, in Japanese).</p>
+<p class="ps-def-head"><strong>Mintzberg (1994)</strong>: Planning is a formalized procedure for producing an articulated result, in the form of an integrated system of decisions. That is, dividing a process into clear steps.</p>
+
+<p>Mintzberg is a management scholar who has studied strategy and organization in management. In a paper that discusses the pitfalls of strategic planning, Mintzberg places this definition with the note that it is a narrow definition needed for the argument. The original text is "I define planning as formalized procedure to produce articulated result, in the form of an integrated system of decisions. In other words, planning is about formalization, which means the decomposition of a process into clearly articulated steps."</p>
+<p>Source: Mintzberg (1994) "Rethinking Strategic Planning Part I: Pitfalls and Fallacies", <em>Long Range Planning</em> 27(3):12–21 (<a href="https://doi.org/10.1016/0024-6301(94)90185-6">DOI 10.1016/0024-6301(94)90185-6</a>; text checked in <a href="https://mintzberg.org/sites/default/files/article/download/rethinking_strategic_planning_1.pdf#page=2">a copy of the journal pages on the author's site</a>; the definition is on p.13).</p>
+<p class="ps-def-head"><strong>Rittel and Webber (1973)</strong>: The problems of social planning (policy) are inherently “wicked” problems.</p>
+
+<p>The original text is "Planning problems are inherently wicked." This way of thinking was carried on in design research (“<a href="design-en.html#how-has-design-research-treated-design">What Is Design?</a>”).</p>
+<p>Source: Rittel &amp; Webber (1973) "Dilemmas in a General Theory of Planning", <em>Policy Sciences</em> 4(2):155–169 (<a href="https://doi.org/10.1007/BF01405730">DOI 10.1007/BF01405730</a>; text checked in the version that came before the journal publication, University of California, Berkeley, IURD Working Paper 194 (1972), through a <a href="https://web.archive.org/web/20260815003023/https://escholarship.org/content/qt01v4t1c9/qt01v4t1c9.pdf">Wayback record</a>; p.10).</p>
+</details>
+
+</div></details><details class="sec" id="habits-of-mind-get-involved-in-plans" open><summary><h2 class="sec-h2">Habits of mind get involved in plans</h2></summary><div class="secbody">
+
+
+<p><a id="habits-of-mind-also-get-involved-in-plans"></a><a id="ps-psychology"></a>Psychology has shown that the estimates in plans tend to be too optimistic, why that is, and how people tend to behave when a plan has missed.</p>
+<p>“<a href="design-en.html">What Is Design?</a>” sees design as a working that gives consideration, from many sides, to what lies far ahead. The working of the mind that estimates what lies ahead is also part of that.</p>
+<h3 id="why-do-estimates-become-too-optimistic">Why do estimates become too optimistic?</h3>
+<p>The psychologists Kahneman and Tversky wrote in a report of 1977 that scientists and writers are known for tending to underestimate the time needed to finish their work. In their view, this optimism in estimating arises from estimating the future from the content of the plan at hand, without looking at the distribution of the results of similar cases. The two called this the planning fallacy.</p>
+<p>The psychologists Buehler and colleagues confirmed this tendency in a paper of 1994. It is the tendency to believe with confidence that one's own plan will proceed as scheduled, even while knowing that most similar plans have run late.</p>
+<p>In a survey, 37 psychology students in the last term of a senior thesis course were asked to estimate, as accurately as possible, when they would submit the finished thesis. Counting from the day of the survey, the average estimate was 33.9 days, and the time actually taken until submission was 55.5 days on average (the average of the 33 who submitted while records were being taken). Fewer than 30% of the students (29.7% of the 37) had submitted by the time they had given as their most accurate estimate.</p>
+<p>Kahneman and Lovallo, in a paper of 1993, separated two ways of looking when estimating. The inside view depicts the future from the details of the case, the content of the plan that exists, and ideas about likely obstacles and how to get over them. The outside view is a statistical way of looking that compares the case with similar cases, and does not try to depict the course of the future in detail. Overly optimistic estimates, the two write, arise from the inside view, which anchors the forecast to plans and scenarios.</p>
+<p>Flyvbjerg, who has studied the planning of large undertakings, applied this idea to the estimates of large undertakings in a paper of 2006. That estimates go on being off, always toward the same side, Flyvbjerg writes, cannot be fully explained by the technical explanation of deficiencies in data and forecasting models; two explanations, psychological and political, fit better.</p>
+<p>One is optimism bias, the tendency of many people to see future events more brightly than actual experience supports. The other is strategic misrepresentation, estimating benefits high and costs low so that one's own undertaking is approved and obtains funds, and it arises from political and organizational pressure. Flyvbjerg separates the two, the former being unintended self-deception and the latter an intended lie, and holds that the ways of correcting them differ too.</p>
+<p>On top of this, Flyvbjerg gives reference class forecasting as a procedure for moving the outside view into practice. It has three steps: decide on a collection of similar past undertakings (the reference class), set up the distribution of their results, and place the undertaking in question within that distribution.</p>
+<h3 id="how-do-people-tend-to-behave-when-a-plan-has-missed">How do people tend to behave when a plan has missed?</h3>
+<p>Buehler and colleagues also looked at attribution (where the cause of an event is placed). They asked people to recall one case in which they themselves could not finish as they had expected and one similar case of an acquaintance, and to explain why. The explanations of their own delay were judged to be more about external, temporary circumstances specific to that case than the explanations of the acquaintance's delay.</p>
+<p>As a view held before the study, they write that even if a person looks to those around them like someone who puts things off, the person sees themselves as a victim of circumstances. That past delays are in this way not made use of in the next estimate is also given as one of the reasons why the planning fallacy continues.</p>
+<p>Staw, a researcher of organizational behavior, in a paper of 1976, ran an experiment in which 240 business school students played the part of making a decision about investing in a business. The students were divided into those who had chosen the first investment themselves and those for whom a previous person in charge had chosen it, and they were compared while the later results were varied between good and bad. The group in which a bad result had come from the path they had chosen themselves put the most resources into the same path.</p>
+<p>Before the experiment, the paper presents the view that, wanting to justify an earlier decision, people may strengthen their commitment in the face of a bad result, and that this may in turn bring about further bad results (p.29).</p>
+<h3 id="how-do-people-decide">How do people decide?</h3>
+<p>Research on how people decide also bears on how to proceed with a project. Research on decision-making has reported that people stop searching when something is good enough, without knowing all the options, and that experienced people, in settings where they are pressed for time and the situation changes easily, decide less by lining up and comparing many options than by recognizing the type of the situation and trying out in their head, to check it, the one option that comes to mind (the sources for each are in “<a href="decision-making-en.html">What Is Decision-Making?</a>”).</p>
+<p>The research up to here has looked less at whether the content of a plan is good or bad than at the habits of mind of the people who make plans, estimate, and take in the fact that a plan has missed (in strategic misrepresentation, at the organizational pressure that bends estimates). Which of the two one chooses, the predictive type that estimates what lies ahead and proceeds according to plan or the adaptive type that corrects the plan while proceeding, may also not be unrelated to how that person feels about not knowing what lies ahead.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: Kahneman &amp; Tversky (1977) <em>Intuitive Prediction: Biases and Corrective Procedures</em>, Decision Research Technical Report PTR-1042-77-6 (text checked in the <a href="https://web.archive.org/web/20150204120725/http://www.dtic.mil/dtic/tr/fulltext/u2/a047747.pdf">Wayback record of the PDF of DTIC ADA047747</a>; p.2-2) / <a href="https://doi.org/10.1037/0022-3514.67.3.366">Buehler, Griffin &amp; Ross (1994)</a> "Exploring the 'planning fallacy': Why people underestimate their task completion times", <em>Journal of Personality and Social Psychology</em> 67(3):366–381 (text checked in a <a href="https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf">copy of the journal pages placed among University of Florida course materials</a>; the definition is on p.366, the thesis survey (Study 1) on p.369, the passage on victims of circumstances on p.368, the summary of the attribution results on p.379) / <a href="https://doi.org/10.1287/mnsc.39.1.17">Kahneman &amp; Lovallo (1993)</a> "Timid choices and bold forecasts: A cognitive perspective on risk taking", <em>Management Science</em> 39(1):17–31 (text checked in a <a href="https://pdf.stafforini.com/kahneman-1993-timid-choices-bold.pdf">copy of the journal pages on stafforini.com</a>; the abstract is on p.17, the definitions of the inside view and the outside view on p.25) / <a href="https://doi.org/10.1177/875697280603700302">Flyvbjerg (2006)</a> "From Nobel Prize to project management: Getting risks right", <em>Project Management Journal</em> 37(3):5–15 (text checked in the <a href="http://web.archive.org/web/20161010033456/http://flyvbjerg.plan.aau.dk/Publications2006/Nobel-PMJ2006.pdf">Wayback record of a copy of the journal pages on the author's university page</a>; optimism bias and strategic misrepresentation are on p.6, the distinction between self-deception and lying on p.7, the three steps of reference class forecasting on p.8) / <a href="https://doi.org/10.1016/0030-5073(76)90005-2">Staw (1976)</a> "Knee-deep in the big muddy: A study of escalating commitment to a chosen course of action", <em>Organizational Behavior and Human Performance</em> 16(1):27–44 (text checked in a <a href="https://gwern.net/doc/psychology/cognitive-bias/sunk-cost/1976-staw.pdf">copy of the journal pages on gwern.net</a>; the results of the experiment are on p.27, how the two groups were divided on pp.30–32, the view about justifying an earlier decision on p.29) / Klein (1993) "A Recognition-Primed Decision (RPD) Model of Rapid Decision Making", in G. A. Klein, J. Orasanu, R. Calderwood &amp; C. E. Zsambok (Eds.), <em>Decision Making in Action: Models and Methods</em>, Ablex, chapter 6 (text checked in a <a href="https://www.shadowboxtraining.com/wp-content/uploads/2024/09/Klein-et-al-1993-Decision-Making-in-Action-Models-and-Methods.pdf">copy of the book on the page of Klein's company</a>; the passage on trying out one option in the head is on pp.139–140, the conditions in which deciding by recognition is easier and those in which deciding by analysis is easier on p.146).</p>
+</details>
+
+<details class="acc"><summary>More — original text</summary>
+
+<ul>
+<li>Buehler et al. (1994) p.366: “The tendency to hold a confident belief that one's own project will proceed as planned, even while knowing that the vast majority of similar projects have run late, has been termed the planning fallacy”</li>
+<li>p.368: “observers may see actors as procrastinators or as dilatory, but actors see themselves as the victims of circumstances.”</li>
+<li>p.369: “respondents predicted, on average, that they would finish in 33.9 days, but they actually took 55.5 days”, “Fewer than one third of the respondents (29.7%) finished in the time they reported as their most accurate prediction.”</li>
+<li>p.379: explanations of one's own past failures were judged “more external, transitory, and specific” than explanations of the same kind of delay by an acquaintance.</li>
+<li>Kahneman &amp; Lovallo (1993) p.17: “Overly optimistic forecasts result from the adoption of an inside view of the problem, which anchors predictions on plans and scenarios.”</li>
+<li>p.25: “An inside view forecast draws on knowledge of the specifics of the case, the details of the plan that exists, some ideas about likely obstacles and how they might be overcome.” “In contrast, the outside view is essentially statistical and comparative, and involves no attempt to divine future history at any level of detail.”</li>
+<li>Flyvbjerg (2006) p.6: “a cognitive predisposition found with most people to judge future events in a more positive light than is warranted by actual experience.” “forecasters and managers deliberately and strategically overestimate benefits and underestimate costs in order to increase the likelihood that it is their projects, and not the competition’s, that gain approval and funding.”</li>
+<li>p.7: “where the latter is intentional—i.e., lying—the first is not. Optimism bias is self-deception.”</li>
+<li>p.8: the outside view is “the cure to the planning fallacy”, and reference class forecasting requires “the following three steps”.</li>
+<li>Staw (1976) p.27: “Results showed that persons committed the greatest amount of resources to a previously chosen course of action when they were personally responsible for negative consequences.”</li>
+<li>p.29: “due to a need to justify prior behavior, a decision maker may increase his commitment in the face of negative consequences, and this higher level of commitment may, in turn, lead to further negative consequences.”</li>
+</ul>
+<p>In the Japanese original, the accounts in Japanese were translated by Claude from the original texts.</p>
+</details>
+
+</div></details><details class="sec" id="what-has-been-written-about-things-not-going-according-to-plan" open><summary><h2 class="sec-h2">What has been written about things not going according to plan?</h2></summary><div class="secbody">
+
+
+<p>Here, field by field, are research and practice that dealt with the space between plans and what actually happens.</p>
+<details class="ps-sub" id="instructions-and-the-action-on-the-spot"><summary>Instructions, and the action on the spot (interaction of people and machines)</summary>
+
+<p>Suchman, who came from anthropology and studied the interaction of people and machines, looked into the interactions of people trying to use a photocopier. Things that write in advance what is to be done, such as manuals and plans, count on the person who actually does it to fill in what is missing to suit the circumstances on the spot. And how it is to be filled in cannot be fully written out. This is how Suchman, in 2007, sums up the point of her own book of 1987.</p>
+</details>
+
+<details class="ps-sub" id="intended-strategy-and-strategy-that-took-shape"><summary>Intended strategy, and strategy that took shape (strategy of organizations)</summary>
+
+<p>Mintzberg and Waters followed the strategies of organizations over long periods, and separated strategies that were intended and realized, strategies that were intended but not realized, and strategies that, although not clearly intended in advance, took shape as a pattern of action (emergent strategies) (1983). Mintzberg writes that strategies cannot help having some emergent quality (1994). Mintzberg also writes that people do not only think in order to act but also act in order to think, and that, of the things tried, those that worked gradually take shape and become strategies.</p>
+</details>
+
+<details class="ps-sub" id="intentions-that-grow-within-designing"><summary>Intentions that grow within designing (architectural design)</summary>
+
+<p>Schön depicted how a person who designs, in the repetition of seeing, moving the hands and seeing once more, notices results that were not intended and grows the intention itself (1992).</p>
+</details>
+
+<details class="ps-sub" id="responding-to-change-over-following-a-plan"><summary>Responding to change, over following a plan (software development)</summary>
+
+<p>The Manifesto for Agile Software Development (2001), while recognizing value in following a plan, placed more value on responding to change. Its principles include accepting changes in requirements even late in development, and the team regularly reflecting on how it could work better and adjusting its own way of doing things. How the manifesto came about is looked at on the concept page “<a href="agile-en.html">What Is Agile?</a>”. How standards deal with requirements that cannot be fully decided in advance is in “<a href="requirements-definition-en.html">What Is Requirements Definition?</a>”.</p>
+</details>
+
+<details class="ps-sub" id="what-is-actually-happening-in-projects"><summary>What is actually happening in projects (research on projects)</summary>
+
+<p>Cicmil and colleagues saw projects as complex social settings with tension between what cannot be predicted, control, and the cooperation of diverse people. As something that supplements other research, they propose research that looks into what people actually experience there, how power relations work, the experience of emotions that drive action in complex settings, and the moral and ethical motives of the people who act (2006).</p>
+<p>The same paper introduces the post-mortem analysis by Williams and colleagues that, in projects with a complex structure, much uncertainty and tight deadlines, the usual moves for making up a delay can make the delay larger instead. The proposal is not to throw away conventional methods but to sort projects by their nature and become able to decide the balance between conventional and new methods. However, it also writes that, once a project has entered the dynamics of disruption and delay, conventional tools are probably not suitable for it. It also raises the questions of where one is going, who gains and who loses, and by what workings of power.</p>
+</details>
+
+<details class="acc"><summary>Sources and more — accounts of things not going according to plan (original texts)</summary>
+
+<p class="ps-def-head"><strong>Suchman (introduction and chapter 1 of the expanded edition of 2007)</strong>: Representations that prescribe action presuppose action that is contingent on the spot.</p>
+
+<p>What it deals with is artificial intelligence and the design of the interaction of people and machines. The first edition of 1987 questioned anew, from video recordings of people using a photocopier, the idea of planning in the artificial intelligence of the time, which grasped people's action on the basis of plans. The original text is "the ways in which prescriptive representations presuppose contingent forms of action that they cannot fully specify" (p.3). The explanation of design based on plans is on p.10. The text of the first edition is contained in chapters 2–10 of the expanded edition, and pp.3–4 explain how it is put together with the chapter numbers of the expanded edition (chapter 4, "Interactive Artifacts", and chapter 5, "Plans", of the expanded edition were chapters 2 and 3 in the first edition). The author writes that it looked closely not at how the machine is used in everyday work but at scenes of trying it out by following instructions (p.4).</p>
+<p>Sources: Suchman (2007) <em>Human–Machine Reconfigurations: Plans and Situated Actions, 2nd Edition</em>, Cambridge University Press (the text of pp.1–10 checked in the <a href="https://assets.cambridge.org/97805218/58915/excerpt/9780521858915_excerpt.pdf">excerpt published by the publisher</a>) / Suchman (1987) <em>Plans and Situated Actions: The Problem of Human–Machine Communication</em>, Cambridge University Press (table of contents checked in the <a href="https://assets.cambridge.org/97805213/37397/frontmatter/9780521337397_frontmatter.pdf">front matter published by the publisher</a>).</p>
+<p class="ps-def-head"><strong>Mintzberg and Waters (1983), Mintzberg (1994)</strong>: There are strategies that take shape although they were not clearly intended in advance.</p>
+
+<p>What they deal with is the strategy of organizations such as companies, a newspaper, a university and governments. The original text for emergent strategy is "patterns realized although never specifically intended" (1983, p.60). The paper of 1994 discusses the pitfalls of strategic planning, and the original text is "Strategies inevitably exhibit some emergent qualities, and even when largely deliberate, they often appear less formally planned than informally visionary." and "We think in order to act, to be sure, but we also act in order to think. We try things, and when something works, our experiments gradually converge into viable patterns that become strategies."</p>
+<p>Sources: Mintzberg &amp; Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva and Associates, <em>The Executive Mind</em>, Jossey-Bass, 1983 (first edition; also listed with a subtitle, in the form <em>The Executive Mind: New Insights on Managerial Thought and Action</em>; <a href="https://ci.nii.ac.jp/ncid/BA01468770">bibliographic record in CiNii Books</a>), pp.58–83 (text checked in a <a href="https://mintzberg.org/sites/default/files/article/download/hm_the_mind_of_the_strategist.pdf">scan of the book on the author's site</a>; the figure and definitions are on p.60, the organizations studied on p.61) / <a href="https://doi.org/10.1016/0024-6301(94)90185-6">Mintzberg (1994)</a> "Rethinking Strategic Planning Part I: Pitfalls and Fallacies", <em>Long Range Planning</em> 27(3):12–21 (text checked in a <a href="https://mintzberg.org/sites/default/files/article/download/rethinking_strategic_planning_1.pdf">copy of the journal pages on the author's site</a>; the sentences "We think" and "We try things" are on p.17, the sentence "Strategies" on p.19).</p>
+<p class="ps-def-head"><strong>Schön (1992)</strong>: Intentions grow in the middle of designing.</p>
+
+<p>What it deals with is architectural design. It analyzes a scene in a design class in which a student rearranges six classrooms, seen as too small, into three L shapes that put two grades together each, and from that one move notices many good points that had not been thought of. The original text is "A designer sees, moves, and sees again." (p.133) and "An evolving intention is one of the outputs of her designing." (p.135). It also writes that not lining up all the sides to be considered from the start, but beginning to move from one side and, as one notices the unexpected results of the moves, taking in the other sides little by little, makes complexity manageable (p.136).</p>
+<p>Source: <a href="https://doi.org/10.1007/BF01580516">Schön (1992)</a> "Designing as Reflective Conversation with the Materials of a Design Situation", <em>Research in Engineering Design</em> 3(3):131–147 (text checked in a <a href="https://www.uio.no/studier/emner/matnat/ifi/IN1060/v25/pensum/schon_design-conversation.pdf">copy of the journal pages on a University of Oslo course page</a>).</p>
+<p class="ps-def-head"><strong>Cicmil et al. (2006), Cicmil and Hodgson (2006)</strong>: Looking at what is actually happening in projects.</p>
+
+<p>What they deal with is research on projects and project practice. The paper is based on the discussions of the British research network Rethinking Project Management, and notes that it does not compete with other currents of research but supplements them ("complementary to (and not competing with)", pp.675–676). The original text for how projects are seen is "complex social settings characterized by tensions between unpredictability, control and collaborative interaction among diverse participants" (p.676), and the question of who gains and who loses is "Who gains and who loses while going there, and by which mechanisms of power?" (Table 2 on p.681). The analysis of the moves for making up a delay is on pp.682–684, and is followed by the note that one should not simply ignore conventional methods and move on, and by the discussion of balance ("an appropriate balance") (pp.683–684). The original text about conventional tools once a project has entered the dynamics of disruption and delay is "probably inappropriate for managing the project" (p.684). Emotions and motives are given as separate items in the bulleted list on p.676 ("the experience of emotions and feelings that drive action in complex environments", "the understanding of the actors’ moral and ethical motives").</p>
+<p>A paper by Cicmil and Hodgson in the same year asked whose interests are being met by the present ways of doing things being kept ("Whose interests are being served by the reproduction of the status quo in the field?", p.112). In a later section they note that this is not to say that the project management side has not noticed its own limits, but write that the way of responding so far has been to strengthen still further solutions that rely on technique and quantitative methods (p.115).</p>
+<p>Sources: <a href="https://doi.org/10.1016/j.ijproman.2006.08.006">Cicmil, Williams, Thomas &amp; Hodgson (2006)</a> "Rethinking Project Management: Researching the actuality of projects", <em>International Journal of Project Management</em> 24(8):675–686 (text checked in the <a href="https://pure.manchester.ac.uk/ws/files/28767190/POST-PEER-REVIEW-PUBLISHERS-DOCUMENT.PDF">journal pages in the institutional repository of the University of Manchester</a>) / <a href="https://doi.org/10.1177/875697280603700311">Cicmil &amp; Hodgson (2006)</a> "New Possibilities for Project Management Theory: A Critical Engagement", <em>Project Management Journal</em> 37(3):111–122 (text checked in the <a href="https://pure.manchester.ac.uk/ws/files/28830984/POST-PEER-REVIEW-PUBLISHERS-DOCUMENT.PDF">journal pages in the same repository</a>).</p>
+<p class="ps-def-head"><strong>Manifesto for Agile Software Development (2001)</strong>: Responding to change over following a plan.</p>
+
+<p>What it deals with is software development. The original text is "Responding to change over following a plan", followed right after by "while there is value in the items on the right, we value the items on the left more." Among the principles are "Welcome changing requirements, even late in development." and "At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly." Highsmith, who took part in the drafting, writes in the account of how it came about, "We plan, but recognize the limits of planning in a turbulent environment."</p>
+<p>Sources: Beck et al. (2001) "Manifesto for Agile Software Development" (text checked on the <a href="https://agilemanifesto.org/">official page</a> and in the <a href="https://agilemanifesto.org/iso/ja/manifesto.html">official Japanese translation</a>) / <a href="https://agilemanifesto.org/principles.html">the page of principles</a> / Highsmith (2001) "History: The Agile Manifesto" (text checked on the <a href="https://agilemanifesto.org/history.html">official page</a>).</p>
+<p>In the Japanese original, the accounts in Japanese other than that of the manifesto were translated by Claude from the original texts.</p>
+</details>
+
+</div></details><details class="sec" id="how-to-do-it" open><summary><h2 class="sec-h2">How to do it</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>To plan</strong>: before doing, to think out what one aims at and the means and order for getting there.</li>
+</ul>
+<p>What to do in what order is 🚧 under construction.</p>
+</div></details><details class="sec" id="how-might-it-be-received-depending-on-the-stage-of-development" open><summary><h2 class="sec-h2">How might it be received, depending on the stage of development?</h2></summary><div class="secbody">
+
+
+<p>The same word “plan”, too, may sound like something different depending on the stage of development of the person receiving it. From here on is this page's inference. It is lined up row by row, in pairs, with the descriptions by the developmental researcher Cook-Greuter that were used as the basis of the inference.</p>
+<p>The features of each stage as a whole are in “<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the Stages</a>”, and how the view that the same words are received differently by stage bears on the subject of projects is in the chapter “Why do people talk past each other with project words?” of “<a href="susumekata-en.html#ps-words">Project Design Theory: Contents</a>”.</p>
+<div id="pl-stages" data-peek-title="How “plan” is received">
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis (Cook-Greuter) (short headings and pages)</th>
+<th>How "plan" may be received (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">Self-protective</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Time: Grasping oneself by what one is doing now (p.27). Anxiety and fear: Fear of being dominated, controlled or deceived (p.27)</td>
+<td data-label="How &quot;plan&quot; may be received (inference)">What the person is doing now, or wants to do now, may feel more certain than arrangements for later. A plan may become a promise by which the other person binds them, or one by which they bind the other person</td>
+</tr>
+<tr>
+<td data-label="Stage">Conformist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Control and uncertainty: Uncertainty does not come to awareness (p.31). Defenses: Denial, projection, introjection (pp.33–34)</td>
+<td data-label="How &quot;plan&quot; may be received (inference)">The person may want to hold on to what lies ahead as something already decided. News that things are not going to plan may be treated as if it had never been</td>
+</tr>
+<tr>
+<td data-label="Stage">Expert</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Defenses: Intellectualization, rationalization, excuses (p.39)</td>
+<td data-label="How &quot;plan&quot; may be received (inference)">A plan may be received as a procedure written down accurately. A miss may be explained as a flaw in how it was written, or as the problem of someone who did not keep to it</td>
+</tr>
+<tr>
+<td data-label="Stage">Achiever</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Control and uncertainty: A high estimate of what can be controlled (p.48). Anxiety and fear: Being drawn back into depending and obeying (p.50)</td>
+<td data-label="How &quot;plan&quot; may be received (inference)">The person may easily take the premise that the future can be predicted. Following a plan made by someone else may feel like being pulled back</td>
+</tr>
+<tr>
+<td data-label="Stage">Pluralist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Time: The future cannot really be known (p.61). Defenses: Cynicism and nihilism (p.58)</td>
+<td data-label="How &quot;plan&quot; may be received (inference)">A plan may be received as a provisional agreement that brings everyone's voices together. At the extreme, the person may head toward nihilism: plans are no use anyway</td>
+</tr>
+<tr>
+<td data-label="Stage">Strategist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Control and uncertainty: Holding paradoxes and questions that cannot be solved (p.71)</td>
+<td data-label="How &quot;plan&quot; may be received (inference)">A plan may be received as a hypothesis, set up with its missing already counted in</td>
+</tr>
+<tr>
+<td data-label="Stage">Construct-aware / Ego-aware</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Anxiety and fear: Being understood by almost no one (p.85). Defenses: Sublimation, humor, setting things in brackets (p.84)</td>
+<td data-label="How &quot;plan&quot; may be received (inference)">The person may hold a plan in brackets, as a story to use when it is needed. It may be hard to convey to those around them that they see it so</td>
+</tr>
+<tr>
+<td data-label="Stage">Unitive</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Control and uncertainty: Not attached to goals (p.88)</td>
+<td data-label="How &quot;plan&quot; may be received (inference)">A plan may be received not as something that binds but as a guide for moving where it is needed</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — about the table of How "plan" is received</summary>
+
+<p>The basis column gives those statements that Cook-Greuter (2013) wrote for each stage (anxiety, fear, future time, rules and rightness, control and uncertainty, self and others, defense) from which the inference in the same row was made. The division into facets shown in parentheses was added by this site. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74). The inference column is what this page inferred from the basis in the same row. Within one stage, too, there can be a number of ways of receiving it. For the Unitive stage, the original source names no main anxiety, so statements on other facets are given. On the Unitive stage, the author also notes that data are few and that several higher levels have probably been gathered into one stage (p.86).</p>
+<p>The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.</p>
+</details>
+
+</div>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Source: <a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Cook-Greuter (2013)</a> "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making" (a prepublication draft made public by the author; checked in the text). The pages are those printed on this draft.</p>
+</details>
+
+</div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="about-this-page" open><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="This series"><p class="reader-trail__row"><span class="reader-trail__label">This series</span><a class="reader-trail__up" href="shelf-org-en.html">Contents: Management Studies and Finance</a><a class="reader-trail__prev" rel="prev" href="effectuation-en.html">← Previous：What Is Effectuation?</a><a class="reader-trail__next" rel="next" href="kousou-en.html">Next：What Is &lt;i&gt;Kōsō&lt;/i&gt; (Conceiving)? →</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="susumekata-en.html">Project Design Theory: Contents</a> ・
+                <a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development β ver. 1.312 (ja)</a> ・
+                <a href="project-en.html">What Is a Project?</a> ・
+                <a href="project-management-en.html">What Is Project Management?</a> ・
+                <a href="design-en.html">What Is Design?</a> ・
+                <a href="plan.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-import.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

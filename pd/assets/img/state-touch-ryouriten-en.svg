@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1620 1291" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="img" aria-label="State transitions in the minds of the two gentlemen (on the scale of a day). The current state is at the lower left and the goal or outcome at the upper right. The lower row shows the touchpoints. Lost in the mountains: Shaken; Going on through the doors: Protecting; The door with the salt: Shaken; In front of the keyholes: cannot be read; In the grass: As usual. The goal changes from “eat something” to “run away.” There are 15 touchpoints with the restaurant."><rect width="1620" height="1291" fill="#ffffff"/><defs><marker id="sf1i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="sf1n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="23" markerHeight="23" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e3a6e"/></marker><marker id="sf1r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="21" markerHeight="21" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a04a2a"/></marker></defs><rect x="46" y="94" width="560" height="172" rx="10" fill="#f8fafc" stroke="#c3ccd8" stroke-width="1.5"/>
+<path d="M66,125 L122,113" fill="none" stroke="#2e3a6e" stroke-width="8" marker-end="url(#sf1n)"/>
+<text x="138" y="126" font-size="17" fill="#2e3a6e" text-anchor="start" font-weight="700">Doing</text>
+<text x="262" y="126" font-size="15.5" fill="#0f172a" text-anchor="start">Acting on the environment toward the goal</text>
+<path d="M66,153 Q104,145 118,168" fill="none" stroke="#a04a2a" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#sf1r)"/>
+<text x="138" y="165" font-size="17" fill="#a04a2a" text-anchor="start" font-weight="700">Falling</text>
+<text x="262" y="165" font-size="15.5" fill="#0f172a" text-anchor="start">Not chosen; it has happened once noticed</text>
+<path d="M66,192 Q104,184 118,207" fill="none" stroke="#a04a2a" stroke-width="8" stroke-dasharray="14 7" marker-end="url(#sf1r)"/>
+<text x="138" y="204" font-size="17" fill="#a04a2a" text-anchor="start" font-weight="700">Changing</text>
+<text x="262" y="204" font-size="15.5" fill="#0f172a" text-anchor="start">The kind of Falling where the grip loosens</text>
+<circle cx="94" cy="237" r="14" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/>
+<text x="138" y="243" font-size="17" fill="#0f172a" text-anchor="start" font-weight="700">State</text>
+<text x="262" y="243" font-size="15.5" fill="#0f172a" text-anchor="start">Name given to a combination of five properties</text>
+<path d="M28,82 H1503" stroke="#334155" stroke-width="1.2" stroke-dasharray="2 6"/>
+<path d="M28,400 V85" stroke="#334155" stroke-width="2.5" marker-start="url(#sf1i)" marker-end="url(#sf1i)"/>
+<path d="M1545,190 V127" fill="none" stroke="#a04a2a" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#sf1r)"/>
+<path d="M229,395 L385,375" fill="none" stroke="#2e3a6e" stroke-width="8" marker-end="url(#sf1n)"/>
+<path d="M389,375 Q508,341 570,367" fill="none" stroke="#a04a2a" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#sf1r)"/>
+<path d="M644,392 L800,364" fill="none" stroke="#2e3a6e" stroke-width="8" marker-end="url(#sf1n)"/>
+<path d="M804,364 Q923,338 986,367" fill="none" stroke="#a04a2a" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#sf1r)"/>
+<path d="M1055,378 L1109,346" fill="none" stroke="#2e3a6e" stroke-width="8" marker-end="url(#sf1n)"/>
+<path d="M1113,346 Q1174,320 1180,367" fill="none" stroke="#a04a2a" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#sf1r)"/>
+<path d="M1243,370 Q1309,333 1374,367" fill="none" stroke="#a04a2a" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#sf1r)"/>
+<circle cx="187" cy="400" r="42" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/><text x="187" y="405.5" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">Shaken</text>
+<circle cx="603" cy="400" r="42" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/><text x="603" y="405.5" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">Protecting</text>
+<circle cx="1019" cy="400" r="42" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/><text x="1019" y="405.5" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">Shaken</text>
+<circle cx="1213" cy="400" r="42" fill="#ffffff" stroke="#334155" stroke-width="3.5" stroke-dasharray="6 5"/><text x="1213" y="406" font-size="17" fill="#334155" text-anchor="middle" font-weight="700">?</text>
+<circle cx="1407" cy="400" r="42" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/><text x="1407" y="395" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">As</text><text x="1407" y="416" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">usual</text>
+<circle cx="1545" cy="226" r="34" fill="#ffffff" stroke="#334155" stroke-width="3.5" stroke-dasharray="6 5"/><text x="1545" y="222" font-size="11" fill="#334155" text-anchor="middle" font-weight="700">Eat</text><text x="1545" y="237" font-size="11" fill="#334155" text-anchor="middle" font-weight="700">something</text>
+<text x="1545" y="279" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Original goal</text>
+<circle cx="1545" cy="82" r="42" fill="#ffffff" stroke="#0f172a" stroke-width="3.5"/><text x="1545" y="78" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">Run</text><text x="1545" y="98" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">away</text>
+<text x="187" y="463" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Current state (As-Is)</text>
+<text x="187" y="482" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Lost in the mountains</text>
+<text x="187" y="501" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">“Oh, this is trouble”</text>
+<text x="603" y="463" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Going on through the doors</text>
+<text x="603" y="482" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Taking things in a good light</text>
+<text x="1019" y="463" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">The door with the salt</text>
+<text x="1019" y="482" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">“Something's odd”</text>
+<text x="1213" y="463" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">In front of the keyholes</text>
+<text x="1213" y="482" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Crying without a sound</text>
+<text x="1407" y="463" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">In the grass</text>
+<text x="1407" y="482" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">“Relieved at last”</text>
+<text x="1529" y="144" font-size="15" fill="#a04a2a" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Falling</text>
+<text x="1529" y="165" font-size="18" fill="#a04a2a" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">The goal changes</text>
+<text x="1529" y="186" font-size="15" fill="#a04a2a" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Realizing they are not the customers</text>
+<text x="377" y="317" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Doing</text>
+<text x="377" y="338" font-size="18" fill="#2e3a6e" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Standing at the entrance</text>
+<text x="377" y="359" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Having found a sign</text>
+<text x="399" y="301" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Falling</text>
+<text x="399" y="322" font-size="18" fill="#a04a2a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Being overjoyed</text>
+<text x="399" y="343" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Reading it as a warm welcome</text>
+<text x="792" y="306" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Doing</text>
+<text x="792" y="327" font-size="18" fill="#2e3a6e" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Following the orders</text>
+<text x="792" y="348" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Taking off, rubbing on</text>
+<text x="814" y="298" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Falling</text>
+<text x="814" y="319" font-size="18" fill="#a04a2a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Being startled</text>
+<text x="814" y="340" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Exchanging looks</text>
+<text x="1101" y="288" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Doing</text>
+<text x="1101" y="309" font-size="18" fill="#2e3a6e" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Pushing the door</text>
+<text x="1101" y="330" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">“Run aw...”</text>
+<text x="1123" y="259" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Falling</text>
+<text x="1123" y="280" font-size="18" fill="#a04a2a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Starting</text><text x="1123" y="301" font-size="18" fill="#a04a2a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">to tremble</text>
+<text x="1123" y="322" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Unable to speak</text>
+<text x="1257" y="293" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Falling</text>
+<text x="1257" y="314" font-size="18" fill="#a04a2a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Being relieved</text>
+<text x="1257" y="335" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Getting their spirits back</text>
+<text x="1491" y="70" font-size="19" fill="#0f172a" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Goal or outcome (To-Be)</text>
+<text x="42" y="292" font-size="18" fill="#334155" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Gap</text>
+<text x="42" y="313" font-size="15" fill="#334155" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Current vs. goal</text>
+<text x="28" y="34" font-size="23" fill="#0f172a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">State transitions in the minds of the two gentlemen (on the scale of a day)</text>
+<text x="28" y="58" font-size="15" fill="#334155" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">The state changes while moving toward the goal at the upper right. The way the model is applied is Claude's reading, not a diagnosis</text>
+<rect x="107" y="523" width="160" height="413" rx="10" fill="#f8fafc"/>
+<path d="M115,523 H259" fill="none" stroke="#0f172a" stroke-width="3"/>
+<rect x="273" y="523" width="660" height="413" rx="10" fill="#f8fafc"/>
+<path d="M281,523 H925" fill="none" stroke="#0f172a" stroke-width="3"/>
+<rect x="939" y="523" width="160" height="413" rx="10" fill="#f8fafc"/>
+<path d="M947,523 H1091" fill="none" stroke="#0f172a" stroke-width="3"/>
+<rect x="1105" y="523" width="216" height="413" rx="10" fill="#f8fafc"/>
+<path d="M1113,523 H1313" fill="none" stroke="#0f172a" stroke-width="3"/>
+<rect x="1327" y="523" width="160" height="413" rx="10" fill="#f8fafc"/>
+<path d="M1335,523 H1479" fill="none" stroke="#0f172a" stroke-width="3"/>
+<text x="20" y="635" font-size="15" fill="#334155" text-anchor="start">Exchanges</text>
+<text x="20" y="655" font-size="13.5" fill="#0f172a" text-anchor="start" font-weight="700">Touchpoints</text>
+<text x="20" y="858" font-size="15" fill="#334155" text-anchor="start">Their own</text>
+<text x="20" y="878" font-size="18" fill="#0f172a" text-anchor="start" font-weight="700">words</text>
+<path d="M307,647 L381,647" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M381,647 L455,647" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M455,647 L529,647" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M529,647 L603,647" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M603,647 L677,647" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M677,647 L751,647" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M751,647 L825,647" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M825,647 L899,647" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M899,647 L1019,739" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M1019,739 L1139,739" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M1139,739 L1213,739" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M1213,739 L1287,739" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M1287,739 L1366,739" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M1366,739 L1449,739" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M20,693 H1490" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="9 6"/>
+<text x="20" y="713" font-size="15" fill="#334155" text-anchor="start">Departed</text>
+<text x="20" y="731" font-size="15" fill="#334155" text-anchor="start">from plan</text>
+<circle cx="307" cy="647" r="25" fill="#ffffff" stroke="#0f766e" stroke-width="5"/><text x="307" y="653" font-size="15" fill="#0f766e" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Sign</text>
+<text x="307" y="595" font-size="13" fill="#0f172a" text-anchor="middle">Please</text><text x="307" y="611" font-size="13" fill="#0f172a" text-anchor="middle">come in</text>
+<text x="307" y="578" font-size="14" fill="#334155" text-anchor="middle">1</text>
+<rect x="356" y="624" width="50" height="46" rx="10" fill="#ffffff" stroke="#c2570c" stroke-width="5"/><text x="381" y="652" font-size="13" fill="#c2570c" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Action</text>
+<text x="381" y="579" font-size="13" fill="#0f172a" text-anchor="middle">Push the</text><text x="381" y="595" font-size="13" fill="#0f172a" text-anchor="middle">door open</text><text x="381" y="611" font-size="13" fill="#0f172a" text-anchor="middle">and go in</text>
+<text x="381" y="562" font-size="14" fill="#334155" text-anchor="middle">2</text>
+<circle cx="455" cy="647" r="25" fill="#ffffff" stroke="#0f766e" stroke-width="5"/><text x="455" y="653" font-size="15" fill="#0f766e" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Sign</text>
+<text x="455" y="563" font-size="13" fill="#0f172a" text-anchor="middle">We are a</text><text x="455" y="579" font-size="13" fill="#0f172a" text-anchor="middle">restaurant</text><text x="455" y="595" font-size="13" fill="#0f172a" text-anchor="middle">of many</text><text x="455" y="611" font-size="13" fill="#0f172a" text-anchor="middle">orders</text>
+<text x="455" y="546" font-size="14" fill="#334155" text-anchor="middle">3</text>
+<circle cx="529" cy="647" r="25" fill="#ffffff" stroke="#0f766e" stroke-width="5"/><text x="529" y="653" font-size="15" fill="#0f766e" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Sign</text>
+<text x="529" y="563" font-size="13" fill="#0f172a" text-anchor="middle">Tidy your</text><text x="529" y="579" font-size="13" fill="#0f172a" text-anchor="middle">hair, clean</text><text x="529" y="595" font-size="13" fill="#0f172a" text-anchor="middle">off the</text><text x="529" y="611" font-size="13" fill="#0f172a" text-anchor="middle">mud</text>
+<text x="529" y="546" font-size="14" fill="#334155" text-anchor="middle">4</text>
+<circle cx="603" cy="647" r="25" fill="#ffffff" stroke="#0f766e" stroke-width="5"/><text x="603" y="653" font-size="15" fill="#0f766e" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Sign</text>
+<text x="603" y="579" font-size="13" fill="#0f172a" text-anchor="middle">Leave</text><text x="603" y="595" font-size="13" fill="#0f172a" text-anchor="middle">your guns</text><text x="603" y="611" font-size="13" fill="#0f172a" text-anchor="middle">and bullets</text>
+<text x="603" y="562" font-size="14" fill="#334155" text-anchor="middle">5</text>
+<circle cx="677" cy="647" r="25" fill="#ffffff" stroke="#0f766e" stroke-width="5"/><text x="677" y="653" font-size="15" fill="#0f766e" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Sign</text>
+<text x="677" y="563" font-size="13" fill="#0f172a" text-anchor="middle">Take off</text><text x="677" y="579" font-size="13" fill="#0f172a" text-anchor="middle">your hats,</text><text x="677" y="595" font-size="13" fill="#0f172a" text-anchor="middle">coats and</text><text x="677" y="611" font-size="13" fill="#0f172a" text-anchor="middle">shoes</text>
+<text x="677" y="546" font-size="14" fill="#334155" text-anchor="middle">6</text>
+<circle cx="751" cy="647" r="25" fill="#ffffff" stroke="#0f766e" stroke-width="5"/><text x="751" y="653" font-size="15" fill="#0f766e" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Sign</text>
+<text x="751" y="579" font-size="13" fill="#0f172a" text-anchor="middle">Leave</text><text x="751" y="595" font-size="13" fill="#0f172a" text-anchor="middle">metal</text><text x="751" y="611" font-size="13" fill="#0f172a" text-anchor="middle">items</text>
+<text x="751" y="562" font-size="14" fill="#334155" text-anchor="middle">7</text>
+<circle cx="825" cy="647" r="25" fill="#ffffff" stroke="#0f766e" stroke-width="5"/><text x="825" y="653" font-size="15" fill="#0f766e" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Sign</text>
+<text x="825" y="595" font-size="13" fill="#0f172a" text-anchor="middle">Rub on</text><text x="825" y="611" font-size="13" fill="#0f172a" text-anchor="middle">the cream</text>
+<text x="825" y="578" font-size="14" fill="#334155" text-anchor="middle">8</text>
+<circle cx="899" cy="647" r="25" fill="#ffffff" stroke="#0f766e" stroke-width="5"/><text x="899" y="653" font-size="15" fill="#0f766e" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Sign</text>
+<text x="899" y="579" font-size="13" fill="#0f172a" text-anchor="middle">Sprinkle</text><text x="899" y="595" font-size="13" fill="#0f172a" text-anchor="middle">on the</text><text x="899" y="611" font-size="13" fill="#0f172a" text-anchor="middle">perfume</text>
+<text x="899" y="562" font-size="14" fill="#334155" text-anchor="middle">9</text>
+<circle cx="1019" cy="739" r="25" fill="#ffffff" stroke="#0f766e" stroke-width="5"/><path d="M992,712 l54,54 m0,-54 l-54,54" fill="none" stroke="#b91c1c" stroke-width="4"/><text x="1019" y="745" font-size="15" fill="#0f766e" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Sign</text>
+<text x="1019" y="785" font-size="14" fill="#334155" text-anchor="middle">10</text>
+<text x="1019" y="804" font-size="13" fill="#0f172a" text-anchor="middle">Rub in the salt</text>
+<rect x="1114" y="716" width="50" height="46" rx="10" fill="#ffffff" stroke="#c2570c" stroke-width="5"/><text x="1139" y="744" font-size="13" fill="#c2570c" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Action</text>
+<text x="1139" y="785" font-size="14" fill="#334155" text-anchor="middle">11</text>
+<text x="1139" y="804" font-size="13" fill="#0f172a" text-anchor="middle">Push the</text><text x="1139" y="820" font-size="13" fill="#0f172a" text-anchor="middle">door behind</text>
+<circle cx="1213" cy="739" r="25" fill="#ffffff" stroke="#0f766e" stroke-width="5"/><path d="M1186,712 l54,54 m0,-54 l-54,54" fill="none" stroke="#b91c1c" stroke-width="4"/><text x="1213" y="745" font-size="15" fill="#0f766e" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Sign</text>
+<text x="1213" y="785" font-size="14" fill="#334155" text-anchor="middle">12</text>
+<text x="1213" y="804" font-size="13" fill="#0f172a" text-anchor="middle">Come into</text><text x="1213" y="820" font-size="13" fill="#0f172a" text-anchor="middle">the belly</text>
+<circle cx="1287" cy="739" r="25" fill="#ffffff" stroke="#0f766e" stroke-width="5"/><text x="1287" y="745" font-size="14" fill="#0f766e" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Voice</text>
+<text x="1287" y="785" font-size="14" fill="#334155" text-anchor="middle">13</text>
+<text x="1287" y="804" font-size="13" fill="#0f172a" text-anchor="middle">Calls</text><text x="1287" y="820" font-size="13" fill="#0f172a" text-anchor="middle">“Hurry”</text>
+<rect x="1341" y="716" width="50" height="46" rx="10" fill="#ffffff" stroke="#6d4aa3" stroke-width="5"/><text x="1366" y="744" font-size="13" fill="#6d4aa3" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Action</text>
+<text x="1366" y="785" font-size="14" fill="#334155" text-anchor="middle">14</text>
+<text x="1366" y="804" font-size="13" fill="#0f172a" text-anchor="middle">The dogs</text><text x="1366" y="820" font-size="13" fill="#0f172a" text-anchor="middle">burst in</text>
+<circle cx="1449" cy="739" r="25" fill="#ffffff" stroke="#6d4aa3" stroke-width="5"/><text x="1449" y="745" font-size="14" fill="#6d4aa3" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Voice</text>
+<text x="1449" y="785" font-size="14" fill="#334155" text-anchor="middle">15</text>
+<text x="1449" y="804" font-size="13" fill="#0f172a" text-anchor="middle">The hunter</text><text x="1449" y="820" font-size="13" fill="#0f172a" text-anchor="middle">calls out</text>
+<text x="381" y="864" font-size="13" fill="#334155" text-anchor="middle">“They</text><text x="381" y="880" font-size="13" fill="#334155" text-anchor="middle">serve you</text><text x="381" y="896" font-size="13" fill="#334155" text-anchor="middle">a meal</text><text x="381" y="912" font-size="13" fill="#334155" text-anchor="middle">for free”</text>
+<text x="455" y="864" font-size="13" fill="#334155" text-anchor="middle">“It's quite</text><text x="455" y="880" font-size="13" fill="#334155" text-anchor="middle">popular”</text>
+<text x="529" y="864" font-size="13" fill="#334155" text-anchor="middle">“This is</text><text x="529" y="880" font-size="13" fill="#334155" text-anchor="middle">a house</text><text x="529" y="896" font-size="13" fill="#334155" text-anchor="middle">with strict</text><text x="529" y="912" font-size="13" fill="#334155" text-anchor="middle">manners”</text>
+<text x="677" y="864" font-size="13" fill="#334155" text-anchor="middle">“Very important people</text><text x="677" y="880" font-size="13" fill="#334155" text-anchor="middle">must come here</text><text x="677" y="896" font-size="13" fill="#334155" text-anchor="middle">all the time”</text>
+<text x="825" y="864" font-size="13" fill="#334155" text-anchor="middle">“They really</text><text x="825" y="880" font-size="13" fill="#334155" text-anchor="middle">do think of</text><text x="825" y="896" font-size="13" fill="#334155" text-anchor="middle">everything”</text>
+<text x="899" y="864" font-size="13" fill="#334155" text-anchor="middle">“They</text><text x="899" y="880" font-size="13" fill="#334155" text-anchor="middle">made a</text><text x="899" y="896" font-size="13" fill="#334155" text-anchor="middle">mistake”</text>
+<text x="1019" y="864" font-size="13" fill="#334155" text-anchor="middle">“Something's odd”</text>
+<text x="1139" y="864" font-size="13" fill="#334155" text-anchor="middle">“Run</text><text x="1139" y="880" font-size="13" fill="#334155" text-anchor="middle">aw...”</text>
+<text x="1250" y="864" font-size="13" fill="#334155" text-anchor="middle">“Waah!”</text>
+<text x="1449" y="864" font-size="13" fill="#334155" text-anchor="middle">“Hey,</text><text x="1449" y="880" font-size="13" fill="#334155" text-anchor="middle">over here!”</text>
+<rect x="16" y="946" width="1588" height="233" rx="10" fill="#f8fafc" stroke="#c3ccd8" stroke-width="1.5"/>
+<text x="100" y="965" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Shaken</text>
+<text x="100" y="982" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Lost in the mountains</text>
+<text x="383" y="965" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Protecting</text>
+<text x="383" y="982" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Going on through the doors</text>
+<text x="688" y="965" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Shaken</text>
+<text x="688" y="982" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">The door with the salt</text>
+<text x="992" y="965" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">? (cannot be read)</text>
+<text x="992" y="982" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">In front of the keyholes</text>
+<text x="1297" y="965" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">As usual</text>
+<text x="1297" y="982" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">In the grass</text>
+<path d="M16,990 H1604" stroke="#c3ccd8"/>
+<text x="26" y="1008" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">Fear</text>
+<text x="100" y="1008" font-size="14" fill="#334155" text-anchor="start">Being harmed. “Something dreadful will happen” (the same throughout)</text>
+<path d="M16,1015 H1604" stroke="#c3ccd8"/>
+<text x="26" y="1041" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">Grip</text>
+<text x="100" y="1032.5" font-size="14" fill="#334155" text-anchor="start">Medium. They say out loud that</text><text x="100" y="1049.5" font-size="14" fill="#334155" text-anchor="start">they are in trouble</text>
+<text x="383" y="1033" font-size="14" fill="#334155" text-anchor="start">Strong. Rationalization. “Very important</text><text x="383" y="1050" font-size="14" fill="#334155" text-anchor="start">people must come here all the time”</text>
+<text x="688" y="1033" font-size="14" fill="#334155" text-anchor="start">Medium. They stop taking things in a good</text><text x="688" y="1050" font-size="14" fill="#334155" text-anchor="start">light and tell each other it is odd</text>
+<text x="992" y="1032.5" font-size="14" fill="#334155" text-anchor="start">Cannot be read. How they protect</text><text x="992" y="1049.5" font-size="14" fill="#334155" text-anchor="start">themselves is not seen in the text</text>
+<text x="1297" y="1033" font-size="14" fill="#334155" text-anchor="start">Medium. They buy pheasants to take home.</text><text x="1297" y="1050" font-size="14" fill="#334155" text-anchor="start">Back to what they first had in mind</text>
+<path d="M16,1057 H1604" stroke="#c3ccd8"/>
+<text x="26" y="1083" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">Tolerance</text>
+<text x="100" y="1075" font-size="14" fill="#334155" text-anchor="start">Only just enough. “I want to eat</text><text x="100" y="1092" font-size="14" fill="#334155" text-anchor="start">something so badly I could collapse”</text>
+<text x="383" y="1075" font-size="14" fill="#334155" text-anchor="start">Only just enough. Still hungry. They</text><text x="383" y="1092" font-size="14" fill="#334155" text-anchor="start">secretly eat the cream</text>
+<text x="688" y="1074.5" font-size="14" fill="#334155" text-anchor="start">Only just enough. They start to shake</text><text x="688" y="1091.5" font-size="14" fill="#334155" text-anchor="start">and tremble</text>
+<text x="992" y="1074.5" font-size="14" fill="#334155" text-anchor="start">Runs out. “Because their hearts</text><text x="992" y="1091.5" font-size="14" fill="#334155" text-anchor="start">ached so much”</text>
+<text x="1297" y="1074.5" font-size="14" fill="#334155" text-anchor="start">Cannot be read. Only their faces do not</text><text x="1297" y="1091.5" font-size="14" fill="#334155" text-anchor="start">go back to the way they were</text>
+<path d="M16,1099 H1604" stroke="#c3ccd8"/>
+<text x="26" y="1125" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">Pressure</text>
+<text x="100" y="1116.5" font-size="14" fill="#334155" text-anchor="start">Presses close. They have lost their</text><text x="100" y="1133.5" font-size="14" fill="#334155" text-anchor="start">way and are cold and hungry</text>
+<text x="383" y="1117" font-size="14" fill="#334155" text-anchor="start">Continues, but stays within bounds. The</text><text x="383" y="1134" font-size="14" fill="#334155" text-anchor="start">orders go on. By obeying, they can still go on</text>
+<text x="688" y="1125" font-size="14" fill="#334155" text-anchor="start">Presses close. The order to rub in the salt</text>
+<text x="992" y="1116.5" font-size="14" fill="#334155" text-anchor="start">Goes beyond tolerance. The door will not</text><text x="992" y="1133.5" font-size="14" fill="#334155" text-anchor="start">move, and blue eyes peer in</text>
+<text x="1297" y="1125" font-size="14" fill="#334155" text-anchor="start">Small. The restaurant vanished like smoke</text>
+<path d="M16,1141 H1604" stroke="#c3ccd8"/>
+<text x="26" y="1165" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700">Support</text>
+<text x="100" y="1156.5" font-size="14" fill="#334155" text-anchor="start">They lost their guide, and the dogs</text><text x="100" y="1173.5" font-size="14" fill="#334155" text-anchor="start">collapsed too</text>
+<text x="383" y="1156.5" font-size="14" fill="#334155" text-anchor="start">They give up their guns and their glasses</text><text x="383" y="1173.5" font-size="14" fill="#334155" text-anchor="start">themselves</text>
+<text x="688" y="1156.5" font-size="14" fill="#334155" text-anchor="start">They check with each other what they</text><text x="688" y="1173.5" font-size="14" fill="#334155" text-anchor="start">have noticed</text>
+<text x="992" y="1156.5" font-size="14" fill="#334155" text-anchor="start">None. They left their guns at an</text><text x="992" y="1173.5" font-size="14" fill="#334155" text-anchor="start">earlier door</text>
+<text x="1297" y="1165" font-size="14" fill="#334155" text-anchor="start">The dogs and the hunter. They eat dumplings</text>
+<rect x="16" y="1195" width="1588" height="80" rx="10" fill="#f8fafc" stroke="#c3ccd8"/>
+<circle cx="48" cy="1223" r="10" fill="#ffffff" stroke="#0f766e" stroke-width="5"/><text x="68" y="1229" font-size="12" fill="#0f172a" text-anchor="start">Started by the restaurant</text>
+<circle cx="226" cy="1223" r="10" fill="#ffffff" stroke="#c2570c" stroke-width="5"/><text x="246" y="1229" font-size="12" fill="#0f172a" text-anchor="start">Started by the two gentlemen</text>
+<circle cx="434" cy="1223" r="10" fill="#ffffff" stroke="#6d4aa3" stroke-width="5"/><text x="454" y="1229" font-size="12" fill="#0f172a" text-anchor="start">Started by others</text>
+<rect x="616" y="1213" width="22" height="20" rx="5" fill="#ffffff" stroke="#334155" stroke-width="3"/><text x="647" y="1229" font-size="13" fill="#0f172a" text-anchor="start">Action, not an exchange of words</text>
+<path d="M855,1213 l20,20 m0,-20 l-20,20" fill="none" stroke="#b91c1c" stroke-width="4"/><text x="885" y="1229" font-size="13" fill="#0f172a" text-anchor="start">Did not go through</text>
+<text x="36" y="1257" font-size="14" fill="#334155" text-anchor="start">The way of writing the touchpoints follows CJML v3.0 (© SINTEF, CC BY-SA 4.0, cjml.no), with the symbols replaced by words and the states of mind added. This figure is also licensed under CC BY-SA 4.0</text></svg>

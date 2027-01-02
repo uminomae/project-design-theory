@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/project-tdd-en.html directly.
+  Source: knowledge/research/project-tdd/READER-project-tdd-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of project-tdd.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: project-tdd.html, "テスト駆動開発を、「素朴なテスト駆動開発」につなぐ") of "Connecting Test-Driven Development to “Naive Test-Driven Development”". This page connects test-driven development to what this site calls “naive test-driven development” (under construction). The latter name distinguishes a way of making things such as diagrams and choosing words, checking one thing at a time when it is impossible to write down beforehand what would make them right. The page names three approaches according to what serves as the test and applies them to the facade pattern. It also presents the view that people and tests guide design together and gives a name to a narrower form of the third approach, “test-driven development driven by the test as a boundary object.”
+  This page connects test-driven development to this site's “naive test-driven development” by distinguishing three approaches according to what serves as the test and applying them to the facade pattern. Calling human judgment a test is an extension of the term on this site and falls outside the definition on the concept page.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：「素朴なテスト駆動開発」に、何が当たるかの説明。読み手が手順を行う形ではない">
+    <meta name="pd-adapts-hub" content="Decide, check, and make the next decision">
+    <meta name="pd-adapts-members" content="reader/test-driven-development.html | reader/project-pattern-facade.html">
+    <meta name="pd-adapts-ground" content="same-form | The same loop appears both in development where tests are written first and in the way of finding the words of an entrance. A decision is made, feedback comes back on whether it was right, and that guides the next decision.">
+    <title>Connecting Test-Driven Development to “Naive Test-Driven Development” | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/project-tdd-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/project-tdd.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/project-tdd-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="This page connects test-driven development to what this site calls “naive test-driven development” (under construction). The latter name distinguishes a way of making things such as diagrams and choosing words, checking one thing at a time when it is impossible to write down beforehand what would make them right. The page names three approaches according to what serves as the test and applies them to the facade pattern. It also presents the view that people and tests guide design together and gives a name to a narrower form of the third approach, “test-driven development driven by the test as a boundary object.”">
+    <meta property="og:title" content="Connecting Test-Driven Development to “Naive Test-Driven Development”">
+    <meta property="og:description" content="This page connects test-driven development to what this site calls “naive test-driven development” (under construction). The latter name distinguishes a way of making things such as diagrams and choosing words, checking one thing at a time when it is impossible to write down beforehand what would make them right. The page names three approaches according to what serves as the test and applies them to the facade pattern. It also presents the view that people and tests guide design together and gives a name to a narrower form of the third approach, “test-driven development driven by the test as a boundary object.”">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/project-tdd-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/project-tdd-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Connecting Test-Driven Development to “Naive Test-Driven Development”. A part in the middle joining two openings of different shapes">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/project-tdd-en.png">
+    <meta name="twitter:title" content="Connecting Test-Driven Development to “Naive Test-Driven Development”">
+    <meta name="twitter:description" content="This page connects test-driven development to what this site calls “naive test-driven development” (under construction). The latter name distinguishes a way of making things such as diagrams and choosing words, checking one thing at a time when it is impossible to write down beforehand what would make them right. The page names three approaches according to what serves as the test and applies them to the facade pattern. It also presents the view that people and tests guide design together and gives a name to a narrower form of the third approach, “test-driven development driven by the test as a boundary object.”">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Connecting Test-Driven Development to “Naive Test-Driven Development”",
+          "description": "This page connects test-driven development to what this site calls “naive test-driven development” (under construction). The latter name distinguishes a way of making things such as diagrams and choosing words, checking one thing at a time when it is impossible to write down beforehand what would make them right. The page names three approaches according to what serves as the test and applies them to the facade pattern. It also presents the view that people and tests guide design together and gives a name to a narrower form of the third approach, “test-driven development driven by the test as a boundary object.”",
+          "keywords": "test-driven development, TDD, naive test-driven development, facade pattern, sense of fit, boundary objects, adapter, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/project-tdd-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-tdd-en.html",
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Test-driven development"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="project-tdd.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="project-tdd-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: project-tdd.html, "テスト駆動開発を、「素朴なテスト駆動開発」につなぐ") of "Connecting Test-Driven Development to “Naive Test-Driven Development”". This page connects test-driven development to what this site calls “naive test-driven development” (under construction). The latter name distinguishes a way of making things such as diagrams and choosing words, checking one thing at a time when it is impossible to write down beforehand what would make them right. The page names three approaches according to what serves as the test and applies them to the facade pattern. It also presents the view that people and tests guide design together and gives a name to a narrower form of the third approach, “test-driven development driven by the test as a boundary object.” This page connects test-driven development to this site's “naive test-driven development” by distinguishing three approaches according to what serves as the test and applying them to the facade pattern. Calling human judgment a test is an extension of the term on this site and falls outside the definition on the concept page. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/project-tdd/READER-project-tdd-en.md">the English manuscript on GitHub</a><br>
+                Note: The judgments about which accounts fit where are provisional. <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-30.</b> The original is <a href="project-tdd.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>Connecting Test-Driven Development to “Naive Test-Driven Development”</h1>
+                <p class="reader-subtitle">Naming a way of making things in which human judgment is the test</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ptd-gist"><span class="reader-lead__label">In short</span>
+<p>At pjdhiro's request, Claude explains on this page why a way of making things for which a test cannot be written beforehand, checking one thing at a time as in test-driven development, is called “naive test-driven development (test-driven development in which human judgment is the test).”</p>
+<p>Question: can it still be called test-driven development when making something such as a diagram or wording, where it is impossible to write down in advance what would make it right?</p>
+<p>Answer for now: this site will call it that. The person who judges whether it fits is there before anything is made, so this site takes that person's judgment as the test and calls the approach “naive test-driven development.”</p>
+<p>Outline: the page defines the terms, shows the names of three ways of proceeding and where accounts from elsewhere fit in tables, applies them to the facade pattern, and looks at how people and tests guide design together before turning to the weak points.</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/project-tdd-en.png" width="1200" height="630" alt="Connecting Test-Driven Development to “Naive Test-Driven Development”. A part in the middle joining two openings of different shapes" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span><a href="test-driven-development-en.html">Test-driven development</a> was originally a term for making programs. For addition on a calculator, a test is written beforehand that says “Enter 2 and 3 and the result is 5,” and the program is made to pass it. When giving handover materials the words of their entrance, it is impossible to write down in advance which words will fit. Even so, each choice can be checked and made again if it does not sit right. What should this way of proceeding be called?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>This site will call it “naive test-driven development.” Like the original test-driven development, it proceeds by checking one thing at a time. The difference is that human judgment answers whether something fits in place of a written test.</p>
+<p>One example is the way of finding the words of an entrance described in “<a href="project-pattern-facade-en.html">A Design Pattern for Projects: Facade</a>”.</p>
+</div>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="defining-naive-test-driven-development" open><summary><h2 class="sec-h2">Defining “naive test-driven development”</h2></summary><div class="secbody">
+
+
+<p><a id="ptd-definition"></a><strong>“Naive test-driven development (test-driven development in which human judgment is the test)” is a way of proceeding when it is impossible to write down beforehand what would make something right. Human judgment serves as the test. Each time a decision is made, the result is examined and checked, and what is learned guides the next decision.</strong></p>
+<p>What to do and who does it are described in “<a href="naive-tdd-en.html">How to Practice “Naive Test-Driven Development”</a>”.</p>
+<p>“Human judgment serves as the test” means that in place of a written test, a person looks and decides whether something fits. The person making the judgment may be the person making the thing or someone else. For the words of an entrance, answers include “It sits right” and “The reader got lost.”</p>
+<p>Here, what serves as the test is there before anything is made. That is because the person who will judge is already there. What is missing beforehand is the answer to what would make it right. The answer comes when that person looks at what has been made. In terms of the table that divides what goes into a test into four parts (“<a href="test-driven-development-en.html#tdd-details">What goes into a test?</a>”), “what makes the judgment” is there beforehand, and the “expected result” cannot be written down beforehand.</p>
+<p>On this page, “naive” means that it is possible to start without tools or automation.</p>
+<p>Under the definition on the page “What Is Test-Driven Development?”, human judgment falls outside what counts as a test. That is because the expected result has not been decided beforehand. This site extends the use of the word <em>test</em> to include it.</p>
+<p>The reason for checking after each decision is to shorten the gap between making a decision and finding out whether it was right. The focus on this gap comes from the preface to the 2002 textbook by Kent Beck, who popularized test-driven development (“<a href="test-driven-development-en.html#tdd-sayings">How has it been described?</a>”). Beck writes about programming. Extending this to making diagrams and choosing words, and allowing a person's <a href="about-en.html#shikkuri">sense of fit</a> to serve as a check, is this site's reinterpretation.</p>
+<p>The names are kept separate to avoid confusion. Takuto Wada, who translated Beck's article into Japanese, writes that if Beck's view is respected, it would be a mistake to call writing automated tests or simply writing tests first “test-driven development” (“<a href="test-driven-development-en.html#tdd-neighbors">How does it differ from similar terms?</a>”).</p>
+<h3 id="what-is-it-useful-for">What is it useful for?</h3>
+<p><a id="ptd-useful"></a>Even when making something for which a test cannot be written, the question can be asked, “When and how will it become clear whether the decision just made was right?” If there is no answer, one option is to make a smaller decision and check sooner.</p>
+</div></details><details class="sec" id="which-ways-of-proceeding-fit" open><summary><h2 class="sec-h2">Which ways of proceeding fit?</h2></summary><div class="secbody">
+
+
+<p><a id="ptd-scope"></a>“<a href="test-driven-development-en.html#tdd-axis">What Is Test-Driven Development?</a>” divides ways of proceeding into three according to where the answer to what would make something right can be found before it is made. This site distinguishes the three by the following names.</p>
+<p>The names differ according to what serves as the test. In the first two, the answer or object to compare against is there before anything is made. In the third, there is no answer to compare against, and the person who will judge is already there. All three keep the same promise. The promise is to make one decision, check it, and use what is learned to make the next decision.</p>
+<div class="tablefit cols-5 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Where the answer is</th>
+<th>How to check</th>
+<th>When it does not fit</th>
+<th>On this site</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Name">Test-driven development in which a predetermined answer is the test</td>
+<td data-label="Where the answer is">Written down or provided as a sample before anything is made</td>
+<td data-label="How to check">Compare with the written result or the sample</td>
+<td data-label="When it does not fit">Remake it to match</td>
+<td data-label="On this site">Usually called simply “test-driven development”</td>
+</tr>
+<tr>
+<td data-label="Name">Test-driven development in which the previous version is the test</td>
+<td data-label="Where the answer is">In what already exists</td>
+<td data-label="How to check">Compare with what was copied from the previous version</td>
+<td data-label="When it does not fit">Check whether the change was intentional and correct it if it was not</td>
+<td data-label="On this site">Called by this name</td>
+</tr>
+<tr>
+<td data-label="Name">Test-driven development in which human judgment is the test</td>
+<td data-label="Where the answer is">Nowhere yet. The person who will judge is already there</td>
+<td data-label="How to check">A person looks and judges whether it is good</td>
+<td data-label="When it does not fit">Choose again</td>
+<td data-label="On this site">Usually called “naive test-driven development” for short</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p><a id="ptd-names"></a>The third name makes it clear what the test is, but it is long for everyday use. So it is usually called “naive test-driven development” for short. The long name is used when the three are compared side by side.</p>
+<p>For a packed lunch, the first way is to pack it just as shown in a sample photo. The second is to compare the taste with the usual one and make it again. The third is to have someone eat it, ask whether it tastes good, and change what goes into the next one.</p>
+<p>Even when there is a previous version, there are two ways to look at it. Checking whether it is the same as before falls under the second. Having a person decide whether it is better than before falls under the third.</p>
+<p>Having a person look and check does not necessarily put it in the third group. Checking against a sample or conditions decided in advance falls under the first.</p>
+<h3 id="which-accounts-fit-where">Which accounts fit where?</h3>
+<p><a id="ptd-sort"></a>The approaches lined up in “<a href="test-driven-development-en.html#tdd-compare">Comparing accounts on the same points</a>” and “<a href="test-driven-development-en.html#tdd-visual">How are screens, images and videos checked?</a>” are placed in the three groups. What goes into each group is the way of checking. These names apply when that way of checking is used to make things one at a time and what is learned guides the next decision.</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Ways of checking that fit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Name">A predetermined answer is the test</td>
+<td data-label="Ways of checking that fit">Project Mercury, Beck's two rules, Beck's five steps, Martin's three laws, Shore's textbook, ISTQB teaching materials, the classical school, the mockist school, acceptance test-driven development, behavior-driven development, evaluation-driven development, Visual TDD, test-driven development for screens</td>
+</tr>
+<tr>
+<td data-label="Name">The previous version is the test</td>
+<td data-label="Ways of checking that fit">Tests that capture current behavior, comparing screenshots, comparing with previous output, watching the original video and then, right after it, the one being checked</td>
+</tr>
+<tr>
+<td data-label="Name">Human judgment is the test</td>
+<td data-label="Ways of checking that fit">REPL-driven design, Hansson's view of design, visually inspecting the appearance of a screen, watching videos one at a time and scoring them, choosing the better of two videos</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>A/B testing (a way of checking by giving users two versions and comparing the numbers) spans all three, so it is left out of this table. The reason is examined in “<a href="#ptd-ab">What falls outside the three names</a>.”</p>
+<p>The original accounts do not call the approaches in the bottom two groups test-driven development. Some in the top group, such as Project Mercury and evaluation-driven development, are not called that either. In every case, it is this site that calls them so. One account has been found that describes visual checking as close to the practice of test-driven development (Coleman). The reason for leaving out Beck's broader wording is given in “<a href="test-driven-development-en.html#tdd-axis">What distinguishes the types?</a>”.</p>
+<p>Hansson wrote an article rejecting test-driven development. Judging the quality of a design by whether it has become clearer than before is close to “naive test-driven development,” while his refusal to call it test-driven development goes the other way. The two articles read here do not describe a way of proceeding in which each decision is followed by a check (“<a href="test-driven-development-en.html#tdd-origin">Where did the term test-driven development come from?</a>”).</p>
+<h3 id="the-approaches-mix-within-a-single-piece-of-work">The approaches mix within a single piece of work</h3>
+<p><a id="ptd-mix"></a>Some parts of what is being made can be decided by tests, and others are entrusted to human judgment (“<a href="test-driven-development-en.html#tdd-judge">How much is decided by tests and where does human judgment take over?</a>”). On a registration screen, “The form cannot be submitted if the name field is empty” makes a predetermined answer the test. For “Does it feel pleasant to use?”, human judgment is the test in this site's terminology. If the reason it feels unpleasant can be put into words during development, those words become the test from then on.</p>
+<h3 id="what-falls-outside-the-three-names">What falls outside the three names</h3>
+<p><a id="ptd-ab"></a>Some things fall outside the three names. A/B testing is one of them (“<a href="test-driven-development-en.html#tdd-ab">How much is decided by tests and where does human judgment take over?</a>”). For a registration screen, visitors are randomly assigned either the current screen or a screen with fewer input fields, and the proportions who complete registration are compared. How much the proportion must rise for the new version to be adopted can be written down beforehand. What kind of screen will raise it remains unknown until it is used.</p>
+<p>The answer comes back differently from the way it does when “human judgment is the test.” With human judgment, someone looks and decides whether something fits. In A/B testing, the behavior of many people who have never been asked whether it is good is counted. A person looks at the numbers and decides whether to adopt it. This site leaves it spanning the three without settling on a single name.</p>
+<p>A/B testing is seen as belonging to the family of test-driven development when it keeps the same promise as the three approaches. One decision is made and checked, and what is learned guides the next decision. According to the paper by Kohavi and colleagues, there are differences from written tests.</p>
+<ul>
+<li><strong>When no difference appears:</strong> There may really be no difference, or too few people may have taken part to tell the difference. Nor can it be said that there is no harm.</li>
+<li><strong>What can be learned:</strong> Which is better and by how much. The reason remains unknown.</li>
+<li><strong>Taking a longer view:</strong> Some of this can be estimated by including measures such as the number of return visits.</li>
+</ul>
+<p>People look into the reasons and what the numbers leave out.</p>
+<details class="acc"><summary>Note — Where the condition for including it in the family comes from</summary>
+
+<p>The condition for including it in the family is Claude's own formulation. In a 2013 article, Barry O'Reilly gave test-driven development as one example of where experimental thinking applies. He gave A/B testing as an example of how to collect data. The direction of inclusion is the reverse of the one on this page. O'Reilly did not write that A/B testing is test-driven development.</p>
+</details>
+
+<p>The following fit none of the three and are also left out of the family of test-driven development.</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>What falls outside</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="What falls outside">Having someone look at the finished work just once</td>
+<td data-label="Reason">What is learned goes unused in the next step</td>
+</tr>
+<tr>
+<td data-label="What falls outside">Adding only tests after the work is finished</td>
+<td data-label="Reason">During development, the checks played no part in deciding what came next</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="in-the-facade-pattern" open><summary><h2 class="sec-h2">In the facade pattern</h2></summary><div class="secbody">
+
+
+<p><a id="ptd-facade"></a>“<a href="project-pattern-facade-en.html">A Design Pattern for Projects: Facade</a>” describes how to find the words of an entrance placed in front of a complicated activity. Each of the six steps comes with questions for checking. Words are pointed out, connected by lines, and the lines are given names. This is repeated, and words that sit right are placed at the entrance.</p>
+<p>Which words will sit right cannot be written down beforehand. A person looks and decides, so this falls under “human judgment is the test” among the three. Along the way, some checks use questions decided in advance, such as whether there are any lines that can only be labeled “is related to.”</p>
+<p>Two tests come into play each time a line is drawn to connect two words. First, the line is checked against the rules already in place. If it fails to fit, the connection is redrawn. Next, a person looks at the line and decides whether it sits right. The rules fall under “a predetermined answer is the test,” and the person under “human judgment is the test.”</p>
+<p>For example, when words are connected on <a href="about-en.html">this site</a>, the rules of <a href="knowledge-type-en.html">knowledge types</a>, the <a href="c4-model-en.html">C4 model</a>, <a href="uml-en.html">UML</a> and <a href="dita-en.html">DITA</a> are called up. If it is impossible to say which of the two sides the name of the line is about, the connection is redrawn. A line may fit every rule and still fail to sit right. Sometimes the rules themselves are revised then.</p>
+<p>Set alongside the steps of test-driven development that Kent Beck described in a 2023 article, the comparison looks like this.</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>In test-driven development</th>
+<th>In the facade pattern</th>
+<th>How far the resemblance goes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="In test-driven development">List the situations to check</td>
+<td data-label="In the facade pattern">Read the “questions for checking” of each step first</td>
+<td data-label="How far the resemblance goes">The questions are set from the start. Adding situations oneself is left undescribed</td>
+</tr>
+<tr>
+<td data-label="In test-driven development">Turn one into a working test</td>
+<td data-label="In the facade pattern">Point out the words, connect them with a line, and see whether the line can be named</td>
+<td data-label="How far the resemblance goes">A person looks in place of a written test</td>
+</tr>
+<tr>
+<td data-label="In test-driven development">Make it pass the test</td>
+<td data-label="In the facade pattern">If the words cannot be pointed out, the line cannot be named, or something does not sit right, rephrase the words or redraw the connection</td>
+<td data-label="How far the resemblance goes">Closely resembles it</td>
+</tr>
+<tr>
+<td data-label="In test-driven development">Refine the form</td>
+<td data-label="In the facade pattern">Find words that were hidden by looking at lines with similar names, and redraw the diagram</td>
+<td data-label="How far the resemblance goes">Correcting and refining are not separated</td>
+</tr>
+<tr>
+<td data-label="In test-driven development">Repeat until the list is empty</td>
+<td data-label="In the facade pattern">Move on if the diagram changes very little after another pass</td>
+<td data-label="How far the resemblance goes">The sign that it is time to stop differs</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>For example, suppose an entrance is being made for handing over the neighborhood summer festival. “Venue” and “money” are joined by a line labeled “pay in advance.” If the words make sense when read together, the next line is drawn. If the only possible label is “is related to,” the connection is revisited on the spot.</p>
+<p>Checking each line keeps the gap short. Reviewing the diagram after all the lines have been drawn means having to look for where things went wrong.</p>
+<details class="acc"><summary>Note — Where the comparison comes from</summary>
+
+<p>Claude lined up the wording of the two pages and matched the steps. The comparison gives no measure of how well they work.</p>
+</details>
+
+</div></details><details class="sec" id="people-and-tests-guide-design-together" open><summary><h2 class="sec-h2">People and tests guide design together</h2></summary><div class="secbody">
+
+
+<p><a id="ptd-together"></a>Accounts from elsewhere differ in how much weight they give to tests or to people in guiding design. Some, like Beck and Martin, write about both (“<a href="test-driven-development-en.html#tdd-compare">Comparing accounts on the same points</a>”). This site, too, does not settle on one or the other, and takes the view that people and tests guide design together. That is because what a person decides after looking becomes the next question to check, and that question helps with the next decision.</p>
+<p>For the entrance to the summer festival, suppose the word “venue” does not sit right. Thinking about why brings the question “Will first-time visitors be confused?” into words. Starting with the next word, that question can be applied first. A person looks again at what the question fails to uncover.</p>
+<h3 id="written-questions-and-judgments-resemble-boundary-objects">Written questions and judgments resemble boundary objects</h3>
+<p>This working resembles that of <a href="boundary-objects-en.html#what-kind-of-thing-is-a-boundary-object">boundary objects</a>. Boundary objects are things that people in different positions recognize as the same things while using them for their own purposes. Star and Griesemer named them in a 1989 paper. Set side by side, the comparison looks like this.</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>With boundary objects</th>
+<th>With questions and judgments kept in writing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="With boundary objects">They are used with different meanings in different positions</td>
+<td data-label="With questions and judgments kept in writing">For the person judging, they provide a point of reference for checking. For the person making something, they offer a clue to what needs fixing</td>
+</tr>
+<tr>
+<td data-label="With boundary objects">They change to suit each setting</td>
+<td data-label="With questions and judgments kept in writing">The person in charge of the venue applies the same question, “Will first-time visitors be confused?”, to directions. The person in charge of accounts applies it to how to pay</td>
+</tr>
+<tr>
+<td data-label="With boundary objects">They are recognized as the same thing across settings</td>
+<td data-label="With questions and judgments kept in writing">Because the question is written down, it can be used again later or by someone else</td>
+</tr>
+<tr>
+<td data-label="With boundary objects">They emerge as people work together without anyone designing them</td>
+<td data-label="With questions and judgments kept in writing">Questions that accumulate as judgments are made resemble this. Questions that come with the steps from the start do not</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>The resemblance lies in the questions and judgments kept in writing. A judgment made on the spot and left unwritten never becomes something others can use.</p>
+<h3 id="naming-what-is-kept-in-writing-and-used">Naming what is kept in writing and used</h3>
+<p><a id="ptd-boundary"></a><strong>Test-driven development driven by the test as a boundary object is a form of test-driven development in which human judgment is the test, the questions and judgments are kept in writing, and those in different positions use them for their own purposes.</strong></p>
+<p>The name calls it a boundary object, but the claim goes only as far as resemblance.</p>
+<p>One example is an exchange in which a person asks AI for a proposal, the AI asks “Does it sit right?”, and the person answers. The question and the person's judgment remain in the record of the exchange. The person reads it again to check why they made that decision. The AI reads it when making the next proposal or picking up where the work left off. Both use the same record for different purposes. Between people, an example is having a successor read the handover materials and write down where they got lost. The predecessor uses the record when revising the next chapter, and the successor uses it when starting the job.</p>
+<p>The record does no work simply by being there. It serves as a test when it is read again and used in making the next decision.</p>
+<p>This name narrows the third group further. Tests used by people in different positions also occur in the first group, as in acceptance test-driven development. This name is not used for those. Even when a question kept in writing is applied to the next decision, a person gives the answer each time as to whether something fits. Where the conditions themselves have been put into words, that part moves to the first group.</p>
+<p>The way of working of the facade pattern falls under the third group when its steps are followed. If the judgments made in answer to the questions are also kept in writing and used by others, this name applies too.</p>
+<details class="acc"><summary>Note — Where the comparison with boundary objects comes from</summary>
+
+<p>The left column gives what appears in Star and Griesemer's paper. The right column gives Claude's reading of how it applies. The paper discusses neither tests nor exchanges with AI. Claude sketched only the form of the example of a record of an exchange, drawing on how this site is made. Among the things the paper lists as boundary objects, the field records (p.408) are seen as a close match. An application of the theory of boundary objects to settings of work with AI appears in “<a href="boundary-objects-ai-en.html">Connecting the Theory of Boundary Objects to Settings of Work with AI</a>.”</p>
+</details>
+
+</div></details><details class="sec" id="weak-points" open><summary><h2 class="sec-h2">Weak points</h2></summary><div class="secbody">
+
+
+<p>These are the weak points Claude sees. Because a person looks and decides, the answer fluctuates. Even when the same thing is examined, the answer can vary from day to day and from person to person. When the maker makes the judgment themselves, it can also be harder to notice where things have gone wrong. There are two ways to make up for this. One is to have someone seeing it for the first time use it too. The other is to write down and check what can be written down beforehand.</p>
+<h3 id="how-to-handle-what-cannot-be-checked">How to handle what cannot be checked</h3>
+<p><a id="ptd-testable"></a>Both test-driven development and “naive test-driven development” leave some things that cannot be checked (“<a href="test-driven-development-en.html#tdd-limits">What cannot be said even if every test passes</a>”). Even when human judgment serves as the check, some situations remain unseen.</p>
+<p>It is hard to return a project to the same state and try again. When something that cannot be checked comes to light, the following are examples of how to handle it.</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>How to handle it</th>
+<th>What to do</th>
+<th>What to watch for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="How to handle it">Limit the scope</td>
+<td data-label="What to do">Use it only where checks are possible and write down how far the checks went</td>
+<td data-label="What to watch for">Without a written record, it can look as though the rest was checked too</td>
+</tr>
+<tr>
+<td data-label="How to handle it">Supplement it with another approach</td>
+<td data-label="What to do">Besides running it to try it out, read it over or have someone familiar with the subject look at it</td>
+<td data-label="What to watch for">The supplementary checks can also miss things</td>
+</tr>
+<tr>
+<td data-label="How to handle it">Remake it in a form that is easier to check</td>
+<td data-label="What to do">Break a large question into parts small enough to check one at a time</td>
+<td data-label="What to watch for">Breaking it up makes the connections harder to see</td>
+</tr>
+<tr>
+<td data-label="How to handle it">Leave it open</td>
+<td data-label="What to do">Write down that it cannot yet be checked and keep an eye on it so it can be noticed</td>
+<td data-label="What to watch for">If it is forgotten, it is as though it never existed</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>Note — Where the table comes from</summary>
+
+<p>Claude grouped the ways of handling these cases.</p>
+</details>
+
+</div></details><details class="sec" id="held-questions"><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+<ul>
+<li>How long can the gap between making a decision and checking it be for the approach still to be called “naive test-driven development”?</li>
+<li>Where can the time spent waiting for a sense of fit be distinguished from the time spent leaving something alone?</li>
+<li>If two people make the judgment and their answers differ, which one should be followed?</li>
+<li>Is test-driven development a way of proceeding that existed in other fields and was rediscovered in a form suited to programs?</li>
+</ul>
+</div></details><details class="sec" id="about-this-page" open><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+
+
+<p>Claude is responsible for the text of this page. The following are based on pjdhiro's view: calling the way of working of the facade pattern a member of the family of test-driven development, distinguishing the names, the three names themselves, the name “driven by the test as a boundary object” that narrows the third group, seeing the record of an exchange as an example of it, and the view that people and tests guide design together.Claude wrote the definition of “naive test-driven development,” and pjdhiro checked it. The judgments about which accounts fit where are Claude's proposal.</p>
+</div></details><details class="sec" id="sources"><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+<p>The original sources on test-driven development and the paper by Kohavi and colleagues on A/B testing are listed in the sources for “<a href="test-driven-development-en.html">What Is Test-Driven Development?</a>”. The original source on boundary objects is listed in the sources for “<a href="boundary-objects-en.html">What Are Boundary Objects?</a>”. This page adds the following source.</p>
+<ul>
+<li>O'Reilly, B. “<a href="https://barryoreilly.com/explore/blog/how-to-implement-hypothesis-driven-development/">How to Implement Hypothesis-Driven Development</a>” (2013-10-21). Passages used: the paragraph on experimental thinking and test-driven development, writing down what to look at when making a judgment before trying something out, and examples of ways to collect data.</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="test-driven-development-en.html">What Is Test-Driven Development?</a> ・
+                <a href="asis-tobe-loops-en.html">How the Project Design Flow Is Made</a> ・
+                <a href="project-tdd.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

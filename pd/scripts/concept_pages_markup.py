@@ -8,7 +8,7 @@
 - <!--CP:five-stages-->：創造の5段階の章（題は「創造の5段階にあてはめると」）の印。消す代わりに、見出しのすぐ下に、
   創造の五段階の図を小窓で開くボタン「創造の5段階の図」を置き（図の alt も、本文とボタンにそろえて「創造の5段階の図」で始め、
   図の中の題「創造の五段階：構造とプロセス」は、図の字のまま引く・2026-12-22）、図そのものは hidden の figure（data-peek）として章に置く。
-  創造とは（cs）へのリンクは、ボタンでなく、小窓の中の図のキャプションに置く。小窓は reader-peek.js の図の小窓
+  創造の探索（cs）へのリンクは、ボタンでなく、小窓の中の図のキャプションに置く。小窓は reader-peek.js の図の小窓
   （新しく作らない）。図は Love駆動開発と同じ Ver.1.3。どの概念ページも、印さえあれば同じ形になる（2026-12-09）。
   章の id は、題を変える前の「創造の5段階」を保つ（keep_ids。ほかから張ったリンクを切らない）。
 - 組んだ図は rendered/fig-<id>.md に置き、ページの最終更新の日付はその写しの履歴から取る（stage_table_markup と同じ。
@@ -45,7 +45,7 @@ FIVE_TOOLS = (
     '下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、'
     '渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" '
     'width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）'
-    '<br><a href="../cs/">創造とは</a></figcaption></figure>\n\n'
+    '<br><a href="../cs/">創造の探索</a></figcaption></figure>\n\n'
 )
 # 章の題は「創造の5段階にあてはめると」（2026-12-09）。id は前の題のまま保つ
 FIVE_SEC_ID = "創造の5段階"
@@ -79,6 +79,11 @@ def figure_md(f):
     else:
         out = [f'<figure class="glow-card reader-figure concept-figure" id="fig-{f["id"]}"{zoom}>',
                f'<img src="{html.escape(f["image"], quote=True)}" alt="{html.escape(f["alt"], quote=True)}" loading="lazy">']
+    if f.get("title"):
+        # title：図の題を枠の中の頭に置く。title_peek は、読み方の小窓（ページの details の id）を開く i の印（DESIGN-RULES §16・2026-12-27）
+        tt, peek = html.escape(f["title"], quote=True), f.get("title_peek")
+        info = f' <a class="info-i" href="#{peek}" aria-label="{tt}の読み方"></a>' if peek else ""
+        out.insert(1, f'<p class="fig-title"><b>{tt}</b>{info}</p>')
     if f.get("caption"):
         out.append(f"<figcaption>{f['caption']}</figcaption>")
     out.append("</figure>")
@@ -120,7 +125,7 @@ def expand(md, ktype=None, here=None):
         # やり方のページの印（uml_practice_marks.py）も、公開の html には出さない
         return UML.sub("", md), []
     figs = None
-    props = {}
+    props, notes = {}, {}
     if "<!--UML:" in md:
         # from_uml の図は、印からその場で描き直す（印が図の正本。手で頼む図の代わり）。印の種類ごとの描き方は uml_form_marks.draw_page
         import svg_text_fit
@@ -137,6 +142,9 @@ def expand(md, ktype=None, here=None):
                 (ROOT / f["image"].removeprefix("../")).write_text(svg_text_fit.must_fit(uml_form_marks.draw_page(md, here or f.get("page")), fid), encoding="utf-8")
                 # 図の題と、題の i の小窓に置くプロパティ（2026-12-17）。プロパティは印から作るので、手で書かない
                 props[fid] = uml_form_marks.props(md, ktype)
+                if "<!--UML:wip " in md:  # 未完成のタグは外れていくので、alt の正本には書かず、組むときに足す（2026-12-29）
+                    import uml_class_marks
+                    notes[fid] = uml_class_marks.wip_note(uml_class_marks.parse(md))
     md = UML.sub("", md)  # どの種類のページの印も、公開の html には出さない
     md = FIVE.sub(lambda m: "\n" + (m.group(1) or "") + "\n" + FIVE_TOOLS, md, count=1)
     md = CP.sub("", md)
@@ -149,7 +157,7 @@ def expand(md, ktype=None, here=None):
             if fid not in figs:
                 raise KeyError(f"<!--FIGURE:{fid}--> の id が concept-figures.json に無い")
             f = figs[fid]
-            text = figure_md(f)
+            text = figure_md({**f, "alt": f["alt"] + notes[fid]} if f.get("alt") and notes.get(fid) else f)
             if text and f.get("from_uml") and props.get(fid):
                 text = uml_head(f, props[fid]) + text
             return _keep("fig-" + fid, text, used)

@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 debt-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="pd-dita-note" content="機械：pdTerm：台帳に載り、負債の言われ方・一旦の定義・「照らし合わせると」の間ごとの見え方を説明する。reference：数の例や表。内側の topic：表を内側の reference">
     <title>負債とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/debt.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/debt.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/debt-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="負債を、貸し手と借り手の間の約束として見る概念ページ。会計の目では返すと約束した分、金融の目（マートン）では先の不確かな価値を貸し手と株主で分け合う約束。不確かな幅に引いた一本の線として、確かさと不確かさ・今と先・自分と他者の間を並べる。">
@@ -52,13 +55,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/debt.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「負債」のクラスの箱。性質の名は、当事者・約束・線を引く所">
+    <meta property="og:image:alt" content="「負債」のクラスの箱。性質の名は、当事者・約束・線を引く所・取り分">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/debt.png">
     <meta name="twitter:title" content="負債とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-08">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-31">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -80,7 +83,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "負債", "url": "https://uminomae.github.io/project-design-theory/reader/debt.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-08",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-31",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "負債"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -94,6 +97,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="debt.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="debt-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -104,14 +111,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-31<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-13・<a href="https://github.com/uminomae/project-design-theory/blob/8c35fb3265f44f4425d56c9947106492ebba420b/pd/knowledge/research/debt/READER-debt.md">ver. 1.021</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/debt/READER-debt.md">GitHub の原稿</a><br>
                 注記：まだ叩き台のページで、題は仮のものです。語の来歴の多くと、五段階での見方は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>負債とは <span class="reader-version" data-reader-version="1.054" title="版。直すたびに 0.001 上がります">ver. 1.054</span></h1>
+                <h1>負債とは <span class="reader-version" data-reader-version="1.055" title="版。直すたびに 0.001 上がります">ver. 1.055</span></h1>
                 <p class="reader-subtitle">貸し手と借り手の間に引かれた、一本の線</p>
             </header>
             <article class="reader-article prose-block">
@@ -122,7 +129,7 @@
 <p>骨格：一旦の定義を先に置き、言われ方と語の来歴を見て、照らし合わせた見え方を経て、創造の5段階とプロジェクトデザインでの意味へと進みます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/debt.png" width="1200" height="630" alt="「負債」のクラスの箱。性質の名は、当事者・約束・線を引く所" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/debt.png" width="1200" height="630" alt="「負債」のクラスの箱。性質の名は、当事者・約束・線を引く所・取り分" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>負債は、誰と誰の間の、どんな約束なのでしょうか。なぜ、返す負担にも、先へ進む梃子にも見えるのでしょうか。</p>
@@ -139,7 +146,7 @@
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「負債」</li>
 <li>性質（属性）：「当事者」「約束」「線を引く所」「取り分」</li>
-<li>つながり（関連）：「理解負債」「間にある概念の案内」</li>
+<li>つながり（関連）：「理解負債」</li>
 <li>区別するもの：「証拠金の借り入れ」</li>
 <li>制約：「貸すと信じるの語のつながりを、同じ形の証と読まない」「たとえの負債の貸し手を、契約の上の貸し手と読まない」</li>
 <li>下位の組（言い方）：「会計の目」「金融の目」「ソフトウェアのたとえ」「このサイトの一旦の定義」</li>
@@ -152,9 +159,9 @@
 <p class="fig-title"><b>負債のクラス図</b> <a class="info-i" href="#fig-debt-definition-props" aria-label="負債のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-debt-definition" data-zoom data-zoom-title="負債のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 680" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「負債」のクラスがあります。性質は、「当事者」（貸し手と借り手）、「約束」（先に受け取り、あとで決まった額を渡す）、「線を引く所」（不確かな先の価値の幅）、「取り分」（貸し手は上限まで、株主は床から上）です。下位の組「言い方」に、「会計の目」「金融の目」「ソフトウェアのたとえ」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「理解負債」（負債の語を借りた名）、「間にある概念の案内」（会計と金融の間に立つ）へ伸びます。区別の線が、「証拠金の借り入れ」（足りない分を負う人が違う）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「貸すと信じるの語のつながりを、同じ形の証と読まない」「たとえの負債の貸し手を、契約の上の貸し手と読まない」。">
-<rect width="1440" height="680" fill="#ffffff"/>
-<rect x="612.9" y="110" width="454.2" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 752" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「負債」のクラスがあります。性質は、「当事者」（貸し手と借り手）、「約束」（先に受け取り、あとで決まった額を渡す）、「線を引く所」（不確かな先の価値の幅）、「取り分」（貸し手は上限まで、株主は床から上）です。下位の組「言い方」に、「会計の目」「金融の目」「ソフトウェアのたとえ」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「理解負債」（負債の語を借りた名）へ伸びます。区別の線が、「証拠金の借り入れ」（足りない分を負う人が違う）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「貸すと信じるの語のつながりを、同じ形の証と読まない」「たとえの負債の貸し手を、契約の上の貸し手と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="752" fill="#ffffff"/>
+<rect x="612.9" y="110" width="454.2" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">負債</text>
 <rect x="612.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="687.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -162,6 +169,10 @@
 <polyline points="687.9,70 687.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M679.9,94.0 L687.9,110 L695.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="697.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="612.9" y1="178" x2="1067.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="614.4" y="412" width="451.2" height="34.5" fill="#fff1c2"/>
+<text x="630.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="614.4" y="448" width="451.2" height="34.5" fill="#fff1c2"/>
+<text x="630.9" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#負債を一旦どう定義するか" aria-label="性質「当事者」の章へ"><title>性質「当事者」の章へ</title>
 <rect class="uml-link__hit" x="618.9" y="185" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="630.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">当事者 = 貸し手と借り手</text>
@@ -178,6 +189,7 @@
 <rect class="uml-link__hit" x="618.9" y="353" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="630.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">取り分 = 貸し手は上限まで、株主は床から上</text>
 </a>
+<line x1="612.9" y1="448" x2="1067.1" y2="448" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="comprehension-debt-term.html" aria-label="理解負債のページへ"><title>理解負債のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">理解負債</text>
@@ -185,17 +197,10 @@
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">負債の語を借りた名</text>
 <polyline points="230,66.0 476,66.0 612.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="knowledge-map.html" aria-label="間にある概念の案内のページへ"><title>間にある概念の案内のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="18" text-anchor="middle" fill="#0f172a">間にある概念の案内</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">会計と金融の間に立つ</text>
-<polyline points="230,150.0 476,150.0 612.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">証拠金の借り入れ</text>
-<text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">«区別» 足りない分を負う人が違う</text>
-<polyline points="612.9,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">証拠金の借り入れ</text>
+<text x="256" y="143.0" font-size="13" text-anchor="start" fill="#334155">«区別» 足りない分を負う人が違う</text>
+<polyline points="612.9,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
@@ -207,33 +212,33 @@
 <text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1067.1,134 1130,134 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,448 840.0,428.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,412 L848.0,428.0 L832.0,428.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="440" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="435.0" y1="448" x2="1245.0" y2="448" stroke="#6d28d9" stroke-width="2"/>
-<line x1="435.0" y1="448" x2="435.0" y2="482" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,520 840.0,500.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,484 L848.0,500.0 L832.0,500.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="512" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="435.0" y1="520" x2="1245.0" y2="520" stroke="#6d28d9" stroke-width="2"/>
+<line x1="435.0" y1="520" x2="435.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#会計の目と金融の目の間" aria-label="「会計の目」の章へ"><title>「会計の目」の章へ</title>
-<rect x="315.0" y="482" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="435.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">会計の目</text>
+<rect x="315.0" y="554" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="435.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a">会計の目</text>
 </a>
-<line x1="705.0" y1="448" x2="705.0" y2="482" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="520" x2="705.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#会計の目と金融の目の間" aria-label="「金融の目」の章へ"><title>「金融の目」の章へ</title>
-<rect x="585.0" y="482" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">金融の目</text>
+<rect x="585.0" y="554" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a">金融の目</text>
 </a>
-<line x1="975.0" y1="448" x2="975.0" y2="482" stroke="#6d28d9" stroke-width="2"/>
+<line x1="975.0" y1="520" x2="975.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#負債はこれまでどう言われてきたか" aria-label="「ソフトウェアのたとえ」の章へ"><title>「ソフトウェアのたとえ」の章へ</title>
-<rect x="855.0" y="482" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">ソフトウェアのたとえ</text>
+<rect x="855.0" y="554" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a">ソフトウェアのたとえ</text>
 </a>
-<line x1="1245.0" y1="448" x2="1245.0" y2="482" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1245.0" y1="520" x2="1245.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#負債はこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="1125.0" y="482" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="1245.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="1125.0" y="554" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="1245.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 572H1408L1420 584V660H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 572V584H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="606" font-size="17" text-anchor="start" fill="#0f172a">{貸すと信じるの語のつながりを、同じ形の証と読まない}</text>
-<text x="36" y="638" font-size="17" text-anchor="start" fill="#0f172a">{たとえの負債の貸し手を、契約の上の貸し手と読まない}</text>
-<polyline points="1067.1,392 1432,392 1432,616.0 1420,616.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 644H1408L1420 656V732H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 644V656H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="678" font-size="17" text-anchor="start" fill="#0f172a">{貸すと信じるの語のつながりを、同じ形の証と読まない}</text>
+<text x="36" y="710" font-size="17" text-anchor="start" fill="#0f172a">{たとえの負債の貸し手を、契約の上の貸し手と読まない}</text>
+<polyline points="1067.1,464 1432,464 1432,688.0 1420,688.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>負債を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -350,8 +355,11 @@
 
 <p><a id="db-sayings"></a>負債の言われ方は、見る目によって違います。ここでは、会計の目と金融の目と、負債の語を借りたソフトウェアの言い方を並べます。</p>
 <p>会計の貸借対照表は、左に資産（お金を何に使ったか）を、右に負債と純資産（お金をどこから集めたか）を並べます。<strong>会計の目では、負債は、右に積まれた、いつか返す額に見えます。</strong></p>
-<p>金融（ファイナンス）の目では、同じ負債を、会社の先の価値の上に置いて見ます。経済学者のロバート・マートンは、1974 年の論文で、会社の負債を、決まった日に決まった額を返し、返せなければ貸した側が会社を引き取る約束として扱い、株主の取り分がコールオプション（決まった値段で買う権利）と同じ式になることを示しました。のちにマートンも加わった論文は、会社の負債を、危うさの無い負債から、会社の資産のプットオプション（決まった値段で売る権利）を引いたものとして書いています。<strong>借りた側から見れば、返す義務と一緒に、駄目なら会社を渡して終われる権利も持っています。</strong></p>
+<p>金融（ファイナンス）の目では、同じ負債を、会社の先の価値の上に置いて見ます。経済学者のロバート・マートンは、1974 年の論文で、会社の負債を、決まった日に決まった額を返し、返せなければ貸した側が会社を引き取る約束として扱い、株主の取り分がコールオプション（決まった値段で買う権利）と同じ式になることを示しました。</p>
+<p>のちにマートンも加わった論文は、会社の負債を、危うさの無い負債から、会社の資産のプットオプション（決まった値段で売る権利）を引いたものとして書いています。<strong>借りた側から見れば、返す義務と一緒に、駄目なら会社を渡して終われる権利も持っています。</strong></p>
 <p>ソフトウェアの側では、負債の語がたとえとして借りられてきました。プログラマのウォード・カニンガムは、1992 年の報告で、最初のコードを出荷することは、借金をするようなものだ、と書きました。理解負債も、この流れの上にある名です（参考：<a href="comprehension-debt-term.html">理解負債とは</a>）。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">理解負債.元手・借り・返す力に、組み直す() → 負債</span></p>
+
 <details class="acc"><summary>出典</summary>
 
 <p>出典：<a href="https://doi.org/10.1111/j.1540-6261.1974.tb03058.x">Merton (1974)</a>「On the Pricing of Corporate Debt: The Risk Structure of Interest Rates」<em>The Journal of Finance</em> 29(2), pp.449–470（出版社の版の PDF の <a href="https://web.archive.org/web/20230818151015/https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.1974.tb03058.x">Wayback の記録</a>〔2023-08-18〕で本文を確認。約束は pp.452–453 の「the firm promises to pay a total of B dollars to the bondholders on the specified calendar date T」「in the event this payment is not met, the bondholders immediately take over the company」、コールと同じ式は p.454 の「This isomorphic price relationship between levered equity of the firm and a call option」）／Gray, Merton &amp; Bodie (2006)「A New Framework for Analyzing and Managing Macrofinancial Risks of an Economy」NBER Working Paper 12637（<a href="https://www.nber.org/papers/w12637.pdf">NBER の PDF</a>。会社の負債は p.12 の「The debt of the corporate sector can be described as default-free debt combined with a short of a put option on corporate assets」、会社の貸借対照表は p.5 の Figure 1 の「Debt (default-free value minus put option)」「Equity (call option on corporate assets)」）／Cunningham (1992)「<a href="http://c2.com/doc/oopsla92.html">The WyCash Portfolio Management System</a>」OOPSLA '92 Experience Report（著者のサイトの全文で確認。「Shipping first time code is like going into debt.」。DOI は <a href="https://doi.org/10.1145/157709.157715">10.1145/157709.157715</a>）。日本語は Claude の訳</p>
@@ -361,7 +369,8 @@
 
 
 <p><a id="db-origin"></a>🚧 工事中です。負債・借方・貸方の語の来歴は、まだ原典で調べていません。</p>
-<p>貸し借りの語のうち、英語の credit（信用・貸し）の来歴は、辞書で確かめられます。credit は、ラテン語の crēdere から来ています。1879 年のラテン語の辞書は、crēdere を、もとは貸すことを言う商いの語で、そこから、任せること、頼ること、信じることへ広がった、と書いています。<strong>貸すことと信じることが、一つの動詞に並んでいます。</strong></p>
+<p>貸し借りの語のうち、英語の credit（信用・貸し）の来歴は、辞書で確かめられます。credit は、ラテン語の crēdere から来ています。</p>
+<p>1879 年のラテン語の辞書は、crēdere を、もとは貸すことを言う商いの語で、そこから、任せること、頼ること、信じることへ広がった、と書いています。<strong>貸すことと信じることが、一つの動詞に並んでいます。</strong></p>
 <p>ただし、語がつながっていることは、貸すことと信じることが同じ形だという証にはなりません。人を信じても、返してもらう約束や期日は生まれないからです。</p>
 <details class="acc"><summary>出典</summary>
 
@@ -417,12 +426,14 @@
 <p><a id="db-now-later"></a>負債は、まだ無い先の価値を、今のお金に替えて使うことです。<strong>先へ進めることと、負担が見えることの間には、時間の差があります。</strong></p>
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="満期までは返さずに進み、払うか渡すかは満期の一点で決まる"><svg viewBox="0 0 360 262" xmlns="http://www.w3.org/2000/svg" role="img" class="fig-compact" aria-label="横軸に時間、縦軸に会社の価値 V を取った図。約束の額 B の高さに横の点線がある。今から満期 T までは色の付いた帯で、返すことを後に回し、梃子を効かせて進むあいだ。このあいだ、会社の価値はじわじわ上がり下がりする。満期 T に縦の線があり、決着が一気に来る。二つの道筋が同じ所から出て、一つは満期に B を上回って終わり、返して残りを受け取る。もう一つは B を下回って終わり、会社を全部渡す。"><defs><marker id="cd-time-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><rect x="40" y="30" width="190" height="180" fill="var(--navy)" fill-opacity="0.08"/><g fill="none" stroke="var(--mid)" stroke-width="1"><line x1="40" y1="210" x2="350" y2="210" marker-end="url(#cd-time-arrow)"/><line x1="40" y1="210" x2="40" y2="22" marker-end="url(#cd-time-arrow)"/></g><line x1="40" y1="130" x2="236" y2="130" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><line x1="230" y1="30" x2="230" y2="210" stroke="var(--ink)" stroke-width="2"/><polyline points="40,112 60,104 78,116 96,96 114,104 132,86 150,98 168,80 186,90 204,72 218,78 230,66" fill="none" stroke="var(--coral)" stroke-width="2.4"/><polyline points="40,112 58,122 76,110 94,128 112,120 130,142 148,134 166,156 184,148 202,170 216,164 230,182" fill="none" stroke="var(--navy)" stroke-width="2.4"/><circle cx="230" cy="66" r="4" fill="var(--coral)"/><circle cx="230" cy="182" r="4" fill="var(--navy)"/><g font-size="12" fill="var(--mid)"><text x="44" y="20">会社の価値 V</text><text x="34" y="134" text-anchor="end">B</text><text x="348" y="226" text-anchor="end">時間</text><text x="40" y="226" text-anchor="middle">今</text><text x="230" y="226" text-anchor="middle">満期 T</text></g><g font-size="12" fill="var(--ink)"><text x="135" y="46" text-anchor="middle">返すことを後に回し、</text><text x="135" y="60" text-anchor="middle">梃子を効かせて進むあいだ</text><text x="135" y="200" text-anchor="middle" fill="var(--mid)">会社の価値はじわじわ動く</text><text x="238" y="46">決着が一気に来る</text><text x="240" y="70" fill="var(--coral)">上回れば、返して</text><text x="240" y="84" fill="var(--coral)">残りを受け取る</text><text x="240" y="178" fill="var(--navy)">下回れば、</text><text x="240" y="192" fill="var(--navy)">会社を全部渡す</text></g><g font-size="11.5" fill="var(--mid)"><text x="16" y="250">道筋は、形を見せるための仮のもの</text></g></svg><figcaption>満期までは返さずに進み、払うか渡すかは満期の一点で決まる</figcaption></figure>
 
-<p>満期までは、返すことを後に回して進むあいだで、会社の価値はじわじわ動きます。この例のように途中で払う約束が無ければ、決着は、満期の一点で一気に来ます。技術的負債や理解負債に、決まった返す日があるわけではありません。ここで借りたいのは、先へ進めることと、負担が見えることのあいだに、時間の差がありうる、というところです。</p>
+<p>満期までは、返すことを後に回して進むあいだで、会社の価値はじわじわ動きます。この例のように途中で払う約束が無ければ、決着は、満期の一点で一気に来ます。</p>
+<p>技術的負債や理解負債に、決まった返す日があるわけではありません。ここで借りたいのは、先へ進めることと、負担が見えることのあいだに、時間の差がありうる、というところです。</p>
 <h3 id="自分が負うものと他者が負うものの間"><span class="toc-sec"></span>自分が負うものと、他者が負うものの間</h3>
 <p><a id="db-self-other"></a>数の例で、先の価値が 80 のとき、足りない 20 は貸し手が負います。株主は、出したお金を失うことはあっても、足りない分まで払いません。<strong>負債の線は、どこまでを自分が負い、どこからを他者が負うかの線でもあります。</strong></p>
 <h3 id="株主と貸し手が同じ人なら"><span class="toc-sec"></span>株主と貸し手が、同じ人なら</h3>
 <p><a id="db-future-self"></a>ここまでは、株主と債権者が別の人である場合でした。株主の損は E で止まり（有限責任）、届かない分は、別の人である債権者が受けます。</p>
-<p><a id="db-same"></a>同じ一人が、株の全部と、会社に貸したお金の全部を持っていたら、二本の線は合わさって、一本になります。株主の取り分 Max[0, V − B] と、債権者の取り分 min[V, B] を足すと、どの V でも V になるからです。損益で言えば、利息の分を除けば V −（B＋E）で、折れ目の無い斜めの線です。この足し算は、図の二本の線からの算数です。</p>
+<p><a id="db-same"></a>同じ一人が、株の全部と、会社に貸したお金の全部を持っていたら、二本の線は合わさって、一本になります。株主の取り分 Max[0, V − B] と、債権者の取り分 min[V, B] を足すと、どの V でも V になるからです。</p>
+<p>損益で言えば、利息の分を除けば V −（B＋E）で、折れ目の無い斜めの線です。この足し算は、図の二本の線からの算数です。</p>
 <p>合わさっても、負債が無くなるわけではありません。<strong>損を受け持つ別の人がいないので、増えた分も、減った分も、全部その人に戻ります。</strong> 誰が負担するのか、と問えば、答えは自分になります。</p>
 <details class="acc"><summary>出典</summary>
 
@@ -436,19 +447,20 @@
 <a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
 </div>
 
-<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
 
 <p>当てはめは、保留にしています。負債が、場から立ち上がる一つの過程として見られるかは、まだ判断がついていません。</p>
 </div></details><details class="sec" id="負債はプロジェクトデザインの中で何を指すか" open><summary><h2 class="sec-h2">負債は、プロジェクトデザインの中で何を指すか</h2></summary><div class="secbody">
 
 
 <p><a id="db-site"></a>このサイトは、プロジェクトの駆動源を追ってきました。負債が梃子なら、人はなぜ負債を負ってまで進むのか、と問えます。<strong>この問いは、何がプロジェクトを動かすのか、という問いの一つの面です。</strong> 読み物「<a href="comprehension-debt.html#cd-why">昔から積もった理解負債は、AI で清算されるのか</a>」は、この問いを、理解負債と心の成長の話として追っています。</p>
-<p>負債は、このサイトが間にある概念と呼ぶものの一つです。いくつかのもののあいだに立ち、区別を残したまま、それらをつなぐ概念です。今は、会計と金融の間に置いています（参考：<a href="knowledge-map.html">間にある概念の案内</a>）。</p>
+<p>負債は、このサイトが間にある概念と呼ぶものの一つです。いくつかのもののあいだに立ち、区別を残したまま、それらをつなぐ概念です。今は、会計と金融の間に置いています（参考：<a href="knowledge-map.html">間にある概念の目次</a>）。</p>
 </div></details><details class="sec" id="段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
 <p><a id="db-stages"></a>負債という語も、受け取る人の発達の段階によって、返す借金に聞こえたり、進むための梃子に聞こえたりするのかもしれません。</p>
-<p>同じ言葉が、受け取る人の発達の段階によって違って受け取られる、というのは、このサイトの読み物が置いている基本の仮説です。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。ここでは、その仮説を負債の語に当ててみます。次の表は、段階ごとに、推測の根拠にした原典の記述（主な不安・おそれ）と、そこから推測した、負債の語のどちらの面が先に見えそうかを、一行に一対で並べたものです。段階の上下は、優劣ではありません（参考：<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>段階は、上下の優劣ではない</a>）。</p>
+<p>同じ言葉が、受け取る人の発達の段階によって違って受け取られる、というのは、このサイトの読み物が置いている基本の仮説です。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。</p>
+<p>ここでは、その仮説を負債の語に当ててみます。次の表は、段階ごとに、推測の根拠にした原典の記述（主な不安・おそれ）と、そこから推測した、負債の語のどちらの面が先に見えそうかを、一行に一対で並べたものです。段階の上下は、優劣ではありません（参考：<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>段階は、上下の優劣ではない</a>）。</p>
 <div id="db-stages-table" data-peek-title="「負債」の受け取られ方">
 
 <div class="tablefit ks-stack">
@@ -489,12 +501,12 @@
 </tr>
 <tr>
 <td data-label="段階">戦略家</td>
-<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main">28 可能性を果たせない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-3">30 普遍的な原理に沿って生きられない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-4">31 勇気を失う</a>（p.72）</li></ul></td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main">30 可能性を果たせない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-3">32 普遍的な原理に沿って生きられない</a>（p.72）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-4">33 勇気を失う</a>（p.72）</li></ul></td>
 <td data-label="負債の受け取られ方（推測）">返す面と進む面を両方持ったまま、どの負債をどれだけ負うかを選ぶ形として見えるのかもしれない</td>
 </tr>
 <tr>
 <td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
-<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人はいない</a>（p.85）</li></ul></td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-main">21 理解してくれる人は、ほとんどいない</a>（p.85）</li></ul></td>
 <td data-label="負債の受け取られ方（推測）">負債という語そのものを、借金のたとえから名が渡ってきた、人が作った言葉として見るのかもしれない</td>
 </tr>
 </tbody>
@@ -508,13 +520,15 @@
 <p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
 </details>
 
-<p>他の単語は、<a href="mind-state-words.html#msw-word-comprehension-debt">心の状態で誤解される言葉の案内</a>で見られます。</p>
+<p>他の単語は、<a href="mind-state-words.html#msw-word-comprehension-debt">心の状態で誤解される言葉の目次</a>で見られます。</p>
 </div>
 
 <p>表の推測を並べると、負債の語は、どの段階でも、そのとき失いたくないものに触れているように見えます。見捨てられること、確かさを失うこと、統制を失うこと、可能性を果たせないこと。どの段階の人にとっても、負債は、自分のおそれのどこかに届く語なのかもしれません。この読みは Claude の推測です。</p>
 <p>使っているものを理解しきれていない差そのものに気づいたとき、それをどう扱いそうかは、「<a href="comprehension-debt-term.html#cdt-gap-stages">理解負債とは</a>」の表に分けて置いています。</p>
 <h3 id="返せないことは段階ごとにどんな痛みとして受け取られるのか">返せないことは、段階ごとに、どんな痛みとして受け取られるのか</h3>
-<p><a id="db-shame"></a>返せないことは、利息や取り立てだけでなく、恥や罪の感じとしても受け取られることがあります。その結びつきは、語の中にも残っています。ドイツ語の Schuld は、負債と罪（責め）の両方を言う語です。哲学者のフリードリヒ・ニーチェは、1887 年の『道徳の系譜』の第二論文で、道徳の大事な概念である Schuld（罪）は、Schulden（負債）というごく物質的な概念から出てきた、と書きました（§4）。続けて、古い取り決めの中では、返せない債務者を、債権者が自分より下のものとして見下し、痛めつけてよいとされた、とも書いています（§5）。返せないことは、見下される側に置かれることでもあった、という見方です。</p>
+<p><a id="db-shame"></a>返せないことは、利息や取り立てだけでなく、恥や罪の感じとしても受け取られることがあります。その結びつきは、語の中にも残っています。</p>
+<p>ドイツ語の Schuld は、負債と罪（責め）の両方を言う語です。哲学者のフリードリヒ・ニーチェは、1887 年の『道徳の系譜』の第二論文で、道徳の大事な概念である Schuld（罪）は、Schulden（負債）というごく物質的な概念から出てきた、と書きました（§4）。</p>
+<p>続けて、古い取り決めの中では、返せない債務者を、債権者が自分より下のものとして見下し、痛めつけてよいとされた、とも書いています（§5）。返せないことは、見下される側に置かれることでもあった、という見方です。</p>
 <p>その痛みが恥として来るか、罪として来るかも、段階で違うのかもしれません。クック＝グロイターは、恥と罪についても、段階ごとに書いています。</p>
 <div class="tablewrap"><table>
 <thead>
@@ -572,21 +586,21 @@
 <li><a href="comprehension-debt.html">昔から積もった理解負債は、AI で清算されるのか</a>：負債の形を理解負債に当てた読み物。負担は誰に行くのか、なぜ負債を負うのか</li>
 <li><a href="comprehension-debt-term.html">理解負債とは</a>：理解負債の語の定義と来歴</li>
 <li><a href="shape-of-debt.html">負債の形とは</a>：負債という約束をたとえに借りて、後に回した差の成り行きを見る</li>
-<li><a href="debt-shapes.html">負債の形を、技術・経営・心・理解に当てる</a>：負債の形を、技術的負債・マネジメントと組織の負債・自我の発達・理解負債・イノベーションのジレンマに当て、同じ欄の表で並べる</li>
-<li><a href="knowledge-map.html">間にある概念の案内</a>：このサイトの重要な概念を集め、分類しながら考える場所</li>
+<li><a href="debt-shapes.html">技術・経営・心・理解の負債を、負債の形につなぐ</a>：負債の形を、技術的負債・マネジメントと組織の負債・自我の発達・理解負債・イノベーションのジレンマに当て、同じ欄の表で並べる</li>
+<li><a href="knowledge-map.html">間にある概念の目次</a>：このサイトの重要な概念を集め、分類しながら考える場所</li>
 </ul>
-</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 <p>負債を理解負債とは別の概念として独立したページにすること、負債を間にある概念として会計と金融の間に置くこと、本文には原典で確かめられることだけを置き、pjdhiro の見方は保持論点に置くことは、pjdhiro が決めました。題は仮のものです。一旦の定義と数の例は、マートンの約束から Claude が組んだものです。会計と金融の図・同じ人ならの段・証拠金の寄り道・credit の来歴は、読み物「昔から積もった理解負債は、AI で清算されるのか」から移しました。原典は、本文を読めたものだけを使いました。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <p>各章の「出典」の畳みにあります。</p>
 </div></details>
             </article>
-            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-org.html">経営学と金融の案内</a><a class="reader-trail__prev" rel="prev" href="influences.html">← 前へ：影響を受けた論</a></p></nav>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-org.html">経営学と金融の目次</a><a class="reader-trail__prev" rel="prev" href="influences.html">← 前へ：影響を受けた論</a></p></nav>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="comprehension-debt.html">昔から積もった理解負債は、AI で清算されるのか</a> ・
                 <a href="comprehension-debt-term.html">理解負債とは</a> ・
-                <a href="knowledge-map.html">間にある概念の案内</a> ・
+                <a href="knowledge-map.html">間にある概念の目次</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>
         </div>

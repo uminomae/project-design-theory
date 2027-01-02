@@ -39,16 +39,31 @@
   }
  },
  "uml": {
+  "ai-collab/ai-10x-2027-en.html": [
+   "results"
+  ],
   "ai-collab/ai-10x-2027.html": [
    "results"
+  ],
+  "ai-collab/ai-42days-1-en.html": [
+   "instances"
   ],
   "ai-collab/ai-42days-1.html": [
    "instances"
   ],
+  "ai-collab/ai-42days-2-en.html": [
+   "operations"
+  ],
   "ai-collab/ai-42days-2.html": [
    "operations"
   ],
+  "ai-collab/ai-42days-3-en.html": [
+   "results"
+  ],
   "ai-collab/ai-42days-3.html": [
+   "results"
+  ],
+  "ai-collab/ai-cherny-12-en.html": [
    "results"
   ],
   "ai-collab/ai-cherny-12.html": [
@@ -58,6 +73,9 @@
    "operations"
   ],
   "ai-collab/ai-collab.html": [
+   "operations"
+  ],
+  "ai-collab/ai-comprehension-debt-en.html": [
    "operations"
   ],
   "ai-collab/ai-comprehension-debt.html": [
@@ -75,11 +93,35 @@
   "ai-collab/ai-kabeuchi.html": [
    "operations"
   ],
+  "ai-collab/ai-ojt-en.html": [
+   "operations"
+  ],
+  "ai-collab/ai-ojt.html": [
+   "operations"
+  ],
+  "ai-collab/site-history-2-en.html": [
+   "instances"
+  ],
   "ai-collab/site-history-2.html": [
+   "instances"
+  ],
+  "ai-collab/site-history-en.html": [
    "instances"
   ],
   "ai-collab/site-history.html": [
    "instances"
+  ],
+  "reader/about-en.html": [
+   "class"
+  ],
+  "reader/about.html": [
+   "class"
+  ],
+  "reader/acceptance-en.html": [
+   "class"
+  ],
+  "reader/acceptance-names-en.html": [
+   "interface"
   ],
   "reader/acceptance-names.html": [
    "interface"
@@ -87,38 +129,80 @@
   "reader/acceptance.html": [
    "class"
   ],
+  "reader/agile-en.html": [
+   "class"
+  ],
   "reader/agile.html": [
+   "class"
+  ],
+  "reader/analogy-en.html": [
    "class"
   ],
   "reader/analogy.html": [
    "class"
   ],
+  "reader/angle-rotation-en.html": [
+   "class"
+  ],
   "reader/angle-rotation.html": [
+   "class"
+  ],
+  "reader/anshin-en.html": [
    "class"
   ],
   "reader/anshin.html": [
    "class"
   ],
+  "reader/anxiety-en.html": [
+   "class"
+  ],
   "reader/anxiety.html": [
+   "class"
+  ],
+  "reader/asis-tobe-loops-en.html": [
    "class"
   ],
   "reader/asis-tobe-loops.html": [
    "class"
   ],
+  "reader/attention-en.html": [
+   "class"
+  ],
+  "reader/attention.html": [
+   "class"
+  ],
+  "reader/beauty-en.html": [
+   "class"
+  ],
   "reader/beauty.html": [
+   "class"
+  ],
+  "reader/blind-men-elephant-en.html": [
    "class"
   ],
   "reader/blind-men-elephant.html": [
    "class"
   ],
+  "reader/boundary-objects-ai-en.html": [
+   "interface"
+  ],
   "reader/boundary-objects-ai.html": [
    "interface"
+  ],
+  "reader/boundary-objects-en.html": [
+   "class"
   ],
   "reader/boundary-objects.html": [
    "class"
   ],
+  "reader/breath-filter-en.html": [
+   "instances"
+  ],
   "reader/breath-filter.html": [
    "instances"
+  ],
+  "reader/business-design-syllabus-en.html": [
+   "interface"
   ],
   "reader/business-design-syllabus.html": [
    "interface"
@@ -129,20 +213,41 @@
   "reader/business-words.html": [
    "interface"
   ],
+  "reader/c4-model-en.html": [
+   "class"
+  ],
   "reader/c4-model.html": [
+   "class"
+  ],
+  "reader/capacity-after-ai-en.html": [
    "class"
   ],
   "reader/capacity-after-ai.html": [
    "class"
   ],
+  "reader/cognitive-surrender-en.html": [
+   "class"
+  ],
   "reader/cognitive-surrender.html": [
+   "class"
+  ],
+  "reader/compassion-en.html": [
    "class"
   ],
   "reader/compassion.html": [
    "class"
   ],
+  "reader/competency-frameworks-en.html": [
+   "results"
+  ],
   "reader/competency-frameworks.html": [
    "results"
+  ],
+  "reader/comprehension-debt-en.html": [
+   "class"
+  ],
+  "reader/comprehension-debt-term-en.html": [
+   "class"
   ],
   "reader/comprehension-debt-term.html": [
    "class"
@@ -150,7 +255,16 @@
   "reader/comprehension-debt.html": [
    "class"
   ],
+  "reader/conflict-en.html": [
+   "class"
+  ],
   "reader/conflict.html": [
+   "class"
+  ],
+  "reader/consciousness-en.html": [
+   "class"
+  ],
+  "reader/consciousness-hypothesis-en.html": [
    "class"
   ],
   "reader/consciousness-hypothesis.html": [
@@ -158,6 +272,12 @@
   ],
   "reader/consciousness.html": [
    "class"
+  ],
+  "reader/creation-definition-en.html": [
+   "class"
+  ],
+  "reader/creation-definition-five-stages-en.html": [
+   "interface"
   ],
   "reader/creation-definition-five-stages.html": [
    "interface"
@@ -167,6 +287,9 @@
   ],
   "reader/creation-framework-en.html": [
    "class"
+  ],
+  "reader/creation-framework-patterns-en.html": [
+   "operations"
   ],
   "reader/creation-framework-patterns.html": [
    "operations"
@@ -189,25 +312,55 @@
   "reader/creative-thinking.html": [
    "class"
   ],
+  "reader/customer-journey.html": [
+   "class"
+  ],
+  "reader/debt-en.html": [
+   "class"
+  ],
+  "reader/debt-shapes-en.html": [
+   "interface"
+  ],
   "reader/debt-shapes.html": [
    "interface"
   ],
   "reader/debt.html": [
    "class"
   ],
+  "reader/decision-circle-en.html": [
+   "class"
+  ],
   "reader/decision-circle.html": [
    "class"
+  ],
+  "reader/decision-guide-en.html": [
+   "operations"
   ],
   "reader/decision-guide.html": [
    "operations"
   ],
+  "reader/decision-making-en.html": [
+   "class"
+  ],
   "reader/decision-making.html": [
    "class"
+  ],
+  "reader/decision-stopping-en.html": [
+   "interface"
   ],
   "reader/decision-stopping.html": [
    "interface"
   ],
+  "reader/defense-mechanisms-en.html": [
+   "class"
+  ],
   "reader/defense-mechanisms.html": [
+   "class"
+  ],
+  "reader/design-en.html": [
+   "class"
+  ],
+  "reader/design-patterns-en.html": [
    "class"
   ],
   "reader/design-patterns.html": [
@@ -216,22 +369,46 @@
   "reader/design.html": [
    "class"
   ],
+  "reader/development-en.html": [
+   "class"
+  ],
   "reader/development.html": [
+   "class"
+  ],
+  "reader/developmental-stages-en.html": [
    "class"
   ],
   "reader/developmental-stages.html": [
    "class"
   ],
+  "reader/dita-en.html": [
+   "class"
+  ],
   "reader/dita.html": [
+   "class"
+  ],
+  "reader/effectuation-en.html": [
    "class"
   ],
   "reader/effectuation.html": [
    "class"
   ],
+  "reader/einstein-rosen-bridge-en.html": [
+   "class"
+  ],
   "reader/einstein-rosen-bridge.html": [
    "class"
   ],
+  "reader/emerging-abilities-en.html": [
+   "class"
+  ],
   "reader/emerging-abilities.html": [
+   "class"
+  ],
+  "reader/emotion-en.html": [
+   "class"
+  ],
+  "reader/emotion-history-en.html": [
    "class"
   ],
   "reader/emotion-history.html": [
@@ -240,8 +417,17 @@
   "reader/emotion.html": [
    "class"
   ],
+  "reader/emotional-contagion-en.html": [
+   "class"
+  ],
   "reader/emotional-contagion.html": [
    "class"
+  ],
+  "reader/emotional-processing-en.html": [
+   "class"
+  ],
+  "reader/emotional-processing-mine-en.html": [
+   "operations"
   ],
   "reader/emotional-processing-mine.html": [
    "operations"
@@ -249,59 +435,146 @@
   "reader/emotional-processing.html": [
    "class"
   ],
+  "reader/empathy-en.html": [
+   "class"
+  ],
+  "reader/empathy-holding-en.html": [
+   "class"
+  ],
+  "reader/empathy-holding-howto-en.html": [
+   "operations"
+  ],
+  "reader/empathy-holding-howto.html": [
+   "operations"
+  ],
+  "reader/empathy-holding.html": [
+   "class"
+  ],
+  "reader/empathy-interpersonal-en.html": [
+   "interface"
+  ],
   "reader/empathy-interpersonal.html": [
+   "interface"
+  ],
+  "reader/empathy-names-en.html": [
+   "interface"
+  ],
+  "reader/empathy-names.html": [
    "interface"
   ],
   "reader/empathy.html": [
    "class"
   ],
+  "reader/enneagram-en.html": [
+   "class"
+  ],
   "reader/enneagram.html": [
+   "class"
+  ],
+  "reader/euler-formula-en.html": [
    "class"
   ],
   "reader/euler-formula.html": [
    "class"
   ],
+  "reader/euler-unfolded-en.html": [
+   "class"
+  ],
   "reader/euler-unfolded.html": [
+   "class"
+  ],
+  "reader/executive-functions-en.html": [
    "class"
   ],
   "reader/executive-functions.html": [
    "class"
   ],
+  "reader/falling-en.html": [
+   "class"
+  ],
+  "reader/falling-names-en.html": [
+   "interface"
+  ],
+  "reader/falling-names.html": [
+   "interface"
+  ],
   "reader/falling.html": [
    "class"
+  ],
+  "reader/fear-stages-personality-en.html": [
+   "interface"
   ],
   "reader/fear-stages-personality.html": [
    "interface"
   ],
+  "reader/fear-stages-use-en.html": [
+   "tests"
+  ],
   "reader/fear-stages-use.html": [
    "tests"
   ],
+  "reader/forgiveness-salvation-en.html": [
+   "class"
+  ],
   "reader/forgiveness-salvation.html": [
+   "class"
+  ],
+  "reader/fundamental-theorem-of-algebra-analogy-en.html": [
    "class"
   ],
   "reader/fundamental-theorem-of-algebra-analogy.html": [
    "class"
   ],
+  "reader/fundamental-theorem-of-algebra-en.html": [
+   "class"
+  ],
   "reader/fundamental-theorem-of-algebra.html": [
+   "class"
+  ],
+  "reader/good-self-destruction-en.html": [
    "class"
   ],
   "reader/good-self-destruction.html": [
    "class"
   ],
+  "reader/gravity-well-en.html": [
+   "class"
+  ],
   "reader/gravity-well.html": [
    "class"
+  ],
+  "reader/guides-mind-en.html": [
+   "interface"
   ],
   "reader/guides-mind.html": [
    "interface"
   ],
+  "reader/heart-sutra-en.html": [
+   "class"
+  ],
   "reader/heart-sutra.html": [
    "class"
+  ],
+  "reader/holding-en.html": [
+   "class"
+  ],
+  "reader/holding-names-en.html": [
+   "interface"
+  ],
+  "reader/holding-names.html": [
+   "interface"
   ],
   "reader/holding.html": [
    "class"
   ],
+  "reader/human-information-processing-en.html": [
+   "interface"
+  ],
   "reader/human-information-processing.html": [
    "interface"
+  ],
+  "reader/hypothesis-thinking-en.html": [
+   "class"
   ],
   "reader/hypothesis-thinking.html": [
    "class"
@@ -312,10 +585,19 @@
   "reader/influences.html": [
    "instances"
   ],
+  "reader/information-processing-en.html": [
+   "class"
+  ],
+  "reader/information-processing-patterns-en.html": [
+   "class"
+  ],
   "reader/information-processing-patterns.html": [
    "class"
   ],
   "reader/information-processing.html": [
+   "class"
+  ],
+  "reader/inseparable-abilities-en.html": [
    "class"
   ],
   "reader/inseparable-abilities.html": [
@@ -327,11 +609,20 @@
   "reader/insight.html": [
    "class"
   ],
+  "reader/intelligence-structure-en.html": [
+   "class"
+  ],
   "reader/intelligence-structure.html": [
    "class"
   ],
+  "reader/interpersonal-abilities-en.html": [
+   "interface"
+  ],
   "reader/interpersonal-abilities.html": [
    "interface"
+  ],
+  "reader/interpretation-en.html": [
+   "class"
   ],
   "reader/interpretation.html": [
    "class"
@@ -339,10 +630,25 @@
   "reader/intrinsic-motivation-en.html": [
    "class"
   ],
+  "reader/intrinsic-motivation-misreadings-en.html": [
+   "interface"
+  ],
   "reader/intrinsic-motivation-misreadings.html": [
    "interface"
   ],
   "reader/intrinsic-motivation.html": [
+   "class"
+  ],
+  "reader/journey-emotion-state.html": [
+   "interface"
+  ],
+  "reader/judgment-en.html": [
+   "class"
+  ],
+  "reader/judgment.html": [
+   "class"
+  ],
+  "reader/julia-potential-en.html": [
    "class"
   ],
   "reader/julia-potential-hs.html": [
@@ -351,25 +657,55 @@
   "reader/julia-potential.html": [
    "class"
   ],
+  "reader/julia-set-en.html": [
+   "class"
+  ],
   "reader/julia-set.html": [
+   "class"
+  ],
+  "reader/just-feeling-en.html": [
    "class"
   ],
   "reader/just-feeling.html": [
    "class"
   ],
+  "reader/kaken-map-en.html": [
+   "results"
+  ],
   "reader/kaken-map.html": [
    "results"
   ],
+  "reader/knowledge-boundaries-en.html": [
+   "class"
+  ],
   "reader/knowledge-boundaries.html": [
+   "class"
+  ],
+  "reader/knowledge-trust-en.html": [
    "class"
   ],
   "reader/knowledge-trust.html": [
    "class"
   ],
+  "reader/knowledge-type-en.html": [
+   "class"
+  ],
   "reader/knowledge-type.html": [
    "class"
   ],
+  "reader/kousou-en.html": [
+   "class"
+  ],
+  "reader/kousou-guide-en.html": [
+   "operations"
+  ],
+  "reader/kousou-guide.html": [
+   "operations"
+  ],
   "reader/kousou.html": [
+   "class"
+  ],
+  "reader/lack-en.html": [
    "class"
   ],
   "reader/lack.html": [
@@ -382,10 +718,10 @@
    "results"
   ],
   "reader/ldd-concept-en.html": [
-   "class"
+   "define"
   ],
   "reader/ldd-concept.html": [
-   "class"
+   "define"
   ],
   "reader/ldd-creation-en.html": [
    "class"
@@ -441,29 +777,74 @@
   "reader/ldd-viewpoints.html": [
    "class"
   ],
+  "reader/leadership-en.html": [
+   "class"
+  ],
+  "reader/leadership-names-en.html": [
+   "interface"
+  ],
+  "reader/leadership-names.html": [
+   "interface"
+  ],
   "reader/leadership.html": [
    "class"
+  ],
+  "reader/letting-design-en.html": [
+   "operations"
   ],
   "reader/letting-design.html": [
    "operations"
   ],
+  "reader/life-drivers-en.html": [
+   "class"
+  ],
   "reader/life-drivers.html": [
    "class"
+  ],
+  "reader/listening-mind-en.html": [
+   "operations"
   ],
   "reader/listening-mind.html": [
    "operations"
   ],
+  "reader/looking-closer-en.html": [
+   "class"
+  ],
   "reader/looking-closer.html": [
    "class"
+  ],
+  "reader/loss-first-en.html": [
+   "operations"
   ],
   "reader/loss-first.html": [
    "operations"
   ],
+  "reader/love-adapter-en.html": [
+   "interface"
+  ],
+  "reader/love-adapter.html": [
+   "interface"
+  ],
+  "reader/love-driven-dev-en.html": [
+   "class"
+  ],
+  "reader/love-driven-dev.html": [
+   "class"
+  ],
+  "reader/love-history-en.html": [
+   "class"
+  ],
   "reader/love-history.html": [
    "class"
   ],
+  "reader/love-trajectory-en.html": [
+   "instances"
+  ],
   "reader/love-trajectory.html": [
    "instances"
+  ],
+  "reader/man-en.html": [
+   "interface"
   ],
   "reader/man.html": [
    "interface"
@@ -474,14 +855,29 @@
   "reader/management-drivers.html": [
    "tests"
   ],
+  "reader/material-checklist-en.html": [
+   "tests"
+  ],
   "reader/material-checklist.html": [
    "tests"
+  ],
+  "reader/meeting-en.html": [
+   "class"
   ],
   "reader/meeting.html": [
    "class"
   ],
+  "reader/metacognition-en.html": [
+   "class"
+  ],
   "reader/metacognition.html": [
    "class"
+  ],
+  "reader/metadesign-en.html": [
+   "class"
+  ],
+  "reader/metadesign-names-en.html": [
+   "interface"
   ],
   "reader/metadesign-names.html": [
    "interface"
@@ -489,23 +885,44 @@
   "reader/metadesign.html": [
    "class"
   ],
+  "reader/method-conditions-en.html": [
+   "tests"
+  ],
   "reader/method-conditions.html": [
    "tests"
+  ],
+  "reader/method-design-en.html": [
+   "operations"
   ],
   "reader/method-design.html": [
    "operations"
   ],
+  "reader/method-frameworks-en.html": [
+   "tests"
+  ],
   "reader/method-frameworks.html": [
    "tests"
+  ],
+  "reader/method-stages-en.html": [
+   "operations"
   ],
   "reader/method-stages.html": [
    "operations"
   ],
+  "reader/middle-voice-en.html": [
+   "class"
+  ],
   "reader/middle-voice.html": [
+   "class"
+  ],
+  "reader/mind-in-thinking-en.html": [
    "class"
   ],
   "reader/mind-in-thinking.html": [
    "class"
+  ],
+  "reader/mind-state-words-en.html": [
+   "tests"
   ],
   "reader/mind-state-words.html": [
    "tests"
@@ -516,17 +933,38 @@
   "reader/mintzberg-schools.html": [
    "interface"
   ],
+  "reader/naive-tdd-en.html": [
+   "operations"
+  ],
+  "reader/naive-tdd.html": [
+   "operations"
+  ],
+  "reader/negative-capability-en.html": [
+   "class"
+  ],
   "reader/negative-capability.html": [
+   "class"
+  ],
+  "reader/negotiation-en.html": [
    "class"
   ],
   "reader/negotiation.html": [
    "class"
   ],
+  "reader/nemawashi-en.html": [
+   "class"
+  ],
   "reader/nemawashi.html": [
+   "class"
+  ],
+  "reader/no-road-ahead-en.html": [
    "class"
   ],
   "reader/no-road-ahead.html": [
    "class"
+  ],
+  "reader/nonaka-complement-en.html": [
+   "tests"
   ],
   "reader/nonaka-complement-hs.html": [
    "tests"
@@ -534,35 +972,77 @@
   "reader/nonaka-complement.html": [
    "tests"
   ],
+  "reader/nondual-en.html": [
+   "class"
+  ],
   "reader/nondual.html": [
+   "class"
+  ],
+  "reader/orthogonal-axis-tools-en.html": [
    "class"
   ],
   "reader/orthogonal-axis-tools.html": [
    "class"
   ],
+  "reader/peirce-love-abduction-en.html": [
+   "interface"
+  ],
   "reader/peirce-love-abduction.html": [
    "interface"
   ],
+  "reader/personality-en.html": [
+   "class"
+  ],
   "reader/personality.html": [
+   "class"
+  ],
+  "reader/plan-en.html": [
    "class"
   ],
   "reader/plan.html": [
    "class"
   ],
+  "reader/production-apparatus-en.html": [
+   "class"
+  ],
   "reader/production-apparatus.html": [
+   "class"
+  ],
+  "reader/project-en.html": [
+   "class"
+  ],
+  "reader/project-management-en.html": [
    "class"
   ],
   "reader/project-management.html": [
    "class"
   ],
+  "reader/project-pattern-adapter-en.html": [
+   "operations"
+  ],
   "reader/project-pattern-adapter.html": [
+   "operations"
+  ],
+  "reader/project-pattern-facade-en.html": [
    "operations"
   ],
   "reader/project-pattern-facade.html": [
    "operations"
   ],
-  "reader/project-pattern-state.html": [
+  "reader/project-pattern-state-howto-en.html": [
    "operations"
+  ],
+  "reader/project-pattern-state-howto.html": [
+   "operations"
+  ],
+  "reader/project-tdd-en.html": [
+   "interface"
+  ],
+  "reader/project-tdd.html": [
+   "interface"
+  ],
+  "reader/project-word-misreadings-en.html": [
+   "tests"
   ],
   "reader/project-word-misreadings.html": [
    "tests"
@@ -570,10 +1050,16 @@
   "reader/project.html": [
    "class"
   ],
+  "reader/protected-holes-en.html": [
+   "class"
+  ],
   "reader/protected-holes.html": [
    "class"
   ],
   "reader/psyche-asis-en.html": [
+   "operations"
+  ],
+  "reader/psyche-asis-loop-en.html": [
    "operations"
   ],
   "reader/psyche-asis-loop.html": [
@@ -585,8 +1071,14 @@
   "reader/psyche-asis.html": [
    "operations"
   ],
+  "reader/psyche-dynamics-en.html": [
+   "class"
+  ],
   "reader/psyche-dynamics.html": [
    "class"
+  ],
+  "reader/psyche-effectuation-en.html": [
+   "operations"
   ],
   "reader/psyche-effectuation.html": [
    "operations"
@@ -594,26 +1086,47 @@
   "reader/psychological-safety-en.html": [
    "class"
   ],
+  "reader/psychological-safety-interpersonal-en.html": [
+   "interface"
+  ],
   "reader/psychological-safety-interpersonal.html": [
    "interface"
   ],
   "reader/psychological-safety.html": [
    "class"
   ],
+  "reader/psychological-well-being-en.html": [
+   "class"
+  ],
   "reader/psychological-well-being.html": [
+   "class"
+  ],
+  "reader/quantum-field-theory-en.html": [
    "class"
   ],
   "reader/quantum-field-theory.html": [
    "class"
   ],
+  "reader/reading-directions-en.html": [
+   "tests"
+  ],
   "reader/reading-directions.html": [
    "tests"
+  ],
+  "reader/reasoning-en.html": [
+   "class"
   ],
   "reader/reasoning.html": [
    "class"
   ],
+  "reader/requirements-definition-en.html": [
+   "class"
+  ],
   "reader/requirements-definition.html": [
    "class"
+  ],
+  "reader/requirements-help-en.html": [
+   "interface"
   ],
   "reader/requirements-help.html": [
    "interface"
@@ -624,16 +1137,31 @@
   "reader/rotation-multiplication.html": [
    "class"
   ],
+  "reader/saintification-en.html": [
+   "interface"
+  ],
   "reader/saintification.html": [
    "interface"
   ],
+  "reader/self-acceptance-en.html": [
+   "class"
+  ],
   "reader/self-acceptance.html": [
+   "class"
+  ],
+  "reader/self-other-boundary-en.html": [
    "class"
   ],
   "reader/self-other-boundary.html": [
    "class"
   ],
+  "reader/self-realization-en.html": [
+   "class"
+  ],
   "reader/self-realization.html": [
+   "class"
+  ],
+  "reader/self-stage-circle-en.html": [
    "class"
   ],
   "reader/self-stage-circle.html": [
@@ -642,98 +1170,218 @@
   "reader/service-design-12-1.html": [
    "operations"
   ],
+  "reader/service-design-12-2.html": [
+   "operations"
+  ],
+  "reader/service-design-12-en.html": [
+   "interface"
+  ],
   "reader/service-design-12.html": [
    "interface"
+  ],
+  "reader/service12-lib-en.html": [
+   "operations"
   ],
   "reader/service12-lib.html": [
    "operations"
   ],
+  "reader/shadow-en.html": [
+   "class"
+  ],
   "reader/shadow.html": [
+   "class"
+  ],
+  "reader/shape-of-debt-en.html": [
    "class"
   ],
   "reader/shape-of-debt.html": [
    "class"
   ],
+  "reader/shikan-en.html": [
+   "class"
+  ],
   "reader/shikan.html": [
+   "class"
+  ],
+  "reader/signal-en.html": [
    "class"
   ],
   "reader/signal.html": [
    "class"
   ],
+  "reader/site-c4-en.html": [
+   "interface"
+  ],
   "reader/site-c4.html": [
+   "interface"
+  ],
+  "reader/site-design-patterns-en.html": [
    "interface"
   ],
   "reader/site-design-patterns.html": [
    "interface"
   ],
+  "reader/site-dita-en.html": [
+   "interface"
+  ],
   "reader/site-dita.html": [
+   "interface"
+  ],
+  "reader/site-game-world-en.html": [
    "interface"
   ],
   "reader/site-game-world.html": [
    "interface"
   ],
+  "reader/site-grimoire-en.html": [
+   "interface"
+  ],
   "reader/site-grimoire.html": [
    "interface"
+  ],
+  "reader/site-knowledge-type-en.html": [
+   "results"
   ],
   "reader/site-knowledge-type.html": [
    "results"
   ],
+  "reader/site-multiview-en.html": [
+   "interface"
+  ],
   "reader/site-multiview.html": [
+   "interface"
+  ],
+  "reader/site-uml-en.html": [
    "interface"
   ],
   "reader/site-uml.html": [
    "interface"
   ],
+  "reader/society-stages-en.html": [
+   "class"
+  ],
   "reader/society-stages.html": [
+   "class"
+  ],
+  "reader/soft-skills-en.html": [
    "class"
   ],
   "reader/soft-skills.html": [
    "class"
   ],
+  "reader/stage-descriptions-en.html": [
+   "class"
+  ],
   "reader/stage-descriptions.html": [
    "class"
+  ],
+  "reader/stages-defense-en.html": [
+   "interface"
   ],
   "reader/stages-defense.html": [
    "interface"
   ],
+  "reader/state-loop-cases-en.html": [
+   "instances"
+  ],
+  "reader/state-loop-cases.html": [
+   "instances"
+  ],
+  "reader/state-loop-en.html": [
+   "class"
+  ],
   "reader/state-loop.html": [
+   "class"
+  ],
+  "reader/structural-similarity-en.html": [
    "class"
   ],
   "reader/structural-similarity.html": [
    "class"
   ],
+  "reader/subtraction-kinds-en.html": [
+   "class"
+  ],
   "reader/subtraction-kinds.html": [
+   "class"
+  ],
+  "reader/surrounding-power-en.html": [
    "class"
   ],
   "reader/surrounding-power.html": [
    "class"
   ],
+  "reader/survival-trust-signals-en.html": [
+   "class"
+  ],
   "reader/survival-trust-signals.html": [
+   "class"
+  ],
+  "reader/susumekata-en.html": [
+   "class"
+  ],
+  "reader/susumekata.html": [
+   "class"
+  ],
+  "reader/symbolic-processing-en.html": [
    "class"
   ],
   "reader/symbolic-processing.html": [
    "class"
   ],
+  "reader/talent-management-en.html": [
+   "results"
+  ],
   "reader/talent-management.html": [
    "results"
   ],
+  "reader/test-driven-development-en.html": [
+   "class"
+  ],
+  "reader/test-driven-development.html": [
+   "class"
+  ],
+  "reader/theory-frame-en.html": [
+   "class"
+  ],
   "reader/theory-frame.html": [
+   "class"
+  ],
+  "reader/thinking-dispositions-en.html": [
    "class"
   ],
   "reader/thinking-dispositions.html": [
    "class"
   ],
+  "reader/thinking-en.html": [
+   "class"
+  ],
   "reader/thinking.html": [
+   "class"
+  ],
+  "reader/three-axes-en.html": [
    "class"
   ],
   "reader/three-axes.html": [
    "class"
   ],
+  "reader/time-en.html": [
+   "class"
+  ],
   "reader/time.html": [
    "class"
   ],
+  "reader/to-james-en.html": [
+   "instances"
+  ],
   "reader/to-james.html": [
    "instances"
+  ],
+  "reader/trust-en.html": [
+   "class"
+  ],
+  "reader/trust-interpersonal-en.html": [
+   "interface"
   ],
   "reader/trust-interpersonal.html": [
    "interface"
@@ -741,26 +1389,53 @@
   "reader/trust.html": [
    "class"
   ],
+  "reader/uml-en.html": [
+   "class"
+  ],
   "reader/uml.html": [
+   "class"
+  ],
+  "reader/unconscious-en.html": [
    "class"
   ],
   "reader/unconscious.html": [
    "class"
   ],
+  "reader/unmeasured-abilities-en.html": [
+   "class"
+  ],
   "reader/unmeasured-abilities.html": [
+   "class"
+  ],
+  "reader/unsupported-ability-models-en.html": [
    "class"
   ],
   "reader/unsupported-ability-models.html": [
    "class"
   ],
+  "reader/value-en.html": [
+   "class"
+  ],
   "reader/value.html": [
+   "class"
+  ],
+  "reader/via-vulnerability-en.html": [
    "class"
   ],
   "reader/via-vulnerability.html": [
    "class"
   ],
+  "reader/vibe-to-code-en.html": [
+   "results"
+  ],
   "reader/vibe-to-code.html": [
    "results"
+  ],
+  "reader/vulnerability-en.html": [
+   "class"
+  ],
+  "reader/vulnerability-questions-en.html": [
+   "operations"
   ],
   "reader/vulnerability-questions.html": [
    "operations"
@@ -774,17 +1449,32 @@
   "reader/wef-2027-skills.html": [
    "results"
   ],
+  "reader/what-is-interpersonal-skills-en.html": [
+   "class"
+  ],
   "reader/what-is-interpersonal-skills.html": [
+   "class"
+  ],
+  "reader/what-is-project-design-en.html": [
    "class"
   ],
   "reader/what-is-project-design.html": [
    "class"
   ],
+  "reader/what-is-service-design-12-en.html": [
+   "class"
+  ],
   "reader/what-is-service-design-12.html": [
    "class"
   ],
+  "reader/witness-and-code-en.html": [
+   "interface"
+  ],
   "reader/witness-and-code.html": [
    "interface"
+  ],
+  "reader/witness-en.html": [
+   "class"
   ],
   "reader/witness.html": [
    "class"

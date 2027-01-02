@@ -16,7 +16,7 @@ REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "scripts"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from page_marks import meta, page_is_en  # noqa: E402
-from unlinked_pages import UNLINKED  # noqa: E402
+from unlinked_pages import UNLINKED, is_held  # noqa: E402
 
 # 型の並びと元の型（DESIGN-page-kinds.md §6）。ここに無い型の印があれば止める
 TYPES = (
@@ -36,6 +36,7 @@ TYPES = (
     ("pdTranslation", "reference"),
     ("pdCatalog", "reference"),
     ("pdFrameworkMap", "reference"),
+    ("pdQuickReference", "reference"),
     ("reference", "—（その他）"),
 )
 TYPE_NAMES = {t for t, _ in TYPES}
@@ -54,6 +55,7 @@ LABELS = {
     "pdTranslation": ("原典の訳", "原典の訳"),
     "pdCatalog": ("同じ欄の一覧", "一覧"),
     "pdFrameworkMap": ("外の物差しへの対応表", "対応表"),
+    "pdQuickReference": ("図と表で引く早見表", "早見表"),
 }
 OTHERS = ("map", "concept", "task", "reference")
 LEAD = "<!--DITA-LEAD-->"
@@ -68,7 +70,7 @@ GROUPS = (
     ("map", "並べて束ねる", ("pdGuideMap", "pdSiteGuide")),
     ("concept", "語や考えを説明する", ("pdTerm", "pdInquiry", "pdSurvey", "pdExplainer", "pdRecord", "glossgroup")),
     ("task", "手順", ("pdPractice", "troubleshooting")),
-    ("reference", "調べる表や一覧", ("pdTranslation", "pdCatalog", "pdFrameworkMap")),
+    ("reference", "調べる表や一覧", ("pdTranslation", "pdCatalog", "pdFrameworkMap", "pdQuickReference")),
 )
 # 表を載せるページ（pd/reader/site-dita.html）から見たリンクの頭
 HERE = "pd/reader"
@@ -82,7 +84,7 @@ def pages():
     )
     out = []
     for rel in r.stdout.decode("utf-8").split("\0"):
-        if not rel or "/scripts/" in rel or not (REPO / rel).exists():
+        if not rel or "/scripts/" in rel or is_held(rel) or not (REPO / rel).exists():
             continue
         s = (REPO / rel).read_text(encoding="utf-8", errors="replace")
         if "pd-dita-type" not in s or (page_is_en(s) and rel.endswith("-en.html")):
@@ -99,7 +101,7 @@ def pages():
 
 def name(rel):
     f = rel[:-5]
-    for p in ("pd/reader/", "pd/ai-collab/", "pd/"):
+    for p in ("pd/reader/", "pd/ai-collab/", "pd/joushiki/", "pd/"):
         if f.startswith(p):
             return f[len(p):]
     return f
@@ -193,6 +195,8 @@ def lead(ps):
 
 def expand(body_md):
     """印を表に置き換える。印が無ければそのまま返す。"""
+    from markup_en import english  # 英語版の印（-EN）
+    body_md = english(body_md, "DITA", expand)
     if not any(m in body_md for m in (COUNT, TABLE, FIGURE, LEAD)):
         return body_md, []
     ps = pages()

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>心の状態遷移を描く</title>
+<meta name="claude:search" content="物語の URL か文章を貼って押すと、登場人物の心の状態の移り変わりが、現状から目標へ向かう一枚の図（SVG）になる試作のページ。Claude が場面ごとの五つの値（恐れ・囚われ・耐性・圧・支え）を読み、ページのコードが図を描く。白地に紺と茶の矢印の図。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12141c);--ink:light-dark(#0f172a,#e8ebf2);--mid:light-dark(#475569,#a9b2c3);--navy:light-dark(#2e3a6e,#aab6ee);--rust:light-dark(#a04a2a,#eba184);--field:light-dark(#f4f6fa,#1b1f2b);--line:light-dark(#8b98ad,#5b667c);--go:#2e3a6e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:clamp(26px,4vw,34px);line-height:1.25;margin:0 0 6px}
+p{margin:0;color:var(--mid);max-width:44em}
+form{margin:18px 0 0}
+label{display:block;font-weight:700;margin-bottom:6px}
+textarea{display:block;width:100%;height:170px;padding:12px 14px;font:16px/1.7 inherit;font-family:inherit;color:inherit;background:var(--field);border:1.5px solid var(--line);border-radius:8px;resize:vertical}
+:focus-visible{outline:3px solid var(--rust);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:12px}
+button{min-height:46px;padding:0 24px;font:700 16px/1 inherit;font-family:inherit;border-radius:8px;border:1.5px solid var(--go);background:var(--go);color:#fff;cursor:pointer}
+button.sub{background:none;color:var(--navy);border-color:var(--navy)}
+button:disabled{opacity:.5;cursor:default}
+[hidden]{display:none!important}
+#say{font-size:15px;color:var(--mid);flex:1 1 16em}
+#say.bad,#backsay.bad{color:var(--rust);font-weight:700}
+#relay{margin-top:20px;padding:16px 18px 18px;border:1.5px solid var(--navy);border-radius:8px}#relay h2{font-size:18px;outline:0}
+#relay ol{margin:12px 0 0;padding-left:1.5em}#relay li+li{margin-top:12px}#relay a{color:var(--navy);font-weight:700}
+#relay label{font-weight:400}#relay textarea{height:84px;font-size:16px}#ask{margin-top:8px}#copy{min-height:44px;padding:0 14px;font-size:14px;margin-left:6px}#backsay{display:block;margin-top:6px;font-size:15px;color:var(--mid)}
+figure{margin:26px 0 0}
+#fig,#zoomfig{background:#fff;border-radius:8px;overflow:hidden}
+#fig svg,#zoomfig svg,.thumb svg{display:block;width:100%;height:auto}
+.samples{display:flex;gap:10px;align-items:flex-start;margin-top:22px;font-size:13px;color:var(--mid)}
+.samples>span{flex:none;padding-top:2px}
+.thumb{flex:0 1 132px;min-height:0;padding:0;border:0;background:none;color:var(--mid);font:400 12px/1.4 inherit;font-family:inherit;text-align:left}
+.thumb i{display:block;height:74px;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:5px;margin-bottom:4px}
+.thumb:hover{color:var(--ink)}.thumb:hover i{border-color:var(--navy)}
+dialog{width:min(1240px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);padding:12px 14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);overflow:auto}
+dialog::backdrop{background:#000a}
+.bar{position:sticky;top:-12px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;background:var(--bg);font-size:14px}.bar button{flex:none}
+.thumb b{display:block;font-weight:400}
+#fig.old{opacity:.35}
+figcaption{margin-top:8px;font-size:14px;color:var(--mid)}
+.guide{margin-top:44px;padding-top:22px;border-top:1px solid var(--line)}
+h2{font-size:22px;line-height:1.4;margin:0 0 6px}h3{font-size:17px;line-height:1.5;margin:26px 0 4px}
+table{width:100%;max-width:1000px;border-collapse:collapse;margin-top:8px;font-size:15px;line-height:1.6}
+th,td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--line)}
+thead th{font-size:13px;color:var(--mid)}tbody th{white-space:nowrap}
+.guide a{color:var(--navy)}.guide p+p,table+p,.five+p{margin-top:10px}
+.five{display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr);gap:28px;align-items:center;margin-top:8px}.five svg{width:100%;height:auto}.five i{font-style:normal;white-space:nowrap}
+@media (max-width:700px){.five{grid-template-columns:1fr;gap:8px}.five svg{max-width:340px}thead{display:none}table,tbody,tr,th,td{display:block}tr{padding:10px 0;border-bottom:1px solid var(--line)}th,td{border:0;padding:1px 0}td[data-label]::before{content:attr(data-label) "：";color:var(--mid);font-size:13px}}
+</style></head><body>
+<main>
+<h1>心の状態遷移を描く</h1>
+<p>物語の URL か文章を貼って押すと、一人の心の動きが一枚の図になります。Claude が場面ごとの値を読み、このページが図を描きます。診断ではなく、一つの読みです。</p>
+<form id="form">
+<label for="story">物語の URL か、文章</label>
+<textarea id="story" placeholder="https://… か、物語の文章を、ここに貼ってください"></textarea>
+<div class="row"><button id="go">図を描く</button><button id="stop" class="sub" type="button" hidden>止める</button><span id="say" role="status">貼ったものは、あなたの Claude が読みます。</span></div>
+</form>
+<section id="relay" hidden aria-labelledby="relayh">
+<h2 id="relayh" tabindex="-1"></h2>
+<p id="relaywhy"></p>
+<ol>
+<li><span id="copied"></span> <button id="copy" class="sub" type="button">もう一度コピー</button><textarea id="ask" readonly hidden aria-label="Claude に送る文"></textarea></li>
+<li><a href="https://claude.ai/new" target="_blank" rel="noopener">Claude を開き</a>、貼って送ります。1〜2 分で、値の一覧（JSON）が返ります。</li>
+<li><label for="back">返ってきた値をコピーして、ここに貼ると、図が出ます。</label><textarea id="back" placeholder="{ &quot;人&quot;: … }"></textarea><span id="backsay" role="status"></span></li>
+</ol>
+</section>
+<figure id="result" hidden><div id="fig"></div><figcaption id="cap"></figcaption></figure>
+<div class="samples" id="samples" hidden><span>見本</span></div>
+<section class="guide" aria-labelledby="guide">
+<h2 id="guide">何を読み、何が出るか</h2>
+<p>一人の心の状態が、物語の中でどう移り変わったかを読みます。物語を二つから六つの場面に分け、場面ごとに五つの値を読み、値の組み合わせに状態の名前を付けます。出るのは、それを並べた一枚の図です。</p>
+<h3>読むもの：場面ごとの五つの値</h3>
+<div class="five"><svg viewBox="0 0 400 236" role="img" aria-label="円が心の内側。中心に恐れ、それを囲む囚われ、いちばん外の輪に耐性がある。左の外から圧がかかり、右の外から支えが届く">
+<g fill="var(--bg)" stroke="var(--navy)" stroke-width="1.8"><circle cx="200" cy="118" r="106" fill="var(--field)"/><circle cx="200" cy="131" r="72" stroke-dasharray="6 5"/><circle cx="200" cy="145" r="36" stroke="var(--rust)" stroke-width="2.2"/></g>
+<g font-size="17" font-weight="700" text-anchor="middle" fill="var(--ink)"><text x="200" y="151" fill="var(--rust)">恐れ</text><text x="200" y="92">囚われ</text><text x="200" y="42">耐性</text><text x="26" y="100">圧</text><text x="374" y="100">支え</text></g>
+<g fill="none" stroke="var(--navy)" stroke-width="2.2"><path d="M10 118H88M80 112L89 118L80 124"/><path d="M390 118H312" stroke-dasharray="6 5"/><path d="M320 112L311 118L320 124"/></g></svg>
+<table><thead><tr><th>値</th><th>何を読むか</th><th>どう書くか</th></tr></thead><tbody>
+<tr><th scope="row">恐れ</th><td>心が守ろうとしている弱いところ。何が失われるのを恐れているか</td><td data-label="書き方">言葉で書く</td></tr>
+<tr><th scope="row">囚われ</th><td>その守りに、どれだけ強く囚われているか。強いほど、考えるより先に守りが出る</td><td data-label="書き方">強い / 中くらい / ゆるい</td></tr>
+<tr><th scope="row">耐性</th><td>持ちこたえる力。体力や、心に残っている人や経験など</td><td data-label="書き方">足りている / ぎりぎり / 尽きる</td></tr>
+<tr><th scope="row">圧</th><td>外からかかる負荷。迫る刻限や、人の言葉など</td><td data-label="書き方">小さい / 迫る / 続くが、収まる / <i>超える</i></td></tr>
+<tr><th scope="row">支え</th><td>人や機会などの、外の助け</td><td data-label="書き方">だれ・何かと、活用しているか</td></tr>
+</tbody></table></div>
+<p>文章から読めない値は「読めない」と書きます。</p>
+<h3>状態の一覧：値から付く名前</h3>
+<p>名前は、「囚われ」の強さと、「圧」の大きさで決まります。「圧」は、「耐性」や「支え」と比べた大きさです。例は、仕事で「あの件、どうなった？」と聞かれたときの様子です。</p>
+<table id="states"><thead><tr><th>状態</th><th>囚われ</th><th>圧</th><th>例・意味</th></tr></thead><tbody>
+<tr data-hold="中くらい ゆるい" data-press="小さい"><th scope="row">いつも通り</th><td data-label="囚われ">中くらいか、ゆるい</td><td data-label="圧">小さい</td><td data-label="例">すらすら答える</td></tr>
+<tr data-hold="中くらい ゆるい" data-press="迫る"><th scope="row">揺れている</th><td data-label="囚われ">中くらいか、ゆるい</td><td data-label="圧">迫る</td><td data-label="例">言葉に詰まる</td></tr>
+<tr data-hold="強い" data-press="小さい 迫る 続くが、収まる 超える 読めない"><th scope="row">守っている</th><td data-label="囚われ">強い</td><td data-label="圧">どの大きさでも（読めなくても）</td><td data-label="例">むっとして、話を変える</td></tr>
+<tr data-hold="中くらい ゆるい" data-press="続くが、収まる"><th scope="row">抱えている</th><td data-label="囚われ">中くらいか、ゆるい</td><td data-label="圧">続くが、収まる</td><td data-label="例">「まだ決まっていません」と言い、一緒に考える</td></tr>
+<tr><th scope="row">変わっている</th><td data-label="囚われ">前の場面より、ゆるんでいく</td><td data-label="圧">どの大きさでも</td><td data-label="意味">状態と状態の間の動き。図では、丸でなく太い矢印になる</td></tr>
+<tr data-hold="中くらい ゆるい" data-press="超える"><th scope="row">名前が無い</th><td data-label="囚われ">中くらいか、ゆるい</td><td data-label="圧">超える</td><td data-label="意味">まだ名前を付けていない組。図では、破線の丸になる</td></tr>
+<tr><th scope="row">？</th><td colspan="2">囚われか圧が読めない</td><td data-label="意味">文章からは決められない。図では、破線の丸になる</td></tr>
+</tbody></table>
+<p>守っているのは、悪い状態ではありません。だれの心にもある働きです。</p>
+<h3>出るもの：一枚の図</h3>
+<table><thead><tr><th>図の部品</th><th>表しているもの</th></tr></thead><tbody>
+<tr><th scope="row">丸</th><td>場面ごとの状態。左から右へ、起きた順に並ぶ</td></tr>
+<tr><th scope="row">右上の丸</th><td>その人の目標。途中で変わったら、はじめの目標も残る</td></tr>
+<tr><th scope="row">青い矢印（能動）</th><td>目標へ向けて、その人がしたこと</td></tr>
+<tr><th scope="row">茶の破線（Falling）</th><td>選んだのでなく、気づくとなっていたこと</td></tr>
+<tr><th scope="row">太い茶の破線（変わっている）</th><td>Falling のうち、「囚われ」がゆるんだ動き</td></tr>
+<tr><th scope="row">下の表</th><td>場面ごとの五つの値と、そう読んだわけ</td></tr>
+</tbody></table>
+<p>性格の判定や助言は出ません。スマートフォンの幅では、図は上から下へ並びます。言葉の詳しい意味は「<a href="https://uminomae.github.io/project-design-theory/reader/state-loop.html" target="_blank" rel="noopener">恐れと囚われの状態遷移モデルとは</a>」（工事中）にあります。</p>
+</section>
+</main>
+<dialog id="zoom" aria-labelledby="zoomcap"><div class="bar"><span id="zoomcap"></span><button id="close" class="sub" type="button">閉じる</button></div><div id="zoomfig"></div></dialog>
+<script type="module">
+import { check, draw, drawNarrow, missingQuotes } from './state-figure.js';
+const $ = id => document.getElementById(id), story = $('story'), go = $('go'), stop = $('stop'), fig = $('fig'), cap = $('cap');
+const MAX = 80000;                                   // 字。sample に渡せるのは 256 KiB まで
+const WHY = {
+  not_granted: 'Claude を使う許可が無いので、描けません。', sampling_disabled: 'このアカウントでは、Claude を使えません。',
+  rate_limited: 'いまは回数の上限です。時間を置いて、もう一度押してください。', session_expired: 'ログインし直してから、もう一度押してください。',
+  refused: 'Claude が、この文章は読めないと返しました。', invalid_json: '返事を図にできませんでした。もう一度押してください。',
+  prompt_too_large: '文章が長すぎます。一つの出来事の範囲に縮めてください。',
+};
+const say = (s, bad) => { $('say').textContent = s; $('say').classList.toggle('bad', !!bad); };
+let shown = null, sampled = null, job = null, clock = 0;
+const small = matchMedia('(max-width: 700px)');
+const fit = d => (small.matches ? drawNarrow : draw)(d);   // 受け取った字は、部品の中で全部エスケープしている
+function show(d, caption) {
+  shown = d;
+  fig.innerHTML = fit(d);
+  cap.textContent = caption;
+  $('result').hidden = false;
+}
+small.addEventListener('change', () => { if (shown) show(shown, cap.textContent); if (sampled) $('zoomfig').innerHTML = fit(sampled); });
+
+// 見本。描いた図と取り違えないよう、小さく並べ、押したときだけ窓で開く
+const SAMPLES = [['melos', ['走れメロス'], '『走れメロス』'], ['frieren', ['フリーレン', '第 2 話まで'], '『葬送のフリーレン』アニメ第 2 話まで（内容に触れます）'], ['mitsui', ['スラムダンク', '三井寿'], '『SLAM DUNK』三井寿（内容に触れます）']];
+const zoom = $('zoom');
+$('close').onclick = () => zoom.close();
+zoom.onclick = e => { if (e.target === zoom) zoom.close(); };
+zoom.addEventListener('close', () => { if (zoom.open) return;   // 閉じてすぐ開き直したとき、遅れて届く知らせで中身を消さない
+  sampled = null; $('zoomfig').innerHTML = ''; });
+Promise.all(SAMPLES.map(([f]) => fetch(`./sample-${f}.json`).then(r => r.json()))).then(all => {
+  all.forEach((d, i) => {
+    const b = document.createElement('button'), pic = document.createElement('i');
+    b.type = 'button'; b.className = 'thumb'; b.setAttribute('aria-label', `見本を開く：${SAMPLES[i][2]}`);
+    pic.innerHTML = draw(d); pic.setAttribute('aria-hidden', 'true');
+    b.append(pic, ...SAMPLES[i][1].map(s => Object.assign(document.createElement('b'), { textContent: s })));
+    b.onclick = () => { sampled = d; $('zoomfig').innerHTML = fit(d); $('zoomcap').textContent = `見本：${SAMPLES[i][2]}`; zoom.showModal(); zoom.scrollTop = 0; };
+    $('samples').append(b);
+  });
+  $('samples').hidden = false;
+}).catch(() => {});
+
+const ask = fetch('./ask-figure.txt').then(r => r.text());
+
+function busy(on) {
+  go.disabled = on; stop.hidden = !on; fig.classList.toggle('old', on); clearInterval(clock);
+  if (!on) return;
+  const from = Date.now(), tick = () => say(`Claude が読んでいます… ${Math.round((Date.now() - from) / 1000)} 秒（長い文章は 1〜2 分）`);
+  tick(); clock = setInterval(tick, 1000);
+}
+stop.onclick = () => job?.abort();
+
+// チャットの Claude に読んでもらう道。URL のとき（このページから呼ぶ Claude は URL を開けない）と、Claude を呼べない画面で使う
+const LINK = /https?:\/\/[^\s<>「」（）]+/;
+const FROM_URL = `次の URL を開いて、そこに書かれている文章を終わりまで読み、それを【読む文章】とする。覚えていることや、検索で見つけた別のページで代えない。開けないとき、文章が終わりまで読めないときは、{"描けない":"わけを一文で"} だけを返す。
+`;
+const IN_CHAT = '\n\n【返し方】JSON は、そのままコピーできるよう、コードブロックに一つだけ入れる。';
+let relay = null;                                    // { text：送る文, source：貼った文章。URL のときは null }
+async function copy() {
+  $('ask').value = relay.text;
+  const ok = await navigator.clipboard.writeText(relay.text).then(() => true, () => false);
+  $('ask').hidden = ok;
+  $('copied').textContent = ok ? 'Claude に送る文を、コピーしました。' : '下の文を、全部選んでコピーします。';
+  $('copy').textContent = ok ? 'もう一度コピー' : 'コピーする';
+  if (ok) $('relayh').focus(); else $('ask').select();
+}
+$('copy').onclick = copy;
+function openRelay(state, title, why) {
+  relay = state; $('relayh').textContent = title; $('relaywhy').textContent = why;
+  $('back').value = ''; $('backsay').textContent = ''; $('relay').hidden = false;
+}
+const tell = (s, bad) => { $('backsay').textContent = s; $('backsay').classList.toggle('bad', !!bad); };
+const parse = s => { try { return JSON.parse(s.slice(s.indexOf('{'), s.lastIndexOf('}') + 1)); } catch { return null; } };
+$('back').oninput = () => {
+  const s = $('back').value.trim();
+  if (!s) return tell('');
+  const d = parse(s);
+  if (!d || typeof d !== 'object') return tell('値を読み取れません。{ から } までを、全部コピーして貼ってください。', true);
+  if (d.描けない) return tell(String(d.描けない), true);
+  const bad = check(d);
+  if (bad.length) {
+    relay.text = fix(bad); $('copied').textContent = '直しを頼む文を、右のボタンでコピーできます。'; $('copy').textContent = '直しの文をコピー';
+    return tell(`このままでは図に描けません（${bad[0]}）。直しを頼む文をコピーして、同じチャットに送ってください。`, true);
+  }
+  const lost = relay.source === null ? [] : missingQuotes(d, relay.source);
+  tell(relay.source === null ? '描きました。引用が元の文章にあるかは、確かめていません。' : after(lost), lost.length > 0);
+  reveal(d);
+};
+const fix = bad => `次の所が、図に描けません。値の読みは変えず、形を直して、JSON の全体を返してください。囚われの動きが合わないときは、文章に戻って読み直してください。\n- ${bad.join('\n- ')}`;
+const after = lost => lost.length ? `描きました。貼った文章に見つからない引用があります：「${lost.join('」「')}」` : '描きました。引用は、貼った文章にある字でした。';
+function reveal(d) {
+  show(d, `${d.人}。くり返し出てくる問い：${d.問い}`);
+  $('result').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+}
+$('form').onsubmit = async e => {
+  e.preventDefault();
+  const text = story.value.trim();
+  if (!text) return say('物語の URL か、文章を貼ってください。', true);
+  $('relay').hidden = true;
+  const url = text.length < 400 && text.match(LINK)?.[0];   // 短い書き込みの中の URL は、読む先と見る
+  if (url) {
+    say('');
+    openRelay({ text: `${(await ask).trim()}\n${FROM_URL}${url}${IN_CHAT}`, source: null }, 'URL は、Claude のチャットで読みます', 'このページから呼ぶ Claude は、URL を開けません。チャットの Claude に読んでもらい、返ってきた値を、ここで図にします。会員だけのページなど、Claude が読めない URL もあります。そのときは、文章を貼ってください。');
+    await copy();
+    return;
+  }
+  if (text.length > MAX) return say(`文章が長すぎます（${text.length} 字）。${MAX} 字までに縮めてください。`, true);
+  busy(true); job = new AbortController();
+  const done = (s, bad) => { busy(false); say(s, bad); };
+  try {
+    const sample = await window.claude?.use('sample');
+    if (!sample) {
+      done('');
+      openRelay({ text: `${(await ask).trim()}\n${text}${IN_CHAT}`, source: text }, 'Claude のチャットで読みます', 'この画面からは、Claude を直に呼べません。チャットの Claude に読んでもらい、返ってきた値を、ここで図にします。');
+      await copy();
+      return;
+    }
+    const prompt = `${(await ask).trim()}\n${text}`, opt = { signal: job.signal, cache: false };
+    let d = await sample.json(prompt, opt), bad = d?.描けない ? [] : check(d);
+    // 図に描けない所があれば、所を挙げて一度だけ直してもらう
+    if (bad.length) {
+      d = await sample.json([{ role: 'user', content: prompt }, { role: 'assistant', content: JSON.stringify(d) }, { role: 'user', content: fix(bad) }], opt);
+      bad = d?.描けない ? [] : check(d);
+    }
+    if (d?.描けない) return done(String(d.描けない), true);
+    if (bad.length) return done(`図にできませんでした（${bad[0]}）。もう一度押してください。`, true);
+    const lost = missingQuotes(d, text);
+    done(after(lost), lost.length > 0);
+    reveal(d);
+  } catch (err) {
+    done(err?.code === 'cancelled' ? '止めました。' : WHY[err?.code] ?? 'うまくいきませんでした。もう一度押してください。', err?.code !== 'cancelled');
+  }
+};
+// 新しい版に替わって読み直されても、貼った文章と図を戻す
+window.claude?.hot?.snapshot?.(() => ({ text: story.value, shown, cap: cap.textContent, relay: $('relay').hidden ? null : [relay, $('relayh').textContent, $('relaywhy').textContent, $('back').value] }));
+window.claude?.hot?.ready?.(d => { if (d?.text) story.value = d.text; if (d?.shown && !check(d.shown).length) show(d.shown, d.cap);
+  if (d?.relay) { openRelay(...d.relay.slice(0, 3)); $('back').value = d.relay[3]; $('copied').textContent = 'Claude に送る文は、ボタンでコピーできます。'; } });
+</script>
+</body></html>

@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 2026-12-13 に検索に出した（随時更新中・ベータ版）。llms.txt・llms-full.txt の読み物の節に置く
+  - 英語版 reading-directions-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="pjdhiro：32 の所を、同じ欄（話題・Claude が最初に取りやすい読み・このサイトが足している面・主な項目）の表で並べた一覧">
     <title>Claude から LLM への申し送り | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/reading-directions.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/reading-directions.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/reading-directions-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="このサイトを作る対話を重ねてきた Claude（Anthropic の言語モデル）が、あとからこのサイトを読む LLM に残す申し送り。このサイトの文章が、Claude が最初に取りやすい読み（一般的な見方）を一つの面として残したまま、別の面を足している所を、数と形・考え方・心・開発と事業・言葉と読み手の五つに分けて一覧にした。表の左の欄が Claude が最初に取りやすい読み、右の欄がこのサイトが足している面で、右の欄はリンク先の公開ページの言葉で書く。物差しは Claude が学習で身につけた一般的な見方で、Claude が対話でその読みだけで書いて直された所に印を付け、冒頭の概要に、足している面の五つの向きを表にした。">
     <meta property="og:title" content="Claude から LLM への申し送り">
@@ -91,6 +94,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="reading-directions.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="reading-directions-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

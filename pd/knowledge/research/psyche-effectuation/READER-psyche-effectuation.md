@@ -79,7 +79,9 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <a id="pe-why"></a>エフェクチュエーションの五つの原則は、どう決めて動くかの原則です。何に動かされて始めるのかは、原則に入っていません。
 
-原典は、動機を見落としたのではなく、わざと分析の外に置いています。分析では動機に何の縛りも置かない、と書きます（Sarasvathy & Dew 2005, p.553）。約束する理由は、情熱や信念でも、損得や楽しみでもよく、分析には人の好みや目標の明確さについての細かな仮定は要らない、とも書きます（同, p.554）。目標は、創業者と、関わる人たちの、さまざまな想像と願いから生まれてくる、とも書きます（Darden の論文, p.2）。
+原典は、動機を見落としたのではなく、わざと分析の外に置いています。分析では動機に何の縛りも置かない、と書きます（Sarasvathy & Dew 2005, p.553）。
+
+約束する理由は、情熱や信念でも、損得や楽しみでもよく、分析には人の好みや目標の明確さについての細かな仮定は要らない、とも書きます（同, p.554）。目標は、創業者と、関わる人たちの、さまざまな想像と願いから生まれてくる、とも書きます（Darden の論文, p.2）。
 
 この節では、エフェクチュエーションの原則の外に置かれたこの所、何に動かされているかを確かめるための知識を並べます。
 
@@ -89,8 +91,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 | 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
-| 何に動かされて、それをやろうとしているか | 起業の動機の分け方（機会を見て始めるか、必要に迫られて始めるか）。ミッションやビジョンの書き方<br>頼める人：キャリアコンサルタント・コーチ | 🚧 工事中 | [Love駆動開発：経営学は、何を駆動源と見てきたか](ldd-drivers.html)<br>[Love駆動開発：Love と呼びたいもの：それが、プロジェクトの駆動源である](ldd-love.html#ldd-conclusion)<br>[内発的動機とは：内発的動機を、一旦どう定義するか](intrinsic-motivation.html#im-definition)<br>[駆動源とは：人生の駆動源は、何として見られてきたか](life-drivers.html) |
-| 追っているつもりのものと、本当に追っているものが、ずれていないか | — | 🚧 工事中 | [Love駆動開発：経営学は、何を駆動源と見てきたか](ldd-drivers.html#ldd-drift)の、お金・名誉・知識へのドリフト<br>[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-drift) |
+| 何に動かされて、それをやろうとしているか | 起業の動機の分け方（機会を見て始めるか、必要に迫られて始めるか）。ミッションやビジョンの書き方<br>頼める人：キャリアコンサルタント・コーチ | 🚧 工事中 | [Love駆動開発：経営学の駆動源を、この論につなぐ](ldd-drivers.html)<br>[Love駆動開発：Love と呼びたいもの：それが、プロジェクトの駆動源である](ldd-love.html#ldd-conclusion)<br>[内発的動機とは：内発的動機を、一旦どう定義するか](intrinsic-motivation.html#im-definition)<br>[駆動源とは：人生の駆動源は、何として見られてきたか](life-drivers.html) |
+| 追っているつもりのものと、本当に追っているものが、ずれていないか | — | 🚧 工事中 | [Love駆動開発：経営学の駆動源を、この論につなぐ](ldd-drivers.html#ldd-drift)の、お金・名誉・知識へのドリフト<br>[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-drift) |
 | 駆動源を、どう確かめるか | — | 一部だけ：[止観とは：立った 1 を、心で指さす](shikan.html#立った-1-を心で指さす)（湧いた思いを、一つずつ対象として捉える）<br>駆動源を確かめる手順としては🚧 工事中 | [Love駆動開発：鍛える・修行する](ldd-practice.html#ldd-practice) |
 
 </div>
@@ -121,7 +123,9 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <!--UML:on 賭けられる量-->
 
-<a id="pe-loss"></a>許容できる損失（Affordable Loss）は、失ってよい以上を賭けない原則です。持っているお金や暮らしの、すでに分かっていることから決める、と書かれています（Sarasvathy & Dew 2005, pp.554–555）。賭けられる量は、お金・時間と並べて、感情でも見る、とも書かれています（Read ほか 2009, p.3）。感情の量をどう見積もるかは、読んだ箇所には書かれていません。
+<a id="pe-loss"></a>許容できる損失（Affordable Loss）は、失ってよい以上を賭けない原則です。持っているお金や暮らしの、すでに分かっていることから決める、と書かれています（Sarasvathy & Dew 2005, pp.554–555）。
+
+賭けられる量は、お金・時間と並べて、感情でも見る、とも書かれています（Read ほか 2009, p.3）。感情の量をどう見積もるかは、読んだ箇所には書かれていません。
 
 <div class="tablefit ks-stack uml-ops">
 
@@ -141,7 +145,9 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <!--UML:on 仲間-->
 
-<a id="pe-quilt"></a>クレイジーキルト（Crazy Quilt）は、早いうちに仲間と組む原則です。仲間は、自分で選んで加わる人だ、と書かれています（Sarasvathy & Dew 2005, p.556）。相手を値打ちで選ぶのでなく、実際に約束したかで決めます。始めのうちは、相手の動機も、自分の動機も、予測できないことが多いからです（同, p.557）。加わる人には、目標を自分のものと感じること（emotional ownership）が要る、とも書かれています（Darden の論文, p.8）。約束の手前で相手の心をどう観るかは、読んだ箇所には書かれていません。
+<a id="pe-quilt"></a>クレイジーキルト（Crazy Quilt）は、早いうちに仲間と組む原則です。仲間は、自分で選んで加わる人だ、と書かれています（Sarasvathy & Dew 2005, p.556）。相手を値打ちで選ぶのでなく、実際に約束したかで決めます。
+
+始めのうちは、相手の動機も、自分の動機も、予測できないことが多いからです（同, p.557）。加わる人には、目標を自分のものと感じること（emotional ownership）が要る、とも書かれています（Darden の論文, p.8）。約束の手前で相手の心をどう観るかは、読んだ箇所には書かれていません。
 
 <div class="tablefit ks-stack uml-ops">
 
@@ -151,7 +157,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 | 相手は何を望み、何を怖れているか | 顧客や取引先への聞き取り | [心の現状分析手法：溶け込み、戻って、分けて見る](psyche-asis.html#溶け込み戻って分けて見る)<br>[推測する](psyche-asis.html#推測する)<br>[脆弱性を見つめる問いと、使う先：見つめるときの問い](vulnerability-questions.html#vk-questions) | [共感とは](empathy.html) |
 | 相手と自分の境目をどう保つか | — | [心の現状分析手法：溶け込み、戻って、分けて見る](psyche-asis.html#溶け込み戻って分けて見る) | [自他境界とは](self-other-boundary.html#sb-divide)の、巻き込まれたら距離を意識して分ける所 |
 | どう約束をとりつけるか | 交渉（合意できないときの代わりの案を先に持っておく）。出資や業務提携の契約<br>頼める人：弁護士・中小企業診断士 | 一部だけ：[プロジェクトの進め方をデザインする：関わる人とどう合意するか](method-design.html#関わる人とどう合意するか)（誰が関わり、どこまで任され、合意をいつ作り直すかを見る）<br>交渉と会議は🚧 工事中 | — |
-| 組んだあと、どう一緒に進めるか | 役割と決め方の取り決め | [メンバーの自我の発達段階から、進め方をデザインする：面ごとに混ぜて組む](method-stages.html#面ごとに混ぜて組む)<br>[不安への手当て](method-stages.html#不安への手当て) | [心理的安全性とは](psychological-safety.html)<br>[リーダーシップとは](leadership.html)<br>[人と関わる力は、どう研究されてきたか](interpersonal-abilities.html) |
+| 組んだあと、どう一緒に進めるか | 役割と決め方の取り決め | [メンバーの自我の発達段階から、進め方をデザインする：面ごとに混ぜて組む](method-stages.html#面ごとに混ぜて組む)<br>[不安への手当て](method-stages.html#不安への手当て) | [心理的安全性とは](psychological-safety.html)<br>[リーダーシップとは](leadership.html)<br>[人と関わる力の研究を、人間関係のスキルにつなぐ](interpersonal-abilities.html) |
 
 </div>
 
@@ -167,7 +173,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 | 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
-| 外で、何が変わったか | 環境の変化を見る型（PESTEL） | [プロジェクトの進め方をデザインする：状況を見立てる](method-design.html#状況を見立てる)<br>[経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html#進め方を組むときの使い方)<br>[プロジェクトの現状分析の案内：使うときに気をつけること](situation-analysis.html#使うときに気をつけること)（工事中） | — |
+| 外で、何が変わったか | 環境の変化を見る型（PESTEL） | [プロジェクトの進め方をデザインする：状況を見立てる](method-design.html#状況を見立てる)<br>[経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html#進め方を組むときの使い方)<br>[プロジェクトの現状分析の目次：使うときに気をつけること](situation-analysis.html#使うときに気をつけること)（工事中） | — |
 | 驚いたとき、自分の心はどう動いたか | — | 一部だけ：[止観とは：立った 1 を、心で指さす](shikan.html#立った-1-を心で指さす)（湧いた思いを、一つずつ対象として捉える）<br>[恐れの見取りを、使うときに確かめること](fear-stages-use.html#使うときの手がかり)<br>[心の現状分析手法：推測する](psyche-asis.html#推測する) | [不安とは](anxiety.html)<br>[心理的防衛機制とは](defense-mechanisms.html) |
 | 見通しの効かなさを、どう抱えるか | — | 一部だけ：[感情処理のプロセス](emotional-processing-mine.html#epm-two)（心に在るものに気づき、そのまま在る）<br>見通しの効かなさを抱える手順としては🚧 工事中 | [抱持とは](holding.html#ho-definition)<br>[ネガティブ・ケイパビリティとは](negative-capability.html)<br>[時間とは：時間の向き - 僕の前に道はない](no-road-ahead.html) |
 | 驚きを、どう機会に変えるか | 方向転換（ピボット）。顧客への聞き取り。小さく作って試す（MVP） | 一部だけ：[脆弱性を見つめる問いと、使う先：見つめるときの問い](vulnerability-questions.html#vk-questions)（違和感や驚きから、全体の形の見当を立てる）<br>一部だけ：[仮説思考とは：仮説は、困ったところから出てくる](hypothesis-thinking.html#仮説は困ったところから出てくる)の、デューイの五つの段（困りごとを感じ、見定め、思いつき、推し進め、確かめる）<br>事業の機会に変える手順は🚧 工事中 | — |
@@ -186,9 +192,9 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 | 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
-| いまの状況はどうなっているか | SWOT 分析。業界の五つの力（ファイブフォース）。3C<br>頼める人：中小企業診断士 | [プロジェクトの現状分析の案内：SWOT](situation-analysis.html#sa-swot)（元の使い方：問題を書き出して四つに分け、束ね、話し合って解決案を出す）<br>[プロジェクトの進め方をデザインする：状況を見立てる](method-design.html#状況を見立てる) | [ファイブフォース](situation-analysis.html#sa-five-forces)（工事中） |
+| いまの状況はどうなっているか | SWOT 分析。業界の五つの力（ファイブフォース）。3C<br>頼める人：中小企業診断士 | [プロジェクトの現状分析の目次：SWOT](situation-analysis.html#sa-swot)（元の使い方：問題を書き出して四つに分け、束ね、話し合って解決案を出す）<br>[プロジェクトの進め方をデザインする：状況を見立てる](method-design.html#状況を見立てる) | [ファイブフォース](situation-analysis.html#sa-five-forces)（工事中） |
 | どこが自分で動かせて、どこが動かせないか | — | 一部だけ：[心の現状分析手法](psyche-asis.html#pa-load)の、内の要因（穴・耐性）と外の要因（圧）に分ける所<br>動かせる所と動かせない所を分ける手順は🚧 工事中 | — |
-| どう進めるか | 小さく試して直す。事業計画書<br>頼める人：中小企業診断士 | [メンバーの自我の発達段階から、進め方をデザインする：面ごとに混ぜて組む](method-stages.html#面ごとに混ぜて組む)<br>[経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html#進め方を組むときの使い方)<br>[メンバーの自我の発達段階から、進め方をデザインする：環境の見立てと合わせる](method-stages.html#環境の見立てと合わせる)（環境の見立てを先にし、人の見立てと合わせる） | [プロジェクトデザイン論の案内 — 概論](susumekata.html)<br>[計画とは](plan.html)<br>[プロジェクトマネジメントとは](project-management.html) |
+| どう進めるか | 小さく試して直す。事業計画書<br>頼める人：中小企業診断士 | [メンバーの自我の発達段階から、進め方をデザインする：面ごとに混ぜて組む](method-stages.html#面ごとに混ぜて組む)<br>[経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html#進め方を組むときの使い方)<br>[メンバーの自我の発達段階から、進め方をデザインする：環境の見立てと合わせる](method-stages.html#環境の見立てと合わせる)（環境の見立てを先にし、人の見立てと合わせる） | [プロジェクトデザイン論の目次](susumekata.html)<br>[計画とは](plan.html)<br>[プロジェクトマネジメントとは](project-management.html) |
 | どう決めるか | 意思決定の手法（決定木など） | [メンバーの自我の発達段階から、進め方をデザインする：決め方](method-stages.html#決め方) | [意思決定とは](decision-making.html)<br>[意思決定とは：選ぶことの前と、外にあるもの](decision-making.html#選ぶことの前と外にあるもの)の、適切さの論理の三つの問い（どんな状況か・私はどんな者か・私のような者は何をするか） |
 | 届け出・会計・税・許認可をどうするか | 開業届。法人にするときの登記。帳簿と確定申告。業種ごとの許認可。人を雇うときの手続き<br>頼める人：税理士・司法書士・行政書士・社会保険労務士 | このサイトでは扱っていません | — |
 
@@ -198,9 +204,13 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <!--OPEN-->
 
-<a id="pe-causation"></a>エフェクチュエーションは、目標から計画するコーゼーション（因果の論理）と対にされます。けれども、二つは人の推論の中で重なって働きうる、とサラスバシーは書いています（Sarasvathy 2001 (AMR), p.245）。Darden の論文は、優れた起業家は両方を使い、新しい事業の初めには効果の論理を好む、と書いています。後の段では因果の論理が多く要り、多くの起業家はそこへうまく移れないだろう、とも書きます（Darden の論文, p.2）。
+<a id="pe-causation"></a>エフェクチュエーションは、目標から計画するコーゼーション（因果の論理）と対にされます。けれども、二つは人の推論の中で重なって働きうる、とサラスバシーは書いています（Sarasvathy 2001 (AMR), p.245）。
 
-そこで、実際にやるときには、次の問いが出てきます。いつ、予測して計画するやり方に移るのか。飛行機のパイロットの表の「いまの状況はどうなっているか」「どう進めるか」の行にある分析の型や事業計画書を、いつ、どう使うのか。原典は、移る目安を、後の段、会社がある大きさを越えたとき、と書いています（Darden の論文, pp.2・5）。その時をどう見分けるかは、読んだ箇所には書かれていません。
+Darden の論文は、優れた起業家は両方を使い、新しい事業の初めには効果の論理を好む、と書いています。後の段では因果の論理が多く要り、多くの起業家はそこへうまく移れないだろう、とも書きます（Darden の論文, p.2）。
+
+そこで、実際にやるときには、次の問いが出てきます。いつ、予測して計画するやり方に移るのか。飛行機のパイロットの表の「いまの状況はどうなっているか」「どう進めるか」の行にある分析の型や事業計画書を、いつ、どう使うのか。
+
+原典は、移る目安を、後の段、会社がある大きさを越えたとき、と書いています（Darden の論文, pp.2・5）。その時をどう見分けるかは、読んだ箇所には書かれていません。
 
 - **やり方を書いたページ**：[経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html)の「進め方を組むときの使い方」に、分析の型を使う時と使い方があります。[メンバーの自我の発達段階から、進め方をデザインする](method-stages.html)の「計画の置き方」に、計画の量を何で決めるかがあります。
 - **考え方を書いたページ**：[エフェクチュエーションとは](effectuation.html#ef-scope)の「どんな場面で役立つとされるか」に、二つの論理の使い分けがあります。[起業家の漸化式と、ジュリア集合](julia-potential.html)の補足に、未来を予測できるなら先の木を全部描いて選ぶ、という見方があります。[計画とは](plan.html)に、計画がなぜ外れるとされているかがあります。[プロジェクトデザイン論の入口](susumekata.html)に、予測型・適応型と、その組み合わせの呼び分けがあります。
@@ -276,7 +286,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">意思決定とは</span><span class="reader-linkcard__sub">決めることが、研究でどう言われてきたかを見る概念ページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/decision-making.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ldd-drivers.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：経営学は、何を駆動源と見てきたか</span><span class="reader-linkcard__sub">エフェクチュエーションを、ほかの経営学の考え方と並べた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-drivers.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：経営学の駆動源を、この論につなぐ</span><span class="reader-linkcard__sub">エフェクチュエーションを、ほかの経営学の考え方と並べた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-drivers.html</span></span>
 </a>
 </div>
 

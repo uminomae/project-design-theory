@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 requirements-definition-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>要件定義とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/requirements-definition.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/requirements-definition.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/requirements-definition-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="要件定義という語を定義する概念ページ（工事中）。国際規格 ISO/IEC/IEEE 29148・SWEBOK・IREB CPRE・BABOK・PMI・共通フレーム・IPA の手引き・デジタル庁の標準ガイドラインを、対象の範囲・仕事・書くもの・別に置くことの同じ項目で並べる。要望・要求・要件・仕様・設計の分かれ方、業務要件・機能要件・非機能要件の例、先に決めきれない要件の扱いを見て、プロジェクトデザインとの重なりを確かめる。">
@@ -51,13 +54,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/requirements-definition.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「要件定義」のクラスの箱。性質の名は、決めること・入力・出力">
+    <meta property="og:image:alt" content="「要件定義」のクラスの箱。性質の名は、決めること・入力・出力・書くものの区分・日程と体制の置き場。働きの名は、引き出す・分析する・書く・確かめる・管理する">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/requirements-definition.png">
     <meta name="twitter:title" content="要件定義とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-27">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2027-01-02">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -78,7 +81,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "要件定義", "url": "https://uminomae.github.io/project-design-theory/reader/requirements-definition.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-27",
-          "dateModified": "2026-12-28",
+          "dateModified": "2027-01-02",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "要件定義"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="requirements-definition.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="requirements-definition-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -102,14 +109,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2027-01-02<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/requirements-definition/READER-requirements-definition.md">GitHub の原稿</a><br>
                 注記：まだ部品の多くが工事中のページです。
             </div>
             <header class="reader-hero">
-                <h1>要件定義とは <span class="reader-version" data-reader-version="1.006" title="版。直すたびに 0.001 上がります">ver. 1.006</span></h1>
+                <h1>要件定義とは <span class="reader-version" data-reader-version="1.007" title="版。直すたびに 0.001 上がります">ver. 1.007</span></h1>
                 <p class="reader-subtitle">世間の標準は、何を決めているか</p>
             </header>
             <article class="reader-article prose-block">
@@ -120,7 +127,7 @@
 <p>骨格：一旦の定義から標準の見取り図へ進み、言葉の分かれ方、書くものの例、決めきれない要件の扱いを見て、プロジェクトデザインとの重なりを確かめます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/requirements-definition.png" width="1200" height="630" alt="「要件定義」のクラスの箱。性質の名は、決めること・入力・出力" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/requirements-definition.png" width="1200" height="630" alt="「要件定義」のクラスの箱。性質の名は、決めること・入力・出力・書くものの区分・日程と体制の置き場。働きの名は、引き出す・分析する・書く・確かめる・管理する" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>要件定義とは、何をすることなのでしょうか。世間の標準には何があり、それぞれ何を決めているのでしょうか。要件定義を作ることは、一般にプロジェクトデザインと言えるのでしょうか。</p>
@@ -137,8 +144,9 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「要件定義」</li>
-<li>性質（属性）：「決めること」「入力」「出力」「共通する仕事」「書くものの区分」</li>
-<li>つながり（関連）：「アジャイル」「プロジェクトデザイン」「プロジェクトマネジメント」「計画」</li>
+<li>性質（属性）：「決めること」「入力」「出力」「書くものの区分」「日程と体制の置き場」</li>
+<li>メソッド：「引き出す」「分析する」「書く」「確かめる」「管理する」</li>
+<li>つながり（関連）：「プロジェクトマネジメント」「計画」</li>
 <li>区別するもの：「要望」「設計」</li>
 <li>制約：「どの標準も同じ範囲を指すと読まない」「機能の一覧を作ることだと読まない」「初めに全部を決めきることだと読まない」</li>
 <li>下位の組（言い方）：「辞典の説明」「国際規格（29148）」「知識体系（SWEBOK など）」「資格（IREB）」「日本の公的な手引き」「このサイトの一旦の定義」</li>
@@ -151,124 +159,136 @@
 <p class="fig-title"><b>要件定義のクラス図</b> <a class="info-i" href="#fig-requirements-definition-definition-props" aria-label="要件定義のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-requirements-definition-definition" data-zoom data-zoom-title="要件定義のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 868" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「要件定義」のクラスがあります。性質は、決めること（作るものが何を満たせばよいか）・入力（関わる人の望みと必要）・出力（合意できる形に書き表した要件）・共通する仕事（引き出す・分析する・書く・確かめる・管理する）・書くものの区分です。下位の組「言い方」に、辞典の説明・国際規格・知識体系・資格・日本の公的な手引き・このサイトの一旦の定義が並びます（このサイトの一旦の定義を強めて描きます）。つながりの線が、アジャイル・プロジェクトデザイン・プロジェクトマネジメント・計画へ伸びます。区別の線が、要望と設計へ伸びます。">
-<rect width="1440" height="868" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1233" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「要件定義」のクラスがあります。性質は、「決めること」（作るものが何を満たせばよいか）、「入力」（関わる人の望みと必要）、「出力」（合意できる形に書き表した要件）、「書くものの区分」（業務要件・機能要件・非機能要件など）、「日程と体制の置き場」（計画の側に置かれることがある）です。メソッドは、「引き出す」（関わる人の望みと必要を集める）、「分析する」（集めた要求を調べる）、「書く」（合意できる形に書き表す）、「確かめる」（書いた要求が合っているかを見る）、「管理する」（合意を、時を経て保つ）です。下位の組「言い方」に、「辞典の説明」「国際規格（29148）」「知識体系（SWEBOK など）」「資格（IREB）」「日本の公的な手引き」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「プロジェクトマネジメント」（要求を満たすことが届く先（PMI））、「計画」（日程や体制は、計画の側に置かれることがある）へ伸びます。区別の線が、「要望」（望みや困りごとで、まだ整理していない）、「設計」（どう実現するかを決める。境目は見る位置で動く）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「どの標準も同じ範囲を指すと読まない」「機能の一覧を作ることだと読まない」「初めに全部を決めきることだと読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="1233" fill="#ffffff"/>
+<rect x="574.9" y="110" width="530.2" height="723" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">要件定義</text>
-<rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="615.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="574.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="649.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="649.9" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="649.9,70 649.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M641.9,94.0 L649.9,110 L657.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="659.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="574.9" y1="178" x2="1105.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="576.4" y="468" width="527.2" height="34.5" fill="#fff1c2"/>
+<text x="592.9" y="492" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="576.4" y="797" width="527.2" height="34.5" fill="#fff1c2"/>
+<text x="592.9" y="821" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#要件定義を一旦どう定義するか" aria-label="性質「決めること」の章へ"><title>性質「決めること」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">決めること = 作るものが何を満たせばよいか</text>
+<rect class="uml-link__hit" x="580.9" y="185" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">決めること = 作るものが何を満たせばよいか</text>
 </a>
 <a class="uml-link" href="#要件定義を一旦どう定義するか" aria-label="性質「入力」の章へ"><title>性質「入力」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">入力 = 関わる人の望みと必要</text>
+<rect class="uml-link__hit" x="580.9" y="241" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">入力 = 関わる人の望みと必要</text>
 </a>
 <a class="uml-link" href="#要件定義を一旦どう定義するか" aria-label="性質「出力」の章へ"><title>性質「出力」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">出力 = 合意できる形に書き表した要件</text>
-</a>
-<a class="uml-link" href="#標準に共通する仕事" aria-label="性質「共通する仕事」の章へ"><title>性質「共通する仕事」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="353" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">共通する仕事 = 引き出す・分析する・書く・確かめる・管理する</text>
+<rect class="uml-link__hit" x="580.9" y="297" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">出力 = 合意できる形に書き表した要件</text>
 </a>
 <a class="uml-link" href="#要件は何に分けて書かれるか" aria-label="性質「書くものの区分」の章へ"><title>性質「書くものの区分」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="409" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">書くものの区分 = 業務要件・機能要件・非機能要件など</text>
+<rect class="uml-link__hit" x="580.9" y="353" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">書くものの区分 = 業務要件・機能要件・非機能要件など</text>
 </a>
-<a class="uml-link" href="agile.html" aria-label="アジャイルのページへ"><title>アジャイルのページへ</title>
-<rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">アジャイル</text>
+<a class="uml-link" href="#要件定義を作ることはプロジェクトデザインと言えるか" aria-label="性質「日程と体制の置き場」の章へ"><title>性質「日程と体制の置き場」の章へ</title>
+<rect class="uml-link__hit" x="580.9" y="409" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="443" font-size="19" text-anchor="start" fill="#0f172a">日程と体制の置き場 = 計画の側に置かれることがある</text>
+</a>
+<line x1="574.9" y1="504" x2="1105.1" y2="504" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#標準に共通する仕事" aria-label="メソッド「引き出す」の章へ"><title>メソッド「引き出す」の章へ</title>
+<rect class="uml-link__hit" x="580.9" y="511" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="545" font-size="19" text-anchor="start" fill="#0f172a">引き出す()</text>
+</a>
+<a class="uml-link" href="#標準に共通する仕事" aria-label="メソッド「分析する」の章へ"><title>メソッド「分析する」の章へ</title>
+<rect class="uml-link__hit" x="580.9" y="567" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="601" font-size="19" text-anchor="start" fill="#0f172a">分析する()</text>
+</a>
+<a class="uml-link" href="#標準に共通する仕事" aria-label="メソッド「書く」の章へ"><title>メソッド「書く」の章へ</title>
+<rect class="uml-link__hit" x="580.9" y="623" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="657" font-size="19" text-anchor="start" fill="#0f172a">書く()</text>
+</a>
+<a class="uml-link" href="#標準に共通する仕事" aria-label="メソッド「確かめる」の章へ"><title>メソッド「確かめる」の章へ</title>
+<rect class="uml-link__hit" x="580.9" y="679" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="713" font-size="19" text-anchor="start" fill="#0f172a">確かめる()</text>
+</a>
+<a class="uml-link" href="#標準に共通する仕事" aria-label="メソッド「管理する」の章へ"><title>メソッド「管理する」の章へ</title>
+<rect class="uml-link__hit" x="580.9" y="735" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="769" font-size="19" text-anchor="start" fill="#0f172a">管理する()</text>
+</a>
+<a class="uml-link" href="project-management.html" aria-label="プロジェクトマネジメントのページへ"><title>プロジェクトマネジメントのページへ</title>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="13" text-anchor="middle" fill="#0f172a">プロジェクトマネジメント</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="55.0" font-size="15" text-anchor="start" fill="#334155">要件を少しずつ決めていく進め方</text>
-<polyline points="230,62.0 476,62.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="what-is-project-design.html" aria-label="プロジェクトデザインのページへ"><title>プロジェクトデザインのページへ</title>
-<rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="129.0" font-size="16" text-anchor="middle" fill="#0f172a">プロジェクトデザイン</text>
-<path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="115.0" font-size="12" text-anchor="start" fill="#334155">作るものの中身と範囲を決める所で重なる</text>
-<polyline points="230,122.0 476,122.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="project-management.html" aria-label="プロジェクトマネジメントのページへ"><title>プロジェクトマネジメントのページへ</title>
-<rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="189.0" font-size="13" text-anchor="middle" fill="#0f172a">プロジェクトマネジメント</text>
-<path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="175.0" font-size="14" text-anchor="start" fill="#334155">要求を満たすことが届く先（PMI）</text>
-<polyline points="230,182.0 476,182.0 540.0,182.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="59.0" font-size="14" text-anchor="start" fill="#334155">要求を満たすことが届く先（PMI）</text>
+<polyline points="230,66.0 476,66.0 574.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="plan.html" aria-label="計画のページへ"><title>計画のページへ</title>
-<rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">計画</text>
-<path transform="translate(210 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">計画</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="235.0" font-size="11" text-anchor="start" fill="#334155">日程や体制は、計画の側に置かれることがある</text>
-<polyline points="230,242.0 476,242.0 540.0,242.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">要望</text>
-<text x="256" y="280.0" font-size="13" text-anchor="start" fill="#334155">«区別» 望みや困りごとで、</text>
-<text x="256" y="295.0" font-size="13" text-anchor="start" fill="#334155">まだ整理していない</text>
-<polyline points="540.0,302.0 476,302.0 230,302.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,294.0 L230,302.0 L246.0,310.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">設計</text>
-<text x="256" y="340.0" font-size="13" text-anchor="start" fill="#334155">«区別» どう実現するかを決める。</text>
-<text x="256" y="355.0" font-size="13" text-anchor="start" fill="#334155">境目は見る位置で動く</text>
-<polyline points="540.0,362.0 476,362.0 230,362.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,354.0 L230,362.0 L246.0,370.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="238" y="143.0" font-size="11" text-anchor="start" fill="#334155">日程や体制は、計画の側に置かれることがある</text>
+<polyline points="230,150.0 476,150.0 574.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">要望</text>
+<text x="256" y="212.0" font-size="13" text-anchor="start" fill="#334155">«区別» 望みや困りごとで、</text>
+<text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">まだ整理していない</text>
+<polyline points="574.9,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">設計</text>
+<text x="256" y="296.0" font-size="13" text-anchor="start" fill="#334155">«区別» どう実現するかを決める。</text>
+<text x="256" y="311.0" font-size="13" text-anchor="start" fill="#334155">境目は見る位置で動く</text>
+<polyline points="574.9,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
+<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1105.1,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="100" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<polyline points="840,504 840.0,484.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,468 L848.0,484.0 L832.0,484.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="496" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="504" x2="1275.0" y2="504" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="504" x2="405.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="1105.1,134 1130,134 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="840,869 840.0,849.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,833 L848.0,849.0 L832.0,849.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="861" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="869" x2="1275.0" y2="869" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="869" x2="405.0" y2="903" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="「辞典の説明」の章へ"><title>「辞典の説明」の章へ</title>
-<rect x="275.0" y="538" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">辞典の説明</text>
+<rect x="275.0" y="903" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="938" font-size="17" text-anchor="middle" fill="#0f172a">辞典の説明</text>
 </a>
-<line x1="695.0" y1="504" x2="695.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="869" x2="695.0" y2="903" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="「国際規格（29148）」の章へ"><title>「国際規格（29148）」の章へ</title>
-<rect x="565.0" y="538" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">国際規格（29148）</text>
+<rect x="565.0" y="903" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="938" font-size="17" text-anchor="middle" fill="#0f172a">国際規格（29148）</text>
 </a>
-<line x1="985.0" y1="504" x2="985.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="869" x2="985.0" y2="903" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="「知識体系（SWEBOK など）」の章へ"><title>「知識体系（SWEBOK など）」の章へ</title>
-<rect x="855.0" y="538" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">知識体系（SWEBOK など）</text>
+<rect x="855.0" y="903" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="938" font-size="17" text-anchor="middle" fill="#0f172a">知識体系（SWEBOK など）</text>
 </a>
-<line x1="1275.0" y1="504" x2="1275.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="869" x2="1275.0" y2="903" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="「資格（IREB）」の章へ"><title>「資格（IREB）」の章へ</title>
-<rect x="1145.0" y="538" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">資格（IREB）</text>
+<rect x="1145.0" y="903" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="938" font-size="17" text-anchor="middle" fill="#0f172a">資格（IREB）</text>
 </a>
-<line x1="12" y1="604" x2="985.0" y2="604" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="504" x2="12" y2="604" stroke="#6d28d9" stroke-width="2"/>
-<line x1="695.0" y1="604" x2="695.0" y2="638" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="969" x2="985.0" y2="969" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="869" x2="12" y2="969" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="969" x2="695.0" y2="1003" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="「日本の公的な手引き」の章へ"><title>「日本の公的な手引き」の章へ</title>
-<rect x="565.0" y="638" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="673" font-size="17" text-anchor="middle" fill="#0f172a">日本の公的な手引き</text>
+<rect x="565.0" y="1003" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="1038" font-size="17" text-anchor="middle" fill="#0f172a">日本の公的な手引き</text>
 </a>
-<line x1="985.0" y1="604" x2="985.0" y2="638" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="969" x2="985.0" y2="1003" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="855.0" y="638" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="985.0" y="673" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="855.0" y="1003" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="985.0" y="1038" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 728H1408L1420 740V848H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 728V740H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="762" font-size="17" text-anchor="start" fill="#0f172a">{どの標準も同じ範囲を指すと読まない}</text>
-<text x="36" y="794" font-size="17" text-anchor="start" fill="#0f172a">{機能の一覧を作ることだと読まない}</text>
-<text x="36" y="826" font-size="17" text-anchor="start" fill="#0f172a">{初めに全部を決めきることだと読まない}</text>
-<polyline points="1140.0,448 1432,448 1432,788.0 1420,788.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 1093H1408L1420 1105V1213H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1093V1105H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="1127" font-size="17" text-anchor="start" fill="#0f172a">{どの標準も同じ範囲を指すと読まない}</text>
+<text x="36" y="1159" font-size="17" text-anchor="start" fill="#0f172a">{機能の一覧を作ることだと読まない}</text>
+<text x="36" y="1191" font-size="17" text-anchor="start" fill="#0f172a">{初めに全部を決めきることだと読まない}</text>
+<polyline points="1105.1,813 1432,813 1432,1153.0 1420,1153.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>要件定義を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -546,7 +566,11 @@
 </table></div>
 </div>
 
+<details class="acc"><summary>出典</summary>
+
 <p>出典：<a href="https://web.archive.org/web/20261116080128/https://www.ipa.go.jp/archive/publish/qv6pgp0000000xa0-att/000005109.pdf">IPA−SEC「超上流から攻める IT 化の原理原則17ヶ条」</a>（第1条・第4条・第9条・第12条・第13条・第14条・第17条）。条の名は原文のまま、二つの列はこのページが短くしました。</p>
+</details>
+
 <p>頼む人が決め、作る人が支える、という分け方です。ただ、第17条の説明は、間違いなく決めきれるとは見ていません。見込み違いや聞き漏れは無くならず、システムを作ることは、そうした誤りや漏れを解消していく過程だとも言える、と書いています。</p>
 </div></details><details class="sec" id="要望要求要件仕様設計はどう分かれるか" open><summary><h2 class="sec-h2">要望・要求・要件・仕様・設計は、どう分かれるか</h2></summary><div class="secbody">
 
@@ -710,10 +734,22 @@
 </table></div>
 </div>
 
-<p>決めきってから進むよう、強く求める手引きもあります。IPA の17ヶ条の第3条は「プロジェクトの成否を左右する要件確定の先送りは厳禁である」です。工程を延ばしてでも確定させるよう書いています。同じ冊子の第16条は、不確定なことの多い新しい事業では、段階を分けて大きくしていくことを考えるよう書いています。先送りを戒めることと、段階に分けることは、一つの冊子の中に並んでいます。どの要件が成否を左右するかを見分けることが、二つの間にある仕事のようです（このページの読み）。</p>
+<p>決めきってから進むよう、強く求める手引きもあります。IPA の17ヶ条の第3条は「プロジェクトの成否を左右する要件確定の先送りは厳禁である」です。工程を延ばしてでも確定させるよう書いています。</p>
+<p>同じ冊子の第16条は、不確定なことの多い新しい事業では、段階を分けて大きくしていくことを考えるよう書いています。先送りを戒めることと、段階に分けることは、一つの冊子の中に並んでいます。どの要件が成否を左右するかを見分けることが、二つの間にある仕事のようです（このページの読み）。</p>
 <p>先に書ききるやり方にも、合う場があります。IREB は、関わる人が要求を前もって言えるときや、外に発注する契約の土台が要るときを、線形の進め方を選ぶ目安に挙げています。</p>
-<p>アジャイルなら要件定義が要らない、という読み方には、手引きの側から断りがあります。IPA の 2019 年の手引きは、先が読めない状況で要件定義が不要だと考えるのは誤解で、今までの進め方ではうまくいかないという意味だ、と書いています。IREB の手引きは、スクラムのプロダクトバックログと要求の仕様書を、名前や扱いは違っても、どちらも要求を集めたものとして並べています。</p>
+<p>アジャイルなら要件定義が要らない、という読み方には、手引きの側から断りがあります。IPA の 2019 年の手引きは、先が読めない状況で要件定義が不要だと考えるのは誤解で、今までの進め方ではうまくいかないという意味だ、と書いています。</p>
+<p>IREB の手引きは、スクラムのプロダクトバックログと要求の仕様書を、名前や扱いは違っても、どちらも要求を集めたものとして並べています。</p>
 <p>短い区切りで作って確かめる進め方そのものは、「<a href="agile.html">アジャイルとは</a>」で見ています。</p>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
+
+<p>当てはめは、保留にしています。要件定義を、創造の五つの段（場・波・縁・渦・束）の一つの過程として見られるかは、まだ判断がついていません。</p>
 </div></details><details class="sec" id="要件定義を作ることはプロジェクトデザインと言えるか" open><summary><h2 class="sec-h2">要件定義を作ることは、プロジェクトデザインと言えるか</h2></summary><div class="secbody">
 
 
@@ -756,31 +792,101 @@
 
 <p>語の使われ方からも、同じことが見えます。「<a href="what-is-project-design.html#ps-prior">プロジェクトデザインとは</a>」に集めた使われ方は、国際協力の計画の表、大学の教育の科目、企業と地域の協創の手法などです。その中に、要件定義を指してプロジェクトデザインと呼ぶものはありません。</p>
 <p>近いのは、ソフトウェア工学の Löwy（2019）です。作るシステムの設計と、それを作るプロジェクトの設計を分け、後のほうをプロジェクトの設計と呼びます。この分け方では、要件定義は、作るシステムの側に近い仕事です（このページの読み）。</p>
-<p>それでも、二つは切り離せません。何を作るかが変われば、日程や体制も変わりえます。SWEBOK は、変更を受け入れることは、日程や資源への影響か、ほかの範囲をそれに見合うだけ変えることを受け入れることだ、と関わる人が理解する必要があると書いています。要件定義で形が見えてくると進め方を直し、進め方を直すと決められる要件も変わる、という行き来として見ると、要件定義は、プロジェクトデザインの中で何度も通る所なのかもしれません（このページの読み）。</p>
+<p>それでも、二つは切り離せません。何を作るかが変われば、日程や体制も変わりえます。SWEBOK は、変更を受け入れることは、日程や資源への影響か、ほかの範囲をそれに見合うだけ変えることを受け入れることだ、と関わる人が理解する必要があると書いています。</p>
+<p>要件定義で形が見えてくると進め方を直し、進め方を直すと決められる要件も変わる、という行き来として見ると、要件定義は、プロジェクトデザインの中で何度も通る所なのかもしれません（このページの読み）。</p>
 <p>このサイトの中では、次のページとつながっています。</p>
 <ul>
-<li><a href="requirements-help.html">このサイトは、要件定義のどこに役立つか</a>（工事中）：標準ごとに、受け持ちの境目と、続けて読めるページを並べています。</li>
-<li><a href="service-design-12.html">サービス設計12箇条で、このサイトはどこに役立つか</a>（工事中）：デジタル庁の企画の章にある十二の条を、このサイトの言葉に読み替えています。</li>
+<li><a href="requirements-help.html">要件定義の標準を、このサイトにつなぐ</a>（工事中）：標準ごとに、受け持ちの境目と、続けて読めるページを並べています。まだ触れていない所は、<a href="requirements-help.html#rh-progress">どこまでつないだか</a>に🚧 工事中として挙げています。</li>
+<li><a href="service-design-12.html">サービス設計12箇条を、このサイトにつなぐ</a>（工事中）：デジタル庁の企画の章にある十二の条を、このサイトの言葉に読み替えています。</li>
 <li><a href="project.html">プロジェクトとは</a>：要件定義が形を与える、期限のある取り組みを見ています。</li>
 <li><a href="project-management.html">プロジェクトマネジメントとは</a>：PMI の定義では、プロジェクトの要求を満たすことが届く先です。</li>
 <li><a href="plan.html">計画とは</a>：日程や段取りの側と、計画が外れるわけを見ています。</li>
 <li><a href="design.html">デザインとは</a>：まだ無いものの姿と道筋を決めていく働きを見ています。</li>
 </ul>
-</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">プロジェクトマネジメント.要件定義 → 要件定義</span></p>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">日程と体制の置き場 → 計画</span></p>
+
+</div></details><details class="sec" id="やり方" open><summary><h2 class="sec-h2">やり方</h2></summary><div class="secbody">
 
 
-<div class="cp-stage-tools">
-<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
-</div>
-
-<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
-
-<p>当てはめは、保留にしています。要件定義を、創造の五つの段（場・波・縁・渦・束）の一つの過程として見られるかは、まだ判断がついていません。</p>
+<ul>
+<li><strong>引き出す</strong>：関わる人の望みと必要を集める。</li>
+<li><strong>分析する</strong>：集めた要求を調べる。</li>
+<li><strong>書く</strong>：合意できる形に書き表す。</li>
+<li><strong>確かめる</strong>：書いた要求が合っているかを見る。</li>
+<li><strong>管理する</strong>：合意を、時を経て保つ。</li>
+</ul>
+<p>どの順で何をするかは、🚧 工事中です。</p>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中</p>
-<p>他の単語は、<a href="mind-state-words.html">心の状態で誤解される言葉の案内</a>で見られます。</p>
+<p>要件定義という語は、心の発達の段階によって、違う向きで受け取られうると推測できます。「要件定義をしよう」という同じ一言が、言質を取られることにも、決まった書類を埋めることにも、一緒に問いを立てることにも聞こえうる、ということです。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述（番号と見出し）</th>
+<th>要件定義の受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-causal">9 失敗に責任を感じない</a>（p.26）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 だれかに支配され、操られ、だまされるおそれ</a>（p.27）</li></ul></td>
+<td data-label="要件定義の受け取られ方（推測）"><ul class="cell-list"><li>要件定義は、あとで責任を押し付けるための証拠づくりとして受け取られるのかもしれない</li><li>書かれていないことは、しなくてよいと考えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>（p.32）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li></ul></td>
+<td data-label="要件定義の受け取られ方（推測）"><ul class="cell-list"><li>要件定義は、上や客が決めたことを、決まった様式に写す仕事として受け取られるのかもしれない</li><li>おかしいと思っても、言い出しにくいのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-crit">6 批判は人の全体への叱責</a>（p.37）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">16 物事を正しくする</a>（p.37）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-detail">24 細部に目が向く</a>（p.37）</li></ul></td>
+<td data-label="要件定義の受け取られ方（推測）"><ul class="cell-list"><li>要件定義は、漏れなく正しく書き切るものとして受け取られるのかもしれない</li><li>あとから変わるのは、書き方が悪かったせいに見えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-trust">1 フィードバックを聞ける</a>（p.43）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a>（p.42）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-rules">17 理由を添えて規則を曲げる</a>（pp.48–49）</li></ul></td>
+<td data-label="要件定義の受け取られ方（推測）"><ul class="cell-list"><li>要件定義は、目標に着くために、何を作るかを合意することとして受け取られるのかもしれない</li><li>変えるときも、理由と効果で決めるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules-2">17 急進的な多元主義の支持者の多くは、どの序列も抑圧と見る</a>（p.59）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">19 何を問題とするかを見定める</a>（p.56）</li></ul></td>
+<td data-label="要件定義の受け取られ方（推測）">要件定義は、誰の声が入り、誰の声が抜けているかが気になる仕事として受け取られるのかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-stake">37 誰を関わらせるかを選ぶ</a>（p.66）</li></ul></td>
+<td data-label="要件定義の受け取られ方（推測）"><ul class="cell-list"><li>要件定義は、立場の違う人と、何が要るのかを一緒に見つけていくこととして受け取られるのかもしれない</li><li>決めることと、決めずに残すことの両方を扱うのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-sowhat">9 「それで？」</a>（p.78）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-maps">17 全体を包む地図を作る</a>（pp.77–78）</li></ul></td>
+<td data-label="要件定義の受け取られ方（推測）"><ul class="cell-list"><li>書いた要件が、何を見えなくしたかに目が向くのかもしれない</li><li>言葉で決めきれると思う所から、問い直すのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-catalyst">6 人の生の触媒</a>（p.88）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">14 目標に執着しない</a>（p.88）</li></ul></td>
+<td data-label="要件定義の受け取られ方（推測）">要件は、いま要る形として置かれ、要らなくなれば手放されるものとして受け取られるのかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「要件定義」の受け取られ方の表について</summary>
+
+<p>この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「要件定義」という語の受け取られ方を推測したものです。</p>
+<p>根拠には、人の見方・統制と不確かさ・組織の見方などの記述を使いました。原典が、要件定義という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。</p>
+<p>推測の列は、同じ行の根拠を要件定義に当てた Claude の推測です。原典にこの形の表はありません。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html#msw-word-requirements-definition">心の状態で誤解される言葉の目次</a>で見られます。</p>
 </div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 
 
@@ -789,7 +895,7 @@
 <li>要件として書ききれない望みは、どこで受け止められるのか。</li>
 <li>要件を決める人と、進め方を決める人が分かれているとき、二つの行き来はどう起きるのか。</li>
 </ul>
-</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 <p>このページは、要件定義を体系だてて学んだことのない読者に向けて、世間の標準を Claude が調べ、同じ項目で並べたものです。標準は、公開されている本文・要旨・目次で確かめた範囲だけを書きました。細かな進め方は書き写さず、出典から公式の頁へ行けるようにしています。英語の資料の訳は Claude のものです。Claude の見立てには「このページの読み」と添えました。一旦の定義は、標準の重なる所から取った足場です。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <details class="acc"><summary>出典</summary>
@@ -815,7 +921,7 @@
 </details>
 </div></details>
             </article>
-            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-org.html">経営学と金融の案内</a><a class="reader-trail__prev" rel="prev" href="project-management.html">← 前へ：プロジェクトマネジメントとは</a><a class="reader-trail__next" rel="next" href="requirements-help.html">次へ：このサイトは、要件定義のどこに役立つか →</a></p></nav>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-org.html">経営学と金融の目次</a><a class="reader-trail__prev" rel="prev" href="project-management.html">← 前へ：プロジェクトマネジメントとは</a><a class="reader-trail__next" rel="next" href="test-driven-development.html">次へ：テスト駆動開発とは →</a></p></nav>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="method-design.html">プロジェクトの進め方をデザインする</a> ・

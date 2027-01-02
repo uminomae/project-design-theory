@@ -6,12 +6,13 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 intelligence-structure-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「知能とは」のページです。知能検査の点は、どんな整理で分けられてきたか。スピアマン 1904 の一般因子（g）、キャッテルの流動性知能と結晶性知能、キャッテル・ホーン・キャロルの三つの層の整理（CHC）と、流動性知能の下の狭い能力のうち推論の形に当たるもの（帰納・一般的な系列推論・量的推論）を原典で並べる独立ページ（工事中）。ガイド「頭脳の能力の案内」（cognitive-abilities.html）から呼ばれる一つ。
+この文書は「知能とは」のページです。知能検査の点は、どんな整理で分けられてきたか。スピアマン 1904 の一般因子（g）、キャッテルの流動性知能と結晶性知能、キャッテル・ホーン・キャロルの三つの層の整理（CHC）と、流動性知能の下の狭い能力のうち推論の形に当たるもの（帰納・一般的な系列推論・量的推論）を原典で並べる独立ページ（工事中）。ガイド「頭脳の能力の目次」（cognitive-abilities.html）から呼ばれる一つ。
   文責は Claude。
   ============================================================================
 -->
@@ -39,24 +40,26 @@
     <meta name="pd-dita-note" content="読む：スピアマン・流動性と結晶性・CHC の三つの整理を章で並べ、「原典と、読む順」で閉じる">
     <title>知能とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/intelligence-structure.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/intelligence-structure.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/intelligence-structure-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
-    <meta name="description" content="知能検査の点は、どんな整理で分けられてきたか。スピアマン 1904 の一般因子（g）、キャッテルの流動性知能と結晶性知能、キャッテル・ホーン・キャロルの三つの層の整理（CHC）と、流動性知能の下の狭い能力のうち推論の形に当たるもの（帰納・一般的な系列推論・量的推論）を原典で並べる独立ページ（工事中）。ガイド「頭脳の能力の案内」（cognitive-abilities.html）から呼ばれる一つ。">
+    <meta name="description" content="知能検査の点は、どんな整理で分けられてきたか。スピアマン 1904 の一般因子（g）、キャッテルの流動性知能と結晶性知能、キャッテル・ホーン・キャロルの三つの層の整理（CHC）と、流動性知能の下の狭い能力のうち推論の形に当たるもの（帰納・一般的な系列推論・量的推論）を原典で並べる独立ページ（工事中）。ガイド「頭脳の能力の目次」（cognitive-abilities.html）から呼ばれる一つ。">
     <meta property="og:title" content="知能とは">
-    <meta property="og:description" content="知能検査の点は、どんな整理で分けられてきたか。スピアマン 1904 の一般因子（g）、キャッテルの流動性知能と結晶性知能、キャッテル・ホーン・キャロルの三つの層の整理（CHC）と、流動性知能の下の狭い能力のうち推論の形に当たるもの（帰納・一般的な系列推論・量的推論）を原典で並べる独立ページ（工事中）。ガイド「頭脳の能力の案内」（cognitive-abilities.html）から呼ばれる一つ。">
+    <meta property="og:description" content="知能検査の点は、どんな整理で分けられてきたか。スピアマン 1904 の一般因子（g）、キャッテルの流動性知能と結晶性知能、キャッテル・ホーン・キャロルの三つの層の整理（CHC）と、流動性知能の下の狭い能力のうち推論の形に当たるもの（帰納・一般的な系列推論・量的推論）を原典で並べる独立ページ（工事中）。ガイド「頭脳の能力の目次」（cognitive-abilities.html）から呼ばれる一つ。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/intelligence-structure.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/intelligence-structure.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「知能」のクラスの箱。性質の名は、いまの整理">
+    <meta property="og:image:alt" content="「知能」のクラスの箱。性質の名は、いまの整理・推論に当たる所">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/intelligence-structure.png">
     <meta name="twitter:title" content="知能とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-27">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-30">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -70,13 +73,14 @@
         {
           "@type": "Article",
           "headline": "知能とは",
-          "description": "知能検査の点は、どんな整理で分けられてきたか。スピアマン 1904 の一般因子（g）、キャッテルの流動性知能と結晶性知能、キャッテル・ホーン・キャロルの三つの層の整理（CHC）と、流動性知能の下の狭い能力のうち推論の形に当たるもの（帰納・一般的な系列推論・量的推論）を原典で並べる独立ページ（工事中）。ガイド「頭脳の能力の案内」（cognitive-abilities.html）から呼ばれる一つ。",
+          "description": "知能検査の点は、どんな整理で分けられてきたか。スピアマン 1904 の一般因子（g）、キャッテルの流動性知能と結晶性知能、キャッテル・ホーン・キャロルの三つの層の整理（CHC）と、流動性知能の下の狭い能力のうち推論の形に当たるもの（帰納・一般的な系列推論・量的推論）を原典で並べる独立ページ（工事中）。ガイド「頭脳の能力の目次」（cognitive-abilities.html）から呼ばれる一つ。",
           "keywords": "知能, 一般因子, g, 流動性知能, 結晶性知能, CHC, キャッテル, ホーン, キャロル, 三層理論, 帰納, 系列推論, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/intelligence-structure.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/intelligence-structure.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "知能", "url": "https://uminomae.github.io/project-design-theory/reader/intelligence-structure.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-27",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-30",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "知能"}, {"@type": "Thing", "name": "一般因子"}, {"@type": "Thing", "name": "CHC"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -91,23 +95,27 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="intelligence-structure.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="intelligence-structure-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「知能とは」のページです。知能検査の点は、どんな整理で分けられてきたか。スピアマン 1904 の一般因子（g）、キャッテルの流動性知能と結晶性知能、キャッテル・ホーン・キャロルの三つの層の整理（CHC）と、流動性知能の下の狭い能力のうち推論の形に当たるもの（帰納・一般的な系列推論・量的推論）を原典で並べる独立ページ（工事中）。ガイド「頭脳の能力の案内」（cognitive-abilities.html）から呼ばれる一つ。</p>
+        <p>これは「知能とは」のページです。知能検査の点は、どんな整理で分けられてきたか。スピアマン 1904 の一般因子（g）、キャッテルの流動性知能と結晶性知能、キャッテル・ホーン・キャロルの三つの層の整理（CHC）と、流動性知能の下の狭い能力のうち推論の形に当たるもの（帰納・一般的な系列推論・量的推論）を原典で並べる独立ページ（工事中）。ガイド「頭脳の能力の目次」（cognitive-abilities.html）から呼ばれる一つ。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
                 最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-02・<a href="https://github.com/uminomae/project-design-theory/blob/2361ba5afb82ee17688acdd35d8fe2501c215d55/pd/knowledge/research/intelligence-structure/READER-intelligence-structure.md">ver. 1.002</a>／差分だけ：ChatGPT（GPT-6.2 Sol）・2026-12-21・<a href="https://github.com/uminomae/project-design-theory/compare/2361ba5afb82...85816ef78684">ver. 1.002→1.027 の変わった所</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/intelligence-structure/READER-intelligence-structure.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>知能とは <span class="reader-version" data-reader-version="1.032" title="版。直すたびに 0.001 上がります">ver. 1.032</span></h1>
+                <h1>知能とは <span class="reader-version" data-reader-version="1.033" title="版。直すたびに 0.001 上がります">ver. 1.033</span></h1>
                 <p class="reader-subtitle">一般因子、流動性と結晶性、三つの層</p>
             </header>
             <article class="reader-article prose-block">
@@ -118,11 +126,12 @@
 <p>骨格：スピアマンの一般因子から始め、流動性知能と結晶性知能の区別を経て、三つの層で並べる CHC の整理へと進みます。</p>
 </div>
 
+<figure class="reader-og"><img src="../assets/ogp/intelligence-structure.png" width="1200" height="630" alt="「知能」のクラスの箱。性質の名は、いまの整理・推論に当たる所" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>知能検査の点は、どんな整理で分けられてきたのでしょうか。いま共通の言葉になっている分け方は何でしょうか。</p>
 
-<p>このページは、「<a href="cognitive-abilities.html">頭脳の能力の案内</a>」から呼ばれるページの一つです。</p>
+<p>このページは、「<a href="cognitive-abilities.html">頭脳の能力の目次</a>」から呼ばれるページの一つです。</p>
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 古くから研究が積み重ねられてきたのは、知能検査の点の相関から能力を分ける整理です。スピアマンは 1904 年に、どの試験にも共通の働きが顔を出すと書きました。のちに、その場で新しい問題を解く流動性知能と、身につけた知識の結晶性知能が分けられ、いまは、それらを重ねた CHC と呼ばれる能力の分類が、この分野で最も広く認められています。CHC のもとの一つのキャロルの論は、狭い能力・広い能力・一般の能力の三つの層で並べます。
 <ul class="reader-lead__list">
@@ -138,7 +147,7 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「知能」</li>
-<li>性質（属性）：「いまの整理」</li>
+<li>性質（属性）：「いまの整理」「推論に当たる所」</li>
 <li>つながり（関連）：「推論」</li>
 <li>制約：「点どうしのそろいを、一つの g で説明すると決まっていると読まない」「CHC を一つの理論と読まない」</li>
 <li>下位の組（分け方）：「スピアマンの一般因子」「流動性知能と結晶性知能」「CHC の三つの層」</li>
@@ -150,20 +159,30 @@
 <p class="fig-title"><b>知能のクラス図</b> <a class="info-i" href="#fig-intelligence-structure-definition-props" aria-label="知能のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-intelligence-structure-definition" data-zoom data-zoom-title="知能のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 512" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="知能のクラス。性質は いまの整理：狭い能力・広い能力・一般の能力の三つの層で並べる（CHC）«教科書の事実»。下位の組 {incomplete, overlapping}「分け方」に、スピアマンの一般因子・流動性知能と結晶性知能・CHC の三つの層。推論への関連の線と、制約 {点どうしのそろいを、一つの g で説明すると決まっていると読まない}・{CHC を一つの理論と読まない}。">
-<rect width="1440" height="512" fill="#ffffff"/>
-<rect x="607.2" y="110" width="465.59999999999997" height="134" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 664" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「知能」のクラスがあります。性質は、「いまの整理」（三つの層（CHC））、「推論に当たる所」（流動性知能の下の、帰納・一般的な系列推論・量的推論）です。下位の組「分け方」に、「スピアマンの一般因子」「流動性知能と結晶性知能」「CHC の三つの層」が並びます。つながりの線が、「推論」（流動性知能の下の狭い能力（帰納・一般的な系列推論・量的推論）が推論の形に当たる）へ伸びます。読み違えを止める二つの制約の注があります：「点どうしのそろいを、一つの g で説明すると決まっていると読まない」「CHC を一つの理論と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="664" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="286" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">知能</text>
-<rect x="607.2" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="682.2" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="682.2" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="682.2,70 682.2,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M674.2,94.0 L682.2,110 L690.2,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="692.2" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="607.2" y1="178" x2="1072.8" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="615.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="324" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="348" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="541.5" y="360" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="384" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#いまの整理は三つの層で並べる" aria-label="性質「いまの整理」の章へ"><title>性質「いまの整理」の章へ</title>
-<rect class="uml-link__hit" x="613.2" y="185" width="453.59999999999997" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="625.2" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» いまの整理 = 三つの層（CHC）</text>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» いまの整理 = 三つの層（CHC）</text>
 </a>
+<a class="uml-link" href="#いまの整理は三つの層で並べる" aria-label="性質「推論に当たる所」の章へ"><title>性質「推論に当たる所」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="241" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">推論に当たる所 = 流動性知能の下の、帰納・一般的な系列推論・</text>
+<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">量的推論</text>
+</a>
+<line x1="540.0" y1="360" x2="1140.0" y2="360" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="reasoning.html" aria-label="推論のページへ"><title>推論のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">推論</text>
@@ -172,35 +191,45 @@
 <text x="238" y="33.0" font-size="11" text-anchor="start" fill="#334155">流動性知能の下の狭い能力（帰納・</text>
 <text x="238" y="46.0" font-size="11" text-anchor="start" fill="#334155">一般的な系列推論・量的推論）</text>
 <text x="238" y="59.0" font-size="11" text-anchor="start" fill="#334155">が推論の形に当たる</text>
-<polyline points="230,66.0 476,66.0 607.2,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<polyline points="840,280 840.0,260.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,244 L848.0,260.0 L832.0,260.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="272" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 分け方</text>
-<line x1="570.0" y1="280" x2="1110.0" y2="280" stroke="#6d28d9" stroke-width="2"/>
-<line x1="570.0" y1="280" x2="570.0" y2="314" stroke="#6d28d9" stroke-width="2"/>
-<rect x="450.0" y="314" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="570.0" y="349" font-size="17" text-anchor="middle" fill="#0f172a">スピアマンの一般因子</text>
-<line x1="840.0" y1="280" x2="840.0" y2="314" stroke="#6d28d9" stroke-width="2"/>
-<rect x="720.0" y="314" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="840.0" y="349" font-size="17" text-anchor="middle" fill="#0f172a">流動性知能と結晶性知能</text>
-<line x1="1110.0" y1="280" x2="1110.0" y2="314" stroke="#6d28d9" stroke-width="2"/>
-<rect x="990.0" y="314" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1110.0" y="349" font-size="17" text-anchor="middle" fill="#0f172a">CHC の三つの層</text>
-<path class="uml-link__edge" d="M20 404H1408L1420 416V492H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 404V416H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="438" font-size="17" text-anchor="start" fill="#0f172a">{点どうしのそろいを、一つの g で説明すると決まっていると読まない}</text>
-<text x="36" y="470" font-size="17" text-anchor="start" fill="#0f172a">{CHC を一つの理論と読まない}</text>
-<polyline points="1072.8,224 1432,224 1432,448.0 1420,448.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="840,432 840.0,412.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,396 L848.0,412.0 L832.0,412.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="424" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 分け方</text>
+<line x1="570.0" y1="432" x2="1110.0" y2="432" stroke="#6d28d9" stroke-width="2"/>
+<line x1="570.0" y1="432" x2="570.0" y2="466" stroke="#6d28d9" stroke-width="2"/>
+<rect x="450.0" y="466" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="570.0" y="501" font-size="17" text-anchor="middle" fill="#0f172a">スピアマンの一般因子</text>
+<line x1="840.0" y1="432" x2="840.0" y2="466" stroke="#6d28d9" stroke-width="2"/>
+<rect x="720.0" y="466" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="840.0" y="501" font-size="17" text-anchor="middle" fill="#0f172a">流動性知能と結晶性知能</text>
+<line x1="1110.0" y1="432" x2="1110.0" y2="466" stroke="#6d28d9" stroke-width="2"/>
+<rect x="990.0" y="466" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1110.0" y="501" font-size="17" text-anchor="middle" fill="#0f172a">CHC の三つの層</text>
+<path class="uml-link__edge" d="M20 556H1408L1420 568V644H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 556V568H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="590" font-size="17" text-anchor="start" fill="#0f172a">{点どうしのそろいを、一つの g で説明すると決まっていると読まない}</text>
+<text x="36" y="622" font-size="17" text-anchor="start" fill="#0f172a">{CHC を一つの理論と読まない}</text>
+<polyline points="1140.0,376 1432,376 1432,600.0 1420,600.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>知能を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>このページは、能力の分け方を並べるもので、誰かの能力を測ったり比べたりするものではありません。英文の訳は Claude です。</p>
 
+<details class="acc"><summary>要点 — 定義・このページの視点・効く条件</summary>
+
+<p>🚧 工事中です。</p>
+</details>
+
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<details class="sec" id="一つの働きがどの試験にも顔を出す" open><summary><h2 class="sec-h2">一つの働きが、どの試験にも顔を出す</h2></summary><div class="secbody">
+<details class="sec" id="知能を一旦どう定義するか" open><summary><h2 class="sec-h2">知能を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="一つの働きがどの試験にも顔を出す" open><summary><h2 class="sec-h2">一つの働きが、どの試験にも顔を出す</h2></summary><div class="secbody">
 
 
 <p><a id="ca-g"></a>たとえば、国語のよくできる生徒が、数学もそこそこできる、ということはよくあります。科目は違うのに、点どうしが同じ向きにそろう。頭の能力の分け方の研究は、ふつう、この「そろい方」を調べたスピアマンに始まるとされます。</p>
-<p>心理学者のスピアマンは、1904 年の論文で、学校の生徒の古典語・フランス語・英語で行う授業（歴史・地理など）・数学の成績と、音の高さなどを聞き分ける感覚の弁別の成績とのあいだの相関を調べました。そして、互いに違う種類の知的な活動どうしなら、それらの相関は、みな共通の根本の働き（または働きの群）を、それぞれ違う程度に含んでいることから来ているように見える、と書きました。個々の試験は、その一つの大きな共通の働きを、別々に見積もったものだ、というのです。残りの部分は、活動ごとに違う特殊な要素だとしました。ただ、ラテン語の二科目のようによく似た活動どうしには、その組だけが共有する部分もあると書いています。</p>
+<p>心理学者のスピアマンは、1904 年の論文で、学校の生徒の古典語・フランス語・英語で行う授業（歴史・地理など）・数学の成績と、音の高さなどを聞き分ける感覚の弁別の成績とのあいだの相関を調べました。そして、互いに違う種類の知的な活動どうしなら、それらの相関は、みな共通の根本の働き（または働きの群）を、それぞれ違う程度に含んでいることから来ているように見える、と書きました。</p>
+<p>個々の試験は、その一つの大きな共通の働きを、別々に見積もったものだ、というのです。残りの部分は、活動ごとに違う特殊な要素だとしました。ただ、ラテン語の二科目のようによく似た活動どうしには、その組だけが共有する部分もあると書いています。</p>
 <p>この共通の働きは、のちに一般因子、記号で g と呼ばれるようになります。ただ、スピアマン自身は、この論文の結論で、その働きの物理的な性質を論じるのは、もっと事実が分かるまで控える、と書いています。本文でも、共通の働きを「一つ（または働きの群）」と書いています。</p>
 <details class="acc"><summary>詳しく — g は一つのものなのか</summary>
 
@@ -229,8 +258,10 @@
 </div></details><details class="sec" id="いまの整理は三つの層で並べる" open><summary><h2 class="sec-h2">いまの整理は、三つの層で並べる</h2></summary><div class="secbody">
 
 
-<p><a id="ca-chc"></a>キャッテルの二つの知能の区別から始まり、ホーンらが多くの広い能力へ広げた論と、キャロルが 1993 年の本で、それまでの因子分析の研究の 460 を超えるデータを分析し直して組んだ論は、いまは CHC（三人の頭文字）という一つの傘の名で呼ばれています。心理学者のマグルーは 2009 年に、この二つが、人の知能の組み立てを理解するための、心理測定にもとづく合意の模型になった、と書きました。</p>
-<p>キャロルの論では、能力を三つの層で並べます。CHC は、その広い能力の並びをキャッテル・ホーンの論と重ねたものです。一番下の第一層に、それぞれの検査が測る狭い能力を、その上の第二層に、狭い能力を束ねる広い能力（流動性知能 Gf・結晶性知能 Gc・視覚の処理・聴覚の処理・記憶の能力 など）を、一番上の第三層に一般の能力 g を置きます。マグルーは、キャロルとキャッテル・ホーンの違いの一つ目に、この第三層に g を置くか置かないかを挙げています。ホーンは g に強く反対し、統計から出てくる抽象と見ていました。</p>
+<p><a id="ca-chc"></a>キャッテルの二つの知能の区別から始まり、ホーンらが多くの広い能力へ広げた論と、キャロルが 1993 年の本で、それまでの因子分析の研究の 460 を超えるデータを分析し直して組んだ論は、いまは CHC（三人の頭文字）という一つの傘の名で呼ばれています。</p>
+<p>心理学者のマグルーは 2009 年に、この二つが、人の知能の組み立てを理解するための、心理測定にもとづく合意の模型になった、と書きました。</p>
+<p>キャロルの論では、能力を三つの層で並べます。CHC は、その広い能力の並びをキャッテル・ホーンの論と重ねたものです。一番下の第一層に、それぞれの検査が測る狭い能力を、その上の第二層に、狭い能力を束ねる広い能力（流動性知能 Gf・結晶性知能 Gc・視覚の処理・聴覚の処理・記憶の能力 など）を、一番上の第三層に一般の能力 g を置きます。</p>
+<p>マグルーは、キャロルとキャッテル・ホーンの違いの一つ目に、この第三層に g を置くか置かないかを挙げています。ホーンは g に強く反対し、統計から出てくる抽象と見ていました。</p>
 <p>流動性知能（Gf）の下には、推論をより狭く分けた能力が置かれています。マグルーの 2009 年の定義の稿では、狭い能力は五つあり、そのうち推論の形に当てられるのは次の三つです。定義は、マグルーの定義の稿のとおりです。ほかの二つは、ピアジェの発達の理論の概念で測る推論と、推論の速さです。</p>
 <div class="tablefit">
 
@@ -263,7 +294,11 @@
 </div>
 
 <p>表の右の列は、定義の稿が RG を演繹、I を事例から決まりへの推論と書いているのを、このページが推論の形の名で短く並べたものです。演繹・帰納・仮説・類推がどう分けられてきたかは「<a href="reasoning.html">推論とは</a>」で見ています。</p>
-<p>マグルーは 2023 年に、キャロルの整理の三十年を振り返った論文で、ウッドコック・ジョンソンという知能検査の組の、二つの版（WJ-R と WJ III）の因子分析を並べています。そこでは、流動性知能の因子を最も強く定めたのは、帰納の課題（例から概念を見つける課題）でした。一方、言葉の類推の課題（「AとBの関係は、CとDの関係」のような問題）は、キャロルの WJ-R の分析で、流動性知能への結びつきが弱く出ています。この課題は、原典でもはじめから、流動性知能と結晶性知能の両方に掛かる、言葉の類推の検査とされています。類推の形の問題は、図形で出すと流動性知能の代表になり、言葉で出すと知識の側にも寄る、ということかもしれません。これは、この検査の組の結果から、このページが推し量ったものです。離れたものの構造を重ねる働きは「<a href="analogy.html">類推とは</a>」で見ます。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">推論に当たる所 → 推論</span></p>
+
+<p>マグルーは 2023 年に、キャロルの整理の三十年を振り返った論文で、ウッドコック・ジョンソンという知能検査の組の、二つの版（WJ-R と WJ III）の因子分析を並べています。そこでは、流動性知能の因子を最も強く定めたのは、帰納の課題（例から概念を見つける課題）でした。</p>
+<p>一方、言葉の類推の課題（「AとBの関係は、CとDの関係」のような問題）は、キャロルの WJ-R の分析で、流動性知能への結びつきが弱く出ています。この課題は、原典でもはじめから、流動性知能と結晶性知能の両方に掛かる、言葉の類推の検査とされています。</p>
+<p>類推の形の問題は、図形で出すと流動性知能の代表になり、言葉で出すと知識の側にも寄る、ということかもしれません。これは、この検査の組の結果から、このページが推し量ったものです。離れたものの構造を重ねる働きは「<a href="analogy.html">類推とは</a>」で見ます。</p>
 <p>マグルーは 2023 年の論文で、キャッテル・ホーン・キャロルの論を、一つの CHC 理論でなく、互いに関わり合う「CHC の諸理論」の一族として見るように勧めています。三つの違いで最も目立つのは、ここでも g を置くかどうかです。広い能力の表も、感情の知能を新しく足すなど、改めが続いています。</p>
 <details class="acc"><summary>詳しく — 創造に当たる能力は、どこに置かれているか</summary>
 
@@ -282,6 +317,26 @@
 <p>出典：McGrew, K. S. (<a href="https://doi.org/10.1016/j.intell.2008.08.004">2009</a>) CHC theory and the human cognitive abilities project: Standing on the shoulders of the giants of psychometric intelligence research. <em>Intelligence</em> 37(1), 1–10（著者の研究所のサイトに置かれた出版社の版の <a href="https://web.archive.org/web/20120423142925/http://www.iapsych.com/articles/mcgrew2009.pdf">Wayback の記録</a>で本文照合済。合意の模型は p.1 の要旨、第三層の g の有無は p.3、Gf・Gc・Glr の定義と狭い能力の名は表 1〔pp.5–6〕、創造性の研究の一文は p.6）。McGrew, K. S. CHC broad and narrow cognitive ability definitions（作業稿「3rd draft; 3-11-09」。著者の研究所のサイトの写しの <a href="https://web.archive.org/web/20171215033954/http://www.iapsych.com:80/articles/chcdefs031109.pdf">Wayback の記録</a>で本文照合済。Gf の下の五つ〔I・RG・RQ・RP・RE〕は p.1、FI・FO・SP は pp.5–6）。McGrew, K. S. (<a href="https://doi.org/10.3390/jintelligence11020032">2023</a>) Carroll's three-stratum (3S) cognitive ability theory at 30 years: Impact, 3S-CHC theory clarification, structural replication, and cognitive–achievement psychometric network analysis extension. <em>Journal of Intelligence</em> 11(2), 32（CC BY 4.0。<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9959556/">PMC の全文</a>で本文照合済。最も広く認められた分類は §2 の冒頭、Gl と Gr の分割と、着想を出す力と創造性の課題は §2、ホーンと g・「CHC theories」は §2.3、ウッドコック・ジョンソンの分析での帰納の課題と言葉の類推の課題の負荷は §3.1・§3.2）。Carroll, J. B. (<a href="https://doi.org/10.1017/CBO9780511571312">1993</a>) <em>Human cognitive abilities: A survey of factor-analytic studies</em>. Cambridge University Press（出版社が無料で置いた前付け〔目次と序文〕の <a href="https://assets.cambridge.org/97805213/82755/frontmatter/9780521382755_frontmatter.pdf">PDF</a>で本文照合済。460 を超えるデータの分析し直しと、探索的な因子分析を使ったことは序文 p.vi、g を含む高次の因子が第 15 章で、三つの層の論が第 16 章で出されることは序文 p.v と目次。第 16 章の本文は無料で読める版が見つからず、三つの層の中身はマグルーの論文で書きました）。</p>
 </details>
 
+</div></details><details class="sec" id="知能という語はどこから来たか" open><summary><h2 class="sec-h2">知能という語は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="なぜ知能という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、知能という語が切り出されたのか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="知能の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">知能の陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="プロジェクトデザインの中で知能は何を指すか" open><summary><h2 class="sec-h2">プロジェクトデザインの中で、知能は何を指すか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
 </div></details><details class="sec" id="原典と読む順"><summary><h2 class="sec-h2">原典と、読む順</h2></summary><div class="secbody">
 <p><a id="ca-sources"></a>このページで読んだ原典は、どれも無料で読めます。まず読むなら、次の順です。</p>
 <ul>
@@ -289,14 +344,14 @@
 <li>スピアマン（1904）：始まりの論文。結論の要約は第 5 章の終わりにあります。<a href="https://psychclassics.yorku.ca/Spearman/">York 大学の転記</a>。</li>
 <li>マグルー（2023）：キャロルの整理の三十年と、これからの課題。<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9959556/">PMC</a>。</li>
 </ul>
-</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 <p><a id="ca-method"></a>このページは、pjdhiro の問いに、Claude が原典を読んで書いたものです。原典の写しは、著者・大学・公的機関・出版社が置いたものか、その Wayback の記録を探し、引いた文は本文で一字ずつ確かめました。英文の訳は、どれも Claude です。章の並べ方と、CHC の推論の能力の表の右の列の短い言い方は、Claude がしたものです。キャッテルの 1963 年の論文は、無料で読める版が見つからず、それを紹介した文献の本文で書きました。キャロルの 1993 年の本は、出版社が無料で置いた目次と序文だけを読み、三つの層の中身は、それを紹介した文献の本文で書きました。</p>
 </div></details>
             </article>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
-                <a href="abilities.html">能力の案内</a> ・
-                <a href="cognitive-abilities.html">頭脳の能力の案内</a> ・
+                <a href="abilities.html">能力の目次</a> ・
+                <a href="cognitive-abilities.html">頭脳の能力の目次</a> ・
                 <a href="thinking.html">思考とは</a> ・
                 <a href="reasoning.html">推論とは</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>

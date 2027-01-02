@@ -1,0 +1,1596 @@
+{
+ "_about": "English edition of method-conditions.json (translated by Claude, 2026-12-29). Same shape, ids and keys as the Japanese data. see.ja marks a link that goes to a page only in Japanese. The fixed wording is in WORDS of method_conditions_markup.py. The field en is empty where it would only repeat name. When the Japanese data changes, change this file in the same piece of work.",
+ "_ja_sha256": "c582e7c52e1f4efc8abc4b5b2a2203d0346d07b5e16009ba6087f42256cb8ff7",
+ "page_groups": {
+  "plan": "Making the plan first",
+  "iterate": "Repeating, and building little by little",
+  "select": "Choosing to fit the environment, and combining"
+ },
+ "kinds": {
+  "method": "Method",
+  "mix": "Combination of methods",
+  "frame": "Framework for choosing or for reading the situation"
+ },
+ "refs": {
+  "kelley1959": {
+   "cite": "Kelley and Walker (1959)",
+   "title": "Critical-path planning and scheduling",
+   "venue": "Proceedings of the Eastern Joint IRE-AIEE-ACM Computer Conference, pp.160–173",
+   "doi": "10.1145/1460299.1460318",
+   "copy": "https://web.archive.org/web/20240817013427/https://dl.acm.org/doi/pdf/10.1145/1460299.1460318",
+   "copy_label": "copy of the published pages in the ACM Digital Library"
+  },
+  "royce1970": {
+   "cite": "Royce (1970)",
+   "title": "Managing the development of large software systems",
+   "venue": "Proceedings, IEEE WESCON (reprinted in ICSE '87, 1987, pp.328–338)",
+   "doi": "",
+   "copy": "https://web.archive.org/web/20250531211246/https://dl.acm.org/doi/pdf/10.5555/41765.41801",
+   "copy_label": "copy of the reprinted pages in the ACM Digital Library; page numbers are those of the reprint"
+  },
+  "larman2003": {
+   "cite": "Larman and Basili (2003)",
+   "title": "Iterative and incremental development: A brief history",
+   "venue": "Computer 36(6), pp.47–56",
+   "doi": "10.1109/MC.2003.1204375",
+   "copy": "https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf",
+   "copy_label": "copy on the author's site; page numbers are those printed on the copy"
+  },
+  "dyba2008": {
+   "cite": "Dybå and Dingsøyr (2008)",
+   "title": "Empirical studies of agile software development: A systematic review",
+   "venue": "Information and Software Technology 50(9–10), pp.833–859",
+   "doi": "10.1016/j.infsof.2008.01.006",
+   "copy": "https://ntnu.no/wiki/download/attachments/78978214/TorgeirDings%C3%B8yr_EmpiricalStudiesOfAgileSoftwareDevelopment.pdf?api=v2",
+   "copy_label": "copy held at NTNU"
+  },
+  "kuhrmann2022": {
+   "cite": "Kuhrmann et al. (2022)",
+   "title": "What makes agile software development agile?",
+   "venue": "IEEE Transactions on Software Engineering 48(9), pp.3523–3539",
+   "doi": "10.1109/TSE.2021.3099532",
+   "copy": "https://www-di.inf.puc-rio.br/~kalinowski/publications/KuhrmannEtAl22.pdf",
+   "copy_label": "author's version on a page of a co-author's university; page numbers are those of the author's version"
+  },
+  "maruping2009": {
+   "cite": "Maruping, Venkatesh and Agarwal (2009)",
+   "title": "A control theory perspective on agile methodology use and changing user requirements",
+   "venue": "Information Systems Research 20(3), pp.377–399",
+   "doi": "10.1287/isre.1090.0238",
+   "copy": "https://lmaruping.com/wp-content/uploads/2017/03/Maruping-Venkatesh-Agarwal-2009.pdf",
+   "copy_label": "copy of the published pages on the first author's site"
+  },
+  "verwijs2023": {
+   "cite": "Verwijs and Russo (2023)",
+   "title": "A theory of Scrum team effectiveness",
+   "venue": "ACM Transactions on Software Engineering and Methodology 32(3), 74",
+   "doi": "10.1145/3571849",
+   "copy": "https://vbn.aau.dk/ws/portalfiles/portal/766875248/3571849.pdf",
+   "copy_label": "copy in the institutional repository of Aalborg University"
+  },
+  "moe2010": {
+   "cite": "Moe, Dingsøyr and Dybå (2010)",
+   "title": "A teamwork model for understanding an agile team: A case study of a Scrum project",
+   "venue": "Information and Software Technology 52(5), pp.480–491",
+   "doi": "10.1016/j.infsof.2009.11.004",
+   "copy": "https://hdl.handle.net/11250/2430479",
+   "copy_label": "author's manuscript in the institutional repository of SINTEF; page numbers are those of the manuscript"
+  },
+  "ahmad2013": {
+   "cite": "Ahmad, Markkula and Oivo (2013)",
+   "title": "Kanban in software development: A systematic literature review",
+   "venue": "39th Euromicro Conference on Software Engineering and Advanced Applications, pp.9–16",
+   "doi": "10.1109/SEAA.2013.28",
+   "copy": "https://www.researchgate.net/publication/260739586_Kanban_in_Software_Development_A_Systematic_Literature_Review",
+   "copy_label": "draft uploaded by the first author; page numbers are those of the draft"
+  },
+  "albaik2015": {
+   "cite": "Al-Baik and Miller (2015)",
+   "title": "The kanban approach, between agility and leanness: A systematic review",
+   "venue": "Empirical Software Engineering 20(6), pp.1861–1897",
+   "doi": "10.1007/s10664-014-9340-x",
+   "copy": "https://www.researchgate.net/publication/273328689_The_kanban_approach_between_agility_and_leanness_a_systematic_review",
+   "copy_label": "publisher's version uploaded by the first author; page numbers are those of the PDF"
+  },
+  "ahmad2018": {
+   "cite": "Ahmad, Dennehy, Conboy and Oivo (2018)",
+   "title": "Kanban in software engineering: A systematic mapping study",
+   "venue": "Journal of Systems and Software 137, pp.96–113",
+   "doi": "10.1016/j.jss.2017.11.045",
+   "copy": "https://web.archive.org/web/20200505194530id_/http://jultika.oulu.fi/files/nbnfi-fe201902286531.pdf",
+   "copy_label": "post-acceptance manuscript in the repository of the University of Oulu; page numbers are those of the manuscript"
+  },
+  "wang2012": {
+   "cite": "Wang, Conboy and Cawley (2012)",
+   "title": "\"Leagile\" software development: An experience report analysis of the application of lean approaches in agile software development",
+   "venue": "Journal of Systems and Software 85(6), pp.1287–1299",
+   "doi": "10.1016/j.jss.2012.01.061",
+   "copy": "https://web.archive.org/web/20170809232430/https://ulir.ul.ie/bitstream/handle/10344/2677/Wang.pdf?sequence=2",
+   "copy_label": "accepted manuscript in the institutional repository of the University of Limerick; page numbers are those of the PDF (cover included)"
+  },
+  "kiss2018": {
+   "cite": "Kišš and Rossi (2018)",
+   "title": "Agile to lean software development transformation: A systematic literature review",
+   "venue": "Annals of Computer Science and Information Systems 15 (FedCSIS 2018), pp.969–973",
+   "doi": "10.15439/2018F53",
+   "copy": "https://annals-csis.org/proceedings/2018/drp/pdf/53.pdf",
+   "copy_label": "PDF of the conference proceedings"
+  },
+  "herroelen2001": {
+   "cite": "Herroelen and Leus (2001)",
+   "title": "On the merits and pitfalls of critical chain scheduling",
+   "venue": "Journal of Operations Management 19(5), pp.559–577",
+   "doi": "10.1016/S0272-6963(01)00054-7",
+   "copy": "https://web.archive.org/web/20170815130022/https://lirias.kuleuven.be/bitstream/123456789/202152/2/OR_0023.pdf",
+   "copy_label": "research report from before journal publication, in the institutional repository of KU Leuven; page numbers are those of the PDF"
+  },
+  "edwards2019": {
+   "cite": "Edwards, Cooper, Vedsmand and Nardelli (2019)",
+   "title": "Evaluating the Agile-Stage-Gate hybrid model: Experiences from three SME manufacturing firms",
+   "venue": "International Journal of Innovation and Technology Management 16(08), 1950048",
+   "doi": "10.1142/S0219877019500482",
+   "copy": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/195528399/Agile_Stage_Gate_in_3_SMEs_preprint.pdf",
+   "copy_label": "post-review manuscript in the institutional repository of the Technical University of Denmark; page numbers are those of the PDF (cover included)"
+  },
+  "reiff2022": {
+   "cite": "Reiff and Schlegel (2022)",
+   "title": "Hybrid project management – A systematic literature review",
+   "venue": "International Journal of Information Systems and Project Management 10(2), pp.45–63",
+   "doi": "10.12821/ijispm100203",
+   "copy": "https://web.archive.org/web/20261013225949/https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1178&context=ijispm",
+   "copy_label": "copy of the pages made public by the journal"
+  },
+  "kuhrmann2017": {
+   "cite": "Kuhrmann et al. (2017)",
+   "title": "Hybrid software and system development in practice: Waterfall, scrum, and beyond",
+   "venue": "Proceedings of the 2017 International Conference on Software and System Process, pp.30–39",
+   "doi": "10.1145/3084100.3084104",
+   "copy": "https://pureadmin.qub.ac.uk/ws/files/178889830/HELENA_ICSSP_paper.pdf",
+   "copy_label": "author's manuscript in the institutional repository of Queen's University Belfast; page numbers have been converted to those of the published pages"
+  },
+  "klunder2019": {
+   "cite": "Klünder et al. (2019)",
+   "title": "Catching up with method and process practice: An industry-informed baseline for researchers",
+   "venue": "ICSE-SEIP 2019, pp.255–264",
+   "doi": "10.1109/ICSE-SEIP.2019.00036",
+   "copy": "https://arxiv.org/pdf/2101.12383",
+   "copy_label": "authors' version on arXiv"
+  },
+  "boehm2002": {
+   "cite": "Boehm (2002)",
+   "title": "Get ready for agile methods, with care",
+   "venue": "Computer 35(1), pp.64–69",
+   "doi": "10.1109/2.976920",
+   "copy": "https://web.archive.org/web/20130418025502/http://sunset.usc.edu:80/events/2002/arr/Get%20Ready%20for%20Agiel%20Methods,%20with%20Care.pdf",
+   "copy_label": "copy held by the research center the author belonged to; page numbers are those of the published pages"
+  },
+  "kurtz2003": {
+   "cite": "Kurtz and Snowden (2003)",
+   "title": "The new dynamics of strategy: Sense-making in a complex and complicated world",
+   "venue": "IBM Systems Journal 42(3), pp.462–483",
+   "doi": "10.1147/sj.423.0462",
+   "copy": "https://web.archive.org/web/20040727003236/http://www.research.ibm.com:80/journal/sj/423/kurtz.pdf",
+   "copy_label": "Wayback record (originally the PDF of the published pages on the IBM Systems Journal site of the publisher, IBM; copy of 2004-07-27)"
+  },
+  "rittel1973": {
+   "cite": "Rittel and Webber (1973)",
+   "title": "Dilemmas in a general theory of planning",
+   "venue": "Policy Sciences 4(2), pp.155–169",
+   "doi": "10.1007/BF01405730",
+   "copy": "https://archive.epa.gov/reg3esd1/data/web/pdf/rittel%2Bwebber%2Bdilemmas%2Bgeneral_theory_of_planning.pdf",
+   "copy_label": "copy in the archive of the United States Environmental Protection Agency"
+  },
+  "peters2017": {
+   "cite": "Peters (2017)",
+   "title": "What is so wicked about wicked problems? A conceptual analysis and a research program",
+   "venue": "Policy and Society 36(3), pp.385–396",
+   "doi": "10.1080/14494035.2017.1361633",
+   "copy": "https://web.archive.org/web/20221107030806/https://www.tandfonline.com/doi/full/10.1080/14494035.2017.1361633",
+   "copy_label": "publisher's open access full text; it has no page numbers, so the names of sections are given"
+  },
+  "head2015": {
+   "cite": "Head and Alford (2015)",
+   "title": "Wicked problems: Implications for public policy and management",
+   "venue": "Administration & Society 47(6), pp.711–739",
+   "doi": "10.1177/0095399713481601",
+   "copy": "https://www.researchgate.net/publication/275573005_Wicked_Problems_Implications_for_Public_Policy_and_Management",
+   "copy_label": "copy of the published pages uploaded by a co-author"
+  },
+  "koskela2014": {
+   "cite": "Koskela, Howell, Pikas and Dave (2014)",
+   "title": "If CPM is so bad, why have we been using it so long?",
+   "venue": "Proceedings of the 22nd Annual Conference of the International Group for Lean Construction (IGLC-22), pp.27–37",
+   "doi": "",
+   "copy": "https://www.iglc.net/papers/details/1018/pdf",
+   "copy_label": "PDF of the paper made public by the International Group for Lean Construction; page numbers are those of the published pages"
+  },
+  "fitzgerald2013": {
+   "cite": "Fitzgerald, Stol, O'Sullivan and O'Brien (2013)",
+   "title": "Scaling agile methods to regulated environments: An industry case study",
+   "venue": "35th International Conference on Software Engineering (ICSE 2013), pp.863–872",
+   "doi": "10.1109/ICSE.2013.6606635",
+   "copy": "https://web.archive.org/web/20170814234919/https://ulir.ul.ie/bitstream/handle/10344/3055/Fitzgerald_2013_agile.pdf?sequence=2",
+   "copy_label": "Wayback record (originally the manuscript accepted for publication, in the institutional repository of the University of Limerick; copy of 2017-08-14); page numbers are those of the published pages"
+  },
+  "dingsoyr2018": {
+   "cite": "Dingsøyr, Moe, Fægri and Seim (2018)",
+   "title": "Exploring software development at the very large-scale: A revelatory case study and research agenda for agile method adaptation",
+   "venue": "Empirical Software Engineering 23(1), pp.490–520",
+   "doi": "10.1007/s10664-017-9524-2",
+   "copy": "https://link.springer.com/content/pdf/10.1007/s10664-017-9524-2.pdf",
+   "copy_label": "publisher's open access published pages"
+  },
+  "storkholm2019": {
+   "cite": "Storkholm, Mazzocato and Savage (2019)",
+   "title": "Make it complicated: A qualitative study utilizing a complexity framework to explain improvement in health care",
+   "venue": "BMC Health Services Research 19, 842",
+   "doi": "10.1186/s12913-019-4705-x",
+   "copy": "https://bmchealthservres.biomedcentral.com/counter/pdf/10.1186/s12913-019-4705-x",
+   "copy_label": "publisher's open access published pages; page numbers are those of the published pages (11 pages in all)"
+  },
+  "boehm1998": {
+   "cite": "Boehm et al. (1998)",
+   "title": "Using the WinWin spiral model: A case study",
+   "venue": "Computer 31(7), pp.33–44",
+   "doi": "10.1109/2.689675",
+   "copy": "https://web.archive.org/web/20000919005000/http://sunset.usc.edu:80/~aegyed/publications/Using_the_WinWin_Spiral_Model-A_Case_Study.pdf",
+   "copy_label": "Wayback record (2000-09-19) of the published version that was on the University of Southern California page of the co-author Egyed"
+  },
+  "tam2020": {
+   "cite": "Tam et al. (2020)",
+   "title": "The factors influencing the success of on-going agile software development projects",
+   "venue": "International Journal of Project Management 38(3), pp.165–176",
+   "doi": "10.1016/j.ijproman.2020.02.001",
+   "copy": "https://web.archive.org/web/20240818204738/https://run.unl.pt/bitstream/10362/94473/1/Factors_influencing_success_on_going_agile_software_development_projects.pdf",
+   "copy_label": "Wayback record (2024-08-18) of the accepted manuscript in the repository of the authors' university (NOVA University Lisbon); page numbers are those of the accepted manuscript"
+  },
+  "ballard2003": {
+   "cite": "Ballard and Howell (2003)",
+   "title": "An update on Last Planner",
+   "venue": "Proceedings of the 11th Annual Conference of the International Group for Lean Construction (IGLC-11)",
+   "doi": "",
+   "copy": "https://www.iglc.net/papers/details/227/pdf",
+   "copy_label": "PDF of the paper made public by the International Group for Lean Construction; the published pages have no numbers, so those of the PDF are given"
+  },
+  "koskela2002": {
+   "cite": "Koskela and Howell (2002)",
+   "title": "The theory of project management: Explanation to novel methods",
+   "venue": "Proceedings of the 10th Annual Conference of the International Group for Lean Construction (IGLC-10)",
+   "doi": "",
+   "copy": "https://www.iglc.net/papers/details/195/pdf",
+   "copy_label": "PDF of the paper made public by the International Group for Lean Construction; page numbers are those of the published pages"
+  },
+  "haasnoot2013": {
+   "cite": "Haasnoot, Kwakkel, Walker and ter Maat (2013)",
+   "title": "Dynamic adaptive policy pathways: A method for crafting robust decisions for a deeply uncertain world",
+   "venue": "Global Environmental Change 23(2), pp.485–498",
+   "doi": "10.1016/j.gloenvcha.2012.12.006",
+   "copy": "https://ris.utwente.nl/ws/files/247793059/Haasnoot2013dynamic.pdf",
+   "copy_label": "publisher's version in the institutional repository of the University of Twente"
+  },
+  "checkland1999": {
+   "cite": "Checkland (1999)",
+   "title": "Soft Systems Methodology: a 30-year retrospective",
+   "venue": "Proceedings of the 1999 International System Dynamics Conference (summary of the argument of a keynote address)",
+   "doi": "",
+   "copy": "https://proceedings.systemdynamics.org/1999/PAPERS/KEYNOTE3.PDF",
+   "copy_label": "PDF made public by the System Dynamics Society; it has no page numbers, so section numbers are given"
+  },
+  "goto2022": {
+   "cite": "Goto and Miura (2022)",
+   "title": "Using the Soft Systems Methodology to link healthcare and long-term care delivery systems: A case study of community policy coordinator activities in Japan",
+   "venue": "International Journal of Environmental Research and Public Health 19(14), 8462",
+   "doi": "10.3390/ijerph19148462",
+   "copy": "https://mdpi-res.com/d_attachment/ijerph/ijerph-19-08462/article_deploy/ijerph-19-08462.pdf",
+   "copy_label": "publisher's open access PDF; page numbers are those of the published pages"
+  },
+  "klunder2020": {
+   "cite": "Klünder et al. (2020)",
+   "title": "Determining context factors for hybrid development methods with trained models",
+   "venue": "Proceedings of the International Conference on Software and System Processes (ICSSP '20), pp.61–70",
+   "doi": "10.1145/3379177.3388898",
+   "copy": "https://researcher.itu.dk/ws/portalfiles/portal/85582747/2020_03_18_helena_criticality_web.pdf",
+   "copy_label": "authors' version in the repository of the IT University of Copenhagen; page numbers are those of the copy"
+  },
+  "heeager2018": {
+   "cite": "Heeager and Nielsen (2018)",
+   "title": "A conceptual model of agile software development in a safety-critical context: A systematic literature review",
+   "venue": "Information and Software Technology 103, pp.22–39",
+   "doi": "10.1016/j.infsof.2018.06.004",
+   "copy": "https://pure.au.dk/ws/files/169238783/Heeager_2018_A_conceptual_model_of_agile.pdf",
+   "copy_label": "accepted manuscript in the repository of Aarhus University; page numbers are those of the copy"
+  }
+ },
+ "methods": [
+  {
+   "id": "cpm",
+   "name": "CPM (Critical Path Method)",
+   "en": "",
+   "gist": "Kelley and Walker (1959) see work as something done in a clearly set order, separate planning from scheduling, and hold that management need act only when things depart from the plan.",
+   "year": 1959,
+   "group": "plan",
+   "kind": "method",
+   "origin": {
+    "ref": "kelley1959",
+    "who": "Kelley and Walker",
+    "note": "They write that it grew out of a study begun at Du Pont at the end of 1956 (p.160)."
+   },
+   "terms": "They separate planning (what is done, and in what order) from scheduling (when, and at what cost) (p.161). The sequence of jobs with no slack that runs from start to finish is called the critical path (p.163). Jobs are drawn as arrows, and a point where arrows meet is called an event: the moment at which certain jobs end and the next jobs begin (p.161).",
+   "conditions": [
+    {
+     "k": "goal", "t": "Bringing the activities of many departments together toward one objective, in a large technical project, is treated as a major problem of management.",
+     "p": "p.160"
+    },
+    {
+     "t": "They take the view that in every project the jobs must be done in a clearly set order. The project is represented by a diagram in which the jobs are joined by arrows.",
+     "p": "p.161"
+    }
+   ],
+   "benefits": [
+    {
+     "t": "They hold that management need act only when things depart from the plan.",
+     "p": "p.160"
+    },
+    {
+     "k": "seven",
+     "t": "They list seven advantages of drawing the diagram of the plan.",
+     "p": "p.162"
+    },
+    {
+     "t": "For each job they set a normal duration and cost and a shortened duration and cost, and solve for the balance between cost and project length.",
+     "p": "pp.164–166"
+    }
+   ],
+   "limits": [
+    {
+     "t": "They write themselves that when durations are treated with probability, difficulties both philosophical and mathematical remain.",
+     "p": "p.163"
+    }
+   ],
+   "uses": [],
+   "studies": [
+    {
+     "ref": "koskela2014",
+     "role": "Critique",
+     "points": [
+      {
+       "t": "A paper that reads the literature to find out why CPM has been used for so long although it fails to bring about results as planned.",
+       "p": "p.27"
+      },
+      {
+       "k": "contract",
+       "t": "They write that in construction CPM was accepted as a tool for moving the work forward, but that from early on clients also used it as a tool for managing contracts, and its use shifted that way. They see promotion by clients as a major reason why it became the mainstream.",
+       "p": "p.28, p.35"
+      },
+      {
+       "k": "half",
+       "t": "They read the foundation of CPM as the hypothesis that jobs proceed with fixed durations, depend on one another, and yield the best plan once the shortest order is found. They cite Ballard's observation that only about half of the jobs in weekly plans based on CPM were completed as planned, and write that the premise of a best plan does not hold on site.",
+       "p": "p.34"
+      },
+      {
+       "t": "They write that leaving out what a job needs apart from the completion of the jobs before it, in order to make the plan computable, is a major cause of jobs not starting as planned.",
+       "p": "p.34"
+      },
+      {
+       "k": "untested",
+       "t": "They write that studies systematically evaluating CPM in construction are hard to find. They conclude that nearly 40 years have passed without its being tested by experience whether the CPM model, and the best plan it produces, hold on site.",
+       "p": "p.30, pp.34–35"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "royce",
+   "name": "Managing the development of large software systems (Royce)",
+   "en": "",
+   "gist": "Royce (1970), in a paper said to be the origin of waterfall, writes that lining up the stages in order, with iteration only between neighboring stages, is risky and invites failure, and adds five measures, among them building it twice.",
+   "year": 1970,
+   "group": "plan",
+   "kind": "method",
+   "origin": {
+    "ref": "royce1970",
+    "who": "Royce",
+    "note": "The paper is said to be the origin of waterfall, but the word does not appear in its text."
+   },
+   "terms": "He shows a diagram that lines up the stages from requirements to operations, and then adds five measures (pp.329–335). He makes ruthless enforcement of documentation requirements the first rule of management (p.332).",
+   "conditions": [
+    {
+     "t": "He writes that the two steps of analysis and coding are enough only when the work is small enough and the people who built it will use it themselves. For large systems, more stages are added.",
+     "p": "p.328"
+    },
+    {
+     "k": "test",
+     "t": "The measures are set out for a setting in which timing and storage capacity are actually checked for the first time in the testing at the end, and if they are not satisfied, either the requirements or the design must be redone.",
+     "p": "p.329"
+    }
+   ],
+   "benefits": [
+    {
+     "t": "He holds that if a stage goes back and forth only with its neighbors, the scope of change is kept to a manageable size and there is a baseline to return to.",
+     "p": "p.328"
+    },
+    {
+     "t": "The five measures: design first (p.331), document the design (p.332), do it twice (p.334), plan and control the testing (p.335), and involve the customer (p.335).",
+     "p": "pp.331–335"
+    },
+    {
+     "k": "twice",
+     "t": "Doing it twice is for checking first, in a small pilot model, the parts that will be critical in design and operation when something new is built.",
+     "p": "p.334"
+    }
+   ],
+   "limits": [
+    {
+     "t": "He writes that the form he has just described, in which the stages are lined up in order and iteration takes place between neighboring stages, is “risky and invites failure”.",
+     "p": "p.329"
+    }
+   ],
+   "uses": [],
+   "studies": [
+    {
+     "ref": "larman2003",
+     "role": "History",
+     "points": [
+      {
+       "t": "They write that it is a mistake to read Royce's paper as a model of building in a single pass, and that Royce recommended doing it twice.",
+       "p": "printed page 3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ccpm",
+   "name": "Critical chain (CCPM)",
+   "en": "Critical Chain Project Management",
+   "gist": "Herroelen and Leus (2001) recognize its value as a tool for monitoring with buffers, but write that rebuilding the schedule gave a better forecast of project length.",
+   "year": 2001,
+   "group": "plan",
+   "kind": "method",
+   "origin": {
+    "ref": "",
+    "who": "",
+    "note": "The paper that first proposed it is not given here; the entry rests on a paper that examined its premises."
+   },
+   "terms": "",
+   "conditions": [
+    {
+     "t": "They write that they recognize the idea of protecting a fixed schedule from uncertainty, and the value as a simple tool for setting due dates by monitoring with buffers.",
+     "p": "Herroelen and Leus, p.26"
+    }
+   ],
+   "benefits": [],
+   "limits": [
+    {
+     "t": "They write that, contrary to the thinking of CCPM, rebuilding the schedule and the critical chain at every decision point gave the best forecast of project length and also the shortest project length.",
+     "p": "Herroelen and Leus, p.3, p.26"
+    },
+    {
+     "t": "They write that setting the size of the buffer by the 50% rule can lead to a large overestimate of the project buffer.",
+     "p": "Herroelen and Leus, p.26"
+    },
+    {
+     "t": "They write that, with several projects, the practice of finding a drum resource and staggering the projects oversimplifies the competition for resources.",
+     "p": "Herroelen and Leus, pp.17–18"
+    }
+   ],
+   "uses": [],
+   "studies": [
+    {
+     "ref": "herroelen2001",
+     "role": "Verification",
+     "points": [
+      {
+       "t": "A paper that examined the premises of CCPM through the literature and commercial software, and ran an experiment on benchmark problems in which all the factors were combined.",
+       "p": "p.3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dapp",
+   "name": "Dynamic adaptive policy pathways (DAPP)",
+   "en": "",
+   "gist": "Haasnoot and colleagues (2013) describe a method for long-term planning in which the future is deeply uncertain. The actions to take right now, the points at which those actions will no longer meet the objectives, and the watch kept in preparation for switching are put together at the same time.",
+   "year": 2013,
+   "group": "plan",
+   "kind": "method",
+   "origin": {
+    "ref": "haasnoot2013",
+    "who": "Haasnoot and colleagues",
+    "note": "The paper presents the method with long-term water management in the Rhine Delta of the Netherlands as its example (p.485, p.490)."
+   },
+   "terms": "The point at which an action can no longer meet the objectives of the plan is called an adaptation tipping point, and the condition for starting an action decided in advance is called a trigger (p.486). The time at which an action reaches that tipping point, in other words the date until which it can be used, is called its sell-by date, and they write that when it is reached changes with the scenario of the future (p.487, p.489).",
+   "conditions": [
+    {
+     "t": "It deals with deeply uncertain settings, in which not only climate, population, technology and the economy but also people's preferences and the evaluations of those involved can change. They write that a plan fitted to a single future is likely to fail if that future does not come about.",
+     "p": "p.485"
+    },
+    {
+     "k": "success",
+     "t": "In the first step, success is defined by indicators and target values. How good or bad the actions and pathways are, and until when the actions can be used, are measured by this definition.",
+     "p": "p.489"
+    },
+    {
+     "t": "Many actions cannot be carried out the moment their date arrives, so time for preparation is allowed for. They write that the idea of the trigger helps in finding that time.",
+     "p": "p.495"
+    }
+   ],
+   "benefits": [
+    {
+     "k": "now",
+     "t": "The actions to take right now, the actions taken now to keep the way open for later actions, and the arrangements for keeping watch are written into one plan.",
+     "p": "p.490"
+    },
+    {
+     "t": "They write that it makes planners include adaptation over time in their plans, and makes them think explicitly about what to do now and what can be put off.",
+     "p": "p.495"
+    }
+   ],
+   "limits": [
+    {
+     "k": "vague",
+     "t": "They write that deciding whether actions and pathways succeed requires objectives in numbers, whereas the policy side sometimes leaves its objectives vague.",
+     "p": "p.496"
+    },
+    {
+     "k": "detect",
+     "t": "They write that changes in climate, especially changes in extreme events, are hard to detect, because natural variability is large and the period of measurement is short. Changes that proceed slowly, such as land use, population and sea level rise, they hold to be easier to detect.",
+     "p": "p.495"
+    },
+    {
+     "t": "They write that the map of pathways works best when the objectives come together into one.",
+     "p": "p.496"
+    },
+    {
+     "k": "virtual",
+     "t": "The example is an application in an imaginary world inspired by a real policy problem. They caution that, because no fast model was available, the effects of the actions and the dates until which they can be used were estimated qualitatively from expert judgment and the results of earlier studies. They also cite an earlier statement that the effectiveness of a planning method cannot be proved in a short time.",
+     "p": "p.486, p.496"
+    }
+   ],
+   "uses": [
+    {
+     "t": "They write that this example was taken into the guidance on adaptive planning of the Delta Programme of the Netherlands.",
+     "p": "p.495"
+    }
+   ],
+   "studies": []
+  },
+  {
+   "id": "iid",
+   "name": "Iterative and incremental development",
+   "en": "",
+   "gist": "Larman and Basili (2003) trace the roots of repeating and building little by little back to the 1930s, and write that it is a mistake to read Royce as a model of building in a single pass.",
+   "year": 2003,
+   "group": "iterate",
+   "kind": "method",
+   "origin": {
+    "ref": "",
+    "who": "",
+    "note": "As a way of working that has no paper by a single proponent, it is shown through a paper that traced its history (Larman and Basili, 2003)."
+   },
+   "terms": "",
+   "conditions": [
+    {
+     "k": "novel",
+     "t": "They cite Royce as holding that a project involving new elements or unknowns needs a pilot model built first (for a 30-month project, 10 months of building the pilot model).",
+     "p": "Larman and Basili, printed page 3"
+    },
+    {
+     "k": "large",
+     "t": "Of a large IBM project in 1972, they cite the view of the person in charge that the iterative way of working was also a means of handling the complexity and risk of large-scale development.",
+     "p": "Larman and Basili, printed page 4"
+    }
+   ],
+   "benefits": [],
+   "limits": [
+    {
+     "t": "They caution that this is a set of representative examples in chronological order, not a comparative analysis.",
+     "p": "Larman and Basili, printed page 2"
+    }
+   ],
+   "uses": [
+    {
+     "k": "root",
+     "t": "They write that the roots lie in Shewhart's cycles of the 1930s, and that Project Mercury in the early 1960s ran short iterations in time frames of about half a day.",
+     "p": "Larman and Basili, printed page 2"
+    },
+    {
+     "k": "1968",
+     "t": "As the earliest document that clearly recommended iterative development, they give the 1968 report by Randell and Zurcher.",
+     "p": "Larman and Basili, printed page 3"
+    },
+    {
+     "k": "varied",
+     "t": "They write that the length of the iterations, and whether time frames were used, differ from method to method, and that there are also cases in which much of the specification was settled first and the building was then done little by little.",
+     "p": "Larman and Basili, printed page 2"
+    },
+    {
+     "k": "feedback",
+     "t": "They give the example of a project that built a base system in 17 iterations: at each iteration it was analyzed from the viewpoints of both users and developers, and that feedback was used to revise the requirements and the design of later iterations.",
+     "p": "Larman and Basili, printed page 5"
+    },
+    {
+     "t": "They write that it was recommended by leading figures of each decade and used in many large projects.",
+     "p": "Larman and Basili, printed page 10"
+    }
+   ],
+   "studies": [
+    {
+     "ref": "larman2003",
+     "role": "History",
+     "points": []
+    },
+    {
+     "ref": "boehm1998",
+     "role": "Case study",
+     "points": [
+      {
+       "k": "winwin",
+       "t": "A case of a way of proceeding that built a particular view into the head of each cycle of the spiral model: that making winners of all the main stakeholders is the necessary and sufficient condition for success. Teams of graduate students used it in projects with the university library as their customer. In each cycle they identified the stakeholders, drew out the win conditions of each, and brought them together into a form in which both sides could win.",
+       "p": "Boehm and colleagues, p.33, p.34"
+      },
+      {
+       "k": "proto",
+       "t": "They write that when negotiation was finished before the prototype, agreement broke down once the customer saw the prototype. In the next year's projects, negotiation and prototyping were carried out side by side.",
+       "p": "Boehm and colleagues, p.43"
+      },
+      {
+       "k": "trust",
+       "t": "They write that, at least for applications of this kind, the most important result of the stage that defines the product is not a rigorous specification, but a group of stakeholders who share enough trust and outlook to adapt to unexpected change.",
+       "p": "Boehm and colleagues, p.42"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agile",
+   "see": {
+    "href": "agile-en.html",
+    "label": "What Is Agile?"
+   },
+   "name": "Agile methods (general term)",
+   "en": "Agile software development",
+   "gist": "The review by Dybå and Dingsøyr (2008) writes that its findings agree with earlier findings that agile methods suit small teams more than large projects, and cautions that the strength of the evidence is very low.",
+   "year": 2008,
+   "group": "iterate",
+   "kind": "method",
+   "origin": {
+    "ref": "",
+    "who": "",
+    "note": "Because this is a name for a number of methods taken together, no single proposing paper is given; the entry rests on papers that studied agile methods."
+   },
+   "terms": "",
+   "conditions": [
+    {
+     "k": "small",
+     "t": "In line with earlier findings, they write that agile methods suit small teams more than large projects.",
+     "p": "Dybå and Dingsøyr, p.850"
+    },
+    {
+     "t": "They write that how easy XP (one of the iterative methods) is to introduce depends on how closely development is intertwined with the other functions of the organization.",
+     "p": "Dybå and Dingsøyr, p.850"
+    }
+   ],
+   "benefits": [
+    {
+     "t": "The reported benefits are in collaboration with customers, handling of defects, learning in pairs, and estimation.",
+     "p": "Dybå and Dingsøyr, p.850"
+    }
+   ],
+   "limits": [
+    {
+     "t": "The reported limitations are the thin attention to design, the difficulty of keeping up the role of on-site customer, and the difficulty of swapping people.",
+     "p": "Dybå and Dingsøyr, p.850"
+    },
+    {
+     "t": "They write that the strength of the evidence is very low.",
+     "p": "Dybå and Dingsøyr, p.853"
+    }
+   ],
+   "uses": [],
+   "studies": [
+    {
+     "ref": "dyba2008",
+     "role": "Review",
+     "points": [
+      {
+       "t": "A review that gathered and read empirical studies of agile development. The conditions, benefits and limitations above were taken from this review.",
+       "p": ""
+      },
+      {
+       "k": "hsf",
+       "t": "It brings together in one section the studies of human and social factors (organizational culture, ways of collaborating, characteristics of teams).",
+       "p": "Dybå and Dingsøyr, §4.5, pp.844–846"
+      }
+     ]
+    },
+    {
+     "ref": "kuhrmann2022",
+     "role": "Survey",
+     "points": [
+      {
+       "t": "They write that how agile something is felt to be is related more strongly to the choice of individual practices than to the name of the method used.",
+       "p": "p.8"
+      },
+      {
+       "t": "They write that no method or practice determines whether a project is traditional or agile. Each is found on both sides.",
+       "p": "p.10"
+      },
+      {
+       "t": "They write that agility is subjective, in the eye of the beholder, and should be seen as a matter of culture: how collaboration is put together.",
+       "p": "p.14"
+      }
+     ]
+    },
+    {
+     "ref": "tam2020",
+     "role": "Survey",
+     "points": [
+      {
+       "k": "cust",
+       "t": "In a survey of 216 agile practitioners in Portugal, they write, the degree of success of ongoing agile projects as rated by the practitioners was linked with customer involvement, but its link with the capability of the team was larger.",
+       "p": "Tam and colleagues, p.2, p.15, p.19, p.21"
+      },
+      {
+       "t": "They caution that, because the survey was in a single country, there are limits to generalizing.",
+       "p": "Tam and colleagues, p.26"
+      }
+     ]
+    },
+    {
+     "ref": "heeager2018",
+     "role": "Review",
+     "points": [
+      {
+       "k": "safety",
+       "t": "A review that brings together studies using agile in the development of safety-critical software. They write that the incremental type, which adds little by little, seems to fit better than the iterative type, which repeats and reworks.",
+       "p": "Heeager and Nielsen, p.2 and pp.19–20 of the copy"
+      },
+      {
+       "k": "safety-iter",
+       "t": "The review by Heeager and Nielsen also gives studies reporting that iterative ways of proceeding could be carried out in safety-critical development as well, and studies reporting that there are also benefits, because the work is divided and understood deeply beforehand. It also writes that the intervals can become longer than the length recommended for development that is not safety-critical.",
+       "p": "Heeager and Nielsen, §3.3.3, p.14 of the copy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xp",
+   "name": "XP (Extreme Programming)",
+   "en": "",
+   "gist": "There is a claim that it works best in experienced teams, and when requirements changed greatly, its link with quality varied according to whether discretion was given to the team or to each individual.",
+   "year": 2009,
+   "group": "iterate",
+   "kind": "method",
+   "origin": {
+    "ref": "",
+    "who": "",
+    "note": "The paper that first proposed it is not given here; the entry rests on papers that studied XP."
+   },
+   "terms": "",
+   "conditions": [
+    {
+     "k": "exp",
+     "t": "A claim is reported that XP works best in experienced teams.",
+     "p": "Dybå and Dingsøyr, p.850"
+    },
+    {
+     "k": "control",
+     "t": "When requirements changed greatly, the link between using XP and quality was weakest when it was combined with a form in which each developer sets their own goals and regulates themselves. Discretion worked best when it was given to the team as a whole and combined with goals to be achieved as a team.",
+     "p": "Maruping and colleagues, p.393"
+    }
+   ],
+   "benefits": [],
+   "limits": [
+    {
+     "t": "The results of Maruping and colleagues come from a study in a single organization that measured the link between using XP and quality.",
+     "p": "Maruping and colleagues, p.393"
+    }
+   ],
+   "uses": [],
+   "studies": [
+    {
+     "ref": "maruping2009",
+     "role": "Empirical study",
+     "points": []
+    },
+    {
+     "ref": "dyba2008",
+     "role": "Review",
+     "points": []
+    }
+   ]
+  },
+  {
+   "id": "scrum",
+   "see": {
+    "href": "agile-en.html#ag-scrum",
+    "label": "“Where did the name Scrum come from?” in What Is Agile?"
+   },
+   "name": "Scrum",
+   "en": "",
+   "gist": "Verwijs and Russo (2023) built, from 13 cases, a model in which the effectiveness of Scrum teams depends on five factors (responsiveness, concern for stakeholders, continuous improvement, team autonomy, and management support). When it was tested with the answers of 4,940 people in 1,978 teams, the model fitted the data well.",
+   "year": 2010,
+   "group": "iterate",
+   "kind": "method",
+   "origin": {
+    "ref": "",
+    "who": "",
+    "note": "The paper that first proposed it is not given here; the entry rests on papers that studied Scrum teams."
+   },
+   "terms": "",
+   "conditions": [
+    {
+     "k": "model",
+     "t": "From a study of 13 cases they built a model in which effectiveness depends on five factors (responsiveness, concern for stakeholders, continuous improvement, team autonomy, and management support). When it was tested with the answers of 4,940 people in 1,978 teams, aggregated team by team, the model fitted the data well. Effectiveness is looked at through two things: the satisfaction of stakeholders and the morale of the team.",
+     "p": "Verwijs and Russo, p.74:1, p.74:3, pp.74:20–21, p.74:24"
+    },
+    {
+     "k": "autonomy",
+     "t": "They write that autonomy has an individual level and a team level, and that the two can clash. In the case they studied, an attempt was made to become a self-managing team while individual autonomy stayed high, and the transition ran into trouble. The authors write that under such conditions there can be harmful effects on team performance.",
+     "p": "Moe and colleagues, p.6, p.27"
+    }
+   ],
+   "benefits": [],
+   "limits": [
+    {
+     "t": "They caution that all the answers were given by the team members themselves, and that, as a survey at one point in time, it cannot speak of cause and effect. They also caution that the conclusions cannot be extended to fields other than software or to teams in general.",
+     "p": "Verwijs and Russo, p.74:36–37"
+    },
+    {
+     "t": "They write that when specialties were divided too far, monitoring of one another's work, feedback, and helping one another decreased.",
+     "p": "Moe and colleagues, p.27"
+    }
+   ],
+   "uses": [],
+   "studies": [
+    {
+     "ref": "verwijs2023",
+     "role": "Empirical study",
+     "points": []
+    },
+    {
+     "ref": "moe2010",
+     "role": "Case study",
+     "points": [
+      {
+       "t": "A case study that spent nine months in the field with one team that had introduced Scrum, and used a model of teamwork to analyze it.",
+       "p": "p.2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kanban",
+   "name": "Kanban (software development)",
+   "en": "",
+   "gist": "Kanban is described as a tool of change rather than a replacement: the present process is made visible and then changed little by little. The lack of guidance and the difficulty of changing organizational culture are given as limitations.",
+   "year": 2013,
+   "group": "iterate",
+   "kind": "method",
+   "origin": {
+    "ref": "",
+    "who": "",
+    "note": "The paper that first proposed it is not given here; the entry rests on three reviews that studied kanban."
+   },
+   "terms": "The review gives three principles: visualization, limits on WIP (work in progress), and measuring the flow (Al-Baik and Miller, p.29).",
+   "conditions": [
+    {
+     "t": "They recommend making the present process visible as it is and then changing it little by little, and hold that kanban is a tool of change, not a replacement. WIP limits are set by agreement among the people upstream and downstream and the management.",
+     "p": "Al-Baik and Miller, pp.24–27"
+    },
+    {
+     "t": "They recommend adding it to the present method rather than replacing that method, and introducing it little by little.",
+     "p": "Ahmad and colleagues 2013, p.7"
+    },
+    {
+     "t": "They write that it appears to fit well at the level of the project, but that few benefits have been reported in the management of groups of projects (portfolios).",
+     "p": "Ahmad and colleagues 2018, p.32"
+    }
+   ],
+   "benefits": [
+    {
+     "t": "The reported benefits include easier decisions through visualization, continuous improvement, collaboration across departments, predictability of delivery, and shorter lead time.",
+     "p": "Al-Baik and Miller, p.19"
+    }
+   ],
+   "limits": [
+    {
+     "t": "51.4% of the primary studies point out that there are no guidelines for use and no principles for how to introduce the elements.",
+     "p": "Al-Baik and Miller, p.20"
+    },
+    {
+     "t": "They write that the challenges most often lie in changing organizational culture, the absence of supporting practices, and insufficient training, and that a lack of readiness in management is a major barrier.",
+     "p": "Ahmad and colleagues 2018, pp.24–25, p.32"
+    },
+    {
+     "t": "They write that approaches mixed with agile practices were difficult for many teams.",
+     "p": "Ahmad and colleagues 2013, p.6"
+    },
+    {
+     "t": "They write that much of the research is descriptive and lacks rigor, which makes it hard to determine the true value of kanban. They also write that it does not promise success by itself.",
+     "p": "Ahmad and colleagues 2018, p.1, p.34"
+    }
+   ],
+   "uses": [],
+   "studies": [
+    {
+     "ref": "ahmad2013",
+     "role": "Review",
+     "points": []
+    },
+    {
+     "ref": "albaik2015",
+     "role": "Review",
+     "points": []
+    },
+    {
+     "ref": "ahmad2018",
+     "role": "Review",
+     "points": []
+    }
+   ]
+  },
+  {
+   "id": "lean",
+   "name": "Lean software development (adding to agile, or moving from it)",
+   "en": "",
+   "gist": "The most common use was to improve a present agile process with elements of lean.",
+   "year": 2012,
+   "group": "iterate",
+   "kind": "method",
+   "origin": {
+    "ref": "",
+    "who": "",
+    "note": "The paper that first proposed it is not given here; the entry rests on papers that studied reports of using lean in agile settings."
+   },
+   "terms": "",
+   "conditions": [
+    {
+     "t": "They write that organizations used to agile and lean practices tend to move from processes divided up by time to processes that follow the flow. Even within one company, it is used differently at each stage of agile maturity.",
+     "p": "Wang and colleagues, pp.22–23"
+    }
+   ],
+   "benefits": [
+    {
+     "t": "The reported benefits are shorter lead time, improved flow, continuous improvement, and a better rate of fixing defects.",
+     "p": "Kišš and Rossi, p.969, p.973"
+    }
+   ],
+   "limits": [
+    {
+     "t": "The challenges are adjusting to the lean way of thinking, teaching it and keeping it up, telling what is really waste, and staying easy to change as the scale grows.",
+     "p": "Kišš and Rossi, pp.971–973"
+    },
+    {
+     "t": "They write that the meanings of terms vary from report to report, and that experience reports are a weak foundation. They hold that each organization should consider its own situation, purposes and constraints before starting.",
+     "p": "Wang and colleagues, p.23"
+    }
+   ],
+   "uses": [
+    {
+     "t": "The most common use was to improve a present agile process with elements of lean (13 of 30 cases).",
+     "p": "Wang and colleagues, p.15, p.22"
+    },
+    {
+     "t": "They write that lean is often proposed as a means of extending agile to larger settings.",
+     "p": "Kišš and Rossi, p.969"
+    }
+   ],
+   "studies": [
+    {
+     "ref": "wang2012",
+     "role": "Survey",
+     "points": []
+    },
+    {
+     "ref": "kiss2018",
+     "role": "Review",
+     "points": []
+    }
+   ]
+  },
+  {
+   "id": "lastplanner",
+   "name": "Last Planner",
+   "en": "",
+   "gist": "Ballard and Howell (2003) describe an arrangement for construction sites in which only work whose constraints have been removed goes into the weekly plan, and the people who will do it make the commitment. They hold that it applies best to projects that are uncertain, complicated and in a hurry.",
+   "year": 2003,
+   "group": "iterate",
+   "kind": "method",
+   "origin": {
+    "ref": "ballard2003",
+    "who": "Ballard and Howell",
+    "note": "The paper is a rewriting, by its proponents, of a method in use since 1992 (PDF p.2). The text that first proposed it could not be checked in full, so the entry rests on this paper."
+   },
+   "terms": "The front-line supervisors who stand on the side of the workers on site and decide the next work are called “last planners” (PDF p.10). For each phase of the process, a schedule that settles the handoffs among the specialist crews is called a phase schedule, and it becomes the target for the weekly plans (PDF p.6, p.9).",
+   "conditions": [
+    {
+     "k": "dynamic",
+     "t": "They write that they have been saying since 1996 that it applies best to projects that are uncertain, complicated and in a hurry.",
+     "p": "PDF p.2"
+    },
+    {
+     "t": "It assumes a setting in which there are many handoffs among specialist companies and crews, who share the same places and lifting equipment. They write that when contracts are drawn up without looking at the flow of work, this dependence drops out, and the coordination is left to the workers on site.",
+     "p": "PDF p.4"
+    },
+    {
+     "k": "sound",
+     "t": "It sets the rule that only work whose constraints have all been removed, and which the person making the commitment is confident can be done, goes into the weekly plan.",
+     "p": "PDF p.11"
+    }
+   ],
+   "benefits": [
+    {
+     "t": "The phase schedule is put together by representatives of the companies involved, who gather and work backward from the completion date. Durations are estimated without added slack, and which work the remaining slack should go to is decided in front of everyone.",
+     "p": "PDF pp.7–9"
+    },
+    {
+     "k": "learn",
+     "t": "They recommend looking for the reason a commitment was not kept with the “5 Why’s” technique, so as not to repeat it for the same reason. As for the percentage completed as planned (PPC), they hold that one should look at how fast it improves rather than at how high it is.",
+     "p": "PDF p.10"
+    }
+   ],
+   "limits": [
+    {
+     "k": "rules",
+     "t": "They write that it depends strongly on the specialist companies sharing and keeping the rules of commitment, which differ from phase to phase.",
+     "p": "PDF p.11"
+    },
+    {
+     "t": "They are concerned that managers higher up tend to give detailed instructions about the weekly plan.",
+     "p": "PDF p.11"
+    },
+    {
+     "t": "They write that the part about learning from the reasons for failure has not been used in a way that leaves a record.",
+     "p": "PDF p.10"
+    },
+    {
+     "t": "Whether variation in the duration of work has decreased is left as a question to be measured from now on.",
+     "p": "PDF pp.11–12"
+    }
+   ],
+   "uses": [
+    {
+     "t": "They write that it has been used in several countries since 1992 and spread after a paper of 1998. They list 11 countries, among them the United States, the United Kingdom, Denmark, Finland and Peru.",
+     "p": "PDF p.2"
+    }
+   ],
+   "studies": [
+    {
+     "ref": "koskela2002",
+     "role": "Theory",
+     "points": [
+      {
+       "t": "A paper that sets Last Planner and Scrum side by side as two methods that rejected the theoretical foundation of conventional project management, and explains them with theories that take the place of that foundation.",
+       "p": "p.1, p.4"
+      },
+      {
+       "k": "talk",
+       "t": "They read the weekly arranging of work not only as giving the signal to start but as a two-way conversation in which crews exchange commitments.",
+       "p": "pp.5–6"
+      },
+      {
+       "t": "As a report from other literature, they cite figures of a 10–40% rise in productivity. How the comparison was made is not written in this paper.",
+       "p": "p.5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "homeground",
+   "name": "Choosing by home ground",
+   "en": "",
+   "gist": "Boehm (2002) holds that every way of proceeding has a “home ground” that suits the characteristics of the project, and for projects with mixed characteristics recommends a way of proceeding that combines both.",
+   "year": 2002,
+   "group": "select",
+   "kind": "frame",
+   "origin": {
+    "ref": "boehm2002",
+    "who": "Boehm",
+    "note": ""
+   },
+   "terms": "Agile and plan-driven ways of proceeding are placed along a single band (the planning spectrum) according to how much weight they give to planning. Hacking with no plan is at the left end, and planning by finely divided milestones is at the right end (p.64, Figure 1 on p.65). He writes that every way of proceeding has a “home ground” that suits the characteristics of the project (p.64). Table 1 sets the agile and the plan-driven home grounds side by side in seven rows: developers, customers, requirements, architecture, refactoring, size, and primary objective (p.68). The seven rows are given one by one under “Suitable settings and conditions” below.",
+   "conditions": [
+    {
+     "k": "dev",
+     "t": "The row for developers has, for agile, “Agile, knowledgeable, collocated, and collaborative”, and for plan-driven, “Plan-oriented; adequate skills; access to external knowledge”.",
+     "p": "p.68"
+    },
+    {
+     "k": "cust",
+     "t": "The row for customers has, for agile, “Dedicated, knowledgeable, collocated, collaborative, representative, and empowered”, and for plan-driven, “Access to knowledgeable, collaborative, representative, and empowered customers”.",
+     "p": "p.68"
+    },
+    {
+     "k": "req",
+     "t": "The row for requirements has, for agile, “Largely emergent; rapid change”, and for plan-driven, “Knowable early; largely stable”.",
+     "p": "p.68"
+    },
+    {
+     "k": "arch",
+     "t": "The row for architecture has, for agile, “Designed for current requirements”, and for plan-driven, “Designed for current and foreseeable requirements”.",
+     "p": "p.68"
+    },
+    {
+     "k": "refac",
+     "t": "The row for refactoring has, for agile, “Inexpensive”, and for plan-driven, “Expensive”.",
+     "p": "p.68"
+    },
+    {
+     "k": "size",
+     "t": "The row for size has, for agile, “Smaller teams and products”, and for plan-driven, “Larger teams and products”.",
+     "p": "p.68"
+    },
+    {
+     "k": "goal",
+     "t": "The row for primary objective has, for agile, “Rapid value”, and for plan-driven, “High assurance”.",
+     "p": "p.68"
+    },
+    {
+     "k": "assure",
+     "t": "He writes that plan-driven methods are needed most in software that requires high assurance (“Plan-driven methods are most needed in high-assurance software”).",
+     "p": "p.67"
+    },
+    {
+     "k": "amount",
+     "t": "The amount of planning is set by comparing the risk of rework from too little planning with the risk of missing the market by spending time on planning, and is placed where the sum of the two is smallest.",
+     "p": "pp.67–68"
+    }
+   ],
+   "benefits": [
+    {
+     "k": "mix",
+     "t": "For projects with mixed characteristics he recommends a way of proceeding that combines both (“Hybrid approaches that combine both methods are feasible and necessary”).",
+     "p": "p.69"
+    },
+    {
+     "k": "pair",
+     "t": "He writes that projects that succeeded by mixing experienced people with juniors are common both in agile and in plan-driven.",
+     "p": "p.65"
+    },
+    {
+     "t": "He gives a way of combining for a project that fits the plan-driven home ground almost entirely but whose user-interface requirements alone are likely to change: only the requirements that would be risky if left unsettled are documented, in proportion to the risk, and the changeable interface requirements are not documented.",
+     "p": "pp.68–69",
+     "k": "riskspec"
+    }
+   ],
+   "limits": [
+    {
+     "k": "premium",
+     "t": "He cites Constantine's comment that every agile method puts great weight on having excellent people, and writes that without excellent people the result easily becomes a confusion like something designed by committee.",
+     "p": "p.65"
+    }
+   ],
+   "uses": [],
+   "studies": [
+    {
+     "ref": "fitzgerald2013",
+     "role": "Case study",
+     "points": [
+      {
+       "t": "A study of one case, in the life sciences, in which a company making software for managing regulatory compliance (control of documents and quality, applications for approval) tailored Scrum and used it.",
+       "p": "pp.863–864"
+      },
+      {
+       "k": "critical",
+       "t": "They write that agile methods were at first seen as suited to projects that are small, have the team in one place, and are not life-critical. They write that studies of use in large teams and distributed settings have since dealt with the first two limits, small size and a single location, but that use in regulated settings still remains to be studied. They also mention having cited Boehm's words of hesitation about applying agile methods to life-critical systems.",
+       "p": "p.863"
+      },
+      {
+       "k": "tailored",
+       "t": "They write that in this case, once tailored to fit the regulations and supported by tools, the agile method fitted the regulated setting well too.",
+       "p": "p.870"
+      },
+      {
+       "t": "They caution that this is an exploratory study that looked deeply at one case, and write that it could become a starting point for use in other regulated settings.",
+       "p": "p.871"
+      }
+     ]
+    },
+    {
+     "ref": "dingsoyr2018",
+     "role": "Case study",
+     "points": [
+      {
+       "k": "verylarge",
+       "t": "They write that in a large software development program in Norway (4 years, 12 teams, 175 people) agile methods were supplemented with practices from traditional methods to fit the scale. They also write that when agile methods are used at a very large scale, their basic premises are shaken.",
+       "p": "p.490"
+      },
+      {
+       "t": "They cite Boehm as holding that a balance point between traditional and agile methods should be sought according to the size of the risk taken on.",
+       "p": "p.491"
+      },
+      {
+       "t": "They caution that, because the study used group interviews looking back afterward and documents, it may lean toward the views of people in technical and leading roles who were involved at the end.",
+       "p": "p.513"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cynefin",
+   "name": "Cynefin (reading the domain of the situation)",
+   "en": "",
+   "gist": "Kurtz and Snowden (2003) divide situations by how far cause and effect are known, and write the way of acting that suits each domain. They write that none of the domains is more desirable than any other.",
+   "year": 2003,
+   "group": "select",
+   "kind": "frame",
+   "origin": {
+    "ref": "kurtz2003",
+    "who": "Kurtz and Snowden",
+    "note": "The paper brings together and presents a framework that the authors' group had used for several years (p.467)."
+   },
+   "terms": "Situations are divided into domains that differ in how far cause and effect are known, and a disorder at the center.",
+   "conditions": [
+    {
+     "k": "known",
+     "t": "They write that in the domain where cause and effect are known, set procedures are indispensable.",
+     "p": "p.468"
+    },
+    {
+     "t": "In the domain where there is cause and effect but it is not yet sufficiently known, or known only to a limited number of people, investigation and analysis by experts help. They write, however, that the assumptions should be kept open to doubt.",
+     "p": "p.468"
+    },
+    {
+     "t": "They note that “known” and “knowable” here refer not to the knowledge of individuals but to what is known to the organization or to society.",
+     "p": "p.469"
+    },
+    {
+     "k": "complex",
+     "t": "In the complex domain patterns can be seen only afterward, so before acting one tries small things and makes the patterns visible. In the domain of chaos one first acts quickly to bring the turbulence under control.",
+     "p": "p.469"
+    },
+    {
+     "k": "disorder",
+     "t": "They write that in the center, where it is not clear which domain one is in, people contend over the interpretation on the basis of the way of acting they themselves prefer.",
+     "p": "pp.469–470"
+    }
+   ],
+   "benefits": [
+    {
+     "k": "none",
+     "t": "They write that none of the domains is more desirable than any other (“none of the domains we will describe here is more desirable than any other”).",
+     "p": "p.468"
+    }
+   ],
+   "limits": [
+    {
+     "t": "They write that the value of the framework lies in its effect on the sense-making of the people who use it, more than in logical argument or empirical proof.",
+     "p": "p.468"
+    }
+   ],
+   "uses": [],
+   "studies": [
+    {
+     "ref": "storkholm2019",
+     "role": "Case study",
+     "points": [
+      {
+       "t": "A case study of an effort to maintain quality while cutting costs in one department of a Danish hospital, analyzed with a framework combining Cynefin (the version by Snowden and Boone) and Heifetz's adaptive leadership. Its materials were documents, 30 interviews, and 250 hours of observation over three years.",
+       "p": "p.1, p.3"
+      },
+      {
+       "k": "coexist",
+       "t": "They write that simple, complicated and complex situations were present at the same time within the same department.",
+       "p": "p.7, p.8"
+      },
+      {
+       "k": "steps",
+       "t": "They write that many of the decision processes did not fit the pattern the framework had set in advance, and went through more steps. They write that there was little empirical support for the decision processes of the framework.",
+       "p": "p.7, p.8"
+      },
+      {
+       "t": "They write that a particular order was useful: first putting everything through complicated analysis, and then telling whether the answer was already settled or had to be made while learning.",
+       "p": "p.8"
+      },
+      {
+       "t": "They caution that, because it was used to read an ongoing effort afterward, whether it helps in setting up a way of proceeding from now on has not yet been tried. They also write that telling how complex a situation is is itself difficult.",
+       "p": "p.9"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wicked",
+   "name": "Wicked problems",
+   "en": "",
+   "gist": "Rittel and Webber (1973) write that problems of social and public planning have no definitive formulation, and that the problem itself gives no rule for deciding that it is solved and that work can stop (one stops for outside reasons such as time and cost).",
+   "year": 1973,
+   "group": "select",
+   "kind": "frame",
+   "origin": {
+    "ref": "rittel1973",
+    "who": "Rittel and Webber",
+    "note": "The paper deals with problems of social and public planning (p.160)."
+   },
+   "terms": "",
+   "conditions": [
+    {
+     "t": "They write that such problems have no definitive formulation, because what is taken as the problem changes with what solution is being considered.",
+     "p": "p.161"
+    },
+    {
+     "t": "They also write that the problem itself gives no rule for when to stop (the planner stops for outside reasons such as time and cost), and that each solution is a one-time undertaking.",
+     "p": "pp.161–166; the one-time undertaking is on p.163"
+    }
+   ],
+   "benefits": [],
+   "limits": [],
+   "uses": [],
+   "studies": [
+    {
+     "ref": "peters2017",
+     "role": "Critique",
+     "points": [
+      {
+       "t": "He writes that the concept has been stretched until it can hardly be told apart from others, and is used even for commonplace policy problems. He holds that most of these are better treated as a kind of complexity, and that wicked problems are best seen as a part of it.",
+       "p": "section “Wickedness or merely complexity?”"
+      }
+     ]
+    },
+    {
+     "ref": "head2015",
+     "role": "Review",
+     "points": [
+      {
+       "t": "They write that the greater the uncertainty and the conflict among those involved, the more ways of working other than set procedures (adaptive management, network governance) are needed.",
+       "p": "p.717"
+      },
+      {
+       "t": "They write that for collaboration to be effective, everyday communication, trust and mutual commitment are needed.",
+       "p": "pp.725–728"
+      },
+      {
+       "t": "They conclude that such measures do not solve the problem completely, but make partial, provisional responses and a shared understanding.",
+       "p": "p.733"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ssm",
+   "name": "Soft Systems Methodology (SSM)",
+   "en": "",
+   "gist": "Checkland (1999) writes that, in complicated settings where views clash, models made from each view are used as material for discussion, and an accommodation between the views is sought, so that action for improvement can be taken.",
+   "year": 1999,
+   "group": "select",
+   "kind": "method",
+   "origin": {
+    "ref": "checkland1999",
+    "who": "Checkland",
+    "note": "The text puts into two pages the argument of a keynote address looking back on 30 years of reworking. Section numbers are given in place of page numbers."
+   },
+   "terms": "He separates the engineering approach (hard), the side that sees the world as systems, from SSM (soft), the side that sees the world as problematic and organizes the process of inquiry as a learning system (§IV). It has detailed procedures such as rich pictures, social and political analysis, building models, and organizing discussion with the models (§V).",
+   "conditions": [
+    {
+     "k": "messy",
+     "t": "It deals with settings of complicated management problems in which people are trying to act with purpose and their views clash. He writes that it was born from the failure of an attempt to use, in such settings, the engineering approach (systems engineering), which takes the purpose as given and compares means.",
+     "p": "§II, §III"
+    },
+    {
+     "t": "It accepts that one person's terrorism is another person's fight for freedom, and builds a model from a single view after stating that view clearly.",
+     "p": "§III"
+    }
+   ],
+   "benefits": [
+    {
+     "k": "accommodation",
+     "t": "Several models are used as material for questioning a complicated setting anew, and a discussion about change is organized. He writes that what the discussion seeks is an accommodation between clashing views, and that this makes it possible to take action for improvement.",
+     "p": "§III"
+    },
+    {
+     "t": "He cites the words of von Bülow that it aims to improve a social setting that causes concern by bringing about, among the people involved, a cycle of learning that ideally has no end.",
+     "p": "§III"
+    }
+   ],
+   "limits": [
+    {
+     "k": "undecidable",
+     "t": "He writes that, as a methodology, it cannot be fully fixed. He holds that each time it is used, three things, the method on paper, the user, and how the setting is seen, are involved inseparably, and the result changes with how they mix.",
+     "p": "§VI"
+    },
+    {
+     "t": "He writes that at first it is taught as a procedure followed step by step, but that mature use is led by the setting, not by the method.",
+     "p": "§VII"
+    }
+   ],
+   "uses": [
+    {
+     "t": "He writes that it was reworked at Lancaster University over nearly 30 years, within repeated action research.",
+     "p": "§I"
+    }
+   ],
+   "studies": [
+    {
+     "ref": "goto2022",
+     "role": "Case study",
+     "points": [
+      {
+       "t": "A case study in one city in Aichi Prefecture that, on the basis of materials and reports on the activities of a coordinator linking medical care and long-term care, organized the issues using the first four of the seven stages of SSM.",
+       "p": "pp.2–3"
+      },
+      {
+       "k": "model",
+       "t": "Stages 1 and 2 were put together by the authors from the materials of those involved, and the conceptual models of stages 3 and 4 were built by the authors. The stage of comparing the models with the present setting and turning them into action was not carried out; they write of the prospect that returning the results to the coordinator would make a more realistic plan possible.",
+       "p": "p.3, p.7"
+      },
+      {
+       "t": "They caution that this is a case of one city, and that it may not apply to other cities, some of which have no hospital.",
+       "p": "p.8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hybrid",
+   "name": "Hybrid (combining traditional and agile)",
+   "en": "Hybrid development approaches",
+   "gist": "In the international survey by Klünder and colleagues (2019), 562 of the 732 responses analyzed (76.8%) answered that they were using a combined approach. From results in which respondents rated how well their combined approach suited the goals they had set, the authors also write that the best strategy seems to be to plan the combination first and then let it grow on the basis of experience (they caution that the effect size is small).",
+   "year": 2017,
+   "group": "select",
+   "kind": "mix",
+   "origin": {
+    "ref": "",
+    "who": "",
+    "note": "As the name of an actual state of affairs that has no single proposing paper, it is shown through papers that studied how combinations are actually made."
+   },
+   "terms": "The review sorts out four ways of combining: Water-Scrum-Fall, Waterfall-Agile, the hybrid V-model, and Agile-Stage-Gate (Reiff and Schlegel, pp.49–54).",
+   "conditions": [
+    {
+     "t": "In the literature it is held to suit large organizations, large projects, projects with many people, and organizations with clear milestones. On the other hand there is also the claim that it suits every project, and the two clash within the literature.",
+     "p": "Reiff and Schlegel, p.56"
+    }
+   ],
+   "benefits": [
+    {
+     "t": "From results in which respondents rated how well their combined approach suited the goals they had set, they write that the best strategy seems to be to plan the combination first and then let it grow on the basis of experience.",
+     "p": "Klünder and colleagues, p.8"
+    }
+   ],
+   "limits": [
+    {
+     "t": "They caution that the effect size of the strategy above is small and that it should be read with care.",
+     "p": "Klünder and colleagues, p.8"
+    },
+    {
+     "t": "They write that the challenge is to choose the right tools and use them correctly, and that an organization should decide the method that suits each project.",
+     "p": "Reiff and Schlegel, pp.55–56"
+    }
+   ],
+   "uses": [
+    {
+     "t": "Many combinations took a traditional process model as the frame and inserted fine-grained agile practices into it. 83.9% answered that their combination had come about through experience and learning from past projects.",
+     "p": "Kuhrmann and colleagues 2017, p.30, p.36"
+    },
+    {
+     "k": "klunder",
+     "t": "Of the 732 responses selected for analysis from the 1,467 responses to the international survey, 562 (76.8%) answered that they were using a combination of several approaches. The numbers count what the respondents themselves reported.",
+     "p": "Klünder and colleagues, p.3, p.5"
+    }
+   ],
+   "studies": [
+    {
+     "ref": "kuhrmann2017",
+     "role": "Survey",
+     "points": []
+    },
+    {
+     "ref": "klunder2019",
+     "role": "Survey",
+     "points": []
+    },
+    {
+     "ref": "reiff2022",
+     "role": "Review",
+     "points": []
+    },
+    {
+     "ref": "kuhrmann2022",
+     "role": "Survey",
+     "points": [
+      {
+       "k": "kuhrmann",
+       "t": "They looked at 556 responses to the international survey, in each of 11 areas such as project management and implementation, to see whether they leaned traditional or agile. 83 (14.93%) answered that they proceeded in the same way in all areas: leaning agile, leaning traditional, or half and half. These 83 include the 14 that proceed half and half in every area. The figure that about 75% of respondents use a combined approach is not from the analysis of this paper; it is cited from an earlier survey by the authors.",
+       "p": "Kuhrmann and colleagues 2022, p.1, p.4, p.8"
+      }
+     ]
+    },
+    {
+     "ref": "klunder2020",
+     "role": "Survey",
+     "points": [
+      {
+       "k": "klunder2020",
+       "t": "With 829 responses selected from the same international survey as the 2019 paper by Klünder and colleagues, they studied the link between the groups of methods in use and the factors of the situation. For each group, only a few factors were linked with using more than half of the methods in that group; depending on the group, these included distributed development within one continent, the field of application, and small size.",
+       "p": "Klünder and colleagues 2020, p.1, p.9"
+      },
+      {
+       "k": "tailor",
+       "t": "Citing earlier research, they write that the work of tailoring the way of proceeding to each project seems to be done on the basis of the needs of the moment and experience rather than evidence.",
+       "p": "Klünder and colleagues 2020, p.1"
+      },
+      {
+       "t": "Questions whose answer the respondent determines, such as role and years of experience, questions of perception, such as the degree of agility of the project, and country are left out of the factors in the analysis.",
+       "p": "Klünder and colleagues 2020, p.3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "asg",
+   "name": "Agile-Stage-Gate (combination)",
+   "en": "",
+   "gist": "The entry rests on a paper that tried out, in three small and medium-sized manufacturers, an approach combining agile with the traditional Stage-Gate. Time to launch became shorter, while finding dedicated people was the greatest barrier.",
+   "year": 2019,
+   "group": "select",
+   "kind": "mix",
+   "origin": {
+    "ref": "",
+    "who": "",
+    "note": "No proposing paper is given here; the entry rests on a paper that tried out the combination. One of its co-authors, Cooper, is a proponent of this combination."
+   },
+   "terms": "",
+   "conditions": [
+    {
+     "t": "They cite an earlier recommendation that the move is easier for those who have first mastered a traditional approach such as Stage-Gate.",
+     "p": "Reiff and Schlegel, p.57"
+    }
+   ],
+   "benefits": [
+    {
+     "t": "They report that time to launch became shorter, and that the success rate and the whole new-product process improved.",
+     "p": "Edwards and colleagues, p.2, p.24, p.28"
+    }
+   ],
+   "limits": [
+    {
+     "t": "The greatest barrier was finding the dedicated people that agile calls for. One company stopped work on the project for one week after each two-week sprint, so that members could catch up on their other duties.",
+     "p": "Edwards and colleagues, p.20, p.24"
+    },
+    {
+     "t": "They write that in hardware the functions are intertwined, so it is difficult to add items to the list and take them off while building.",
+     "p": "Edwards and colleagues, p.21, p.24"
+    },
+    {
+     "t": "The gates did not become a place for investment decisions, and did not yield a decision to continue or stop.",
+     "p": "Edwards and colleagues, p.23"
+    },
+    {
+     "t": "They caution that there may be bias because the study relies on what the people themselves answered, and that, because each company made its own adjustments, the question remains whether the results are due to this method.",
+     "p": "Edwards and colleagues, pp.27–28"
+    }
+   ],
+   "uses": [
+    {
+     "t": "Three small and medium-sized manufacturers in Denmark received training and coaching, and used it in trial projects of six months.",
+     "p": "Edwards and colleagues, p.3"
+    }
+   ],
+   "studies": [
+    {
+     "ref": "edwards2019",
+     "role": "Case study",
+     "points": []
+    },
+    {
+     "ref": "reiff2022",
+     "role": "Review",
+     "points": []
+    }
+   ]
+  }
+ ]
+}

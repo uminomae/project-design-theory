@@ -10,26 +10,26 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent / "pd/knowledge/research"
 PA = "psyche-asis/READER-psyche-asis.md"
-PPS = "project-pattern-state/READER-project-pattern-state.md"
+PAL = "psyche-asis-loop/READER-psyche-asis-loop.md"
 SL = "state-loop/READER-state-loop.md"
 FS = "fear-stages-personality/READER-fear-stages-personality.md"
 FU = "fear-stages-personality/READER-fear-stages-use.md"
 EN = "enneagram/READER-enneagram.md"
 DM = "defense-mechanisms/READER-defense-mechanisms.md"
 AX = "anxiety/READER-anxiety.md"
-HO = "holding/READER-holding.md"
+HN = "holding-names/READER-holding-names.md"
 CF = "creation-framework/READER-creation-framework.md"
 # 値 → (ページ, 見出しの始まり)。見出しから、同じ深さの次の見出しの手前までを出す
 REFS = {
     "スケール": [(SL, "名前を付ける前に、時間の幅を決める"), (CF, "スケールと入れ子")],
-    "恐れ": [(FS, "四つの見方を恐れでつなぐと"), (EN, "根の恐れと根の願い")],
+    "恐れ": [(PA, "九つの型 × 九つのレベル ＝ 81 の状況"), (PA, "照らし合わせは、手がかりまでにとどめる"), (EN, "根の恐れと根の願い")],
     "囚われ": [(EN, "型の中の、健全さの九つのレベル"), (FU, "使うときの手がかり"), (DM, "防衛の種類と水準")],
     "耐性": [(PA, "耐性に重なるもの")],
     "圧": [(PA, "穴・圧・耐性"), (PA, "推測する")],
-    "支え": [(DM, "心を指差す側と、包み込む側"), (AX, "関係の中の支え"), (HO, "抱えておくことを支えるもの")],
-    "状態": [(SL, "状態に、名前を付ける"), (HO, "抱持を、一旦どう定義するか"),
+    "支え": [(DM, "心を指差す側と、包み込む側"), (AX, "関係の中の支え"), (HN, "抱えておくことを支えるもの")],
+    "状態": [(SL, "状態に、名前を付ける"), (HN, "「〇〇の抱持」を定める"),
             (AX, "解離のあとの制御と、学ぶ不安")],
-    "段": [(CF, "五つの語と、当てはめるときの見極め"), (PPS, "値と段を、一回ごとに一緒に見る")],
+    "段": [(CF, "五つの語と、当てはめるときの見極め"), (PAL, "値と段を、一回ごとに一緒に見る")],
 }
 SKIP = re.compile(r"^(出典|原典|詳しく|忍術では|臨床では)")
 

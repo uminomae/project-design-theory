@@ -702,6 +702,8 @@ Log P = α − β/τ　(XVI.)
 
 訳注：「waves of condensation and expansion」の condensation は、ここでは媒質が密になること（疎密波の「密」）で、蒸気の凝縮ではない。
 
+訳注：「仕事の一つの形」「仕事が磁気の形をとったもの」は、原文では a power、magnetic power。このページでは power を「仕事」と訳しているので、意味が通るように言葉を足した。
+
 ### ¶68　p.157
 
 > (3.) The best means of determining the mechanical equivalent of heat are furnished by those experiments in which no machinery is employed. Of this kind are experiments on the velocity of sound in air and other gases, which, according to the received and well-known theory of Laplace, is accelerated by the heat developed by the compression of the medium.
@@ -1462,7 +1464,7 @@ K<sub>P</sub>/K<sub>V</sub> = 1 + N . . . . (21.)
 >
 > γ = 1·401.
 
-次の計算は、ポアソンが引いている大気中の音速の実験に基づき、E・<i>m</i>・Δ の値はルニョー氏の実験からとる。
+次の計算は、ポアソンが引いている空気中の音速の実験に基づき、E・<i>m</i>・Δ の値はルニョー氏の実験からとる。
 
 <i>a</i> = 340·89 メートル毎秒。
 
@@ -1470,7 +1472,7 @@ K<sub>P</sub>/K<sub>V</sub> = 1 + N . . . . (21.)
 
 E = 0·003665；<i>m</i>/Δ = 10513。
 
-したがって、大気については
+したがって、空気については
 
 γ = 1·401。
 
@@ -1486,11 +1488,11 @@ E = 0·003665；<i>m</i>/Δ = 10513。
 > | Oxygen, . . . . . . . . . | 1·426 |
 > | Hydrogen, . . . . . . . . | 1·426 |
 
-デュロンの、大気・酸素・水素の中の音速の実験を、正しいデータで整約し直した結果は次のとおりである。
+デュロンの、空気・酸素・水素の中の音速の実験を、正しいデータで整約し直した結果は次のとおりである。
 
 | | |
 |---|---|
-| 大気 | γ = 1·410 |
+| 空気 | γ = 1·410 |
 | 酸素 | 1·426 |
 | 水素 | 1·426 |
 
@@ -1500,13 +1502,13 @@ E = 0·003665；<i>m</i>/Δ = 10513。
 
 > Thus it appears, that for the simple substances, oxygen and hydrogen, the ratio N is the same, while for atmospheric air it is somewhat smaller. [注1]
 
-こうして、単体である酸素と水素では比 N は同じであり、大気ではいくらか小さいことがわかる。 [注1]
+こうして、単体である酸素と水素では比 N は同じであり、空気ではいくらか小さいことがわかる。 [注1]
 
 ### ¶125　p.168
 
 > (12.) The ordinary mode of expressing the specific heats of gases is to state their ratios to that of an *equal volume* of atmospheric air at the same pressure and temperature.
 
-(12.) 気体の比熱をふつうに表す仕方は、同じ圧力と温度での、*同じ体積*の大気の比熱に対する比を述べることである。
+(12.) 気体の比熱をふつうに表す仕方は、同じ圧力と温度での、*同じ体積*の空気の比熱に対する比を述べることである。
 
 ### ¶126　p.168
 
@@ -1539,22 +1541,22 @@ E = 0·003665；<i>m</i>/Δ = 10513。
 >
 > This comparison exhibits a much more close agreement between theory and experiment than has been hitherto supposed to exist, the errors in the constants employed having had the effect of making the ratio 1 + N seem greater for atmospheric air than for oxygen and hydrogen, while in fact it is smaller.
 
-次は、酸素と水素それぞれの単位体積の、圧力一定での見かけの比熱の、大気のそれに対する比を、式 (24.) から導いたものと、ド・ラ・ロシュとベラールが実験で決めたものとで比べたものである。
+次は、酸素と水素それぞれの単位体積の、圧力一定での見かけの比熱の、空気のそれに対する比を、式 (24.) から導いたものと、ド・ラ・ロシュとベラールが実験で決めたものとで比べたものである。
 
 | 気体 | 比 <i>n</i> M K<sub>P</sub> (Gas)/<i>n</i> M K<sub>P</sub> (Atmos. air)　理論による | 実験による |
 |---|---|---|
 | 酸素 | 0·973 | 0·9765 |
 | 水素 | 0·973 | 0·9033 |
 
-この比較は、理論と実験とが、これまで考えられていたよりずっとよく合うことを示している。用いられた定数の誤りのせいで、比 1 + N は大気のほうが酸素や水素より大きく見えていたが、実際には小さいのである。
+この比較は、理論と実験とが、これまで考えられていたよりずっとよく合うことを示している。用いられた定数の誤りのせいで、比 1 + N は空気のほうが酸素や水素より大きく見えていたが、実際には小さいのである。
 
-訳注：誌面の表は、「Ratio」と分数の見出しが「By Theory.」「By Experiment.」の二つの列の上にまたがる。Markdown の表では一つ目の数の列の見出しに入れた。分数の中の Gas・Atmos. air は式の一部として訳さずに残した（気体・大気）。
+訳注：誌面の表は、「Ratio」と分数の見出しが「By Theory.」「By Experiment.」の二つの列の上にまたがる。Markdown の表では一つ目の数の列の見出しに入れた。分数の中の Gas・Atmos. air は式の一部として訳さずに残した（気体・空気）。
 
 ### ¶129　p.168–169
 
 > To treat the other substances on which both M. Dulong and MM. De la [p.169] Roche and Bérard made experiments as perfect gases, would lead to sensible errors. I have, therefore, confined my calculations for the present to oxygen, hydrogen, and atmospheric air.
 
-デュロン氏とド・ラ・[p.169] ロシュ、ベラール両氏が実験した他の物質を完全気体として扱うと、目に見える誤りを生むだろう。それゆえ私は、さしあたり計算を酸素・水素・大気に限った。
+デュロン氏とド・ラ・[p.169] ロシュ、ベラール両氏が実験した他の物質を完全気体として扱うと、目に見える誤りを生むだろう。それゆえ私は、さしあたり計算を酸素・水素・空気に限った。
 
 ### ¶130　p.169
 
@@ -1598,13 +1600,13 @@ E = 0·003665；<i>m</i>/Δ = 10513。
 >
 > 𝔨 = 1/(C <i>n</i> M N) = 72·74 mètres = 238·66 feet (27.)
 
-(14.) 分数 N が定まると、第一節の式 1 で定めた比熱の、力学的な値、すなわち絶対的な値を計算する手立てが得られる。大気について、データを次のようにとる。
+(14.) 分数 N が定まると、第 I 節の式 1 で定めた比熱の、力学的な値、すなわち絶対的な値を計算する手立てが得られる。空気について、データを次のようにとる。
 
 N = 0·4, C = 274°·6 摂氏,
 
 1/(<i>n</i> M) = 摂氏 0° で一様な密度をもつと考えた空気の柱の高さで、与えられた底面にかかるその重さによる圧力が、弾性による圧力に等しいもの = 7990 メートル = 26214 フィート
 
-すると、大気の真の比熱、すなわちその気体で温度の摂氏 1 度に当たる落下の高さは、次のようになる。
+すると、空気の真の比熱、すなわちその気体で温度の摂氏 1 度に当たる落下の高さは、次のようになる。
 
 𝔨 = 1/(C <i>n</i> M N) = 72·74 メートル = 238·66 フィート (27.)
 
@@ -1621,7 +1623,7 @@ N = 0·4, C = 274°·6 摂氏,
 > 𝔨 (at. air)/·1906 = 381·64 mètres = 1252 feet per centigrade degree,
 > or 695·6 feet per degree of Fahrenheit's scale, (28.)
 
-ド・ラ・ロシュとベラールによれば、圧力一定での大気の見かけの比熱は、摂氏 0° の液体の水の比熱 × 0·2669 に等しい。ゆえに、空気の真の比熱と、摂氏 0° の水の見かけの比熱との比は、
+ド・ラ・ロシュとベラールによれば、圧力一定での空気の見かけの比熱は、摂氏 0° の液体の水の比熱 × 0·2669 に等しい。ゆえに、空気の真の比熱と、摂氏 0° の水の見かけの比熱との比は、
 
 ·2669 × 1·0/1.4 = ·1906,
 
@@ -1632,7 +1634,7 @@ N = 0·4, C = 274°·6 摂氏,
 
 である。
 
-訳注：誌面の分母 "1.4" は小数点が中黒でなく下の点。誌面のとおりに置いた。"at. air" は atmospheric air（大気）の略。
+訳注：誌面の分母 "1.4" は小数点が中黒でなく下の点。誌面のとおりに置いた。"at. air" は atmospheric air（空気）の略。
 
 ### ¶134　p.170
 
@@ -1644,7 +1646,7 @@ N = 0·4, C = 274°·6 摂氏,
 
 > I have already pointed out (in Article 2. of the First Section) the causes which tend to make the apparent value of the mechanical equivalent of heat, in Mr Joule's experiments, greater than the true value. The differences between the result I have just stated, and those at which he has arrived, do not seem greater than those causes are capable of producing, when combined with the uncertainty of experiments, like those of Mr Joule, on extremely small variations of temperature.
 
-ジュール氏の実験で、熱の力学的当量の見かけの値を真の値より大きくしがちな原因は、すでに（第一節の第 2 条で）指摘した。私がいま述べた結果と、彼が得た結果との違いは、それらの原因が、ジュール氏の実験のような、きわめて小さな温度の変化についての実験の不確かさと合わさって生みうる違いより、大きいとは見えない。
+ジュール氏の実験で、熱の力学的当量の見かけの値を真の値より大きくしがちな原因は、すでに（第 I 節の第 2 条で）指摘した。私がいま述べた結果と、彼が得た結果との違いは、それらの原因が、ジュール氏の実験のような、きわめて小さな温度の変化についての実験の不確かさと合わさって生みうる違いより、大きいとは見えない。
 
 ### ¶136　p.170
 
@@ -2668,7 +2670,7 @@ P<sub>2</sub>=P<sub>3</sub>+<i>f</i> = 平方フィートあたり 648 ポンド
 
 水蒸気 1 ポンドの体積 V<sub>1</sub>=8·7825 立方フィート
 
-したがって P<sub>1</sub> V<sub>1</sub>=1 フィート持ち上げた 63234 ポンド
+したがって P<sub>1</sub> V<sub>1</sub>=63234 ポンドを 1 フィート持ち上げる仕事
 
 P<sub>1</sub>/P<sub>2</sub>=7200/648、したがって
 
@@ -2678,7 +2680,7 @@ P<sub>1</sub>/P<sub>2</sub>=7200/648、したがって
 
 =V<sub>1</sub> (1−<i>c</i>) <i>s</i>=65·886 立方フィート
 
-水蒸気 1 ポンドの効果の総量（1 フィート持ち上げたポンドで）
+水蒸気 1 ポンドの効果の総量（1 ポンドを 1 フィート持ち上げる仕事を単位として）
 
 =P<sub>1</sub> V<sub>1</sub> (7−6<i>s</i><sup>−1/6</sup>−<i>s</i>/21)−P<sub>3</sub> V<sub>1</sub> (1−<i>c</i>) <i>s</i> . . =112004
 
@@ -2686,7 +2688,7 @@ P<sub>1</sub>/P<sub>2</sub>=7200/648、したがって
 
 有用な負荷による抵抗に打ち勝つ、水蒸気 1 ポンドの効果 . . . . . . . . . 107260
 
-これに 62½ を掛けると、蒸発した水 1 立方フィートの効果として（1 フィート持ち上げたポンドで） . . . . . 6,703,750
+これに 62½ を掛けると、蒸発した水 1 立方フィートの効果として（1 ポンドを 1 フィート持ち上げる仕事を単位として） . . . . . 6,703,750
 
 訳注：「··· ···」は「per square foot」をくり返す同上の印と読んだ。62½ は水 1 立方フィートの重さ（ポンド）と読める（推測）。誌面では 107260 の行が右の波括弧で二行をまとめ、112004 と 4744 の下、6,703,750 の下に線がある。lbs. raised one foot は仕事の単位（フィート・ポンド）に当たる。
 
@@ -3194,7 +3196,7 @@ Z と見出しを付けた第三と第四の列は、第 23 条の量
 
 の値を示す。これは、すき間を考えに入れないときの、水蒸気の作用の総量の全体と、全圧での作用との比を表す。第三の列は初めの圧力が 1 気圧から 4 気圧のときに、第四の列は 4 気圧から 8 気圧のときに使う。
 
-訳注：誌面ではこの式は本文の行の中に組まれている。計算すると、第三の列は 1−σ=1/7、第四の列は 1−σ=1/6 の値に当たる（§32 の二つの例と同じ）。
+訳注：誌面ではこの式は本文の行の中に組まれている。計算すると、第三の列は 1−σ=1/7、第四の列は 1−σ=1/6 の値に当たる（第 32 条の二つの例と同じ）。
 
 ### ¶258　p.188
 
@@ -3461,7 +3463,7 @@ P<sub>1</sub> V<sub>1</sub> (Z−<i>c s</i>)−P<sub>3</sub> V<sub>1</sub> (1−
 >
 > A variation of one mètre per second in the velocity of sound at 0° corresponds to a variation of ·0085 in the value of γ.
 
-音速の実験に基づく、大気の γ の値の追加の決定をいくつか挙げる。
+音速の実験に基づく、空気の γ の値の追加の決定をいくつか挙げる。
 
 | 観測者 | T 摂氏 | <i>a</i> メートル毎秒 | γ |
 |---|---|---|---|

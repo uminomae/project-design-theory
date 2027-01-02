@@ -56,7 +56,9 @@ ARROWS = {
     ("proc", "std-lib"): ("260,280 380,280", 320, 272, "middle"), ("proc", "map"): ("230,240 410,128", 314, 180, "end"),
     ("test", "own-lib"): ("800,240 800,128", 810, 190, "start"),
     ("proc", "own-lib"): ("160,240 160,150 770,150 770,128", 320, 144, "middle"),
-    ("log", "std-lib"): ("135,410 135,350 420,350 420,318", 280, 344, "middle")}
+    ("log", "std-lib"): ("135,410 135,350 420,350 420,318", 280, 344, "middle"),
+    ("adapter", "map"): ("450,410 450,365 345,365 345,185 420,185 420,128", 339, 222, "end"),
+    ("adapter", "own-lib"): ("545,410 545,350 660,350 660,218 800,218 800,128", 666, 305, "start")}
 TOP = 10  # 多い順に描く矢の数
 _P = None
 
@@ -72,7 +74,7 @@ def load(repo=REPO):
         os.chdir(cwd)
     else:
         fs = [str(p.relative_to(repo / "pd")) for p in sorted((repo / "pd").rglob("*.html"))]
-    fs = [f for f in fs if (f == "index.html" or f.split("/")[0] in ("reader", "ai-collab", "translations")) and "/archive/" not in f]
+    fs = [f for f in fs if (f == "index.html" or f.split("/")[0] in ("reader", "ai-collab", "joushiki", "translations")) and "/archive/" not in f]
     pages = {}
     for f in fs:
         s = (repo / "pd" / f).read_text(encoding="utf-8")
@@ -337,8 +339,12 @@ def uml_trunk():
 
 def expand(md):
     """印を数・図・一覧に置き換える。印が無ければそのまま返す。"""
+    from markup_en import english  # 英語版の印（-EN）
+    md = english(md, "UMLN", expand)
     if not re.search(r"<!--(C4|UMLN)-", md):
         return md
+    from markup_en import english  # 英語版の印（-EN）
+    md = english(md, "C4", expand)
     P = pages()
 
     def value(m):

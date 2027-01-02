@@ -6,12 +6,13 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 euler-unfolded-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「オイラーの等式が、たたんだもの」のページです（工事中）。目次「複素平面の案内」（reader/complex-plane.html）の入口にあたる独立ページ。背骨は「禅の円と単位円は似ていないか」という問い。はじめ：禅の円（信心銘「圓同太虛」）と、単位円の上の半周を書く等式が似て見える。その円に e が出てくる（c^{iθ} は単位円の上を速さ |ln c| で進み、肩の θ が円の上を左回りに進んだ道のりと同じになるのは底 e だけ）。承の終わりに四元数の見た目の動画（3Blue1Brown の日本語版）を置き、四元数の側が基本で、平面と数直線はその下の段、という立場（pjdhiro の見方で、定理ではない）を示す。本文は「たたむ」を使わず、ステレオ投影・閉じる（∞ を足す）・切り口を取る・二つの向きを使わない・巻きつける（e）・ほどく（log）・入れ替える（1/z）・鏡（1/z̄）・移し合う（ケーリー変換）・省く（等式が書かない部品）と、働きごとに語を一つに決め（数学の正式な語〔立体射影・一点コンパクト化・被覆写像・メビウス変換・関数等式 ほか〕は、語の表と初出だけに並べる）、どの章も「見方」→「数学では」の印で仮説と数学を書き分ける。題の「たたんだもの」は、等式の一行で省かれているものを指す。探索：同じ写し方（ステレオ投影）の三段（円 → 直線・球 → 平面・四元数の球 → 立体）・四元数から平面へ（w と k を使わないと e^{iθ} を掛けるのと同じ回転。e^{kπ} = −1 は平面の一周にあたる・省かれている四つの部品）・0 と ∞ は球の両極・数直線は 0・1・∞・−1 を通る経線の円を北極から写したもの（北極は私の位置、は pjdhiro のたとえ）・e・π・√・0 と ∞ は円の世界を数直線の側で扱うための記号（仮説。e^{x+iθ} は二本のまっすぐな座標を平面に巻きつけ、横の線を円に、縦の線を 0 から ∞ への半直線に送る）・等式は赤道と数直線の経線が交わる点の一つ（−1）・回ることが先にあるのかもしれない（(1 + iπ/n)^n が −1 に近づく）・e の正体に迫る（地球儀・平面・船の地図〔大きさの対数と回った角度の二本の座標〕の三つの世界。e は船の地図と平面のあいだを訳し、地球儀と平面のあいだのステレオ投影には出ない。0 と ∞ の入れ替えは、地球儀では 180 度の回転と赤道の鏡、船の地図では 180 度の回転と上下の鏡。経線の一周〔実数の直線に ∞ を足したもの〕と赤道の一周〔単位円〕は、±1 を通る軸のまわりの 90 度の回転 w = (z − i)/(1 − iz) で移り合い、北極の ∞ は赤道の i に来る。∞ が特別に見えるのは、北極から写す見る位置のほう〔北極は私の位置、は pjdhiro の読み〕。e^x は直線を経線の半分に、e^{iθ} は赤道に移す）。結び：「そもそも禅の円を読んでいた」に戻り、信心銘の「極小同大」「不見邊表」を、0 と ∞ が入れ替えても形の変わらない対等な二つの極（北極は写している私の位置）として読む。そのあいだに、歩数（∞ の側）と一歩（0 の側）を向かい合わせたまま重ねてできる e が立ち、e と無限大は一見すると逆数どうしのように見える（e は ∞ の逆数ではない）。e の役割に六つの問い（何を・どこで・いつ・どうやって・誰と誰のあいだで〔数学〕・なぜ大切か〔見方〕）で答え、単位円はただの円ではないかもしれない、という pjdhiro の見方で回収し、最初の問いに問いの形で戻り、碧巌録第 33 則を経て、e が「自然対数の底」と呼ばれるようになった由来を問う。照らした歴史（ネイピア 1614 の正弦の対数・双曲線の面積〔サン＝ヴァンサン 1647・ド・サラサ 1649〕・「表の」対数と対の「自然の」〔メルカトル 1668〕・オイラー 1748 §138・ヨハン・ベルヌーイ 1702）と、直角を生むのは i で e はその向きへ回る速さを 1 にする目盛、という数学を添え、e は円の平面と直交する軸を扱う道具だったのか、という pjdhiro の問いを開いたまま終える。巻末に exp の説明書（「数学の関数を、man の書き方で読む」を小窓で読む）と、枝の補足（四元数との対比の表と計算・次元）。
+この文書は「オイラーの等式が、たたんだもの」のページです（工事中）。目次「複素平面の目次」（reader/complex-plane.html）の入口にあたる独立ページ。背骨は「禅の円と単位円は似ていないか」という問い。はじめ：禅の円（信心銘「圓同太虛」）と、単位円の上の半周を書く等式が似て見える。その円に e が出てくる（c^{iθ} は単位円の上を速さ |ln c| で進み、肩の θ が円の上を左回りに進んだ道のりと同じになるのは底 e だけ）。承の終わりに四元数の見た目の動画（3Blue1Brown の日本語版）を置き、四元数の側が基本で、平面と数直線はその下の段、という立場（pjdhiro の見方で、定理ではない）を示す。本文は「たたむ」を使わず、ステレオ投影・閉じる（∞ を足す）・切り口を取る・二つの向きを使わない・巻きつける（e）・ほどく（log）・入れ替える（1/z）・鏡（1/z̄）・移し合う（ケーリー変換）・省く（等式が書かない部品）と、働きごとに語を一つに決め（数学の正式な語〔立体射影・一点コンパクト化・被覆写像・メビウス変換・関数等式 ほか〕は、語の表と初出だけに並べる）、どの章も「見方」→「数学では」の印で仮説と数学を書き分ける。題の「たたんだもの」は、等式の一行で省かれているものを指す。探索：同じ写し方（ステレオ投影）の三段（円 → 直線・球 → 平面・四元数の球 → 立体）・四元数から平面へ（w と k を使わないと e^{iθ} を掛けるのと同じ回転。e^{kπ} = −1 は平面の一周にあたる・省かれている四つの部品）・0 と ∞ は球の両極・数直線は 0・1・∞・−1 を通る経線の円を北極から写したもの（北極は私の位置、は pjdhiro のたとえ）・e・π・√・0 と ∞ は円の世界を数直線の側で扱うための記号（仮説。e^{x+iθ} は二本のまっすぐな座標を平面に巻きつけ、横の線を円に、縦の線を 0 から ∞ への半直線に送る）・等式は赤道と数直線の経線が交わる点の一つ（−1）・回ることが先にあるのかもしれない（(1 + iπ/n)^n が −1 に近づく）・e の正体に迫る（地球儀・平面・船の地図〔大きさの対数と回った角度の二本の座標〕の三つの世界。e は船の地図と平面のあいだを訳し、地球儀と平面のあいだのステレオ投影には出ない。0 と ∞ の入れ替えは、地球儀では 180 度の回転と赤道の鏡、船の地図では 180 度の回転と上下の鏡。経線の一周〔実数の直線に ∞ を足したもの〕と赤道の一周〔単位円〕は、±1 を通る軸のまわりの 90 度の回転 w = (z − i)/(1 − iz) で移り合い、北極の ∞ は赤道の i に来る。∞ が特別に見えるのは、北極から写す見る位置のほう〔北極は私の位置、は pjdhiro の読み〕。e^x は直線を経線の半分に、e^{iθ} は赤道に移す）。結び：「そもそも禅の円を読んでいた」に戻り、信心銘の「極小同大」「不見邊表」を、0 と ∞ が入れ替えても形の変わらない対等な二つの極（北極は写している私の位置）として読む。そのあいだに、歩数（∞ の側）と一歩（0 の側）を向かい合わせたまま重ねてできる e が立ち、e と無限大は一見すると逆数どうしのように見える（e は ∞ の逆数ではない）。e の役割に六つの問い（何を・どこで・いつ・どうやって・誰と誰のあいだで〔数学〕・なぜ大切か〔見方〕）で答え、単位円はただの円ではないかもしれない、という pjdhiro の見方で回収し、最初の問いに問いの形で戻り、碧巌録第 33 則を経て、e が「自然対数の底」と呼ばれるようになった由来を問う。照らした歴史（ネイピア 1614 の正弦の対数・双曲線の面積〔サン＝ヴァンサン 1647・ド・サラサ 1649〕・「表の」対数と対の「自然の」〔メルカトル 1668〕・オイラー 1748 §138・ヨハン・ベルヌーイ 1702）と、直角を生むのは i で e はその向きへ回る速さを 1 にする目盛、という数学を添え、e は円の平面と直交する軸を扱う道具だったのか、という pjdhiro の問いを開いたまま終える。巻末に exp の説明書（「数学の関数を、man の書き方につなぐ」を小窓で読む）と、枝の補足（四元数との対比の表と計算・次元）。
   pjdhiro 本人の言葉は「pjdhiro の見方：」「pjdhiro の問い：」で引用。
   文責は Claude。
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="読む：pdInquiry：「禅の円と、オイラーの等式は似ていないか」から「回ることが先にあるのかもしれない」「禅の円に戻る」まで、見方を立てて組み直す／reference：「exp の説明書に、省かれていたものを書き足す」の説明書の形。内側の topic：reference（exp の説明書）">
     <title>オイラーの等式が、たたんだもの | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/euler-unfolded.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/euler-unfolded.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/euler-unfolded-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="禅の円と単位円は似ていないか、という問いから、オイラーの等式 e^{iπ} + 1 = 0 を開く。円の式なのに e が出てくるのは、肩に乗せた数がそのまま円の上を左回りに進んだ道のりになるのが、底が e のときだけだから。平面が基本なのではなく、四元数の側が基本で、平面と数直線はその下の段にある、という見方で並べ直すと、0 と ∞ は球の両極、e・π・√ は円の世界を数直線の側で扱うための記号、等式は単位円（赤道）と数直線を写した経線の円が重なる一点に見えてくる。最後に禅の円に戻る。">
@@ -57,7 +60,7 @@
     <meta name="twitter:title" content="オイラーの等式が、たたんだもの">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-26">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-31">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +80,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/euler-unfolded.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-26",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-31",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "オイラーの等式"}, {"@type": "Thing", "name": "単位円"}, {"@type": "Thing", "name": "禅"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -92,24 +95,28 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="euler-unfolded.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="euler-unfolded-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「オイラーの等式が、たたんだもの」のページです（工事中）。目次「複素平面の案内」（reader/complex-plane.html）の入口にあたる独立ページ。背骨は「禅の円と単位円は似ていないか」という問い。はじめ：禅の円（信心銘「圓同太虛」）と、単位円の上の半周を書く等式が似て見える。その円に e が出てくる（c^{iθ} は単位円の上を速さ |ln c| で進み、肩の θ が円の上を左回りに進んだ道のりと同じになるのは底 e だけ）。承の終わりに四元数の見た目の動画（3Blue1Brown の日本語版）を置き、四元数の側が基本で、平面と数直線はその下の段、という立場（pjdhiro の見方で、定理ではない）を示す。本文は「たたむ」を使わず、ステレオ投影・閉じる（∞ を足す）・切り口を取る・二つの向きを使わない・巻きつける（e）・ほどく（log）・入れ替える（1/z）・鏡（1/z̄）・移し合う（ケーリー変換）・省く（等式が書かない部品）と、働きごとに語を一つに決め（数学の正式な語〔立体射影・一点コンパクト化・被覆写像・メビウス変換・関数等式 ほか〕は、語の表と初出だけに並べる）、どの章も「見方」→「数学では」の印で仮説と数学を書き分ける。題の「たたんだもの」は、等式の一行で省かれているものを指す。探索：同じ写し方（ステレオ投影）の三段（円 → 直線・球 → 平面・四元数の球 → 立体）・四元数から平面へ（w と k を使わないと e^{iθ} を掛けるのと同じ回転。e^{kπ} = −1 は平面の一周にあたる・省かれている四つの部品）・0 と ∞ は球の両極・数直線は 0・1・∞・−1 を通る経線の円を北極から写したもの（北極は私の位置、は pjdhiro のたとえ）・e・π・√・0 と ∞ は円の世界を数直線の側で扱うための記号（仮説。e^{x+iθ} は二本のまっすぐな座標を平面に巻きつけ、横の線を円に、縦の線を 0 から ∞ への半直線に送る）・等式は赤道と数直線の経線が交わる点の一つ（−1）・回ることが先にあるのかもしれない（(1 + iπ/n)^n が −1 に近づく）・e の正体に迫る（地球儀・平面・船の地図〔大きさの対数と回った角度の二本の座標〕の三つの世界。e は船の地図と平面のあいだを訳し、地球儀と平面のあいだのステレオ投影には出ない。0 と ∞ の入れ替えは、地球儀では 180 度の回転と赤道の鏡、船の地図では 180 度の回転と上下の鏡。経線の一周〔実数の直線に ∞ を足したもの〕と赤道の一周〔単位円〕は、±1 を通る軸のまわりの 90 度の回転 w = (z − i)/(1 − iz) で移り合い、北極の ∞ は赤道の i に来る。∞ が特別に見えるのは、北極から写す見る位置のほう〔北極は私の位置、は pjdhiro の読み〕。e^x は直線を経線の半分に、e^{iθ} は赤道に移す）。結び：「そもそも禅の円を読んでいた」に戻り、信心銘の「極小同大」「不見邊表」を、0 と ∞ が入れ替えても形の変わらない対等な二つの極（北極は写している私の位置）として読む。そのあいだに、歩数（∞ の側）と一歩（0 の側）を向かい合わせたまま重ねてできる e が立ち、e と無限大は一見すると逆数どうしのように見える（e は ∞ の逆数ではない）。e の役割に六つの問い（何を・どこで・いつ・どうやって・誰と誰のあいだで〔数学〕・なぜ大切か〔見方〕）で答え、単位円はただの円ではないかもしれない、という pjdhiro の見方で回収し、最初の問いに問いの形で戻り、碧巌録第 33 則を経て、e が「自然対数の底」と呼ばれるようになった由来を問う。照らした歴史（ネイピア 1614 の正弦の対数・双曲線の面積〔サン＝ヴァンサン 1647・ド・サラサ 1649〕・「表の」対数と対の「自然の」〔メルカトル 1668〕・オイラー 1748 §138・ヨハン・ベルヌーイ 1702）と、直角を生むのは i で e はその向きへ回る速さを 1 にする目盛、という数学を添え、e は円の平面と直交する軸を扱う道具だったのか、という pjdhiro の問いを開いたまま終える。巻末に exp の説明書（「数学の関数を、man の書き方で読む」を小窓で読む）と、枝の補足（四元数との対比の表と計算・次元）。</p>
+        <p>これは「オイラーの等式が、たたんだもの」のページです（工事中）。目次「複素平面の目次」（reader/complex-plane.html）の入口にあたる独立ページ。背骨は「禅の円と単位円は似ていないか」という問い。はじめ：禅の円（信心銘「圓同太虛」）と、単位円の上の半周を書く等式が似て見える。その円に e が出てくる（c^{iθ} は単位円の上を速さ |ln c| で進み、肩の θ が円の上を左回りに進んだ道のりと同じになるのは底 e だけ）。承の終わりに四元数の見た目の動画（3Blue1Brown の日本語版）を置き、四元数の側が基本で、平面と数直線はその下の段、という立場（pjdhiro の見方で、定理ではない）を示す。本文は「たたむ」を使わず、ステレオ投影・閉じる（∞ を足す）・切り口を取る・二つの向きを使わない・巻きつける（e）・ほどく（log）・入れ替える（1/z）・鏡（1/z̄）・移し合う（ケーリー変換）・省く（等式が書かない部品）と、働きごとに語を一つに決め（数学の正式な語〔立体射影・一点コンパクト化・被覆写像・メビウス変換・関数等式 ほか〕は、語の表と初出だけに並べる）、どの章も「見方」→「数学では」の印で仮説と数学を書き分ける。題の「たたんだもの」は、等式の一行で省かれているものを指す。探索：同じ写し方（ステレオ投影）の三段（円 → 直線・球 → 平面・四元数の球 → 立体）・四元数から平面へ（w と k を使わないと e^{iθ} を掛けるのと同じ回転。e^{kπ} = −1 は平面の一周にあたる・省かれている四つの部品）・0 と ∞ は球の両極・数直線は 0・1・∞・−1 を通る経線の円を北極から写したもの（北極は私の位置、は pjdhiro のたとえ）・e・π・√・0 と ∞ は円の世界を数直線の側で扱うための記号（仮説。e^{x+iθ} は二本のまっすぐな座標を平面に巻きつけ、横の線を円に、縦の線を 0 から ∞ への半直線に送る）・等式は赤道と数直線の経線が交わる点の一つ（−1）・回ることが先にあるのかもしれない（(1 + iπ/n)^n が −1 に近づく）・e の正体に迫る（地球儀・平面・船の地図〔大きさの対数と回った角度の二本の座標〕の三つの世界。e は船の地図と平面のあいだを訳し、地球儀と平面のあいだのステレオ投影には出ない。0 と ∞ の入れ替えは、地球儀では 180 度の回転と赤道の鏡、船の地図では 180 度の回転と上下の鏡。経線の一周〔実数の直線に ∞ を足したもの〕と赤道の一周〔単位円〕は、±1 を通る軸のまわりの 90 度の回転 w = (z − i)/(1 − iz) で移り合い、北極の ∞ は赤道の i に来る。∞ が特別に見えるのは、北極から写す見る位置のほう〔北極は私の位置、は pjdhiro の読み〕。e^x は直線を経線の半分に、e^{iθ} は赤道に移す）。結び：「そもそも禅の円を読んでいた」に戻り、信心銘の「極小同大」「不見邊表」を、0 と ∞ が入れ替えても形の変わらない対等な二つの極（北極は写している私の位置）として読む。そのあいだに、歩数（∞ の側）と一歩（0 の側）を向かい合わせたまま重ねてできる e が立ち、e と無限大は一見すると逆数どうしのように見える（e は ∞ の逆数ではない）。e の役割に六つの問い（何を・どこで・いつ・どうやって・誰と誰のあいだで〔数学〕・なぜ大切か〔見方〕）で答え、単位円はただの円ではないかもしれない、という pjdhiro の見方で回収し、最初の問いに問いの形で戻り、碧巌録第 33 則を経て、e が「自然対数の底」と呼ばれるようになった由来を問う。照らした歴史（ネイピア 1614 の正弦の対数・双曲線の面積〔サン＝ヴァンサン 1647・ド・サラサ 1649〕・「表の」対数と対の「自然の」〔メルカトル 1668〕・オイラー 1748 §138・ヨハン・ベルヌーイ 1702）と、直角を生むのは i で e はその向きへ回る速さを 1 にする目盛、という数学を添え、e は円の平面と直交する軸を扱う道具だったのか、という pjdhiro の問いを開いたまま終える。巻末に exp の説明書（「数学の関数を、man の書き方につなぐ」を小窓で読む）と、枝の補足（四元数との対比の表と計算・次元）。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-31<br>
                 最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-04・<a href="https://github.com/uminomae/project-design-theory/blob/0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0/pd/knowledge/research/euler-unfolded/READER-euler-unfolded.md">ver. 1.044</a>／差分だけ：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/compare/0c8cc06c3bac...13860dd2c62a">ver. 1.044→1.053 の変わった所</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/euler-unfolded/READER-euler-unfolded.md">GitHub の原稿</a><br>
                 注記：<b>探索中のノートです。</b>
             </div>
             <header class="reader-hero">
-                <h1>オイラーの等式が、たたんだもの <span class="reader-version" data-reader-version="1.081" title="版。直すたびに 0.001 上がります">ver. 1.081</span></h1>
+                <h1>オイラーの等式が、たたんだもの <span class="reader-version" data-reader-version="1.082" title="版。直すたびに 0.001 上がります">ver. 1.082</span></h1>
                 <p class="reader-subtitle">禅の円と、単位円は似ていないか</p>
             </header>
             <article class="reader-article prose-block">
@@ -121,6 +128,7 @@
 <p>同じ道筋を、高校で習う数学の言葉で一段に一つのことずつ追う版は、「<a href="zen-circle-hs.html">禅の円を、高校の数学で読む</a>」にあります。</p>
 </div>
 
+<figure class="reader-og"><img src="../assets/ogp/euler-unfolded.png" width="1200" height="630" alt="「オイラーの等式が、たたんだもの」。等高線の一か所を、拡大して見る図" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p>始まりは、禅の円とオイラーの等式が似て見える、という pjdhiro の感じです。その円に e が出てくることに驚いたところから、なぜ e が単位円の世界でこれほど働くのかを探していきます。探す足場は、四元数の側を基本に置き、平面と数直線をその下の段と見る、という pjdhiro の見方です。</p>
@@ -137,8 +145,8 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
 <li>クラス：「オイラーの等式がたたんだもの」</li>
-<li>性質（属性）：「何か」「式の読み方」「等式の見方」「省かれているもの」「e の働き」</li>
-<li>つながり（関連）：「美」「オイラーの式」「回転の掛け算」「起業家の漸化式」</li>
+<li>性質（属性）：「定義」「式の読み方」「等式の見方」「省かれているもの」「e の働き」「掛け算としての見え方」</li>
+<li>つながり（関連）：「回転の掛け算」</li>
 <li>制約：「「回ることが先にある」を、対数と e の歴史の順と読まない」「e を、地球儀の両極そのものや、ステレオ投影そのものと読まない」「0 と ∞ を、同じ場所と読まない」「e を、∞ の逆数と読まない」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
@@ -148,68 +156,55 @@
 <p class="fig-title"><b>オイラーの等式がたたんだもののクラス図</b> <a class="info-i" href="#fig-euler-unfolded-definition-props" aria-label="オイラーの等式がたたんだもののクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-euler-unfolded-definition" data-zoom data-zoom-title="オイラーの等式がたたんだもののクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="オイラーの等式がたたんだもののクラス。性質は、何か（等式の一行が書かずに済ませているもの）・式の読み方・等式の見方（回る世界と数直線の世界の、二つの輪が重なる一点を名指す）・省かれているもの・e の働き（船の地図と平面のあいだを訳す数）。美・オイラーの式・回転の掛け算・起業家の漸化式へ関連の線。制約は、e を ∞ の逆数と読まない・0 と ∞ を同じ場所と読まない、など四つ。">
-<rect width="1440" height="720" fill="#ffffff"/>
-<rect x="593.9" y="110" width="492.2" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 848" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「オイラーの等式がたたんだもの」のクラスがあります。性質は、「定義」（等式の一行が書かずに済ませるもの）、「式の読み方」（e の iθ 乗を掛けると θ 回る）、「等式の見方」（二つの輪が重なる一点を名指す）、「省かれているもの」（一点の後ろの球と、四つの部品）、「e の働き」（船の地図と平面のあいだを訳す数）、「掛け算としての見え方」（−1 から i へ、回転の掛け算）です。つながりの線が、「回転の掛け算」（−1 から i へ、回る掛け算）へ伸びます。読み違えを止める四つの制約の注があります：「「回ることが先にある」を、対数と e の歴史の順と読まない」「e を、地球儀の両極そのものや、ステレオ投影そのものと読まない」「0 と ∞ を、同じ場所と読まない」「e を、∞ の逆数と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="848" fill="#ffffff"/>
+<rect x="578.7" y="110" width="522.5999999999999" height="486" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">オイラーの等式がたたんだもの</text>
-<rect x="593.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="668.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="668.9" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="668.9,70 668.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M660.9,94.0 L668.9,110 L676.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="678.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="593.9" y1="178" x2="1086.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="611.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">何か = 等式の一行が書かずに済ませるもの</text>
+<rect x="578.7" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="653.7" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="653.7" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="653.7,70 653.7,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M645.7,94.0 L653.7,110 L661.7,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="663.7" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="578.7" y1="178" x2="1101.3" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="580.2" y="524" width="519.5999999999999" height="34.5" fill="#fff1c2"/>
+<text x="596.7" y="548" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="580.2" y="560" width="519.5999999999999" height="34.5" fill="#fff1c2"/>
+<text x="596.7" y="584" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
+<text x="596.7" y="219" font-size="19" text-anchor="start" fill="#0f172a">定義 = 等式の一行が書かずに済ませるもの</text>
 <a class="uml-link" href="#禅の円とオイラーの等式は似ていないか" aria-label="性質「式の読み方」の章へ"><title>性質「式の読み方」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="241" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">式の読み方 = e の iθ 乗を掛けると θ 回る</text>
+<rect class="uml-link__hit" x="584.7" y="241" width="510.5999999999999" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="596.7" y="275" font-size="19" text-anchor="start" fill="#0f172a">式の読み方 = e の iθ 乗を掛けると θ 回る</text>
 </a>
 <a class="uml-link" href="#オイラーの等式を二つの輪が重なる一点と見る" aria-label="性質「等式の見方」の章へ"><title>性質「等式の見方」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="297" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">等式の見方 = 二つの輪が重なる一点を名指す</text>
+<rect class="uml-link__hit" x="584.7" y="297" width="510.5999999999999" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="596.7" y="331" font-size="19" text-anchor="start" fill="#0f172a">等式の見方 = 二つの輪が重なる一点を名指す</text>
 </a>
 <a class="uml-link" href="#オイラーの等式を二つの輪が重なる一点と見る" aria-label="性質「省かれているもの」の章へ"><title>性質「省かれているもの」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="353" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">省かれているもの = 一点の後ろの球と、四つの部品</text>
+<rect class="uml-link__hit" x="584.7" y="353" width="510.5999999999999" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="596.7" y="387" font-size="19" text-anchor="start" fill="#0f172a">省かれているもの = 一点の後ろの球と、四つの部品</text>
 </a>
 <a class="uml-link" href="#e-は船の地図と平面のあいだを訳す" aria-label="性質「e の働き」の章へ"><title>性質「e の働き」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="409" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="443" font-size="19" text-anchor="start" fill="#0f172a">e の働き = 船の地図と平面のあいだを訳す数</text>
+<rect class="uml-link__hit" x="584.7" y="409" width="510.5999999999999" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="596.7" y="443" font-size="19" text-anchor="start" fill="#0f172a">e の働き = 船の地図と平面のあいだを訳す数</text>
 </a>
-<a class="uml-link" href="beauty.html" aria-label="美のページへ"><title>美のページへ</title>
+<a class="uml-link" href="#このあとに読むもの" aria-label="性質「掛け算としての見え方」の章へ"><title>性質「掛け算としての見え方」の章へ</title>
+<rect class="uml-link__hit" x="584.7" y="465" width="510.5999999999999" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="596.7" y="499" font-size="19" text-anchor="start" fill="#0f172a">掛け算としての見え方 = −1 から i へ、回転の掛け算</text>
+</a>
+<line x1="578.7" y1="560" x2="1101.3" y2="560" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="rotation-multiplication.html" aria-label="回転の掛け算のページへ"><title>回転の掛け算のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">美</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="12" text-anchor="start" fill="#334155">数学者が、いちばん美しいと呼んできた式</text>
-<polyline points="230,66.0 476,66.0 593.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="euler-formula.html" aria-label="オイラーの式のページへ"><title>オイラーの式のページへ</title>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">オイラーの式</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="143.0" font-size="14" text-anchor="start" fill="#334155">円の上を回る点と、等式の五つの数</text>
-<polyline points="230,150.0 476,150.0 593.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="rotation-multiplication.html" aria-label="回転の掛け算のページへ"><title>回転の掛け算のページへ</title>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
-<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">−1 から i へ、回る掛け算</text>
-<polyline points="230,234.0 476,234.0 593.9,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="julia-potential.html" aria-label="起業家の漸化式のページへ"><title>起業家の漸化式のページへ</title>
-<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
-<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="296.0" font-size="13" text-anchor="start" fill="#334155">円が真理のように扱われる話（円の</text>
-<text x="238" y="311.0" font-size="13" text-anchor="start" fill="#334155">雲）につながる</text>
-<polyline points="230,318.0 476,318.0 593.9,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<path class="uml-link__edge" d="M20 548H1408L1420 560V700H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 548V560H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="582" font-size="17" text-anchor="start" fill="#0f172a">{「回ることが先にある」を、対数と e の歴史の順と読まない}</text>
-<text x="36" y="614" font-size="17" text-anchor="start" fill="#0f172a">{e を、地球儀の両極そのものや、ステレオ投影そのものと読まない}</text>
-<text x="36" y="646" font-size="17" text-anchor="start" fill="#0f172a">{0 と ∞ を、同じ場所と読まない}</text>
-<text x="36" y="678" font-size="17" text-anchor="start" fill="#0f172a">{e を、∞ の逆数と読まない}</text>
-<polyline points="1086.1,448 1432,448 1432,624.0 1420,624.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">−1 から i へ、回る掛け算</text>
+<polyline points="230,66.0 476,66.0 578.7,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path class="uml-link__edge" d="M20 676H1408L1420 688V828H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 676V688H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="710" font-size="17" text-anchor="start" fill="#0f172a">{「回ることが先にある」を、対数と e の歴史の順と読まない}</text>
+<text x="36" y="742" font-size="17" text-anchor="start" fill="#0f172a">{e を、地球儀の両極そのものや、ステレオ投影そのものと読まない}</text>
+<text x="36" y="774" font-size="17" text-anchor="start" fill="#0f172a">{0 と ∞ を、同じ場所と読まない}</text>
+<text x="36" y="806" font-size="17" text-anchor="start" fill="#0f172a">{e を、∞ の逆数と読まない}</text>
+<polyline points="1101.3,576 1432,576 1432,752.0 1420,752.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>オイラーの等式がたたんだものを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -335,7 +330,9 @@
 <p>e と聞いて思い浮かぶのは、2.718… という数、自然対数の底、指数や対数の計算を足し算で扱えるようにしてくれる便利な数、くらいではないでしょうか。指数の曲がった線を、まっすぐな線にして扱うときに出てくる数、という覚え方もあります。教科書でも、利息の計算から出てくる数として習うことがあります（下の寄り道）。</p>
 <p>けれども、その覚え方からは、e が 2 や 10 より特別な理由は見えてきません。</p>
 <p><span class="step-mark step-mark--math">数学では</span>対数を使えば、底が 2 でも 10 でも、掛け算は足し算になり、指数の曲線は、目盛りを対数にしたグラフでまっすぐな線になります。この働きだけなら、底は e でなくてもかまいません。</p>
-<p>単位円の上では、この同じ働きが、回転を重ねることを、角度を足すことに替える形で出てきます。e<sup>iα</sup> と e<sup>iβ</sup> を掛けると、e<sup>i(α+β)</sup> です。e<sup>iθ</sup> は、半径 1 の円の上を、1 から左回りに速さ 1 で進みます。θ がそのまま、円の上を歩いた道のりになります。底をほかの正の数 c に替えても、c<sup>iθ</sup> は同じ円の上を進みます。ただし、速さは |ln c| になります。2 ならおよそ 0.69、4 ならおよそ 1.39 です。肩の θ と、円の上を左回りに進んだ道のりがぴったり同じになるのは、底が e のときだけです（1/e なら、速さは 1 でも逆回りです）。足し算になるのはどの底でも同じで、足す角度が、そのまま歩いた道のりになるのは e だけ、ということです。</p>
+<p>単位円の上では、この同じ働きが、回転を重ねることを、角度を足すことに替える形で出てきます。e<sup>iα</sup> と e<sup>iβ</sup> を掛けると、e<sup>i(α+β)</sup> です。e<sup>iθ</sup> は、半径 1 の円の上を、1 から左回りに速さ 1 で進みます。θ がそのまま、円の上を歩いた道のりになります。</p>
+<p>底をほかの正の数 c に替えても、c<sup>iθ</sup> は同じ円の上を進みます。ただし、速さは |ln c| になります。2 ならおよそ 0.69、4 ならおよそ 1.39 です。</p>
+<p>肩の θ と、円の上を左回りに進んだ道のりがぴったり同じになるのは、底が e のときだけです（1/e なら、速さは 1 でも逆回りです）。足し算になるのはどの底でも同じで、足す角度が、そのまま歩いた道のりになるのは e だけ、ということです。</p>
 <p><span class="step-mark">見方</span>e が 2 や 10 より特別に見えない理由と、単位円で e が大活躍する理由は、ちょうど裏表になっています。底を選ばないのは、掛け算を足し算にする働きで、e だけが持っているのは、その足し算を、円の上の道のりにそろえる働きです。ここに、驚きがあります。</p>
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="1 でないどの底 c でも、ciθ は半径 1 の円の上を回る"><div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0.5rem 1.5rem"><svg viewBox="0 0 230 230" xmlns="http://www.w3.org/2000/svg" role="img" class="fig-w17" aria-label="半径 1 の円の四分の一。1 から左回りに、三つの点が進んでいる。θ = 1 のとき、底が 2 の点は道のり 0.69、底が e の点は道のり 1、底が 4 の点は道のり 1.39 の所にいる。"><g font-size="12"><line x1="58" y1="168" x2="206" y2="168" stroke="var(--mid)" stroke-width="1"/><line x1="64" y1="174" x2="64" y2="38" stroke="var(--mid)" stroke-width="1"/><path d="M176.0,168.0 L176.0,165.1 L175.8,162.1 L175.7,159.2 L175.4,156.3 L175.0,153.4 L174.6,150.5 L174.1,147.6 L173.6,144.7 L172.9,141.9 L172.2,139.0 L171.4,136.2 L170.5,133.4 L169.6,130.6 L168.6,127.9 L167.5,125.1 L166.3,122.4 L165.1,119.8 L163.8,117.2 L162.4,114.6 L161.0,112.0 L159.5,109.5 L157.9,107.0 L156.3,104.6 L154.6,102.2 L152.9,99.8 L151.0,97.5 L149.2,95.3 L147.2,93.1 L145.2,90.9 L143.2,88.8 L141.1,86.8 L138.9,84.8 L136.7,82.8 L134.5,81.0 L132.2,79.1 L129.8,77.4 L127.4,75.7 L125.0,74.1 L122.5,72.5 L120.0,71.0 L117.4,69.6 L114.8,68.2 L112.2,66.9 L109.6,65.7 L106.9,64.5 L104.1,63.4 L101.4,62.4 L98.6,61.5 L95.8,60.6 L93.0,59.8 L90.1,59.1 L87.3,58.4 L84.4,57.9 L81.5,57.4 L78.6,57.0 L75.7,56.6 L72.8,56.3 L69.9,56.2 L66.9,56.0 L64.0,56.0" fill="none" stroke="var(--mute)" stroke-width="1.2"/><path d="M184.0,168.0 L184.0,165.9 L183.9,163.8 L183.8,161.8 L183.7,159.7 L183.5,157.6 L183.4,155.5 L183.1,153.5 L182.8,151.4 L182.5,149.4 L182.2,147.3 L181.8,145.3 L181.4,143.2 L181.0,141.2 L180.5,139.2 L180.0,137.2 L179.4,135.2 L178.8,133.2 L178.2,131.2 L177.6,129.2 L176.9,127.2 L176.1,125.3 L175.4,123.4 L174.6,121.4 L173.8,119.5 L172.9,117.6 L172.0,115.7 L171.1,113.9 L170.1,112.0 L169.2,110.2 L168.1,108.4 L167.1,106.6 L166.0,104.8 L164.9,103.1 L163.8,101.3 L162.6,99.6 L161.4,97.9 L160.2,96.2 L158.9,94.6 L157.6,92.9 L156.3,91.3" fill="none" stroke="var(--navy)" stroke-width="1.6"/><line x1="64" y1="168" x2="150.2" y2="96.4" stroke="var(--navy)" stroke-width="0.9" stroke-dasharray="3 3"/><circle cx="150.2" cy="96.4" r="3.8" fill="var(--navy)"/><text x="131.7" y="115.8" fill="var(--navy)" font-size="13" text-anchor="middle" stroke="var(--white)" stroke-width="3" paint-order="stroke">2<tspan baseline-shift="super" font-size="8">i</tspan></text><path d="M193.0,168.0 L193.0,164.8 L192.8,161.6 L192.6,158.3 L192.4,155.1 L192.0,151.9 L191.6,148.7 L191.0,145.5 L190.4,142.4 L189.7,139.2 L189.0,136.1 L188.2,133.0 L187.2,129.9 L186.2,126.8 L185.2,123.8 L184.0,120.8 L182.8,117.8 L181.5,114.8 L180.2,111.9 L178.7,109.0 L177.2,106.2 L175.6,103.3 L174.0,100.6 L172.3,97.8 L170.5,95.2 L168.6,92.5 L166.7,89.9 L164.7,87.4 L162.7,84.9 L160.6,82.5 L158.4,80.1 L156.2,77.7 L153.9,75.5 L151.5,73.2 L149.1,71.1 L146.7,69.0 L144.2,67.0 L141.6,65.0 L139.0,63.1 L136.4,61.2 L133.7,59.5" fill="none" stroke="var(--gold)" stroke-width="2.2"/><line x1="64" y1="168" x2="124.5" y2="73.8" stroke="var(--gold)" stroke-width="0.9" stroke-dasharray="3 3"/><circle cx="124.5" cy="73.8" r="3.8" fill="var(--gold)"/><text x="111.5" y="98.0" fill="var(--gold)" font-size="13" text-anchor="middle" stroke="var(--white)" stroke-width="3" paint-order="stroke">e<tspan baseline-shift="super" font-size="8">i</tspan></text><path d="M202.0,168.0 L201.9,163.2 L201.7,158.4 L201.3,153.7 L200.7,148.9 L199.9,144.2 L199.0,139.5 L198.0,134.8 L196.7,130.2 L195.3,125.7 L193.8,121.1 L192.1,116.7 L190.2,112.2 L188.2,107.9 L186.1,103.6 L183.8,99.4 L181.3,95.3 L178.7,91.3 L176.0,87.4 L173.1,83.6 L170.2,79.8 L167.0,76.2 L163.8,72.7 L160.4,69.3 L157.0,66.0 L153.4,62.8 L149.7,59.8 L145.9,56.9 L142.0,54.1 L138.0,51.5 L133.9,49.0 L129.7,46.7 L125.5,44.5 L121.2,42.4 L116.8,40.5 L112.3,38.7 L107.8,37.1 L103.3,35.7 L98.7,34.4 L94.0,33.3 L89.3,32.3" fill="none" stroke="var(--coral)" stroke-width="1.6"/><line x1="64" y1="168" x2="84.5" y2="57.9" stroke="var(--coral)" stroke-width="0.9" stroke-dasharray="3 3"/><circle cx="84.5" cy="57.9" r="3.8" fill="var(--coral)"/><text x="80.1" y="85.5" fill="var(--coral)" font-size="13" text-anchor="middle" stroke="var(--white)" stroke-width="3" paint-order="stroke">4<tspan baseline-shift="super" font-size="8">i</tspan></text><circle cx="176" cy="168" r="3.6" fill="var(--ink)"/><text x="182.0" y="184.0" fill="var(--ink)" font-size="12">1</text><text x="69.0" y="184.0" fill="var(--ink)" font-size="12">0</text><text x="10.0" y="204.0" fill="var(--ink)" font-size="11.5">θ = 1 のとき、円の上で進んだ道のり</text><text x="10.0" y="221.0" fill="var(--ink)" font-size="11.5">2 は 0.69、e は 1（θ と同じ）、4 は 1.39</text></g></svg></div><div class="fig-note"><span style="color:var(--gold)">●</span> e<sup>iθ</sup>：道のりが肩の θ と同じ（速さ 1）<br><span style="color:var(--navy)">●</span> 2<sup>iθ</sup>：速さ ln 2 ≈ 0.69<br><span style="color:var(--coral)">●</span> 4<sup>iθ</sup>：速さ ln 4 ≈ 1.39</div><figcaption>1 でないどの底 c でも、c<sup>iθ</sup> は半径 1 の円の上を回る。肩の θ と、円の上を左回りに進んだ道のりがぴったり同じになるのは、底が e のときだけ</figcaption></figure>
 
@@ -516,7 +513,8 @@ console.log(&quot;s = −2 → w =&quot;, show(w([-2, 0])), &quot;／ s = 3 → 
 <p><strong>pjdhiro の見方：</strong>ゼロと無限大は、√ や e や π のように、次元を落とすための道具なのかもしれませんね。</p>
 </blockquote>
 <p><span class="step-mark">見方</span>二つのカードの「二次元を一次元にする」「次元を落とす」を、このページは、記号ごとに違う働きをまとめて呼んだもの、と読みます。このページの語では、√ は角度を半分にし、e はまっすぐな座標を円に巻きつけ、log はそれをほどきます。0 と ∞ は、球の南極と北極を、大きさの両はしとして数直線の側で呼ぶ名前です。章「<a href="#eo-zero">0 と ∞ を、球の両極に置く</a>」のカードの「数直線に次元を落とす、ステレオ投影のような」も、同じように、ステレオ投影・巻きつける・ほどく、の組をまとめて呼んだもの、と読みます。</p>
-<p><a id="eo-axes"></a><span class="step-mark step-mark--math">数学では</span>e の巻きつけ方を、一枚の絵にします。e<sup>x + iθ</sup> の大きさは e<sup>x</sup>、向きは θ です。下の絵の一枚目は、まっすぐな座標で、横に回った角度 θ、縦に大きさの対数 x を取ります（ふつうの複素平面の描き方とは、縦と横が入れ替わります。航海の地図で使われてきたメルカトル図法の縦の座標と同じ式になるので、このページでは、この座標を船の地図と呼びます）。e で巻きつけると、二枚目の平面になります。もとになるのは数直線一本ではなく、横と縦の二本のまっすぐな座標で、二つの数の組を、平面の一点にします。三段のステレオ投影とどう違うかは、章「<a href="#eo-worlds">e の正体に迫る：地球儀・平面・船の地図の、三つの世界</a>」で見ます。</p>
+<p><a id="eo-axes"></a><span class="step-mark step-mark--math">数学では</span>e の巻きつけ方を、一枚の絵にします。e<sup>x + iθ</sup> の大きさは e<sup>x</sup>、向きは θ です。下の絵の一枚目は、まっすぐな座標で、横に回った角度 θ、縦に大きさの対数 x を取ります（ふつうの複素平面の描き方とは、縦と横が入れ替わります。航海の地図で使われてきたメルカトル図法の縦の座標と同じ式になるので、このページでは、この座標を船の地図と呼びます）。</p>
+<p>e で巻きつけると、二枚目の平面になります。もとになるのは数直線一本ではなく、横と縦の二本のまっすぐな座標で、二つの数の組を、平面の一点にします。三段のステレオ投影とどう違うかは、章「<a href="#eo-worlds">e の正体に迫る：地球儀・平面・船の地図の、三つの世界</a>」で見ます。</p>
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="ex+iθ は、まっすぐな座標を平面に巻きつける"><div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0.5rem 1.5rem"><svg viewBox="0 0 190 212" xmlns="http://www.w3.org/2000/svg" role="img" class="fig-w12" aria-label="長方形の座標。横は角度 θ で −π から π、縦は x で −0.7、0、0.7 の横の線が引いてある。x = 0 の線は太い金色、上の線は赤、下の線は紺。縦の線は灰色。"><g font-size="12"><line x1="26.0" y1="172.2" x2="26.0" y2="39.8" stroke="var(--mute)" stroke-width="0.9"/><line x1="63.5" y1="172.2" x2="63.5" y2="39.8" stroke="var(--mute)" stroke-width="0.9"/><line x1="101.0" y1="172.2" x2="101.0" y2="39.8" stroke="var(--mute)" stroke-width="0.9"/><line x1="138.5" y1="172.2" x2="138.5" y2="39.8" stroke="var(--mute)" stroke-width="0.9"/><line x1="176.0" y1="172.2" x2="176.0" y2="39.8" stroke="var(--mute)" stroke-width="0.9"/><line x1="26.0" y1="150.1" x2="176.0" y2="150.1" stroke="var(--navy)" stroke-width="1.6"/><line x1="26.0" y1="106.0" x2="176.0" y2="106.0" stroke="var(--gold)" stroke-width="2.6"/><line x1="26.0" y1="61.9" x2="176.0" y2="61.9" stroke="var(--coral)" stroke-width="1.6"/><text x="26.0" y="187.2" fill="var(--ink)" font-size="11" text-anchor="middle">−π</text><text x="101.0" y="187.2" fill="var(--ink)" font-size="11" text-anchor="middle">0</text><text x="176.0" y="187.2" fill="var(--ink)" font-size="11" text-anchor="middle">π</text><text x="101.0" y="206.0" fill="var(--mid)" font-size="11" text-anchor="middle">横：回った角度 θ</text><text x="22.0" y="65.9" fill="var(--ink)" font-size="10.5" text-anchor="end">0.7</text><text x="22.0" y="110.0" fill="var(--ink)" font-size="10.5" text-anchor="end">0</text><text x="22.0" y="154.1" fill="var(--ink)" font-size="10.5" text-anchor="end">−0.7</text><text x="4.0" y="24.0" fill="var(--mid)" font-size="11">縦：大きさの対数 x</text></g></svg><div style="align-self:center;text-align:center;font-size:0.8rem;color:var(--mid);line-height:1.5">→<br>e で巻きつける<br>←<br>log でほどく</div><svg viewBox="0 0 200 212" xmlns="http://www.w3.org/2000/svg" role="img" class="fig-w12-5" aria-label="平面の上に、半径およそ 0.5、1、およそ 2 の三つの同心円と、真ん中の 0 から四方へのびる灰色の線。半径 1 の円は太い金色。真ん中の 0 は白抜きの点。"><g font-size="12"><line x1="100" y1="104" x2="100.0" y2="202.8" stroke="var(--mute)" stroke-width="0.9"/><line x1="100" y1="104" x2="198.8" y2="104.0" stroke="var(--mute)" stroke-width="0.9"/><line x1="100" y1="104" x2="100.0" y2="5.2" stroke="var(--mute)" stroke-width="0.9"/><line x1="100" y1="104" x2="1.2" y2="104.0" stroke="var(--mute)" stroke-width="0.9"/><circle cx="100" cy="104" r="18.9" fill="none" stroke="var(--navy)" stroke-width="1.6"/><circle cx="100" cy="104" r="38.0" fill="none" stroke="var(--gold)" stroke-width="2.6"/><circle cx="100" cy="104" r="76.5" fill="none" stroke="var(--coral)" stroke-width="1.6"/><circle cx="100" cy="104" r="3.4" fill="var(--white)" stroke="var(--ink)" stroke-width="1.3"/><text x="106.0" y="119.0" fill="var(--ink)" font-size="12" stroke="var(--white)" stroke-width="3" paint-order="stroke">0</text><text x="142.0" y="99.0" fill="var(--gold)" font-size="12" stroke="var(--white)" stroke-width="3" paint-order="stroke">1</text><text x="100.0" y="14.0" fill="var(--ink)" font-size="13" text-anchor="middle">平面（e<tspan baseline-shift="super" font-size="8">x+iθ</tspan>）</text><text x="100.0" y="192.0" fill="var(--mid)" font-size="11" text-anchor="middle">横の線は円に</text><text x="100.0" y="207.0" fill="var(--mid)" font-size="11" text-anchor="middle">縦の線は 0 から ∞ への半直線に</text></g></svg></div><div class="fig-note"><span style="color:var(--gold)">●</span> x = 0 の横の線 ＝ 半径 1 の円（単位円）<br><span style="color:var(--coral)">●</span> x = 0.7 → 半径 e<sup>0.7</sup> ≈ 2.01 の円<br><span style="color:var(--navy)">●</span> x = −0.7 → 半径 e<sup>−0.7</sup> ≈ 0.50 の円</div><figcaption>e<sup>x+iθ</sup> は、まっすぐな座標を平面に巻きつける。角度 θ を動かす横の線は円に何周も巻きつき、大きさの x を動かす縦の線は 0 から ∞ への半直線になる。0 の点は白抜きで、どの x からも着かない</figcaption></figure>
 
 <p>横の線は、円に何周も巻きつきます。横は 2π ごとに同じ所を指すからです。x = 0 の横の線が、ちょうど単位円です。縦の線は、0 から ∞ へのびる半直線になります。下へ行くほど 0（南極）に、上へ行くほど ∞（北極）に近づきます。</p>
@@ -639,7 +637,9 @@ console.log(&quot;s = −2 → w =&quot;, show(w([-2, 0])), &quot;／ s = 3 → 
 <p><strong>pjdhiro の見方：</strong>ステレオ投影元の世界と、投影先の数直線とが、分けられずに混乱してる。その翻訳がオイラーの等式のような接点で理解できるし、今回はネイピア数の本質に迫るものだと思うのです。</p>
 </blockquote>
 <p><span class="step-mark">見方</span>このページは、カードの「翻訳」を、ステレオ投影そのものではなく、e の働きに当てて読みます。e は、船の地図のまっすぐな座標（大きさの対数と回った角度）と、平面の回る向きとのあいだの通訳です。e が単位円で大活躍するのは、巻きつけるときもほどくときも、回った角度を、そのまま肩の数として受け持つ通訳だから、と見ることができそうです。</p>
-<p><span class="step-mark step-mark--math">数学では</span>0 と ∞ を入れ替える変換は、三つの世界で、それぞれ次の形になります。入れ替える z → 1/z は、地球儀では 1 と −1 を通る軸のまわりに 180 度回すこと、船の地図では真ん中の点のまわりに 180 度回すこと（x を −x に、θ を −θ に）です。向きはそのままで大きさを「1 ÷ その大きさ」にする鏡 z → 1/z̄ は、地球儀では赤道を鏡にした折り返し、船の地図では縦の座標が 0 の横の線を鏡にした、上下の折り返しです。どれも、地球儀と船の地図の上では形を変えずに（1/z̄ は鏡なので、左右は裏返ります）0 と ∞ を入れ替え、単位円を単位円に移します。だから 0 と ∞ は、入れ替えても形の変わらない、対等な二つの極です。たとえば n と 1/n は、地球儀では赤道をはさんで同じだけ北と南に離れ、船の地図では横の線 x = 0 をはさんで同じだけ上と下に離れて、向かい合います。</p>
+<p><span class="step-mark step-mark--math">数学では</span>0 と ∞ を入れ替える変換は、三つの世界で、それぞれ次の形になります。</p>
+<p>入れ替える z → 1/z は、地球儀では 1 と −1 を通る軸のまわりに 180 度回すこと、船の地図では真ん中の点のまわりに 180 度回すこと（x を −x に、θ を −θ に）です。向きはそのままで大きさを「1 ÷ その大きさ」にする鏡 z → 1/z̄ は、地球儀では赤道を鏡にした折り返し、船の地図では縦の座標が 0 の横の線を鏡にした、上下の折り返しです。</p>
+<p>どれも、地球儀と船の地図の上では形を変えずに（1/z̄ は鏡なので、左右は裏返ります）0 と ∞ を入れ替え、単位円を単位円に移します。だから 0 と ∞ は、入れ替えても形の変わらない、対等な二つの極です。たとえば n と 1/n は、地球儀では赤道をはさんで同じだけ北と南に離れ、船の地図では横の線 x = 0 をはさんで同じだけ上と下に離れて、向かい合います。</p>
 <h3 id="経線の一周と赤道の一周を移し合うケーリー変換">経線の一周と、赤道の一周を移し合う（ケーリー変換）</h3>
 <p><span class="step-mark">見方</span>この章の絵を見直していたとき、pjdhiro は、このページの中心をこう言い当てています。</p>
 <blockquote class="reader-callout reader-request">
@@ -744,7 +744,10 @@ console.log(&quot;s = −2 → w =&quot;, show(w([-2, 0])), &quot;／ s = 3 → 
 <p><strong>「自然」の名</strong></p>
 <p><span class="step-mark">見方</span>そして、問いが一つ残ります。e が「自然対数の底」と呼ばれるようになった由来は、何だったのでしょうか。円の側から e を見てきたあとでは、その名前にも、ちょっと問いが立ちます。</p>
 <p><span class="step-mark">見方</span>pjdhiro は、ここで、e が「自然対数の底」と呼ばれることに目を向けています。禅で真理のように説かれてきた円が単位円だとするなら、その円にそのまま触れる e に「自然」の名が付いているのは、素朴なイメージにぴったりかもしれない、という見方です。</p>
-<p><span class="step-mark step-mark--math">数学では</span>歴史の上で、原典で照らせた順を並べます。最初の対数は、ネイピア（1614）が、円の正弦に付けた数でした。そのあと、双曲線 y = 1/x の下の面積が、対数の働きをすることが見つかりました（サン＝ヴァンサン 1647、ド・サラサ 1649）。1 から a までのその面積が、底が e の対数 ln a です（a が 1 より小さいときは、負の数として数えます）。「自然の」対数という呼び名は、10 を底とする「表の」対数と対にして使われた語でした（メルカトル 1668。同じ年の Philosophical Transactions に載せた補足）。照らした範囲では、「自然の」の名を使ったメルカトルたちの本文に、円や虚数への言及は見当たりません。オイラーは、e を「双曲線の対数が 1 になる数」と書き（『力学』1736）、『無限解析序説』（1748）では、§122 で自然の、すなわち双曲線の対数の底に e を置き、§138 で、e<sup>v√−1</sup> = cos v + √−1 sin v と、円の正弦と余弦に結びました。円と対数を虚数で結ぶ文は、それより前のヨハン・ベルヌーイにも、「虚の対数は、実の円の扇形と取るべきだ」とあります（1702 年の手紙。1742 年の全集で照らした）。</p>
+<p><span class="step-mark step-mark--math">数学では</span>歴史の上で、原典で照らせた順を並べます。</p>
+<p>最初の対数は、ネイピア（1614）が、円の正弦に付けた数でした。そのあと、双曲線 y = 1/x の下の面積が、対数の働きをすることが見つかりました（サン＝ヴァンサン 1647、ド・サラサ 1649）。1 から a までのその面積が、底が e の対数 ln a です（a が 1 より小さいときは、負の数として数えます）。</p>
+<p>「自然の」対数という呼び名は、10 を底とする「表の」対数と対にして使われた語でした（メルカトル 1668。同じ年の Philosophical Transactions に載せた補足）。照らした範囲では、「自然の」の名を使ったメルカトルたちの本文に、円や虚数への言及は見当たりません。</p>
+<p>オイラーは、e を「双曲線の対数が 1 になる数」と書き（『力学』1736）、『無限解析序説』（1748）では、§122 で自然の、すなわち双曲線の対数の底に e を置き、§138 で、e<sup>v√−1</sup> = cos v + √−1 sin v と、円の正弦と余弦に結びました。円と対数を虚数で結ぶ文は、それより前のヨハン・ベルヌーイにも、「虚の対数は、実の円の扇形と取るべきだ」とあります（1702 年の手紙。1742 年の全集で照らした）。</p>
 <p>そう聞いて、pjdhiro はこう問いました。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の問い：</strong>それは、最初から、平面を扱う道具だったんじゃ。円の平面と直交する軸を扱うための。虚軸のような。</p>
@@ -792,8 +795,8 @@ console.log(&quot;s = −2 → w =&quot;, show(w([-2, 0])), &quot;／ s = 3 → 
 </blockquote>
 <p><span class="step-mark">見方</span>プログラムの関数には、何を受け取り何を返すかの宣言と、使い方を書いた説明書（help）が付いています。オイラーの等式は、exp という関数に iπ を入れると −1 が返る、という一行にあたります。</p>
 <p><span class="step-mark step-mark--math">数学では</span>数学のライブラリにも、e<sup>z</sup> を計算する関数 exp があり、説明書（help）が付いています。中身の厚さはライブラリでまちまちです。Python の cmath.exp は一行だけです。NumPy の exp には、複素数を大きさと位相に分ける説明と、図の例があります。Wolfram Language の Exp には、周期・応用・よくある落とし穴まで並んでいます。</p>
-<p>そうした厚めの説明書によく書かれている中身に、このページで見えるようにしたものを書き足した exp の説明書は、「<a href="man.html#man-exp">数学の関数を、man の書き方で読む</a>」に置いています。<span class="help-add">色の付いた行</span>が、このページで見えるようにしたもの（回す軸・掛ける順番・二周で戻る回し手・球の上で・地図で読むと ほか）を書き足した所です。</p>
-<p class="man-import-wrap"><a class="man-import" href="man.html#man-exp" data-import="man.html#man-exp-doc" data-import-title="exp(z) の説明書（数学の関数を、man の書き方で読む）">exp の説明書を開く</a></p>
+<p>そうした厚めの説明書によく書かれている中身に、このページで見えるようにしたものを書き足した exp の説明書は、「<a href="man.html#man-exp">数学の関数を、man の書き方につなぐ</a>」に置いています。<span class="help-add">色の付いた行</span>が、このページで見えるようにしたもの（回す軸・掛ける順番・二周で戻る回し手・球の上で・地図で読むと ほか）を書き足した所です。</p>
+<p class="man-import-wrap"><a class="man-import" href="man.html#man-exp" data-import="man.html#man-exp-doc" data-import-title="exp(z) の説明書（数学の関数を、man の書き方につなぐ）">exp の説明書を開く</a></p>
 
 <p><span class="step-mark">見方</span>書き足した行の多くは、平面の上だけで使う限り、書かなくても困らないものです。オイラーの等式の一行でも、省かれています。立体へ持っていくと、省かれていたものが、四元数の式の中に出てきます。軸は引数として、順番と二周は式の形として出てきます。色の無い行だけでも exp は使えますが、なぜそうなるか、平面の外でどう使うかは、色の付いた行に書かれています。</p>
 <details class="acc"><summary>出典</summary>
@@ -802,7 +805,7 @@ console.log(&quot;s = −2 → w =&quot;, show(w([-2, 0])), &quot;／ s = 3 → 
 <li>Python 3 の <code>cmath.exp</code> の説明（docstring）は「Return the exponential value e**z.」の一行（手元の Python で確かめた）。</li>
 <li>NumPy の <code>exp</code> の説明は、ソースの <a href="https://github.com/numpy/numpy/blob/main/numpy/_core/code_generators/ufunc_docstrings.py">ufunc_docstrings.py</a> にある。Notes の欄で、複素数の入力を e^a と e^{ib} に分け、e^{ib} = cos b + i sin b を大きさ 1 で周期的な位相と書き、複素平面の上の大きさと位相を描く例を載せている。</li>
 <li>Wolfram Language の <a href="https://reference.wolfram.com/language/ref/Exp.html">Exp</a> は、オイラーの公式への書き換え、2πi の周期、応用（微分方程式・確率と統計 ほか）、よくある落とし穴の欄を持つ。</li>
-<li>「数学の関数を、man の書き方で読む」の exp の説明書は、これらを書き写したものではなく、よく書かれる中身をまとめ直したもの。</li>
+<li>「数学の関数を、man の書き方につなぐ」の exp の説明書は、これらを書き写したものではなく、よく書かれる中身をまとめ直したもの。</li>
 </ul>
 </details>
 
@@ -957,7 +960,8 @@ print(&quot;四元数の側の実の部分と k：&quot;, round(r[0], 4), round(
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>一周まわると半分回る、というルートの感じは、おそらく本質を指してると思うので、抱持したいね。電子のスピンも関係するんでしょ？</p>
 </blockquote>
-<p><span class="step-mark step-mark--math">数学では</span>電子のスピンにも、同じ形の数学が出てきます。物理では、電子のスピンの状態に掛かる回転の行列が、この形をしています。上の畳み「四元数の掛け算の決まりと、パウリ行列との対応」にある U = [[e<sup>−iθ/2</sup>, 0], [0, e<sup>iθ/2</sup>]] は、θ = 2π で −I になります。スピンの向きは一周で元に戻りますが、状態を書くベクトルには −1 が掛かり、4π でやっと I に戻ります。それでも、U と −U は、挟んで回したときに同じ回転になります。立体の回転一つに、回す行列が二つずつ対応しているので、数学では、回す行列の集まり（SU(2)）が、立体の回転（SO(3)）を二重に覆う、と言います。行列の計算は、確かめられる数学の事実です。電子のスピンの回転がこの行列で書けることは、量子力学の教科書の事実です。</p>
+<p><span class="step-mark step-mark--math">数学では</span>電子のスピンにも、同じ形の数学が出てきます。物理では、電子のスピンの状態に掛かる回転の行列が、この形をしています。上の畳み「四元数の掛け算の決まりと、パウリ行列との対応」にある U = [[e<sup>−iθ/2</sup>, 0], [0, e<sup>iθ/2</sup>]] は、θ = 2π で −I になります。スピンの向きは一周で元に戻りますが、状態を書くベクトルには −1 が掛かり、4π でやっと I に戻ります。それでも、U と −U は、挟んで回したときに同じ回転になります。</p>
+<p>立体の回転一つに、回す行列が二つずつ対応しているので、数学では、回す行列の集まり（SU(2)）が、立体の回転（SO(3)）を二重に覆う、と言います。行列の計算は、確かめられる数学の事実です。電子のスピンの回転がこの行列で書けることは、量子力学の教科書の事実です。</p>
 <p><span class="step-mark">見方</span>一周で半分しか回らない、という形が、何の本質を指しているのかは、このページでは問いとして置きます。</p>
 <details class="acc"><summary>詳しく — 実の向きを含む平面で並べると</summary>
 
@@ -981,7 +985,7 @@ print(&quot;四元数の側の実の部分と k：&quot;, round(r[0], 4), round(
 </details>
 
 <h3 id="人の認知と立体の回転"><span class="toc-sec"></span>人の認知と、立体の回転</h3>
-<p><span class="step-mark">見方</span>なぜ人は、一番下の段の数直線から数学を積み上げるのでしょうか。立体の回転について、pjdhiro は、創造とはの見方と並べて、こう話しています。</p>
+<p><span class="step-mark">見方</span>なぜ人は、一番下の段の数直線から数学を積み上げるのでしょうか。立体の回転について、pjdhiro は、創造の探索の見方と並べて、こう話しています。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>創造とは、は、四元数による三次元の回転を言ってます。反対側に回転子がいる。それが本質なのではなく、本質の現れではありますが、同時に、道具と認知がそうだから。数学と三次元の制約により、現象をそう認識してしまう人間の特徴があり、でも、それ以外はどうせ理解に苦しむから実用的でない。</p>
 </blockquote>
@@ -993,7 +997,8 @@ print(&quot;四元数の側の実の部分と k：&quot;, round(r[0], 4), round(
 </blockquote>
 <p><span class="step-mark step-mark--math">数学では</span>次元という言葉には、少なくとも二つの使われ方があります。一つは、場所を言うのに数がいくつ要るか、です。数直線は 1 つ、平面は 2 つ、立体は 3 つです。もう一つは、細かく見ていったとき、形がどれだけ増えるか、です。線を半分の大きさの升目で数え直すと、升目の数はおよそ 2 倍に、面ならおよそ 4 倍になります。升目の一辺を半分にすることを k 回くり返したときの升目の数を 2 の何乗かで書き、その指数を k で割ります。k を限りなく大きくしていったときにその値が近づく先が、次元です。</p>
 <p>二つの使われ方は、いつも同じ数になるわけではありません。たとえば、線分を三等分して真ん中を山形に折る操作を、限りなくくり返した曲線（コッホ曲線）は、大きさを 1/3 にすると同じ形が 4 つ並びます。4 = 3<sup>d</sup> から、d はおよそ 1.26 です。線より込み入っていて、面より薄い形です。</p>
-<p>ジュリア集合の縁も、同じように測れます。c = 0 のときの縁は、半径 1 の円で、次元は 1 です。c = −1 のときの縁を、このページで細かい升目で数えて見積もると、およそ 1.23 になりました。c = −0.123 + 0.745i でも、1.1 から 1.2 ほどでした。知られている値（McMullen が数値計算で求めた、ハウスドルフ次元という測り方での値）は、c = −1 でおよそ 1.268、c ≈ −0.1226 + 0.7449i（ドゥアディのウサギと呼ばれる形）でおよそ 1.393 です。升目の見積もりは、限られた細かさで数えたものなので、次元の値としても、整数でないことの根拠としても読めません（下のやり方）。McMullen の数値計算では、どちらの値も 1 と 2 のあいだにあります。</p>
+<p>ジュリア集合の縁も、同じように測れます。c = 0 のときの縁は、半径 1 の円で、次元は 1 です。c = −1 のときの縁を、このページで細かい升目で数えて見積もると、およそ 1.23 になりました。c = −0.123 + 0.745i でも、1.1 から 1.2 ほどでした。</p>
+<p>知られている値（McMullen が数値計算で求めた、ハウスドルフ次元という測り方での値）は、c = −1 でおよそ 1.268、c ≈ −0.1226 + 0.7449i（ドゥアディのウサギと呼ばれる形）でおよそ 1.393 です。升目の見積もりは、限られた細かさで数えたものなので、次元の値としても、整数でないことの根拠としても読めません（下のやり方）。McMullen の数値計算では、どちらの値も 1 と 2 のあいだにあります。</p>
 <p>数の個数で数えた次元も、一つの決まりではありません。複素平面に一点 ∞ を足すと、球の表面になります。四元数は四つの数で書きますが、大きさ 1 の四元数を集めると、四つの向きの中の、三次元の球面（四次元の球の表面）になり、それが立体の回転を書きます。何次元の世界の話をしているのかは、何を数えたかで変わります。</p>
 <p><b>ジュリア集合の縁を、升目で数えたやり方</b></p>
 <p>c = −1 のジュリア集合の縁の点を、逆向きのくり返し（z から ±√(z − c) を選ぶことをくり返す）で 60 万個ほど集めました。平面を、一辺が 4/2<sup>k</sup> の升目に分け、点が入る升目を数えます。k を 6 から 9 まで細かくしていったとき、升目の数がどれだけ増えるかの傾きを取ると、およそ 1.23 でした。同じやり方で c = 0 を数えると 1.01 で、円の 1 に合います。</p>
@@ -1009,13 +1014,15 @@ print(&quot;四元数の側の実の部分と k：&quot;, round(r[0], 4), round(
 
 
 <p><a id="eo-more"></a>e<sup>iθ</sup> が円の上を回る点であること、e<sup>iπ</sup> + 1 = 0 の五つの数は、独立ページ「<a href="euler-formula.html">オイラーの式とは</a>」にあります。−1 から i へ、回る掛け算を数直線から一歩ずつ見る説明は、読み物「<a href="rotation-multiplication.html">回転の掛け算とは</a>」にあります。禅の円の章を、高校の数学の言葉で、絵と言葉で追う解説は、「<a href="zen-circle-hs.html">禅の円を、高校の数学で読む</a>」にあります。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">掛け算としての見え方 → 回転の掛け算</span></p>
+
 <p>円が真理のように扱われる話は、ジュリア集合の読み物の円の雲（いろいろな c のジュリア集合の縁の点が重なって、半径 2 の線の内に作る雲）にもつながります。円の雲と、起業家の漸化式は、読み物「<a href="julia-potential.html#jp-cloud">起業家の漸化式と、ジュリア集合</a>」にあります。</p>
-<p>複素数が関わるほかの数学は、目次「<a href="complex-plane.html">複素平面の案内</a>」に並べています。</p>
+<p>複素数が関わるほかの数学は、目次「<a href="complex-plane.html">複素平面の目次</a>」に並べています。</p>
 </div></details>
             </article>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
-                <a href="complex-plane.html">複素平面の案内（目次）</a> ・
+                <a href="complex-plane.html">複素平面の目次</a> ・
                 <a href="euler-formula.html">オイラーの式とは</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>

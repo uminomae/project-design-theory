@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img" aria-label="『注文の多い料理店』の図。上の段に店と二人の接点 15 個、下の段に心の状態。山で迷うは揺れている、扉を進むは守っている、塩の扉は揺れている、鍵穴の前は読めない、草の中はいつも通り。守っている状態は、予定どおりの接点 9 個にまたがる。"><rect width="1440" height="820" fill="#fff"/><text x="20" y="38" font-size="24" fill="#0f172a" text-anchor="start" font-weight="700">『注文の多い料理店』：接点の列と、心の状態の列</text>
+<text x="20" y="64" font-size="16" fill="#334155" text-anchor="start">左から右へ、起きた順。時刻は書かれていないので、幅は長さを表さない。状態の当てはめは Claude の読みで、診断ではない</text>
+<path d="M187,96 L187,650" stroke="#94a3b8" stroke-width="1.5" fill="none" stroke-dasharray="3 5"/>
+<path d="M934,96 L934,650" stroke="#94a3b8" stroke-width="1.5" fill="none" stroke-dasharray="3 5"/>
+<path d="M1017,96 L1017,650" stroke="#94a3b8" stroke-width="1.5" fill="none" stroke-dasharray="3 5"/>
+<path d="M1266,96 L1266,650" stroke="#94a3b8" stroke-width="1.5" fill="none" stroke-dasharray="3 5"/>
+<text x="20" y="188" font-size="16" fill="#334155" text-anchor="start">やりとり</text>
+<text x="20" y="210" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">接点</text>
+<text x="20" y="398" font-size="16" fill="#334155" text-anchor="start">本人の</text>
+<text x="20" y="420" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">言葉</text>
+<text x="20" y="532" font-size="16" fill="#334155" text-anchor="start">心の</text>
+<text x="20" y="554" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">状態</text>
+<path d="M229,190 L893,190" stroke="#334155" stroke-width="2" fill="none"/>
+<path d="M893,190 L976,276" stroke="#334155" stroke-width="2" fill="none"/>
+<path d="M976,276 L1059,276" stroke="#334155" stroke-width="2" fill="none"/>
+<path d="M1059,276 L1142,276" stroke="#334155" stroke-width="2" fill="none"/>
+<path d="M1142,276 L1225,276" stroke="#334155" stroke-width="2" fill="none"/>
+<path d="M1225,276 L1308,276" stroke="#334155" stroke-width="2" fill="none"/>
+<path d="M1308,276 L1391,276" stroke="#334155" stroke-width="2" fill="none"/>
+<path d="M104,232 L1432,232" stroke="#334155" stroke-width="1.5" fill="none" stroke-dasharray="9 6"/>
+<text x="108" y="224" font-size="15" fill="#334155" text-anchor="start">店の予定</text>
+<text x="108" y="252" font-size="15" fill="#334155" text-anchor="start">外れた</text>
+<circle cx="229" cy="190" r="25" fill="#fff" stroke="#0f766e" stroke-width="5"/>
+<text x="229" y="196" font-size="16" fill="#0f766e" text-anchor="middle" font-weight="700">札</text>
+<text x="229" y="135" font-size="15" fill="#0f172a" text-anchor="middle">お入り</text>
+<text x="229" y="154" font-size="15" fill="#0f172a" text-anchor="middle">ください</text>
+<text x="229" y="114" font-size="14" fill="#334155" text-anchor="middle">T1</text>
+<rect x="287" y="167" width="50" height="46" rx="10" fill="#fff" stroke="#c2570c" stroke-width="5"/>
+<text x="312" y="196" font-size="16" fill="#c2570c" text-anchor="middle" font-weight="700">動作</text>
+<text x="312" y="135" font-size="15" fill="#0f172a" text-anchor="middle">戸を</text>
+<text x="312" y="154" font-size="15" fill="#0f172a" text-anchor="middle">押して入る</text>
+<text x="312" y="114" font-size="14" fill="#334155" text-anchor="middle">T2</text>
+<circle cx="395" cy="190" r="25" fill="#fff" stroke="#0f766e" stroke-width="5"/>
+<text x="395" y="196" font-size="16" fill="#0f766e" text-anchor="middle" font-weight="700">札</text>
+<text x="395" y="135" font-size="15" fill="#0f172a" text-anchor="middle">注文の</text>
+<text x="395" y="154" font-size="15" fill="#0f172a" text-anchor="middle">多い店です</text>
+<text x="395" y="114" font-size="14" fill="#334155" text-anchor="middle">T3</text>
+<circle cx="478" cy="190" r="25" fill="#fff" stroke="#0f766e" stroke-width="5"/>
+<text x="478" y="196" font-size="16" fill="#0f766e" text-anchor="middle" font-weight="700">札</text>
+<text x="478" y="135" font-size="15" fill="#0f172a" text-anchor="middle">髪を整え、</text>
+<text x="478" y="154" font-size="15" fill="#0f172a" text-anchor="middle">泥を落せ</text>
+<text x="478" y="114" font-size="14" fill="#334155" text-anchor="middle">T4</text>
+<circle cx="561" cy="190" r="25" fill="#fff" stroke="#0f766e" stroke-width="5"/>
+<text x="561" y="196" font-size="16" fill="#0f766e" text-anchor="middle" font-weight="700">札</text>
+<text x="561" y="135" font-size="15" fill="#0f172a" text-anchor="middle">鉄砲と</text>
+<text x="561" y="154" font-size="15" fill="#0f172a" text-anchor="middle">弾丸を置け</text>
+<text x="561" y="114" font-size="14" fill="#334155" text-anchor="middle">T5</text>
+<circle cx="644" cy="190" r="25" fill="#fff" stroke="#0f766e" stroke-width="5"/>
+<text x="644" y="196" font-size="16" fill="#0f766e" text-anchor="middle" font-weight="700">札</text>
+<text x="644" y="135" font-size="15" fill="#0f172a" text-anchor="middle">帽子、外套、</text>
+<text x="644" y="154" font-size="15" fill="#0f172a" text-anchor="middle">靴をとれ</text>
+<text x="644" y="114" font-size="14" fill="#334155" text-anchor="middle">T6</text>
+<circle cx="727" cy="190" r="25" fill="#fff" stroke="#0f766e" stroke-width="5"/>
+<text x="727" y="196" font-size="16" fill="#0f766e" text-anchor="middle" font-weight="700">札</text>
+<text x="727" y="135" font-size="15" fill="#0f172a" text-anchor="middle">金物類を</text>
+<text x="727" y="154" font-size="15" fill="#0f172a" text-anchor="middle">置け</text>
+<text x="727" y="114" font-size="14" fill="#334155" text-anchor="middle">T7</text>
+<circle cx="810" cy="190" r="25" fill="#fff" stroke="#0f766e" stroke-width="5"/>
+<text x="810" y="196" font-size="16" fill="#0f766e" text-anchor="middle" font-weight="700">札</text>
+<text x="810" y="135" font-size="15" fill="#0f172a" text-anchor="middle">クリーム</text>
+<text x="810" y="154" font-size="15" fill="#0f172a" text-anchor="middle">を塗れ</text>
+<text x="810" y="114" font-size="14" fill="#334155" text-anchor="middle">T8</text>
+<circle cx="893" cy="190" r="25" fill="#fff" stroke="#0f766e" stroke-width="5"/>
+<text x="893" y="196" font-size="16" fill="#0f766e" text-anchor="middle" font-weight="700">札</text>
+<text x="893" y="135" font-size="15" fill="#0f172a" text-anchor="middle">香水を</text>
+<text x="893" y="154" font-size="15" fill="#0f172a" text-anchor="middle">振りかけろ</text>
+<text x="893" y="114" font-size="14" fill="#334155" text-anchor="middle">T9</text>
+<circle cx="976" cy="276" r="25" fill="#fff" stroke="#0f766e" stroke-width="5"/>
+<text x="976" y="282" font-size="16" fill="#0f766e" text-anchor="middle" font-weight="700">札</text>
+<path d="M949,249 L1003,303" stroke="#b91c1c" stroke-width="4" fill="none"/>
+<path d="M949,303 L1003,249" stroke="#b91c1c" stroke-width="4" fill="none"/>
+<text x="976" y="322" font-size="14" fill="#334155" text-anchor="middle">D1</text>
+<text x="976" y="341" font-size="15" fill="#0f172a" text-anchor="middle">塩を</text>
+<text x="976" y="360" font-size="15" fill="#0f172a" text-anchor="middle">もみ込め</text>
+<rect x="1034" y="253" width="50" height="46" rx="10" fill="#fff" stroke="#c2570c" stroke-width="5"/>
+<text x="1059" y="282" font-size="16" fill="#c2570c" text-anchor="middle" font-weight="700">動作</text>
+<text x="1059" y="322" font-size="14" fill="#334155" text-anchor="middle">D2</text>
+<text x="1059" y="341" font-size="15" fill="#0f172a" text-anchor="middle">うしろの</text>
+<text x="1059" y="360" font-size="15" fill="#0f172a" text-anchor="middle">戸を押す</text>
+<circle cx="1142" cy="276" r="25" fill="#fff" stroke="#0f766e" stroke-width="5"/>
+<text x="1142" y="282" font-size="16" fill="#0f766e" text-anchor="middle" font-weight="700">札</text>
+<path d="M1115,249 L1169,303" stroke="#b91c1c" stroke-width="4" fill="none"/>
+<path d="M1115,303 L1169,249" stroke="#b91c1c" stroke-width="4" fill="none"/>
+<text x="1142" y="322" font-size="14" fill="#334155" text-anchor="middle">D3</text>
+<text x="1142" y="341" font-size="15" fill="#0f172a" text-anchor="middle">おなかに</text>
+<text x="1142" y="360" font-size="15" fill="#0f172a" text-anchor="middle">おはいり</text>
+<circle cx="1225" cy="276" r="25" fill="#fff" stroke="#0f766e" stroke-width="5"/>
+<text x="1225" y="282" font-size="16" fill="#0f766e" text-anchor="middle" font-weight="700">声</text>
+<text x="1225" y="322" font-size="14" fill="#334155" text-anchor="middle">D4</text>
+<text x="1225" y="341" font-size="15" fill="#0f172a" text-anchor="middle">「早く」と</text>
+<text x="1225" y="360" font-size="15" fill="#0f172a" text-anchor="middle">呼ぶ</text>
+<rect x="1283" y="253" width="50" height="46" rx="10" fill="#fff" stroke="#6d4aa3" stroke-width="5"/>
+<text x="1308" y="282" font-size="16" fill="#6d4aa3" text-anchor="middle" font-weight="700">動作</text>
+<text x="1308" y="322" font-size="14" fill="#334155" text-anchor="middle">D5</text>
+<text x="1308" y="341" font-size="15" fill="#0f172a" text-anchor="middle">犬が</text>
+<text x="1308" y="360" font-size="15" fill="#0f172a" text-anchor="middle">飛び込む</text>
+<circle cx="1391" cy="276" r="25" fill="#fff" stroke="#6d4aa3" stroke-width="5"/>
+<text x="1391" y="282" font-size="16" fill="#6d4aa3" text-anchor="middle" font-weight="700">声</text>
+<text x="1391" y="322" font-size="14" fill="#334155" text-anchor="middle">D6</text>
+<text x="1391" y="341" font-size="15" fill="#0f172a" text-anchor="middle">猟師が</text>
+<text x="1391" y="360" font-size="15" fill="#0f172a" text-anchor="middle">呼ぶ</text>
+<text x="146" y="392" font-size="15" fill="#334155" text-anchor="middle">「ああ</text>
+<text x="146" y="412" font-size="15" fill="#334155" text-anchor="middle">困ったなあ」</text>
+<text x="270" y="392" font-size="15" fill="#334155" text-anchor="middle">「ただで</text>
+<text x="270" y="412" font-size="15" fill="#334155" text-anchor="middle">ご馳走するんだぜ」</text>
+<text x="395" y="392" font-size="15" fill="#334155" text-anchor="middle">「なかなか</text>
+<text x="395" y="412" font-size="15" fill="#334155" text-anchor="middle">はやって</text>
+<text x="395" y="432" font-size="15" fill="#334155" text-anchor="middle">るんだ」</text>
+<text x="478" y="392" font-size="15" fill="#334155" text-anchor="middle">「作法の</text>
+<text x="478" y="412" font-size="15" fill="#334155" text-anchor="middle">厳しい</text>
+<text x="478" y="432" font-size="15" fill="#334155" text-anchor="middle">家だ」</text>
+<text x="602" y="392" font-size="15" fill="#334155" text-anchor="middle">「よほど偉いひとが</text>
+<text x="602" y="412" font-size="15" fill="#334155" text-anchor="middle">始終来ているんだ」</text>
+<text x="810" y="392" font-size="15" fill="#334155" text-anchor="middle">「じつに</text>
+<text x="810" y="412" font-size="15" fill="#334155" text-anchor="middle">用意</text>
+<text x="810" y="432" font-size="15" fill="#334155" text-anchor="middle">周到だね」</text>
+<text x="893" y="392" font-size="15" fill="#334155" text-anchor="middle">「まちがえ</text>
+<text x="893" y="412" font-size="15" fill="#334155" text-anchor="middle">たんだ」</text>
+<text x="976" y="392" font-size="15" fill="#334155" text-anchor="middle">「どうも</text>
+<text x="976" y="412" font-size="15" fill="#334155" text-anchor="middle">おかしいぜ」</text>
+<text x="1059" y="392" font-size="15" fill="#334155" text-anchor="middle">「遁げ……。」</text>
+<text x="1183" y="392" font-size="15" fill="#334155" text-anchor="middle">「うわあ。」</text>
+<text x="1391" y="392" font-size="15" fill="#334155" text-anchor="middle">「おおい、</text>
+<text x="1391" y="412" font-size="15" fill="#334155" text-anchor="middle">ここだぞ」</text>
+<rect x="107" y="500" width="77" height="68" rx="16" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
+<text x="146" y="530" font-size="19" fill="#0f172a" text-anchor="middle" font-weight="700">揺れて</text>
+<text x="146" y="552" font-size="19" fill="#0f172a" text-anchor="middle" font-weight="700">いる</text>
+<rect x="190" y="500" width="741" height="68" rx="16" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
+<text x="561" y="541" font-size="19" fill="#0f172a" text-anchor="middle" font-weight="700">守っている</text>
+<rect x="937" y="500" width="77" height="68" rx="16" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
+<text x="976" y="530" font-size="19" fill="#0f172a" text-anchor="middle" font-weight="700">揺れて</text>
+<text x="976" y="552" font-size="19" fill="#0f172a" text-anchor="middle" font-weight="700">いる</text>
+<rect x="1020" y="500" width="243" height="68" rx="16" fill="#fff" stroke="#334155" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="1142" y="541" font-size="19" fill="#0f172a" text-anchor="middle" font-weight="700">？（読めない）</text>
+<rect x="1269" y="500" width="160" height="68" rx="16" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
+<text x="1349" y="541" font-size="19" fill="#0f172a" text-anchor="middle" font-weight="700">いつも通り</text>
+<path d="M180,526 l14,8 l-14,8 z" fill="#a04a2a"/>
+<text x="195" y="600" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">したこと：玄関に立つ</text>
+<text x="195" y="624" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">なったこと：大よろこび</text>
+<path d="M927,526 l14,8 l-14,8 z" fill="#a04a2a"/>
+<text x="926" y="600" font-size="16" fill="#2e3a6e" text-anchor="end" font-weight="700">したこと：注文に従う</text>
+<text x="926" y="624" font-size="16" fill="#a04a2a" text-anchor="end" font-weight="700">なったこと：ぎょっとする</text>
+<path d="M1010,526 l14,8 l-14,8 z" fill="#a04a2a"/>
+<text x="1025" y="600" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">したこと：戸を押す</text>
+<text x="1025" y="624" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">なったこと：ふるえだす</text>
+<path d="M1259,526 l14,8 l-14,8 z" fill="#a04a2a"/>
+<text x="1274" y="600" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">したこと：無し</text>
+<text x="1274" y="624" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">なったこと：安心する</text>
+<rect x="20" y="672" width="1400" height="128" rx="10" fill="#f8fafc" stroke="#c3ccd8"/>
+<circle cx="52" cy="702" r="11" fill="#fff" stroke="#0f766e" stroke-width="5"/>
+<text x="72" y="708" font-size="16" fill="#0f172a" text-anchor="start">店から始めた</text>
+<circle cx="210" cy="702" r="11" fill="#fff" stroke="#c2570c" stroke-width="5"/>
+<text x="230" y="708" font-size="16" fill="#0f172a" text-anchor="start">二人から始めた</text>
+<circle cx="384" cy="702" r="11" fill="#fff" stroke="#6d4aa3" stroke-width="5"/>
+<text x="404" y="708" font-size="16" fill="#0f172a" text-anchor="start">店の外の者から始めた</text>
+<rect x="594" y="691" width="24" height="22" rx="5" fill="#fff" stroke="#334155" stroke-width="3"/>
+<text x="628" y="708" font-size="16" fill="#0f172a" text-anchor="start">言葉のやりとりでない動作</text>
+<path d="M844,692 L864,712" stroke="#b91c1c" stroke-width="4" fill="none"/>
+<path d="M844,712 L864,692" stroke="#b91c1c" stroke-width="4" fill="none"/>
+<text x="874" y="708" font-size="16" fill="#0f172a" text-anchor="start">成り立たなかった接点（failing）</text>
+<text x="40" y="742" font-size="15" fill="#334155" text-anchor="start">上の段の記法は、CJML v3.0（© SINTEF、CC BY-SA 4.0、cjml.no）に倣った。変えた所：絵の記号を字に替え、体験の吹き出しを一行に並べ、心の状態の段を足した。</text>
+<text x="40" y="764" font-size="15" fill="#334155" text-anchor="start">この図も CC BY-SA 4.0 とする。</text>
+<text x="40" y="786" font-size="15" fill="#334155" text-anchor="start">物語と「」の言葉は、宮沢賢治『注文の多い料理店』（青空文庫）。接点の名は短く言い直し、細かい札は省いた。店の予定は、札の並びからの Claude の読み。</text></svg>

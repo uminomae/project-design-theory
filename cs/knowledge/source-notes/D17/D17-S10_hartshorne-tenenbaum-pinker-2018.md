@@ -16,7 +16,7 @@
 - **DOI / URL**: 10.1016/j.cognition.2018.04.007
 - **受理**: Received 2016-07-05; Accepted 2018-04-06
 - **所属**: (a) MIT Brain & Cognitive Sciences, (b) Boston College Psychology, (c) Harvard Psychology
-- **取得経路**: `https://stevenpinker.com/files/pinker/files/hartshorne_tenenbaum_pinker_a_critical_period_for_second_language_acquisition.pdf`（著者 self-archive）
+- **取得経路**: `https://stevenpinker.com/files/pinker/files/hartshorne_tenenbaum_pinker_a_critical_period_for_second_language_acquisition.pdf`（著者 self-archive）。同じ写しの Wayback の記録: https://web.archive.org/web/20260710205523/https://stevenpinker.com/files/pinker/files/hartshorne_tenenbaum_pinker_a_critical_period_for_second_language_acquisition.pdf
 - **データ公開**: http://osf.io/pyb8s
 
 ## 2. 要旨（読んだ内容に基づく）

@@ -35,7 +35,7 @@ AI 壁打ちで自己分析をするとき、AI に何をさせ、返ってき�
 
 <!--UML:operations AI 壁打ちでの自己分析 | pjdhiro | このページ | 順なし | 本文のリンク-->
 
-<!--UML:nolink 価値・引き算・思考・時間・解釈 | 強みや価値観・章の題の言葉・欠損駆動思考という名・かかる年数・読み取りの意味で、概念ページの語の使い方と違う-->
+<!--UML:nolink 価値・引き算・思考・時間・解釈・注意 | 注意書きと、誤りを人に言うこと・強みや価値観・章の題の言葉・欠損駆動思考という名・かかる年数・読み取りの意味で、概念ページの語の使い方と違う-->
 <!--UML:nolink 力動 | 心の現状分析手法の見方の名「力動で見る」の一部で、手法のページへのリンクがそばにある-->
 
 <!--FIGURE:ai-kabeuchi-self-uml-->
@@ -260,12 +260,6 @@ Claude が驚いたのは、分析が、分析する本人の処理の仕方ま�
 
 驚いたかどうかは、Claude の最初の予想との差で決めました。Claude の予想は、学習したものの平均に近い読みなので、Claude が驚いた所は、多くの読者にとっても意外な所かもしれません。
 
-## 段階によって、このやり方はどう読まれるか
-
-<!--OPEN-->
-
-🚧 工事中です。
-
 ## AI がこのページを使うとき
 
 <!--OPEN-->
@@ -333,6 +327,6 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html?cat=ai-kabeuchi">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の案内</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html?cat=ai-kabeuchi</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の目次</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html?cat=ai-kabeuchi</span></span>
 </a>
 </div>

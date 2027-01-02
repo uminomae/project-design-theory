@@ -5,14 +5,15 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - このサイトを、UML で読む：論の概念と、ファイルと使われ方（2026-12-16。「ページの種類の案内」の子。四つの見方の一つ）
+  - このサイトを、UML につなぐ（2026-12-16。「ページの種類の目次」の子。四つの見方の一つ）
   - 工事中は noindex（llms.txt・llms-full.txt では工事中の節に並ぶ）。外すときは、sitemap.xml に入れ、llms の検索に出す節へ移す
+  - 英語版 site-uml-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  この文書は「このサイトを、UML で読む：論の概念と、ファイルと使われ方」です。このサイトを、論の概念のモデルと読み、あわせてサイトの組み立てを文書を作って公開するシステムとして描き、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。UML の要素と印をこのサイトにどう読み替えたかと、判断の基準を置く。
+  この文書は「このサイトを、UML につなぐ」です。このサイトを、論の概念のモデルと読み、あわせてサイトの組み立てを文書を作って公開するシステムとして描き、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。UML の要素と印をこのサイトにどう読み替えたかと、判断の基準を置く。
   文責は Claude。
   ============================================================================
 -->
@@ -42,17 +43,19 @@
     <meta name="pd-adapts-members" content="index.html | reader/uml.html">
     <meta name="pd-adapts-ground" content="frame | UML の要素と標準の印を、このサイトの論の概念と、ファイル・使われ方・ページどうしの三つの面に当てて読む">
     <meta name="robots" content="noindex">
-    <title>このサイトを、UML で読む：論の概念と、ファイルと使われ方 | Project Design</title>
+    <title>このサイトを、UML につなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-uml.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/site-uml.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/site-uml-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="このサイトを、論の概念のモデルと読み、あわせてサイトの組み立てを文書を作って公開するシステムとして描き、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。UML の要素と印をこのサイトにどう読み替えたかと、判断の基準を置く。">
-    <meta property="og:title" content="このサイトを、UML で読む：論の概念と、ファイルと使われ方">
+    <meta property="og:title" content="このサイトを、UML につなぐ">
     <meta property="og:description" content="このサイトを、論の概念のモデルと読み、あわせてサイトの組み立てを文書を作って公開するシステムとして描き、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。UML の要素と印をこのサイトにどう読み替えたかと、判断の基準を置く。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/site-uml.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="このサイトを、UML で読む：論の概念と、ファイルと使われ方">
+    <meta name="twitter:title" content="このサイトを、UML につなぐ">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-16">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -68,7 +71,7 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "このサイトを、UML で読む：論の概念と、ファイルと使われ方",
+          "headline": "このサイトを、UML につなぐ",
           "description": "このサイトを、論の概念のモデルと読み、あわせてサイトの組み立てを文書を作って公開するシステムとして描き、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。UML の要素と印をこのサイトにどう読み替えたかと、判断の基準を置く。",
           "keywords": "UML, Artifact, ステレオタイプ, ページの種類, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
@@ -76,7 +79,7 @@
           "inLanguage": "ja",
           "datePublished": "2026-12-16",
           "dateModified": "<!--UPDATED-->",
-                    "about": [{"@type": "Thing", "name": "このサイトを、UML で読む：論の概念と、ファイルと使われ方"}],
+                    "about": [{"@type": "Thing", "name": "このサイトを、UML につなぐ"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "サイトの作り手。見方を立て、採否を判定する"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -89,11 +92,15 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="site-uml.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="site-uml-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「このサイトを、UML で読む：論の概念と、ファイルと使われ方」です。このサイトを、論の概念のモデルと読み、あわせてサイトの組み立てを文書を作って公開するシステムとして描き、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。UML の要素と印をこのサイトにどう読み替えたかと、判断の基準を置く。文責は Claude。</p>
+        <p>これは「このサイトを、UML につなぐ」です。このサイトを、論の概念のモデルと読み、あわせてサイトの組み立てを文書を作って公開するシステムとして描き、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。UML の要素と印をこのサイトにどう読み替えたかと、判断の基準を置く。文責は Claude。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -105,14 +112,14 @@
                 <!--SOURCE-->
             </div>
             <header class="reader-hero">
-                <h1>このサイトを、UML で読む：論の概念と、ファイルと使われ方</h1>
+                <h1>このサイトを、UML につなぐ</h1>
             </header>
             <article class="reader-article prose-block">
 <!--BODY-->
             </article>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
-                <a href="about.html">このサイトの案内</a> ・
+                <a href="about.html">このサイトについて - 目次</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>
         </div>

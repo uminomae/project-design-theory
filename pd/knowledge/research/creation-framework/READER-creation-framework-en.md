@@ -8,7 +8,7 @@ date: 2026-12-26
 
 <div class="reader-lead glow-card" id="cf-gist"><span class="reader-lead__label">In short</span>
 <p>The current state analysis framework for creation is a way of looking at the current state: with five words, you look at what is happening now, and where. It is an attempt to put into words a feeling, “like a vortex between the waves”, that pjdhiro, the author of this site, has used for 25 years. It is also a framework for <a href="creative-thinking-en.html">creative thinking</a>. It is one case of pjdhiro's practice, and is not limited to creative work.</p> <!--出どころ:発言 2026-12-21-->
-<p>On this page, Claude sums up the framework of thinking that pjdhiro uses to look at things, checking it against the records of “What Is Creation”, and explains it as the current state analysis framework for creation.</p>
+<p>On this page, Claude sums up the framework of thinking that pjdhiro uses to look at things, checking it against the records of “Exploring Creation”, and explains it as the current state analysis framework for creation.</p>
 <p>Question: What words help us look at the movement by which things come into being?</p>
 <p>Answer for now: Look at what is in front of you with five words, field, wave, edge, vortex and bundle, and grasp what is happening now.</p>
 <p>Outline: The page starts with the definition and the five words, goes through analogies from different fields, and ends with how the framework might be received and the cautions for use.</p>
@@ -28,8 +28,8 @@ If you were looking for how to use the framework on something in front of you, t
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>pjdhiro uses five words, field, wave, edge, vortex and bundle, to look at things. With these five words, you look at what is in front of you and grasp whether a fluctuation is rising now, whether things are colliding, or whether they are starting to come together.</p>
-<p>The content of the five words is the same as the five stages of creation set out in “<a href="../cs/?lang=en">What Is Creation</a>”. “What Is Creation” holds the hypothesis that creation has stages, and the testing of it. This page uses the same five words to look at things on the ground. There are two uses, but the words are the same.</p>
-<p>In <a href="design-flow.html">the flow of project design</a> (in Japanese), this framework is used in the step “Analyze the current state”. The current state is analyzed again each time you act and receive feedback, so this framework is used again each time too.</p>
+<p>The content of the five words is the same as the five stages of creation set out in “<a href="../cs/?lang=en">Exploring Creation</a>”. “Exploring Creation” holds the hypothesis that creation has stages, and the testing of it. This page uses the same five words to look at things on the ground. There are two uses, but the words are the same.</p>
+<p>In <a href="design-flow-en.html">the flow of project design</a>, this framework is used in the step “Analyze the current state”. The current state is analyzed again each time you act and receive feedback, so this framework is used again each time too.</p>
 </div>
 
 <a id="cf-where"></a>**Where to use it.** In an As-Is/To-Be analysis, this framework is used on the As-Is side. SWOT sorts strengths, weaknesses, opportunities and threats, and a gap analysis compares the current state with a desired one. This framework looks at where a movement is now: still calm, starting to differ, colliding, coming together, or settling into a form that lasts. More than one of these can be going on at once. In work meant to create new value, such as starting a business, it may help you see what is taking shape now. It does not measure value.<!--出どころ:decisions 2026-12-26-->
@@ -65,9 +65,9 @@ If you were looking for how to use the framework on something in front of you, t
 
 <div id="cf-words-doc">
 
-<a id="cf-words"></a>The five words come from pjdhiro's bodily sense, and were there before “What Is Creation” looked into 30 fields. The definitions are copied from the provisional definition in “What Is Creation” (“[Five Stages of Creation](../cs/reader/five-stages-en.html)”).
+<a id="cf-words"></a>The five words come from pjdhiro's bodily sense, and were there before “Exploring Creation” looked into 30 fields. The definitions are copied from the provisional definition in “Exploring Creation” (“[Five Stages of Creation](../cs/reader/five-stages-en.html)”).
 
-<figure class="glow-card reader-figure" data-zoom data-zoom-title="Five Stages of Creation: Structure and Process (Ver.1.3)"><img src="../assets/img/creation-five-stages-v1-3-en.jpg" alt="Five Stages of Creation: Structure and Process. Field: a stable state, like the sea before waves rise; a starting point in theory. Wave: differences arise in the field and rise as a sway; the situation changes, and the differences part and face each other. Edge: the border where different things meet and collide; new relations and rules arise there. Vortex: rises as one whole; the two remain distinguishable, yet it is as if they were one. Bundle: vortices affect one another and remain together as a new form; it becomes the next field. The table below gives the structure and process of each stage: field, nothing (hard to perceive) and drifting; wave, sway, opposition and separation; edge, border, relation and meeting, collision; vortex, individual, rising and embracing; bundle, direction and gathering. The five stages look like steps taken one after another, and they also look as if they happen at the same time." width="2048" height="1152" loading="lazy"><figcaption>Five Stages of Creation: Structure and Process (Ver.1.3; the figure of “What Is Creation”, with its labels translated by Claude)</figcaption></figure>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="Five Stages of Creation: Structure and Process (Ver.1.3)"><img src="../assets/img/creation-five-stages-v1-3-en.jpg" alt="Five Stages of Creation: Structure and Process. Field: a stable state, like the sea before waves rise; a starting point in theory. Wave: differences arise in the field and rise as a sway; the situation changes, and the differences part and face each other. Edge: the border where different things meet and collide; new relations and rules arise there. Vortex: rises as one whole; the two remain distinguishable, yet it is as if they were one. Bundle: vortices affect one another and remain together as a new form; it becomes the next field. The table below gives the structure and process of each stage: field, nothing (hard to perceive) and drifting; wave, sway, opposition and separation; edge, border, relation and meeting, collision; vortex, individual, rising and embracing; bundle, direction and gathering. The five stages look like steps taken one after another, and they also look as if they happen at the same time." width="2048" height="1152" loading="lazy"><figcaption>Five Stages of Creation: Structure and Process (Ver.1.3; the figure of “Exploring Creation”, with its labels translated by Claude)</figcaption></figure>
 
 Most of the points for telling the words apart are taken from the same page. Three are not on that page and were added here: the question “what faces what, and collides with it” for the edge, the remark on a swirling shape for the vortex, and the remark on breaking up for the bundle.
 
@@ -161,7 +161,7 @@ One analogy leaves the edge empty. In quantum field theory, Claude looked for a 
 
 <details><summary>More — how the analogies were gathered</summary>
 
-“[What Is Creation](../cs/?lang=en&modal=domains)” records, for each theory in 30 fields, what faces what (opposition), how they collide (collision), and how they come together (integration and new stability, or a form that did not reach it). For each theory it also notes the scale it speaks about (how fine-grained the theory is). From those records and from other pages of this site, Claude proposed candidates for which a match with the five words could be looked for, and pjdhiro chose among them.
+“[Exploring Creation](../cs/?lang=en&modal=domains)” records, for each theory in 30 fields, what faces what (opposition), how they collide (collision), and how they come together (integration and new stability, or a form that did not reach it). For each theory it also notes the scale it speaks about (how fine-grained the theory is). From those records and from other pages of this site, Claude proposed candidates for which a match with the five words could be looked for, and pjdhiro chose among them.
 
 </details>
 
@@ -172,13 +172,13 @@ An example that follows the steps is on the how-to page, “[How to Use the Curr
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/_5OvgQW6FG4" title="Video: Fertilization (Nucleus Medical Media, YouTube)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Video: “<a href="https://www.youtube.com/watch?v=_5OvgQW6FG4">Fertilization</a>” (Nucleus Medical Media, YouTube). An animation of human fertilization at the scale of cells, 5 min 42 s</figcaption></figure>
 
 - Range looked at: from human sperm heading for the egg, to one sperm and one egg fusing and the egg's membrane changing.
-- Where it does not come together: in mice, sperm lacking Izumo1 (first called Izumo), a protein on the surface of the sperm, pass through the zona pellucida and reach the egg, but cannot fuse with it. Eggs lacking Juno do not fuse with normal sperm either.
+- Where it does not come together: in mice, sperm lacking the protein Izumo1 (first called Izumo) pass through the zona pellucida and reach the egg, but cannot fuse with it. Eggs lacking Juno do not fuse with normal sperm either.
 
 <details><summary>Seen in the five words — field, wave, edge, vortex, bundle</summary>
 
 - Field: the egg in the fallopian tube. The egg is wrapped in a layer of cells called the corona radiata and, inside it, the zona pellucida.
 - Wave: about 300 million sperm enter the vagina and head for the cervix, the uterus and the fallopian tubes. Most die on the way, and only a few dozen reach the egg.
-- Edge: the sperm passes through the corona radiata and binds to receptors on the zona pellucida. Enzymes are released from the acrosome in its head, and it burrows into the zona pellucida and attaches to the egg's membrane. In mice, Izumo1, a protein on the surface of the sperm, and Juno, a protein on the surface of the egg, are known to recognize each other.
+- Edge: the sperm passes through the corona radiata and binds to receptors on the zona pellucida. Enzymes are released from the acrosome in its head, and it burrows into the zona pellucida and attaches to the egg's membrane. In mice, Izumo1, a protein that appears on the surface of the sperm after the enzymes are released, and Juno, a protein on the surface of the egg, are known to recognize each other.
 - Vortex: the membranes of the sperm and the egg fuse, and the egg draws the sperm inside. The two cells become one cell (the zygote), but within it the genetic materials of the sperm and the egg do not mix; they can be told apart as two pronuclei with 23 chromosomes each. The two pronuclei move toward each other. In mice, the maternal and paternal genomes stay apart even in the first division that follows.
 - Bundle: the video shows that, after the membranes fuse, the egg's membrane changes so that other sperm can no longer attach, and the zona pellucida hardens too. In the mouse paper, Juno quickly disappears from the egg's membrane after fusion. The authors see this as a candidate for the mechanism by which the membrane prevents fusion with further sperm.
 
@@ -202,7 +202,7 @@ Original sources: [Inoue et al. (2005)](https://doi.org/10.1038/nature03362), [B
 - Vortex: 「色即是空、空即是色」 (form is emptiness, emptiness is form). The two remain distinguishable, yet are spoken of as if they were one.
 - Bundle: from 「心無罣礙」 to the mantra. The sutra speaks of a mind without hindrance, and at the end gives the mantra. That wisdom remains as a way of being without hindrance is Claude's reading.
 
-This application is copied from the chapter in “[What is the Heart Sutra?](heart-sutra.html#hs-five-stages)” (in Japanese). For every stage, that chapter writes “might it not be read as …”. The order of the phrases in the sutra is not the order from field to bundle, so they have been rearranged. The sutra is not written as a story in which something changes in the flow of time.
+This application is copied from the chapter in “[What Is the Heart Sutra?](heart-sutra-en.html#hs-five-stages)”. For every stage, that chapter writes “might it not be read as …”. The order of the phrases in the sutra is not the order from field to bundle, so they have been rearranged. The sutra is not written as a story in which something changes in the flow of time.
 
 Original source: 『般若波羅蜜多心經』, translated into Chinese by Xuanzang ([Taishō vol. 8, no. 251, p. 848](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html))
 
@@ -284,7 +284,7 @@ Original sources: Hegel (1807), *Phenomenology of Spirit*, preface ([1907 editio
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/FBeALt3rxEA" title="Video: Quantum Field Theory (Fermilab, YouTube)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Video: “<a href="https://www.youtube.com/watch?v=FBeALt3rxEA">Quantum Field Theory</a>” (Fermilab, YouTube). Don Lincoln, a physicist at Fermilab, talks for five and a half minutes about the view of particles as waves of a field</figcaption></figure>
 
 - Range looked at: the electron field, spread through all of space.
-- Condition under which this explanation holds: a spin-1/2 field is quantized in a different way from a spin-0 field. If it is quantized in the same way, the energy has no lower bound and the theory does not hold together.
+- Condition under which this explanation holds: a spin-1/2 field is quantized in a different way from a spin-0 field. If the rules for a spin-0 field are used, problems arise, such as the energy having no lower bound, and the theory does not hold together.
 
 <details><summary>Seen in the five words — field, wave, edge, vortex, bundle</summary>
 
@@ -304,7 +304,7 @@ Original sources: [David Tong's lecture notes “Quantum Field Theory” (Univer
 
 ### <span class="toc-sec"></span><a id="cf-julia"></a>7. Julia sets: repeating one formula on the plane of complex numbers
 
-<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="Video: Folding a Circle into a Julia Set #2 (Karl Sims, YouTube)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Video: “<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>” (Karl Sims, YouTube). Folding a circle again and again with the inverse formula <code>z = ±√(z − c)</code> gives the shape of a Julia set. The two answers of the square root, <code>+</code> and <code>−</code>, fold the shape by laying two copies together. In this video, <code>c</code> changes at each step; below, one <code>c</code> is kept fixed (<a href="https://www.karlsims.com/julia.html">the author's explanation</a>)</figcaption></figure>
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="Video: Folding a Circle into a Julia Set #2 (Karl Sims, YouTube)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Video: “<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>” (Karl Sims, YouTube). Folding a circle again and again with the inverse formula <code>z = ±√(z − c)</code>, keeping the same <code>c</code>, brings it close to the shape of a Julia set. The two answers of the square root, <code>+</code> and <code>−</code>, fold the shape by laying two copies together. In this video, however, <code>c</code> changes at each fold; below, one <code>c</code> is kept fixed (<a href="https://www.karlsims.com/julia.html">the author's explanation</a>)</figcaption></figure>
 
 - Range looked at: on the plane of complex numbers, fix one `c`, and repeat squaring the value and adding `c`.
 - Where it does not come together: values that start outside the set of starting points whose values do not fly far away (the filled Julia set) fly far away and do not remain in the shape.
@@ -317,7 +317,7 @@ Original sources: [David Tong's lecture notes “Quantum Field Theory” (Univer
 - Vortex: for some `c`, the values iterated forward from 0 turn as they approach one point.
 - Bundle: going back from one point on the border and gathering all the points that appear, points appear in every part of the border and draw its shape. Starting from a point away from the border, some points may remain that do not approach the border. With `c = −1` and starting from `0`, `0` appears again every two steps back.
 
-What is similar in the vortex is the way the values turn. Claude has not found which two become one whole here. The wave and the bundle are repetition in the direction of going back through the values, and the vortex is repetition in the direction of iterating the values forward. It was Claude who put two operations in different directions into one sequence. The formula and the figures can be tried out on “[The entrepreneur's recurrence relation, and Julia sets](julia-potential.html#jp-vortex)” (in Japanese).
+What is similar in the vortex is the way the values turn. Claude has not found which two become one whole here. The wave and the bundle are repetition in the direction of going back through the values, and the vortex is repetition in the direction of iterating the values forward. It was Claude who put two operations in different directions into one sequence. The formula and the figures can be tried out on “[The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html#jp-vortex)”.
 
 Original source: [Milnor (1990)](https://arxiv.org/abs/math/9201272) (Theorem 3.9: the points reached by going back from one point on the border appear in every part of the border)
 
@@ -334,7 +334,7 @@ Original source: [Milnor (1990)](https://arxiv.org/abs/math/9201272) (Theorem 3.
 
 - Field: Prigogine explains that, below the critical value, small flows that depart from the average state may arise but are damped and disappear.
 - Wave: once the temperature gradient exceeds a certain value, some fluctuations grow.
-- Edge: buoyancy contends with the viscosity and heat conduction that hold it back (Rayleigh's model). The layer Bénard experimented on was a thin layer with an open upper surface, and its conditions differ from this model. Once the value is exceeded, if the initial disturbances are small enough, the pattern of disturbance that grows fastest becomes dominant.
+- Edge: buoyancy contends with the viscosity and heat conduction that hold it back (Rayleigh's model). In this model, once the temperature gradient exceeds the dividing value, if the initial disturbances are small enough, the pattern of disturbance that grows fastest becomes dominant. The layer Bénard experimented on was a thin layer with an open upper surface, and its conditions differ from this model.
 - Vortex: the grown fluctuation becomes an order sustained by the exchange of energy with the outside, and the layer divides into cells.
 - Bundle: a network of irregular polygons slowly approaches one of regular hexagons, as long as the conditions are kept uniform and constant (a tendency reported in Bénard's experiments).
 
@@ -376,7 +376,7 @@ Two passages of the *Bansenshūkai* (『萬川集海』) are read with the five 
 - Vortex: when one has mastered the way of benevolence, righteousness, loyalty and sincerity, one's mind becomes the single character 「忍」. At the beginning of the same volume, the original explains that this character is written as 「刄ノ心」, the heart of the blade ([frame 10](https://www.digital.archives.go.jp/img/4465135#10)).
 - Bundle: when the mind becomes the character 忍, it is not violated by outside things, does not falter in the least in anything, and becomes the courage that comes from duty.
 
-Original source: *Bansenshūkai*, booklet 2, [frame 18](https://www.digital.archives.go.jp/img/4465135#18). The transcription and the gist are in “[How to hold one's mind, as written in the books of the ninja arts](ninja-mind.html#nm-bansen-2-18r)” (in Japanese).
+Original source: *Bansenshūkai*, booklet 2, [frame 18](https://www.digital.archives.go.jp/img/4465135#18). The transcription and the gist are in “[How to Hold One's Mind, as Written in the Books of the Ninja Arts](ninja-mind-en.html#nm-bansen-2-18r)”.
 
 **二字之事 (on the two characters): the circulation of one principle in heaven and earth**
 
@@ -389,7 +389,7 @@ Original source: *Bansenshūkai*, booklet 2, [frame 18](https://www.digital.arch
 
 The original writes of forms as temporary and provisional.
 
-Original source: *Bansenshūkai*, booklet 2, [frame 23](https://www.digital.archives.go.jp/img/4465135#23) to [frame 28](https://www.digital.archives.go.jp/img/4465135#28). The transcription was read by Claude from cursive script and may contain misreadings. Part of this passage is also in “[How to hold one's mind, as written in the books of the ninja arts](ninja-mind.html#nm-bansen-2-28r)” (in Japanese).
+Original source: *Bansenshūkai*, booklet 2, [frame 23](https://www.digital.archives.go.jp/img/4465135#23) to [frame 28](https://www.digital.archives.go.jp/img/4465135#28). The transcription was read by Claude from cursive script and may contain misreadings. Part of this passage is also in “[How to Hold One's Mind, as Written in the Books of the Ninja Arts](ninja-mind-en.html#nm-bansen-2-28r)”.
 
 </details>
 
@@ -401,13 +401,13 @@ Original source: *Bansenshūkai*, booklet 2, [frame 23](https://www.digital.arch
 <a class="cp-stage-tools__btn" href="#cf-five-stages-fig">Figure of the five stages of creation</a>
 </div>
 
-<figure class="glow-card reader-figure" id="cf-five-stages-fig" data-peek data-peek-title="The five stages of creation" hidden><img src="../assets/img/creation-five-stages-v1-3-en.jpg" alt="Five Stages of Creation: Structure and Process. The same figure as in the section “The five words, and how to tell which one fits”: field, wave, edge, vortex and bundle, with a table of the structure and process of each stage." width="2048" height="1152" loading="lazy"><figcaption>Five Stages of Creation: Structure and Process (Ver.1.3)<br><a href="../cs/?lang=en">What Is Creation</a></figcaption></figure>
+<figure class="glow-card reader-figure" id="cf-five-stages-fig" data-peek data-peek-title="The five stages of creation" hidden><img src="../assets/img/creation-five-stages-v1-3-en.jpg" alt="Five Stages of Creation: Structure and Process. The same figure as in the section “The five words, and how to tell which one fits”: field, wave, edge, vortex and bundle, with a table of the structure and process of each stage." width="2048" height="1152" loading="lazy"><figcaption>Five Stages of Creation: Structure and Process (Ver.1.3)<br><a href="../cs/?lang=en">Exploring Creation</a></figcaption></figure>
 
 <div id="cf-five-stages-doc">
 
 <a id="cf-five-stages"></a>Looking at things with this framework can itself be seen in five stages. pjdhiro sees this framework as something that gives rise to a vortex called insight. When you look at what is in front of you with the five words, an insight arises into what is happening now, and where. That insight becomes a fluctuation, and gives rise to the next vortex. Giving rise to the next vortex is the aim of this framework. <!--出どころ:発言 2026-12-21-->
 
-In the five stages, a fluctuation is where a wave rises in the field. (The definition in “[What Is Creation](../cs/reader/five-stages-en.html)” writes of the wave, “Differences arise in the field and rise as a sway”, and a sentence added for all five stages writes that “it began when the field started to sway”.)
+In the five stages, a fluctuation is where a wave rises in the field. (The definition in “[Exploring Creation](../cs/reader/five-stages-en.html)” writes of the wave, “Differences arise in the field and rise as a sway”, and a sentence added for all five stages writes that “it began when the field started to sway”.)
 
 </div>
 
@@ -417,12 +417,20 @@ In the five stages, a fluctuation is where a wave rises in the field. (The defin
 
 <a id="cf-in-site"></a>This site uses this framework in the following places.
 
-- [What Is Creation](../cs/?lang=en): applies the five words to theories from 30 fields, lines them up, and looks at whether similar shapes are reported
-- The chapter “Applied to the five stages of creation” on the concept pages: looks at one concept with the five words (for example, [What is conflict?](conflict.html#創造の5段階), in Japanese)
+- [Exploring Creation](../cs/?lang=en): applies the five words to theories from 30 fields, lines them up, and looks at whether similar shapes are reported
+- The chapter “Applied to the five stages of creation” on the concept pages: looks at one concept with the five words (for example, [What Is Conflict?](conflict-en.html#applied-to-the-five-stages-of-creation))
 - [People Side of Current State Analysis](psyche-asis-en.html): applies the edge stage to the part of a relationship between two people that involves intimacy or closeness
 - [Love-Driven Development](ldd-creation-en.html): describes the shape of development in the five words
 
 How to actually look with the framework is on the how-to page, “[How to Use the Current State Analysis Framework for Creation](creation-framework-use-en.html)”.
+
+## How to do it
+
+<!--OPEN-->
+
+- **Look with the five words**: look at what is in front of you with the five words, and grasp what is happening now.
+
+The order in which to look is on the page “[How to Use the Current State Analysis Framework for Creation](creation-framework-use-en.html)”.
 
 ## How might it be received, depending on the stage of development?
 
@@ -430,7 +438,7 @@ How to actually look with the framework is on the how-to page, “[How to Use th
 
 <a id="cf-stages"></a>The current state analysis framework for creation may look like a different thing depending on the developmental stage of the person who receives it. For example, it may look like a set of rules for applying the words correctly, like a tool for predicting what happens next, or like one of many ways of seeing.
 
-The view that the same words are received differently depending on the stage is a hypothesis of this site. The features of each stage as a whole are in “<a href="stage-descriptions.html#stage-features" data-peek-remote>Stage features</a>” (in Japanese).
+The view that the same words are received differently depending on the stage is a hypothesis of this site. The features of each stage as a whole are in “<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Stage features</a>”.
 
 The next table sets side by side, one row per stage, what the developmental researcher Cook-Greuter writes and how, inferring from it, Claude thinks the framework might be received.
 
@@ -458,7 +466,7 @@ Source: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://
 
 - **Do not read it as a theory**: McGinnis and Ostrom use the word framework separately from theories, which posit causal relations ([McGinnis & Ostrom, 2014](https://doi.org/10.5751/ES-06387-190230)). The framework method in qualitative research recommends having an “other” code under each category, so that data that do not fit are not overlooked ([Gale et al., 2013](https://doi.org/10.1186/1471-2288-13-117)). In this framework too, what does not fit the five words is left as not fitting.
 - **Choose the name by the purpose**: when the five words are used for the purpose of analysis, call it the current state analysis framework for creation. When speaking of the very shape in which things come into being, call it the structure of creation or the stages of creation.
-- **Do not mix it with the testing of the hypothesis**: the hypothesis that creation has stages is still being tested in “[What Is Creation](../cs/?lang=en)”. This framework is in use for looking at things without waiting for the result of that testing. That it can be used as a frame cannot be read as proof that the hypothesis has been confirmed. <!--出どころ:発言 2026-12-21-->
+- **Do not mix it with the testing of the hypothesis**: the hypothesis that creation has stages is still being tested in “[Exploring Creation](../cs/?lang=en)”. This framework is in use for looking at things without waiting for the result of that testing. That it can be used as a frame cannot be read as proof that the hypothesis has been confirmed. <!--出どころ:発言 2026-12-21-->
 - **Do not mistake it for things close to it**: “[People Side of Current State Analysis](psyche-asis-en.html)” is also called a framework for current state analysis, but it uses several existing theories as parts and connects them in a flow. The four stages of [creative thinking](creative-thinking-en.html) ([Wallas, 1926](https://archive.org/details/theartofthought)) look at how a person works on one problem, from preparation until an idea comes and is verified. The things looked at with the five words are not limited to human thought.
 
 <!--PART:Appendix-->
@@ -470,7 +478,7 @@ Source: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://
 - Is fitting everything a strength of the framework, or its looseness? In what form will things that do not fit be found?
 - Does the structure of creation have five stages? As the exploration goes on, how will the words of the framework change?
 
-## How this page was made
+## About this page
 
 Claude wrote the sentence of the definition, and pjdhiro judged that this sentence would do. pjdhiro chose the name. Both were done in Japanese; the English is Claude's translation. As for the works cited in the chapter on cautions, Claude read and checked the section “WHY A FRAMEWORK?” of McGinnis and Ostrom (2014), the text of Gale et al. (2013), and chapter 4 of Wallas (1926).
 

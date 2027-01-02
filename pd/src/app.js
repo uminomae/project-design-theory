@@ -6,6 +6,7 @@ import { loadRandomShader } from './bootstrap/shaders.js';
 import { KNOWLEDGE_ENTRIES, MENU_ITEMS, SHADER_PATHS, TRANSLATIONS } from './content/site-data.mjs';
 import { getSearchParams } from './lib/query-state.js';
 import { bindFigureReadings } from './ui/figure-reading.js';
+import { keepHashLanding } from './ui/hash-landing.js';
 import { createHomeToc } from './ui/home-toc.js';
 import { bindHomeWords } from './ui/home-words-entry.js';
 import { createHeroGallery } from './ui/hero-gallery.js';
@@ -21,6 +22,7 @@ import { createSiteFind } from './ui/site-find.js';
 // 背景の読み込み中にも、スクロールに合わせてスライダーを止める。
 bindHomeScroll(createHeroGallery(document.querySelector('[data-hero-gallery]')));
 runHeroIntro();
+keepHashLanding();
 
 try {
     await loadRandomShader(SHADER_PATHS, import.meta.url);
@@ -60,21 +62,26 @@ const i18n = createI18n({
     translations: TRANSLATIONS,
     onLanguageChange: async (lang) => {
         speakHomeWords(lang);
+        renderMenu(lang);
         if (modalRouter) {
             await modalRouter.handleLanguageChange(lang);
         }
     },
 });
 
-renderSiteMenu({
-    menuElement: dom.menuElement,
-    items: MENU_ITEMS,
-    siteRoot: new URL('./', location.href).pathname,
-    knowledgeEntries: KNOWLEDGE_ENTRIES,
-    translate: i18n.translate,
-    lang: i18n.getCurrentLang(),
-});
-i18n.applyTranslations(dom.menuElement, i18n.getCurrentLang());
+// 言語を替えると行き先も変わる（hrefEn）ので、替えるたびに描き直す
+function renderMenu(lang) {
+    renderSiteMenu({
+        menuElement: dom.menuElement,
+        items: MENU_ITEMS,
+        siteRoot: new URL('./', location.href).pathname,
+        knowledgeEntries: KNOWLEDGE_ENTRIES,
+        translate: i18n.translate,
+        lang,
+    });
+    i18n.applyTranslations(dom.menuElement, lang);
+}
+renderMenu(i18n.getCurrentLang());
 
 // 棚（モジュールの木）が 10 件を超えたら、残りを「その他（N 件）」のモーダルへ
 const shelfOverflow = shelfMoreModal

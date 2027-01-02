@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 information-processing-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="機械：一つだけ：概念ページの章の順（一部が工事中）。台帳に載る">
     <title>情報処理とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/information-processing.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/information-processing.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/information-processing-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="このサイトが、身体の中を流れる信号の処理を広い意味の情報処理と呼ぶときの概念ページ（工事中・一部）。記号情報処理と感情処理の二つの側面を、大まかな枠として包む。情報処理の語は曖昧で、多くは記号情報処理を指す。">
@@ -50,13 +53,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/information-processing.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「情報処理」のクラスの箱。性質の名は、受けるもの・すること・信号の例">
+    <meta property="og:image:alt" content="「情報処理」のクラスの箱。性質の名は、流れるもの・信号の例・別の呼び名。働きの名は、処理する">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/information-processing.png">
     <meta name="twitter:title" content="情報処理とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-10">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2027-01-02">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +80,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "情報処理", "url": "https://uminomae.github.io/project-design-theory/reader/information-processing.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-10",
-          "dateModified": "2026-12-28",
+          "dateModified": "2027-01-02",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "情報処理"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -91,6 +94,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="information-processing.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="information-processing-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -101,14 +108,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2027-01-02<br>
                 最終レビュー：Claude Fable 5.2・2026-12-25・<a href="https://github.com/uminomae/project-design-theory/blob/0286e5c92b45669ea036ccef0af231c4dcba3b63/pd/knowledge/research/information-processing/READER-information-processing.md">ver. 1.036</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/information-processing/READER-information-processing.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。創造の5段階・このサイトの中で・発達の段階の章は、工事中の所があります。
             </div>
             <header class="reader-hero">
-                <h1>情報処理とは <span class="reader-version" data-reader-version="1.042" title="版。直すたびに 0.001 上がります">ver. 1.042</span></h1>
+                <h1>情報処理とは <span class="reader-version" data-reader-version="1.043" title="版。直すたびに 0.001 上がります">ver. 1.043</span></h1>
                 <p class="reader-subtitle">記号情報処理と感情処理を側面に持つ、信号の処理</p>
             </header>
             <article class="reader-article prose-block">
@@ -116,7 +123,7 @@
 <p>このページは、pjdhiro の依頼で Claude が、記号情報処理と感情処理の二つの側面を包む、広い意味の「情報処理」という概念を解説しています。</p>
 <p>問い：このサイトでいう情報処理とは、何を受けて、何をして、何を渡すことでしょうか。</p>
 <p>今のところの答え：信号を受けて解き、ほかの形に変えて渡すことです。</p>
-<p>骨格：一旦の定義と二つの側面の枠を先に置き、通信の工学と心理学での言われ方と語の来歴と切り出されたわけを見て、取り違えやすい区別へ進みます。</p>
+<p>骨格：一旦の定義と二つの側面の枠を先に置き、通信の工学・心理学・生物学での言われ方と語の来歴と切り出されたわけを見て、取り違えやすい区別へ進みます。</p>
 </div>
 
 <p>受けるものの信号と、二つの側面は、次のページにあります。</p>
@@ -135,7 +142,7 @@
 </a>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/information-processing.png" width="1200" height="630" alt="「情報処理」のクラスの箱。性質の名は、受けるもの・すること・信号の例" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/information-processing.png" width="1200" height="630" alt="「情報処理」のクラスの箱。性質の名は、流れるもの・信号の例・別の呼び名。働きの名は、処理する" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>このサイトでいう情報処理とは、何を受けて、何をして、何を渡すことでしょうか。</p>
@@ -144,14 +151,19 @@
 <p>このサイトでは、情報処理を、信号を受けて、解き、ほかの形に変えて渡すことと置きます。信号は広い意味で使い、神経伝達物質やホルモン、神経の働き、視覚や聴覚の情報を伝える信号も含みます。情報処理には、記号情報処理と感情処理の二つの側面があります（<a href="#ip-definition">一旦の定義</a>）。</p>
 </div>
 
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">主に見る面 → 感情処理</span></p>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">主に見る面 → 記号情報処理</span></p>
+
 <details id="fig-information-processing-definition-props" data-peek hidden><summary>情報処理のクラス図のプロパティ</summary>
 
 <ul>
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「情報処理」</li>
-<li>性質（属性）：「受けるもの」「すること」「信号の例」「別の呼び名」</li>
-<li>つながり（関連）：「信号」「情報処理のデザインパターン」</li>
+<li>性質（属性）：「流れるもの」「信号の例」「別の呼び名」</li>
+<li>メソッド：「処理する」</li>
+<li>つながり（関連）：「感情処理」「記号情報処理」「信号」「情報処理のデザインパターン」</li>
 <li>制約：「二つを、切り離して読まない」「二つは大まかな枠で、収まらない所が出る」「情報の量を、意味の量と読まない」</li>
 <li>下位の組（主に見る面）：「記号情報処理」「感情処理」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
@@ -163,9 +175,9 @@
 <p class="fig-title"><b>情報処理のクラス図</b> <a class="info-i" href="#fig-information-processing-definition-props" aria-label="情報処理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-information-processing-definition" data-zoom data-zoom-title="情報処理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="情報処理のクラス図。性質は四つ：信号（身体の中を流れ、信号のように扱えるもの全部）を受ける。解き、ほかの形に変えて渡す。信号の例は神経伝達物質・ホルモン・神経の働き・視覚や聴覚の信号。別の呼び名は信号処理。主に見る面で分けた下位は、記号情報処理と感情処理。信号（受けるもの）と、情報処理のデザインパターン（情報処理の型を並べる読み物）につながる。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いてある。制約は三つ：二つを切り離して読まない、二つは大まかな枠で、収まらない所が出る、情報の量を意味の量と読まない。">
-<rect width="1440" height="760" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="350" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 845" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「情報処理」のクラスがあります。性質は、「流れるもの」（信号（身体の中を流れ、信号のように扱えるもの全部））、「信号の例」（神経伝達物質・ホルモン・神経の働き・視覚や聴覚の信号）、「別の呼び名」（信号処理）です。メソッドは、「処理する」（信号を解き、ほかの形に変えて渡す）です。下位の組「主に見る面」に、「記号情報処理」「感情処理」が並びます。つながりの線が、「感情処理」（主に見る面の一つ）、「記号情報処理」（主に見る面の一つ）、「信号」（受けて処理する）、「情報処理のデザインパターン」（情報処理の型を並べる）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「二つを、切り離して読まない」「二つは大まかな枠で、収まらない所が出る」「情報の量を、意味の量と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="845" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="435" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">情報処理</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -173,67 +185,88 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「受けるもの」の章へ"><title>性質「受けるもの」の章へ</title>
+<rect x="541.5" y="404" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="428" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="541.5" y="509" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="533" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「流れるもの」の章へ"><title>性質「流れるもの」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">受けるもの = 信号（身体の中を流れ、信号のように扱えるもの全</text>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">流れるもの = 信号（身体の中を流れ、信号のように扱えるもの全</text>
 <text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">部）</text>
 </a>
-<a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「すること」の章へ"><title>性質「すること」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="265" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">すること = 解き、ほかの形に変えて渡す</text>
-</a>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「信号の例」の章へ"><title>性質「信号の例」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="321" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">信号の例 = 神経伝達物質・ホルモン・神経の働き・</text>
-<text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">視覚や聴覚の信号</text>
+<rect class="uml-link__hit" x="546.0" y="265" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">信号の例 = 神経伝達物質・ホルモン・神経の働き・</text>
+<text class="uml-link__name" x="558.0" y="323" font-size="19" text-anchor="start" fill="#0f172a">視覚や聴覚の信号</text>
 </a>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「別の呼び名」の章へ"><title>性質「別の呼び名」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="401" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="435" font-size="19" text-anchor="start" fill="#0f172a">別の呼び名 = 信号処理</text>
+<rect class="uml-link__hit" x="546.0" y="345" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">別の呼び名 = 信号処理</text>
 </a>
-<a class="uml-link" href="signal.html" aria-label="信号のページへ"><title>信号のページへ</title>
+<line x1="540.0" y1="440" x2="1140.0" y2="440" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="メソッド「処理する」の章へ"><title>メソッド「処理する」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="447" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="481" font-size="19" text-anchor="start" fill="#0f172a">処理する()</text>
+</a>
+<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">信号</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">受けて処理する</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">主に見る面の一つ</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="information-processing-patterns.html" aria-label="情報処理のデザインパターンのページへ"><title>情報処理のデザインパターンのページへ</title>
+<a class="uml-link" href="symbolic-processing.html" aria-label="記号情報処理のページへ"><title>記号情報処理のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="147.0" font-size="14" text-anchor="middle" fill="#0f172a">情報処理のデザインパ</text>
-<text class="uml-link__name" x="125.0" y="164.0" font-size="14" text-anchor="middle" fill="#0f172a">ターン</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">記号情報処理</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">情報処理の型を並べる</text>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">主に見る面の一つ</text>
 <polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="signal.html" aria-label="信号のページへ"><title>信号のページへ</title>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">信号</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">受けて処理する</text>
+<polyline points="230,234.0 476,234.0 540.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="information-processing-patterns.html" aria-label="情報処理のデザインパターンのページへ"><title>情報処理のデザインパターンのページへ</title>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="315.0" font-size="14" text-anchor="middle" fill="#0f172a">情報処理のデザインパ</text>
+<text class="uml-link__name" x="125.0" y="332.0" font-size="14" text-anchor="middle" fill="#0f172a">ターン</text>
+<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">情報処理の型を並べる</text>
+<polyline points="230,318.0 476,318.0 540.0,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,68 1179.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,68 L1179.0,76.0 L1179.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1195.0" y="120" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<polyline points="840,496 840.0,476.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,460 L848.0,476.0 L832.0,476.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="488" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 主に見る面</text>
-<line x1="705.0" y1="496" x2="975.0" y2="496" stroke="#6d28d9" stroke-width="2"/>
-<line x1="705.0" y1="496" x2="705.0" y2="530" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="840,581 840.0,561.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,545 L848.0,561.0 L832.0,561.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="573" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 主に見る面</text>
+<line x1="705.0" y1="581" x2="975.0" y2="581" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="581" x2="705.0" y2="615" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="「記号情報処理」の章へ"><title>「記号情報処理」の章へ</title>
-<rect x="585.0" y="530" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="565" font-size="17" text-anchor="middle" fill="#0f172a">記号情報処理</text>
+<rect x="585.0" y="615" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="650" font-size="17" text-anchor="middle" fill="#0f172a">記号情報処理</text>
 </a>
-<line x1="975.0" y1="496" x2="975.0" y2="530" stroke="#6d28d9" stroke-width="2"/>
+<line x1="975.0" y1="581" x2="975.0" y2="615" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="「感情処理」の章へ"><title>「感情処理」の章へ</title>
-<rect x="855.0" y="530" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="565" font-size="17" text-anchor="middle" fill="#0f172a">感情処理</text>
+<rect x="855.0" y="615" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="650" font-size="17" text-anchor="middle" fill="#0f172a">感情処理</text>
 </a>
-<path class="uml-link__edge" d="M20 620H1408L1420 632V740H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 620V632H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="654" font-size="17" text-anchor="start" fill="#0f172a">{二つを、切り離して読まない}</text>
-<text x="36" y="686" font-size="17" text-anchor="start" fill="#0f172a">{二つは大まかな枠で、収まらない所が出る}</text>
-<text x="36" y="718" font-size="17" text-anchor="start" fill="#0f172a">{情報の量を、意味の量と読まない}</text>
-<polyline points="1140.0,440 1432,440 1432,680.0 1420,680.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 705H1408L1420 717V825H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 705V717H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="739" font-size="17" text-anchor="start" fill="#0f172a">{二つを、切り離して読まない}</text>
+<text x="36" y="771" font-size="17" text-anchor="start" fill="#0f172a">{二つは大まかな枠で、収まらない所が出る}</text>
+<text x="36" y="803" font-size="17" text-anchor="start" fill="#0f172a">{情報の量を、意味の量と読まない}</text>
+<polyline points="1140.0,525 1432,525 1432,765.0 1420,765.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>情報処理を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -276,13 +309,19 @@
 <p><strong>情報処理は、信号を受けて、解き、ほかの形に変えて渡すことです。このサイトでは、信号を広い意味で使います。身体の中を流れ、信号のように扱えるものは、全部信号と呼びます。神経伝達物質やホルモン、脳や神経の働きも、視覚や聴覚の情報を伝える信号も含みます。そうした信号の処理を、このページでは情報処理と呼びます。信号処理と呼ぶときも、同じ所を指します。</strong></p>
 <p>たとえば、会議で人の話を聞き、要点をメモにして、欠席した人に渡す場面です（Claude の例）。受けるのは、耳に届いた声の信号です。それを言葉として解き、短い文字に変えて、欠席した人に渡します。</p>
 <p>信号が何を指すかは、概念ページ「<a href="signal.html#sg-definition">信号とは</a>」にあります。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">流れるもの → 信号</span></p>
+
 <p>ただ、情報処理は曖昧な語です。通信や IT の文脈をはじめ、多くの場面では、下の記号情報処理を指して使われます。このサイトでも、情報処理の語に出会ったら、広い意味の情報処理か、記号情報処理か、感情処理かのどれに当たるかを、一旦立ち止まって見ます。</p>
-<p>広い意味の情報処理には、二つの側面があります。脳が信号を記号（言葉・数・図）として解釈する面を主に見たものを記号情報処理、心の情報を主に見たものを感情処理と呼びます（定義の図の「主に見る面」）。それぞれ、概念ページ「<a href="symbolic-processing.html">記号情報処理とは</a>」と「<a href="emotional-processing.html">感情処理とは</a>」で、入力から出力まで通して見ます。どの信号の処理がどちらに当たるかを細かく見分けられるほどには、まだ分かっていません。このサイトでは、二つを大まかな分類の枠として使い、枠に収まらない所や重なる所が出ると置きます。人の中では、この二つが並んで動き、互いに頼り合っています。感情処理を切り出したわけは、概念ページ「<a href="emotional-processing.html#ep-why">感情処理とは</a>」の「なぜ、感情処理という語が切り出されたのか」にあります。</p>
+<p>広い意味の情報処理には、二つの側面があります。脳が信号を記号（言葉・数・図）として解釈する面を主に見たものを記号情報処理、心の情報を主に見たものを感情処理と呼びます（定義の図の「主に見る面」）。それぞれ、概念ページ「<a href="symbolic-processing.html">記号情報処理とは</a>」と「<a href="emotional-processing.html">感情処理とは</a>」で、入力から出力まで通して見ます。</p>
+<p>どの信号の処理がどちらに当たるかを細かく見分けられるほどには、まだ分かっていません。このサイトでは、二つを大まかな分類の枠として使い、枠に収まらない所や重なる所が出ると置きます。</p>
+<p>人の中では、この二つが並んで動き、互いに頼り合っています。感情処理を切り出したわけは、概念ページ「<a href="emotional-processing.html#ep-why">感情処理とは</a>」の「なぜ、感情処理という語が切り出されたのか」にあります。</p>
 <p>上の会議の例では、話を言葉として解いてメモにする流れが、記号情報処理の側です。同じ会議で、話し手の声の硬さに気づいて心配になり、終わったあとに声をかけることもあります。こちらは感情処理の側です。</p>
 </div></details><details class="sec" id="情報処理はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">情報処理は、これまでどう言われてきたか</h2></summary><div class="secbody">
 
 
-<p><a id="ip-sayings"></a>情報を、量として扱い、送り、処理するという見方は、通信の工学で形になり、心理学と計算機の分野に渡りました。機械の処理にも、人の処理にも当てられてきました。ここでは、通信の工学と心理学の二つの論と、日本の学会の名を見ます。シャノンの論文には、「情報処理」に当たる語は出てきません。どれも、選び方の多さとしての情報や、計算機の扱う情報を指していて、このサイトでいう記号情報処理の側に近い扱い方だと読めます（このページの読み）。人の側の処理を語ってきた外の語を、このサイトの信号・記号情報処理・感情処理へ読み替えた表は、「<a href="human-information-processing.html#hp-map">人の情報処理の語を、意識とはの地図で読む</a>」にあります。</p>
+<p><a id="ip-sayings"></a>情報を、量として扱い、送り、処理するという見方は、通信の工学で形になり、心理学と計算機の分野に渡りました。機械の処理にも、人の処理にも当てられてきました。ここでは、通信の工学と心理学の二つの論と、生物学の教科書が書く体の中の信号と、日本の学会の名を見ます。</p>
+<p>シャノンの論文には、「情報処理」に当たる語は出てきません。シャノンとミラーの論も、学会の名も、選び方の多さとしての情報や、計算機の扱う情報を指していて、このサイトでいう記号情報処理の側に近い扱い方だと読めます（このページの読み）。</p>
+<p>人の側の処理を語ってきた外の語を、このサイトの信号・記号情報処理・感情処理へ読み替えた表は、「<a href="human-information-processing.html#hp-map">人の情報処理の語を、意識とはの地図につなぐ</a>」にあります。</p>
 <details class="ps-sub" id="ip-shannon" open data-peek-title="通信の工学：意味を外して、通報を信号に変えて送る（情報処理とは）"><summary>通信の工学：意味を外して、通報を信号に変えて送る</summary>
 
 <p>クロード・シャノンは、1948 年の論文で、通信の根本の問題を、ある点で選ばれた通報（メッセージ）を、別の点で、そのままか近い形で再現することと書きました。通報は意味を持つことが多いが、意味の面は工学の問題に関わらない、とシャノンは書いています。大事なのは、通報が、ありうる通報の集まりから選ばれた一つだということです。</p>
@@ -318,6 +357,21 @@
 
 </details>
 
+<details class="ps-sub" id="ip-biology" open data-peek-title="生物学：体の中で、信号を受けて、別の信号に変える（情報処理とは）"><summary>生物学：体の中で、信号を受けて、別の信号に変える</summary>
+
+<p>このサイトの一旦の定義は、神経伝達物質やホルモンも、信号に含めています。体の中のそうした信号がどう受け渡されるかは、生物学の教科書に書かれています。</p>
+<p>信号を出す細胞は、小さな分子を放ちます。神経の細胞の中では、信号は電気の衝撃として伝わります。衝撃が末端に着くと、神経伝達物質が放たれ、すき間を渡って、次の細胞へ届きます。ホルモンは、血の流れに乗って、離れた所の細胞まで運ばれます。</p>
+<p>受け取る側の細胞には、受容体というたんぱく質があります。決まった信号の分子には、決まった受容体があり、ふつうは、その分子だけと結び付きます。どの細胞も、同じ信号に応じるわけではありません。</p>
+<p>細胞の表面の受容体は、信号の分子と結び付くと、細胞の外の信号を、中の信号に変えます。神経伝達物質が次の神経の細胞の受容体に結び付くと、その細胞の電位が変わり、次の電気の衝撃が起こります。</p>
+<p>目や耳や皮膚の感覚でも、光や音や圧力が、神経の電気の信号に変えられます。感覚の種類ごとに決まった道すじを通って届いた信号を、脳が解釈します。感じ取ることは、感覚を受ける所でなく、脳で起こる、と教科書は書いています。</p>
+<p>このページの一旦の定義の「受けて、解き、ほかの形に変えて渡す」と、形が似ています。教科書は、この仕組みを情報処理の定義として書いているのではありません。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：Clark, M. A., Douglas, M., &amp; Choi, J. (2018). <em>Biology 2e</em>. OpenStax（教科書で DOI は無い。出版元の公開の版で本文照合済。頁が無いので節で示す）。信号の分子・受容体・神経伝達物質・ホルモンは <a href="https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors">9.1 節 Signaling Molecules and Cellular Receptors</a>、感覚の信号が電気の信号に変わることと、脳が解釈することは <a href="https://openstax.org/books/biology-2e/pages/36-1-sensory-processes">36.1 節 Sensory Processes</a>。訳は Claude。</p>
+</details>
+
+</details>
+
 <details class="ps-sub" id="ip-ipsj" open><summary>日本語の「情報処理」：コンピュータとコミュニケーションを中心に</summary>
 
 <p>日本では、情報処理学会が、1960 年 4 月 22 日に設立されました。学会のいまの定款は、目的を、コンピュータとコミュニケーションを中心とした情報処理に関する学術と技術の振興としています。日本語の情報処理は、少なくともこの学会の名と定款では、その二つを中心にした分野を指しています。</p>
@@ -331,8 +385,12 @@
 </div></details><details class="sec" id="情報処理という語はどこから来たか" open><summary><h2 class="sec-h2">情報処理という語は、どこから来たか</h2></summary><div class="secbody">
 
 
-<p><a id="ip-origin"></a>情報処理の「情報」に、測れる量としての意味を与えたのは、通信の工学の流れです。シャノンは、電信の速さと情報の伝送を扱ったナイキストとハートレーの論文を、理論の土台に挙げています。シャノンは、ありうる通報がどれも同じように選ばれそうなとき、その数か、数とともに増える量を、情報の物差しにできると書いています。そのうちいちばん自然なのは、ハートレーが指摘したとおり、数の対数だ、とも書いています。通報の統計まで考えるときは、この定義を大きく広げる必要がある、とも書いています。2 を底にした単位を、二進の桁（binary digits）、短くビット（bits）と呼ぶことにし、この語は J. W. テューキーの案だ、とシャノンは書いています。</p>
-<p>この物差しは、通信の外にも渡りました。シャノン自身が、記号の並びを送る離散の場合は、通信の理論だけでなく、計算機の理論や電話交換の設計にも当てはまると書いています。心理学では、ミラーが、情報の量は、心理学が長く分散の名で扱ってきたのと全く同じ概念だと書き、人の判断と記憶を、その物差しで測りました。日本語の情報処理は、1960 年に、学会の名になりました。いまの定款は、コンピュータとコミュニケーションを中心にした情報処理を目的に挙げています（<a href="#ip-sayings">これまでの言われ方</a>）。</p>
+<p><a id="ip-origin"></a>情報処理の「情報」に、測れる量としての意味を与えたのは、通信の工学の流れです。シャノンは、電信の速さと情報の伝送を扱ったナイキストとハートレーの論文を、理論の土台に挙げています。</p>
+<p>シャノンは、ありうる通報がどれも同じように選ばれそうなとき、その数か、数とともに増える量を、情報の物差しにできると書いています。そのうちいちばん自然なのは、ハートレーが指摘したとおり、数の対数だ、とも書いています。</p>
+<p>通報の統計まで考えるときは、この定義を大きく広げる必要がある、とも書いています。2 を底にした単位を、二進の桁（binary digits）、短くビット（bits）と呼ぶことにし、この語は J. W. テューキーの案だ、とシャノンは書いています。</p>
+<p>この物差しは、通信の外にも渡りました。シャノン自身が、記号の並びを送る離散の場合は、通信の理論だけでなく、計算機の理論や電話交換の設計にも当てはまると書いています。</p>
+<p>心理学では、ミラーが、情報の量は、心理学が長く分散の名で扱ってきたのと全く同じ概念だと書き、人の判断と記憶を、その物差しで測りました。</p>
+<p>日本語の情報処理は、1960 年に、学会の名になりました。いまの定款は、コンピュータとコミュニケーションを中心にした情報処理を目的に挙げています（<a href="#ip-sayings">これまでの言われ方</a>）。</p>
 <details class="acc"><summary>注 — 語の初めの用例</summary>
 
 <p>「情報処理（information processing）」という組み合わせの語が、いつ、誰の文で初めて使われたかは、まだ原典で確かめていません。この章は、確かめられた二つの論と、学会の名の範囲で書いています。</p>
@@ -347,13 +405,15 @@
 
 
 <p><a id="ip-why"></a>情報を測れる量として扱う物差しができて、電信・電話・計算機・人の判断のように、中身の違うものを、一つに語れるようになりました（このページの読み）。</p>
-<p>シャノンは、帯域の広さと、信号と雑音の比を交換する新しい変調の方式（PCM・PPM）が出てきたことで、通信の一般の理論への関心が強まった、と論文を書き始めています。そこで、通報の意味を外し、ありうる通報からの、選び方の多さだけを測ることにしました。そうすることで、電信の点と線も、電話の電流も、テレビの明るさの関数も、同じ系の図の中に置けました。ミラーは、情報理論が、刺激の材料を較正し、被験者の成績を測る物差しになる、と書いています。</p>
+<p>シャノンは、帯域の広さと、信号と雑音の比を交換する新しい変調の方式（PCM・PPM）が出てきたことで、通信の一般の理論への関心が強まった、と論文を書き始めています。</p>
+<p>そこで、通報の意味を外し、ありうる通報からの、選び方の多さだけを測ることにしました。そうすることで、電信の点と線も、電話の電流も、テレビの明るさの関数も、同じ系の図の中に置けました。ミラーは、情報理論が、刺激の材料を較正し、被験者の成績を測る物差しになる、と書いています。</p>
 <details class="acc"><summary>注 — この章の読み</summary>
 
 <p>「一つに語れるようになった」という読みは、二つの論の書き出しとまとめから、Claude が組んだものです。「情報処理」という語そのものが要ったわけは、まだ確かめていません。</p>
 </details>
 
-<p>このサイトが、情報処理を広い意味に置き直したわけは、別にあります。人は、記号と感情を、同時に、互いに頼り合いながら処理している、と pjdhiro は見ています。その見方から、信号を処理する広い意味の情報処理を置き、記号情報処理と感情処理を、その二つの側面として切り出しました。その経緯は、「<a href="emotional-processing.html#ep-why">感情処理とは</a>」の「なぜ、感情処理という語が切り出されたのか」にあります。</p>
+<p>このサイトが、情報処理を広い意味に置き直したわけは、別にあります。人は、記号と感情を、同時に、互いに頼り合いながら処理している、と pjdhiro は見ています。</p>
+<p>その見方から、信号を処理する広い意味の情報処理を置き、記号情報処理と感情処理を、その二つの側面として切り出しました。その経緯は、「<a href="emotional-processing.html#ep-why">感情処理とは</a>」の「なぜ、感情処理という語が切り出されたのか」にあります。</p>
 <details class="acc"><summary>出典</summary>
 
 <p>出典：変調の方式と一般の理論への関心は Shannon（1948）p.1、離散・連続・混ざった系の区別は p.3、物差しの文は Miller（1956）p.96 です。書誌は「<a href="#ip-sayings">これまでの言われ方</a>」の畳みの出典にあります。</p>
@@ -402,20 +462,116 @@
 <a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
 </div>
 
-<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
 
-<p>🚧 工事中</p>
+<p><a id="ip-five"></a>情報処理は、どのように生まれるのでしょうか。<a href="#ip-biology">生物学の教科書が書く、体の中の信号</a>を、創造の5段階に並べてみます。</p>
+<p>Claude の見立て：情報処理は「渦」に当たる、と読めるのではないか。届いた信号と、それに合う受け手とが出会い、そこから、信号を別の形に変えて渡すことが生まれます。</p>
+<ul>
+<li><strong>場</strong>：信号は、まだ放たれていません。</li>
+<li><strong>波</strong>：神経の末端や、ホルモンを出す細胞から、信号が放たれ、体の中へ広がっていきます。</li>
+<li><strong>縁</strong>：届いた信号と、それに合う受容体とが結び付きます。合う受容体の無い細胞は、同じ信号が来ても応じません。</li>
+<li><strong>渦</strong>：細胞の外から来た信号が、中の信号に変わり、次へ渡されます。感覚の信号なら、脳がそれを解釈します。信号を受けて、解き、ほかの形に変えて渡す。これが情報処理です。</li>
+<li><strong>束</strong>：渡された信号が、次の細胞への信号になります。感覚の信号は、種類ごとに決まった道すじを通って、脳へ届くようになっています。</li>
+</ul>
+<p>人どうしのやりとりは、これより大きな範囲の話です。会議で話を聞いてメモにして渡すとき（<a href="#ip-definition">一旦の定義</a>の例）も、受けて、解き、変えて渡す、という形は似ています。同じ仕組みだと言っているのではありません。</p>
+<p>伝わらないときの手がかりは、強く送り直すことのほかに、その信号に合う受け手があるかを見ることにもあるのかもしれません。</p>
+<p>信号と受容体の出会いを縁と読んだのは、Claude です。</p>
+<details class="acc"><summary>出典 — 五つの段を、どこから取ったか</summary>
+
+<ul>
+<li><strong>場</strong>：信号が放たれる前のようすを、下の波の記述から、Claude が書いたもの</li>
+<li><strong>波</strong>：<a href="#ip-biology">生物学の節</a>の、信号の分子が放たれる所。<em>Biology 2e</em> 9.1 節</li>
+<li><strong>縁</strong>：同じ節の、受容体の所。9.1 節</li>
+<li><strong>渦</strong>：<a href="#ip-definition">一旦の定義</a>の文。外の信号が中の信号に変わることは 9.1 節、脳が解釈することは 36.1 節</li>
+<li><strong>束</strong>：同じ節の、次の電気の衝撃と、感覚の道すじ。9.1 節・36.1 節</li>
+</ul>
+</details>
+
 </div></details><details class="sec" id="このサイトの中で情報処理は何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、情報処理は何を指すか</h2></summary><div class="secbody">
 
 
-<p><a id="ip-site"></a>概念ページ「<a href="emotional-processing.html#ep-two">感情処理とは</a>」の節「記号情報処理と、並んで動く」は、コミュニケーションを記号情報処理と感情処理に分けています。そこに引いた流れ図の左の列は、このページの二つの側面のうち、記号情報処理の側面に当たります。HOME のフローの図の札「情報処理」と、「<a href="susumekata.html#情報処理の側何をどう進めるか">プロジェクトデザイン論の案内</a>」の「情報処理の側」も、狭い意味の情報処理、つまり記号情報処理の側面を指しています。左の列の流れは「<a href="symbolic-processing.html#sp-definition">記号情報処理とは</a>」にあります。</p>
+<p><a id="ip-site"></a>概念ページ「<a href="emotional-processing.html#ep-two">感情処理とは</a>」の節「記号情報処理と、並んで動く」は、コミュニケーションを記号情報処理と感情処理に分けています。そこに引いた流れ図の左の列は、このページの二つの側面のうち、記号情報処理の側面に当たります。</p>
+<p>HOME のフローの図の札「情報処理」と、「<a href="susumekata.html#情報処理の側何をどう進めるか">プロジェクトデザイン論の目次</a>」の「情報処理の側」も、狭い意味の情報処理、つまり記号情報処理の側面を指しています。左の列の流れは「<a href="symbolic-processing.html#sp-definition">記号情報処理とは</a>」にあります。</p>
 <p>情報処理の型は、読み物「<a href="information-processing-patterns.html">情報処理のデザインパターン</a>」で並べます。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">情報処理のデザインパターン.対象 → 情報処理</span></p>
+
 <p>🚧 ほかは工事中</p>
+</div></details><details class="sec" id="やり方" open><summary><h2 class="sec-h2">やり方</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>処理する</strong>：信号を解き、ほかの形に変えて渡す。</li>
+</ul>
+<p>どの順で何をするかは、🚧 工事中です。</p>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中</p>
-<p>他の単語は、<a href="mind-state-words.html">心の状態で誤解される言葉の案内</a>で見られます。</p>
+<p>情報処理という語は、心の発達の段階によって、違う向きで受け取られうると推測できます。「情報処理が大事だ」という同じ一言が、相手に渡さない工夫にも、決められた手順にも、心の動きまで含む話にも聞こえうる、ということです。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述（番号と見出し）</th>
+<th>情報処理の受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>（p.25）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 だれかに支配され、操られ、だまされるおそれ</a>（p.27）</li></ul></td>
+<td data-label="情報処理の受け取られ方（推測）"><ul class="cell-list"><li>情報は、持っているほうが有利になるものとして受け取られるのかもしれない</li><li>処理とは、何を渡し、何を隠すかを選ぶことに聞こえるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 否定的な気持ちを打ち消す</a>（p.33）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>（p.32）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li></ul></td>
+<td data-label="情報処理の受け取られ方（推測）"><ul class="cell-list"><li>情報処理は、来たものを、決められたとおりに受けて回す仕事として受け取られるのかもしれない</li><li>声の硬さに気づいても、口には出しにくいのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">16 物事を正しくする</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-eff">18 手順を磨き、効率を上げる</a>（p.38）</li></ul></td>
+<td data-label="情報処理の受け取られ方（推測）"><ul class="cell-list"><li>情報処理は、正しく速く解く、頭の働きとして受け取られるのかもしれない</li><li>感情は、処理の邪魔になる雑音に見えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-trust">1 フィードバックを聞ける</a>（p.43）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-2">7 気持ちや動機を目標に生かす</a>（p.49）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul></td>
+<td data-label="情報処理の受け取られ方（推測）"><ul class="cell-list"><li>情報処理は、目標のために集め、測り、決めるための流れとして受け取られるのかもしれない</li><li>感情の情報も、成果に役立つなら使うのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-2">11 気持ちと考えと体の感覚</a>（p.57）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-body-1">12 体と心のつながり</a>（p.57）</li></ul></td>
+<td data-label="情報処理の受け取られ方（推測）"><ul class="cell-list"><li>同じ信号も、受ける人と場面によって違う意味になる、と受け取られるのかもしれない</li><li>言葉だけでなく、体の感覚も情報に数えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">16 強い気持ちは手がかり</a>（p.69）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）</li></ul></td>
+<td data-label="情報処理の受け取られ方（推測）"><ul class="cell-list"><li>頭で解く面と、心で受ける面は、頼り合う二つとして受け取られるのかもしれない</li><li>強い気持ちも、読むべき知らせに数えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-body-1">11 体の状態も知の源</a>（p.81）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-maps">17 全体を包む地図を作る</a>（pp.77–78）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-futile">19 地図で描くことの虚しさ</a>（p.78）</li></ul></td>
+<td data-label="情報処理の受け取られ方（推測）"><ul class="cell-list"><li>情報処理という見方も、心を機械にたとえた地図の一つとして受け取られるのかもしれない</li><li>解いているうちに、地図に無いものが抜け落ちると見るのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-uni-emo-2">9 境の無い所に境を作る</a>（p.88）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-drop">10 営みの池の一滴</a>（p.88）</li></ul></td>
+<td data-label="情報処理の受け取られ方（推測）">受ける側と渡す側は、一つの流れにあとから引いた区切りとして受け取られるのかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「情報処理」の受け取られ方の表について</summary>
+
+<p>この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「情報処理」という語の受け取られ方を推測したものです。</p>
+<p>根拠には、感情の扱い・統制と不確かさ・人の見方などの記述を使いました。原典が、情報処理という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。</p>
+<p>推測の列は、同じ行の根拠を情報処理に当てた Claude の推測です。原典にこの形の表はありません。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html#msw-word-information-processing">心の状態で誤解される言葉の目次</a>で見られます。</p>
 </div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 
 
@@ -423,13 +579,14 @@
 <li>記号情報処理と感情処理は、どこで分けられ、どこで分けられないのか。</li>
 <li>思考は、情報処理の大きな括りに入るのか。</li>
 </ul>
-</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 <p>このページの一旦の定義と、二つの側面の枠は、pjdhiro の見方をまとめたものです。これまでの言われ方・語の来歴・切り出されたわけ・陰に隠れる細かな事柄は、Claude が原典を探し、本文を読んで照らしてから書きました。原典の言葉は、章ごとの出典の畳みに、頁つきで置いています。原典の読みと、このサイトの見方とのつながりは、Claude の読みとして書き分けています。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <p>出典は、章ごとの「出典」の畳みにあります。</p>
 <ul>
 <li>Shannon, C. E. (<a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x">1948</a>) A Mathematical Theory of Communication. <em>Bell System Technical Journal</em> 27(3), 379–423; 27(4), 623–656（<a href="https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf">ハーバード大学数学科のサイトの写し</a>で本文照合済。訂正つきの再録で、頁は写しの頁。通信の根本の問題と、意味の面が工学の問題に関わらないことは p.1、ビットの語とテューキーの案、二つの安定した位置を持つ装置が 1 ビットを蓄えることも p.1、図 1 と五つの部分、電話の送信機の操作は p.2、離散の系と連続の系の区別は p.3、新しい変調の方式が一般の理論への関心を強めたことと、ナイキストとハートレーの論文を土台に挙げることは p.1、離散の場合が計算機や電話交換の設計にも当てはまることは p.3）</li>
 <li>Miller, G. A. (<a href="https://doi.org/10.1037/h0043158">1956</a>) The magical number seven, plus or minus two: Some limits on our capacity for processing information. <em>Psychological Review</em> 63(2), 81–97（<a href="http://psychclassics.yorku.ca/Miller/">ヨーク大学の C. D. Green が編む「Classics in the History of Psychology」の頁</a>で本文照合済。誌面の頁の印つき。情報理論が無ければ実験は行われなかったことと、情報の量が分散と同じ概念であることは p.81、観察する人を通信路と見なすことは p.82、1 ビットの定義は p.83、絶対判断は情報の量で、すぐ覚えておける量は項目の数で限られることと、ビットとチャンクの区別は p.92、チャンクを大きくして中のビットを増やすことと、無線の電信の例は p.93、言葉の符号に置き換えることと、置き換えが扱える情報の量を増やす強い武器であることは p.95、まとめの受け取り・処理し・覚えておける量の限りと、言葉の置き換えが思考の過程の命の血であることは p.95、情報理論が刺激を較正し成績を測る物差しになることは p.96）</li>
+<li>Clark, M. A., Douglas, M., &amp; Choi, J. (2018). <em><a href="https://openstax.org/books/biology-2e/pages/1-introduction">Biology 2e</a></em>. OpenStax（教科書で DOI は無い。出版元の公開の版の 9.1 節と 36.1 節で本文照合済）</li>
 <li>一般社団法人情報処理学会「<a href="https://www.ipsj.or.jp/annai/aboutipsj/gakkai-shokai.html">学会紹介</a>」（学会の公開の頁で確かめた。設立の日と、定款の目的の文）</li>
 </ul>
 </div></details>

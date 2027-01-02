@@ -6,12 +6,13 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 requirements-help-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「このサイトは、要件定義のどこに役立つか」のページです（工事中）。要件定義の標準と手引き（ISO/IEC/IEEE 29148・SWEBOK・IREB CPRE・BABOK・PMI・共通フレーム・IPA の17ヶ条・IPA の手引き・デジタル庁 DS-100）と、このサイトのプロジェクトデザインをつなぐ。構想を立てる所・望みを聞いて話し合う所・進め方を組んで見直す所の三つについて、標準がどこまで書いているかを並べ、続けて読めるページを示す。標準の中身の解説は「要件定義とは」（requirements-definition.html）が持つ。ISO・BABOK・PMI は公開の目次や紹介文しか確かめていない。「見当たらない」は、読んだ範囲のこと。
+この文書は「要件定義の標準を、このサイトにつなぐ」のページです（工事中）。要件定義の標準と手引き（ISO/IEC/IEEE 29148・SWEBOK・IREB CPRE・BABOK・PMI・共通フレーム・IPA の17ヶ条・IPA の手引き・デジタル庁 DS-100）と、このサイトのプロジェクトデザインをつなぐ。構想を立てる所・望みを聞いて話し合う所・進め方を組んで見直す所の三つについて、標準がどこまで書いているかを並べ、続けて読めるページを示す。標準の中身の解説は「要件定義とは」（requirements-definition.html）が持つ。ISO・BABOK・PMI は公開の目次や紹介文しか確かめていない。「見当たらない」は、読んだ範囲のこと。
   使いどき：標準を使って要件定義を進めていて、何のために作るか・人の心・進め方の所で手が止まったとき。要件定義書の書き方や様式を決める根拠には使わない。
   文責は Claude。
   ============================================================================
@@ -41,12 +42,14 @@
     <meta name="pd-adapts-hub" content="要件定義のどこに役立つか">
     <meta name="pd-adapts-members" content="ISO/IEC/IEEE 29148（JIS X 0166） | SWEBOK（要求の章） | IREB CPRE | BABOK | PMI の実践ガイド | 共通フレーム | IPA の17ヶ条（2006 年） | IPA の手引き（2019 年・2026 年） | デジタル庁 DS-100 | reader/requirements-definition.html | reader/what-is-project-design.html">
     <meta name="pd-adapts-ground" content="same-object | 標準とこのサイトは、作るものを関わる人と決めていく同じ仕事を見ている。標準は何をするかと書くものを、このサイトは構想の湧き方・人の心の動き・進め方の作り方を見ている、と読む">
-    <title>このサイトは、要件定義のどこに役立つか | Project Design</title>
+    <title>要件定義の標準を、このサイトにつなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/requirements-help.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/requirements-help.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/requirements-help-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="このサイトのプロジェクトデザインが、要件定義のどこで役立つかを、標準ごとにつなぐページ。ISO/IEC/IEEE 29148（JIS X 0166）・SWEBOK・IREB CPRE・BABOK・PMI・共通フレーム・IPA の17ヶ条・IPA の手引き・デジタル庁 DS-100 について、構想を立てる所、望みを聞いて話し合う所、進め方を組んで見直す所をどこまで書いているかを、読めた範囲で並べ、続けて読めるページを示す。受け持ちの境目と、行き来の例と、このサイトが役立たない所も置く。">
-    <meta property="og:title" content="このサイトは、要件定義のどこに役立つか">
+    <meta property="og:title" content="要件定義の標準を、このサイトにつなぐ">
     <meta property="og:description" content="このサイトのプロジェクトデザインが、要件定義のどこで役立つかを、標準ごとにつなぐページ。ISO/IEC/IEEE 29148（JIS X 0166）・SWEBOK・IREB CPRE・BABOK・PMI・共通フレーム・IPA の17ヶ条・IPA の手引き・デジタル庁 DS-100 について、構想を立てる所、望みを聞いて話し合う所、進め方を組んで見直す所をどこまで書いているかを、読めた範囲で並べ、続けて読めるページを示す。受け持ちの境目と、行き来の例と、このサイトが役立たない所も置く。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/requirements-help.html">
@@ -54,13 +57,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/requirements-help.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「このサイトは、要件定義のどこに役立つか」。形の違う二つの口を、間の部品がつなぐ図">
+    <meta property="og:image:alt" content="「要件定義の標準を、このサイトにつなぐ」。形の違う二つの口を、間の部品がつなぐ図">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/requirements-help.png">
-    <meta name="twitter:title" content="このサイトは、要件定義のどこに役立つか">
+    <meta name="twitter:title" content="要件定義の標準を、このサイトにつなぐ">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-27">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-29">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -73,14 +76,14 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "このサイトは、要件定義のどこに役立つか",
+          "headline": "要件定義の標準を、このサイトにつなぐ",
           "description": "このサイトのプロジェクトデザインが、要件定義のどこで役立つかを、標準ごとにつなぐページ。ISO/IEC/IEEE 29148（JIS X 0166）・SWEBOK・IREB CPRE・BABOK・PMI・共通フレーム・IPA の17ヶ条・IPA の手引き・デジタル庁 DS-100 について、構想を立てる所、望みを聞いて話し合う所、進め方を組んで見直す所をどこまで書いているかを、読めた範囲で並べ、続けて読めるページを示す。受け持ちの境目と、行き来の例と、このサイトが役立たない所も置く。",
           "keywords": "要件定義, 要求工学, ISO/IEC/IEEE 29148, JIS X 0166, SWEBOK, IREB, BABOK, 共通フレーム, IPA, DS-100, 構想, プロジェクトデザイン, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/requirements-help.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/requirements-help.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-27",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-29",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "要件定義"}, {"@type": "Thing", "name": "プロジェクトデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -95,33 +98,39 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="requirements-help.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="requirements-help-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「このサイトは、要件定義のどこに役立つか」のページです（工事中）。このサイトのプロジェクトデザインが、要件定義のどこで役立つかを、標準ごとにつなぐページ。ISO/IEC/IEEE 29148（JIS X 0166）・SWEBOK・IREB CPRE・BABOK・PMI・共通フレーム・IPA の17ヶ条・IPA の手引き・デジタル庁 DS-100 について、構想を立てる所、望みを聞いて話し合う所、進め方を組んで見直す所をどこまで書いているかを、読めた範囲で並べ、続けて読めるページを示す。受け持ちの境目と、行き来の例と、このサイトが役立たない所も置く。</p>
+        <p>これは「要件定義の標準を、このサイトにつなぐ」のページです（工事中）。このサイトのプロジェクトデザインが、要件定義のどこで役立つかを、標準ごとにつなぐページ。ISO/IEC/IEEE 29148（JIS X 0166）・SWEBOK・IREB CPRE・BABOK・PMI・共通フレーム・IPA の17ヶ条・IPA の手引き・デジタル庁 DS-100 について、構想を立てる所、望みを聞いて話し合う所、進め方を組んで見直す所をどこまで書いているかを、読めた範囲で並べ、続けて読めるページを示す。受け持ちの境目と、行き来の例と、このサイトが役立たない所も置く。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
-                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/requirements-help/READER-requirements-help.md">GitHub の原稿</a>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/requirements-help/READER-requirements-help.md">GitHub の原稿</a><br>
+                注記：標準へのつなぎは、まだ途中です。触れていない所は、章「どこまでつないだか」に🚧 工事中として挙げています。
             </div>
             <header class="reader-hero">
-                <h1>このサイトは、要件定義のどこに役立つか <span class="reader-version" data-reader-version="1.008" title="版。直すたびに 0.001 上がります">ver. 1.008</span></h1>
+                <h1>要件定義の標準を、このサイトにつなぐ <span class="reader-version" data-reader-version="1.009" title="版。直すたびに 0.001 上がります">ver. 1.009</span></h1>
                 <p class="reader-subtitle">標準ごとに、境目とつなぎ先を見る</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="rh-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が答え、要件定義の標準と、このサイトのプロジェクトデザインをつなぎ、どこを受け持つかを標準ごとに照らしています。</p>
 <p>問い：このサイトは、要件定義のどこに役立つのでしょうか。</p>
-<p>今のところの答え：構想を立てる所、人の心が動く所、進め方を見直す所です。標準が示した要点や手順の、続きを考えるときに使えます。</p>
-<p>骨格：受け持ちの境目を場面ごとに見て、標準ごとにつなぎ先を並べ、一つの例で行き来をたどり、役立たない所を置きます。</p>
+<p>今のところの答え：構想を立てる所、人の心が動く所、進め方を見直す所で、標準が示した要点や手順の、続きを考えるときに使えます。</p>
+<p>骨格：受け持ちの境目を場面ごとに見て、標準ごとにつなぎ先を並べ、どこまでつないだかを示し、一つの例で行き来をたどり、役立たない所を置きます。</p>
 </div>
 
+<figure class="reader-og"><img src="../assets/ogp/requirements-help.png" width="1200" height="630" alt="「要件定義の標準を、このサイトにつなぐ」。形の違う二つの口を、間の部品がつなぐ図" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>要件定義には、いくつもの標準や手引きがあります。それを使う人に、このサイトは、どこで役立つのでしょうか。標準が受け持つ所と、このサイトが受け持つ所の境目は、どこにあるのでしょうか。</p>
@@ -130,6 +139,7 @@
 <p>役立ちそうな所は、三つあります。要件定義の前に、何のために作るのかという構想を立てる所。望みを聞き、話し合う間に、人の心が動く所。組んだ進め方を、見直す所です。</p>
 <p>どれも、標準が触れていないわけではありません。IPA の手引きは、良い構想が要ると書き、聞き方や合意の取り方まで示しています。IREB のシラバスは、進め方を場に合わせて組む手順を挙げています。読めた範囲で見当たりにくいのは、その奥の所です。湧いた構想がどう形になるか。望みを言えないとき、心に何が起きているか。組んだ進め方そのものを、いつ疑うか。このサイトは、おもにそこを書いています。</p>
 <p>要件に何を書き、どう確かめ、どう管理するかは、標準に任せます。</p>
+<p>つなぎは、まだ途中です。多くの標準では、続けて読むページを挙げただけで、中身の一つずつには触れていません。どこが🚧 工事中かは、<a href="#rh-progress">どこまでつないだか</a>に並べました。</p>
 </div>
 
 <details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>標準の中身と版は「<a href="requirements-definition.html">要件定義とは</a>」にあります。このページは、標準とこのサイトのつなぎ目だけを書いています。</li><li>「見当たらない」は、このページで読んだ範囲のことです。標準の全体に無い、とは読まないでください。ISO/IEC/IEEE 29148・BABOK・PMI は、公開の目次や紹介文しか確かめていません。</li><li>このサイトのページを読めば要件定義がうまくいく、という根拠はありません。つなぎ先は、考える手がかりとして渡してください。</li><li>要件定義書の書き方・様式・項目を問われたら、このサイトでなく、標準の本文を案内してください。</li></ul></details>
@@ -138,7 +148,8 @@
 <details class="sec" id="標準とこのサイトはどこで受け持ちが分かれるか" open><summary><h2 class="sec-h2">標準とこのサイトは、どこで受け持ちが分かれるか</h2></summary><div class="secbody">
 
 
-<p><a id="rh-border"></a>たとえば、「問い合わせ対応を早くしたい」という望みから、システムを作るとします。標準を開くと、誰に聞き、何を書き、どう確かめるかが分かります。それでも、手が止まることがあります。そもそも何のために早くしたいのかが、人によって違う。聞いても、当たり障りのない答えしか返ってこない。決めた進め方が、このチームに合っていない。こうした所を、場面ごとに並べます。</p>
+<p><a id="rh-border"></a>たとえば、「問い合わせ対応を早くしたい」という望みから、システムを作るとします。標準を開くと、誰に聞き、何を書き、どう確かめるかが分かります。</p>
+<p>それでも、手が止まることがあります。そもそも何のために早くしたいのかが、人によって違う。聞いても、当たり障りのない答えしか返ってこない。決めた進め方が、このチームに合っていない。こうした所を、場面ごとに並べます。</p>
 <div class="tablefit ks-stack">
 
 <div class="tablewrap"><table>
@@ -206,7 +217,7 @@
 <td data-label="構想：何のために作るか">本当の問題に着くまで「なぜ」を重ねる手法を挙げる</td>
 <td data-label="心：望みを聞き、話し合う">言葉になっていない要求が多いと書く。<br>対立は、話し合いで解く道を挙げる。<br>別の章で、失敗への恐れや感情の状態を、問題を解く妨げに挙げる</td>
 <td data-label="進め方を作る・見直す">組織とプロジェクトに合わせて直すものとする</td>
-<td data-label="このサイトで続けて読む所"><a href="situation-analysis.html">プロジェクトの現状分析の案内</a><br><a href="negotiation.html">交渉とは</a><br><a href="psychological-safety.html">心理的安全性とは</a></td>
+<td data-label="このサイトで続けて読む所"><a href="situation-analysis.html">プロジェクトの現状分析の目次</a><br><a href="negotiation.html">交渉とは</a><br><a href="psychological-safety.html">心理的安全性とは</a></td>
 </tr>
 <tr>
 <td data-label="標準">IREB CPRE</td>
@@ -220,7 +231,7 @@
 <td data-label="構想：何のために作るか">目次に、いまの姿・先の姿・変え方の戦略がある</td>
 <td data-label="心：望みを聞き、話し合う">目次に、引き出しと協働の章と、行動の特性・伝え合い・人との関わりの力がある</td>
 <td data-label="進め方を作る・見直す">目次に、進め方の計画がある</td>
-<td data-label="このサイトで続けて読む所"><a href="situation-analysis.html">プロジェクトの現状分析の案内</a><br><a href="what-is-interpersonal-skills.html">人間関係のスキルとは</a></td>
+<td data-label="このサイトで続けて読む所"><a href="situation-analysis.html">プロジェクトの現状分析の目次</a><br><a href="what-is-interpersonal-skills.html">人間関係のスキルとは</a></td>
 </tr>
 <tr>
 <td data-label="標準">PMI の実践ガイド</td>
@@ -255,7 +266,7 @@
 <td data-label="構想：何のために作るか">要件定義の前に、サービス・業務の企画を置く</td>
 <td data-label="心：望みを聞き、話し合う">サービス設計12箇条に、利用者のニーズから出発する、全ての関係者に気を配る、を入れる</td>
 <td data-label="進め方を作る・見直す">特性に合わせて調整して使う。<br>計画書を、段階ごとに改める</td>
-<td data-label="このサイトで続けて読む所"><a href="service-design-12.html">サービス設計12箇条で、このサイトはどこに役立つか</a><br><a href="letting-design.html">デザインさせる方法</a></td>
+<td data-label="このサイトで続けて読む所"><a href="service-design-12.html">サービス設計12箇条を、このサイトにつなぐ</a><br><a href="letting-design.html">デザインさせる方法</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -351,7 +362,7 @@
 <p>その分析に渡す構想がまだ無いときは、「<a href="kousou.html">構想とは</a>」が入口になります。</p>
 <h3 id="swebok">SWEBOK</h3>
 <p>要求の章は、要求の裏の本当の問題に着くまで「なぜ」と問い続ける、5-whys という手法を載せています。製品の要求の多くは言葉になっていないか、まだ集めていない情報の中にある、とも書いています。対立については、技術者が一人で決めてしまうのは多くの場合に賢明でない、とし、関わる人と話し合って合意する道を挙げています。</p>
-<p>問題を、環境・組織・作業・人の心のどこで見るかを決めるときは、「<a href="situation-analysis.html">プロジェクトの現状分析の案内</a>」が、手法ごとに何を見て何を見ないかを並べています。話し合いがこじれるときは、「<a href="negotiation.html">交渉とは</a>」が、利害の取り決めと感情のやりとりを照らし合わせています。</p>
+<p>問題を、環境・組織・作業・人の心のどこで見るかを決めるときは、「<a href="situation-analysis.html">プロジェクトの現状分析の目次</a>」が、手法ごとに何を見て何を見ないかを並べています。話し合いがこじれるときは、「<a href="negotiation.html">交渉とは</a>」が、利害の取り決めと感情のやりとりを照らし合わせています。</p>
 <p>専門家の実務の章には、集団の力学と心理の節があります。失敗への恐れ、無意識の思い込み、職場の空気、本人の感情の状態を、問題を解く力を妨げうるものに挙げています。技術者の側の話です。恐れがあると、なぜ言い出しにくくなるのかは、「<a href="psychological-safety.html">心理的安全性とは</a>」が続きになります。</p>
 <h3 id="ireb-cpre">IREB CPRE</h3>
 <p>シラバスは、学ぶことを並べた文書です。原則の八つめは、望まれたとおりを渡すだけでは足りない、という革新の原則です。発想の手法として、ブレーンストーミングやデザイン思考の名を挙げています。対立を解くには、対立の性質と、関わる人の態度を深く理解することが要る、とも書いています。価値観の対立と、関係の対立も、種類に入っています。</p>
@@ -359,15 +370,15 @@
 <p>進め方については、影響する要因を見てから組む、五段の手順を勧めています。前にうまくいったやり方を、振り返らずに使い回さない、とも書いています。やり方そのものをいつ疑い、どう作り直すかは、「<a href="asis-tobe-loops.html">プロジェクトデザインフローの作り方</a>」が扱っています。</p>
 <h3 id="babok">BABOK</h3>
 <p>このページが見たのは、公開の目次だけです。目次には、戦略の分析と、引き出しと協働の章があります。土台になる力として、行動の特性や人と関わる力も並びます。</p>
-<p>入口としては、「<a href="situation-analysis.html">プロジェクトの現状分析の案内</a>」と「<a href="what-is-interpersonal-skills.html">人間関係のスキルとは</a>」が近そうです。</p>
+<p>入口としては、「<a href="situation-analysis.html">プロジェクトの現状分析の目次</a>」と「<a href="what-is-interpersonal-skills.html">人間関係のスキルとは</a>」が近そうです。</p>
 <h3 id="pmi-の実践ガイド">PMI の実践ガイド</h3>
 <p>このページが見たのは、公開の紹介文だけです。</p>
-<p>本文を読んだ同じ PMI の Disciplined Agile については、「<a href="guide-da.html">Disciplined Agile から引く、このサイトの案内</a>」に、項目ごとのつなぎ先があります。</p>
+<p>本文を読んだ同じ PMI の Disciplined Agile については、「<a href="guide-da.html">Disciplined Agile から引く、このサイトの目次</a>」に、項目ごとのつなぎ先があります。</p>
 <h3 id="共通フレーム">共通フレーム</h3>
 <p>共通フレーム 2013 は、企画プロセスの中に「システム化構想の立案」を置いています。経営の課題を解決するための、新しい業務とシステムの構想を立てる仕事です。何をするかを決めた枠組みで、開発のモデルや技法は決めていません。概説は、組織やプロジェクトの特性に合わせて、作業を選び、組み替える方法を示しています。</p>
 <p>構想を立てる、と書かれた所で手が止まったら、「<a href="kousou.html">構想とは</a>」が、構想が湧いてから組み立てられるまでを、いくつもの面から見ています。組み替えるときの手法の選び方は、「<a href="method-conditions.html">プロジェクト手法の適用条件</a>」が、手法ごとに合う場を並べています。</p>
 <h3 id="ipa-の17ヶ条">IPA の17ヶ条</h3>
-<p>IPA のソフトウェア・エンジニアリング・センターは、2006 年に「超上流から攻める IT 化の原理原則17ヶ条」を出しました。発注する側と作る側のそれぞれに、考え方と行動の決まりを示した小さな冊子です。条の一つずつに、発注者は何をし、受注者は何をするかが書かれています。このサイトと近い条を、六つだけ抜き出します。ほかの条は省いています。番号は、もとの番号です。</p>
+<p>IPA のソフトウェア・エンジニアリング・センターは、2006 年に「超上流から攻める IT 化の原理原則17ヶ条」を出しました。発注する側と作る側のそれぞれに、考え方と行動の決まりを示した小さな冊子です。条の一つずつに、発注者は何をし、受注者は何をするかが書かれています。いまつないであるのは、次の六つの条です。番号は、もとの番号です。</p>
 <div class="tablefit ks-stack">
 
 <div class="tablewrap"><table>
@@ -407,21 +418,116 @@
 <tr>
 <td data-label="条">第16条<br>機能要求は膨張する。コスト、納期が抑制する</td>
 <td data-label="冊子が書いていること">自由に発想する段と、絞り込む段を分ける</td>
-<td data-label="このサイトで続けて読む所"><a href="decision-stopping.html">いつ止めて、決めて、見直すか</a>：発想を止める時を決める</td>
+<td data-label="このサイトで続けて読む所"><a href="decision-stopping.html">意思決定の五つの論を、止め時の問いにつなぐ</a>：発想を止める時を決める</td>
 </tr>
 </tbody>
 </table></div>
 </div>
 
+<details class="acc"><summary>出典</summary>
+
 <p>出典：<a href="https://web.archive.org/web/20261116080128/https://www.ipa.go.jp/archive/publish/qv6pgp0000000xa0-att/000005109.pdf">IPA−SEC「超上流から攻める IT 化の原理原則17ヶ条」</a>（第1条・第4条・第8条・第10条・第14条・第16条）。条の名は原文のまま、中身はこのページが短くしました。</p>
-<p>たとえば「今と同じでいい」と言われたとき、第14条は、受注者に「そもそも今の要件はどうなっているのか」を問い直すよう求めています。問い直された人は、責められたと感じるかもしれません。「今と同じ」は、要件としては足りなくても、失いたくないものがある、という知らせとしては受け取れます（このページの読み）。先に残すものを確かめてから問い直すと、使われ方の話に入りやすくなるかもしれません。</p>
+</details>
+
+<p><a id="rh-17-open"></a>残りの十一の条は、🚧 工事中です。つなぎ先を、まだ見ていません。</p>
+<ul>
+<li>第2条　取り決めは合意と承認によって成り立つ</li>
+<li>第3条　プロジェクトの成否を左右する要件確定の先送りは厳禁である</li>
+<li>第5条　多段階の見積りは双方のリスクを低減する</li>
+<li>第6条　システム化実現の費用はソフトウェア開発だけではない</li>
+<li>第7条　ライフサイクルコストを重視する</li>
+<li>第9条　要件定義は発注者の責任である</li>
+<li>第11条　優れた要件定義書とはシステム開発を精緻にあらわしたもの</li>
+<li>第12条　表現されない要件はシステムとして実現されない</li>
+<li>第13条　数値化されない要件は人によって基準が異なる</li>
+<li>第15条　要件定義は「使える」業務システムを定義すること</li>
+<li>第17条　要件定義は説明責任を伴う</li>
+</ul>
+<p>たとえば「今と同じでいい」と言われたとき、第14条は、受注者に「そもそも今の要件はどうなっているのか」を問い直すよう求めています。問い直された人は、責められたと感じるかもしれません。</p>
+<p>「今と同じ」は、要件としては足りなくても、失いたくないものがある、という知らせとしては受け取れます（このページの読み）。先に残すものを確かめてから問い直すと、使われ方の話に入りやすくなるかもしれません。</p>
 <p>冊子は、相反する想いを「不幸の始まり」と呼び、互いに知ることを求めています。想いがぶつかったとき、一人ひとりの心に何が起きるかは、読んだ本文には見当たりませんでした。</p>
 <h3 id="ipa-の手引き">IPA の手引き</h3>
-<p>2019 年の手引きは、経営層に向けて「良き構想なくして良き要件定義はない」と書き、要件定義に入る前に構想を確かめるよう求めています。2026 年の手引きは、与えられた条件をそのまま要件にせず、その判断や手続きが本当に要るのかを、目的に照らして確かめるよう書いています。条件だけでなく、進め方のほうも疑うときの手がかりは、「<a href="asis-tobe-loops.html#atl-when">プロジェクトデザインフローの作り方</a>」にあります。</p>
-<p>人の側にも触れています。2019 年の手引きは、現場が大きな変化に抵抗するのは、なれ親しんだ業務を続けたいからだ、と書いています。心理学者タックマンの、チームが形づくられていく段階も紹介しています。合意が進まないときの手立てには、信頼関係を築くことを挙げています。質問と傾聴を繰り返すこと、相手のもとへ何度も足を運び、個別の問題を一緒に考えることも勧めています。続けたいと思う人が、何を失うことを恐れているのかまでは、読んだ範囲では見当たりませんでした。「<a href="loss-first.html">何が失われないかを先に伝える</a>」と「<a href="trust.html">信頼とは</a>」が、そこを考える手がかりになります。同じ質問が、相手にどう違って聞こえそうかは、「<a href="mind-state-words.html">心の状態で誤解される言葉の案内</a>」の表で見比べられます。</p>
+<p>2019 年の手引きは、経営層に向けて「良き構想なくして良き要件定義はない」と書き、要件定義に入る前に構想を確かめるよう求めています。</p>
+<p>2026 年の手引きは、与えられた条件をそのまま要件にせず、その判断や手続きが本当に要るのかを、目的に照らして確かめるよう書いています。条件だけでなく、進め方のほうも疑うときの手がかりは、「<a href="asis-tobe-loops.html#atl-when">プロジェクトデザインフローの作り方</a>」にあります。</p>
+<p>人の側にも触れています。2019 年の手引きは、現場が大きな変化に抵抗するのは、なれ親しんだ業務を続けたいからだ、と書いています。心理学者タックマンの、チームが形づくられていく段階も紹介しています。</p>
+<p>合意が進まないときの手立てには、信頼関係を築くことを挙げています。質問と傾聴を繰り返すこと、相手のもとへ何度も足を運び、個別の問題を一緒に考えることも勧めています。</p>
+<p>続けたいと思う人が、何を失うことを恐れているのかまでは、読んだ範囲では見当たりませんでした。「<a href="loss-first.html">何が失われないかを先に伝える</a>」と「<a href="trust.html">信頼とは</a>」が、そこを考える手がかりになります。</p>
+<p>同じ質問が、相手にどう違って聞こえそうかは、「<a href="mind-state-words.html">心の状態で誤解される言葉の目次</a>」の表で見比べられます。</p>
 <h3 id="デジタル庁-ds-100">デジタル庁 DS-100</h3>
-<p>要件定義の前に、サービス・業務企画の章があります。その章の「心構えと視点」は、「サービス設計12箇条」です。サービスの作り方の原則が中心で、人に向き合う向きも入っています。一条ずつの読み替えは、「<a href="service-design-12.html">サービス設計12箇条で、このサイトはどこに役立つか</a>」に並べました。サービスデザイン思考で、現状をつかみ、検討することも求めています。</p>
-<p>ガイドラインは、画一的に当てはめず、プロジェクトの特性に合わせて調整することも求めています。相手の立場に立つには、自分の受け取り方との違いが見えることが手がかりになります。同じ「大丈夫です」の一言の下に、<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる">自我の発達段階</a>によって違う気持ちがありえます。企画や設計を外に任せるときに何を渡すかは、「<a href="letting-design.html">デザインさせる方法</a>」にあります。同じデジタル庁の実践ガイドブックについては、「<a href="guide-ds120.html">DS-120 から引く、このサイトの案内</a>」に、項目ごとのつなぎ先があります。</p>
+<p>要件定義の前に、サービス・業務企画の章があります。その章の「心構えと視点」は、「サービス設計12箇条」です。サービスの作り方の原則が中心で、人に向き合う向きも入っています。一条ずつの読み替えは、「<a href="service-design-12.html">サービス設計12箇条を、このサイトにつなぐ</a>」に並べました。サービスデザイン思考で、現状をつかみ、検討することも求めています。</p>
+<p>ガイドラインは、画一的に当てはめず、プロジェクトの特性に合わせて調整することも求めています。相手の立場に立つには、自分の受け取り方との違いが見えることが手がかりになります。</p>
+<p>同じ「大丈夫です」の一言の下に、<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる">自我の発達段階</a>によって違う気持ちがありえます。企画や設計を外に任せるときに何を渡すかは、「<a href="letting-design.html">デザインさせる方法</a>」にあります。同じデジタル庁の実践ガイドブックについては、「<a href="guide-ds120.html">DS-120 から引く、このサイトの目次</a>」に、項目ごとのつなぎ先があります。</p>
+</div></details><details class="sec" id="どこまでつないだか" open><summary><h2 class="sec-h2">どこまでつないだか</h2></summary><div class="secbody">
+
+
+<p><a id="rh-progress"></a>目指しているのは、「<a href="service-design-12-1.html">サービス設計12箇条の第1条を、実際にやる</a>」のようなつなぎ方です。条の原文から始めて、することを手順に並べ、手が止まる所から、このサイトのやり方を開けるようにします。第1条は手順がひととおりできて、いまは第2条を作っています。どちらも、まだ工事中です。</p>
+<p>ほかは、続けて読むページを挙げた所と、まだ触れていない所に分かれます。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>標準</th>
+<th>つなぎ先を挙げた所</th>
+<th>🚧 工事中：まだ触れていない所</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="標準">ISO/IEC/IEEE 29148（JIS X 0166）</td>
+<td data-label="つなぎ先を挙げた所">構想の入口と、進め方の調整</td>
+<td data-label="🚧 工事中：まだ触れていない所">規格の本文。まだ読んでいない</td>
+</tr>
+<tr>
+<td data-label="標準">SWEBOK（要求の章）</td>
+<td data-label="つなぎ先を挙げた所">「なぜ」を重ねる手法。<br>話し合いで解く対立。<br>技術者の側の心理</td>
+<td data-label="🚧 工事中：まだ触れていない所">要求の出どころと、引き出す手法の一つずつ。<br>優先順位の付け方（下の例で触れただけ）。<br>要求の変わりやすさ</td>
+</tr>
+<tr>
+<td data-label="標準">IREB CPRE</td>
+<td data-label="つなぎ先を挙げた所">共通の理解と信頼、革新の原則。<br>対立の解決。<br>進め方を組む五段</td>
+<td data-label="🚧 工事中：まだ触れていない所">九つの原則のうち、共通の理解・革新・規律ある仕事のほかの六つ。<br>要求の出どころと、引き出す手法の一つずつ</td>
+</tr>
+<tr>
+<td data-label="標準">BABOK</td>
+<td data-label="つなぎ先を挙げた所">目次から見た入口だけ</td>
+<td data-label="🚧 工事中：まだ触れていない所">本文。まだ読んでいない</td>
+</tr>
+<tr>
+<td data-label="標準">PMI の実践ガイド</td>
+<td data-label="つなぎ先を挙げた所">紹介文から見た入口だけ</td>
+<td data-label="🚧 工事中：まだ触れていない所">本文。まだ読んでいない</td>
+</tr>
+<tr>
+<td data-label="標準">共通フレーム</td>
+<td data-label="つなぎ先を挙げた所">企画の構想の立案。<br>作業の選び方と組み替え</td>
+<td data-label="🚧 工事中：まだ触れていない所">要件定義プロセスの中身</td>
+</tr>
+<tr>
+<td data-label="標準">IPA の17ヶ条</td>
+<td data-label="つなぎ先を挙げた所">六つの条</td>
+<td data-label="🚧 工事中：まだ触れていない所"><a href="#rh-17-open">残りの十一の条</a></td>
+</tr>
+<tr>
+<td data-label="標準">IPA の手引き（2019 年）</td>
+<td data-label="つなぎ先を挙げた所">構想、変化に抵抗する現場、チームの段階、信頼と傾聴</td>
+<td data-label="🚧 工事中：まだ触れていない所">ビジネス要求を獲得し分析するときの、問題と勘どころの、残りの一つずつ（第4章）。<br>要件定義の立上げから終結までの、残りの一つずつ（第6章）</td>
+</tr>
+<tr>
+<td data-label="標準">IPA の手引き（2026 年）</td>
+<td data-label="つなぎ先を挙げた所">与えられた条件を疑う所。<br>要求の獲得</td>
+<td data-label="🚧 工事中：まだ触れていない所">AI の時代に要求管理がどう変わるか（第2部）。<br>モデリング、ルールと制度、組織への定着（第3部〜第5部）</td>
+</tr>
+<tr>
+<td data-label="標準">デジタル庁 DS-100</td>
+<td data-label="つなぎ先を挙げた所">企画の章のサービス設計12箇条。<br>第1条は<a href="service-design-12-1.html">手順がひととおりできた</a>。<br>ほかの条は<a href="service-design-12.html#sd-stroke">下書き</a>で、いまは第2条を作っている</td>
+<td data-label="🚧 工事中：まだ触れていない所">要件定義の章（第3編第5章）。<br>同じ章を細かく説く<a href="guide-ds120.html">実践ガイドブック DS-120</a> の第5章も、まだつないでいない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>要件の書き方・様式・確かめ方・変更の管理は、工事中には数えません。標準に任せる所だからです（<a href="#rh-not">このサイトが役立たない所</a>）。</p>
 </div></details><details class="sec" id="一つの例で行き来をたどる" open><summary><h2 class="sec-h2">一つの例で、行き来をたどる</h2></summary><div class="secbody">
 
 
@@ -459,7 +565,7 @@
 <tr>
 <td data-label="起きること">要件を増やすか、締め切るかで迷う</td>
 <td data-label="標準で進める所">優先順位を付ける（SWEBOK・IPA）</td>
-<td data-label="このサイトで考える所">いつ止めて、決めて、見直すかを問う。<a href="decision-stopping.html">いつ止めて、決めて、見直すか</a></td>
+<td data-label="このサイトで考える所">いつ止め、いつ決め、いつ見直すかを問う。<a href="decision-stopping.html">意思決定の五つの論を、止め時の問いにつなぐ</a></td>
 <td data-label="標準に戻って書くこと">先送りするものと、見直す時を書く</td>
 </tr>
 <tr>
@@ -476,10 +582,10 @@
 </div></details><details class="sec" id="このサイトが役立たない所" open><summary><h2 class="sec-h2">このサイトが役立たない所</h2></summary><div class="secbody">
 
 
-<p><a id="rh-not"></a>次の所は、このサイトでは足りません。</p>
+<p><a id="rh-not"></a>次の所は、このサイトでは足りません。工事中とは別で、外の資料に任せる所です。</p>
 <ul>
-<li><strong>書き方・様式・項目</strong>：要件定義書に何を書くかは、標準と、公式のひな形に当たる必要があります。</li>
-<li><strong>確かめ方と、変更の管理</strong>：抜けや矛盾の点検、要件どうしのつながりの記録は、標準と道具の側に積み重ねがあります。</li>
+<li><strong>書き方・様式・項目</strong>：要件定義書に何を書くかは、標準と、公式のひな形に当たる必要があります。ひな形は、デジタル庁の DS-120 が案内しています（<a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=198">PDF p.198</a>）。</li>
+<li><strong>確かめ方と、変更の管理</strong>：抜けや矛盾の点検、要件どうしのつながりの記録は、標準と道具の側に積み重ねがあります。<a href="https://www.swebok.org/">SWEBOK</a> の要求の章と、<a href="https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf">IREB のシラバス</a>の 6 章が入口になります。</li>
 <li><strong>契約・法令・分野の決まり</strong>：公共の調達や、安全に関わる分野の決まりは、それぞれの本文を見る必要があります。</li>
 </ul>
 <p>このサイトのページを使うと要件定義がうまくいく、と確かめた記録もありません。心の側のページには、pjdhiro の実践の事例と、研究をもとにした仮説が多く含まれます。相手の心を決めつける根拠には使えません。</p>
@@ -508,12 +614,12 @@
 </ul>
 </div></details>
             </article>
-            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-org.html">経営学と金融の案内</a><a class="reader-trail__prev" rel="prev" href="requirements-definition.html">← 前へ：要件定義とは</a><a class="reader-trail__next" rel="next" href="service-design-12.html">次へ：サービス設計12箇条で、このサイトはどこに役立つか →</a></p></nav>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-org.html">経営学と金融の目次</a><a class="reader-trail__prev" rel="prev" href="test-driven-development.html">← 前へ：テスト駆動開発とは</a><a class="reader-trail__next" rel="next" href="service-design-12.html">次へ：サービス設計12箇条を、このサイトにつなぐ →</a></p></nav>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="requirements-definition.html">要件定義とは</a> ・
                 <a href="method-design.html">プロジェクトの進め方をデザインする</a> ・
-                <a href="design-rules.html">プロジェクトデザインの方法の案内</a> ・
+                <a href="design-rules.html">プロジェクトデザインの方法の目次</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>
         </div>

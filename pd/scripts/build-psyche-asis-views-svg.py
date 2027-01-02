@@ -51,7 +51,7 @@ T = {
             ("2", "溶け込む — 自他の境を薄くする（相手を見るときだけ）"),
             ("3", "照らし合わせる — エニアグラム・自我の発達段階"),
             ("4", "要因に分ける — 穴・耐性（内）／圧（外）"),
-            ("5", "力動で見る — 三つの軸"),
+            ("5", "力動で見る — 因子の組み合わせ"),
         ],
         "legend_note": ["自分の心を見るとき（自己分析）は、2 を外した四つ。"],
         "hold": ["抱持が要る", "わからなさに耐える"],
@@ -62,7 +62,7 @@ T = {
         "desc": ("Inside the Self frame, vertical bands stand to the right of the head-heart-body circles for input, processing and output. "
                  "1 initialize covers input to processing, 4 split into factors covers processing, and 3 match and 5 look at the dynamics cover processing to output. "
                  "2 merge sits on the input arrow at the border between the Self and the environment, where the other person is. "
-                 "A thick arrow runs from the bands to Analyze in the work box. A dashed line around Envision to Execute is marked Responses "
+                 "A thick arrow runs from the bands to Analyze in the work box. A dashed line around Conceive to Execute is marked Responses "
                  "(related links): responses apply to the work, before the output."),
         "heading": "This figure shows where this page sits on the project design flow",
         "self_note": "All processing happens inside the Self; dealings with others belong to the environment",
@@ -74,7 +74,7 @@ T = {
             ("2", "Merge — thin the self–other border (only for another person)"),
             ("3", "Match — Enneagram, developmental stages"),
             ("4", "Split into factors — holes, tolerance (inner) / pressure (outer)"),
-            ("5", "Look at the dynamics — three axes"),
+            ("5", "Look at the dynamics — factors in combination"),
         ],
         "legend_note": ["To look at your own mind, use the four without 2."],
         "hold": ["Holding:", "bear not knowing"],

@@ -1,7 +1,7 @@
-# ミンツバーグの学派を、駆動源と創造の流れで見る
+# ミンツバーグの学派を、駆動源と創造の流れにつなぐ
 
 <div class="reader-lead glow-card" id="ms-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、pjdhiro の見方（どこをどうスライスしているか）を物差しに、Claude がミンツバーグの論文を読んでまとめ、十の学派を Love駆動開発の駆動源と「創造とは」の創造の流れにつないでいます。</p>
+<p>このページは、pjdhiro の見方（どこをどうスライスしているか）を物差しに、Claude がミンツバーグの論文を読んでまとめ、十の学派を Love駆動開発の駆動源と「創造の探索」の創造の流れにつないでいます。</p>
 <p>問い：ミンツバーグの十の学派に、駆動源と創造の流れの二つのスライスを重ねると、どう並ぶのでしょうか。</p>
 <p>今のところの答え：十の学派は創造の場から束への流れに沿って並び、駆動源はコグニティブとコンフィギュレーションの二つでまだ分かりません。</p>
 <p>骨格：十の学派を三つの切り口の一覧で並べ、学派ごとに定義・誤解・感想・効く条件を見て、ミンツバーグ自身の切り口へ進みます。</p>
@@ -21,7 +21,7 @@
 
 一つめのスライスは駆動源です。その学派が見ている動きを、何が生んでいるかを見ます。まだわからないものは「わからない」と書きます。
 
-二つめのスライスは、[「創造とは」](https://uminomae.github.io/project-design-theory/cs/)の創造の五段階です。「創造とは」は、五つを次のように置いています。
+二つめのスライスは、[「創造の探索」](https://uminomae.github.io/project-design-theory/cs/)の創造の五段階です。「創造の探索」は、五つを次のように置いています。
 
 <div class="tablefit cols-2">
 
@@ -97,7 +97,9 @@
 
 ## 学派ごとに — 定義、よくある誤解、pjdhiro の感想、効く条件
 
-<a id="学派ごとに--定義よくある誤解love駆動開発の視点で見た解釈効く条件"></a>一覧と同じ順です。創造の区間と駆動源は、一覧の表にまとめてあります。ミンツバーグの 1993 年の振り返りの時点で、学派の章がまだ書かれていなかった七つ（エンバイロメント、ラーニング、ポリティカル、アントレプレナー、コグニティブ、カルチャー、コンフィギュレーション）には、Claude が近い論文を当てています。
+<a id="学派ごとに--定義よくある誤解love駆動開発の視点で見た解釈効く条件"></a>一覧と同じ順です。創造の区間と駆動源は、一覧の表にまとめてあります。
+
+ミンツバーグの 1993 年の振り返りの時点で、学派の章がまだ書かれていなかった七つ（エンバイロメント、ラーニング、ポリティカル、アントレプレナー、コグニティブ、カルチャー、コンフィギュレーション）には、Claude が近い論文を当てています。
 
 ### エンバイロメント
 
@@ -181,7 +183,7 @@
 
 ミンツバーグ（ウォーターズとの共著、1983 年）は、この話を、戦略が変わる前に、まず社長の心の構えが変わった例として書いています。社長は「どうすればいいか分かる前に、混乱の時期がある」とも話しています。ミンツバーグは、その不確かさと居心地の悪さに耐えることが大事だと書いています。
 
-pjdhiro の「創造とは」の五段階で見ると、一人の心の中で、古い構えという束がほどけ、揺らぎの中で渦が巻き、新しい構えという束にまとまっている、と読めます。
+pjdhiro の「創造の探索」の五段階で見ると、一人の心の中で、古い構えという束がほどけ、揺らぎの中で渦が巻き、新しい構えという束にまとまっている、と読めます。
 
 </details>
 
@@ -235,7 +237,7 @@ pjdhiro の「創造とは」の五段階で見ると、一人の心の中で、
 
 ミンツバーグ（ウォーターズとの共著、1983 年）は、この会社を、一人が決めるやり方と単純な組織とが、ひとまとまりになっている例として書いています。こうしたまとまりを、ミンツバーグはコンフィギュレーション（形）と呼びます。このまとまりは、会社が多角化を始めるころまで続きました。
 
-pjdhiro の「創造とは」の五段階で見ると、決め方と組織と事業がひとつの束にまとまり、その束が長く保たれている、と読めます。
+pjdhiro の「創造の探索」の五段階で見ると、決め方と組織と事業がひとつの束にまとまり、その束が長く保たれている、と読めます。
 
 </details>
 
@@ -256,7 +258,7 @@ pjdhiro の「創造とは」の五段階で見ると、決め方と組織と事
 
 <!--REF:経営学-->
 
-出典（どれも著者のサイト mintzberg.org に置かれた写しで、本文を読んで確かめた）：Mintzberg (1973) "Strategy-Making in Three Modes", *California Management Review* 16(2):44–53（起業家型 p.45・適応型 p.46）／Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva (ed.) *The Executive Mind*, Jossey-Bass／Mintzberg (1984) "A Typology of Organizational Structure", in D. Miller & P. Friesen *Organizations: A Quantum View*, Prentice-Hall／Mintzberg (1985) "The Organization as Political Arena", *Journal of Management Studies* 22(2):133–154／Mintzberg (1991) "Strategic Thinking as 'Seeing'", in J. Näsi (ed.) *Arenas of Strategic Thinking*／Mintzberg (1993) "25 Years Later... The Illusive Strategy", in A.G. Bedeian (ed.) *Management Laureates* Vol. II／Mintzberg (1994) "Rethinking Strategic Planning, Part I・II", *Long Range Planning* 27(3)。群盲象は、Mintzberg, Ahlstrand & Lampel (1998) *Strategy Safari* の冒頭（独訳の出版社の試し読みで確認）と、Saxe "The Blind Men and the Elephant"（Wikisource）。創造の五段階は「創造とは」のトップページによる。
+出典（どれも著者のサイト mintzberg.org に置かれた写しで、本文を読んで確かめた）：Mintzberg (1973) "Strategy-Making in Three Modes", *California Management Review* 16(2):44–53（起業家型 p.45・適応型 p.46）／Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva (ed.) *The Executive Mind*, Jossey-Bass／Mintzberg (1984) "A Typology of Organizational Structure", in D. Miller & P. Friesen *Organizations: A Quantum View*, Prentice-Hall／Mintzberg (1985) "The Organization as Political Arena", *Journal of Management Studies* 22(2):133–154／Mintzberg (1991) "Strategic Thinking as 'Seeing'", in J. Näsi (ed.) *Arenas of Strategic Thinking*／Mintzberg (1993) "25 Years Later... The Illusive Strategy", in A.G. Bedeian (ed.) *Management Laureates* Vol. II／Mintzberg (1994) "Rethinking Strategic Planning, Part I・II", *Long Range Planning* 27(3)。群盲象は、Mintzberg, Ahlstrand & Lampel (1998) *Strategy Safari* の冒頭（独訳の出版社の試し読みで確認）と、Saxe "The Blind Men and the Elephant"（Wikisource）。創造の五段階は「創造の探索」のトップページによる。
 
 </details>
 

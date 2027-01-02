@@ -2,7 +2,7 @@
 """HOME の独立ページへのリンクの木が、pd/reader/ の独立ページを全部指しているかを確かめる。
 
 木として数えるのは、HOME（pd/index.html）の章（section.content-section）の中の
-カード・棚と、探索ログの残りの窓（#explore-modal）。頭の図と、デザインフローの図
+カード・棚と、その他の探索の残りの窓（#explore-modal）。頭の図と、デザインフローの図
 （design-flow の静的な写し）は木ではないので数えない。
 
 外すもの：
@@ -25,7 +25,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from unlinked_pages import UNLINKED  # noqa: E402
 
 # pjdhiro が HOME から外すと決めたページ（2026-12-10・付箋 i202612100226086bk）
-HOME_EXCLUDED = {"vibe-to-code.html"} | {f"{s}.html" for s in UNLINKED}
+HOME_EXCLUDED = {"vibe-to-code.html", "vibe-to-code-en.html"} | {f"{s}.html" for s in UNLINKED}
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PD = ROOT / "pd"
@@ -48,16 +48,16 @@ def home_tree_text() -> str:
     body = re.sub(r"<!--design-flow:(\w+)-->.*?<!--/design-flow:\1-->", "", body, flags=re.S)
     m = re.search(r'id="explore-modal".*?(?=<!-- Shelf More Modal|id="shelf-more-modal")', html, flags=re.S)
     if not m:
-        sys.exit("探索ログの窓（#explore-modal）が見つからない")
+        sys.exit("その他の探索の窓（#explore-modal）が見つからない")
     return body + m.group(0)
 
 
 def main() -> int:
-    tree = set(re.findall(r'href="\./(?:reader|ai-collab)/([\w\-]+\.html)', home_tree_text()))  # AI協働のノートは ai-collab/（2026-12-18）
+    tree = set(re.findall(r'href="\./(?:reader|ai-collab|joushiki)/([\w\-]+\.html)', home_tree_text()))  # AI協働のノートは ai-collab/（2026-12-18）。joushiki/ は目次だけを見る（記事は目次から読む・2026-12-29）
     site_data = (PD / "src/content/site-data.mjs").read_text(encoding="utf-8")
     missing = []
-    known = git_known(ROOT, "pd/reader/*.html", "pd/ai-collab/*.html")
-    for path in sorted(p for p in [*(PD / "reader").glob("*.html"), *(PD / "ai-collab").glob("*.html")] if os.path.normpath(str(p)) in known):
+    known = git_known(ROOT, "pd/reader/*.html", "pd/ai-collab/*.html", "pd/joushiki/shelf-*.html")
+    for path in sorted(p for p in [*(PD / "reader").glob("*.html"), *(PD / "ai-collab").glob("*.html"), *(PD / "joushiki").glob("shelf-*.html")] if os.path.normpath(str(p)) in known):
         name = path.name
         text = path.read_text(encoding="utf-8")
         if re.search(r'http-equiv="refresh"', text, flags=re.I):
@@ -70,7 +70,7 @@ def main() -> int:
                 continue
         missing.append(name)
     if missing:
-        print("HOME の木（章のカード・棚・探索ログの窓）に無い独立ページ：")
+        print("HOME の木（章のカード・棚・その他の探索の窓）に無い独立ページ：")
         for name in missing:
             print(f"  pd/reader/{name}")
         return 1

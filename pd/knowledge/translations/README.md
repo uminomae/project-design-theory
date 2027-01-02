@@ -155,7 +155,7 @@ pjdhiro が 2026-11-17 に、案のページのボタンで選んだ形（`docs/
 
 ### パース：そろえ方
 
-訳語は、この repo の読み物「パースの創造的な愛とアブダクションを、Love と呼びたいもので読む」（`pd/reader/peirce-love-abduction.html`）と、調べの記録（`../research/peirce-love-abduction/SURVEY-reception-nuance-20261117.md`）の書き方にそろえる（2026-11-17・#164）。
+訳語は、この repo の読み物「パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ」（`pd/reader/peirce-love-abduction.html`）と、調べの記録（`../research/peirce-love-abduction/SURVEY-reception-nuance-20261117.md`）の書き方にそろえる（2026-11-17・#164）。
 
 - パースの造語（tychasm・anancasm・agapasm、tychasticism・anancasticism・agapasticism、tychism・anancism・agapism、synechism）は、原語の綴りのまま書く。読み物も記録も、そう書いている。カタカナ（アガパズム など）にすると、日本語の研究の訳語（伊藤 2006 の「アガペー主義」など）とも違う語がもう一つ増える。三つの様式は、パースが定義した段（1893 の ¶24）でだけ、定義の語句を添える（偶然の変異による進化＝tychasm、機械的な必然による進化＝anancasm、創造的な愛による進化＝agapasm）。読み物の要点と同じ。
 - 形容詞（tychastic・anancastic・agapastic）は「偶然による」「必然による」「愛による」と訳し、段の初出に原語を括弧で残す。読み物の「偶然による発展」「必然による発展」「愛による発展」と同じ。
@@ -428,6 +428,7 @@ pjdhiro が 2026-11-17 に、案のページのボタンで選んだ形（`docs/
 | Urzeugung | 自然発生 | |
 | Varietät / Rasse / Sippe | 変種／品種／類 | Sippe は初出で原語を添える |
 | organisirte Substanz / Organisation | 体制化された物質／体制 | |
+| mechanisch / mechanistisch / Mechanik | 力学的・機械論的・機械的／力学 | 形容詞は文に合わせて訳し分ける。題と、題を受ける所は「機械論的」 |
 | Entropie / Verwandlungsinhalt / Constanz (Erhaltung) der Energie | エントロピー／変換の内容／エネルギー保存 | どちらも「エネルギー保存」とし、原語を添えて分ける |
 | perpetuum mobile / perpetuum variabile | 永久機関／永久変化体 | 後者は仮の訳 |
 

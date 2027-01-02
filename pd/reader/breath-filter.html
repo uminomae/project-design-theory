@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 2026-11-25 に pjdhiro「公開して」で公開（index する・sitemap.xml・llms.txt に入れた）
+  - 英語版 breath-filter-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex" data-scope="search-out">
     <title>聞こえていなかった呼吸の音 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/breath-filter.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/breath-filter.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/breath-filter-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="起きがけに自分の呼吸の音が乾いて聞こえ、見られる私（me）がいなかった体験から、体の信号が意識に昇る前に弱められ組み直されること（意識に昇る信号のフィルター）を、自分でくすぐる実験・自分で鳴らした音への脳の応答・耳管・予測処理の研究を足場に見る独立ページ。me の芯は体の感じ（ジェームズ）で、補正が止まった朝には音が届き me が現れなかったのではないか、という仮説を置く。">
     <meta property="og:title" content="聞こえていなかった呼吸の音">
@@ -58,7 +61,7 @@
     <meta name="twitter:title" content="聞こえていなかった呼吸の音">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-25">
-    <meta property="article:modified_time" content="2026-12-25">
+    <meta property="article:modified_time" content="2026-12-29">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -78,7 +81,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/breath-filter.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-25",
-          "dateModified": "2026-12-25",
+          "dateModified": "2026-12-29",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "見られる私（me）"}, {"@type": "Thing", "name": "感覚の減衰"}, {"@type": "Thing", "name": "内受容"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -93,6 +96,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="breath-filter.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="breath-filter-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -103,13 +110,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-25<br>
-                最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-02・<a href="https://github.com/uminomae/project-design-theory/blob/2361ba5afb82ee17688acdd35d8fe2501c215d55/pd/knowledge/research/breath-filter/READER-breath-filter.md">ver. 1.011</a>／差分だけ：ChatGPT（GPT-6.2 Sol）・2026-12-21・<a href="https://github.com/uminomae/project-design-theory/compare/2361ba5afb82...85816ef78684">ver. 1.011→1.035 の変わった所</a>。そのあとに更新があります。<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                最終レビュー：Claude Fable 5.2・2026-12-31・<a href="https://github.com/uminomae/project-design-theory/blob/6422565c92d14850ed50eab01d79c50d6beb6849/pd/knowledge/research/breath-filter/READER-breath-filter.md">ver. 1.036</a>。そのあとに更新があります。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/breath-filter/READER-breath-filter.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>聞こえていなかった呼吸の音 <span class="reader-version" data-reader-version="1.036" title="版。直すたびに 0.001 上がります">ver. 1.036</span></h1>
+                <h1>聞こえていなかった呼吸の音 <span class="reader-version" data-reader-version="1.037" title="版。直すたびに 0.001 上がります">ver. 1.037</span></h1>
                 <p class="reader-subtitle">意識に昇る前の補正と、me</p>
             </header>
             <article class="reader-article prose-block">
@@ -120,6 +127,7 @@
 <p>骨格：起きがけの体験から始め、自分の信号が弱められること、耳の中の遠ざけ、意識に昇る見込み、me の芯は体の感じ、を経て、補正が止まった朝に重ねます。</p>
 </div>
 
+<figure class="reader-og"><img src="../assets/ogp/breath-filter.png" width="1200" height="630" alt="「聞こえていなかった呼吸の音」。二つの群を、足あとが渡っていく図" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <div class="reader-lead"><span class="reader-lead__label">問い</span>
@@ -143,7 +151,7 @@
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の問い：</strong>身体的な信号や、身体レベルの認知の補正の視点で、me を考えたかった。意識に昇る信号のフィルターの存在を、取り上げてみたかった。</p>
 </blockquote>
-<p>自分の呼吸の音は、生きている限り、いつも鳴っています。それが聞こえないのは、音が無いからではありません。音は、どこかで弱められています。このページは、弱めている所を、耳・脳の見込み・意識に昇るものの決まり方の順に見ていきます。そのあとで、me がそこにどうかかわるかを考えます。</p>
+<p>自分の呼吸の音は、生きている限り、いつも鳴っています。それが聞こえないのは、音が無いからではありません。音は、どこかで弱められています。このページは、弱めている所を、脳の見込み・耳・意識に昇るものの決まり方の順に見ていきます。そのあとで、me がそこにどうかかわるかを考えます。</p>
 </div></details><details class="sec" id="自分が出す信号は弱められて届く"><summary><h2 class="sec-h2">自分が出す信号は、弱められて届く</h2></summary><div class="secbody">
 <p><a id="bf-self"></a>呼吸は、自分の体の動きです。自分の動きが生む感覚については、よく知られた実験があります。人は、自分で自分をくすぐっても、くすぐったくありません。</p>
 <p>同じ触れ方でも、自分で起こすと、人に起こされるよりくすぐったくないと評定されることが、先の研究で知られていました。認知神経科学者のブレイクモアらは、1998 年の実験で、この違いに対応する脳の活動を、脳の画像で調べました。自分で起こした触覚では、触覚を受け取る脳の場所の活動が小さくなっていました（<a href="#bf-self-src">p.637</a>）。著者たちは、小脳の活動も、触覚を生む自分の動きでは、触覚を生まない動きより小さかったことから、小脳が自分の動きの感覚の結果を予測し、その予測が、自分で起こした感覚への応答を打ち消すための信号になる、と解釈しています（p.635）。</p>
@@ -176,7 +184,7 @@
 <details class="acc"><summary>詳しく — 声を出すときの耳の筋と、くり返す音への慣れ</summary>
 
 <p>耳の中には、音の伝わりを弱める小さな筋（あぶみ骨筋）があります。ムケルジらは、2010 年の総説で、あぶみ骨筋は、自分が声を出すときにも縮み、自分による刺激を減らすことがある、と書きます（節「What Is the Role of the MEM Reflex?」。この記述は 1975 年の研究に拠っていて、その原典はこのページでは読んでいません）。</p>
-<p>脳には、同じ刺激をくり返すと、二つ目への応答が小さくなる、というはたらきもあります。感覚のゲーティングと呼ばれ、二つのクリック音を 0.5 秒の間を置いて聞かせる方法で測られます。ポッターらの総説は、これを、注意より前に起きる慣れで、関わりのない・意味のない・くり返しの刺激を遮って、感覚のあふれる環境を渡っていけるようにするはたらき、と書きます（節「Introduction」）。測られたのはクリック音の対で、体の中の音ではありません。</p>
+<p>脳には、同じ刺激をくり返すと、二つ目への応答が小さくなる、というはたらきもあります。感覚のゲーティングと呼ばれ、二つのクリック音を 0.5 秒の間を置いて聞かせる方法で測られます。ポッターらの 2006 年の総説は、これを、注意より前に起きる慣れで、関わりのない・意味のない・くり返しの刺激を遮って、感覚のあふれる環境を渡っていけるようにするはたらき、と書きます（節「Introduction」）。測られたのはクリック音の対で、体の中の音ではありません。</p>
 </details>
 
 <details class="acc"><summary>出典 — 耳の中の遠ざけと、それが崩れるとき</summary>
@@ -193,7 +201,7 @@
 <p><a id="bf-predict"></a>耳と脳の両方で弱められうるとして、そのあとも、届いた信号がすべて意識に昇るわけではありません。何が昇るかについて、脳を予測の機械と見る研究者たちは、門のような別のしかけを置かずに説明します。</p>
 <p>哲学者のホーウィは、2012 年の論文で、意識に昇る知覚は、入ってくる信号をいちばんよく説明する見込み（仮説）で決まる、と置きました（p.4）。ずれがすべて説明され、新しく感覚を取り込むこともできなくなれば、その対象は意識から消えるかもしれない、とも書きます（p.6）。特別に選ぶしかけは要らず、ずれをいちばんよく減らす見込みが中身を決める、とします（p.6）。思いがけない信号でも、脳がその重みを低く見積もると、目の前にあっても見落とされます（p.9）。</p>
 <p>この見方に当てると、意識に昇る信号のフィルターは、一つの門というより、見込みと信号の重みの付け方そのものだ、と言えるかもしれません。</p>
-<p>呼吸そのものも、ふだんは意識の外で動いています。ふだんの呼吸には、脳幹の自動のはたらきが関わります。エレーロらが、2018 年に、頭の中に電極を入れた患者で測ったのは、呼吸を数えて注意を向ける課題で、正しく数えられた区間では、数え違えた区間より、脳の別の場所（前帯状皮質など）の活動と呼吸のリズムとのそろい方が強いことです（pp.145・156）。呼吸に意識を集中すると、考えが保てなくなる、という pjdhiro の体験は、「<a href="to-james.html#tj-ibreathe">ジェームズに辿り着くまで</a>」の「我呼吸す」の段にあります。</p>
+<p>呼吸そのものも、ふだんは意識の外で動いています。ふだんの呼吸には、脳幹の自動のはたらきが関わります（エレーロら 2018 の導入・p.145）。エレーロらは、この論文で、頭の中に電極を入れた患者に、呼吸を数えて注意を向ける課題をしてもらいました。正しく数えられた区間では、数え違えた区間より、脳の別の場所（前帯状皮質など）の活動と呼吸のリズムとのそろい方が強くなっていました（pp.145・156）。呼吸に意識を集中すると、考えが保てなくなる、という pjdhiro の体験は、「<a href="to-james.html#tj-ibreathe">ジェームズに辿り着くまで</a>」の「我呼吸す」の段にあります。</p>
 <p>呼吸は、ひとりでに動く道と、意図して動かす道を両方持っています。二つの道の違いを、ほかの研究や、ほかの分野で呼吸が何と何の境目として扱われてきたかと並べた調べは、「<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/breath/SURVEY-breath-boundaries-20261127.md">呼吸は、何と何の境目として取り上げられてきたか</a>」（GitHub）の §4 にあります。</p>
 <p>体の感じについても、同じ見方が広げられています。心理学者のバレットと神経科学者のシモンズは、2015 年の論文で、体の内側の感じ（内受容）の経験の多くは、体の状態についての脳の予測を映していて、体から上がってくる信号は、その予測を制約し、必要に応じて直すはたらきをしているのかもしれない、と書きました。神経科学者のセスは、2013 年の論文で、感情には体の内側の信号の原因についての予測が、体が自分のものだという感じには、体の内側の信号とほかの感覚（目・触れる感じ・体の位置の感じ）を合わせた予測がかかわる、と論じました。セスは、この見方を支える証拠は、まだ間接のものだと書いています（p.569）。</p>
 <details class="acc"><summary>出典 — 意識に昇るものと、体の感じの予測</summary>
@@ -319,7 +327,7 @@
 </ul>
 </div></details>
             </article>
-            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-self.html">自我の案内</a><a class="reader-trail__prev" rel="prev" href="to-james.html">← 前へ：ジェームズに辿り着くまで</a><a class="reader-trail__next" rel="next" href="../translations/william-james-self-ja.html">次へ：ウィリアム・ジェームズの「I と Me」を、原典で読む →</a></p></nav>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-self.html">自我の目次</a><a class="reader-trail__prev" rel="prev" href="to-james.html">← 前へ：ジェームズに辿り着くまで</a><a class="reader-trail__next" rel="next" href="../translations/william-james-self-ja.html">次へ：ウィリアム・ジェームズの「I と Me」を、原典で読む →</a></p></nav>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="to-james.html">ジェームズに辿り着くまで</a> ・
