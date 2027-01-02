@@ -17,9 +17,9 @@
 <p class="fig-title"><b>共感のクラス図</b> <a class="info-i" href="#fig-empathy-definition-props" aria-label="共感のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-empathy-definition" data-zoom data-zoom-title="共感のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1459" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「共感」のクラスがあります。性質は、「広さ」（広くも狭くも定義されてきた）、「狭い意味」（同じ形の気持ちで、源を知る）、「広い意味」（うつることから思いやりまで）、「隣に置くもの」（自己観察（止観・メタ認知）・判断（判断力）・持ちこたえること（抱持））、「受け取るもの」（情動伝染。相手から移ってくる感情）、「同じになるもの」（感情。ふるまいや、相手の自我ごとのこともある）、「自他境界」（自他境界の、融け具合・見分け・戻るまでの時間を使う）、「起こり方」（多くは Falling（なってしまうこと）。想像することは、する側）、「通り道」（無意識。意識を通らずに伝わることがある）、「育ち」（自我の発達段階で、自分と他人の境の持ち方が変わる）、「同じか、違うか」（同じ形になる・補い合う）、「向き」（相手から自分へ・自分から相手へ）です。メソッドは、「共感する」（どんな共感になるかは、プロパティの中身で変わる）、「溶け込んでしまう」（自分と相手の境が薄くなり、相手の気持ちが、自分の気持ちのように湧く）、「相手の場面に、身を置いて想像する」です。下位の組「言い方」に、「sympathy」「Einfühlung」「広い共感」「狭い共感」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「自我の発達段階」（段階ごとの自分と他人の境）、「自他境界」（自分と人の感情を分ける）へ伸びます。区別の線が、「情動伝染」（源が相手だと分かっていない）、「視点取得」（自分は感情の状態にない）、「思いやり」（相手のために感じる）、「投影・転移・逆転移」（戻れるか・何に使うか）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
-<rect width="1440" height="1459" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="1099" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1423" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「共感」のクラスがあります。性質は、「広さ」（広くも狭くも定義されてきた）、「狭い意味」（同じ形の気持ちで、源を知る）、「広い意味」（うつることから思いやりまで）、「隣に置くもの」（自己観察（止観・メタ認知）・判断（判断力）・持ちこたえること（抱持））、「受け取るもの」（情動伝染。相手から移ってくる感情）、「同じになるもの」（感情。ふるまいや、相手の自我ごとのこともある）、「自他境界」（自他境界の、融け具合・見分け・戻るまでの時間を使う）、「起こり方」（多くは Falling（なってしまうこと）。想像することは、する側）、「通り道」（無意識。意識を通らずに伝わることがある）、「育ち」（自我の発達段階で、自分と他人の境の持ち方が変わる）、「同じか、違うか」（同じ形になる・補い合う）、「向き」（相手から自分へ・自分から相手へ）です。メソッドは、「共感する」（どんな共感になるかは、プロパティの中身で変わる）、「溶け込んでしまう」（自分と相手の境が薄くなり、相手の気持ちが、自分の気持ちのように湧く）、「相手の場面に、身を置いて想像する」です。下位の組「言い方」に、「sympathy」「Einfühlung」「広い共感」「狭い共感」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「自我の発達段階」（段階ごとの自分と他人の境）、「自他境界」（自分と人の感情を分ける）へ伸びます。区別の線が、「情動伝染」（源が相手だと分かっていない）、「視点取得」（自分は感情の状態にない）、「思いやり」（相手のために感じる）、「投影・転移・逆転移」（戻れるか・何に使うか）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。未完成の印が、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="1423" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="1063" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">共感</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -27,10 +27,8 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<rect x="541.5" y="956" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="980" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
-<rect x="541.5" y="1173" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="1197" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="541.5" y="1137" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="1161" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#共感を一旦どう定義するか" aria-label="性質「広さ」の章へ"><title>性質「広さ」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">広さ = 広くも狭くも定義されてきた</text>
@@ -83,18 +81,18 @@
 <rect class="uml-link__hit" x="546.0" y="897" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="931" font-size="19" text-anchor="start" fill="#0f172a">向き = 相手から自分へ・自分から相手へ</text>
 </a>
-<line x1="540.0" y1="992" x2="1140.0" y2="992" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="540.0" y1="956" x2="1140.0" y2="956" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#共感するはプロパティの中身で変わる" aria-label="メソッド「共感する」の章へ"><title>メソッド「共感する」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="999" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="1033" font-size="19" text-anchor="start" fill="#0f172a">共感する()</text>
+<rect class="uml-link__hit" x="546.0" y="963" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="997" font-size="19" text-anchor="start" fill="#0f172a">共感する()</text>
 </a>
 <a class="uml-link" href="#共感を一旦どう定義するか" aria-label="メソッド「溶け込んでしまう」の章へ"><title>メソッド「溶け込んでしまう」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="1055" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="1089" font-size="19" text-anchor="start" fill="#0f172a">溶け込んでしまう()</text>
+<rect class="uml-link__hit" x="546.0" y="1019" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="1053" font-size="19" text-anchor="start" fill="#0f172a">溶け込んでしまう()</text>
 </a>
 <a class="uml-link" href="#やり方" aria-label="メソッド「相手の場面に、身を置いて想像する」の章へ"><title>メソッド「相手の場面に、身を置いて想像する」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="1111" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="1145" font-size="19" text-anchor="start" fill="#0f172a">相手の場面に、身を置いて想像する()</text>
+<rect class="uml-link__hit" x="546.0" y="1075" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="1109" font-size="19" text-anchor="start" fill="#0f172a">相手の場面に、身を置いて想像する()</text>
 </a>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -141,35 +139,35 @@
 <text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,1245 840.0,1225.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,1209 L848.0,1225.0 L832.0,1225.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="1237" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="1245" x2="1275.0" y2="1245" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="1245" x2="405.0" y2="1279" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,1209 840.0,1189.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,1173 L848.0,1189.0 L832.0,1189.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="1201" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="1209" x2="1275.0" y2="1209" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="1209" x2="405.0" y2="1243" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#共感を一旦どう定義するか" aria-label="「sympathy」の章へ"><title>「sympathy」の章へ</title>
-<rect x="275.0" y="1279" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="1314" font-size="17" text-anchor="middle" fill="#0f172a">sympathy</text>
+<rect x="275.0" y="1243" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="1278" font-size="17" text-anchor="middle" fill="#0f172a">sympathy</text>
 </a>
-<line x1="695.0" y1="1245" x2="695.0" y2="1279" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="1209" x2="695.0" y2="1243" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#共感を一旦どう定義するか" aria-label="「Einfühlung」の章へ"><title>「Einfühlung」の章へ</title>
-<rect x="565.0" y="1279" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="1314" font-size="17" text-anchor="middle" fill="#0f172a">Einfühlung</text>
+<rect x="565.0" y="1243" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="1278" font-size="17" text-anchor="middle" fill="#0f172a">Einfühlung</text>
 </a>
-<line x1="985.0" y1="1245" x2="985.0" y2="1279" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="1209" x2="985.0" y2="1243" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#共感を一旦どう定義するか" aria-label="「広い共感」の章へ"><title>「広い共感」の章へ</title>
-<rect x="855.0" y="1279" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="1314" font-size="17" text-anchor="middle" fill="#0f172a">広い共感</text>
+<rect x="855.0" y="1243" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="1278" font-size="17" text-anchor="middle" fill="#0f172a">広い共感</text>
 </a>
-<line x1="1275.0" y1="1245" x2="1275.0" y2="1279" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="1209" x2="1275.0" y2="1243" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#共感を一旦どう定義するか" aria-label="「狭い共感」の章へ"><title>「狭い共感」の章へ</title>
-<rect x="1145.0" y="1279" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="1314" font-size="17" text-anchor="middle" fill="#0f172a">狭い共感</text>
+<rect x="1145.0" y="1243" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="1278" font-size="17" text-anchor="middle" fill="#0f172a">狭い共感</text>
 </a>
-<line x1="12" y1="1345" x2="840.0" y2="1345" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="1245" x2="12" y2="1345" stroke="#6d28d9" stroke-width="2"/>
-<line x1="840.0" y1="1345" x2="840.0" y2="1379" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="1309" x2="840.0" y2="1309" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="1209" x2="12" y2="1309" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="1309" x2="840.0" y2="1343" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#共感を一旦どう定義するか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="710.0" y="1379" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="840.0" y="1414" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="710.0" y="1343" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="840.0" y="1378" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
 </svg>
 <figcaption>共感を一つのクラスとして見る（ページの印から描いた図）</figcaption>

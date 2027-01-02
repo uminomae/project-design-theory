@@ -6,7 +6,7 @@
 - 性質（属性）：「読み方」「凸多角形の外角の和」「cos と sin」「一般角」「弧度法」「加法定理」「古代の言い方」「近代の定義の三つの群」「ベクトルの角」
 - つながり（関連）：「オイラーの式」
 - 制約：「顔ごとに別のものと読まない」「一つの定義だけを角度の全体と読まない」
-- 下位の組（角度の顔）：「回転の大きさ」「図形の角」「三角比」「三角関数」「弧度法」「複素数の掛け算」「e^iθ」
+- 下位の組（角度の顔）：「回転の大きさ」「図形の角」「三角比」「三角関数」「弧度法」「複素数の掛け算」「オイラーの式の e^iθ」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -72,8 +72,7 @@
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">オイラーの式</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="45.0" font-size="12" text-anchor="start" fill="#334155">回る点の横と縦が波を描く様子と、e</text>
-<text x="238" y="59.0" font-size="12" text-anchor="start" fill="#334155">のときに回る角度が道のり θ になるわけ</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">回る量を、指数の形で書く</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <polyline points="840,824 840.0,804.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,788 L848.0,804.0 L832.0,804.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="816" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 角度の顔</text>
@@ -111,9 +110,9 @@
 <text class="uml-link__name" x="840.0" y="993" font-size="17" text-anchor="middle" fill="#0f172a">複素数の掛け算</text>
 </a>
 <line x1="1130.0" y1="924" x2="1130.0" y2="958" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#習った順とこのページの順" aria-label="「e^iθ」の章へ"><title>「e^iθ」の章へ</title>
+<a class="uml-link" href="#習った順とこのページの順" aria-label="「オイラーの式の e^iθ」の章へ"><title>「オイラーの式の e^iθ」の章へ</title>
 <rect x="1000.0" y="958" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1130.0" y="993" font-size="17" text-anchor="middle" fill="#0f172a">e^iθ</text>
+<text class="uml-link__name" x="1130.0" y="993" font-size="17" text-anchor="middle" fill="#0f172a">オイラーの式の e^iθ</text>
 </a>
 <path class="uml-link__edge" d="M20 1048H1408L1420 1060V1136H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1048V1060H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="1082" font-size="17" text-anchor="start" fill="#0f172a">{顔ごとに別のものと読まない}</text>

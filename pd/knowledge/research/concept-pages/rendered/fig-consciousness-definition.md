@@ -18,7 +18,7 @@
 <p class="fig-title"><b>意識のクラス図</b> <a class="info-i" href="#fig-consciousness-definition-props" aria-label="意識のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-consciousness-definition" data-zoom data-zoom-title="意識のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 889" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「意識」のクラスがあります。性質は、「指すもの」（論ごとに違う）、「意識の入り口」（注意）、「受け取る信号」（生存と信頼の信号（Love駆動開発の仮説））です。メソッドは、「意識を向ける」（止観をやり方にして、自分の考えや感じ、自分の状態を、内から見る）、「意識する」（気づいている（何を指すかは、論ごとに違う））です。下位の組「言い方」に、「感じがあること」「いま上っている中身」「推論や行為に使える状態」「目覚めの度合い」「感情」「自分であるという感じ」「主体が持つ関係」が並びます。つながりの線が、「心と身体の間の仮説」（心と身体の間で起きること）、「生存と信頼の信号」（何で世界を切り取るかの見立て）、「止観」（内へ意識を向けるやり方）へ伸びます。区別の線が、「メタ認知」（自分の状態を見張ること）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「論ごとの「意識」を、同じものと読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 889" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「意識」のクラスがあります。性質は、「指すもの」（論ごとに違う）、「意識の入り口」（注意）、「受け取る信号」（生存と信頼の信号（Love駆動開発の仮説））です。メソッドは、「意識を向ける」（止観をやり方にして、自分の考えや感じ、自分の状態を、内から見る）、「意識する」（気づいている（何を指すかは、論ごとに違う））です。下位の組「言い方」に、「感じがあること」「いま上っている中身」「推論や行為に使える状態」「目覚めの度合い」「感情」「自分であるという感じ」「主体が持つ関係」が並びます。つながりの線が、「心と身体の間の仮説」（心と身体の間で起きること）、「生存と信頼の信号」（何で世界を切り取るかの見立て）、「止観」（内へ意識を向けるやり方）へ伸びます。区別の線が、「メタ認知」（自分の状態を見張ること）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「論ごとの「意識」を、同じものと読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="889" fill="#ffffff"/>
 <rect x="561.6" y="110" width="556.8" height="443" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">意識</text>
@@ -29,7 +29,7 @@
 <text x="646.6" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="561.6" y1="178" x2="1118.4" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="563.1" y="356" width="553.8" height="34.5" fill="#fff1c2"/>
-<text x="579.6" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="579.6" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="563.1" y="517" width="553.8" height="34.5" fill="#fff1c2"/>
 <text x="579.6" y="541" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#意識を一旦どう定義するか" aria-label="性質「指すもの」の章へ"><title>性質「指すもの」の章へ</title>

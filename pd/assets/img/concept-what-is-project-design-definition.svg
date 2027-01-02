@@ -75,22 +75,29 @@
 </a>
 <text x="238" y="295.0" font-size="12" text-anchor="start" fill="#334155">形と進め方を、先々まで配慮して決める</text>
 <polyline points="230,302.0 476,302.0 540.0,302.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="falling.html" aria-label="Fallingのページへ"><title>Fallingのページへ</title>
+<a class="uml-link" href="metadesign.html" aria-label="メタデザインのページへ"><title>メタデザインのページへ</title>
 <rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">Falling</text>
+<text class="uml-link__name" x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">メタデザイン</text>
 <path transform="translate(210 344) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="355.0" font-size="11" text-anchor="start" fill="#334155">プロジェクトを動かしているものを見る視点</text>
+<text x="238" y="355.0" font-size="14" text-anchor="start" fill="#334155">進め方のほうを対象にするデザイン</text>
 <polyline points="230,362.0 476,362.0 540.0,362.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="project-management.html" aria-label="プロジェクトマネジメントのページへ"><title>プロジェクトマネジメントのページへ</title>
+<a class="uml-link" href="falling.html" aria-label="Fallingのページへ"><title>Fallingのページへ</title>
 <rect x="20" y="400" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="429.0" font-size="13" text-anchor="middle" fill="#0f172a">プロジェクトマネジメント</text>
+<text class="uml-link__name" x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">Falling</text>
 <path transform="translate(210 404) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="256" y="389.0" font-size="11" text-anchor="start" fill="#334155">«区別» 進め方を仕立てる点は同じ。</text>
-<text x="256" y="402.0" font-size="11" text-anchor="start" fill="#334155">うまくいくために問題になることを、</text>
-<text x="256" y="415.0" font-size="11" text-anchor="start" fill="#334155">どれも扱う対象と見る</text>
-<polyline points="540.0,422.0 476,422.0 230,422.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,414.0 L230,422.0 L246.0,430.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="238" y="415.0" font-size="11" text-anchor="start" fill="#334155">プロジェクトを動かしているものを見る視点</text>
+<polyline points="230,422.0 476,422.0 540.0,422.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="project-management.html" aria-label="プロジェクトマネジメントのページへ"><title>プロジェクトマネジメントのページへ</title>
+<rect x="20" y="460" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="489.0" font-size="13" text-anchor="middle" fill="#0f172a">プロジェクトマネジメント</text>
+<path transform="translate(210 464) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="256" y="449.0" font-size="11" text-anchor="start" fill="#334155">«区別» 進め方を仕立てる点は同じ。</text>
+<text x="256" y="462.0" font-size="11" text-anchor="start" fill="#334155">うまくいくために問題になることを、</text>
+<text x="256" y="475.0" font-size="11" text-anchor="start" fill="#334155">どれも扱う対象と見る</text>
+<polyline points="540.0,482.0 476,482.0 230,482.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,474.0 L230,482.0 L246.0,490.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <polyline points="840,669 840.0,649.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,633 L848.0,649.0 L832.0,649.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="661" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 使われ方</text>
 <line x1="12" y1="669" x2="1275.0" y2="669" stroke="#6d28d9" stroke-width="2"/>

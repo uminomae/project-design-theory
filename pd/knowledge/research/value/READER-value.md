@@ -22,13 +22,14 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>このサイトで、感情処理の段として価値と呼ぶものは、何を指すのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>自分と人の、いろいろな感情や、善悪・好き嫌いのような込み入った心の動きから感じ取るものです。pjdhiro は、価値を多くの次元の釣り合いとして見て、感情処理の処理の段に置いています。（<a href="#va-definition">一旦の定義</a>）</p>
+<p>自分と人の、いろいろな<a href="emotion.html">感情</a>や、善悪・好き嫌いのような込み入った心の動きから感じ取るものです。pjdhiro は、価値を多くの次元の釣り合いとして見て、感情処理の処理の段に置いています。（<a href="#va-definition">一旦の定義</a>）</p>
 </div>
 
 <!--UML:class 価値-->
 <!--UML:wip プロパティ | 名の無い線 1 本-->
 <!--UML:wip メソッド | メソッドが無い・確認待ち-->
 <!--UML:attr 感じ取る元 | 自分と人の感情や、善悪・好き嫌いのような込み入った心の動き-->
+<!--UML:assoc 感情 | 自分と人の、いろいろな感情から感じ取る | 価値.感じ取る元-->
 <!--UML:attr 形 | 多くの次元の釣り合い（レーダーチャートのように） | たとえ-->
 
 <!--FIGURE:value-definition-->
@@ -68,6 +69,7 @@ pjdhiro は、この価値は、レーダーチャートのように、多くの
 
 <a id="ldd-value"></a><strong>pjdhiro の見方：</strong>価値は顧客の意識で生まれる。その前段の信号によって。
 <!--UML:attr 生まれる所 | 受け取る人の意識 | 視点の論理-->
+<!--UML:assoc 意識 | 受け取る人の意識で生まれる | 価値.生まれる所-->
 
 価値も、[Love と呼びたいもの](ldd-love.html)と構造が似ていて、言葉にしづらい信号のまとまりなのかもしれません。
 
@@ -136,7 +138,7 @@ pjdhiro は、2023 年の英語の記事で、価値の判断が、情動伝染�
 
 波は、分かれることです。同じ場の中に差が生まれることで、顧客と製品が、求める側と差し出す側として向かい合います。
 
-縁で湧く信号は、「[生存と信頼の信号とは](survival-trust-signals.html)」で見る、[「意識とは」](https://uminomae.github.io/project-design-theory/as/)が置く二つの方向の信号です。体の層で湧き、意識がそれを受け取ります。
+縁で湧く信号は、「[生存と信頼の信号とは](survival-trust-signals.html)」で見る、[「意識とは」](https://uminomae.github.io/project-design-theory/as/)が置く二つの方向の信号です。体の層で湧き、[意識](consciousness.html)がそれを受け取ります。
 
 渦について言えば、価値は、「[欠けとは](lack.html#lk-imaginary)」で見る虚軸の値も含めて、たくさんの軸があり、形容詞と同じくらいの数の軸の総合なのかもしれません。
 

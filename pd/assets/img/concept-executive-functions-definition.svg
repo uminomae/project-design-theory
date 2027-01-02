@@ -43,15 +43,8 @@
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">知能</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">筋</text>
-<polyline points="230,66.0 476,66.0 565.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="intelligence-structure.html" aria-label="知能のページへ"><title>知能のページへ</title>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">知能</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="256" y="143.0" font-size="15" text-anchor="start" fill="#334155">«区別» 同じと読まないもの</text>
-<polyline points="565.4,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="256" y="59.0" font-size="15" text-anchor="start" fill="#334155">«区別» 同じと読まないもの</text>
+<polyline points="565.4,124 476,66.0 230,66.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <polyline points="840,645 840.0,625.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,609 L848.0,625.0 L832.0,625.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="637" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 頭の働きの分け方</text>
 <line x1="705.0" y1="645" x2="975.0" y2="645" stroke="#6d28d9" stroke-width="2"/>
