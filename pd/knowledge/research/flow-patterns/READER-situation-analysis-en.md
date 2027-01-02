@@ -9,7 +9,7 @@ date: 2027-01-01
 <div class="reader-lead glow-card" id="sa-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude looks into the original sources for the methods, answers a question from pjdhiro, and groups and lists methods for analyzing the current state by what they look at.</p>
 <p>Question: when analyzing the current state, which method should be used to look at which part?</p>
-<p>Answer for now: each method looks at part of the current state, and none looks at the state of people's minds. So the methods are grouped and listed by what they look at to check what is left out.</p>
+<p>Answer for now: each method looks at part of the current state, and those that look at the environment or the organization do not look at the state of people's minds. So the methods are grouped and listed by what they look at to check what is left out.</p>
 <p>Outline: the page groups and lists the methods that look at the environment, input, the organization, people's minds, work and output, and those that set things against each other. It then turns to how to put the current state alongside where one wants to be.</p>
 </div>
 
@@ -36,7 +36,7 @@ Which management method to adopt, as a whole, is surveyed in the general discuss
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 Each of the methods examined was meant to look at part of the current state. PESTEL looks at the shape of the environment (Five Forces is under construction). 7S looks inside the organization. As-Is analysis of business processes looks at the current flow of work. BCG's product portfolio looks at how products already released are doing in the market. SWOT looks at what comes into view when one's own side is set against the environment.
 
-None of them looks at the state of people's minds. So this page proposes grouping and listing the methods by what they look at and checking what the current analysis leaves out.
+The methods named here do not look at the state of people's minds. Other approaches, such as adaptive leadership and immunity to change, do. So this page proposes grouping and listing the methods by what they look at and checking what the current analysis leaves out.
 
 The current state as observed can be handed over to the work of conceiving the project by putting it alongside where one wants to be and looking at the gap, as in As-Is/To-Be. In terms of the work in the flow diagram, As-Is is analyzing the current state, To-Be is conceiving the project, and closing the gap is designing it.
 
@@ -115,7 +115,20 @@ Even after looking outside, what can be done remains undecided unless the state 
 
 <!--OPEN-->
 
-People move a project forward, and the state of their minds can make the same plan look different. The methods covered so far look at industries, organizations and products. They do not look at the state of people's minds. What is placed in this category is not a textbook method but, as one example, pjdhiro's way of looking at the mind in the field.
+People move a project forward, and the state of their minds can make the same plan look different. The methods covered so far look at the environment and the organization. They do not look at the state of people's minds. This category holds four approaches from the field of management and organizations that have looked at people's fears and pressures, and pjdhiro's own way of looking.
+
+- **Adaptive leadership**: looks at how unsettled people and organizations are as they face a hard challenge. Heifetz and colleagues call this disequilibrium and compare it to heat under a pot. When it is too low, people stay with their current way of working. When it is too high, they are overwhelmed and tend to avoid the challenge. Between the two lies a range in which people can work on it (2009, pp.17–18 and pp.32–33).
+- **Immunity to change**: looks at the fears of people who want to change but cannot, and at how they protect themselves from those fears. Kegan and Lahey write that people do not only have fears; they also act to keep what they fear from happening. This protection makes sense, but it also makes it harder for people to move toward their own goal (2009, pp.240–241).
+- **Systems psychodynamics**: looks at the fears, needs and wishes beneath the rigid structures of groups and organizations. Petriglieri and Petriglieri write that arrangements that defend against anxiety can also constrain people and make organizations rigid. They also hold that people can work with difficult feelings more easily when there is a setting that contains them (2022, p.1, p.8 and pp.10–11).
+- **Job demands–resources model**: looks at the demands placed on people at work and the resources that support them. Bakker and Demerouti bring together studies suggesting that resources such as support from colleagues and autonomy can buffer the strain caused by demands. They also describe a use in which demands and resources are measured with a questionnaire (2017, pp.274–275 and p.281).
+
+<details><summary>Sources</summary>
+
+Sources: Heifetz, Grashow and Linsky (2009) *The Practice of Adaptive Leadership*, Harvard Business Press (checked in [an excerpt of chapter 2 and the glossary](https://www.giarts.org/sites/default/files/workshop/ch-2-theory-behind-the-practice.pdf) distributed by the organizer of a workshop; figure 2-4 is on p.18) / Kegan and Lahey (2009) *Immunity to Change*, Harvard Business Press (checked in [an excerpt distributed in the authors' course](https://courses.edx.org/c4x/HarvardX/GSE1x/asset/ImmunityToChange.pdf)) / [Petriglieri and Petriglieri (2022)](https://doi.org/10.1177/00187267221089208) "The work is alive! Systems psychodynamics and the pursuit of pluralism without polarization in human relations," *Human Relations* (checked in [the publisher's version hosted by a learning organization in this field](https://csgss.app.neoncrm.com/neon/resource/csgss/files/HR2022-The-Work-is-Alive.pdf); pages are those of the advance online version) / [Bakker and Demerouti (2017)](https://doi.org/10.1037/ocp0000056) "Job demands–resources theory: Taking stock and looking forward," *Journal of Occupational Health Psychology* 22(3), pp.273–285 (checked in [the publisher's version in the Erasmus University repository](https://pure.eur.nl/ws/files/176689432/Job_Demands-Resources_theory.pdf))
+
+</details>
+
+The next page sets out pjdhiro's way of looking at the mind in the field. It is placed here as one example.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-asis-en.html">
@@ -125,6 +138,10 @@ People move a project forward, and the state of their minds can make the same pl
 </div>
 
 This is pjdhiro's own way of proceeding. It is neither a guide to diagnosis nor a procedure for judging people. That page says the comparisons should serve only as clues.
+
+The four approaches and this way of proceeding overlap in many places. Fear and protection, pressure and support, and not treating protection as something bad appear on both sides. The four look at the mind for purposes of their own: leading people through a challenge, changing oneself, understanding an organization, and designing work. pjdhiro's way starts by settling the mind of the one who looks and links five views into one procedure.
+
+All of them shed light on the same thing, the human mind, from different places. They can be chosen between or laid over one another, depending on whether one wants to see the pressure on an organization or the fear of the one person in front of them.
 
 ## Look at work: the current flow of work
 
