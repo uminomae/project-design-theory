@@ -5,7 +5,7 @@
 <div class="reader-lead glow-card" id="atl-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の見方をもとに Claude が書き、プロジェクトデザインのフローをどうやって作り、どう作り直すかを、図で解説しています。</p>
 <p>問い：デザインフローは、どうやって作るのでしょうか。</p>
-<p>今のところの答え：重要なことを一つずつ指し示し、つなぎ、名前を付けることを、くり返して作ります。</p>
+<p>今のところの答え：重要なことを一つずつ指し示し、関係を線でつなぎ、その線に名前を付けることを、くり返して作ります。</p>
 <p>骨格：何のページかを三段の図で見てから、三段の見分け方、作り方の流れ、できるための条件、実例へ進みます。</p>
 </div>
 
@@ -23,20 +23,20 @@
 - 右の矢印は、ずれに気づいたあとの行き先です。直しても残ると、一つ上の段も見直します。気づいても、いつも直しが始まるとは限りません。
 - 三段は、このサイトが扱う三種類のデザインです。1 は、[AI 協働](../ai-collab/shelf-ai-collab.html)という、計算機的な世界観のデザイン。2 は、プロジェクトデザインフローという、構想・設計・デザインのやり方・手順。3 は、そのデザインフローを創造する、デザインフローの作り方です。下の段に「それは、どうやるのか」と問うと、上の段が答えになります。「[デザインフロー](design-flow.html)」は、このサイトの HOME にある、プロジェクトデザインの流れの図です。
 - 2（プロジェクトデザインフロー）の中の 2.1（フローで、フローを直す）は、上の段へ出ず、同じ段の中で回るので、入れ子にしました。たとえば、デザインフローの箱・矢印・言葉を直して、よくしていくことです。
-- 「[ファサード](project-pattern-facade.html)」は、もとはソフトウェアの設計で使う名前です。このサイトでは、重要なことを一つずつ指し示し、関係を線で結び、線に名前を付け、くり返して、線が集まる所を手がかりに、しっくりくるものを上に置く作業を、こう呼びます。42 日間の作業に、pjdhiro があとから付けた名前です（記事「[一筆書き的に42日間書いたものを、オブジェクト指向っぽく繋いでみた](https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html)」）。
+- 「[ファサード](project-pattern-facade.html)」は、もとはソフトウェアの設計で使う名前です。このサイトでは、重要なことを一つずつ指し示し、関係を線で結び、線に名前を付け、くり返して、線が集まる所を手がかりに、しっくりくるものを上に置く作業を、こう呼びます。42 日間に書いたものをつないで整理した作業に、pjdhiro があとから付けた名前です（記事「[一筆書き的に42日間書いたものを、オブジェクト指向っぽく繋いでみた](https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html)」）。
 - ＋ と − は、測って確かめたものではありません。2.1（フローで、フローを直す）の小さい輪は、増減でなく行き来を示すので、＋ と − を付けていません。
 
 </details>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>このサイトの HOME には、プロジェクトデザインの流れを描いた「<a href="design-flow.html">デザインフロー</a>」の図があります。では、この図そのものは、どうやって作ったのでしょうか。作り方のほうを変えるとは、何を変えることなのでしょうか。</p>
 
-<p class="reader-lead"><span class="reader-lead__label">今の答え</span>することは、概念定義（それは何か、何を持つか）と、関係記述（二つがどう関わるか）の二つにまとまります。二つをくり返すと、線が集まる所が見えてきます。それを手がかりに、しっくりくるものを上に置きます。指し示せない所やつなげない所に当たったら、それが何かを分かる所へ戻ります。何を指し示し、どうつなぐかを変えると、できるデザインフローが変わります。</p>
+<p class="reader-lead"><span class="reader-lead__label">今の答え</span>することは、概念定義（それは何か、何を持つか）と、関係記述（二つがどう関わるか）の二つにまとまります。二つをくり返すと、線が集まる所が見えてきます。それを手がかりに、しっくりくる一つを、ほかをまとめるものとして上に置きます。指し示せない所やつなげない所に当たったら、それが何か、分かる所まで戻ります。何を指し示し、どうつなぐかを変えると、できるデザインフローが変わります。</p>
 
 ## 三段の見分け方
 
 <!--OPEN-->
 
-冒頭の図の三段は、ずれに気づいたときに、どこを直すかの違いです。2.1 と 3 は、作り方が変わるかどうかで見分けます。
+冒頭の図の三段は、ずれに気づいたときに、どこを直すかの違いです。2.1 は、2（プロジェクトデザインフロー）の中で、今の作り方のまま、フローを直すことです。2.1 と 3 は、作り方が変わるかどうかで見分けます。
 
 <div class="tablefit ks-stack">
 
@@ -49,7 +49,7 @@
 
 3（デザインフローの作り方）がいちばんよく見えるのは、デザインフローがまだ無かった初回です。使って直せるデザインフローがまだ無いので、作り方だけで[創造](https://uminomae.github.io/project-design-theory/cs/)します。
 
-上の段へ移るには、同じずれが前にもあったと気づく必要があります。前に何を直したかを、短く書き残しておくと気づきやすくなります。
+直しても同じずれが残ることや、同じずれが前にもあったと気づくことが、上の段へ移る手がかりになります。前に何を直したかを、短く書き残しておくと気づきやすくなります。
 
 ### いつ、方法のほうを見直すか
 
@@ -64,13 +64,15 @@
 | 同じずれが、直してもまた出る | 直し方でなく、方法のほうを見る | 前の直しを記録してあれば、数えて気づける |
 | つなぐ先の箱が、フローに無い（[実例](#実例現状を分析するの箱が抜けていた)） | フローに抜けている所が無いかを見る | つなごうとして止まった所を、書き出してもらえる |
 | 指し示せない、つなげない（[できるための条件](#できるための条件)） | それが何かを、分かる所まで戻る | 止まったことは伝えられる。何が分かっていないかは、一緒に見ることになりやすい |
-| しっくりこない、[違和感](decision-circle.html)が残る | すぐには決めず、問いのまま持っておく | 気づき方と持ち方は書ける（「[意思決定のやり方](decision-guide.html)」の一つめと四つめの動き）。何にしっくりこないかは、人によって違う |
+| しっくりこない、[違和感](decision-circle.html)が残る。何が合わないかは、まだ言えない | すぐには決めず、問いのまま持っておく | 気づき方と持ち方は書ける（「[意思決定のやり方](decision-guide.html)」の一つめと四つめの動き）。何にしっくりこないかは、人によって違う |
 
 </div>
 
-このサイトを AI と作る作業では、一つめを決まりにしています。同じ型の誤りが 3 回を超えたら、文を直すのでなく、確かめる仕組みか、作業の順番を直す案を出します。四つめは、いまは pjdhiro が判定しています。
+このサイトを AI と作る作業では、一つめを、誤りの数え方に移して決まりにしています。似た誤りを型ごとに数え、同じ型の再発が 3 回を超えたら、文を直すのでなく、確かめる仕組みか、作業の順番を直す案を出します。四つめは、いまは pjdhiro が判定しています。
 
-書いて渡すのは、気づくための手がかりまでです。違和感をいつまで持っておき、いつ見直しに移るかは、状況によって変わり、正解はないと pjdhiro は見ています。<!--出どころ:発言 2026-12-26-->その先は、「[プロジェクトデザインのフロー](design-flow.html)」の輪が受け持ちます。環境へ出したものにフィードバックが返り、それを受けて設計を直し、現状の分析もやり直します。問題が解決するまで、この輪を回します。
+書いて渡すのは、気づくための手がかりまでです。違和感をいつまで持っておき、いつ見直しに移るかは、状況によって変わり、正解はないと pjdhiro は見ています。<!--出どころ:発言 2026-12-26-->
+
+見直しに移ったあとは、「[プロジェクトデザインのフロー](design-flow.html)」の輪が受け持ちます。環境へ出したものにフィードバックが返り、それを受けて設計を直し、現状の分析もやり直します。プロジェクトで問題を解いているときは、解決するまで、この輪を回します。
 
 見直す時についてほかの論が書いてきたことは、「[意思決定の五つの論を、止め時の問いにつなぐ](decision-stopping.html)」に並べています。
 
@@ -93,7 +95,7 @@
 
 <!--OPEN-->
 
-3（デザインフローの作り方）は、「そのデザインフローは、どうやって作ったのか」という問いから立ちます。今のところの答えは、概念定義と関係記述の二つです。まだ途中です。
+3（デザインフローの作り方）は、「そのデザインフローは、どうやって作ったのか」という問いから立ちます。はじめに、全体の流れを図で見ます。この作り方には、まだ書けていないこともあります（「[まだ書けていないこと](#まだ書けていないこと)」）。
 
 <figure class="glow-card reader-figure" id="atl-make"><p class="fig-title"><b><!--design-flow:make_title-->「プロジェクトデザインフロー」のデザインフロー<!--/design-flow:make_title--></b> <a class="info-i" href="#atl-make-reading" aria-label="この流れの図の読み方について"></a></p><div><!--design-flow:make--><div class="df-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><svg class="df-svg" viewBox="0 0 340 684" role="img" aria-labelledby="dfm-t dfm-d" style="display:block;width:100%;min-width:0px;max-width:26rem;margin:0 auto;height:auto"><title id="dfm-t">「プロジェクトデザインフロー」のデザインフロー</title><desc id="dfm-d">デザインフローの作り方の流れ。はじめに、それが何かを分かる。次に、ノイズを減らし、周囲との差を出して、コントラストを強める。言葉にするためである。そして、重要なことを一つずつ指し示して、それは何かを言い、関係を線でつなぐ。素直につながる場合と、あいだにアダプターを置き、翻訳・解釈してつなぐ場合がある。つないだら、線に関係の名前を付ける。名付けたら指し示す所へ戻り、くり返す。線が集まる所を手がかりに、しっくりくるものを、いったん上に置く。残りは、つなぐ所へ戻って、上のものにつなぐ。収まらないものがあれば、指し示す所へ戻る。残りがつながると、デザインフローができる。指し示せないときと、つなげないときは、それが何かを分かる所へ戻る。できたものがしっくりこないときは、持ち上げる所へ戻り、上に置くものを替える。</desc><style>.df-link:hover text,.df-link:focus text{text-decoration:underline}.df-link:focus{outline:none}.df-link:focus-visible text{text-decoration:underline;text-decoration-thickness:2px}</style><defs><marker id="dfm-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--df-do, #c8402a)"/></marker><marker id="dfm-ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ink, #0f172a)"/></marker><marker id="dfm-ah-gold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--gold, #8a7040)"/></marker><marker id="dfm-ah-coral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--coral, #b04050)"/></marker></defs><rect x="34" y="1" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--ink, #0f172a) 8%, var(--white, #fff))" stroke="var(--ink, #0f172a)" stroke-width="1.6"/><rect x="34" y="91" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral, #b04050) 8%, var(--white, #fff))" stroke="var(--coral, #b04050)" stroke-width="1.6"/><rect x="34" y="181" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral, #b04050) 8%, var(--white, #fff))" stroke="var(--coral, #b04050)" stroke-width="1.6"/><rect x="34" y="271" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral, #b04050) 8%, var(--white, #fff))" stroke="var(--coral, #b04050)" stroke-width="1.6"/><rect x="140" y="359" width="156" height="54" rx="8" fill="color-mix(in srgb, var(--coral, #b04050) 8%, var(--white, #fff))" stroke="var(--coral, #b04050)" stroke-width="1.6"/><rect x="34" y="447" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral, #b04050) 8%, var(--white, #fff))" stroke="var(--coral, #b04050)" stroke-width="1.6"/><rect x="34" y="537" width="196" height="54" rx="8" fill="color-mix(in srgb, var(--coral, #b04050) 8%, var(--white, #fff))" stroke="var(--coral, #b04050)" stroke-width="1.6"/><rect x="34" y="627" width="196" height="54" rx="8" fill="color-mix(in srgb, color-mix(in srgb, var(--navy, #2e3a6e) 50%, var(--coral, #b04050)) 8%, var(--white, #fff))" stroke="color-mix(in srgb, var(--navy, #2e3a6e) 50%, var(--coral, #b04050))" stroke-width="1.6"/><path d="M132 58V88" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M132 148V178" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M132 238V268" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M132 504V534" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M132 594V624" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M68 328V444" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M200 328V356" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M200 416V444" fill="none" stroke="var(--ink, #0f172a)" stroke-width="2.2" marker-end="url(#dfm-ah-ink)"/><path d="M233 208H240Q248 208 248 200V44Q248 36 240 36H233" fill="none" stroke="var(--gold, #8a7040)" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#dfm-ah-gold)"/><path d="M233 286H322Q330 286 330 278V26Q330 18 322 18H233" fill="none" stroke="var(--gold, #8a7040)" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#dfm-ah-gold)"/><path d="M31 474H28Q20 474 20 466V224Q20 216 28 216H31" fill="none" stroke="var(--coral, #b04050)" stroke-width="2.2" marker-end="url(#dfm-ah-coral)"/><path d="M233 556H308Q316 556 316 548V320Q316 312 308 312H233" fill="none" stroke="var(--coral, #b04050)" stroke-width="2.2" marker-end="url(#dfm-ah-coral)"/><path d="M31 564H14Q6 564 6 556V208Q6 200 14 200H31" fill="none" stroke="var(--gold, #8a7040)" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#dfm-ah-gold)"/><path d="M233 654H240Q248 654 248 646V588Q248 580 240 580H233" fill="none" stroke="var(--gold, #8a7040)" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#dfm-ah-gold)"/><text x="46" y="24" font-size="16" font-weight="500" fill="var(--ink, #0f172a)">それが何かを分かる</text><text x="46" y="44" font-size="13" fill="currentColor">哲学・心理学などのページ</text><text x="46" y="114" font-size="16" font-weight="500" fill="var(--coral, #b04050)">コントラストを強める</text><text x="46" y="134" font-size="13" fill="currentColor">ノイズを減らし、差を出す</text><text x="46" y="204" font-size="16" font-weight="500" fill="var(--coral, #b04050)">指し示す</text><text x="46" y="224" font-size="13" fill="currentColor">それは何かを、一つずつ言う</text><text x="46" y="294" font-size="16" font-weight="500" fill="var(--coral, #b04050)">つなぐ</text><text x="46" y="314" font-size="13" fill="currentColor">関係を、線で結ぶ</text><text x="152" y="382" font-size="16" font-weight="500" fill="var(--coral, #b04050)">アダプター</text><text x="152" y="402" font-size="13" fill="currentColor">翻訳・解釈してつなぐ</text><text x="46" y="470" font-size="16" font-weight="500" fill="var(--coral, #b04050)">名付ける</text><text x="46" y="490" font-size="13" fill="currentColor">線に、関係の名前を付ける</text><text x="46" y="560" font-size="16" font-weight="500" fill="var(--coral, #b04050)">持ち上げる</text><text x="46" y="580" font-size="13" fill="currentColor">しっくりくるものを上に置く</text><text x="46" y="650" font-size="16" font-weight="500" fill="color-mix(in srgb, var(--navy, #2e3a6e) 50%, var(--coral, #b04050))">デザインフロー</text><text x="46" y="670" font-size="13" fill="currentColor">構想・設計などのやり方</text><text x="256" y="114" font-size="13" fill="currentColor"><tspan x="256">指し</tspan><tspan x="256" dy="16.25">示せない</tspan></text><text x="246" y="278" font-size="13" fill="currentColor">つなげない</text><text x="27" y="352" font-size="13" fill="currentColor"><tspan x="27">くり</tspan><tspan x="27" dy="16.25">返す</tspan></text><text x="75" y="388" font-size="13" fill="currentColor"><tspan x="75">素直に</tspan><tspan x="75" dy="16.25">つながる</tspan></text><text x="244" y="470" font-size="13" fill="currentColor"><tspan x="244">残りを、</tspan><tspan x="244" dy="16.25">上のものに</tspan><tspan x="244" dy="16.25">つなぐ</tspan></text><text x="14" y="524" font-size="13" fill="currentColor">収まらない</text><text x="256" y="614" font-size="13" fill="currentColor"><tspan x="256">しっくり</tspan><tspan x="256" dy="16.25">こない</tspan></text></svg></div><!--/design-flow:make--></div></figure>
 
@@ -119,24 +121,24 @@
 
 </div>
 
-概念定義は、難しい作業です。体で感じている感情の動きのように、言葉では表しきれないものがあります。輪郭のはっきりしないものや、☯ のように、二つが入り混じって見えるものもあります。
+概念定義は、難しい作業です。体で感じている感情の動きのように、言葉では表しきれないものがあります。輪郭のはっきりしないものや、☯ の白と黒のように、二つが入り混じって見えるものもあります。
 
 pjdhiro は、ものごとを言葉で切り取ることを、[創造の5段階](../cs/reader/five-stages.html#渦-vortex)の「渦」に当たると見ています。<!--出どころ:発言 2026-12-25-->海の渦は、目では見分けられても、海から切り離して取り出せません。同じように、言葉が指すのは一面で、そのものの全体ではありません。図の箱の「指し示す」は、この意味で使っています。
 
 つなぎ方には、素直につながる場合と、あいだにアダプターを置き、翻訳・解釈してつなぐ場合があります。<!--出どころ:発言 2026-12-25-->どちらも、関係記述のうちです。
 
-二つをくり返して、線が集まる所を手がかりに、しっくりくるものを上に置きます。残りは、もう一度つなぐ所へ戻って、上のものにつなぎます。収まらないものがあれば、指し示す所へ戻ります。このサイトではファサードと呼んでいて、手順は「[プロジェクトのデザインパターン：ファサード](project-pattern-facade.html)」にあります。
+二つをくり返して、線が集まる所を手がかりに、しっくりくる一つを上に置きます。上に置かなかったものは、もう一度つなぐ所へ戻って、上のものにつなぎます。収まらないものがあれば、指し示す所へ戻ります。このサイトではファサードと呼んでいて、手順は「[プロジェクトのデザインパターン：ファサード](project-pattern-facade.html)」にあります。
 <!--UML:assoc ファサード | 指し示す・つなぐ・名付けるをくり返す、手順のほう | ファサード.指し示す()-->
 
 ### コントラストを強めることと、渦中で経験すること
 
 <a id="atl-field"></a>指し示すことは、pjdhiro の止観と重なります。pjdhiro は止観で、湧いた思いや感情を、心で指さすように観ています（「[止観とは](shikan.html#sk-pjdhiro)」）。自分と一体だったものを「ソレ」と指せるように切り出す所に、いちばん手間がかかります（「[心の現状分析手法](psyche-asis.html#pa-oo)」）。
 
-デザインフローを作るときは、止観と、次の所が違います。
+デザインフローを作るときは、pjdhiro の止観と、次の所が違います。「心を 0 にそろえる」は、心を無にすることではなく、小さな変化に気づけるように、心を静めておくことです。
 
 <div class="tablefit ks-stack">
 
-| 見る所 | 止観 | デザインフローを作るとき |
+| 見る所 | pjdhiro の止観 | デザインフローを作るとき |
 |---|---|---|
 | 始め方 | 心を 0 にそろえる。静かな海面なら、小さな白波にも気づけるから | 「コントラストを強める」。ノイズを減らし、周囲との差を出して、渦を見えやすくする。差が分かれば、場が整っていなくてもかまわない<!--出どころ:発言 2026-12-25--> |
 | 整える相手 | 心 | 指し示すものと、その周りのあいだ |
@@ -151,7 +153,7 @@ pjdhiro は、ものごとを言葉で切り取ることを、[創造の5段階]
 
 ### 同様の手法
 
-同じ二つを書く手法は、ほかにもあります。はじめの一つは考え方の手法で、あとの三つは、ソフトウェアやコンピューターの設計の手法です。
+同じ二つを書く手法は、ほかにもあります。はじめの一つは考え方の手法で、あとの三つは、ソフトウェアやコンピューターの設計の手法です。どこが二つに当たるかは、Claude が整理しました。
 
 <div class="tablefit cols-3">
 
@@ -168,7 +170,7 @@ pjdhiro は、ものごとを言葉で切り取ることを、[創造の5段階]
 
 pjdhiro は、実用では what? と why? で十分で、理由のほかの関係記述まで必要になるのがデザインだ、と見ています。<!--出どころ:発言 2026-12-25-->ほかの関係には、たとえば「〜の一種」や「〜の部分」、アダプターのような翻訳があります。
 
-pjdhiro は、UML・オブジェクト指向・モジュール化・プロセス思考を、どれも[群盲象を評す](blind-men-elephant.html)ような一面だと見ています。<!--出どころ:発言 2026-12-25-->そのうえで、自分のやり方で作り、それらを確かめ方の一つとして使いました。どれもが指し示していたのは、概念定義と関係記述だった、というのが、やってみたあとの pjdhiro の結論です。<!--出どころ:発言 2026-12-25-->
+pjdhiro は、UML・オブジェクト指向・モジュール化・プロセス思考を、どれも[群盲象を評す](blind-men-elephant.html)ような一面だと見ています。<!--出どころ:発言 2026-12-25-->象の別々の所に触れた人が、それぞれ違うものだと言い合う、というたとえです。そのうえで、pjdhiro は自分のやり方で作り、それらを確かめ方の一つとして使いました。どれもが指し示していたのは、概念定義と関係記述だった、というのが、やってみたあとの pjdhiro の結論です。<!--出どころ:発言 2026-12-25-->
 <!--UML:attr 同じ見方の手法 | 群盲象を評す-->
 <!--UML:assoc 群盲象を評す | 同様の手法の見方 | デザインフローの作り方.同じ見方の手法-->
 
@@ -221,7 +223,7 @@ HOME の流れの図で、作業の箱は、はじめ「構想する」「設計
 
 <strong>pjdhiro の見方：</strong>当たり前すぎて漏れることはよくある。プロセスを書いてる時。皆さんもそうじゃないかと。<!--出どころ:発言 2026-12-25-->
 
-当たり前にしていることは、図だけを見ていても、抜けていると気づきにくいのかもしれません。この例では、つなぎたいページが先にあり、つなぐ先の箱が無いことから、抜けが見えました。作り方の図でいえば、「つなぐ」で止まり、「指し示す」に戻って箱を足したことになります。
+当たり前にしていることは、図だけを見ていても、抜けていると気づきにくいのかもしれません。この振り返りのとおりなら、つなぎたいページが先にあり、つなぐ先の箱が無いことから、抜けが見えたことになります。作り方の図でいえば、「つなぐ」で止まり、「指し示す」に戻って箱を足した例と読めます。
 
 ## 保持論点
 
@@ -267,6 +269,6 @@ HOME の流れの図で、作業の箱は、はじめ「構想する」「設計
 
 <details><summary>出典</summary>
 
-As-Is/To-Be 分析の来歴の出典は、「[プロジェクトの現状分析の目次](situation-analysis.html#sa-asis-tobe)」にあります。
+今の姿とありたい姿の差を見る考え方と、業務の流れを作り直す手法の出典は、「[プロジェクトの現状分析の目次](situation-analysis.html#sa-asis-tobe)」にあります。
 
 </details>

@@ -1,6 +1,6 @@
 ---
 title: "Designing How a Project Proceeds — Which Management Method to Take"
-status: English edition of READER-method-design.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-method-design.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2027-01-01. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -10,7 +10,7 @@ date: 2026-12-29
 <p>On this page Claude, at pjdhiro's request, has looked into papers on methods and writes about how a person who designs projects can choose and put together a way of proceeding to fit the situation.</p>
 <p>Question: how should a project's way of proceeding (its management method) be chosen and put together?</p>
 <p>Answer for now: read the situation from both the environment and the people, combine methods for each part of the way of proceeding, and adjust the combination while proceeding.</p>
-<p>Outline: the page gets to know the candidates through the lineage of methods and the view of combining them, reads the situation from the sides of the environment, the form of production, the people, agreement and measurement, and goes on to where frameworks of analysis are useful.</p>
+<p>Outline: the page first sets out four steps. After that it gets to know the candidates through the lineage of methods and the view of combining them, reads the situation from the sides of the environment, the form of production, the people, agreement and measurement, and goes on to where frameworks of analysis are useful.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -18,7 +18,7 @@ date: 2026-12-29
 <p class="reader-lead"><span class="reader-lead__label">Question</span>In project design, how should a project's way of proceeding (its management method) be chosen and put together?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-On this page, to design the way of proceeding means to choose, to fit the situation of that project, how the work is divided into units, what plans and rules it follows, and who decides; to put these together; and to adjust them while proceeding. The lineage of methods shows that ways of making the plan first and ways of repeating and building little by little stood side by side from early on, and it cannot be read as saying that later methods are better. Several papers recommend combining methods over keeping to a single one. In surveys, too, many workplaces were using combinations. But a reliable rule saying which combination suits which situation has not yet been established in the papers read for this page. Many of the papers that put forward a method, or that studied one, write the conditions of the settings the method suits. Among those conditions are some on the side of the environment, such as how easily requirements change, size, and whether high assurance is needed, and some on the side of the people, such as knowledge and skills, and collaboration. How to reach agreement with the people involved, and by what to measure progress, are also decided together with the way of proceeding. So the page thinks of it this way: get to know the candidates from the lineage of methods, then read the situation from both the environment and the people, combine part by part, and adjust while proceeding.
+On this page, to design the way of proceeding means to choose, to fit the situation of that project, how the work is divided into units, what plans and rules it follows, and who decides; to put these together; and to adjust them while proceeding. The lineage of methods shows that ways of making the plan first and ways of repeating and building little by little stood side by side from early on, and it cannot be read as saying that later methods are better. Several papers recommend combining methods over keeping to a single one. In surveys, too, many workplaces were using combinations. But a reliable rule saying which combination suits which situation has not yet been established in the papers read for this page. Many of the papers that put forward a method, or that studied one, write the conditions of the settings the method suits. Among those conditions are some on the side of the environment, such as how easily requirements change, size, and whether high assurance is needed, and some on the side of the people, such as knowledge and skills, and collaboration. How to reach agreement with the people involved, and by what to measure progress, are also decided together with the way of proceeding. So the page thinks of it this way: read the situation from both the environment and the people, get to know the candidates from the lineage of methods, combine part by part, and adjust while proceeding.
 </div>
 
 <details><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
@@ -35,7 +35,30 @@ On this page, to design the way of proceeding means to choose, to fit the situat
 
 </details>
 
-If the way of doing things looked at from here on is compared to a class in programming and drawn as the operations that one class has, it becomes a figure; the figure is on the Japanese page only. The order from top to bottom there is the order of the chapters of this page. When actually doing it, reading the situation comes first.
+## Four steps
+
+<!--OPEN-->
+
+<a id="mg-steps"></a>This chapter divides designing the way of proceeding into four steps. The numbers give a rough order. Steps may overlap, and you may go back or skip one. Unlike the order of the chapters of this page, the steps begin with reading the situation. After step 4, you return to step 1 and continue.
+
+<div class="tablefit ks-stack">
+
+| Step | What to do | What to pass on | Question to check |
+|---|---|---|---|
+| 1　[Read the situation](#reading-the-situation) | Look at five sides: the environment, the form of production and the number of people, the people, agreement with the people involved, and how to measure progress. Do not decide on a method yet | A reading of each side. What is not yet known | Have you looked at both the environment and the people? Have you also looked at what might happen from here on? |
+| 2　[Get to know the candidates](#how-did-the-methods-come-about) | In the light of the sides you have read, read [the conditions of suitable settings written in papers on methods](method-conditions-en.html), and list the methods that look usable | Candidate methods, and the conditions of the settings each one suits | Are you assuming that later methods are better? |
+| 3　[Put it together part by part](#combining-without-choosing-a-single-pattern) | [Choose, part by part](method-stages-en.html), the length of the units, where to place the [plan](plan-en.html), how to show the rules, how to decide, how to attend to [anxiety](anxiety-en.html), and how to look back. Decide along with these how to remake agreement and how to measure progress | The way of proceeding for now, and why it was put together that way | Are you trying to keep to a single pattern throughout? |
+| 4　[Adjust while proceeding](#designing-the-way-of-proceeding-within-project-design) | Taking in the results of measurement and the checks with the people involved, rearrange the parts that do not fit | The adjusted way of proceeding. The changed situation | Is it decided who takes in the results of measurement, and how they respond? |
+
+</div>
+
+<details><summary>Note — how the table was put together</summary>
+
+Claude arranged the content of this page into these four steps, and drew "What to pass on" and "Question to check" from it.
+
+</details>
+
+If the same way of doing things is compared to a class in programming and drawn as the operations that one class has, it becomes a figure; the figure is on the Japanese page only. The order in the figure is the order of the chapters of this page.
 
 The pages of this site are written in <a href="uml-en.html">UML</a>, as one system whose parts connect to each other. The first figure is an outline version that draws only what connects directly to designing the way of proceeding. The next figure on the Japanese page is the full version, which starts from the same place and follows the connections through the whole site. It is a map of connections and not a UML diagram. The boxes and lines are drawn by machine from marks and links placed in the pages.
 
@@ -43,11 +66,15 @@ The pages of this site are written in <a href="uml-en.html">UML</a>, as one syst
 
 <!--OPEN-->
 
-When designing a <a href="project.html">project</a> (in Japanese), one decides how to proceed, alongside what to make: how long the units of work are, how far ahead the plan is made, how rules are shown, who decides, and so on. This pattern is called a management method, or a way of proceeding. This page treats <a href="design-en.html">designing</a> the way of proceeding as part of <a href="what-is-project-design.html">project design</a> (in Japanese).
+When designing a <a href="project-en.html">project</a>, one decides how to proceed, alongside what to make: how long the units of work are, how far ahead the plan is made, how rules are shown, who decides, and so on. This pattern is called a management method, or a way of proceeding. This page treats <a href="design-en.html">designing</a> the way of proceeding as part of <a href="what-is-project-design-en.html">project design</a>.
 
-The line of thought that considers the form of an organization in relation to the environment around it has long existed in organization theory within management studies. For example, in a paper of 1962 Tom Burns explains two ideal types of organization, “mechanistic”, which suits relatively stable situations, and “organic”, which suits unstable ones. Burns had set them up in earlier research with G. M. Stalker (their joint book of 1961), when they studied companies in the fast-changing electronics industry (translation, pp.168–169 and note 1). This page places the question of which management method to take as the same thing asked at the level of a project's way of proceeding.
+The line of thought that considers the form of an organization in relation to the environment around it has long existed in organization theory within management studies. For example, in a paper of 1962 Tom Burns explains two ideal types of organization, “mechanistic”, which suits relatively stable situations, and “organic”, which suits unstable ones. Burns had set them up in earlier research with G. M. Stalker (their joint book of 1961), when they studied companies in the fast-changing electronics industry (translation, pp.168–169 and note 1).
 
-A way of proceeding is not something chosen once at the start of a project and then finished. A survey of combined approaches writes, from results in which respondents rated how well their combined approach suited the goals they had set, that the best strategy seems to be to plan the combination first and then let it grow on the basis of experience (<a href="method-conditions-en.html#md-hybrid" data-peek-remote>the entry on hybrid approaches</a>; the authors also caution that the effect size is small). On this page, both choosing the way of proceeding and adjusting it while proceeding are included in design.
+This page places the question of which management method to take as the same thing asked at the level of a project's way of proceeding.
+
+A way of proceeding is not something chosen once at the start of a project and then finished. A survey of combined approaches writes, from results in which respondents rated how well their combined approach suited the goals they had set, that the best strategy seems to be to plan the combination first and then let it grow on the basis of experience (<a href="method-conditions-en.html#md-hybrid" data-peek-remote>the entry on hybrid approaches</a>; the authors also caution that the effect size is small).
+
+On this page, both choosing the way of proceeding and adjusting it while proceeding are included in design.
 
 <details><summary>Sources</summary>
 
@@ -79,9 +106,13 @@ When papers on methods are lined up, the view of combining appears more often th
 - In the international survey by Klünder and colleagues (2019), <a href="method-conditions-en.html#md-hybrid-klunder" data-peek-remote>562 of the 732 responses analyzed (76.8%) reported using a combined approach</a>.
 - Kuhrmann and colleagues (2022) looked at 556 responses, selected from the same international survey by different criteria, discipline by discipline, such as project management and implementation. <a href="method-conditions-en.html#md-hybrid-kuhrmann" data-peek-remote>The responses reporting the same leaning across all disciplines, whether all closer to agile, all closer to traditional, or all half and half, numbered 83</a>, about 15% of the 556.
 
-Then which combination is good for which situation? In their next paper (2020), Klünder and colleagues used 829 responses to look into the connections between the groups of methods in use and factors of the situation. <a href="method-conditions-en.html#md-hybrid-klunder2020" data-peek-remote>For each group, only a few factors were connected with using more than half of the methods in that group; depending on the group, these included distributed development within one continent, the application domain, and small size</a>. Citing earlier research, the same paper also writes that <a href="method-conditions-en.html#md-hybrid-tailor" data-peek-remote>the work of tailoring the way of proceeding to each project seems to be done on the basis of the needs and experience of the moment more than on evidence</a>. It can be read that a reliable rule saying which combination suits which situation has not yet been established in the papers read here.
+Then which combination is good for which situation? In their next paper (2020), Klünder and colleagues used 829 responses to look into the connections between the groups of methods in use and factors of the situation.
 
-So this site puts forward the idea of dividing the way of proceeding into parts and putting them together. For each part, such as the length of the units, how the <a href="plan.html">plan</a> (in Japanese) is set, how rules are shown, how decisions are made, care for <a href="anxiety.html">anxiety</a> (in Japanese), and looking back, one chooses what fits the situation, and adjusts it while proceeding. How the parts are divided, and how to put each part together, are in “<a href="method-stages-en.html">Designing the Way Forward from Members' Developmental Stages</a>”.
+<a href="method-conditions-en.html#md-hybrid-klunder2020" data-peek-remote>For each group, only a few factors were connected with using more than half of the methods in that group; depending on the group, these included distributed development within one continent, the application domain, and small size</a>.
+
+Citing earlier research, the same paper also writes that <a href="method-conditions-en.html#md-hybrid-tailor" data-peek-remote>the work of tailoring the way of proceeding to each project seems to be done on the basis of the needs and experience of the moment more than on evidence</a>. It can be read that a reliable rule saying which combination suits which situation has not yet been established in the papers read here.
+
+So this site puts forward the idea of dividing the way of proceeding into parts and putting them together. For each part, such as the length of the units, how the <a href="plan-en.html">plan</a> is set, how rules are shown, how decisions are made, care for <a href="anxiety-en.html">anxiety</a>, and looking back, one chooses what fits the situation, and adjusts it while proceeding. How the parts are divided, and how to put each part together, are in “<a href="method-stages-en.html">Designing the Way Forward from Members' Developmental Stages</a>”.
 
 ## Reading the situation
 
@@ -94,7 +125,7 @@ The first step in putting together a way of proceeding is to read the situation.
 - **How easily requirements change, size, and whether high assurance is needed**: Boehm's table of home grounds lines up <a href="method-conditions-en.html#md-homeground-req" data-peek-remote>the requirements row</a> (whether they emerge along the way and change rapidly, or are known early and largely stable), <a href="method-conditions-en.html#md-homeground-size" data-peek-remote>the size row</a> and <a href="method-conditions-en.html#md-homeground-goal" data-peek-remote>the primary objective row</a>. Boehm also writes that <a href="method-conditions-en.html#md-homeground-assure" data-peek-remote>“Plan-driven methods are most needed in high-assurance software”</a>.
 - **Whether safety is needed**: a review of studies that used agile in the <a href="development-en.html">development</a> of safety-critical software (Heeager and Nielsen, 2018) writes that <a href="method-conditions-en.html#md-agile-safety" data-peek-remote>the incremental type, which adds little by little, seems to fit better than the iterative type, which repeats and remakes</a>. The same review also mentions <a href="method-conditions-en.html#md-agile-safety-iter" data-peek-remote>research reporting that an iterative way of proceeding could be carried out in safety-critical development too</a>.
 - **How far cause and effect are known**: Cynefin holds that in <a href="method-conditions-en.html#md-cynefin-known" data-peek-remote>the domain where cause and effect are known</a> set procedures are indispensable, and that in <a href="method-conditions-en.html#md-cynefin-complex" data-peek-remote>the complex domain</a> one makes small trials before acting. For settings in which the very way of defining the problem wavers, there is the view of <a href="method-conditions-en.html#md-wicked" data-peek-remote>wicked problems</a>.
-- **What may happen from now on**: there is a view that the amount of <a href="plan.html">planning</a> (in Japanese) is <a href="method-conditions-en.html#md-homeground-amount" data-peek-remote>decided by comparing the risk of rework from too little planning with the risk of missing the market by spending time on planning</a>. Reading the situation includes not only what can be seen now but also preparing for what may happen.
+- **What may happen from now on**: there is a view that the amount of <a href="plan-en.html">planning</a> is <a href="method-conditions-en.html#md-homeground-amount" data-peek-remote>decided by comparing the risk of rework from too little planning with the risk of missing the market by spending time on planning</a>. Reading the situation includes not only what can be seen now but also preparing for what may happen.
 
 ### The form of production, and whether the number of people is a constraint
 
@@ -118,11 +149,13 @@ Sources: [Brynjolfsson, Li and Raymond (2025)](https://doi.org/10.1093/qje/qjae0
 - **Experience**: a claim is reported that XP <a href="method-conditions-en.html#md-xp-exp" data-peek-remote>works best with experienced teams</a>. On the other hand, Boehm writes that <a href="method-conditions-en.html#md-homeground-pair" data-peek-remote>projects that succeeded with a mix of experienced and junior people</a> are plentiful for both ways of proceeding.
 - **Discretion and autonomy**: in a study of XP, when requirements changed greatly, the connection between using XP and quality differed with <a href="method-conditions-en.html#md-xp-control" data-peek-remote>to whom discretion was given</a>. A case study of Scrum writes of <a href="method-conditions-en.html#md-scrum-autonomy" data-peek-remote>places where individual autonomy and team autonomy collide</a>.
 
-Papers on methods name conditions of people in rows of tables and in reports. Cynefin writes that where it is not clear which domain one is in, people <a href="method-conditions-en.html#md-cynefin-disorder" data-peek-remote>contend over the interpretation on the basis of the way of acting they prefer</a>. But in the papers on methods consulted, no description was found that sets out, as stages, the differences in how people make meaning of things. As a clue for looking there, this site puts forward the idea of applying <a href="developmental-stages-en.html">the stage-by-stage descriptions from research on adult development</a>. If the parts of the way of proceeding are to be put together to fit how the members are, that way of seeing may help. When reading the environment and reading the people suggest different approaches, this way of seeing may also be needed for considering which of them to use in which part.
+Papers on methods name conditions of people in rows of tables and in reports. Cynefin writes that where it is not clear which domain one is in, people <a href="method-conditions-en.html#md-cynefin-disorder" data-peek-remote>contend over the interpretation on the basis of the way of acting they prefer</a>. But in the papers on methods consulted, no description was found that sets out, as stages, the differences in how people make meaning of things.
+
+As a clue for looking there, this site puts forward the idea of applying <a href="developmental-stages-en.html">the stage-by-stage descriptions from research on adult development</a>. If the parts of the way of proceeding are to be put together to fit how the members are, that way of seeing may help. When reading the environment and reading the people suggest different approaches, this way of seeing may also be needed for considering which of them to use in which part.
 
 A page for a closer look: “<a href="method-stages-en.html">Designing the Way Forward from Members' Developmental Stages</a>” (it puts forward an idea for putting together the parts of the way of proceeding from the side of the people)
 
-A page that reads seven guides to ways of proceeding side by side, by how they write about a setting in which people can voice opinions: “<a href="guides-mind.html">How Far Project Guides Write About the Mind</a>” (in Japanese; under construction)
+A page that reads seven guides to ways of proceeding side by side, by how they write about a setting in which people can voice opinions: “<a href="guides-mind-en.html">How Far Project Guides Write About the Mind</a>”
 
 ### How to reach agreement with the people involved
 
@@ -148,7 +181,7 @@ The choice of a way of proceeding also changes what progress is measured by. Pat
 - **Measuring the difference from the plan in money**: earned value is a way of measuring delay and overspending by setting side by side the value of the work planned, the value of the work finished, and the cost spent. A paper of case studies writes that the results of earlier research on its effectiveness are divided (Bryde and colleagues, 2018, p.1 of the author manuscript). When the two cases were compared, the indicators showed problems from a very early stage even in the project that failed. A large part of the difference between the success and failure of the two projects lay in how the commissioning side responded to the indicators (p.19 of the author manuscript). The authors write that, if designed and operated correctly, it appears to work on problems arising from the divergence of interests between the commissioning side and the contracted side, while cautioning that with two cases the result cannot be generalized widely (p.27 of the author manuscript).
 - **Whether a difference is variation or something abnormal cannot be told from the indicator alone**: one paper points out that earned value alone cannot tell whether a departure from the plan is variation within the expected range that the project had from the start, or is due to an unexpected event. That paper depicted the uncertainty of a project by simulation and showed, with one example, a means of telling them apart (Acebes and colleagues, 2015, p.2 of the copy).
 - **Indicators for patterns that repeat and build**: in case studies of two companies developing with agile, in which indicators of the process were introduced and used, the basic factors were that data could be obtained and that the indicators fitted the way development proceeded (Ram and colleagues, 2019, p.1 of the copy). The paper writes that for the indicators to be used over a long time, effort should be put into having them trusted (p.10 of the copy). Only two companies were studied (p.9 of the copy).
-- **Not measuring by money alone**: management studies also has <a href="method-frameworks.html#mf-bsc" data-peek-remote>a framework that measures performance from four viewpoints</a> (in Japanese): finance, customers, business processes, and learning and growth.
+- **Not measuring by money alone**: management studies also has <a href="method-frameworks-en.html#mf-bsc" data-peek-remote>a framework that measures performance from four viewpoints</a>: finance, customers, business processes, and learning and growth.
 
 In reading the situation, one looks at what is to be called progress (the difference from the plan, what has been made and checked, the satisfaction of the people involved), and at who receives the measured result and how they respond.
 
@@ -162,13 +195,21 @@ Sources: [Bryde, Unterhitzenberger and Joby (2018)](https://doi.org/10.1016/j.ij
 
 <!--OPEN-->
 
-When reading a situation, the frameworks of analysis of management studies (7S, the BCG matrix and so on) may come to mind. Within the range consulted, the original sources of the frameworks set out where in a situation to look. Only one paper had tested by experiment the effect of using one, and its result was that <a href="method-frameworks.html#mf-bcg" data-peek-remote>the group shown the BCG matrix chose the less profitable option more often than the group not shown it</a> (in Japanese). The idea of using the frameworks as tools for checking what has been overlooked is on the next page.
+When reading a situation, the frameworks of analysis of management studies (7S, the BCG matrix and so on) may come to mind. Within the range consulted, the original sources of the frameworks set out where in a situation to look.
 
-A page for a closer look: “<a href="method-frameworks.html">When and How to Use the Analytical Frameworks of Management Studies</a>” (in Japanese; it lines up separately the original sources of the frameworks and the papers that tested them, and sets out how to use them as tools for checking)
+Only one paper had tested by experiment the effect of using one, and its result was that <a href="method-frameworks-en.html#mf-bcg" data-peek-remote>the group shown the BCG matrix chose the less profitable option more often than the group not shown it</a>. The idea of using the frameworks as tools for checking what has been overlooked is on the next page.
 
-A page that lines up methods for analyzing the current state (SWOT, PESTEL, 7S and others), divided into those that look at the environment, input, organization, people's minds, work and output, and those that set things against each other: “<a href="situation-analysis.html">Contents: Analyzing the Current State of a Project</a>” (in Japanese)
+A page for a closer look: “<a href="method-frameworks-en.html">When and How to Use the Analytical Frameworks of Management Studies</a>” (it lines up separately the original sources of the frameworks and the papers that tested them, and sets out how to use them as tools for checking)
 
-A page that sets guides issued by other organizations and government offices beside this site: “<a href="project-guides.html">Contents: Guides to Projects</a>” (in Japanese)
+A page that lines up methods for analyzing the current state (SWOT, PESTEL, 7S and others), divided into those that look at the environment, input, organization, people's minds, work and output, and those that set things against each other: “<a href="situation-analysis-en.html">Contents: Analyzing the Current State of a Project</a>”
+
+A page that sets guides issued by other organizations and government offices beside this site: “<a href="project-guides-en.html">Contents: Other Guides and This Site</a>”
+
+## A case
+
+<!--OPEN-->
+
+🚧 Under construction (following one story through the four steps)
 
 ## Held questions
 

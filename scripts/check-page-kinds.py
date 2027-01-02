@@ -56,7 +56,7 @@ ROLE_PENDING = set()
 DITA_PENDING = set()
 # 日本語版を目次と部品に分けたあとも、分ける前の形（全部の章の本文）を持つ英語版。訳した版の日本語のページと同じ型のまま置き、
 # 今の日本語版の型とは照らさず、知らせる。訳し直して目次の形にしたら外す（2026-12-23）
-EN_BEFORE_SPLIT = {"pd/reader/love-driven-dev-en.html"}
+EN_BEFORE_SPLIT = set()
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
 

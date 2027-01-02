@@ -98,7 +98,7 @@
 
 - **不安・おそれ**
     - <span class="sf-item" id="sf-sp-main"><span class="sf-no">13</span>滅ぼされる・隷属させられる（p.27）</span>
-    - <span class="sf-item" id="sf-sp-preocc"><span class="sf-no">14</span>支配され、操られ、だまされる（p.27）</span>
+    - <span class="sf-item" id="sf-sp-preocc"><span class="sf-no">14</span>だれかに支配され、操られ、だまされるおそれ（p.27）</span>
     - <span class="sf-item" id="sf-sp-dep"><span class="sf-no">15</span>欲しいものが手に入らない（p.27）</span>
 
 </div>
@@ -272,7 +272,7 @@
 
 <details class="acc stage-features__fold" id="stage-features-achiever" data-peek-title="達成者"><summary>達成者</summary>
 
-自分で選んだ目標へ、計画と見直しを重ねて進む段階です。人の話も自分の内側も、目標に生かす手がかりになります。思いどおりに進められないことが、重くのしかかります。（pp.41–50）
+自分で選んだ目標へ、計画と見直しを重ねて進む段階です。人の話も自分の内側も、目標に生かす手がかりになります。目標を果たせないことに罪悪感を持ち、自分で決めて進める力を失うことをおそれます。（pp.41–50）
 
 <div class="sf-aspect" id="sf-achiever-other" data-peek-title="達成者 › 自分と他人">
 
@@ -354,7 +354,7 @@
 
 <details class="acc stage-features__fold" id="stage-features-pluralist" data-peek-title="多元"><summary>多元</summary>
 
-慣れた見方も数ある見方の一つだと気づき、自分の感じ方や、場による違いに目が向く段階です。多くの声を大事にする分、決めることや、よりどころを持つことが難しくなります。（pp.53–61）
+慣れた見方も数ある見方の一つだと気づき、自分の感じ方や、場による違いに目が向く段階です。多くの声を大事にします。どの意見も同じ重さで扱うことが行き過ぎると、集まりで決められなくなることもあります。（pp.53–61）
 
 <div class="sf-aspect" id="sf-pluralist-other" data-peek-title="多元 › 自分と他人">
 

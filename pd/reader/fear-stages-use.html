@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 随時更新中のページ。親の fear-stages-personality の第三部を分けたもの（2026-12-17）。
+  - 英語版 fear-stages-use-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="robots" content="noindex" data-scope="search-out">
     <title>恐れの見取りを、使うときに確かめること | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/fear-stages-use.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/fear-stages-use.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/fear-stages-use-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="恐れから発達の段階と性格をつなぐ暫定の見取りを、現場で自分の判断で使うときに、使う前と使いながら確かめること。診断ではないという前提・使うときの手がかり・守りたい穴ごとの言葉の聞こえ方・仮説を確かめる研究（工事中）。">
     <meta property="og:title" content="恐れの見取りを、使うときに確かめること">
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="fear-stages-use.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="fear-stages-use-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -109,7 +116,7 @@
                 注記：<b>探索中のノートです。</b>仮定と仮説は、確かめるたびに書き直します。診断や、人を判定する道具ではありません。
             </div>
             <header class="reader-hero">
-                <h1>恐れの見取りを、使うときに確かめること <span class="reader-version" data-reader-version="1.021" title="版。直すたびに 0.001 上がります">ver. 1.021</span></h1>
+                <h1>恐れの見取りを、使うときに確かめること <span class="reader-version" data-reader-version="1.022" title="版。直すたびに 0.001 上がります">ver. 1.022</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="fsu-gist"><span class="reader-lead__label">ざっくりいうと</span>

@@ -6,7 +6,8 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
-  - 英語版は無い（2026-12-26）
+  - 英語版は judgment-en.html（2027-01-01）
+  - 英語版 judgment-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>判断力とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/judgment.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/judgment.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/judgment-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="判断力という語を解説する概念ページ（工事中）。辞書・カント・心理学の辞典の言い方を並べ、判断力を意思決定とデザインの別の言い方と見る pjdhiro の見方をもとに、意思決定とデザインをする力と一旦定義して、することに開く。">
@@ -58,7 +61,7 @@
     <meta name="twitter:title" content="判断力とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-26">
-    <meta property="article:modified_time" content="2026-12-31">
+    <meta property="article:modified_time" content="2027-01-02">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -79,7 +82,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "判断力", "url": "https://uminomae.github.io/project-design-theory/reader/judgment.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-26",
-          "dateModified": "2026-12-31",
+          "dateModified": "2027-01-02",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "判断力"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -93,6 +96,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="judgment.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="judgment-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -103,14 +110,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-31<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2027-01-02<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-31・<a href="https://github.com/uminomae/project-design-theory/blob/e787f400f1a5b357aa48ab15c686bd507946141e/pd/knowledge/research/judgment/READER-judgment.md">ver. 1.010</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/judgment/READER-judgment.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。🚧 の章は、工事中です。
             </div>
             <header class="reader-hero">
-                <h1>判断力とは <span class="reader-version" data-reader-version="1.015" title="版。直すたびに 0.001 上がります">ver. 1.015</span></h1>
+                <h1>判断力とは <span class="reader-version" data-reader-version="1.016" title="版。直すたびに 0.001 上がります">ver. 1.016</span></h1>
                 <p class="reader-subtitle">意思決定とデザインをする力</p>
             </header>
             <article class="reader-article prose-block">
@@ -521,7 +528,7 @@
 <tbody>
 <tr>
 <td data-label="段階">自己保護</td>
-<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-causal">9 失敗に責任を感じない</a>（p.26）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a>（p.27）</li></ul></td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-causal">9 失敗に責任を感じない</a>（p.26）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 だれかに支配され、操られ、だまされるおそれ</a>（p.27）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a>（p.27）</li></ul></td>
 <td data-label="判断力の受け取られ方（推測）"><ul class="cell-list"><li>判断力は、損をせず、だまされない抜け目なさとして受け取られるのかもしれない</li><li>外れたときは、相手や運のせいに見えるのかもしれない</li></ul></td>
 </tr>
 <tr>

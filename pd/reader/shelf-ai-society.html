@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 並べたページの多くが工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 shelf-ai-society-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="robots" content="noindex">
     <title>AI 社会の諸問題の目次 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/shelf-ai-society.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/shelf-ai-society.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/shelf-ai-society-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="AI 社会で起きている問題と、これから起きるかもしれない問題を扱うページの並び。AI 社会への変わり目の目次・生産装置の変化・理解負債とは・昔から積もった理解負債は、AI で清算されるのか・認知の降伏とは・AI の時代に、差になるスキルは何か。">
     <meta property="og:title" content="AI 社会の諸問題の目次">
@@ -90,6 +93,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="shelf-ai-society.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="shelf-ai-society-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -106,7 +113,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/reader-shelves/READER-shelf-ai-society.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI 社会の諸問題の目次 <span class="reader-version" data-reader-version="1.027" title="版。直すたびに 0.001 上がります">ver. 1.027</span></h1>
+                <h1>AI 社会の諸問題の目次 <span class="reader-version" data-reader-version="1.028" title="版。直すたびに 0.001 上がります">ver. 1.028</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="sas-gist"><span class="reader-lead__label">ざっくりいうと</span>

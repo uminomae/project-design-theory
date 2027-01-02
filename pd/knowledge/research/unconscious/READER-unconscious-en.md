@@ -1,6 +1,6 @@
 ---
 title: "What Is the Unconscious?"
-status: English edition of READER-unconscious.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-unconscious.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -41,7 +41,7 @@ date: 2026-12-29
 
 <a id="un-definition"></a>This page provisionally defines the unconscious as follows.
 
-**The unconscious is the part of the mind's activity that goes on without rising into consciousness.**
+**The unconscious is the part of the mind's activity that goes on without rising into [consciousness](consciousness-en.html).**
 
 This definition takes only what applies to both Freud and Jung. What is in it and where it comes from differ even between the two.
 
@@ -139,7 +139,7 @@ Dreams told after waking are easily distorted or forgotten, and that has been a 
 
 <!--OPEN-->
 
-🚧 Under construction
+🚧 Under construction. <a id="un-five"></a>How the unconscious comes about cannot be written yet. That is because it is not yet known whether the unconscious may be seen, like other concepts, as something that arises as a "vortex".
 
 ## What does the unconscious refer to within this site?
 
@@ -147,15 +147,17 @@ Dreams told after waking are easily distorted or forgotten, and that has been a 
 
 <a id="un-in-site"></a>On this site, the word unconscious is used in the following places.
 
-- [Love-Driven Development: What is the unconscious?](ldd-unconscious-en.html): lines up theories holding that some of the feelings of trust and love come from patterns the person is not conscious of.
-- [What Are Psychological Defense Mechanisms](defense-mechanisms.html) (in Japanese): the movements by which the mind protects itself from anxiety and pain are held to happen without the person being conscious of them.
-- [What Is the Shadow (Jung)](shadow-en.html): the word with which Jung named the side of oneself that one does not notice.
+- [Love-Driven Development: Where Do the Feelings of Trust and Love Come From?](ldd-unconscious-en.html): lines up theories holding that some of the feelings of trust and love come from patterns the person is not conscious of.
+- [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html): the movements by which the mind protects itself from anxiety and pain are held to happen without the person being conscious of them.
+- [What Is the Shadow (Jung)?](shadow-en.html): the word with which Jung named the side of oneself that one does not notice. It is something within the unconscious, and it seems it can also be called one of the workings of the unconscious. In the five stages of creation, when the unconscious is seen as the field, it corresponds to the [wave (fluctuation)](shadow-en.html#sh-five).
 
 ## How might it be received, depending on the stage of development?
 
 <!--OPEN-->
 
-🚧 Under construction
+It can be inferred that the word unconscious may be received in different directions depending on the stage of development of the mind. The same phrase, "Aren't you doing that unconsciously?", can sound like a false accusation, like having a fault pointed out, or like a clue to knowing oneself. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:unconscious-en-->
 
 ## Held questions
 
@@ -164,7 +166,7 @@ Dreams told after waking are easily distorted or forgotten, and that has been a 
 - How does a person come to know what has not risen into consciousness?
 - Can people themselves tell apart what they cannot perceive for bodily reasons and what they do not want to perceive?
 
-## How this page was made
+## About this page
 
 This page was split off, as a concept page, from the chapter "What is the unconscious?" in Part 4 of "What I Want to Call Love-Driven Development β". Claude read and checked the text of the papers by Freud and Jung and of the research on dreams. In the Japanese original, the translations are by Claude. The pages and the editions read are given in the sources.
 

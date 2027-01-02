@@ -1,6 +1,6 @@
 ---
 title: "What Is Development?"
-status: English edition of READER-development.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-development.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -41,7 +41,9 @@ In Japanese dictionaries, *kaihatsu* (development) means clearing forest or wast
 
 <!--OPEN-->
 
-Older usages keep a different direction too. In older times the characters 開発 were also read *kaihotsu* (the same dictionary sees *kaihatsu* as having become the usual reading from around Meiji 10, that is, around 1877). The *Shōbōgenzō* has an example in which a practitioner, through the monastery cook, is 「開発せられて大悟せり」 ("was opened and guided, and came to a great awakening"; translated by Claude). In this usage, the person is the one whose understanding is opened and guided by another. An encyclopedia also writes that English develop corresponds to *kaihatsu* (development) as a transitive verb and to *hatten* (growth) as an intransitive verb.
+Older usages keep a different direction too. In older times the characters 開発 were also read *kaihotsu* (the same dictionary sees *kaihatsu* as having become the usual reading from around Meiji 10, that is, around 1877). The *Shōbōgenzō* has an example in which a practitioner, through the monastery cook, is 「開発せられて大悟せり」 ("was opened and guided, and came to a great awakening"; translated by Claude). In this usage, the person is the one whose understanding is opened and guided by another.
+
+An encyclopedia also writes that English develop corresponds to *kaihatsu* (development) as a transitive verb and to *hatten* (growth) as an intransitive verb.
 
 ## Why was the word development needed?
 
@@ -57,7 +59,9 @@ Many of the dictionary senses are acts that people carry out intentionally. How,
 
 ### Intended strategy, and strategy realized without being intended
 
-<a id="dev-strategy"></a>The view that looks at both what is carried forward intentionally and what takes shape without intention also exists in research on strategy. In a 1983 chapter, Mintzberg and Waters gave four definitions of strategy. Two of them are strategy as a plan set out in advance, and strategy as a pattern seen in a stream of an organization's decisions or actions. Strategy as pattern, they write, is a definition concerned not with intention but with what was realized, that is, with what actually happened in the organization.
+<a id="dev-strategy"></a>The view that looks at both what is carried forward intentionally and what takes shape without intention also exists in research on strategy. In a 1983 chapter, Mintzberg and Waters gave four definitions of strategy.
+
+Two of them are strategy as a plan set out in advance, and strategy as a pattern seen in a stream of an organization's decisions or actions. Strategy as pattern, they write, is a definition concerned not with intention but with what was realized, that is, with what actually happened in the organization.
 
 Combining these two definitions, they drew three strategies in one diagram: strategy intended and realized as intended; strategy intended but not realized; and strategy realized as a pattern although that pattern was never specifically intended (emergent strategy).
 
@@ -86,7 +90,25 @@ Because many of the dictionary senses describe acts carried out intentionally, w
 
 <!--OPEN-->
 
-🚧 Under construction.
+<a id="dev-five"></a>Claude's reading: might development be read as a process that goes once around the five stages of creation and grows a vortex into a bundle? As an example that began from something unintended, the stages are tentatively applied here to the story of penicillin as Fleming told it in the Nobel lecture.
+
+- **Field**: Fleming is doing research on bacteria that has nothing to do with molds or with antibacterial drugs.
+- **Wave**: In 1928, a mold gets into a plate on which staphylococci were being grown.
+- **Edge**: Only around the mold, the bacteria have dissolved and turned transparent. It is the trace of the bacteria being grown and the mold that got in running up against each other.
+- **Vortex**: Fleming does not pass over this unfamiliar sight, but takes the mold out, grows it, and confirms that it gives off a substance that holds bacteria back.
+- **Bundle**: The paper of 1929 becomes the starting point for other people's work. Later Chain, Florey and their colleagues obtain the same strain of mold and extract the substance in concentrated form.
+
+Fleming says that it would be contrary to fact to claim that the work began after a careful study of the literature and much thought. It began, Fleming says, from a chance observation.
+
+Fleming also says that the only merit that could be claimed was not having neglected that observation, and having followed it up as a bacteriologist. When something not in the plan happens, a clue may lie not only in hurrying back to the schedule but also in setting that one thing aside and growing it.
+
+What is set aside does not always grow into a bundle. Fleming too says that the substance broke down easily, and that it could be neither concentrated nor made stable. And development that is carried forward intentionally from the start probably follows a path different from this way of applying the stages.
+
+<details><summary>Sources</summary>
+
+Sources: Fleming, A. (1945). *Penicillin*. Nobel Lecture, December 11, 1945 (checked in the text of the [PDF of the Nobel Foundation](https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf). That it began from a chance observation, and the words about merit, are on page 1; the mold getting in and how the bacteria dissolved on page 2; Chain and Florey obtaining the strain and concentrating the substance on page 10; not having been able to concentrate it on page 11. Pages are in the order of the PDF). The paraphrases in English are by Claude.
+
+</details>
 
 ## What does development refer to within this site?
 
@@ -97,7 +119,7 @@ This site uses the word within the name Love-Driven Development. Development the
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-development-en.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development: How It Sees Development</span><span class="reader-linkcard__sub">Is business development really something that can be intended, controlled and done consciously? pjdhiro's view, and a table of the breadth of development.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-development-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development: Connecting the Word “Development” to This Theory</span><span class="reader-linkcard__sub">Is business development really something that can be intended, controlled and done consciously? pjdhiro's view, and a table of the breadth of development.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-development-en.html</span></span>
 </a>
 </div>
 
@@ -113,7 +135,9 @@ What to do, and in what order, is 🚧 under construction.
 
 <!--OPEN-->
 
-🚧 Under construction.
+It can be inferred that the word development may be received in different directions depending on the stage of development of the mind. The same phrase, "Let's move development forward", can sound like a race that goes to whoever is first, like a fixed procedure, or like a process of growing something together with others. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:development-en-->
 
 ## Held questions
 
@@ -121,13 +145,15 @@ What to do, and in what order, is 🚧 under construction.
 
 - How far should what took shape without being intended be called development?
 
-## How this page was made
+## About this page
 
 <!--OPEN-->
 
 The Japanese original of this page was made by moving passages from the chapter "What does development point to?" of the reader "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)", namely those on the dictionary, the history of the word, research on strategy and neighboring words, and rearranging them in the order of the parts of a concept page.
 
 ## Sources
+
+<details><summary>Sources</summary>
 
 <!--REF:Words and dictionaries-->
 
@@ -139,4 +165,6 @@ Sources: Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivas
 
 <!--REF:Words and dictionaries-->
 
-Sources: *Dejitaru Daijisen* and *Seisenban Nihon kokugo daijiten*, ["創造 (creation)"](https://kotobank.jp/word/%E5%89%B5%E9%80%A0) (checked against the text on Kotobank, 2026-11-10; in Japanese). The originals behind the definitions of project and plan are in the sources of "[What Is a Project?](project.html)" (in Japanese) and "[What Is a Plan?](plan.html)" (in Japanese).
+Sources: *Dejitaru Daijisen* and *Seisenban Nihon kokugo daijiten*, ["創造 (creation)"](https://kotobank.jp/word/%E5%89%B5%E9%80%A0) (checked against the text on Kotobank, 2026-11-10; in Japanese). The originals behind the definitions of project and plan are in the sources of "[What Is a Project?](project-en.html)" and "[What Is a Plan?](plan-en.html)".
+
+</details>

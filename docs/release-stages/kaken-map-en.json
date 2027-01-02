@@ -1,0 +1,1602 @@
+{
+ "_": "学問の地図の英語版（pd/reader/kaken-map-en.html）の区分の名とページの題。pd/scripts/release_map_markup.py が読む。by が Claude の名は Claude の訳、ほかは日本学術振興会の英語版の表（令和 9 年度の公募まで・小区分 306）から、日本語の名が同じものを写した（末尾の -related は外した）。ja は写したときの日本語の名で、区分表が変わると組み立てが止まる。pages は英語版の無いページの英語の題で、英語版ができたページは、その HTML の題を使う（消してよい）",
+ "source": "https://www.jsps.go.jp/file/storage/kaken_tokus2026/review_section_table_e.pdf",
+ "checked": "2026-12-29",
+ "chu": {
+  "1": {
+   "ja": "思想、芸術およびその関連分野",
+   "en": "Philosophy, art, and related fields"
+  },
+  "2": {
+   "ja": "文学、言語学およびその関連分野",
+   "en": "Literature, linguistics, and related fields"
+  },
+  "3": {
+   "ja": "歴史学、考古学、博物館学およびその関連分野",
+   "en": "History, archaeology, museology, and related fields"
+  },
+  "4": {
+   "ja": "地理学、文化人類学、民俗学およびその関連分野",
+   "en": "Geography, cultural anthropology, folklore, and related fields"
+  },
+  "5": {
+   "ja": "法学およびその関連分野",
+   "en": "Law and related fields"
+  },
+  "6": {
+   "ja": "政治学およびその関連分野",
+   "en": "Political science and related fields"
+  },
+  "7": {
+   "ja": "経済学、経営学およびその関連分野",
+   "en": "Economics, business administration, and related fields"
+  },
+  "8": {
+   "ja": "社会学およびその関連分野",
+   "en": "Sociology and related fields"
+  },
+  "9": {
+   "ja": "教育学およびその関連分野",
+   "en": "Education and related fields"
+  },
+  "10": {
+   "ja": "心理学およびその関連分野",
+   "en": "Psychology and related fields"
+  },
+  "11": {
+   "ja": "代数学、幾何学およびその関連分野",
+   "en": "Algebra, geometry, and related fields"
+  },
+  "12": {
+   "ja": "解析学、応用数学およびその関連分野",
+   "en": "Analysis, applied mathematics, and related fields"
+  },
+  "13": {
+   "ja": "物性物理学およびその関連分野",
+   "en": "Condensed matter physics and related fields"
+  },
+  "14": {
+   "ja": "プラズマ学およびその関連分野",
+   "en": "Plasma science and related fields"
+  },
+  "15": {
+   "ja": "地球惑星科学およびその関連分野",
+   "en": "Earth and planetary science and related fields"
+  },
+  "16": {
+   "ja": "素粒子、原子核、宇宙物理学およびその関連分野",
+   "en": "Particle-, nuclear-, astro-physics, and related fields"
+  },
+  "17": {
+   "ja": "天文学およびその関連分野",
+   "en": "Astronomy and related fields"
+  },
+  "18": {
+   "ja": "材料力学、生産工学、設計工学およびその関連分野",
+   "en": "Mechanics of materials, production engineering, design engineering, and related fields"
+  },
+  "19": {
+   "ja": "流体工学、熱工学およびその関連分野",
+   "en": "Fluid engineering, thermal engineering, and related fields"
+  },
+  "20": {
+   "ja": "機械力学、ロボティクスおよびその関連分野",
+   "en": "Mechanical dynamics, robotics, and related fields"
+  },
+  "21": {
+   "ja": "土木工学およびその関連分野",
+   "en": "Civil engineering and related fields"
+  },
+  "22": {
+   "ja": "建築学およびその関連分野",
+   "en": "Architecture, building engineering, and related fields"
+  },
+  "23": {
+   "ja": "航空宇宙工学、船舶海洋工学およびその関連分野",
+   "en": "Aerospace engineering, marine and maritime engineering, and related fields"
+  },
+  "24": {
+   "ja": "社会システム工学、安全工学、防災工学およびその関連分野",
+   "en": "Social systems engineering, safety engineering, disaster prevention engineering, and related fields"
+  },
+  "25": {
+   "ja": "原子力工学、地球資源工学、エネルギー学およびその関連分野",
+   "en": "Nuclear engineering, earth resources engineering, energy engineering, and related fields"
+  },
+  "26": {
+   "ja": "電気電子工学およびその関連分野",
+   "en": "Electrical and electronic engineering and related fields"
+  },
+  "27": {
+   "ja": "材料工学およびその関連分野",
+   "en": "Materials engineering and related fields"
+  },
+  "28": {
+   "ja": "化学工学およびその関連分野",
+   "en": "Chemical engineering and related fields"
+  },
+  "29": {
+   "ja": "ナノマイクロ科学およびその関連分野",
+   "en": "Nano/micro science and related fields"
+  },
+  "30": {
+   "ja": "応用物理物性およびその関連分野",
+   "en": "Applied condensed matter physics and related fields"
+  },
+  "31": {
+   "ja": "応用物理工学およびその関連分野",
+   "en": "Applied physics and engineering and related fields"
+  },
+  "32": {
+   "ja": "物理化学、機能物性化学、分析化学およびその関連分野",
+   "en": "Physical chemistry, functional solid state chemistry, analytical chemistry, and related fields",
+   "by": "Claude"
+  },
+  "33": {
+   "ja": "有機化学、高分子化学およびその関連分野",
+   "en": "Organic chemistry, polymer chemistry, and related fields",
+   "by": "Claude"
+  },
+  "34": {
+   "ja": "基礎無機化学およびその関連分野",
+   "en": "Fundamental inorganic chemistry and related fields",
+   "by": "Claude"
+  },
+  "35": {
+   "ja": "生体分子化学およびその関連分野",
+   "en": "Biomolecular chemistry and related fields"
+  },
+  "36": {
+   "ja": "材料化学およびその関連分野",
+   "en": "Materials chemistry and related fields",
+   "by": "Claude"
+  },
+  "37": {
+   "ja": "エネルギー関連化学、環境化学およびその関連分野",
+   "en": "Energy-related chemistry, environmental chemistry, and related fields",
+   "by": "Claude"
+  },
+  "38": {
+   "ja": "農芸化学およびその関連分野",
+   "en": "Agricultural chemistry and related fields"
+  },
+  "39": {
+   "ja": "生産環境農学およびその関連分野",
+   "en": "Agricultural and environmental biology and related fields"
+  },
+  "40": {
+   "ja": "森林圏科学、水圏応用科学、ランドスケープ科学およびその関連分野",
+   "en": "Forestry and forest products science, applied aquatic science, landscape science, and related fields",
+   "by": "Claude"
+  },
+  "41": {
+   "ja": "社会経済農学、農業工学およびその関連分野",
+   "en": "Agricultural economics and rural sociology, agricultural engineering, and related fields"
+  },
+  "42": {
+   "ja": "獣医学、畜産学およびその関連分野",
+   "en": "Veterinary medical science, animal science, and related fields"
+  },
+  "43": {
+   "ja": "分子レベルから細胞レベルの生物学およびその関連分野",
+   "en": "Biology at molecular to cellular levels, and related fields"
+  },
+  "44": {
+   "ja": "細胞レベルから個体レベルの生物学およびその関連分野",
+   "en": "Biology at cellular to organismal levels, and related fields"
+  },
+  "45": {
+   "ja": "個体レベルから集団レベルの生物学と人類学およびその関連分野",
+   "en": "Biology at organismal to population levels and anthropology, and related fields"
+  },
+  "46": {
+   "ja": "神経系の科学およびその関連分野",
+   "en": "Science of the nervous system and related fields",
+   "by": "Claude"
+  },
+  "47": {
+   "ja": "薬学およびその関連分野",
+   "en": "Pharmaceutical sciences and related fields"
+  },
+  "48": {
+   "ja": "生体の構造と機能およびその関連分野",
+   "en": "Biomedical structure and function and related fields"
+  },
+  "49": {
+   "ja": "病理病態学、感染・免疫学およびその関連分野",
+   "en": "Pathology, infection/immunology, and related fields"
+  },
+  "50": {
+   "ja": "腫瘍学およびその関連分野",
+   "en": "Oncology and related fields"
+  },
+  "51": {
+   "ja": "脳の活動と病態およびその関連分野",
+   "en": "Brain activity, brain pathology, and related fields",
+   "by": "Claude"
+  },
+  "52": {
+   "ja": "内科学一般およびその関連分野",
+   "en": "General internal medicine and related fields"
+  },
+  "53": {
+   "ja": "器官システム内科学およびその関連分野",
+   "en": "Organ-based internal medicine and related fields"
+  },
+  "54": {
+   "ja": "生体情報内科学およびその関連分野",
+   "en": "Internal medicine of the bio-information integration and related fields"
+  },
+  "55": {
+   "ja": "恒常性維持器官の外科学およびその関連分野",
+   "en": "Surgery of the organs maintaining homeostasis and related fields"
+  },
+  "56": {
+   "ja": "生体機能および感覚に関する外科学およびその関連分野",
+   "en": "Surgery related to the biological and sensory functions and related fields"
+  },
+  "57": {
+   "ja": "口腔科学およびその関連分野",
+   "en": "Oral science and related fields"
+  },
+  "58": {
+   "ja": "社会医学、看護学およびその関連分野",
+   "en": "Society medicine, nursing, and related fields"
+  },
+  "59": {
+   "ja": "リハビリテーション科学、スポーツ科学、体育、健康科学およびその関連分野",
+   "en": "Rehabilitation science, sports sciences, physical education, health sciences, and related fields",
+   "by": "Claude"
+  },
+  "60": {
+   "ja": "情報科学、情報工学およびその関連分野",
+   "en": "Information science, computer engineering, and related fields"
+  },
+  "61": {
+   "ja": "人間情報学およびその関連分野",
+   "en": "Human informatics and related fields"
+  },
+  "62": {
+   "ja": "応用情報学およびその関連分野",
+   "en": "Applied informatics and related fields"
+  },
+  "63": {
+   "ja": "環境解析評価およびその関連分野",
+   "en": "Environmental analyses and evaluation and related fields"
+  },
+  "64": {
+   "ja": "環境保全対策およびその関連分野",
+   "en": "Environmental conservation measure and related fields"
+  },
+  "90": {
+   "ja": "人間医工学およびその関連分野",
+   "en": "Biomedical engineering and related fields"
+  },
+  "91": {
+   "ja": "量子情報およびその関連分野",
+   "en": "Quantum information and related fields",
+   "by": "Claude"
+  }
+ },
+ "sho": {
+  "01010": {
+   "ja": "哲学および倫理学",
+   "en": "Philosophy and ethics"
+  },
+  "01020": {
+   "ja": "中国哲学、印度哲学および仏教学",
+   "en": "Chinese philosophy, Indian philosophy and Buddhist philosophy"
+  },
+  "01030": {
+   "ja": "宗教学",
+   "en": "Religious studies"
+  },
+  "01040": {
+   "ja": "思想史",
+   "en": "History of thought"
+  },
+  "01050": {
+   "ja": "美学および芸術論",
+   "en": "Aesthetics and art studies"
+  },
+  "01060": {
+   "ja": "美術史",
+   "en": "History of arts"
+  },
+  "01070": {
+   "ja": "芸術実践論",
+   "en": "Theory of art practice"
+  },
+  "01080": {
+   "ja": "科学社会学、科学哲学および科学技術史",
+   "en": "Sociology of science, philosophy of science, and history of science and technology",
+   "by": "Claude"
+  },
+  "02010": {
+   "ja": "日本文学",
+   "en": "Japanese literature"
+  },
+  "02020": {
+   "ja": "英語圏文学およびヨーロッパ文学",
+   "en": "Literature in the English language and European literature",
+   "by": "Claude"
+  },
+  "02030": {
+   "ja": "文学一般",
+   "en": "Literature in general"
+  },
+  "02040": {
+   "ja": "言語学",
+   "en": "Linguistics"
+  },
+  "02050": {
+   "ja": "日本語学および英語学",
+   "en": "Japanese linguistics and English linguistics",
+   "by": "Claude"
+  },
+  "03010": {
+   "ja": "史学一般",
+   "en": "Historical studies in general"
+  },
+  "03020": {
+   "ja": "日本史",
+   "en": "Japanese history"
+  },
+  "03030": {
+   "ja": "アジア史およびアフリカ史",
+   "en": "History of Asia and Africa"
+  },
+  "03040": {
+   "ja": "ヨーロッパ史およびアメリカ史",
+   "en": "History of Europe and America"
+  },
+  "03050": {
+   "ja": "考古学",
+   "en": "Archaeology"
+  },
+  "03060": {
+   "ja": "文化財科学",
+   "en": "Cultural assets study"
+  },
+  "03070": {
+   "ja": "博物館学",
+   "en": "Museology"
+  },
+  "04010": {
+   "ja": "地理学",
+   "en": "Geography"
+  },
+  "04020": {
+   "ja": "人文地理学",
+   "en": "Human geography"
+  },
+  "04030": {
+   "ja": "文化人類学および民俗学",
+   "en": "Cultural anthropology and folklore"
+  },
+  "05010": {
+   "ja": "基礎法学および刑事法学",
+   "en": "Legal theory and history, and criminal law",
+   "by": "Claude"
+  },
+  "05020": {
+   "ja": "公法学および国際公法学",
+   "en": "Public law and public international law",
+   "by": "Claude"
+  },
+  "05030": {
+   "ja": "民事法学および国際私法学",
+   "en": "Civil law and private international law",
+   "by": "Claude"
+  },
+  "05040": {
+   "ja": "社会法学および新領域法学",
+   "en": "Social law and new fields of law",
+   "by": "Claude"
+  },
+  "06010": {
+   "ja": "政治学",
+   "en": "Politics"
+  },
+  "06020": {
+   "ja": "国際関係論",
+   "en": "International relations"
+  },
+  "07010": {
+   "ja": "理論経済学および経済学史",
+   "en": "Economic theory and history of economic thought",
+   "by": "Claude"
+  },
+  "07020": {
+   "ja": "経済政策",
+   "en": "Economic policy"
+  },
+  "07030": {
+   "ja": "公共経済および労働経済",
+   "en": "Public economics and labor economics"
+  },
+  "07040": {
+   "ja": "金融およびファイナンス",
+   "en": "Money and finance"
+  },
+  "07050": {
+   "ja": "経済史",
+   "en": "Economic history"
+  },
+  "07060": {
+   "ja": "経営学",
+   "en": "Business administration"
+  },
+  "07070": {
+   "ja": "商学",
+   "en": "Commerce"
+  },
+  "07080": {
+   "ja": "会計学",
+   "en": "Accounting"
+  },
+  "07090": {
+   "ja": "経済統計および経営情報",
+   "en": "Economic statistics and management information",
+   "by": "Claude"
+  },
+  "08010": {
+   "ja": "社会学",
+   "en": "Sociology"
+  },
+  "08020": {
+   "ja": "社会福祉学",
+   "en": "Social welfare"
+  },
+  "08030": {
+   "ja": "家政学および生活科学",
+   "en": "Family and consumer sciences, and culture and living"
+  },
+  "09010": {
+   "ja": "教育学",
+   "en": "Education"
+  },
+  "09020": {
+   "ja": "教育社会学",
+   "en": "Sociology of education"
+  },
+  "09030": {
+   "ja": "子ども学および保育学",
+   "en": "Childhood and nursery/pre-school education"
+  },
+  "09040": {
+   "ja": "教科教育学および初等中等教育学",
+   "en": "Education on school subjects and primary/secondary education"
+  },
+  "09050": {
+   "ja": "高等教育学",
+   "en": "Tertiary education"
+  },
+  "09060": {
+   "ja": "特別支援教育",
+   "en": "Special needs education"
+  },
+  "09070": {
+   "ja": "教育工学",
+   "en": "Educational technology"
+  },
+  "09080": {
+   "ja": "科学教育",
+   "en": "Science education"
+  },
+  "10010": {
+   "ja": "社会心理学",
+   "en": "Social psychology"
+  },
+  "10020": {
+   "ja": "教育心理学",
+   "en": "Educational psychology"
+  },
+  "10030": {
+   "ja": "臨床心理学",
+   "en": "Clinical psychology"
+  },
+  "10040": {
+   "ja": "実験心理学",
+   "en": "Experimental psychology"
+  },
+  "11010": {
+   "ja": "代数学",
+   "en": "Algebra"
+  },
+  "11020": {
+   "ja": "幾何学",
+   "en": "Geometry"
+  },
+  "12010": {
+   "ja": "基礎解析学",
+   "en": "Basic analysis"
+  },
+  "12020": {
+   "ja": "数理解析学",
+   "en": "Mathematical analysis"
+  },
+  "12030": {
+   "ja": "数学基礎、応用数学および統計数学",
+   "en": "Basic mathematics, applied mathematics and statistics",
+   "by": "Claude"
+  },
+  "13010": {
+   "ja": "数理物理、物性基礎論および量子系",
+   "en": "Mathematical physics, fundamental theory of condensed matter physics, and quantum systems",
+   "by": "Claude"
+  },
+  "13020": {
+   "ja": "電子物性・光物理および原子分子物理",
+   "en": "Electronic properties of condensed matter, optical physics, and atomic and molecular physics",
+   "by": "Claude"
+  },
+  "13030": {
+   "ja": "磁性、超伝導および強相関系",
+   "en": "Magnetism, superconductivity and strongly correlated systems"
+  },
+  "13040": {
+   "ja": "生物物理、化学物理およびソフトマターの物理",
+   "en": "Biophysics, chemical physics and soft matter physics"
+  },
+  "14010": {
+   "ja": "プラズマ科学",
+   "en": "Fundamental plasma"
+  },
+  "14020": {
+   "ja": "核融合学",
+   "en": "Nuclear fusion"
+  },
+  "14030": {
+   "ja": "プラズマ応用科学",
+   "en": "Applied plasma science"
+  },
+  "15010": {
+   "ja": "宇宙惑星科学",
+   "en": "Space and planetary sciences"
+  },
+  "15020": {
+   "ja": "大気水圏科学",
+   "en": "Atmospheric and hydrospheric sciences"
+  },
+  "15030": {
+   "ja": "地球人間圏科学",
+   "en": "Human geosciences"
+  },
+  "15040": {
+   "ja": "固体地球科学",
+   "en": "Solid earth sciences"
+  },
+  "15050": {
+   "ja": "地球生命科学",
+   "en": "Biogeosciences"
+  },
+  "16010": {
+   "ja": "素粒子、原子核、宇宙線および宇宙物理に関連する理論",
+   "en": "Theoretical studies related to particle-, nuclear-, cosmic ray and astro-physics"
+  },
+  "16020": {
+   "ja": "素粒子、原子核、宇宙線および宇宙物理に関連する実験",
+   "en": "Experimental studies related to particle-, nuclear-, cosmic ray and astro-physics"
+  },
+  "17010": {
+   "ja": "天文学",
+   "en": "Astronomy"
+  },
+  "18010": {
+   "ja": "材料力学および機械材料",
+   "en": "Mechanics of materials and materials"
+  },
+  "18020": {
+   "ja": "加工学および生産工学",
+   "en": "Manufacturing and production engineering"
+  },
+  "18030": {
+   "ja": "設計工学",
+   "en": "Design engineering"
+  },
+  "18040": {
+   "ja": "機械要素およびトライボロジー",
+   "en": "Machine elements and tribology"
+  },
+  "19010": {
+   "ja": "流体工学",
+   "en": "Fluid engineering"
+  },
+  "19020": {
+   "ja": "熱工学",
+   "en": "Thermal engineering"
+  },
+  "20010": {
+   "ja": "機械力学およびメカトロニクス",
+   "en": "Mechanics and mechatronics"
+  },
+  "20020": {
+   "ja": "ロボティクスおよび知能機械システム",
+   "en": "Robotics and intelligent system"
+  },
+  "21010": {
+   "ja": "土木材料、施工および建設マネジメント",
+   "en": "Civil engineering material, execution and construction management"
+  },
+  "21020": {
+   "ja": "構造工学および地震工学",
+   "en": "Structure engineering and earthquake engineering"
+  },
+  "21030": {
+   "ja": "地盤工学",
+   "en": "Geotechnical engineering"
+  },
+  "21040": {
+   "ja": "水工学",
+   "en": "Hydroengineering"
+  },
+  "21050": {
+   "ja": "土木計画学および交通工学",
+   "en": "Civil engineering plan and transportation engineering"
+  },
+  "21060": {
+   "ja": "土木環境システム",
+   "en": "Environmental systems for civil engineering"
+  },
+  "22010": {
+   "ja": "建築構造および材料",
+   "en": "Building structures and materials"
+  },
+  "22020": {
+   "ja": "建築環境および建築設備",
+   "en": "Architectural environment and building equipment"
+  },
+  "22030": {
+   "ja": "建築計画および都市計画",
+   "en": "Architectural planning and city planning"
+  },
+  "22040": {
+   "ja": "建築史および意匠",
+   "en": "Architectural history and design"
+  },
+  "23010": {
+   "ja": "航空宇宙工学",
+   "en": "Aerospace engineering"
+  },
+  "23020": {
+   "ja": "船舶海洋工学",
+   "en": "Marine engineering"
+  },
+  "24010": {
+   "ja": "社会システム工学",
+   "en": "Social systems engineering"
+  },
+  "24020": {
+   "ja": "安全工学",
+   "en": "Safety engineering"
+  },
+  "24030": {
+   "ja": "防災工学",
+   "en": "Disaster prevention engineering"
+  },
+  "25010": {
+   "ja": "原子力工学",
+   "en": "Nuclear engineering"
+  },
+  "25020": {
+   "ja": "地球資源工学およびエネルギー学",
+   "en": "Earth resource engineering, Energy sciences"
+  },
+  "26010": {
+   "ja": "電力工学",
+   "en": "Power engineering"
+  },
+  "26020": {
+   "ja": "通信工学",
+   "en": "Communication and network engineering"
+  },
+  "26030": {
+   "ja": "計測工学",
+   "en": "Measurement engineering"
+  },
+  "26040": {
+   "ja": "制御およびシステム工学",
+   "en": "Control and system engineering"
+  },
+  "26050": {
+   "ja": "電気電子材料工学",
+   "en": "Electric and electronic materials"
+  },
+  "26060": {
+   "ja": "電子デバイスおよび電子機器",
+   "en": "Electron device and electronic equipment"
+  },
+  "27010": {
+   "ja": "金属材料物性",
+   "en": "Metallic material properties"
+  },
+  "27020": {
+   "ja": "無機材料および物性",
+   "en": "Inorganic materials and properties"
+  },
+  "27030": {
+   "ja": "複合材料および界面",
+   "en": "Composite materials and interfaces"
+  },
+  "27040": {
+   "ja": "構造材料および機能材料",
+   "en": "Structural materials and functional materials"
+  },
+  "27050": {
+   "ja": "材料加工および組織制御",
+   "en": "Material processing and microstructure control"
+  },
+  "27060": {
+   "ja": "金属生産および資源生産",
+   "en": "Metals production and resources production"
+  },
+  "28010": {
+   "ja": "移動現象および単位操作",
+   "en": "Transport phenomena and unit operations"
+  },
+  "28020": {
+   "ja": "反応工学およびプロセスシステム工学",
+   "en": "Chemical reaction and process system engineering"
+  },
+  "28030": {
+   "ja": "触媒プロセスおよび資源化学プロセス",
+   "en": "Catalyst and resource chemical process"
+  },
+  "28040": {
+   "ja": "バイオ機能応用およびバイオプロセス工学",
+   "en": "Biofunction and bioprocess engineering"
+  },
+  "29010": {
+   "ja": "ナノ構造化学",
+   "en": "Nanometer-scale chemistry"
+  },
+  "29020": {
+   "ja": "ナノ構造物理",
+   "en": "Nanostructural physics"
+  },
+  "29030": {
+   "ja": "ナノ材料科学",
+   "en": "Nanomaterials"
+  },
+  "29040": {
+   "ja": "ナノマイクロバイオサイエンス",
+   "en": "Nano/micro bioscience",
+   "by": "Claude"
+  },
+  "29050": {
+   "ja": "ナノマイクロシステム",
+   "en": "Nano/micro-systems"
+  },
+  "30010": {
+   "ja": "応用物性",
+   "en": "Applied physical properties"
+  },
+  "30020": {
+   "ja": "薄膜および表面界面物性",
+   "en": "Thin film/surface and interfacial physical properties"
+  },
+  "30030": {
+   "ja": "応用物理一般",
+   "en": "Applied condensed matter physics"
+  },
+  "31010": {
+   "ja": "結晶工学",
+   "en": "Crystal engineering"
+  },
+  "31020": {
+   "ja": "光工学および光量子科学",
+   "en": "Optical engineering and photon science"
+  },
+  "32010": {
+   "ja": "基礎物理化学",
+   "en": "Fundamental physical chemistry"
+  },
+  "32020": {
+   "ja": "機能物性化学",
+   "en": "Functional solid state chemistry"
+  },
+  "32030": {
+   "ja": "分析化学",
+   "en": "Analytical chemistry"
+  },
+  "33010": {
+   "ja": "構造有機化学および物理有機化学",
+   "en": "Structural organic chemistry and physical organic chemistry"
+  },
+  "33020": {
+   "ja": "有機合成化学",
+   "en": "Synthetic organic chemistry"
+  },
+  "33030": {
+   "ja": "高分子化学",
+   "en": "Polymer chemistry"
+  },
+  "34010": {
+   "ja": "無機・錯体化学",
+   "en": "Inorganic/coordination chemistry"
+  },
+  "35010": {
+   "ja": "生体関連化学",
+   "en": "Bio-related chemistry"
+  },
+  "35020": {
+   "ja": "生物分子化学",
+   "en": "Chemistry and chemical methodology of biomolecules"
+  },
+  "35030": {
+   "ja": "ケミカルバイオロジー",
+   "en": "Chemical biology"
+  },
+  "36010": {
+   "ja": "有機機能材料",
+   "en": "Organic functional materials"
+  },
+  "36020": {
+   "ja": "高分子材料",
+   "en": "Polymer materials"
+  },
+  "37010": {
+   "ja": "エネルギー関連化学",
+   "en": "Energy-related chemistry"
+  },
+  "37020": {
+   "ja": "グリーンサステイナブルケミストリーおよび環境化学",
+   "en": "Green sustainable chemistry and environmental chemistry"
+  },
+  "38010": {
+   "ja": "植物栄養学および土壌学",
+   "en": "Plant nutrition and soil science"
+  },
+  "38020": {
+   "ja": "応用微生物学",
+   "en": "Applied microbiology"
+  },
+  "38030": {
+   "ja": "応用生物化学",
+   "en": "Applied biochemistry"
+  },
+  "38040": {
+   "ja": "生物有機化学",
+   "en": "Bioorganic chemistry"
+  },
+  "38050": {
+   "ja": "食品科学",
+   "en": "Food sciences"
+  },
+  "38060": {
+   "ja": "応用分子細胞生物学",
+   "en": "Applied molecular and cellular biology"
+  },
+  "39010": {
+   "ja": "遺伝育種科学",
+   "en": "Science in plant genetics and breeding"
+  },
+  "39020": {
+   "ja": "作物生産科学",
+   "en": "Crop production science"
+  },
+  "39030": {
+   "ja": "園芸科学",
+   "en": "Horticultural science"
+  },
+  "39040": {
+   "ja": "植物保護科学",
+   "en": "Plant protection science"
+  },
+  "39050": {
+   "ja": "昆虫科学",
+   "en": "Insect science"
+  },
+  "40010": {
+   "ja": "森林科学",
+   "en": "Forest science"
+  },
+  "40020": {
+   "ja": "木質科学",
+   "en": "Wood science"
+  },
+  "40030": {
+   "ja": "水圏生産科学",
+   "en": "Aquatic bioproduction science"
+  },
+  "40040": {
+   "ja": "水圏生命科学",
+   "en": "Aquatic life science"
+  },
+  "40050": {
+   "ja": "統合的ランドスケープ科学",
+   "en": "Integrated landscape science",
+   "by": "Claude"
+  },
+  "41010": {
+   "ja": "食料農業経済",
+   "en": "Agricultural and food economics"
+  },
+  "41020": {
+   "ja": "農業社会構造",
+   "en": "Rural sociology and agricultural structure"
+  },
+  "41030": {
+   "ja": "地域環境工学および農村計画学",
+   "en": "Rural environmental engineering and planning"
+  },
+  "41040": {
+   "ja": "農業環境工学および農業情報工学",
+   "en": "Agricultural environmental engineering and agricultural information engineering"
+  },
+  "41050": {
+   "ja": "環境農学",
+   "en": "Environmental agriculture"
+  },
+  "42010": {
+   "ja": "動物生産科学",
+   "en": "Animal production science"
+  },
+  "42020": {
+   "ja": "獣医学",
+   "en": "Veterinary medical science"
+  },
+  "42030": {
+   "ja": "基礎獣医学および動物生命科学",
+   "en": "Basic veterinary science and animal life science",
+   "by": "Claude"
+  },
+  "42040": {
+   "ja": "実験動物学",
+   "en": "Laboratory animal science"
+  },
+  "43010": {
+   "ja": "分子生物学",
+   "en": "Molecular biology"
+  },
+  "43020": {
+   "ja": "構造生物化学",
+   "en": "Structural biochemistry"
+  },
+  "43030": {
+   "ja": "機能生物化学",
+   "en": "Functional biochemistry"
+  },
+  "43040": {
+   "ja": "生物物理学",
+   "en": "Biophysics"
+  },
+  "43050": {
+   "ja": "ゲノム生物学",
+   "en": "Genome biology"
+  },
+  "43060": {
+   "ja": "システム生命情報科学",
+   "en": "Systems bioinformatics",
+   "by": "Claude"
+  },
+  "44010": {
+   "ja": "細胞生物学",
+   "en": "Cell biology"
+  },
+  "44020": {
+   "ja": "発生生物学",
+   "en": "Developmental biology"
+  },
+  "44030": {
+   "ja": "植物分子および生理科学",
+   "en": "Plant molecular biology and physiology"
+  },
+  "44040": {
+   "ja": "形態および構造",
+   "en": "Morphology and anatomical structure"
+  },
+  "44050": {
+   "ja": "動物生理化学、生理学および行動学",
+   "en": "Animal physiological chemistry, physiology and behavioral biology"
+  },
+  "45010": {
+   "ja": "遺伝学",
+   "en": "Genetics"
+  },
+  "45020": {
+   "ja": "進化生物学",
+   "en": "Evolutionary biology"
+  },
+  "45030": {
+   "ja": "多様性生物学および分類学",
+   "en": "Biodiversity and systematics"
+  },
+  "45040": {
+   "ja": "生態学および環境学",
+   "en": "Ecology and environment"
+  },
+  "45050": {
+   "ja": "自然人類学",
+   "en": "Physical anthropology"
+  },
+  "45060": {
+   "ja": "応用人類学",
+   "en": "Applied anthropology"
+  },
+  "46010": {
+   "ja": "分子・細胞レベルの神経科学",
+   "en": "Neuroscience at the molecular and cellular levels",
+   "by": "Claude"
+  },
+  "46020": {
+   "ja": "システム・個体レベルの神経科学",
+   "en": "Neuroscience at the system and organism levels",
+   "by": "Claude"
+  },
+  "47010": {
+   "ja": "薬系化学および創薬科学",
+   "en": "Pharmaceutical chemistry and drug development sciences"
+  },
+  "47020": {
+   "ja": "薬系分析および物理化学",
+   "en": "Pharmaceutical analytical chemistry and physicochemistry"
+  },
+  "47030": {
+   "ja": "薬系衛生および生物化学",
+   "en": "Pharmaceutical hygiene and biochemistry"
+  },
+  "47040": {
+   "ja": "薬理学",
+   "en": "Pharmacology"
+  },
+  "47050": {
+   "ja": "環境および天然医薬資源学",
+   "en": "Environmental and natural pharmaceutical resources"
+  },
+  "47060": {
+   "ja": "医療薬学",
+   "en": "Clinical pharmacy"
+  },
+  "48010": {
+   "ja": "解剖学",
+   "en": "Anatomy"
+  },
+  "48020": {
+   "ja": "生理学",
+   "en": "Physiology"
+  },
+  "48030": {
+   "ja": "薬理学",
+   "en": "Pharmacology"
+  },
+  "48040": {
+   "ja": "基礎医化学および基礎遺伝学",
+   "en": "Basic medical biochemistry and basic genetics",
+   "by": "Claude"
+  },
+  "49010": {
+   "ja": "病態医化学および疾患遺伝学",
+   "en": "Pathological biochemistry and disease genetics",
+   "by": "Claude"
+  },
+  "49020": {
+   "ja": "人体病理学",
+   "en": "Human pathology"
+  },
+  "49030": {
+   "ja": "実験病理学",
+   "en": "Experimental pathology"
+  },
+  "49040": {
+   "ja": "寄生虫学",
+   "en": "Parasitology"
+  },
+  "49050": {
+   "ja": "細菌学",
+   "en": "Bacteriology"
+  },
+  "49060": {
+   "ja": "ウイルス学",
+   "en": "Virology"
+  },
+  "49070": {
+   "ja": "免疫学",
+   "en": "Immunology"
+  },
+  "50010": {
+   "ja": "腫瘍生物学",
+   "en": "Tumor biology"
+  },
+  "50020": {
+   "ja": "腫瘍診断および治療学",
+   "en": "Tumor diagnostics and therapeutics"
+  },
+  "51010": {
+   "ja": "脳科学一般",
+   "en": "Brain sciences in general",
+   "by": "Claude"
+  },
+  "51020": {
+   "ja": "病態脳科学",
+   "en": "Pathological brain science",
+   "by": "Claude"
+  },
+  "52010": {
+   "ja": "内科学一般",
+   "en": "General internal medicine"
+  },
+  "52020": {
+   "ja": "神経内科学",
+   "en": "Neurology"
+  },
+  "52030": {
+   "ja": "精神神経科学",
+   "en": "Psychiatry"
+  },
+  "52040": {
+   "ja": "放射線科学",
+   "en": "Radiological sciences"
+  },
+  "52050": {
+   "ja": "胎児医学および小児成育学",
+   "en": "Embryonic medicine and pediatrics"
+  },
+  "53010": {
+   "ja": "消化器内科学",
+   "en": "Gastroenterology"
+  },
+  "53020": {
+   "ja": "循環器内科学",
+   "en": "Cardiology"
+  },
+  "53030": {
+   "ja": "呼吸器内科学",
+   "en": "Respiratory medicine"
+  },
+  "53040": {
+   "ja": "腎臓内科学",
+   "en": "Nephrology"
+  },
+  "53050": {
+   "ja": "皮膚科学",
+   "en": "Dermatology"
+  },
+  "54010": {
+   "ja": "血液および腫瘍内科学",
+   "en": "Hematology and medical oncology"
+  },
+  "54020": {
+   "ja": "膠原病およびアレルギー内科学",
+   "en": "Connective tissue disease and allergy"
+  },
+  "54030": {
+   "ja": "感染症内科学",
+   "en": "Infectious disease medicine"
+  },
+  "54040": {
+   "ja": "代謝および内分泌学",
+   "en": "Metabolism and endocrinology"
+  },
+  "55010": {
+   "ja": "外科学一般および小児外科学",
+   "en": "General surgery and pediatric surgery"
+  },
+  "55020": {
+   "ja": "消化器外科学",
+   "en": "Digestive surgery"
+  },
+  "55030": {
+   "ja": "心臓血管外科学",
+   "en": "Cardiovascular surgery"
+  },
+  "55040": {
+   "ja": "呼吸器外科学",
+   "en": "Respiratory surgery"
+  },
+  "55050": {
+   "ja": "麻酔科学",
+   "en": "Anesthesiology"
+  },
+  "55060": {
+   "ja": "救急医学",
+   "en": "Emergency medicine"
+  },
+  "56010": {
+   "ja": "脳神経外科学",
+   "en": "Neurosurgery"
+  },
+  "56020": {
+   "ja": "整形外科学",
+   "en": "Orthopedics"
+  },
+  "56030": {
+   "ja": "泌尿器科学",
+   "en": "Urology"
+  },
+  "56040": {
+   "ja": "産婦人科学",
+   "en": "Obstetrics and gynecology"
+  },
+  "56050": {
+   "ja": "耳鼻咽喉科学",
+   "en": "Otorhinolaryngology"
+  },
+  "56060": {
+   "ja": "眼科学",
+   "en": "Ophthalmology"
+  },
+  "56070": {
+   "ja": "形成外科学",
+   "en": "Plastic and reconstructive surgery"
+  },
+  "57010": {
+   "ja": "常態系口腔科学",
+   "en": "Oral biological science"
+  },
+  "57020": {
+   "ja": "病態系口腔科学",
+   "en": "Oral pathobiological science"
+  },
+  "57030": {
+   "ja": "保存治療系歯学",
+   "en": "Conservative dentistry"
+  },
+  "57040": {
+   "ja": "口腔再生医学および歯科医用工学",
+   "en": "Regenerative dentistry and dental engineering"
+  },
+  "57050": {
+   "ja": "補綴系歯学",
+   "en": "Prosthodontics"
+  },
+  "57060": {
+   "ja": "外科系歯学",
+   "en": "Surgical dentistry"
+  },
+  "57070": {
+   "ja": "成長および発育系歯学",
+   "en": "Developmental dentistry"
+  },
+  "57080": {
+   "ja": "社会系歯学",
+   "en": "Social dentistry"
+  },
+  "58010": {
+   "ja": "医療管理学、医療系社会学および医療技術評価",
+   "en": "Medical management, medical sociology, and medical technology assessment",
+   "by": "Claude"
+  },
+  "58020": {
+   "ja": "衛生学および公衆衛生学分野関連：実験系を含む",
+   "en": "Hygiene and public health-related: including laboratory approach"
+  },
+  "58030": {
+   "ja": "衛生学および公衆衛生学分野関連：実験系を含まない",
+   "en": "Hygiene and public health-related: excluding laboratory approach"
+  },
+  "58040": {
+   "ja": "法医学",
+   "en": "Forensics medicine"
+  },
+  "58050": {
+   "ja": "基礎看護学",
+   "en": "Fundamental of nursing"
+  },
+  "58060": {
+   "ja": "臨床看護学",
+   "en": "Clinical nursing"
+  },
+  "58070": {
+   "ja": "生涯発達看護学",
+   "en": "Lifelong developmental nursing"
+  },
+  "58080": {
+   "ja": "高齢者看護学および地域看護学",
+   "en": "Gerontological nursing and community health nursing"
+  },
+  "59010": {
+   "ja": "リハビリテーション科学および医療福祉",
+   "en": "Rehabilitation science and medical welfare",
+   "by": "Claude"
+  },
+  "59020": {
+   "ja": "スポーツ科学",
+   "en": "Sports sciences"
+  },
+  "59030": {
+   "ja": "体育および身体教育学",
+   "en": "Physical education, and physical and health education"
+  },
+  "59040": {
+   "ja": "健康科学および栄養学",
+   "en": "Health science and nutrition science",
+   "by": "Claude"
+  },
+  "60010": {
+   "ja": "情報学基礎論",
+   "en": "Theory of informatics"
+  },
+  "60020": {
+   "ja": "数理情報学",
+   "en": "Mathematical informatics"
+  },
+  "60030": {
+   "ja": "統計科学",
+   "en": "Statistical science"
+  },
+  "60040": {
+   "ja": "計算機システム",
+   "en": "Computer system"
+  },
+  "60050": {
+   "ja": "ソフトウェア",
+   "en": "Software"
+  },
+  "60060": {
+   "ja": "情報ネットワーク",
+   "en": "Information network"
+  },
+  "60070": {
+   "ja": "情報セキュリティ",
+   "en": "Information security"
+  },
+  "60080": {
+   "ja": "データベースおよびビッグデータ",
+   "en": "Databases and big data",
+   "by": "Claude"
+  },
+  "60090": {
+   "ja": "高性能計算",
+   "en": "High performance computing"
+  },
+  "60100": {
+   "ja": "計算科学",
+   "en": "Computational science"
+  },
+  "61010": {
+   "ja": "知覚情報処理",
+   "en": "Perceptual information processing"
+  },
+  "61020": {
+   "ja": "ヒューマンインタフェースおよびインタラクション",
+   "en": "Human interface and interaction"
+  },
+  "61030": {
+   "ja": "知能情報学",
+   "en": "Intelligent informatics"
+  },
+  "61040": {
+   "ja": "ソフトコンピューティング",
+   "en": "Soft computing"
+  },
+  "61050": {
+   "ja": "知能ロボティクス",
+   "en": "Intelligent robotics"
+  },
+  "61060": {
+   "ja": "感性情報学",
+   "en": "Kansei informatics"
+  },
+  "62010": {
+   "ja": "生命、健康および医療情報学",
+   "en": "Life, health and medical informatics"
+  },
+  "62020": {
+   "ja": "ウェブ情報学およびサービス情報学",
+   "en": "Web informatics and service informatics"
+  },
+  "62030": {
+   "ja": "学習支援システム",
+   "en": "Learning support system"
+  },
+  "62040": {
+   "ja": "エンタテインメントおよびゲーム情報学",
+   "en": "Entertainment and game informatics"
+  },
+  "63010": {
+   "ja": "環境動態解析",
+   "en": "Environmental dynamic analysis"
+  },
+  "63020": {
+   "ja": "放射線影響",
+   "en": "Radiation influence"
+  },
+  "63030": {
+   "ja": "化学物質影響",
+   "en": "Chemical substance influence on environment"
+  },
+  "63040": {
+   "ja": "環境影響評価",
+   "en": "Environmental impact assessment"
+  },
+  "64010": {
+   "ja": "環境負荷およびリスク評価管理",
+   "en": "Environmental load and risk assessment"
+  },
+  "64020": {
+   "ja": "環境負荷低減技術および保全修復技術",
+   "en": "Environmental load reduction and remediation"
+  },
+  "64030": {
+   "ja": "環境材料およびリサイクル技術",
+   "en": "Environmental materials and recycle technology"
+  },
+  "64040": {
+   "ja": "自然共生システム",
+   "en": "Social-ecological systems"
+  },
+  "64050": {
+   "ja": "循環型社会システム",
+   "en": "Sound material-cycle social systems"
+  },
+  "64060": {
+   "ja": "環境政策および環境配慮型社会",
+   "en": "Environmental policy and social systems"
+  },
+  "70010": {
+   "ja": "日本語教育",
+   "en": "Japanese language education"
+  },
+  "70020": {
+   "ja": "外国語教育",
+   "en": "Foreign language education"
+  },
+  "70030": {
+   "ja": "地域研究",
+   "en": "Area studies"
+  },
+  "70040": {
+   "ja": "観光学",
+   "en": "Tourism studies"
+  },
+  "70050": {
+   "ja": "ジェンダー",
+   "en": "Gender studies"
+  },
+  "70060": {
+   "ja": "無機物質および無機材料化学",
+   "en": "Inorganic compounds and inorganic materials chemistry"
+  },
+  "80010": {
+   "ja": "デザイン学",
+   "en": "Design"
+  },
+  "80020": {
+   "ja": "人文社会情報学および図書館情報学",
+   "en": "Humanistic and social informatics, and library and information science",
+   "by": "Claude"
+  },
+  "80030": {
+   "ja": "認知科学",
+   "en": "Cognitive science"
+  },
+  "80040": {
+   "ja": "量子ビーム科学および加速器科学",
+   "en": "Quantum beam science and accelerator science",
+   "by": "Claude"
+  },
+  "90010": {
+   "ja": "生体機械工学",
+   "en": "Biomechanical engineering",
+   "by": "Claude"
+  },
+  "90020": {
+   "ja": "生体材料工学",
+   "en": "Biomaterials engineering",
+   "by": "Claude"
+  },
+  "90030": {
+   "ja": "生体電気・情報工学",
+   "en": "Bioelectrical and bioinformation engineering",
+   "by": "Claude"
+  },
+  "91010": {
+   "ja": "量子情報ハードウェア",
+   "en": "Quantum information hardware",
+   "by": "Claude"
+  },
+  "91020": {
+   "ja": "量子情報システム",
+   "en": "Quantum information systems",
+   "by": "Claude"
+  },
+  "91030": {
+   "ja": "量子情報基礎理論・応用",
+   "en": "Fundamental theory and applications of quantum information",
+   "by": "Claude"
+  }
+ },
+ "pages": {
+  "analogy": "Analogy, and the ability to see structural similarity",
+  "angle-rotation": "From trigonometry to the complex plane: it was a story of angles for handling rotation",
+  "anshin": "What Is Anshin (Peace of Mind)",
+  "anxiety": "What Is Anxiety",
+  "blind-men-elephant": "The blind men and the elephant",
+  "boundary-objects": "Boundary objects",
+  "boundary-objects-ai": "Connecting the Theory of Boundary Objects to Settings of Work with AI",
+  "breath-filter": "The Sound of Breathing That Had Not Been Heard",
+  "buckle-history-of-civilization-ja": "Buckle, History of Civilization in England (1857)",
+  "business-design-syllabus": "Connecting Love-Driven Development to a Course in Project Design",
+  "capacity-after-ai": "In the age of AI, which skills make the difference?",
+  "carus-onslaught-on-necessity-ja": "Carus, “Mr. Charles S. Peirce's Onslaught on the Doctrine of Necessity” (1892)",
+  "clausius-art-der-bewegung-ja": "Clausius, “On the Kind of Motion We Call Heat” (1857)",
+  "clausius-bewegende-kraft-der-warme-ja": "Clausius, “On the Moving Force of Heat” (1850)",
+  "comprehension-debt": "Will AI Settle the Comprehension Debt Built Up over Time?",
+  "comprehension-debt-term": "What Is Comprehension Debt?",
+  "consciousness": "Definition of Consciousness",
+  "darwin-historical-sketch-ja": "Darwin, “An Historical Sketch” (Origin of Species, 3rd ed., 1861)",
+  "darwin-wallace-1858-ja": "Darwin and Wallace, the Linnean Society papers (1858)",
+  "debt-shapes": "Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt",
+  "decision-making": "What Is Decision-Making",
+  "defense-mechanisms": "What Are Psychological Defense Mechanisms",
+  "design": "What Is Design?",
+  "draper-intellectual-development-ja": "Draper, History of the Intellectual Development of Europe (1863)",
+  "einstein-rosen-bridge": "A Bridge That Connects but Cannot Be Crossed",
+  "emerging-abilities": "Abilities newly drawing attention",
+  "emotion": "What Is Emotion",
+  "emotion-history": "How emotion has been described",
+  "empathy": "What Is Empathy",
+  "euler-formula": "Euler's formula",
+  "euler-unfolded": "What Euler's Identity Folded Up",
+  "executive-functions": "Executive functions and working memory",
+  "forgiveness-salvation": "What Are Forgiveness and Salvation",
+  "fundamental-theorem-of-algebra": "The fundamental theorem of algebra",
+  "guides-mind": "How Far Do Project Guides Write About the Side of the Mind?",
+  "hamilton-philosophy-of-the-unconditioned-ja": "Hamilton, “On the Philosophy of the Unconditioned” (1829)",
+  "helmholtz-erhaltung-der-kraft-ja": "Helmholtz, On the Conservation of Force (1847)",
+  "herapath-mathematical-physics-ja": "Herapath, Mathematical Physics (1847)",
+  "herschel-quetelet-probabilities-ja": "Herschel, “Quetelet on Probabilities” (1850)",
+  "hypothesis-thinking": "What Is Hypothesis Thinking?",
+  "inseparable-abilities": "Where thought, psyche, and bodily knowing cannot be separated",
+  "intelligence-structure": "How intelligence has been divided up",
+  "james-substance-and-shadow-ja": "Henry James Sr., Substance and Shadow (1863)",
+  "julia-potential-hs": "How Entrepreneurs Move On, and the Julia Set Formula",
+  "julia-set": "What Is the Julia Set?",
+  "knowledge-boundaries": "Knowledge boundaries",
+  "kolliker-darwinsche-schopfungstheorie-ja": "Kölliker, “On the Darwinian Theory of Creation” (1864)",
+  "kousou": "What Is Kōsō (Vision and Conception)",
+  "kronig-theorie-der-gase-ja": "Krönig, “Outline of a Theory of Gases” (1856)",
+  "life-drivers": "What has been seen as the driver of a life?",
+  "loss-first": "Say First What Will Not Be Lost",
+  "love-history": "What has been said about Love",
+  "man": "Connecting Math Functions to the Style of Man Pages",
+  "mandeville-grumbling-hive-ja": "Mandeville, “The Grumbling Hive” (The Fable of the Bees, 1714)",
+  "mansel-limits-of-religious-thought-ja": "Mansel, The Limits of Religious Thought (1858)",
+  "maxwell-dynamical-theory-of-gases-ja": "Maxwell, “Illustrations of the Dynamical Theory of Gases” (1860)",
+  "metacognition": "What Is Metacognition",
+  "method-frameworks": "When and How to Use the Analytical Frameworks of Management Studies",
+  "middle-voice": "What is the middle voice?",
+  "mill-examination-of-hamilton-ja": "Mill, An Examination of Sir William Hamilton's Philosophy (1865)",
+  "mind-state-words": "How Words Are Misread by State of Mind",
+  "naegeli-abstammungslehre-ja": "Nägeli, A Mechanico-Physiological Theory of Descent (1884)",
+  "newcomb-political-economy-ja": "Newcomb, Principles of Political Economy (1886)",
+  "nonaka-complement-hs": "Nonaka's Knowledge Creation, an Easy Read",
+  "nondual": "What Is Funi (Nonduality)",
+  "orthogonal-axis-tools": "Tools that handle an orthogonal axis",
+  "peirce-evolutionary-love-ja": "Peirce, “Evolutionary Love” (1893)",
+  "peirce-glassy-essence-ja": "Peirce, “Man's Glassy Essence” (1892)",
+  "peirce-law-of-mind-ja": "Peirce, “The Law of Mind” (1892)",
+  "personality": "What Is Personality",
+  "plan": "What is a plan?",
+  "production-apparatus": "How the Production Apparatus Changes",
+  "project": "What is a project?",
+  "project-management": "What is project management?",
+  "psychological-well-being": "What Is Psychological Well-Being",
+  "quantum-field-theory": "What Is Quantum Field Theory?",
+  "quetelet-lettres-probabilites-ja": "Quetelet, Letters on the Theory of Probabilities (1846)",
+  "rankine-mechanical-action-of-heat-ja": "Rankine, “On the Mechanical Action of Heat” (1850)",
+  "reasoning": "What Is Reasoning",
+  "self-other-boundary": "What is the self-other boundary?",
+  "self-realization": "What Is Self-Realization",
+  "self-stage-circle": "Active, Passive, and Falling on the Circle of Self–Other and Cognition (Trial)",
+  "shikan": "What Is Shikan (Calming and Insight)",
+  "situation-analysis": "How to analyze the current state of a project",
+  "society-stages": "Do humanity and societies have developmental stages?",
+  "soft-skills": "What Are Soft Skills and Non-Cognitive Skills",
+  "structural-similarity": "What Is Structural Similarity?",
+  "subtraction-kinds": "Many kinds of subtraction",
+  "thinking": "What Is Thinking?",
+  "thinking-dispositions": "The dispositions and stamina that set thinking in motion",
+  "thomson-heat-ja": "Thomson, “Heat” (Encyclopaedia Britannica, 9th ed., 1880)",
+  "to-james": "The Road to James",
+  "unsupported-ability-models": "Well-known ways of dividing abilities that did not survive measurement",
+  "weismann-significance-of-sexual-reproduction-ja": "Weismann, “The Significance of Sexual Reproduction in the Theory of Natural Selection” (1886)",
+  "what-is-project-design": "What is project design",
+  "william-james-self-ja": "William James's “I and Me”, read in the original texts",
+  "witness": "What Is the Witness",
+  "witness-and-code": "Connecting the Self to the Language of Computer Science",
+  "zen-circle-hs": "Reading the Zen Circle with High-School Math"
+ }
+}

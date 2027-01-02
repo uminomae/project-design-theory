@@ -42,8 +42,8 @@
 | 自らを分けたところ | where one has divided oneself |
 | 包容 | embracing |
 | 自我の発達段階とは | What are developmental stages? |
-| ものの見方の広さスクリーナー | Breadth-of-Perspective Screener |
-| 安心とは | What is anshin? |
+| ものの見方の広さスクリーナー | Breadth-of-View Screener |
+| 安心とは | What Is Anshin (Peace of Mind)? |
 | ネガティブ・ケイパビリティ | negative capability |
 | 読み物 | reader |
 | 掛け算ができる・割り算ができる | multiplication works・division works |
@@ -136,3 +136,46 @@
 | 耳の痛い話 | unwelcome truth |
 | デザインさせる | having others design |
 | 任せる・渡す | entrust・hand over |
+| 溶け込んで、抱持する共感 | empathy that melts in and holds |
+| 溶け込む・見分ける | melt in・tell apart |
+| 抱持 | holding (*hōji*) |
+| ただ感じる | just feeling |
+| 自己の対象化 | objectifying the self |
+| 見られる私 | the I that is seen |
+| 気づきを置く | set down the insight |
+| 気持ちの区切り | emotional closure |
+| 見立て | conjecture |
+| 手がかり | clue |
+| 口（モジュールの） | interface |
+| 成果物 | deliverable |
+| 成果事例 | example of a result |
+| 手に残るもの | what stays in hand |
+| 次へ渡すもの・確かめる問い | What to pass on・Question to check |
+| 束（手順の） | bundle |
+| 手順の名：指し示す・コントラストを上げる・持ち上げる | Point out・Raise the contrast・Lift |
+| 譲れない | non-negotiable |
+| 強弱と傾向 | strength and tendencies |
+| 期待が外れる | an expectation is betrayed |
+| （計画が）外れる | miss |
+| （試して）外れる | does not work out |
+| 手が止まる | get stuck |
+| 諦念 | resignation |
+| 責任を追及される | called to account |
+| エニアグラムの囚われ | passion（心の状態の囚われは grip） |
+| 構え（心理学） | mental set |
+| 取り繕い | making oneself look good |
+| 近い・遠い類推 | close・distant analogies |
+| 境界物 | boundary object |
+| 制度 | rules and schemes |
+| 対人の働き | interpersonal working |
+| 現場力 | on-site capability (*genba-ryoku*) |
+| まちづくり | community development |
+| 弱り | frailty |
+| 心の守り・防衛（精神分析の語） | the mind's protection・defense |
+| 脆弱性の穴 | hole |
+| 悪（弱と対にするとき） | badness |
+| 天命 | decree of Heaven |
+| 包摂・包容 | inclusion・embracing |
+| 安心：仏教など・森田・山岸 | *anshin*・reassurance・assurance (*anshin*) |
+| 森田正馬 | Shoma Morita |
+| デザイン方法論・デザイン論・デザイン理論 | 初出に *dezain hōhōron*・*dezain-ron*・*dezain riron* の読みを添える |

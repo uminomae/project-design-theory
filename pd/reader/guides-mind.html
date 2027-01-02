@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 guides-mind-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -43,6 +44,8 @@
     <meta name="pd-adapts-ground" content="same-object | ガイドと「心理的安全性とは」は、仕事の場で人が意見や誤りを言えるかどうかという同じことを語り、ガイドは場の条件と振る舞い方を、このサイトは恐れと守りのしくみを見ている、と読む">
     <title>プロジェクトのガイドは、心の側をどこまで書いているか | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/guides-mind.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/guides-mind.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/guides-mind-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="プロジェクトの進め方のガイドが、心理的安全性・信頼・恐れのような心の側のことを、どの言葉で、どこまで書いているかを読み比べるページ。Disciplined Agile・ICB4・Praxis Framework・Essence・PM²・DS-120・「プロジェクト憲章の作成」の本文を読み、名前だけ・短い定義・場の条件や振る舞い方・心のしくみの四つの深さで並べる。「心理的安全性とは」の読みと合う所を先に見て、恐れや守りのしくみなど、書かれ方が違う所と、起きるかもしれない受け取り違いを置く。">
@@ -95,6 +98,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="guides-mind.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="guides-mind-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -111,7 +118,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/guides-mind/READER-guides-mind.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトのガイドは、心の側をどこまで書いているか <span class="reader-version" data-reader-version="1.005" title="版。直すたびに 0.001 上がります">ver. 1.005</span></h1>
+                <h1>プロジェクトのガイドは、心の側をどこまで書いているか <span class="reader-version" data-reader-version="1.006" title="版。直すたびに 0.001 上がります">ver. 1.006</span></h1>
                 <p class="reader-subtitle">心理的安全性などの言葉を、七つのガイドで読む</p>
             </header>
             <article class="reader-article prose-block">

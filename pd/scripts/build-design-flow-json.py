@@ -76,11 +76,12 @@ def section(text, name):
 def href_en(href):
     """英語版のページがあれば、その行き先を返す。節の id が英語版に無ければ、ページの頭へ"""
     page, _, frag = href.partition("#")
-    en = ROOT / (page[:-len(".html")] + "-en.html")
+    to = page[:-len(".html")] + "-en.html"
+    en = (ROOT.parent if page.startswith("cs/") else ROOT) / to  # cs の読み物は repo の根の下にある
     if not page.endswith(".html") or page.endswith("-en.html") or not en.is_file():
         return None
     has = frag and f'id="{frag}"' in en.read_text(encoding="utf-8")
-    return en.relative_to(ROOT).as_posix() + (f"#{frag}" if has else "")
+    return to + (f"#{frag}" if has else "")
 
 
 def conv(row, cols, order, numeric_w):

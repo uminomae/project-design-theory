@@ -6,12 +6,15 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 project-pattern-state-howto-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
   いまの状態を「〜である」と指さし、状態ごとの応じ方を決めるやり方。状態の移り変わりそのものは設計で動かせないという制約、七つの手順（集める・指さす・絞る・置く・掘る・描く・通す）、『走れメロス』の例、サービスと画面の例、このやり方ができた時の話、ステートでは足りない場面を書いています。
+  開発の区分：④ 型（ステートというデザインパターンのやり方）。心に限らない。心のモデルの中身は state-loop.html（① 見方）、図を描くアプリは state-figure.html（② 道具）で直す。
+  全体の地図は docs/state-transition-map.md。
   文責は Claude。
   ============================================================================
 -->
@@ -39,6 +42,8 @@
     <meta name="pd-dita-note" content="読む：pdPractice：状態ごとの応じ方を決めるため、七つの手順（集める・指さす・絞る・置く・掘る・描く・通す）を順に進む">
     <title>プロジェクトのデザインパターン：ステート | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="いまの状態を「〜である」と指さし、状態ごとの応じ方を決めるやり方。状態の移り変わりそのものは設計で動かせないという制約、七つの手順（集める・指さす・絞る・置く・掘る・描く・通す）、『走れメロス』の例、サービスと画面の例、このやり方ができた時の話、ステートでは足りない場面を書いています。">
@@ -85,6 +90,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="project-pattern-state-howto.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="project-pattern-state-howto-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

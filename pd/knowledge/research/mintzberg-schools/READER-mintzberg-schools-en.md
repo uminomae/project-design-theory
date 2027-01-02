@@ -1,10 +1,10 @@
 ---
-title: Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation
-status: English edition of READER-mintzberg-schools.md, translated by Claude (2026-12-25) from the Japanese version last updated on 2026-12-26. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+title: Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation
+status: English edition of READER-mintzberg-schools.md, translated by Claude (2026-12-25, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-26
 ---
 
-# Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation
+# Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation
 
 <div class="reader-lead glow-card" id="ms-gist"><span class="reader-lead__label">In short</span>
 <p>With pjdhiro's view (where and how is one slicing?) as the yardstick, Claude read and summarized Mintzberg's papers, and this page connects the ten schools to the driving source of Love-Driven Development and to the flow of creation of "Exploring Creation".</p>
@@ -100,7 +100,9 @@ This is the view that the same flow from field to bundle is happening within one
 
 ## School by school — definition, common misunderstandings, pjdhiro's impressions, conditions under which it works
 
-<a id="school-by-school--definition-common-misunderstandings-interpretation-from-the-viewpoint-of-love-driven-development-conditions-under-which-it-works"></a>The order is the same as in the table above, which also holds the span of creation and the driving source of each school. For the seven whose school chapters had not yet been written at the time of Mintzberg's 1993 retrospective (environmental, learning, political, entrepreneurial, cognitive, cultural, configuration), Claude has assigned papers close to them.
+<a id="school-by-school--definition-common-misunderstandings-interpretation-from-the-viewpoint-of-love-driven-development-conditions-under-which-it-works"></a>The order is the same as in the table above, which also holds the span of creation and the driving source of each school.
+
+For the seven whose school chapters had not yet been written at the time of Mintzberg's 1993 retrospective (environmental, learning, political, entrepreneurial, cognitive, cultural, configuration), Claude has assigned papers close to them.
 
 ### The environmental school
 

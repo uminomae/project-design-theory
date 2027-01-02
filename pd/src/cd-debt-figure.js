@@ -3,32 +3,35 @@
    読み込めない・WebGL が使えないときは、平らな図のまま断りを出す。 */
 (function () {
   'use strict';
+  // 英語版（<html lang="en">）のときだけ、英語の字を出す
+  var EN = document.documentElement.lang === 'en';
+  function tr(ja, en) { return EN ? en : ja; }
   var SCRIPT = document.currentScript;
   var VIEW_URL = new URL('./cd-debt-3d.js', SCRIPT ? SCRIPT.src : location.href).href;
 
   function setup(fig) {
     var bar = document.createElement('div');
     bar.className = 'cdd-bar';
-    bar.innerHTML = '<button type="button" class="cdd-bar__toggle" aria-pressed="false">3Dで見る</button>' +
+    bar.innerHTML = '<button type="button" class="cdd-bar__toggle" aria-pressed="false">' + tr('3Dで見る', 'View in 3D') + '</button>' +
       '<p class="cdd-bar__status" role="status" hidden></p>';
     fig.insertBefore(bar, fig.firstChild);
     var toggle = bar.querySelector('.cdd-bar__toggle'), status = bar.querySelector('.cdd-bar__status');
     var view = null;
     function show(on) {
-      toggle.textContent = on ? '2Dに戻す' : '3Dで見る';
+      toggle.textContent = on ? tr('2Dに戻す', 'Back to 2D') : tr('3Dで見る', 'View in 3D');
       toggle.setAttribute('aria-pressed', on ? 'true' : 'false');
     }
     toggle.addEventListener('click', function () {
       if (view) { show(view.toggle()); return; }
       toggle.disabled = true;
       status.hidden = false;
-      status.textContent = '3D表示を準備しています。';
+      status.textContent = tr('3D表示を準備しています。', 'Preparing the 3D view.');
       import(VIEW_URL).then(function (m) {
         view = m.createView(fig);
         status.hidden = true;
         show(view.toggle());
       }).catch(function () {
-        status.textContent = '3Dを表示できないため、平らな図を表示しています。';
+        status.textContent = tr('3Dを表示できないため、平らな図を表示しています。', 'The 3D view cannot be shown, so the flat figure is shown.');
       }).then(function () { toggle.disabled = false; });
     });
   }

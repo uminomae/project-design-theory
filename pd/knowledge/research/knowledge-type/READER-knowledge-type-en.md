@@ -1,6 +1,6 @@
 ---
 title: "What Is a Knowledge Type?"
-status: English edition of READER-knowledge-type.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-knowledge-type.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -75,7 +75,7 @@ None applicable. This is a term that this site set up, and there are no earlier 
 
 <!--OPEN-->
 
-🚧 Under construction
+🚧 Under construction. <a id="kt-five"></a>How a knowledge type comes about cannot be written yet. It is a term this site set up only in December 2026, and there is no record yet of what happens to the people who use it.
 
 ## What does the knowledge type refer to within this site?
 
@@ -87,7 +87,9 @@ None applicable. This is a term that this site set up, and there are no earlier 
 
 <!--OPEN-->
 
-🚧 Under construction
+It can be inferred that the term knowledge type may be received in different directions depending on the stage of development of the mind. The same question, "What is the knowledge type of this page?", can sound like a tag for administration, like a classification with a right answer, or like an occasion to think about how the reader will use the page. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:knowledge-type-en-->
 
 ## How far is it fact, and from where is it an analogy?
 

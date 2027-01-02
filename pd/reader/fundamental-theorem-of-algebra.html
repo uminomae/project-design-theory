@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 fundamental-theorem-of-algebra-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="pd-dita-note" content="読む：x²+1=0 から、答えの数は次数と同じ、zⁿ=1 と、定理を三段で説明する">
     <title>代数学の基本定理とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="x² + 1 = 0 は数直線の上に答えが無く、平面まで広げると 0 の真上と真下の i と −i が答えになる。n 次方程式は、複素数の平面まで広げると、重なりも数えてちょうど n 個の答えを持ち、平面より外の数は要らない（代数学の基本定理）。zⁿ = 1 の答えは、半径 1 の円を n 等分する点で、回って 1 に戻る。微積分を使わず、中学の数学で読める言葉で説明する（工事中）。">
@@ -94,6 +97,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="fundamental-theorem-of-algebra.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="fundamental-theorem-of-algebra-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -110,7 +117,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/fundamental-theorem-of-algebra/READER-fundamental-theorem-of-algebra.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>代数学の基本定理とは <span class="reader-version" data-reader-version="1.040" title="版。直すたびに 0.001 上がります">ver. 1.040</span></h1>
+                <h1>代数学の基本定理とは <span class="reader-version" data-reader-version="1.041" title="版。直すたびに 0.001 上がります">ver. 1.041</span></h1>
                 <p class="reader-subtitle">n 次の方程式は、平面に n 個の答えを持つ</p>
             </header>
             <article class="reader-article prose-block">

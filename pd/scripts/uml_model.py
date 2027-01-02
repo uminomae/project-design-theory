@@ -193,12 +193,13 @@ def collect():
         # アダプタの束ねる約束と、つなぐもの（head の印）。公開のページはその名に、クラスを形にするページならクラスの名に寄せる
         for ad in [r["adapts"]] if r.get("adapts") else []:
             for mem in ad["members"]:
-                ms = re.fullmatch(re.escape(BASE) + r"(?:reader|ai-collab|joushiki)/([a-z0-9-]+)\.html", mem)
+                ms = re.fullmatch(re.escape(BASE) + r"(?:(?:reader|ai-collab|joushiki|(?:cs|as|ks)(?:/reader)?)/([a-z0-9-]+)\.html|(cs|as|ks)/)", mem)
+                aim = (ms.group(1) or ms.group(2)) if ms else ""  # cs/ のような入口は、フォルダーの名で呼ぶ
                 to = mem
-                if ms and ms.group(1) in by_slug and "class" in by_slug[ms.group(1)]:
-                    to = by_slug[ms.group(1)]["class"]["name"]
-                elif ms:
-                    to = "page:" + ms.group(1)
+                if aim in by_slug and "class" in by_slug[aim]:
+                    to = by_slug[aim]["class"]["name"]
+                elif aim:
+                    to = "page:" + aim
                 edges.append({"kind": "adapts", "from": r["slug"], "to": to, "label": ad["hub"], "page": r["slug"],
                               "resolved": to in classes})
         for kind in ("tests", "results"):

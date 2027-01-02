@@ -1,9 +1,10 @@
 // reader-state-figure.js — 「心の状態遷移を描く」のページの動き（2026-12-31）。
+// 開発の区分：② 道具の、画面の動き（docs/state-transition-map.md）。
 // 入れた物語に頼む文を付けたリンクで、claude.ai を開く。返った値（JSON）を受け取り、図の部品（state-figure.js）で描く。
 // 画面には文章を出さず、説明は i の窓（#sf-help）に置く。サイトは何も受け取らない。Claude を呼ぶのは、読む人が claude.ai で送ったときだけ。HTML は pd/scripts/state_figure_markup.py が組む。
-import { check, draw, drawNarrow, hasTouch, missingQuotes } from './state-figure.js';
+import { check, draw, drawNarrow, hasTouch, missingQuotes, tidy } from './state-figure.js';
 import { drawTouch } from './state-figure-touch.js';
-import { toCsv, toCjml } from './state-figure-export.js';
+import { toCsv, toXlsx, toCjml } from './state-figure-export.js';
 
 const $ = (id) => document.getElementById(`sf-${id}`);
 const story = $('story'), zoom = $('zoom'), help = $('help'), small = matchMedia('(max-width: 700px)');
@@ -79,19 +80,20 @@ const parse = (s) => { try { return JSON.parse(s.slice(s.indexOf('{'), s.lastInd
 
 function receive(raw) {
     if (raw.trim() === story.value.trim() || ['prompt', 'prompt-touch'].some((id) => raw.trim().startsWith($(id).textContent.slice(0, 20)))) return say('drawsay', 'まだ、頼む文のままです。Claude の回答をコピーしてください。', true);
-    const d = parse(raw);
+    let d = parse(raw);
     if (!d || typeof d !== 'object') return say('drawsay', '回答を読み取れません。{ から } までをコピーしてください。', true);
     if (d.描けない) return say('drawsay', `Claude の回答：${d.描けない}`, true);
-    const bad = check(d);
+    const tidied = tidy(d), bad = check(d = tidied.d);
     if (bad.length) {
         fixing = FIX(bad);
         main('ask');
         return say('drawsay', `描けません（${bad[0]}）。もう一度「Claude に読ませる」を押すと、直しを頼めます。`, true);
     }
     fixing = null;
-    const text = story.value.trim(), lost = text && !urlOf(text) ? missingQuotes(d, text) : [];
+    const text = story.value.trim(), unseen = !text || urlOf(text), lost = unseen ? [] : missingQuotes(d, text);
     say('asksay', '');
-    say('drawsay', lost.length ? `文章に見つからない引用：「${lost.join('」「')}」` : '', Boolean(lost.length));
+    const quotes = lost.length ? `文章に見つからない引用：「${lost.join('」「')}」` : unseen ? '引用は、元の文章と照らしていません。' : '';
+    say('drawsay', [...tidied.notes, quotes].filter(Boolean).join(' '), Boolean(lost.length));
     $('back').value = '';   // 空にして、案内の字に戻す。次の回答を、そのまま貼れる
     $('asktext').hidden = true;
     main('ask');
@@ -164,6 +166,7 @@ document.addEventListener('click', (event) => { if (!event.target.closest('#sf-m
 menu.addEventListener('keydown', (event) => { if (event.key === 'Escape') { menu.open = false; menu.firstElementChild.focus(); } });
 $('png').addEventListener('click', async () => save(await png(fit(shown)), 'image/png', 'png'));
 $('save').addEventListener('click', () => save(fit(shown), 'image/svg+xml', 'svg'));
+$('xlsx').addEventListener('click', () => save(toXlsx(shown), 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'xlsx'));
 $('csv').addEventListener('click', () => save(toCsv(shown), 'text/csv', 'csv'));
 $('cjml').addEventListener('click', () => save(toCjml(shown), 'application/xml', 'xml'));
 $('reset').addEventListener('click', () => {

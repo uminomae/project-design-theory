@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 公開（2026-11-24 に pjdhiro「公開して」）。sitemap.xml・llms.txt・llms-full.txt に入れた
+  - 英語版 to-james-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex" data-scope="search-out">
     <title>ジェームズに辿り着くまで | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/to-james.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/to-james.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/to-james-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="英語の I と me の違いを文法だと思っていた pjdhiro が、オブジェクト指向・止観・起きがけの乾いた呼吸音の体験で、I と me の合成で生きていることに気づいた一回の気づきを、日記のように書き留めたページ。体験のあとで読んだウィリアム・ジェームズの I と Me（『心理学 短縮版』1892・『心理学原理』1890 第 10 章・「「意識」は存在するか」1904）を、章ごとに足場として添える。">
     <meta property="og:title" content="ジェームズに辿り着くまで">
@@ -93,6 +96,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="to-james.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="to-james-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -109,7 +116,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/to-james/READER-to-james.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>ジェームズに辿り着くまで <span class="reader-version" data-reader-version="1.048" title="版。直すたびに 0.001 上がります">ver. 1.048</span></h1>
+                <h1>ジェームズに辿り着くまで <span class="reader-version" data-reader-version="1.049" title="版。直すたびに 0.001 上がります">ver. 1.049</span></h1>
                 <p class="reader-subtitle">ウォーミーな私の感覚と、乾いた呼吸音</p>
             </header>
             <article class="reader-article prose-block">

@@ -2,7 +2,7 @@
 
 | 段階 | 根拠にした原典の記述（番号と見出し） | 「プロジェクトマネジメント」の受け取られ方（推測） |
 |---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | 見張られ、縛られることに見えるかもしれない |
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 だれかに支配され、操られ、だまされるおそれ</a>（p.27）</li></ul> | 見張られ、縛られることに見えるかもしれない |
 | 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li></ul> | はっきり指示してくれる人の役目、と受け取るかもしれない |
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-eff">18 手順を磨き、効率を上げる</a>（p.38）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-def">23 知性化・合理化・言い逃れ</a>（p.39）</li></ul> | <ul class="cell-list"><li>正しい手順と技法の体系、と受け取るかもしれない</li><li>うまくいかないのは、手順を守らない人のせいに見えるかもしれない</li></ul> |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li></ul> | 進行を管理し、目標に届かせる仕組み、と受け取るかもしれない |

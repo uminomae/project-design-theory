@@ -67,3 +67,58 @@
 - state-loop・psyche-dynamics・creation-definition・creation-definition-five-stages・julia-potential・no-road-ahead・gravity-well・looking-closer・good-self-destruction・fundamental-theorem-of-algebra-analogy・development・beauty・negative-capability・ninja-mind・heart-sutra・peirce-love-abduction・intrinsic-motivation-misreadings・nonaka-complement・theory-frame・lack：互いにリンクするので一度に足した。古い日本語・漢文の引用は原文を残して英語の意味を添えた。julia-potential の動く図は `julia-potential-figure.js` が、html の lang が en のとき英語の字を出す。peirce の「どうしようもなさ」＝helplessness。HOME の探索ログは、英語版のあるページへ行き先と題を合わせた。
 - shape-of-debt・comprehension-debt-term・design・thinking・trust・effectuation・quantum-field-theory・shadow・julia-set・man・euler-unfolded・boundary-objects-ai・kousou-guide・loss-first・psyche-asis-loop・human-information-processing・structural-similarity・survival-trust-signals・protected-holes・falling・unconscious・time・witness-and-code・debt-shapes：互いにリンクするので一度に足した。man の計算の小窓は `pd/src/reader-run.js` が英語の字を出し、euler-unfolded の exp の小窓は man-en から読み込む。euler-unfolded の図 17 枚の字は、枠に入る短い英語にした。time の道元の原文には英訳を添えた。日本語の辞書の用例は、原文の題を残して英語に訳した。
 - state-loop・psyche-asis-loop（2026-12-30 に日本語版へ合わせた）：題のモデル名は訳語の表の形にした。Claude に頼むボタンは、送る文が日本語なので、英語版からは日本語のページのボタンへ送る。「輪」は loop。site-design-patterns の State の図は日本語なので、文で書き、日本語のページの図へ送る。
+- ai-42days-1・ai-42days-2・ai-42days-3：互いにリンクするので一度に足した。流れの図は、図の中の字も英語で描き直した（`ai-42days-flow-*-en.svg`）。共有画像は、日本語版と同じ絵を英語の題で描いた。
+- site-history・site-history-2：棒の図は、字と読み上げの文も英語にした。「読み物と原典の訳のページ」＝pages of readers and of translations of original texts。
+- material-checklist・method-frameworks・creation-framework-patterns・guides-mind・project-pattern-adapter：creation-framework-patterns は日本語版をまだどこからもリンクしないので、英語版も同じにした（`unlinked_pages.py`）。日本の基準・告示の名は、原題に英語の意味を添えた。pjdhiro の言葉は新しい訳が二つある（material-checklist）。段階の表は、英語の表を `mind-state-words.json` に置いた。
+- fear-stages-personality・fear-stages-use・breath-filter・to-james・nonaka-complement-hs：fear-stages-personality の題は、日本語の題（恐れにつなぐ）に合わせ、先に訳してあった別のページの中の呼び名もそろえた。論文の題で日本語だけのものは、原題のまま置いた。
+- zen-circle-hs・julia-potential-hs・requirements-help・business-design-syllabus・design-flow：円相と起業家の問いの動く図は、図の中の字と知らせも英語にした。design-flow の共有画像は、英語の画面の図をそのまま撮った。requirements-help の標準の名は、英語の原題があるものは原題、日本の文書は原題に英語の意味を添えた。
+- emotion・executive-functions・consciousness・intelligence-structure・unsupported-ability-models：段階の表は英語の表を `mind-state-words.json` に置いた（emotion・consciousness）。consciousness の翻訳語の歴史は、日本語の語と読みを残して英語の意味を添えた。
+- reasoning・analogy・hypothesis-thinking：「推測」は本文では conjecture、段階の表の列では inference。「構え」（直前の課題で変わるもの）は mental set、「近い類推・遠い類推」は close・distant analogies。hypothesis-thinking のやり方は、印でなく畳みで置いた。
+- self-realization・thinking-dispositions・soft-skills：森田正馬は Shoma Morita。辞書と古い文献の日本語の引用は、日本語を残して Claude の訳を添えた。「取り繕い」は making oneself look good。
+- project・blind-men-elephant・boundary-objects・subtraction-kinds：段階の表は英語の表を `mind-state-words.json` に置いた（project・blind-men-elephant）。辞書の用例は日本語の見出しを残した。
+- euler-formula・fundamental-theorem-of-algebra・complex-plane：動く図の英語の字は `pd/src/reader-microworlds.js` の `tr(日本語, 英語)` に置いた。「指数の形」は in exponential form。
+- self-stage-circle・shikan・holding：円の図の英語の字は `pd/reader/self-stage-circle-en.json`。止観は shikan (stopping and seeing)、抱持は holding。shikan と holding のやり方は、印でなく畳みで置いた。
+- society-stages・self-other-boundary・negotiation：self-other-boundary の pjdhiro の図（画像）は日本語のまま置き、題と、本文が触れる四つの組み合わせを英語で添えた。
+- requirements-definition・what-is-service-design-12・service12-lib：行政の文書の名は日本語の題に英語の訳を添えた。service12-lib の部品の英語は `pjdhiro-service12-lib-en.json`（`service12_lib_markup.py` が読む）。
+- debt・cognitive-surrender：負債の図の英語の字は `cd-debt-figure.js`・`cd-debt-3d.js` の `tr(日本語, 英語)`。債務者は debtor、債権者は creditor。クラス図の目印（`#fig-debt-definition`）へのリンクは、英語版に図が無いので日本語版のまま。
+- situation-analysis・project-tdd・psychological-well-being：project-tdd の「入口の言葉」は entrance。psychological-well-being の面の名は原典の語（positive relations with others など）。
+- anshin・leadership-names・acceptance-names：安心は本文で *anshin*、山岸の語は assurance (*anshin*)。辞書と報告書の引用は日本語の題を残して Claude の訳を添えた。
+- personality・angle-rotation：性格は personality、パーソナリティ障害の区分の名は DSM-5・ICD-11 の英語。動く図（angle-add・angle-faces）の字も英語。
+- plan・project-pattern-facade：ファサードの図 5 枚は `pd/assets/img/project-pattern-facade-<名>-en.svg`（日本語の svg を直したら、英語の svg も直す）。見立て＝conjecture、付箋＝sticky note。service12-lib の英語の JSON のリンクは、行き先の英語版ができた時に、組み直すと自分で英語版へ向く。
+- orthogonal-axis-tools・what-is-project-design：ページへのリンクの字は h1 に合わせる（head の題は検索向けで長いことがある）。プロジェクトデザインの定義は conceiving, designing and, while moving forward, remaking。
+- capacity-after-ai・state-loop-cases：二つの物語の図は `build-state-core-svg.py` が `state-core-en.json` から英語の 4 枚も描く（`--check` も同じ）。取り繕う＝dressed up、脆弱性の穴＝hole。能動は図と表で Doing（ほかのページの図の Active とは違う。まだそろえていない）。
+- falling-names・holding-names・naive-tdd：三つの Falling の名は仮の名。「〜になってしまう」は one ends up in、抱持は holding（*hōji*）。
+- leadership-guide・holding-guide・tdd-guide・psyche-asis-guide：目次のページの題は「Contents: …」か「…: Contents」（日本語の題の順のまま）。章へのリンクの字は、章の見出しの字を引くか、中身を一言で書く。
+- judgment-ai-era・middle-voice：中動態は the middle voice。文法の例文（梵語・ギリシャ語）は原文を残し、意味を英語で添えた。
+- mind-in-thinking・consciousness-hypothesis：仮説の図 8 枚は pjdhiro の図の画像で、題だけを英語で添えた。「私」と「我」はどちらも the I になるので、(私)・(我) を添えて分けた。「場」は、この二枚では place。
+- defense-mechanisms・forgiveness-salvation：防衛は defense、「心の守り」は the mind's protection、弱り＝frailty、赦しにつまずく＝stumble at。赦しの原典の引用は英語の原文か公刊の英訳、親鸞と日蓮は原文のつづりを残した。
+- love-driven-dev ほか 15 枚（2027-01-01 の見直し）：親は、章の本文を子のページへ移した今の日本語版と同じ形にした。子へ移った章の古い目印は、移った先の英語版へ送る。公開していた前の英語版にだけあった章（防衛の章など）は、移った先の英語版で読める。gravity-love と three-and-seven の共有画像は日本語のまま。
+- nondual：題は What Is *Funi* (Nonduality)?。「不二」は funi のまま、「非二元」は nonduality。原典の引用は日本語の原文を残し、英訳を添えた。
+- knowledge-map・shelf-self・shelf-situation-analysis・shelf-number：目次の題は Contents: … の形。shelf-number は HOME では棚の見出しからつなぐ。
+- shelf-project-patterns・shelf-ai-society・shelf-translations：ほかの棚への一覧のうち、英語版の無い棚は日本語版へ張った。英語版ができたら張り直す。
+- guide-essence・guide-icb4・guide-charter・guide-pm2・guide-praxis・guide-da・guide-ds120・project-guides：手引きの用語（way of working など）は、その手引きの英語の用語。日本の手引き二つの題は日本語のまま置き、英訳を添えた。
+- mind-state-words：言葉の表は、英語版の表のある言葉だけを、英語のつづりの順で並べられる（道具は stage_table_markup.py の MIND-STATE-SUMMARY-EN）。英語版のページが増えると、組み直しで増える。畳みの目印（#msw-word-…）は日本語版と同じ。
+- design-rules・design-words・what-to-use-when：言葉の使い分けの表は design-words-en.json から組む（印は DESIGN-WORDS-EN）。デザイン方法論・デザイン論・デザイン理論は、dezain hōhōron・dezain-ron・dezain riron の読みを添えて分けた。
+- kaken-map・site-evaluation・uml-overview：図と一覧の字は、kaken は科研費の公の英語の区分名、UML 全体図は src/content/uml-overview-en.json。英語の一語は箱の中で割らず、字を小さくして置く。共有画像は英語の図の画面から作った。
+- witness・anxiety・state-loop-guide：目撃者＝the witness（サンスクリットの sākṣin の訳語として）。不安のページの「守り」は protection、「防衛」は defense。森田の引用は日本語の原文から Claude が訳した。
+- about・ai-10x-2027・service-design-12：HOME の「このサイトについて」のカード二枚も英語版へつないだ。サービス設計12箇条の条の名は what-is-service-design-12-en にそろえる。
+- emerging-abilities・production-apparatus：日本の答申・報告書の名は、日本語の題に英訳を角括弧で添えた。production-apparatus の「束」は bundle。
+- test-driven-development・emotion-history：シラバス・ベックの文は英語の原文。和田卓人の訳と解説は日本語の題のまま英訳を添えた。確かめられない三つの引用は引用符を外した（ベックの「再発見」、リッテルとウェバーの対の語、ジェームズとマラニョンの短い句）。
+- kousou・project-management：「構想」は働きを kōsō (conceiving)、できた考えを conception と訳す。辞書の語釈は日本語の題に読みを添えて英訳した。P2M の定義は Claude の訳と記した。
+- just-feeling・self-acceptance・inseparable-abilities：ただ感じる＝just feeling、現場力＝on-site capability (genba-ryoku)。念処経の一句は英訳を確かめられず間接の文にした。西田の引用は Claude の訳と記した。
+- love-history・love-adapter：歎異抄・愛語は日本語の原文を併記し、英訳は Claude の訳。孟子はレッグ訳、聖書・プラトン・スピノザなどは本文に記した英訳。「Love」と「愛」の使い分けは日本語版の分け方に合わせた。
+- ai-ojt：七つの手順の図（定義の図）は英語版に置かず、日本語版の図へ案内する。流れの図と輪の図は、組み立ての道具が日本語の図で上書きするので、印を外して英語の図を直に置いた。共有画像は英語の字で作り直した。
+- ai-use-2months：アプリの画面の画像は日本語のまま（アプリが日本語版だけのため。札に in Japanese）。『葬送のフリーレン』の台詞は日本語の題と出典を残し、英訳は Claude の訳。
+- life-drivers：日本語で約 15 万字の長いページ。原典の引用は本文に記した英語の原文・公刊の英訳。英訳が確かめられないものは Claude の訳と記した。題は「What Is a Driving Source? …」。
+- acceptance・ai-society：受容の定義の図は英語版に置かない。英語の原文が確かめられない引用は引用符を外した。
+- attention・shelf-love：「意」は intent（consciousness-hypothesis-en と同じ）。attendere の原義など、英語の原文が確かめられない引用は引用符を外した。Love と駆動源の目次は、HOME の棚の題から英語版へ送る。
+- judgment・listening-mind：カントの引用は、独語の原文に英訳を添えた。やり方の手順は shikan-en・holding-en・self-other-boundary-en と同じ文にそろえた。「溶け込んで、抱持する共感」は “empathy that melts in and holds”。
+- decision-making：日本語で約 11 万字。英語の原文の下にあった日本語訳の行（訳：）は、英語版では要らないので外した。ダーウィンとサイモンの短い引用のうち、英語の原文が確かめられないものは引用符を外した。
+- comprehension-debt：原典に英語の原文があるものは原文を引いた。日本の法令・判決・報告は、日本語の原文に Claude の訳を添えた。共有画像は英語の絵（comprehension-debt-en.png）。
+- glossary・shelf-mind・shelf-org：目次三枚は日本語版と行ごとにそろえた。HOME の棚の題から英語版へ送る。用語集は、英語版の無い語だけ日本語版へ送る。
+- metacognition：英語の引用に付く日本語訳の行（訳：）は、英語の言い直しになるので外し、日本語版には訳があると一文で書いた。
+- empathy-names・empathy-holding・empathy-holding-howto・empathy-guide：名の英語は “empathy that melts in and holds”。定義文は listening-mind-en と同じ文にした。property の「持つ」は、抱持の holding と紛れないよう contents とした。HOME の棚の題も同じ名にそろえた。
+- project-pattern-state-howto：図二枚（state-touch-ryouriten-en.svg・-narrow-en.svg）を作った。図と本文の物語の言葉は、日本語の正本にある引用を Claude が訳した。「動かせない」は文脈で cannot be moved と cannot be brought about に分けた。
+- empathy：日本語で約 16 万字。原典の英語の引用は原文、仏語・独語は原文に Claude の英訳を添えた。本文の言い換えの段は趣旨の文のままにし、原文は「鍵の文」の表に置いた。
+- competency-frameworks：探した語は「English (日本語)」の形で、数と順は正本のまま。社会人基礎力の 12 の名は、公の英訳を確かめられず Claude の訳（章の頭に一文で断った）。表の根拠の引用は、リンク先の英語版にある文をそのまま引き、無いものは日本語から訳した。
+- cs の三枚（wave-vortex・research-history・creative-drivers）：正本は cs/evidence/themes/ の READER-<名>-en.md、組むのは `python3 cs/scripts/build-reader-th.py`（pd の en-editions.py は使わない）。五段階の定義の表は、公開中の five-stages-en と同じ文にした。

@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルはテンプレート。生成物 reader/creative-drivers-en.html を直接編集しないでください。
+  正本:   evidence/themes/TH-003-creative-drivers/READER-creative-drivers-en.md
+  再生成: python3 scripts/build-reader-th.py
+  手順:   reader/README.md
+
+  デザイン制約:
+  - cs の VI を継承する。背景はメインサイトと同じ Three.js シーン
+    （src/graphics-entry.js createEmbeddedGraphic、?graphic= で 忍/意 切替・既定 i）
+  - WebGL 不可・prefers-reduced-motion 時は radial-gradient の cosmic ambient にフォールバック
+  - カラーは src/styles/tokens.css の CSS 変数経由。生 rgba(数値) 直書き禁止
+  - ページ固有 semantic 色（--green/--amber）は dashboard.html の page-local palette を踏襲
+-->
+<html lang="en" data-site-bar-site="creation" data-site-bar-theme="dark" data-page-toc="article.reader-article">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="pd-knowledge-place" content="src">
+<meta name="pd-knowledge-authorship" content="pjdhiro-view">
+<meta name="pd-knowledge-type" content="own-lib">
+<meta name="pd-dita-type" content="pdInquiry">
+<meta name="pd-dita-note" content="読む：pdInquiry: “1. The question, and the current view” raises the question, “2. The psychological, thinking and sensing aspects” looks at theories aspect by aspect, and “3. What has not yet been discussed” places the open questions. reference: the table in chapter 2 that lines up theories. Inner topic: that table is an inner reference">
+<title>What Drives Creation? (under construction) | Exploring Creation</title>
+<link rel="canonical" href="https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers-en.html">
+<link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html">
+<link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers-en.html">
+<meta name="description" content="What moves creation to happen? After the form that the five stages of “Exploring Creation” describe, this reader looks at the driving source of creation from the inner side of a person, in the aspects of psychology, thinking and sensing. Under construction.">
+<meta property="og:title" content="What Drives Creation? (under construction)">
+<meta property="og:description" content="What moves creation to happen? After the form that the five stages of “Exploring Creation” describe, this reader looks at the driving source of creation from the inner side of a person, in the aspects of psychology, thinking and sensing. Under construction.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers-en.html">
+<meta property="og:site_name" content="Exploring Creation">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="article:modified_time" content="2026-12-29">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="What Drives Creation? (under construction)">
+<meta name="twitter:description" content="What moves creation to happen? After the form that the five stages of “Exploring Creation” describe, this reader looks at the driving source of creation from the inner side of a person, in the aspects of psychology, thinking and sensing. Under construction.">
+<meta name="robots" content="noindex">
+<meta name="pd-page-status" content="draft">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Exploring Creation",
+          "item": "https://uminomae.github.io/project-design-theory/cs/?lang=en"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What Drives Creation? (under construction)",
+          "item": "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers-en.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "What Drives Creation? (under construction)",
+      "description": "What moves creation to happen? After the form that the five stages of “Exploring Creation” describe, this reader looks at the driving source of creation from the inner side of a person, in the aspects of psychology, thinking and sensing. Under construction.",
+      "url": "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers-en.html",
+      "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers-en.html",
+      "inLanguage": "en",
+      "creativeWorkStatus": "Draft",
+      "dateModified": "2026-12-29",
+      "author": {
+        "@type": "Person",
+        "name": "Claude",
+        "description": "Anthropic's AI. Responsible for the text and the translation"
+      },
+      "contributor": {
+        "@type": "Person",
+        "name": "pjdhiro",
+        "description": "Raised the question. The views written with attribution (translated by Claude)"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Exploring Creation",
+        "url": "https://uminomae.github.io/project-design-theory/cs/?lang=en"
+      },
+      "isBasedOn": "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html",
+      "datePublished": "2026-12-29"
+    }
+  ]
+}
+</script>
+
+<!-- Analytics (dashboard.html と同一の localhost ガード付きスニペット) -->
+<script>
+  if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-X5WQCB3JYT');
+  }
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../src/styles/tokens.css">
+<link rel="stylesheet" href="../../src/styles/page-top.css">
+
+<!-- Vendor modules (index.html と同一バージョン) -->
+<script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.183.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.183.0/examples/jsm/"
+    }
+  }
+</script>
+
+<style>
+  /* creation-space design-system aligned palette (cosmic blue).
+     dashboard.html と同じく、page-local var を design-system token に
+     remap してメインサイトの雰囲気を継承する。 */
+  :root{
+    --bg:var(--ds-color-bg-body);                 /* #050508 深い暗背景 */
+    --panel:var(--cs-surface-2);                  /* card/panel 面 */
+    --panel2:var(--cs-surface-3);                 /* 一段手前の面 */
+    --ink:rgb(var(--ds-color-highlight));
+    --muted:rgb(var(--ds-color-sub-text));
+    --faint:rgba(var(--ds-color-sub-text),.55);
+    --line:rgba(var(--ds-color-accent),.14);
+    --accent:rgb(var(--ds-color-accent));
+    --link:rgb(var(--ds-color-link));
+    /* page-local semantic status (dashboard.html の cool-harmonized palette を踏襲) */
+    --green:#5cc2a3; --amber:#e0ad4e;
+    --radius:var(--ds-radius-lg);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;color:var(--ink);
+    font-family:var(--cs-font-sans-ui);
+    line-height:1.85;padding:calc(1.5rem + 3.5rem + 14px) 18px 70px;
+    /* cosmic ambient (DESIGN.md §1): radial-gradient は Three.js 背景の
+       フォールバック（WebGL 不可・reduced-motion・ロード失敗時）。
+       WebGL 成功時は #canvas-container が手前に重なる。 */
+    background:
+      radial-gradient(1100px 760px at 18% -8%, rgba(var(--ds-color-accent),.10), transparent 60%),
+      radial-gradient(1000px 720px at 100% 4%, rgba(var(--ds-color-accent),.07), transparent 55%),
+      var(--bg);
+    background-attachment:fixed;}
+
+  /* Three.js 背景（index.html #canvas-container と同役）。
+     可読性は読書カラムのガラス面が担う（シーンは減光しない）。 */
+  #canvas-container{position:fixed;inset:0;z-index:var(--cs-z-base);pointer-events:none;}
+  #canvas-container canvas{display:block;width:100%;height:100%;}
+
+  /* 読書カラム: シーンの上に敷くガラス面（可読性のためのスクリム） */
+  .wrap{max-width:860px;margin:0 auto;position:relative;z-index:var(--cs-z-content);
+    background:var(--cs-surface-2);
+    border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px clamp(16px,4vw,36px) 40px;
+    backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);}
+
+  /* 草稿バナー */
+  .draft-banner{background:rgba(var(--ds-color-accent),.08);
+    border:1px solid var(--line);border-left:4px solid var(--amber);
+    border-radius:var(--radius);padding:12px 16px;margin:0 0 26px;
+    font-size:13.5px;color:var(--muted);}
+  .draft-banner b{color:var(--ink);}
+
+  /* hero */
+  .reader-hero h1{font-family:var(--ds-font-serif-display);font-size:clamp(1.4rem,4vw,2rem);
+    margin:0 0 8px;font-weight:500;letter-spacing:var(--ds-letter-ui-tight);color:rgb(var(--ds-color-heading));}
+  .reader-subtitle{color:var(--muted);font-size:15px;margin:0 0 10px;}
+  .reader-meta{font-size:12.5px;color:var(--faint);margin:0 0 8px;}
+  .reader-meta a{color:var(--link);text-decoration:none;}
+  .reader-meta a:hover{text-decoration:underline;}
+
+  /* 信頼度バッジ（実証済み [P] / 解釈 [M] / 推測 [S]） */
+  .badge-p,.badge-m,.badge-s{font-size:.82em;font-weight:700;
+    padding:1px 8px;border-radius:20px;white-space:nowrap;}
+  .badge-p{background:rgba(var(--ds-color-accent),.0);color:var(--green);border:1px solid var(--green);}
+  .badge-m{background:rgba(var(--ds-color-link),.18);color:var(--link);border:1px solid rgba(var(--ds-color-link),.35);}
+  .badge-s{background:rgba(var(--ds-color-accent),.0);color:var(--amber);border:1px solid var(--amber);}
+
+  /* article body */
+  .reader-article{margin-top:30px;font-size:15.5px;}
+  .reader-article p{margin:0 0 1.1em;}
+  .reader-heading{font-family:var(--ds-font-serif-display);font-weight:500;
+    color:rgb(var(--ds-color-heading));letter-spacing:var(--ds-letter-ui-tight);
+    border-bottom:1px solid var(--line);padding-bottom:.3em;}
+  h2.reader-heading{font-size:1.35rem;margin:2.2em 0 .8em;}
+  h3.reader-heading{font-size:1.1rem;margin:1.8em 0 .6em;border-bottom:none;}
+  .reader-article a{color:var(--link);}
+  .reader-article code{font-family:var(--cs-font-mono-system);font-size:.9em;
+    background:var(--cs-md-inline-code-bg);color:var(--cs-md-inline-code);
+    padding:.1em .35em;border-radius:var(--ds-radius-sm);}
+  .reader-article strong{color:var(--cs-md-strong);}
+  .reader-article em{color:var(--cs-md-em);}
+  .reader-article hr{border:none;border-top:1px solid var(--line);margin:2em 0;}
+
+  /* card panel（表・引用を面に載せる） */
+  .reader-card{background:var(--panel);border:1px solid var(--line);
+    border-radius:var(--radius);}
+  .reader-table{padding:6px 14px;margin:0 0 1.3em;overflow-x:auto;}
+  .reader-table table{border-collapse:collapse;width:100%;font-size:.94em;}
+  .reader-table th{color:var(--cs-md-table-head-text);background:var(--cs-md-table-head-bg);
+    text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);}
+  .reader-table td{color:var(--cs-md-table-cell-text);padding:8px 10px;
+    border-bottom:1px solid var(--line);}
+  .reader-table tr:last-child td{border-bottom:none;}
+  blockquote.reader-callout{margin:0 0 1.3em;padding:12px 18px;
+    border-left:4px solid rgba(var(--ds-color-accent),.45);
+    color:var(--cs-md-quote);font-size:.97em;}
+  blockquote.reader-callout p:last-child{margin-bottom:0;}
+
+  /* アコーディオン補足（「くわしく」畳み。本文=本筋 / 畳み=深掘り の3レベル分離） */
+  details.reader-fold{background:var(--cs-surface-1);border:1px solid var(--line);
+    border-radius:var(--radius);margin:0 0 1.3em;padding:0;}
+  details.reader-fold summary{cursor:pointer;padding:10px 16px;
+    font-size:.93em;font-weight:700;color:var(--link);
+    list-style-position:inside;}
+  details.reader-fold summary:hover{color:var(--ink);}
+  details.reader-fold[open] summary{border-bottom:1px solid var(--line);}
+  details.reader-fold .fold-body{padding:12px 18px 4px;font-size:.95em;color:var(--muted);}
+  details.reader-fold .fold-body p{margin:0 0 .9em;}
+  details.reader-fold .fold-body strong{color:var(--ink);}
+
+  /* 理解度チェック（埋め込みクイズ = speed regulator）。答えは畳んで隠す */
+  details.reader-quiz{background:var(--cs-surface-2);border:1px solid var(--cs-accent-line, var(--line));
+    border-left:3px solid var(--link);border-radius:var(--radius);margin:1.4em 0;padding:0;}
+  details.reader-quiz summary{cursor:pointer;padding:11px 16px;
+    font-size:.95em;font-weight:700;color:var(--ink);list-style-position:inside;}
+  details.reader-quiz summary::before{content:"Check  ";font-size:.8em;font-weight:700;
+    color:var(--link);letter-spacing:var(--ds-letter-ui-wide);}
+  details.reader-quiz summary:hover{color:var(--link);}
+  details.reader-quiz[open] summary{border-bottom:1px solid var(--line);}
+  details.reader-quiz .quiz-body{padding:12px 18px 4px;font-size:.95em;color:var(--muted);}
+  details.reader-quiz .quiz-body p{margin:0 0 .9em;}
+  details.reader-quiz .quiz-body strong{color:var(--ink);}
+  details.reader-quiz .quiz-a{color:var(--link);font-weight:700;}
+
+  /* 目次 */
+  .reader-toc{padding:14px 20px;margin:1.6em 0;}
+  .reader-toc-title{font-weight:700;font-size:.92em;color:var(--muted);
+    letter-spacing:var(--ds-letter-ui-wide);margin:0 0 6px;}
+  .reader-toc ol{margin:0;padding-left:1.3em;font-size:.94em;}
+  .reader-toc li{margin:.25em 0;}
+  .reader-toc a{color:var(--link);text-decoration:none;}
+  .reader-toc a:hover{text-decoration:underline;}
+
+  /* 出典脚注: 本文の [n] 上付きリンクと末尾の出典リストを結ぶ */
+  sup.refnote{font-size:.72em;line-height:0;scroll-margin-top:24px;}
+  sup.refnote a{color:var(--link);text-decoration:none;padding:0 1px;font-weight:700;}
+  sup.refnote a:hover{text-decoration:underline;}
+  ol.refs{margin:0;padding:12px 16px 12px 2.6em;font-size:.9em;color:var(--muted);}
+  ol.refs li{margin:.55em 0;line-height:1.75;scroll-margin-top:24px;
+    padding:2px 6px;border-radius:var(--ds-radius-sm);}
+  ol.refs li:target{background:rgba(var(--ds-color-accent),.12);}
+  ol.refs em{color:var(--cs-md-em);}
+  ol.refs .backref{text-decoration:none;margin-left:.35em;}
+
+  footer{margin-top:44px;font-size:12px;color:var(--faint);
+    border-top:1px solid var(--line);padding-top:14px;}
+  footer a{color:var(--link);text-decoration:none;}
+  footer a:hover{text-decoration:underline;}
+  @media (max-width:768px){body{padding-top:calc(1rem + 3.5rem + 12px);}}
+</style>
+<!-- 右上の頭の部品（探す・Claude に質問する・☰・JA/EN）と右の目次。pd/src/site-bar.js・page-toc.js・DESIGN-RULES §17a・2026-12-18 -->
+<link rel="stylesheet" href="../../src/styles/site-bar-shell.css" data-site-bar-style="site-bar-shell">
+<link rel="stylesheet" href="../../src/styles/site-bar.css" data-site-bar-style="site-bar">
+<script type="module" src="../../src/site-bar.js"></script>
+<link rel="stylesheet" href="../../src/styles/uml-figure.css">
+</head>
+<body>
+<div id="canvas-container" aria-hidden="true"></div>
+<script type="module">
+  // メインサイトの Three.js 背景を埋め込む（?graphic=sinobi|i で切替、既定 i=意）。
+  // 失敗時は何もしない（body の radial-gradient がそのまま背景になる）。
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    import('../src/graphics-entry.js')
+      .then(function (mod) {
+        var mode = new URLSearchParams(window.location.search).get('graphic') || 'i';
+        return mod.createEmbeddedGraphic({
+          container: '#canvas-container',
+          graphicMode: mode
+        });
+      })
+      .catch(function (err) {
+        console.warn('[reader] WebGL background disabled:', err);
+      });
+  }
+</script>
+<div class="wrap">
+  <!-- 頭の注意書き：四行と注記の決まりは docs/rules/writing.md §6-8。中身は正本の front matter の banner -->
+  <div class="draft-banner">
+    <b>This article is researched, judged and written by an AI (Claude; no record of the model), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-29<br>
+    Last review: none yet for this English edition.<br>
+    Status: 🚧 <b>Under construction</b>.<br>
+    Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/themes/TH-003-creative-drivers/READER-creative-drivers-en.md">the English manuscript on GitHub</a><br>
+    Note: The psychological aspect sets theories of countertransference and empathy (Heimann, Rogers, and Decety and Jackson) beside two theories, by Winnicott and by Riso and Hudson. <b>Translated by Claude on 2026-12-29 from the Japanese version last updated on 2026-12-29.</b> The original is <a href="creative-drivers.html" hreflang="ja" lang="ja">in Japanese</a>.
+  </div>
+
+  <header class="reader-hero">
+    <h1>What Drives Creation?</h1>
+    <p class="reader-subtitle">A reader that looks at what moves creation, from the aspects of psychology, thinking and sensing (under construction)</p>
+    <p class="reader-meta">
+      <a href="./creative-drivers.html" hreflang="ja" lang="ja">日本語</a> ・ <a href="../index.html?lang=en">Exploring Creation</a>
+    </p>
+  </header>
+
+  <article class="reader-article">
+<p>“<a href="../?lang=en">Exploring Creation</a>” describes creation in five stages: field → wave → edge → vortex → bundle. The five stages describe what form and process things follow when they come into being.</p>
+<p>As the next question, this page looks at what moves creation (the driving source of creation).</p>
+<ul>
+<li><strong>Question</strong>: what moves creation to happen?</li>
+<li><strong>Current view</strong>: for now, among the driving sources, only the non-material aspects of a person’s inner side are looked at: psychology, thinking and sensing. The three are seen as one set that is hard to separate, like yin and yang.</li>
+<li><strong>Where it stands now</strong>: in the thinking aspect, what moves a new idea has been described from a different side by each theory: doubt, difficulty, surprise, play without purpose, the sense of beauty, and being drawn to an idea. The sensing aspect is looked at by Kesson-Driven Thinking, from a sense of something being off. In the psychological aspect are placed a paper by Winnicott, who described how the need to communicate and the need not to be found live side by side, and the description of a type in the Enneagram, which places the same two motives inside the wish to find oneself; theories of countertransference and empathy, which take in the other person’s feelings, are set beside them.</li>
+</ul>
+
+<h2 class="reader-heading" id="1-the-question-and-the-current-view">1. The question, and the current view</h2>
+<p><a id="cd-question"></a>This chapter places why the driving source is asked about, and how far it is being looked at now.</p>
+<h3 class="reader-heading" id="after-the-form-asking-about-the-driving-source">After the form, asking about the driving source</h3>
+<p>The five stages describe the form of creation. But even when the form is understood, what is moving that form is not. On what to explore next after Exploring Creation, pjdhiro speaks as follows.</p>
+<blockquote class="reader-card reader-callout">
+<p><strong>pjdhiro's view (translated by Claude):</strong> The next exploration after “What Is Creation” is the driving source. It may be Love. That is because Love-Driven Development takes into its range something general that can be applied to creation projects of every kind, such as one’s life and self-renewal.</p>
+</blockquote>
+<p>The reader “<a href="https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a>” is searching for what it is that moves people and projects (the driving source). A project can also be called one form of the process of creation, though the two are usually treated as separate things. So this page follows the driving source of creation from the side of Exploring Creation, and will be connected with the reader on Love-Driven Development later. The conjecture that the driving source may be what pjdhiro wants to call Love is kept as a conjecture until then.</p>
+<h3 class="reader-heading" id="for-now-only-the-inner-side-of-a-person-is-looked-at">For now, only the inner side of a person is looked at</h3>
+<p>The driving source is not necessarily only inside a person. There is also the question on the side of matter: in physics, chemistry and biology, what works in the direction of new things being born? This page does not look at that for now. What it looks at is only the non-material aspects of a person’s inner side: psychology, thinking and sensing.</p>
+<p>This page writes about the three as separate aspects. On writing them separately, pjdhiro sees it this way.</p>
+<blockquote class="reader-card reader-callout">
+<p><strong>pjdhiro's view (translated by Claude):</strong> I think sensing, psychology and thinking come as a set, a ☯️, so they are hard to separate.</p>
+</blockquote>
+<p>They are written separately to make them easier to read. The three aspects are set side by side as one movement seen from different sides. Difficulty, for example, belongs to all of them. Peirce wrote that doubt is an uneasy and dissatisfied state, and that its irritation gives rise to inquiry. Dewey called the first step in a line of thought “a felt difficulty”. Read in this way, one difficulty is felt, makes the mind uneasy, and sets thinking going. This reading is Claude’s; the two do not write it that way.</p>
+<details><summary>Sources</summary>
+
+<p>Sources: Peirce (1877) "The Fixation of Belief", <em>Popular Science Monthly</em> 12:1–15 (full text checked in <a href="https://archive.org/details/chanceloveandlog00peiruoft">the reprint in Cohen (ed.), <em>Chance, Love, and Logic</em> (1923) (Internet Archive)</a>, pp.15–16). Dewey (1910) <em>How We Think</em>. D.C. Heath (full text checked in <a href="https://archive.org/details/howwethink00deweiala">the scan of the University of California Libraries copy (Internet Archive)</a>, p.72). Both carry over what was checked against the full text for the reader “<a href="https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking-en.html#ht-dewey">What Is Hypothesis Thinking?</a>”.</p>
+</details>
+
+<h2 class="reader-heading" id="2-the-psychological-thinking-and-sensing-aspects">2. The psychological, thinking and sensing aspects</h2>
+<p><a id="cd-aspects"></a>This chapter looks at the three aspects in order. As seen in the chapter above, the three are one set that is hard to separate. The difference between the sections is a difference in the side from which the same movement is seen.</p>
+<h3 class="reader-heading" id="the-psychological-aspect-wanting-to-communicate-and-not-wanting-to-be-found-live-side-by-side">The psychological aspect: wanting to communicate and not wanting to be found live side by side</h3>
+<p><a id="cd-psychology"></a>What turns people who create toward creating? In this aspect are placed theories that see creation from motives, personality, the unconscious and play. For now it holds a paper by Winnicott, the description of a type in the Enneagram, and theories of countertransference and empathy. Other theories are under construction.</p>
+<p>The psychoanalyst D. W. Winnicott, in his paper “Communicating and Not Communicating Leading to a Study of Certain Opposites” (read as lectures in 1962–63, and included in a collection of his papers in 1965), writes about artists as follows. In artists of every kind one can detect a dilemma that comes from two trends existing side by side. One is the urgent need to communicate. The other is the still more urgent need not to be found. This may be why, he goes on, one cannot conceive of an artist coming to the end of the task that occupies their whole nature.</p>
+<p>Behind this paper is an experience of Winnicott’s own. He writes that while preparing the paper he came, to his surprise, to staking a claim to “the right not to communicate”. It was, he writes, a protest from the core of himself against the fantasy of being infinitely exploited.</p>
+<details><summary>Note — how certain this theory is</summary>
+
+<p>This paper by Winnicott was written from clinical observation and his own experience; it was not confirmed by surveys or experiments. Within the range searched for this page, no empirical study was found that directly tests the need to communicate and the need not to be found living side by side. Close to it there is a diary study showing that people more disposed to autonomy are more strongly motivated to choose time alone for themselves and enjoy it (Nguyen et al., 2022). That study cites a different paper by Winnicott, “The Capacity to Be Alone” (1958), and does not test the core that does not communicate.</p>
+</details>
+
+<p>Reading of these two living side by side, pjdhiro asked whether this corresponds to the edge in the five stages of Exploring Creation.</p>
+<blockquote class="reader-card reader-callout">
+<p><strong>pjdhiro's question (translated by Claude):</strong> Aren’t “communication” and “self-concealment” the edge?</p>
+</blockquote>
+<p>The edge is the border where different things meet and collide. When Winnicott’s paper and the structure of the edge are set side by side, there are places where they are similar and places where they are not.</p>
+<p>They are similar in three places. First, the two needs stay inside one person while facing in different directions, and keep the person at work while still colliding. Second, Winnicott writes that between the two extremes, explicit communication and silent communication, there is an intermediate area that leads from play to cultural experience. It is not a line but an area with width. Third, he writes that both extremes remain, each keeping its place. This also resembles the vortex, which happens almost at the same time as the edge (the two remain distinguishable, yet it is as if they were one).</p>
+<p>There are also places where they are not similar. The center of the paper is protecting the core that communicates with no one. Winnicott writes that even a healthy person has a core that never communicates, and he called communication that reaches that core and alters it “the sin against the self”. The edge goes forward without setting unpleasant things outside, containing them too. In placing the core outside the collision, the paper faces a different direction from the edge. He also writes that communication sometimes arises naturally out of silence, without passing through collision.</p>
+<p>There is a difference in words, too. In the original, “hiding” appears as a defense when the core is threatened. The healthy side is written as not being found and not communicating. How it resembles the edge changes according to which of these “self-concealment” points to.</p>
+<p>Setting them side by side in this way is Claude’s conjecture; Winnicott is not writing about the five stages.</p>
+<p><a id="cd-self-search"></a>The same two motives also appear in the description of a type in the Enneagram. In their book of 1996, Riso and Hudson quote this dilemma of the artist, as Winnicott’s words, at the head of the chapter on the type that lives toward art and beauty (Type Four). They then write that communicating oneself and hiding oneself are two motives for creating that anyone can have, but that they apply to this type in particular. The people of this type, as they describe them, are searching for who they are, and in a way of living turned toward art and beauty they hope to find who they are and what about themselves matters.</p>
+<p>Reading this description, pjdhiro sees it as follows.</p>
+<blockquote class="reader-card reader-callout">
+<p><strong>pjdhiro's view (translated by Claude):</strong> An important point, in the sense that this opposition gives rise to a vortex</p>
+</blockquote>
+<p>Riso and Hudson describe other tugs between two needs facing in different directions in the same type. They write that the need to be aware of oneself in order to find oneself, and the need to go beyond that awareness so as not to be shut up in self-consciousness, are always in tension, and that this tension can be resolved in creativity. They write that in the moment of inspiration these people are, paradoxically, both most themselves and most liberated from themselves. There is also this tension: if they express everything they feel, they risk exposing something shameful, and if they do not, they are caught in endless self-absorption.</p>
+<p>A vortex is two things coming together as if they were one, while remaining distinguishable. The way the moment of inspiration is described, as most oneself and most liberated from oneself, looks similar to the form of the vortex, where two things come together as if one while still being told apart. The same book also writes that when a person withdraws from the tension and turns inward, creation comes to happen only in the imagination. Going out into the act of making, while holding the opposition without removing it, may correspond to the condition under which a vortex turns. Setting them side by side in this way is Claude’s conjecture; Riso and Hudson are not writing about the five stages.</p>
+<p>Reading this way of describing the moment of inspiration, pjdhiro sees it as follows.</p>
+<blockquote class="reader-card reader-callout">
+<p><strong>pjdhiro's view (translated by Claude):</strong> This nonduality is important. Like a dissipative structure, where I want to call the vortex simultaneous with the edge; like ☯️</p>
+</blockquote>
+<p>The five stages of “Exploring Creation” describe the vortex as two that remain distinguishable, yet as if they were one, and also say that edge and vortex happen almost at the same time (<a href="five-stages-en.html#vortex-渦">the definition of the five stages</a>). In Riso and Hudson’s way of writing, being oneself and being liberated from oneself stand side by side, with neither erased. They do not lean to either one, writing neither that one forgets oneself nor that one asserts oneself to the end. The same passage also writes that in the moment of creation people make full use of their emotions without being swallowed by them. And it closes by saying that only by learning not to search for themselves do they find themselves, and renew themselves. The two that collide and their coming together can be read as written not one after the other but laid over each other in a single time, the moment of inspiration. This reading is Claude’s conjecture.</p>
+<p><a id="cd-countertransference"></a>Reading this passage, pjdhiro sees it as follows.</p>
+<blockquote class="reader-card reader-callout">
+<p><strong>pjdhiro's view (translated by Claude):</strong> This is similar to making use of countertransference, isn’t it. Things like “as if”, the need for a boundary between self and other, the empathy that therapy needs: I expect that paradoxical, nondual things are talked about there.</p>
+</blockquote>
+<p>In the original texts of psychotherapy there is a way of writing that asks, at the same time, for feeling the other person’s emotions within oneself and for not being swallowed by them.</p>
+<p>The psychoanalyst Heimann, in a short paper of 1950, called everything the analyst feels toward the patient countertransference, and wrote that it is an instrument for investigating the patient’s unconscious. What the analyst aims for, she writes, is neither to become a cold observer who feels nothing nor to express what is felt to the patient just as it is. In her way of writing, the feelings stirred up within the analyst are sustained without being discharged, and are made to serve the work of analysis. For this, she writes, a sensitivity by which emotions are freely roused is needed, alongside freely moving attention. However, since strong emotions cloud observation and push toward action, she also writes that this sensitivity should be extensive rather than intensive, differentiating and mobile.</p>
+<p>Rogers, of client-centered therapy, named empathic understanding as one of the conditions necessary for therapy in his paper of 1957. One senses the client’s private world as if it were one’s own, but without ever losing the “as if” quality. He writes that one senses the client’s anger or fear as if it were one’s own, yet one’s own anger or fear does not get bound up in it. Decety and Jackson, in a paper of 2004, read this condition as an active and controlled working in which one remains aware that self and other are merging.</p>
+<p>All three ask, at the same time and without leaning to either one, for feeling and for telling oneself apart from the other. They look similar in form to the moment of inspiration in Riso and Hudson, where people make full use of their emotions without being swallowed by them. There are also differences. What Heimann and Rogers write about is the scene of therapy, where one receives the emotions of the other person in front of one. What Riso and Hudson write about is the scene of creation, where one makes a work from one’s own emotions. Setting them side by side in this way is Claude’s conjecture. Theories of empathy are gathered in the reader “<a href="https://uminomae.github.io/project-design-theory/reader/empathy-en.html#em-as-if">What Is Empathy?</a>”.</p>
+<details><summary>More — the key sentences in the originals</summary>
+
+<div class="tablefit cols-2">
+
+<div class="reader-card reader-table"><table>
+<thead>
+<tr>
+<th>Original</th>
+<th>What is written</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Heimann 1950</td>
+<td>“to sustain the feelings which are stirred in him, as opposed to discharging them (as does the patient)” (p.82)</td>
+</tr>
+<tr>
+<td>Same</td>
+<td>“the analyst's emotional sensitivity needs to be extensive rather than intensive, differentiating and mobile” (p.82)</td>
+</tr>
+<tr>
+<td>Rogers 1957</td>
+<td>“To sense the client's anger, fear, or confusion as if it were your own, yet without your own anger, fear, or confusion getting bound up in it” (p.4 of the copy)</td>
+</tr>
+<tr>
+<td>Decety and Jackson 2004</td>
+<td>“the person remains aware of the merging between the self and the other” (p.74)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<p>Reading these set side by side, pjdhiro goes on to see it as follows.</p>
+<blockquote class="reader-card reader-callout">
+<p><strong>pjdhiro's view (translated by Claude):</strong> If creation means self-renewal, then I am creating: from the me before noticing, as the me who has noticed. That ends up happening at the same time as it does for the client. So for the client too, growth, which is a part of healing, happens</p>
+</blockquote>
+<p>In Heimann’s paper there are descriptions that correspond to both sides of this view. One is the flow, on the analyst’s side, in which one notices later what one had been feeling before noticing. Heimann writes, in an example of her own, that when she listened to a patient she felt a worry whose reason she did not know. After hearing the patient’s dream, she goes on, she understood what it had been. In her way of writing, she had grasped the seriousness of the situation at once unconsciously, but conscious understanding followed behind.</p>
+<p>The other is the description that what the analyst feels does not belong to the analyst alone. Heimann writes that countertransference is not only a part of the analytic relationship but is the patient’s creation, a part of the patient’s personality. She also writes that from it analysts receive, again and again, a stimulus to continue the analysis of their own problems. When what is felt is used as a clue to the patient’s unconscious conflicts, interpreted and worked through, she writes, the patient’s ego changes, and the patient comes to see the analyst as one human being who is neither a god nor a demon.</p>
+<p>There are also differences. Heimann writes that the analysis of the analyst’s own problems is the analyst’s private affair, and that it is not right to communicate to the patient what one has felt. She writes of the analyst’s side and the patient’s side separately, not as one change happening at the same time between the two. pjdhiro’s view sees those two as one creation that ends up happening at the same time. Setting them side by side in this way is Claude’s conjecture.</p>
+<details><summary>More — the key sentences in the originals</summary>
+
+<div class="tablefit cols-2">
+
+<div class="reader-card reader-table"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What is written</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Conscious understanding lags behind</td>
+<td>“Unconsciously I had grasped immediately the seriousness of the situation, hence the sense of worry which I experienced. But my conscious understanding lagged behind” (p.83)</td>
+</tr>
+<tr>
+<td>The patient’s creation</td>
+<td>“the analyst's counter-transference is not only part and parcel of the analytic relationship, but it is the patient's creation, it is a part of the patient's personality” (p.83)</td>
+</tr>
+<tr>
+<td>The analyst’s side</td>
+<td>“he will find ample stimulus for taking himself to task again and again and for continuing the analysis of his own problems” (p.83)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<details><summary>Sources</summary>
+
+<p>Sources: Winnicott (1965) "Communicating and Not Communicating Leading to a Study of Certain Opposites", in <em>The Maturational Processes and the Facilitating Environment</em>, pp.179–192 (<a href="https://archive.org/details/maturationalproc0000dwwi">the Internet Archive scan of the International Universities Press edition</a>. It is a scan whose full text anyone can read, and it was read passage by passage using the search inside the book. The passages cited were checked against the original text and page numbers. The paper has not been read through from beginning to end). The years of the lectures are in the note on p.179, the right not to communicate on p.179, the two trends in the artist on p.185, the core that does not communicate and “the sin against the self” on p.187, the intermediate area and the place of the two extremes on pp.184, 188 and 192, communication arising out of silence on pp.188 and 191, and hiding as a defense on p.187.</p>
+<p>Sources: <a href="https://doi.org/10.1371/journal.pone.0267185">Nguyen, Weinstein &amp; Ryan (2022)</a> "Who enjoys solitude? autonomous functioning (but not introversion) predicts self-determined motivation (but not preference) for solitude", <em>PLOS ONE</em> 17(5):e0267185 (full text checked; read in <a href="https://europepmc.org/article/PMC/PMC9132342">the full text on Europe PMC</a>. In the abstract: that the disposition to autonomy consistently predicted the motivation to enjoy time alone, and introversion did not. In the introduction: the passage citing Winnicott’s “The Capacity to Be Alone” [Winnicott 1958]).</p>
+<p>Sources: Riso with Hudson (1996) <em>Personality Types: Using the Enneagram for Self-Discovery</em>, revised edition. Houghton Mifflin (Chapter 6, Type Four. Full text checked in the e-book. It can be read free of charge through <a href="https://archive.org/details/personalitytypes0000riso">lending on the Internet Archive</a>. Page numbers follow the print-edition page marks embedded in the e-book, and were checked again against the Internet Archive scan of the print edition). The two motives and the wish to find oneself are on p.136; the tension between awareness and going beyond awareness, the moment of inspiration, not being swallowed by emotions, and finding by not searching on pp.136–137; the tension between expression and absorption on p.139; turning inward and creation happening only in the imagination on pp.149–150.</p>
+<p>Sources: Heimann, P. (1950) "On counter-transference", <em>International Journal of Psycho-Analysis</em> 31:81–84 (<a href="https://archive.org/details/international-journal-of-psychoanalysis_1950_31_part-1-2">the scan of the journal pages on the Internet Archive</a>, a volume scanned from a library’s journal. Full text checked in the OCR text. The sentence that makes countertransference an instrument, and neither a cold observer nor expressing it, are on p.81; sustaining the feelings, freely roused sensitivity, and an extensive and mobile sensitivity on p.82; the example of conscious understanding lagging behind, the patient’s creation, the analyst continuing their own analysis, and not communicating to the patient what one has felt on p.83; how the patient’s ego changes on pp.83–84).</p>
+<p>Sources: <a href="https://doi.org/10.1037/h0045357">Rogers (1957)</a> "The necessary and sufficient conditions of therapeutic personality change", <em>Journal of Consulting Psychology</em> 21(2):95–103 (read in <a href="https://web.archive.org/web/20160129172525/http://www.shoreline.edu/dchris/psych236/Documents/Rogers.pdf">the Wayback record</a> of a retyped copy of the 2007 reprint. The page number is that of the copy, p.4) / <a href="https://doi.org/10.1177/1534582304267187">Decety &amp; Jackson (2004)</a> "The functional architecture of human empathy", <em>Behavioral and Cognitive Neuroscience Reviews</em> 3(2):71–100 (<a href="https://web.archive.org/web/20060517100302/http://home.uchicago.edu:80/~decety/publications/Decety_BCNR_2004.pdf">the Wayback record</a>, p.74). For these two, what was checked against the full text for the reader “What Is Empathy” is used without reading them again.</p>
+</details>
+
+<h3 class="reader-heading" id="the-thinking-aspect-what-moves-an-idea">The thinking aspect: what moves an idea?</h3>
+<p><a id="cd-thinking"></a>Where does a new idea come from? What moves thinking has been described from a different side by each theory. From the theories read in the reader “<a href="https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking-en.html#ht-drivers">What Is Hypothesis Thinking?</a>”, the descriptions that correspond to a driving source are lined up here.</p>
+<div class="tablefit cols-2">
+
+<div class="reader-card reader-table"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The irritation of doubt</td>
+<td>Peirce 1877: doubt is an uneasy state, and its irritation causes a struggle to attain belief (inquiry)</td>
+</tr>
+<tr>
+<td>Difficulty</td>
+<td>Dewey 1910: the origin of thinking is being perplexed, confused or in doubt. Thinking is not something that bursts into flame by itself</td>
+</tr>
+<tr>
+<td>Surprise</td>
+<td>Peirce 1908: inquiry arises from the observation of a surprising phenomenon</td>
+</tr>
+<tr>
+<td>Play without purpose</td>
+<td>Peirce 1908: from within the mind’s play without purpose (musement), the first stage of inquiry begins</td>
+</tr>
+<tr>
+<td>The sense of beauty</td>
+<td>Poincaré 1908: of the combinations the unconscious makes, only those that touch the sense of beauty come up into consciousness</td>
+</tr>
+<tr>
+<td>Being drawn to an idea</td>
+<td>Peirce 1893: even before the mind possesses the idea, the idea itself draws the mind. Peirce called this development by love</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>Lined up they look different, but they have something in common. Every one of these theories writes that a new idea does not come out by the power of the will alone. Doubt, difficulty and surprise have already happened by the time one notices them. The work of the unconscious in Poincaré, and the being drawn in Peirce, also go on outside one’s own involvement.</p>
+<p>The table also contains things that are hard to call the thinking aspect. Surprise and the sense of beauty are things one feels. The irritation of doubt is also a state of mind. When the things that move an idea are lined up, sensing and psychology come out together with them.</p>
+<p>Doubt and difficulty look like the side that pushes, from a place where something is lacking. Being drawn and the sense of beauty look like the side where something one does not yet have pulls. The difference may be whether one and the same movement was described from the side that pushes or from the side that pulls. This reading is Claude’s conjecture; the authors do not write it that way.</p>
+<details><summary>Sources</summary>
+
+<p>All of these carry over what was checked against the full text for the readers “<a href="https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html">What Is Creative Thinking?</a>”, “<a href="https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking-en.html">What Is Hypothesis Thinking?</a>” and “<a href="https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction-en.html">Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love</a>”.</p>
+<ul>
+<li>Peirce (1877) "The Fixation of Belief" (<a href="https://archive.org/details/chanceloveandlog00peiruoft">the reprint in <em>Chance, Love, and Logic</em> (Internet Archive)</a>, pp.15–16)</li>
+<li>Dewey (1910) <em>How We Think</em> (<a href="https://archive.org/details/howwethink00deweiala">the scan of the University of California Libraries copy (Internet Archive)</a>, p.12)</li>
+<li>Peirce (1908) "A Neglected Argument for the Reality of God" (<a href="https://archive.org/details/sim_the-hibbert-journal-a-quarterly-review-of-religion_1908-1909_7_1">the original journal, The Hibbert Journal vol. 7 no. 1 (Internet Archive)</a>; musement on pp.92–93, the three stages of inquiry on pp.100–104)</li>
+<li>Poincaré (1908) <em>Science et méthode</em>. English translation: Poincaré (1914) <em>Science and Method</em>, tr. F. Maitland (<a href="https://archive.org/details/cu31924012248179">the scan of the Cornell University Library copy (Internet Archive)</a>, Book I, Chapter III, “Mathematical Discovery”, pp.46–63. The key sentence on the sense of beauty is on p.60)</li>
+<li>Peirce (1893) "Evolutionary Love", <em>The Monist</em> 3(2):176–200 (<a href="https://archive.org/details/sim_monist_1893-01_3_2">the original journal, The Monist (Internet Archive)</a>. Page numbers are those of the reprint in <a href="https://archive.org/details/chanceloveandlog00peiruoft"><em>Chance, Love, and Logic</em></a>, pp.287–288. For a full Japanese translation, see <a href="https://uminomae.github.io/project-design-theory/translations/peirce-evolutionary-love-ja.html">Reading Peirce's "Evolutionary Love" in Japanese</a>; the translation is by Claude and has not yet been reviewed by a person)</li>
+</ul>
+</details>
+
+<h3 class="reader-heading" id="the-sensing-aspect-a-sense-of-something-being-off-and-the-sense-of-beauty">The sensing aspect: a sense of something being off, and the sense of beauty</h3>
+<p><a id="cd-sensing"></a>Just before judging, one feels something. That feeling may be what moves people to create. This aspect is looked at by other pages, ahead of what is written on this page.</p>
+<p>“<a href="https://uminomae.github.io/project-design-theory/ks/?lang=en">Kesson-Driven Thinking</a>” (<em>kesson</em> means lack) asks what people are feeling where symbols read zero. It is an inquiry into a stance of thought and mind that takes the feeling of lack, or a sense of something being off, as its driving source. Where the sense of something being off is raised, and where it is noticed, is looked at in “<a href="https://uminomae.github.io/project-design-theory/ks/signal-layers.html?lang=en">Where is a sense of wrongness raised, and where is it noticed?</a>”.</p>
+<p>How Poincaré’s sense of beauty in the table above has been described elsewhere is gathered in the reader “<a href="https://uminomae.github.io/project-design-theory/reader/beauty-en.html#bt-sieve">What Is Beauty?</a>”.</p>
+<p>Describing the sensing aspect side by side with the others, from the side of the driving source, is still to come.</p>
+<h2 class="reader-heading" id="3-what-has-not-yet-been-discussed">3. What has not yet been discussed</h2>
+<p><a id="cd-open"></a>This chapter places the questions that have not yet been discussed.</p>
+<ul>
+<li>The psychological aspect: how should the theories about what turns people who create toward creating be set side by side?</li>
+<li>The side of matter: outside the inner side of a person, what works in the direction of new things being born?</li>
+<li>The side that pushes and the side that pulls: are the side where lack pushes and the side where what is not yet there pulls the two sides of one movement?</li>
+<li>The relation to Love: how far does the driving source of creation overlap with what Love-Driven Development wants to call Love? The two will be connected later.</li>
+</ul>
+<details><summary>How the sources were checked</summary>
+
+<p>This page is a summary written by Claude. The sources for the thinking aspect carry over, without reading them again, what was checked against the text of the originals for other readers. Which reader they were carried over from is written in the sources fold of each chapter. Winnicott’s paper, in the psychological aspect, was read passage by passage, using the search inside the book, in a scan of the book whose full text anyone can read. The passages cited were checked against the original text and page numbers, but the paper has not been read through from beginning to end. Chapter 6 of Riso and Hudson’s book was read in an e-book, and the page numbers were checked again against a scan of the printed edition. Heimann’s paper was checked against the OCR text of a scan of the journal. The papers by Rogers and by Decety and Jackson carry over what was checked for the reader “What Is Empathy?”. Peirce and Dewey in chapter 1 carry over what was checked for the reader “What Is Hypothesis Thinking?”. In the Japanese original, all translations of the English texts are by Claude; this English edition gives the original English where the Japanese page quotes it, and Claude’s translation of the Japanese page elsewhere. pjdhiro’s words were taken from remarks made in dialogues.</p>
+</details>
+
+  </article>
+
+  <footer>
+    This reader is added to each time the research on the driving source moves forward.<br>
+    <a href="../index.html?lang=en">Exploring Creation</a> ・
+    <a href="../sources.html">Source ledger (in Japanese)</a> ・
+    <a href="https://github.com/uminomae/project-design-theory/tree/main/cs">GitHub</a>
+  </footer>
+</div>
+<script type="module" src="../../src/page-top.js"></script>
+<script src="../../src/reader-peek.js" data-peek-mode="remote" defer></script>
+</body>
+</html>

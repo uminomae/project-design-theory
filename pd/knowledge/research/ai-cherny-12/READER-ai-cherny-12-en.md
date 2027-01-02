@@ -1,6 +1,6 @@
 ---
 title: "AI Collaboration Status Test: A One-Person Repo Against the 12 Ways Boris Cherny, Creator of Claude Code, Uses It"
-status: English edition of READER-ai-cherny-12.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-ai-cherny-12.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -227,11 +227,11 @@ For example, you might hand this page and the original posts to Claude or ChatGP
 <a id="bc-links"></a>These notes look at the same repo with other yardsticks.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="ai-10x-2027.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI Collaboration Status Test: A One-Person Repo with Claude Code Against Gil's 2027 Forecast (in Japanese)</span><span class="reader-linkcard__sub">A note that holds the repo, section by section, against investor Elad Gil's forecast of what is ahead.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html</span></span>
+<a class="reader-linkcard glow-link" href="ai-10x-2027-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI Collaboration Status Test: A One-Person Repo with Claude Code Against Gil's 2027 Forecast</span><span class="reader-linkcard__sub">A note that holds the repo, section by section, against investor Elad Gil's forecast of what is ahead.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="ai-42days-3.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 Days of AI Collaboration Against the Design Flow: Testing the Theory's Claims on the Trail and Looking Again from Other Viewpoints (in Japanese)</span><span class="reader-linkcard__sub">A note that holds the claims of this site's theory against the trail of 42 days of work.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</span></span>
+<a class="reader-linkcard glow-link" href="ai-42days-3-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 Days of AI Collaboration Against the Design Flow: Testing the Theory on the Trail, and Looking Again from Other Viewpoints</span><span class="reader-linkcard__sub">A note that holds the claims of this site's theory against the trail of 42 days of work.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3-en.html</span></span>
 </a>
 </div>
 
@@ -239,7 +239,7 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">A list of notes on how pjdhiro and an AI have worked together in the project of building the site for Project Design Theory.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: Contents</span><span class="reader-linkcard__sub">A list of notes on how pjdhiro and an AI have worked together in the project of building the site for Project Design Theory.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html</span></span>
 </a>
 </div>
 

@@ -1,0 +1,9 @@
+{
+  "about": "第 7 版を、文を変えずに人類学で試す組。三本は人類学の原典、control は五段階に当たらないはずの対照。pages は PDF の頁。t4 は HTML の写しから本文だけ（補足の方法と表は除く）を抜いて頁を付けた PDF（頁は元の論文の頁ではない）",
+  "items": [
+    {"id": "t1", "file": "D25_barth_1969_ethnic-groups-intro.pdf", "pages": [[1, 29]], "min_chars": 250},
+    {"id": "t2", "file": "D25_pratt_1991_arts-of-the-contact-zone.pdf", "pages": [[1, 8]], "cut_after": ["^\\s*WORKS CITED\\s*$"]},
+    {"id": "t3", "file": "D25_turner_1974_liminal-to-liminoid.pdf", "pages": [[5, 9], [24, 31]]},
+    {"id": "t4", "file": "D26_savage-et-al_2015_statistical-universals_text.pdf", "pages": [[1, 8]], "min_chars": 250, "control": true}
+  ]
+}

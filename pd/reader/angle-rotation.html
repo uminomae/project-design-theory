@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 angle-rotation-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="pd-dita-note" content="読む：角度を回る量として、三角比・三角関数・弧度法・複素数・e^iθ と段を追って説明し、「このあとに読むもの」を添える">
     <title>角度とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/angle-rotation.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/angle-rotation.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/angle-rotation-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="学校で何年にも分けて習う角度（図形の角・三角比・三角関数・弧度法・複素数）を、どれだけ回ったかの量として一本の筋で読み直す。三角比の cos と sin は回した長さ 1 の棒の先の横と縦、三角関数は回り続ける棒の先の横と縦が描く波、弧度法は回った量を円の上の道のりで測ること、複素数を掛けると回り、回して回すと角度が足されることが加法定理、e^{iθ} は円の上を道のり θ だけ進んだ点。学年と科目は学習指導要領で確かめて添えた（工事中）。">
@@ -94,6 +97,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="angle-rotation.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="angle-rotation-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -110,7 +117,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/angle-rotation/READER-angle-rotation.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>角度とは <span class="reader-version" data-reader-version="1.045" title="版。直すたびに 0.001 上がります">ver. 1.045</span></h1>
+                <h1>角度とは <span class="reader-version" data-reader-version="1.046" title="版。直すたびに 0.001 上がります">ver. 1.046</span></h1>
                 <p class="reader-subtitle">中学の図形から e<sup>iθ</sup> まで、角度を回る量として読み直す</p>
             </header>
             <article class="reader-article prose-block">

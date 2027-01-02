@@ -17,11 +17,28 @@ OFF = ["-c", "project_doc_max_bytes=0", "-c", "skills.include_instructions=false
        "--disable", "apps", "--disable", "plugins", "--disable", "shell_tool", "--disable", "memories",
        "-c", 'web_search="disabled"']
 JUDGE = {"ある", "一部", "無い", "判断できない"}
+RANK = {"無い": 0, "一部": 1, "ある": 2}
+# 判定のルールの正本。頼む文には {{RULES}} の所へそのまま入れる（第 9 版から）
+CANON = HERE.parents[2] / "knowledge/schema/five-stages.md"
+
+
+def rules():
+    m = re.findall(r"<!--JUDGE-RULES:START-->\n(.*?)\n<!--JUDGE-RULES:END-->", CANON.read_text(), re.S)
+    if len(m) != 1: sys.exit("正本に、判定のルールの印が一組ない")
+    return m[0]
+
+
+def over(st):
+    """渦の印が、その前の波か縁の印を上回っていれば、その段の名を返す。"""
+    if st["4"] not in RANK: return []
+    return [n for k, n in (("2", "波"), ("3", "縁")) if RANK.get(st[k], 0) < RANK[st["4"]]]
 
 
 def build(spec, raw, out, task_file="task-ja.md"):
     out = Path(out); out.mkdir(parents=True, exist_ok=True)
     task = (HERE / task_file).read_text()
+    if "{{RULES}}" in task: task = task.replace("{{RULES}}", rules())
+    elif re.match(r"task-v(\d+)", task_file) and int(re.match(r"task-v(\d+)", task_file)[1]) >= 9: sys.exit("第 9 版からの頼む文には {{RULES}} が要る")
     for it in json.loads(Path(spec).read_text())["items"]:
         pdf = Path(raw) / it["file"]
         pages = subprocess.run(["pdftotext", str(pdf), "-"], capture_output=True, check=True).stdout.decode("utf-8", "replace").split("\f")
@@ -92,6 +109,9 @@ def check(req, rep):
             t = norm(q["text"]); at = [p for p, x in page.items() if t and t in x]
             ok = "合う" if q["page"] in at else f"頁が違う（{at}）" if at else "本文に見つからない（手で見る）"
             bad += ok != "合う"; print(f"出来事{n} p.{q['page']} {ok}：{q['text'][:60]}")
+    marks = {k: d["stages"][k]["judgment"] for k in "12345"}
+    for name, st in [("もとの幅", marks)] + [(f"出来事{n}", v["stages"]) for n, v in enumerate(d.get("visits", []), 1)]:
+        if over(st): bad += 1; print(f"{name} 渦「{st['4']}」が、前の{'と'.join(over(st))}の印を上回る（波「{st['2']}」・縁「{st['3']}」）")
     print("要確認", bad); return bad
 
 

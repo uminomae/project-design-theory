@@ -23,7 +23,7 @@ Field (場) → Wave (波) → Edge (縁) → Vortex (渦) → Bundle (束)
 - Wave (波): Differences arise in the field and rise as a sway. The situation changes; the differences part and face each other.
 - Edge (縁): The border where different things meet and collide. New relations and rules arise there. (Not the "edge of chaos" of complexity science.)
 - Vortex (渦): Rises as one whole. The two remain distinguishable, yet it is as if they were one.
-- Bundle (束): Vortices affect one another and remain together as a new form. It becomes the next field.
+- Bundle (束): A gathering of several vortices that appear in the same era as the field sways. When they affect one another and remain as a new form, it becomes the next field.
 
 The five stages look like steps taken one after another, and they also look as if they happen at the same time. It cannot be said that they go in order, nor that they all run in parallel. The definitions are provisional, written in two layers: pjdhiro's own felt sense (the working definition above), and features other theories report ("other theories sometimes describe it in these ways"). Features found in the survey of 30 academic domains will be discussed and built in to strengthen the definition. The canonical source is `knowledge/schema/five-stages.md`.
 
@@ -144,6 +144,8 @@ Each of the 30 domains is reviewed one at a time. For about ten theories per dom
 These pages are public drafts under construction. They carry noindex so that search engines do not list them, but LLMs may read them. Their content is not settled and may change. The pages in the sections above are the ones offered to search engines.
 工事中（下書き）の公開ページです。検索エンジンには出さないため noindex を付けていますが、LLM は読んでかまいません。中身は固まっておらず、変わることがあります。上の節に並べたページが、検索に出しているページです。
 
+- [What Drives Creation? (under construction)](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers-en.html) — What moves creation to happen? After the form that the five stages of “Exploring Creation” describe, this reader looks at the driving source of creation from the inner side of a person, in the aspects of psychology, thinking and sensing. Under construction.
 - [創造の駆動源は何？（工事中）](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html) — 創造は、何に動かされて起きるのか。「創造の探索」の五段階が書く形の次に、創造の駆動源を、心理・思考・感覚という人の内面の面から見る読み物です。工事中です。
+- [Vortices Between the Waves: Is the Universe Made of “Things” or of “Flow”?](https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex-en.html) — A reader that checks how far physics and the history of ideas support the intuition that “the universe is made of phenomena like vortices in the sea”, marking off what is verified, what is interpretation and what is conjecture without mixing them.
 - [波間の渦 — 宇宙は「モノ」でできているか、「流れ」でできているか](https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html) — 「宇宙は海の渦のような現象でできている」という直観を、物理学と思想史のどこまでが支えるのかを確かめる読み物。実証・解釈・推測を混ぜずに刻む。
 <!-- draft-pages:end -->

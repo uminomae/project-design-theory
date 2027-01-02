@@ -1,6 +1,6 @@
 ---
 title: "What Is Value?"
-status: English edition of READER-value.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-value.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -95,7 +95,13 @@ In an English article of 2023, pjdhiro writes that value judgments are shaped un
 
 <!--OPEN-->
 
-Value is a vague word in which things of different natures are mixed in one term. Let us apply the process of creation set out by ["Exploring Creation"](https://uminomae.github.io/project-design-theory/cs/), field → wave → edge → vortex → bundle, to the receiving side, and follow it with the song in the earlier chapter. The song, at the stage of the edge where it meets the listener, becomes a trigger for signals to well up. When the song pierces the heart, the listener is at the stage of the vortex: consciousness has taken the many signals that welled up and received them as one important whole. This is the state of feeling value. The song's reputation as a great song and its sales figures are the bundle that has become words and numbers. The song did not change; the listener's field changed with the heartbreak. From meeting the same song, a different vortex from before has formed. Seen this way, what the maker puts into the song and what the listener feels in their consciousness can be read as one continuous movement. When people usually say "value", the trigger at the edge, the state of the vortex, and the bundle that has become words, evaluations and prices overlap in one word, making it hard to see what is happening where.
+Value is a vague word in which things of different natures are mixed in one term. Let us apply the process of creation set out by ["Exploring Creation"](https://uminomae.github.io/project-design-theory/cs/), field → wave → edge → vortex → bundle, to the receiving side, and follow it with the song in the earlier chapter.
+
+The song, at the stage of the edge where it meets the listener, becomes a trigger for signals to well up. When the song pierces the heart, the listener is at the stage of the vortex: consciousness has taken the many signals that welled up and received them as one important whole. This is the state of feeling value.
+
+The song's reputation as a great song and its sales figures are the bundle that has become words and numbers. The song did not change; the listener's field changed with the heartbreak. From meeting the same song, a different vortex from before has formed.
+
+Seen this way, what the maker puts into the song and what the listener feels in their consciousness can be read as one continuous movement. When people usually say "value", the trigger at the edge, the state of the vortex, and the bundle that has become words, evaluations and prices overlap in one word, making it hard to see what is happening where.
 
 <details><summary>More — five stages on the receiving side</summary>
 
@@ -139,7 +145,9 @@ The page "What I Want to Call Love-Driven Development β" asks where value is bo
 
 <!--OPEN-->
 
-🚧 Under construction.
+It can be inferred that the word value may be received in different directions depending on the stage of development of the mind. The same phrase, "Is there any value in that?", can sound like asking whether it brings me a gain, like asking whether everyone recognizes it, or like asking for whom it has value. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:value-en-->
 
 ## Held questions
 

@@ -61,7 +61,7 @@
 <a id="slc-melos-ask"></a>くり返し出てくる問いは、「間に合うか」です。「[心の動きを、図に描く六つの手順](psyche-asis-loop.html#pal-draw)」（工事中）の 2 と 3 のとおり、この問いへの応じ方を、時の順に並べます。
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>場面</th><th>「間に合うか」への応じ方（原文）</th><th>状態</th></tr></thead><tbody>
-<tr><td>歌って歩く</td><td>「そんなに急ぐ必要も無い。ゆっくり歩こう」</td><td>いつも通り</td></tr>
+<tr><td>歌って歩く</td><td>「そんなに急ぐ必要も無い。ゆっくり歩こう」</td><td>いつも通り（仮）</td></tr>
 <tr><td>川の前で、泣いて願う</td><td>「王城に行き着くことが出来なかったら、あの佳い友達が、私のために死ぬのです」</td><td>揺れている</td></tr>
 <tr><td>峠の下で、投げ出す</td><td>「私は、おくれて行くだろう」</td><td>守っている</td></tr>
 <tr><td>泉のあと、走り出す</td><td>「日没までには、まだ間がある」</td><td>守っている</td></tr>
@@ -73,7 +73,7 @@
 
 ### 図に載せる
 
-<figure class="glow-card reader-figure" id="slc-two" data-zoom data-zoom-title="メロスの心の状態遷移（一日の単位）"><p class="fig-title"><b>メロスの心の状態遷移（一日の単位）</b> <a class="info-i" href="#slc-two-reading" aria-label="この図の読み方について"></a></p><img class="fig-wide" src="../assets/img/state-core-melos.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」からもっと大きいものへ変わる。" width="1280" height="720" loading="lazy"><img class="fig-narrow" src="../assets/img/state-core-melos-narrow.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」からもっと大きいものへ変わる。" width="430" height="1186" loading="lazy"><figcaption>目標は、途中で変わっています。太い破線の矢印が、囚われのゆるんだ所です。着いた先の状態は、物語からは読めないので、空けています。</figcaption></figure>
+<figure class="glow-card reader-figure" id="slc-two" data-zoom data-zoom-title="メロスの心の状態遷移（一日の単位）"><p class="fig-title"><b>メロスの心の状態遷移（一日の単位）</b> <a class="info-i" href="#slc-two-reading" aria-label="この図の読み方について"></a></p><img class="fig-wide" src="../assets/img/state-core-melos.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り（仮）。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」からもっと大きいものへ変わる。" width="1280" height="720" loading="lazy"><img class="fig-narrow" src="../assets/img/state-core-melos-narrow.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り（仮）。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」からもっと大きいものへ変わる。" width="430" height="1186" loading="lazy"><figcaption>目標は、途中で変わっています。太い破線の矢印が、囚われのゆるんだ所です。着いた先の状態は、物語からは読めないので、空けています。</figcaption></figure>
 
 <details id="slc-two-reading" data-peek hidden><summary>この図の読み方</summary>
 
@@ -94,7 +94,7 @@
 <!--CORE:メロス-->
 <div><div class="tablefit ks-stack"><table><thead><tr><th>場面</th><th>状態</th><th>囚われ</th><th>耐性</th><th>圧</th><th>支え</th></tr></thead><tbody>
 <tr><td>朝、村を出る</td><td>揺れている</td><td>中くらい。「若い時から名誉を守れ」</td><td>ぎりぎり。自分を叱って走る</td><td>殺されに行くことと、故郷を離れること</td><td>活用していない</td></tr>
-<tr><td>歌って歩く</td><td>いつも通り</td><td>中くらい</td><td>余裕が戻る。「ゆっくり歩こう」</td><td>日没まで、間がある</td><td>活用していない</td></tr>
+<tr><td>歌って歩く</td><td>いつも通り（仮）</td><td>仮。守り方は見えない</td><td>余裕が戻る。「ゆっくり歩こう」</td><td>日没まで、間がある</td><td>活用していない</td></tr>
 <tr><td>川の前で、泣いて願う</td><td>揺れている</td><td>中くらい。つらさを、遠ざけていない</td><td>ぎりぎり。うずくまる</td><td>橋が無い。「あの佳い友達が、私のために死ぬ」</td><td>ゼウスに願うが、川は鎮まらない</td></tr>
 <tr><td>峠の下で、投げ出す</td><td>守っている</td><td>強い。「これが、私の定った運命なのかも知れない」</td><td>尽きる</td><td>日没と、友の命。耐性を超える</td><td>活用していない</td></tr>
 <tr><td>泉のあと、走り出す</td><td>守っている</td><td>強いまま。「悪い夢だ。忘れてしまえ」</td><td>水と眠りで戻る。「私は、信じられている」</td><td>日没が迫る。耐性に収まり、走れている</td><td>湧き水を飲む</td></tr>
@@ -104,6 +104,8 @@
 <!--/CORE:メロス-->
 
 朝、村を出る所と、川の前は、一日の流れの中の短い出来事です。表の名前は、その短い幅で見たときの目安です。図には、この二つを載せていません。
+
+「いつも通り（仮）」は、守り方が文章に見えず、「圧」も小さいので、「囚われ」を仮に「中くらい」と置いた所です。
 
 「恐れの種類」でいえば、「悪い・間違える」と「値打ちが無いと見られる・恥」の両方に関わりそうです（「[自我の発達段階と性格を、恐れにつなぐ](fear-stages-personality.html)」）。一つには決めていません。
 

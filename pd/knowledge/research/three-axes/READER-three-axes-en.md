@@ -1,6 +1,6 @@
 ---
 title: "What Is Illuminating with Three Axes?"
-status: English edition of READER-three-axes.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-three-axes.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -49,7 +49,9 @@ date: 2026-12-29
 
 <!--OPEN-->
 
-<a id="cv-sayings"></a>The closest image is in factor analysis in statistics. Thurstone (1947) writes that, in the exploratory problems for which the methods of factor analysis were made, the aim is to find the order hidden among many variables and to identify what it consists of ([Thurstone, 1947, p. 62](https://archive.org/details/dli.ernet.17805)). It is a method of grasping many observations together through a small number of factors. What it involves is looked at in detail in the chapter below, "[The image of factor analysis](#cv-factor)".
+<a id="cv-sayings"></a>The closest image is in factor analysis in statistics. Thurstone (1947) writes that, in the exploratory problems for which the methods of factor analysis were made, the aim is to find the order hidden among many variables and to identify what it consists of ([Thurstone, 1947, p. 62](https://archive.org/details/dli.ernet.17805)).
+
+It is a method of grasping many observations together through a small number of factors. What it involves is looked at in detail in the chapter below, "[The image of factor analysis](#cv-factor)".
 
 There is a similar way of thinking in measurement theory in psychology. Campbell and Fiske (1959) wrote that the validity of a test is checked by the agreement between values obtained by measuring the same trait with methods as different as possible (convergent validity). This is compared in the chapter "[Nearby concepts](#cv-neighbors)".
 
@@ -67,7 +69,9 @@ There is a similar way of thinking in measurement theory in psychology. Campbell
 
 <a id="cv-why"></a>This site sees each word, symbol or concept as one facet, cut out at a size that is easy for people to recognize. Without dividing one cannot understand, but what has been divided is not the whole. Every theory is one facet, like the account of one of the blind men who each touch a different part of the elephant.
 
-Things that cannot be fully written in words (the mind, creation, Love and so on) have been illuminated on this site from three viewpoints as far from one another as possible. Until now this has also been called "three orthogonal axes". The supposition is that the three pull on one another in separate directions, and that the one point they indicate comes to rest where they balance. For example, the page on the current state analysis of the mind illuminates its subject with three things: Eastern books of the ninja arts, Western clinical research, and an anime song that wishes for the growth of young children ("[People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html)").
+Things that cannot be fully written in words (the mind, creation, Love and so on) have been illuminated on this site from three viewpoints as far from one another as possible. Until now this has also been called "three orthogonal axes".
+
+The supposition is that the three pull on one another in separate directions, and that the one point they indicate comes to rest where they balance. For example, the page on the current state analysis of the mind illuminates its subject with three things: Eastern books of the ninja arts, Western clinical research, and an anime song that wishes for the growth of young children ("[People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html)").
 
 When writing together with an LLM, this view took on another role. When an LLM receives a word, it tends to read the word in the way it is generally used. If a concept is handed over with one word or one analogy, it is sometimes rounded off to the average meaning of that word. When three distant things are handed over side by side, the reading is less likely to lean toward the average of any one word.
 
@@ -81,9 +85,13 @@ On that basis, this page places factor analysis at its core as the image closest
 
 <a id="cv-factor"></a>Factor analysis is a method of statistics. From the correlations among many observations (for example, the scores on many tests), it infers a small number of influences (factors) that work together behind them and cannot be observed directly.
 
-Thurstone (1947) explains it with the example of gymnastic stunts. A group of boys is asked to perform twenty stunts, and a table of correlations is made of how closely the boys' performance on each stunt goes up and down with their performance on every other. Suppose that among the stunts there are some that mainly call for strength of arm, some that mainly call for balance of the body, and some that mainly call for speed in moving the body. Then the hundreds of correlations may be grasped through a small number of groupings, such as sense of balance, strength of arm, and speed in moving the body. Factor analysis extracts these groupings, and calls each of them a principal factor of this set of stunts ([Thurstone, 1947, p. 57](https://archive.org/details/dli.ernet.17805)).
+Thurstone (1947) explains it with the example of gymnastic stunts. A group of boys is asked to perform twenty stunts, and a table of correlations is made of how closely the boys' performance on each stunt goes up and down with their performance on every other. Suppose that among the stunts there are some that mainly call for strength of arm, some that mainly call for balance of the body, and some that mainly call for speed in moving the body.
 
-Harman (1967) writes that the main concern of factor analysis is to express a set of variables linearly in terms of factors, usually a small number of them. The aim is economy of description ([Harman, 1967, p. 4](https://archive.org/details/ModernFactorAnalysis)). In the same place he also writes that a single table of correlations can be divided into factors in infinitely many ways. Which one to choose, he goes on, is decided by two principles: statistical simplicity and, if the field is psychology, psychological meaningfulness.
+Then the hundreds of correlations may be grasped through a small number of groupings, such as sense of balance, strength of arm, and speed in moving the body. Factor analysis extracts these groupings, and calls each of them a principal factor of this set of stunts ([Thurstone, 1947, p. 57](https://archive.org/details/dli.ernet.17805)).
+
+Harman (1967) writes that the main concern of factor analysis is to express a set of variables linearly in terms of factors, usually a small number of them. The aim is economy of description ([Harman, 1967, p. 4](https://archive.org/details/ModernFactorAnalysis)).
+
+In the same place he also writes that a single table of correlations can be divided into factors in infinitely many ways. Which one to choose, he goes on, is decided by two principles: statistical simplicity and, if the field is psychology, psychological meaningfulness.
 
 To choose a solution is also to choose the coordinate axes on which the factors are drawn (Harman, 1967, p. 94). Whether the axes are at right angles to one another (an orthogonal solution) or at other angles (an oblique solution) is one of the choices too. An orthogonal solution represents the factors as uncorrelated with one another, and an oblique solution represents them as correlated. Both fit the observed correlations equally well (Harman, 1967, p. 96).
 
@@ -111,7 +119,9 @@ What is similar is that, though the observations themselves may resemble one ano
 
 <a id="cv-neighbors"></a>**Convergent validity (Campbell and Fiske, 1959)**: a way of thinking for checking whether a psychological test is measuring the trait it set out to measure. The two write that every test is a pairing of a trait and a method, and that systematic differences in test scores can come from responses to the way of measuring as well as from the trait one wants to measure (p. 81). So several traits are measured by several methods, and the correlations of all the pairings are lined up in a single table (the multitrait-multimethod matrix). Agreement between values obtained by measuring the same trait with methods as different as possible is called validity (p. 83).
 
-The two also write that agreement (convergence) alone is not enough. A test can be judged invalid if it correlates too highly with other tests from which it was meant to differ (discrimination; p. 81). They also write that there can be no definition that does not include distinctions (p. 84). Of anyone who puts forward a new trait, they ask that the distinction between it and other traits be made clear (p. 101). On that basis, they write that a concept is best represented in what independent measures hold in common as peculiar to it (p. 101). They also write that what psychology needs at its current stage, in 1959, is to show some convergence, not complete agreement, between two distinct sets of operations (p. 102).
+The two also write that agreement (convergence) alone is not enough. A test can be judged invalid if it correlates too highly with other tests from which it was meant to differ (discrimination; p. 81). They also write that there can be no definition that does not include distinctions (p. 84).
+
+Of anyone who puts forward a new trait, they ask that the distinction between it and other traits be made clear (p. 101). On that basis, they write that a concept is best represented in what independent measures hold in common as peculiar to it (p. 101). They also write that what psychology needs at its current stage, in 1959, is to show some convergence, not complete agreement, between two distinct sets of operations (p. 102).
 
 It is close to this page in layering perspectives whose biases differ. It differs in two places. What the two look at is the agreement of measures that are supposed to point to the same trait, and they look at it in numbers, as correlations over the scores of many people. The three that this page chooses are not measures of the same thing but directions far from one another.
 
@@ -135,7 +145,7 @@ It is close to this page in layering perspectives whose biases differ. It differ
 
 <!--OPEN-->
 
-This has been left on hold. It has not yet been judged whether the method of illuminating with three axes can be seen as one process of the five stages of creation (field, wave, edge, vortex, bundle).
+🚧 Under construction. How the view that illuminates with three axes comes about cannot be written yet. That is because this page has not yet written what has to meet what for this view to become needed.
 
 ## What does illuminating with three axes point to within this site?
 
@@ -160,7 +170,9 @@ What to do in what order is 🚧 Under construction.
 
 <!--OPEN-->
 
-🚧 Under construction
+It can be inferred that the term illuminating with three axes may be received in different directions depending on the stage of development of the mind. The same phrase, "Let's look at it by illuminating it with three axes", can sound like an evasion that avoids saying things clearly, like a correct form of analysis, or like respect for what cannot be fully put into words. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:three-axes-en-->
 
 ## Held questions
 
@@ -170,7 +182,7 @@ What to do in what order is 🚧 Under construction.
 - Does it have to be three? With two or four, what would change?
 - How can people train themselves in the method of illuminating with three axes?
 
-## How this page was made
+## About this page
 
 For the parts on factor analysis, Claude read and checked the text of Thurstone (1947) and Harman (1967) (Thurstone pp. 57 and 62, Harman pp. 4, 94 and 96). For Campbell and Fiske (1959), pp. 81–84 and 101–102 were read and checked. The table matching factor analysis with this site's method is an analogy that Claude lined up.
 

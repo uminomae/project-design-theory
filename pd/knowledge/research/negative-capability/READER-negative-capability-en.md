@@ -1,6 +1,6 @@
 ---
 title: "What Is Negative Capability?"
-status: English edition of READER-negative-capability.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-negative-capability.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -71,25 +71,37 @@ However, the same sentence can also be read as saying that one holds back the ur
 
 ## Applied to the five stages of creation
 
-🚧 Under construction.
+<a id="nc-five"></a>Claude's reading: might negative capability be read as corresponding to being able to stay at the "edge" in the five stages of creation? The edge is the boundary where different things meet and collide. If it is cleared away in a hurry, no vortex arises. The stages are tentatively applied here to the scene of [the letter that named this term](#nc-letter).
+
+- **Field**: Keats walks to the pantomime with friends, and walks back.
+- **Wave**: With Dilke, Keats talks over various subjects.
+- **Edge**: It was not a dispute, Keats writes. Different ideas stand side by side, with no winner or loser decided.
+- **Vortex**: Several things fit together neatly in the mind, and all at once Keats is struck by a certain quality.
+- **Bundle**: Keats gives that quality a name, and writes it in the letter to the brothers.
+
+What was named and the scene in which it was named are alike in form. Keats does not write that the two talked in order to find an answer. While they were talking, things fitted together. After a discussion that reaches no conclusion, a clue may lie not only in hurrying to sum it up but also in holding on to what was said just as it is, without deciding which side is right.
+
+The letter does not say that a vortex always arises if one stays at the edge. In places, what is not in the letter has been filled in. It is Claude who read different ideas as standing side by side.
 
 ## Where this site uses this material
 
 <a id="nc-uses"></a>The term appears on several pages of this site.
 
 - "[Isn't love like gravity?](gravity-love-en.html#not-two)": in a table that lines up how the same situation of "not being able to see ahead" appears differently with the breadth of one's view, the term is cited in the row 5.0 to 5.5 as the name of the power to endure uncertainty without rushing to resolve it, and is compared with being calm without needing to make sure of what lies ahead.
-- "[Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html#ldd-negative-capability)": in the part that lines up words about the mind, it is placed beside psychological safety, GRIT and intrinsic motivation, and looked at in four rows: definition, common misunderstanding, the viewpoint of Love-Driven Development, and conditions where it works.
+- "[Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html#ldd-negative-capability)": in the part that lines up words about the mind, it is placed beside psychological safety, GRIT and intrinsic motivation, and looked at in four rows: definition, common misunderstanding, the viewpoint of Love-Driven Development, and conditions where it works.
 - "[What Is Intrinsic Motivation?](intrinsic-motivation-en.html#im-site)": it is named as one of the words of the mind looked at from the same viewpoint, with a link to the part on words of the mind in Love-Driven Development.
-- "[This site's range, measured by public competency frameworks](competency-frameworks.html#p21-framework-definitions)" (in Japanese): it is one of the terms searched for when looking within the site for pages that explain the ability to "adapt to change" in the P21 framework.
+- "[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks-en.html#p21-framework-definitions)": it is one of the terms searched for when looking within the site for pages that explain the ability to "adapt to change" in the P21 framework.
 
 ## How might it be received, depending on the stage of development?
 
-🚧 Under construction.
+It can be inferred that the term negative capability may be received in different directions depending on the stage of development of the mind. The same explanation, "the power to remain without knowing", can sound like the weakness of being unable to decide, like strength of endurance, or like an ability one wants to acquire. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:negative-capability-en-->
 
 ## Held questions
 
 🚧 Under construction.
 
-## How this page was made
+## About this page
 
 🚧 Under construction.

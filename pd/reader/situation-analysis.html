@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 situation-analysis-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="robots" content="noindex">
     <title>プロジェクトの現状分析の目次 — 手法を、何を見るかで分けて並べる | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/situation-analysis.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/situation-analysis.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/situation-analysis-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="プロジェクトの現状を分析するとき、どの手法を、どこを見るために使えばよいのか。PESTEL・ファイブフォース・7S・業務の流れの As-Is 分析・SWOT・BCG のプロダクト・ポートフォリオと、pjdhiro の実践の一事例である心の現状分析手法を、HOME の流れの図の語で、環境・入力・組織・人の心・作業・出力を見るものと、自分の側と環境を突き合わせるものの七つに分けて並べ、今の姿とありたい姿を並べる As-Is/To-Be を、時間の軸の章として足す（As-Is＝現状を分析する、To-Be＝構想する、差を埋める＝設計する、と流れの図の作業に当てる）。SWOT のもとの SOFT と参加型の使い方は、成り立ちを史料から組み直した論文で確かめた。手法はどれも現状の一部を見るので、今の分析が見ていない所を確かめるために使う、という案を置く。">
     <meta property="og:title" content="プロジェクトの現状分析の目次 — 手法を、何を見るかで分けて並べる">
@@ -91,6 +94,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="situation-analysis.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="situation-analysis-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -108,7 +115,7 @@
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトの現状分析の目次 <span class="reader-version" data-reader-version="1.035" title="版。直すたびに 0.001 上がります">ver. 1.035</span></h1>
+                <h1>プロジェクトの現状分析の目次 <span class="reader-version" data-reader-version="1.036" title="版。直すたびに 0.001 上がります">ver. 1.036</span></h1>
                 <p class="reader-subtitle">手法を、何を見るかで分けて並べる</p>
             </header>
             <article class="reader-article prose-block">

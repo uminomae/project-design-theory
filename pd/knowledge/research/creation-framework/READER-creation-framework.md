@@ -1,7 +1,7 @@
 # 創造の現状分析フレームワークとは
 
 <div class="reader-lead glow-card" id="cf-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>創造の現状分析フレームワークは、pjdhiro が 25 年使ってきた、「波間の渦のような」という感覚を、言葉にしてみたもので、<a href="creative-thinking.html">創造的思考</a>のためのフレームワークでもある、クリエイティブなことに限らない、pjdhiro の実践の一事例です。</p> <!--出どころ:発言 2026-12-21-->
+<p>創造の現状分析フレームワークは、pjdhiro が 25 年使ってきた、「波間の渦のような」という感覚を、言葉にしてみたものです。<a href="creative-thinking.html">創造的思考</a>のためのフレームワークでもあり、クリエイティブなことに限らない、pjdhiro の実践の一事例です。</p> <!--出どころ:発言 2026-12-21-->
 <p>このページは、pjdhiro が物事を見るときに使っている思考の枠組みを、Claude が「創造の探索」の記録と照らしてまとめ、創造の現状分析フレームワークとして解説しています。</p>
 <p>問い：物事が生まれる動きを、どんな語で見ればよいのでしょうか。</p>
 <p>今のところの答え：目の前の物事を、場・波・縁・渦・束という五つの語で見て、いま起きていることを捉えます。</p>
@@ -83,7 +83,7 @@
 | 波 | 場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う | 回転は、渦だけのものではありません。波を含めて、どの段にも見られます |
 | 縁 | 異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる | 何と何が向かい合い、ぶつかっているかを問います。「ぶつかる」には、相反する二つが向かい合うことも含みます。ぶつかる相手は、良いものだけではありません。何かと関わること一般は、縁ではありません。対立や衝突を通らずに新しいものが生まれる形は、この五段階には似ていません |
 | 渦 | ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう | 混ざって区別が消えるのは、渦ではありません。二つは見分けられるまま、切り離せなくなります。渦巻く形が見えただけでは、渦に当てはめません |
-| 束 | 渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる | 段の数が五つそろっても、最後が解散で終わるなら、束ではありません。束は、形が残って次の場になります |
+| 束 | 場が揺らぎ、同じ時代に現れた、いくつもの渦の集まり。影響し合い、新しい形として残ると、次の場になる | まとまりが一つだけなら、束ではありません。渦がいくつも現れても、最後が解散で終わり、形が残らなければ、次の場にはなりません |
 
 </div>
 
@@ -181,13 +181,13 @@
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/_5OvgQW6FG4" title="動画「Fertilization」（Nucleus Medical Media・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=_5OvgQW6FG4">Fertilization</a>」（Nucleus Medical Media・YouTube）。ヒトの受精を、細胞の大きさで描いたアニメーションです。5 分 42 秒で、日本語の字幕があります</figcaption></figure>
 
 - 見る範囲：ヒトの精子が卵へ向かい、一つの精子と一つの卵が融け合って、卵の膜が変わるまで。
-- 至らない形：マウスでは、精子の表面のたんぱく質 Izumo1（はじめは Izumo と呼ばれました）を欠く精子は、透明帯を抜けて卵に届いても、卵と融け合えません。Juno を欠く卵も、ふつうの精子と融け合いません。
+- 至らない形：マウスでは、精子のたんぱく質 Izumo1（はじめは Izumo と呼ばれました）を欠く精子は、透明帯を抜けて卵に届いても、卵と融け合えません。Juno を欠く卵も、ふつうの精子と融け合いません。
 
 <details><summary>五つの語で見ると — 場・波・縁・渦・束</summary>
 
 - 場：卵管の中の卵です。卵は、放射冠という細胞の層と、その内側の透明帯に包まれています。
 - 波：約 3 億の精子が膣に入り、子宮頸部・子宮・卵管へと向かいます。多くは途中で死に、卵に着くのは数十ほどです。
-- 縁：精子は放射冠を抜け、透明帯の受容体に付きます。精子の頭にある先体から酵素が出て、精子は透明帯に潜り込み、卵の膜に付きます。マウスでは、精子の表面のたんぱく質 Izumo1 と、卵の表面のたんぱく質 Juno が、互いを認め合うことが分かっています。
+- 縁：精子は放射冠を抜け、透明帯の受容体に付きます。精子の頭にある先体から酵素が出て、精子は透明帯に潜り込み、卵の膜に付きます。マウスでは、酵素が出たあとの精子の表面に現れるたんぱく質 Izumo1 と、卵の表面のたんぱく質 Juno が、互いを認め合うことが分かっています。
 - 渦：精子と卵の膜が融け合い、卵が精子を中へ引き込みます。二つの細胞は一つの細胞（接合体）になりますが、その中で、精子と卵の遺伝物質は混ざらず、それぞれ 23 本の染色体を持つ二つの前核として見分けられます。二つの前核は、互いに近づきます。マウスでは、このあとの最初の分裂でも、母方と父方のゲノムは分かれたままです。
 - 束：動画は、膜が融け合ったあと、卵の膜が変わってほかの精子が付けなくなり、透明帯も固まる様子を描いています。マウスの論文では、融け合ったあと、卵の膜から Juno が速やかに消えます。著者らは、これを、ほかの精子と融け合うのを膜が防ぐ仕組みの候補と見ています。
 
@@ -293,7 +293,7 @@
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/FBeALt3rxEA" title="動画「Quantum Field Theory」（Fermilab・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=FBeALt3rxEA">Quantum Field Theory</a>」（Fermilab・YouTube）。フェルミ国立加速器研究所の物理学者 Don Lincoln が、粒子を場の波として見る見方を 5 分半で話しています</figcaption></figure>
 
 - 見る範囲：空間いっぱいに広がった電子の場。
-- この説明が成り立つ条件：スピン 1/2 の場は、スピン 0 の場とは違うやり方で量子化します。同じやり方では、エネルギーに底がなくなり、理論が成り立ちません。
+- この説明が成り立つ条件：スピン 1/2 の場（電子の場など）は、スピン 0 の場とは違う規則で量子化します。スピン 0 の場と同じ規則を使うと、エネルギーに底がなくなるなどして、理論が成り立ちません。
 
 <details><summary>五つの語で見ると — 場・波・縁・渦・束</summary>
 
@@ -313,7 +313,7 @@
 
 ### <span class="toc-sec"></span><a id="cf-julia"></a>7　ジュリア集合 — 一つの式をくり返す、複素数の平面
 
-<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="動画「Folding a Circle into a Julia Set #2」（Karl Sims・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>」（Karl Sims・YouTube）。円を、逆の式 <code>z = ±√(z − c)</code> で何度も折りたたむと、ジュリア集合の形になります。平方根の <code>+</code> と <code>−</code> の二つの答えが、形を二つ重ねて折りたたみます。この動画では、くり返すたびに <code>c</code> を変えています。下の説明では、<code>c</code> を一つに決めます（<a href="https://www.karlsims.com/julia.html">作者の解説</a>）</figcaption></figure>
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="動画「Folding a Circle into a Julia Set #2」（Karl Sims・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>」（Karl Sims・YouTube）。円を、逆の式 <code>z = ±√(z − c)</code> で、同じ <code>c</code> のまま何度も折りたたむと、ジュリア集合の形に近づきます。平方根の <code>+</code> と <code>−</code> の二つの答えが、形を二つ重ねて折りたたみます。ただ、この動画では、折りたたむたびに <code>c</code> を変えています。下の説明では、<code>c</code> を一つに決めます（<a href="https://www.karlsims.com/julia.html">作者の解説</a>）</figcaption></figure>
 
 - 見る範囲：複素数の平面の上で、一つの `c` を決め、値を二乗して `c` を足す、をくり返します。
 - 至らない形：値が遠くへ飛ばない出発点の集まり（充填ジュリア集合）の外から出発した値は、遠くへ飛んでいき、形に残りません。
@@ -343,7 +343,7 @@
 
 - 場：Prigogine は、分かれ目の値より下では、平均の状態から外れる小さな流れが起きても、減衰して消える、と説明しています。
 - 波：温度の勾配がある値を越えると、一部のゆらぎが育ちます。
-- 縁：浮力と、それを抑える粘性・熱伝導が競り合います（Rayleigh の模型）。ベナールが実験した層は、上の面が開いた薄い層で、この模型とは条件が違います。越えたあとは、初めの乱れが十分に小さければ、いちばん速く育つ乱れの型が優勢になります。
+- 縁：浮力と、それを抑える粘性・熱伝導が競り合います（Rayleigh の模型）。この模型では、温度の勾配が分かれ目の値を越えたあと、初めの乱れが十分に小さければ、いちばん速く育つ乱れの型が優勢になります。ベナールが実験した層は、上の面が開いた薄い層で、この模型とは条件が違います。
 - 渦：育ったゆらぎが、外とのエネルギーのやりとりで支えられた秩序になり、層が細胞に分かれます。
 - 束：形のふぞろいな多角形の網が、条件を一様で一定に保つあいだ、ゆっくり正六角形の網に近づいていきます（ベナールの実験で報告された傾向）。
 
@@ -431,15 +431,13 @@
 <!--UML:assoc 心の現状分析手法 | 関係を縁の段に当てはめる | 創造の現状分析フレームワーク.使う所-->
 <!--UML:assoc Love駆動開発 | 開発の形を五つの語で書く | Love駆動開発.分析する()-->
 
-枠を使って実際にどう見るかは、やり方のページ「[創造の現状分析フレームワーク（やり方）](creation-framework-use.html)」にあります。
-
 ## やり方
 
 <!--OPEN-->
 
 - **五つの語で見る**：目の前の物事を五つの語で見て、いま起きていることを捉える。
 
-どの順で見るかは「[創造の現状分析フレームワーク（やり方）](creation-framework-use.html)」にあります。
+手順は三つです。時間と空間のスケールを決め、五つの語に当てはめ、気づきを置きます。例と合わせた説明は「[創造の現状分析フレームワーク（やり方）](creation-framework-use.html)」にあります。
 
 ## 発達の段階によって、どう受け取られうるか
 

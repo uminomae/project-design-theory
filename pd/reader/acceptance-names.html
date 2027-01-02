@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 acceptance-names-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="pd-adapts-ground" content="same-word | 受容という一つの語が、着いた所・そこへ向かう道・どこかまでは言わないものを指しているので、深さのグラデーションに合わせて読み替える">
     <title>受容と呼ばれるものを、深さのグラデーションにつなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/acceptance-names.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/acceptance-names.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/acceptance-names-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="「受容」と呼ばれてきたものを、このサイトの言葉に読み替えるページ（工事中）。受容を、否認・現実逃避（受容の手前）から、仕方なく認める所を通って、腹に落ちる所までのグラデーションで見る。それに合わせると、死の受容（キューブラー＝ロス）と期待外れの受容（新田信也の諦念）と、喪の受容（クライン。例は『葬送のフリーレン』）は深い所、ACT の受容はそこへ向かう道と読める。目印と合わせ方は Claude が置いたもので、段階や診断の基準ではない。">
@@ -93,6 +96,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="acceptance-names.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="acceptance-names-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -110,7 +117,7 @@
                 注記：目印と合わせ方は、使いながら見直します。
             </div>
             <header class="reader-hero">
-                <h1>受容と呼ばれるものを、深さのグラデーションにつなぐ <span class="reader-version" data-reader-version="1.015" title="版。直すたびに 0.001 上がります">ver. 1.015</span></h1>
+                <h1>受容と呼ばれるものを、深さのグラデーションにつなぐ <span class="reader-version" data-reader-version="1.016" title="版。直すたびに 0.001 上がります">ver. 1.016</span></h1>
                 <p class="reader-subtitle">現実逃避から、腹に落ちるまでのグラデーションに合わせる</p>
             </header>
             <article class="reader-article prose-block">

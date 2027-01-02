@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 guide-pm2-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="robots" content="noindex">
     <title>PM² から引く、このサイトの目次 — 欧州委員会の PM² 概要の節ごとに、読むページを並べる | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/guide-pm2.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/guide-pm2.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/guide-pm2-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="欧州委員会の PM² 概要（2026 年）の節ごとに、続きを読めるこのサイトのページを並べた目次です。心構え・仕立て・立ち上げから終結までの節から、構想・計画・進め方の設計・感情処理・振り返りなどのページへつなぎます。">
     <meta property="og:title" content="PM² から引く、このサイトの目次 — 欧州委員会の PM² 概要の節ごとに、読むページを並べる">
@@ -91,6 +94,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="guide-pm2.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="guide-pm2-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -108,7 +115,7 @@
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>PM² から引く、このサイトの目次 <span class="reader-version" data-reader-version="1.005" title="版。直すたびに 0.001 上がります">ver. 1.005</span></h1>
+                <h1>PM² から引く、このサイトの目次 <span class="reader-version" data-reader-version="1.006" title="版。直すたびに 0.001 上がります">ver. 1.006</span></h1>
                 <p class="reader-subtitle">欧州委員会の PM² 概要の節ごとに、読むページを並べる</p>
             </header>
             <article class="reader-article prose-block">

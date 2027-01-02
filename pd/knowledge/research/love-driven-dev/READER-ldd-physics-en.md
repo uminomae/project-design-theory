@@ -5,6 +5,14 @@ status: chapter of Part 2 of the English Love-Driven Development page, moved wit
 date: 2026-12-13
 ---
 
+<p class="reader-summary__title">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>How far do what is felt in the mind and the shapes that physics draws have the same structure?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>Each of the four explorations seems to overlap with a shape of physics. The driving source and kesson are shapes in which something unseen decides a movement that is seen. Awareness and creation are shapes in which what has been separated and named cannot, from the start, be cut apart. Whether it is the same law is left before the point of checking.</p>
+</div>
+
 This page is the chapter "How far does it resemble physics in structure?" of Part 2 of the reader below, "What I Want to Call Love-Driven Development β", moved to a separate page. The surrounding context can be read on the original page.
 
 <div class="reader-linkcards">
@@ -14,23 +22,25 @@ This page is the chapter "How far does it resemble physics in structure?" of Par
 </a>
 </div>
 
-## How far does it resemble physics in structure?
+## Beneath one feeling, there is an unseen layer
 
 <!--OPEN-->
 
-<a id="ldd-physics"></a>The question of this chapter is how far what is felt in the mind and the shapes that physics draws have the same structure.
-
-### Beneath one feeling, there is an unseen layer
+<a id="how-far-does-it-resemble-physics-in-structure"></a><a id="ldd-physics"></a>The question of this page is how far what is felt in the mind and the shapes that physics draws have the same structure.
 
 As an analogy, take heat. When you go into a sauna, your skin feels hot. The feeling of hot is one. In the latter half of the nineteenth century, physics explained the temperature of a gas by linking it to the average energy of the flying-about motion of countless invisible molecules. Beneath one feeling, the motion of countless molecules turned out to be going on.
 
-What this analogy is meant to say is two things. The first is that even when an explanation of the layer below is found, the feeling of the layer above does not disappear. Even after the motion of molecules was understood, the feeling of hot remained as it was; the explanation only told us what the body had been receiving. So setting physics and the mind side by side does not become a story that the mind is nothing but the motion of molecules. The second is that beneath a feeling there may be a layer not yet seen. Beneath the feelings of being drawn, or of something welling up, might there also be something like what the motion of molecules is for heat? This is pjdhiro's estimate, placed below. Whether it follows the same laws as physics is not yet known. This chapter first looks at how far the shapes resemble each other.
+What this analogy is meant to say is two things. The first is that even when an explanation of the layer below is found, the feeling of the layer above does not disappear. Even after the motion of molecules was understood, the feeling of hot remained as it was; the explanation only told us what the body had been receiving. So setting physics and the mind side by side does not become a story that the mind is nothing but the motion of molecules.
 
-### Which shapes of physics the four explorations overlap with
+The second is that beneath a feeling there may be a layer not yet seen. Beneath the feelings of being drawn, or of something welling up, might there also be something like what the motion of molecules is for heat? This is pjdhiro's estimate, placed below. Whether it follows the same laws as physics is not yet known. This page first looks at how far the shapes resemble each other.
 
-Physics, too, has a way of seeing one thing from several shapes. The physicist Bohm, in his textbook *Quantum Theory* (1951), cited the story of [the blind men and the elephant](ldd-drivers-en.html#ldd-blind-elephant) to explain that light behaves like particles in some situations and like waves in others. Just as the one idea of an elephant brings together the blind men's separate experiences, he asks whether one idea can be found that brings together the separate experiences of light. The shapes of physics lined up in this chapter, too, are not set out with any one of them as Love's answer, but as each touching one face of the invisible driving source.
+## Which shapes of physics the four explorations overlap with
 
-The two chapters of Part 2 borrowed shapes from physics: the [gravity well](gravity-well-en.html), the change of scale from classical to quantum touched on in a fold, and the vortices between the waves and the fluctuation of the field. Gathering the borrowed shapes in one place, each of the four explorations this reader is built from seems to overlap with a shape of physics, as follows.
+<!--OPEN-->
+
+Physics, too, has a way of seeing one thing from several shapes. The physicist Bohm, in his textbook *Quantum Theory* (1951), cited the story of [the blind men and the elephant](blind-men-elephant-en.html) to explain that light behaves like particles in some situations and like waves in others. Just as the one idea of an elephant brings together the blind men's separate experiences, he asks whether one idea can be found that brings together the separate experiences of light. The shapes of physics lined up in this chapter, too, are not set out with any one of them as Love's answer, but as each touching one face of the invisible driving source.
+
+The two chapters of Part 2 borrowed shapes from physics: the [gravity well](gravity-well-en.html), the change of scale from classical to quantum in "[What shape does creation take?](ldd-creation-en.html)", and the vortices between the waves and the fluctuation of the field. Gathering the borrowed shapes in one place, each of the four explorations this reader is built from seems to overlap with a shape of physics, as follows.
 
 - The driving source, with the center of the gravity well: the center that moves things is hard to see from what it moves.
 - Kesson, with the direction of a wave (its phase): it does not show up in numbers on its own, and yet it works.
@@ -41,13 +51,13 @@ The driving source and kesson are shapes in which something unseen decides a mov
 
 <details><summary>More — the four explorations and the shapes of physics</summary>
 
-**The driving source and gravity.** In the figure of the gravity well, the things around revolve along the hollow made by the mass at the center. Where it overlaps with the driving source of the previous chapter is that the center that moves things is hard to see from what it moves.
+**The driving source and gravity.** In the figure of the gravity well, the things around revolve along the hollow made by the mass at the center. Where it overlaps with the [driving source](love-driven-dev-en.html#ldd-drive) that Love-Driven Development looks at is that the center that moves things is hard to see from what it moves.
 
 **Kesson and the phase of waves.** A wave in quantum mechanics has a size and a direction (its phase). The probability of where the particle is found is set by the size of the wave (the square of its absolute value; the probability density at each position), and the direction does not enter. But when two waves are overlapped under matched conditions, the difference in direction shows up clearly as interference fringes. The phase itself does not show up in numbers on its own, yet where waves overlap it produces a definite difference.
 
-This is where it overlaps with the shape of kesson-driven thinking: a value that is 0 in cognition and yet works (seen as the analogy of the imaginary axis in the Part 3 chapter "[When signals and thoughts part, one feels a lack](love-driven-dev-en.html#ldd-kesson)"). What overlaps is the behavior. A value on the imaginary axis is a magnitude whose projection onto the axis of action is 0. Phase is a direction that disappears when the absolute value is taken. The reasons they do not show up in numbers differ, but they share not showing up in numbers on their own and yet working.
+This is where it overlaps with the shape of kesson-driven thinking: a value that is 0 in cognition and yet works (seen as the analogy of the imaginary axis in "[What Is Lack?](lack-en.html#ldd-kesson)"). What overlaps is the behavior. A value on the imaginary axis is a magnitude whose projection onto the axis of action is 0. Phase is a direction that disappears when the absolute value is taken. The reasons they do not show up in numbers differ, but they share not showing up in numbers on their own and yet working.
 
-**Awareness and observation.** In the quantum world, measuring can change the state of what is measured. For example, measuring position precisely disturbs momentum. In models of measurement, during measurement the object being measured and a small part of the apparatus (the probe) are taken together as one system, and its change over time is written. After the measurement, only the probe side is measured and read off on the scale. The model writes only this far; it does not write that the observing side and the observed side become inseparable. This page sees this form, writing the two together during measurement, as an analogy overlapping with where metacognition, dividing oneself, ends up.
+**Awareness and observation.** In the quantum world, measuring can change the state of what is measured. For example, measuring position disturbs momentum. That disturbance, however, can be made smaller than the limit once assumed. In models of measurement, during measurement the object being measured and a small part of the apparatus (the probe) are taken together as one system, and its change over time is written. After the measurement, only the probe side is measured and read off on the scale. The model writes only this far; it does not write that the observing side and the observed side become inseparable. This page sees this form, writing the two together during measurement, as an analogy overlapping with [where metacognition, dividing oneself, ends up](gravity-love-en.html#gl-shikan).
 
 **Creation and the fluctuations of the field.** In quantum field theory, particles appear as one of the ways a field vibrates (an excitation). Separately, as a matter of fluids, in superfluid helium the flow around a vortex (circulation) appears only in fixed units. This page reads this as an example of a vortex that cannot be cut off from the fluid. Both overlap with the shape of creation in which a named vortex cannot be taken out of the field.
 
@@ -61,7 +71,9 @@ Sources: Born (1954) Nobel lecture "The statistical interpretation of quantum me
 
 </details>
 
-### Do the wave motion of matter and love follow the same laws?
+## Do the wave motion of matter and love follow the same laws?
+
+<!--OPEN-->
 
 Behind borrowing the shapes of physics lies one estimate of pjdhiro's.
 
@@ -73,7 +85,7 @@ Whether it is the same law is left before the point of checking. What keeps bein
 
 <details><summary>More — the mind as an apparatus of interpretation</summary>
 
-The view that the mind interprets signals arising in the body and senses them as feelings also exists in research. Feelings here means the feelings that are felt. The Japanese word *kanjō* (feeling) has pointed at once to the state of the body and brain, the feelings that are felt, and the concept in words ("[What is emotion?](emotion.html#emo-meanings)" (in Japanese)). Barrett's theory of constructed emotion (a theory of what is called emotion in English) holds that the brain, with concepts drawn from past experience, anticipates sensations coming from inside and outside the body, adjusts them against the incoming signals, and constructs emotions on the spot. Its explanation is that the same sensation can have many causes.
+The view that the mind interprets signals arising in the body and senses them as feelings also exists in research. Feelings here means the feelings that are felt. The Japanese word *kanjō* (feeling) has pointed at once to the state of the body and brain, the feelings that are felt, and the concept in words ("[What Is Emotion?](emotion-en.html#emo-meanings)"). Barrett's theory of constructed emotion (a theory of what is called emotion in English) holds that the brain, with concepts drawn from past experience, anticipates sensations coming from inside and outside the body, adjusts them against the incoming signals, and constructs emotions on the spot. Its explanation is that the same sensation can have many causes.
 
 In this reader's words: the body receives the magnitude of the value itself, and the mind, as an apparatus of interpretation, projects it and reads it as love or anxiety. How the same unseen beyond is read changes with the signals that are welling up.
 

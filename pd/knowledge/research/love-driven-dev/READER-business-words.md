@@ -18,7 +18,7 @@ date: 2026-12-13
 
 このページは、「[Love駆動開発と呼びたいもの β](love-driven-dev.html)」の第六部の章「[事業の言葉は、どこで誤解されるか](love-driven-dev.html#事業の言葉はどこで誤解されるか)」を、別のページに分けたものです。
 
-受け取った言葉を確かめる使い方を、事業の場面でよく使われる三つの言葉、構想・心の言葉・価値創造で見ます。
+受け取った言葉を確かめる使い方を、事業の場面でよく使われる言葉で見ます。取り上げるのは、構想、七つの心の言葉、価値創造です。
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 心理的安全性や GRIT のような心の言葉は、理論の側では集団や関係のこととして書かれているものも多いのに、現場では、人の内側にある能力や資質や状態として受け取られがちです。言葉はどれも、合う場面ではそのまま効き、誤解は、見ている視点の違いのところで生まれています。構想は、出どころを一つに決めると、分かった気になって、探す手が止まります。価値創造という言葉は、価値は商品の中に埋め込むもの、創造はクリエーターがするもの、と受け取られがちで、pjdhiro の見方では、創造は個人の能力だけではありません。
@@ -30,7 +30,7 @@ date: 2026-12-13
 
 構想は、どこから来るのでしょうか。
 
-事業の進め方としてよく示されるのは、まず市場を調べて構想を立て、それから動き出す、という順番です。経験を積んだ起業家がどう進めるかを、調べた研究があります。デューやサラスバシーたちは、会社を興し、その一社に十年を超えてとどまり、株式公開まで導いた起業家 27 人と、経営大学院（MBA）の学生 37 人に、同じ新しい製品で事業を立ち上げる課題を解いてもらい、考えていることを声に出してもらいました。
+事業の進め方としてよく示されるのは、まず市場を調べて構想を立て、それから動き出す、という順番です。経験を積んだ起業家がどう進めるかを、調べた研究があります。デューやサラスバシーたちは、自分で、または仲間と会社を興し、そのうち少なくとも一社で十年を超えて働き、その会社を株式公開まで導いた起業家 27 人と、経営大学院（MBA）の学生 37 人に、同じ新しい製品で事業を立ち上げる課題を解いてもらい、考えていることを声に出してもらいました。
 
 起業家の多くは、アンケートのような市場調査のやり方を退けました。課題に書かれた市場の予測の数字を信じないと言った人は、起業家では 27 人中 15 人、学生では 37 人中 2 人でした。ある起業家は、課題に答えて、アンケートのような調べの代わりに、まず売りに行き、売ることそのものを市場調査にする、機械ができる前から、と話しています。
 
@@ -42,7 +42,7 @@ pjdhiro は、自己紹介で、この形に近いことを言っています。
 
 <a id="ldd-housekeeper"></a><strong>pjdhiro の体験：</strong>私は自己紹介で家政婦さんみたいなことが得意ですとよく言いますね。プロジェクトをリードする人材に対し、未来のビジョンを持ち、到達までの構想と計画をもち、不確実性を貫通するような予測と信念を持つ力強い人というイメージがあると思っていて、そのような方ではないので誤解しないように。不確実性には（現場に行く＋判断し適応する）を後置再帰でやってるだけのシンプルなプロセスかもしれません。<!--出どころ:発言 2026-12-27-->
 
-後置再帰は、先へ進んでから、戻りながらまとめる形です。式と例は「[このサイトについて - 目次](about.html#ab-pjdhiro)」にあります。
+後置再帰は、先へ進んでから、戻りながらまとめる形です。たとえば、三つの現場を順に訪ね、三つ目から戻りながら判断します。一つ目の現場の判断には、二つ目と三つ目で分かったことも使います。式と例は「[このサイトについて - 目次](about.html#ab-pjdhiro)」にあります。
 
 家政婦は、訪ねた家にある材料や道具と、その日の暮らしの様子から、できることを組み立てます。手元にある材料から作れる料理を思い描く料理人の側の仕事と読めます。現場に行き、判断し、適応することをくり返す進め方は、デューたちの調査で、ある起業家が、まず売りに行き、売ることそのものを市場調査にする、と話していたことにも重なります。構想が、動いた先で形をとることもある、という一面です。構想の出どころについて、pjdhiro は、ほかの面も並べています。
 
@@ -89,7 +89,7 @@ pjdhiro は、期待外れになるかどうかは、能力と、心理防衛機
 
 <!--REF:経営学・起業研究-->
 
-起業家と MBA の学生の課題の調査：[Dew, Read, Sarasvathy & Wiltbank (2009)](https://doi.org/10.1016/j.jbusvent.2008.02.002) "Effectual versus predictive logics in entrepreneurial decision-making: Differences between experts and novices", *Journal of Business Venturing* 24(4):287–309（著者らの研究の拠点 effectuation.org に置かれた[誌面の PDF](https://effectuation.org/hubfs/Journal%20Articles/Other%20Unfiled%20Articles/Effectual-versus-predictive-logics-copy-1.pdf) で本文照合済。27 人と 37 人は p.287 の要旨、起業家の概説は p.288、選んだ条件（会社を興し、その一社に十年を超えてとどまり、株式公開まで導いたこと）と標本の数は p.294 の 5.2 節と表 2、従来型の市場調査を退けたことと予測の数字を信じなかった人数は p.298、まず売りに行くという起業家の言葉は p.298 の表 5、起業家の考え方をエフェクチュアルと呼ぶところは p.288、手段から始めて新しい目的を生む論理と料理人のたとえは p.293）。
+起業家と MBA の学生の課題の調査：[Dew, Read, Sarasvathy & Wiltbank (2009)](https://doi.org/10.1016/j.jbusvent.2008.02.002) "Effectual versus predictive logics in entrepreneurial decision-making: Differences between experts and novices", *Journal of Business Venturing* 24(4):287–309（著者らの研究の拠点 effectuation.org に置かれた[誌面の PDF](https://effectuation.org/hubfs/Journal%20Articles/Other%20Unfiled%20Articles/Effectual-versus-predictive-logics-copy-1.pdf) で本文照合済。27 人と 37 人は p.287 の要旨、起業家の概説は p.288、選んだ条件（単独または共同で会社を興し、少なくとも一社で十年を超えて働き、その会社を株式公開まで導いたこと）と標本の数は p.294 の 5.2 節と表 2、従来型の市場調査を退けたことと予測の数字を信じなかった人数は p.298、まず売りに行くという起業家の言葉は p.298 の表 5、起業家の考え方をエフェクチュアルと呼ぶところは p.288、手段から始めて新しい目的を生む論理と料理人のたとえは p.293）。
 
 </details>
 
@@ -111,7 +111,7 @@ Google の人事の部門が 180 を超える社内のチームを調べたと�
 
 <!--FIGURE:business-words-uml-->
 
-ここから、言葉ごとに、定義、よくある誤解、Love駆動開発の視点で見た解釈、効く条件を並べます。
+ここから、言葉ごとに、定義、よくある誤解、Love駆動開発の視点で見た解釈、効く条件を並べます。「よくある誤解」は、葛藤の表を除いて、見聞きした例です。調査で確かめたものではありません。
 
 ### <span class="toc-sec"></span>心理的安全性
 
@@ -215,7 +215,7 @@ GRIT を読み解くとき、pjdhiro が先に気にかけているのは、そ�
 
 </div>
 
-では、内発的動機は、どこから湧くのでしょうか。理論は、そこを問わず、進化の中で得た傾向と見て、それを引き出し保つ条件と弱める条件を調べています。Love駆動開発の見方では、そこをもう一段探してきました。人は、Love と呼びたい場の歪みの中で、Love と私とのギャップを欠けとして体で感じ、その欠けに動かされる、という見方です（「[それが、プロジェクトの駆動源である](ldd-love.html#ldd-conclusion)」の節）。
+では、内発的動機は、どこから湧くのでしょうか。ライアンとデシの理論は、この意欲を、人が進化の中で得た傾向と見て、どんな条件で引き出され、保たれ、弱まるかを調べています。Love駆動開発の見方では、活動を面白いと感じて動き出す、その手前で何が働いているのかを探してきました。人は、Love と呼びたい場の歪みの中で、Love と私とのギャップを欠けとして体で感じ、その欠けに動かされる、という見方です（「[それが、プロジェクトの駆動源である](ldd-love.html#ldd-conclusion)」の節）。
 
 この見方では、活動そのものの面白さに動かされることも、その駆動が生む渦の一つに当てた名前です。pjdhiro は、同じ駆動が、成果の向きにも、お金や名誉や権力の向きにも、知識のようなお金にならないものの向きにもドリフトすると見ています（[起業家の心に足した視点](ldd-drivers.html#ldd-drift)）。内発的動機の誤解は、その中から、成長し学ぶ理想の向きだけを取り出すところにある、と読めます。
 
@@ -282,7 +282,7 @@ GRIT を読み解くとき、pjdhiro が先に気にかけているのは、そ�
 
 チームの葛藤の研究も、葛藤を良いか悪いかの一つには決めていません。総説によると、人柄や関係をめぐる葛藤は、成果を下げる向きで一貫していて、仕事の手順や役割をめぐる葛藤は、それよりもさらに成果や満足を下げる向きにあります。たとえば、手術の最中に麻酔科医が外科医の人柄や力量を悪く言えば、生まれた緊張は仕事の妨げになるだけです（総説のたとえ話）。
 
-仕事の中身をめぐる葛藤も、総じてチームの働きには負で、関係の対立とはっきり分けられるときに負の効果が小さくなる、と総説はまとめ、その分け方は実際には難しい、とも書いています。ただ、116 本の研究を合わせたメタ分析で、全体としては成果との関係が見られず、仕事の中身の対立が関係の対立と結びつきにくい研究では、成果と正の関係がありました（Greer ほか 2012 年）。
+仕事の中身をめぐる葛藤も、総じてチームの働きには負で、関係の対立とはっきり分けられるときに負の効果が小さくなる、と総説はまとめ、その分け方は実際には難しい、とも書いています。一方、デ・ウィットたちが 116 本の研究をまとめた分析では、仕事の中身をめぐる葛藤とチームの成果のあいだに、全体としては強い負の関係は見つかりませんでした。仕事の中身の対立が関係の対立と結びつきにくい研究ほど、成果との関係は正の向きに寄っていました。
 
 「[創造の探索](https://uminomae.github.io/project-design-theory/cs/)」は、創造の五段階の縁を「異質なものが出会い、ぶつかる境目」と書いています。
 
@@ -298,7 +298,7 @@ GRIT を読み解くとき、pjdhiro が先に気にかけているのは、そ�
 
 ### <span class="toc-sec"></span>起業家精神
 
-🚧 工事中
+下の表だけを置いています。表のあとの解説は、🚧 工事中です。
 
 <div class="tablefit cols-2">
 
@@ -319,7 +319,7 @@ Google のチームの調査：Julia Rozovsky "The five keys to a successful Goo
 
 <!--REF:心理学-->
 
-出典：[Edmondson (1999)](https://doi.org/10.2307/2666999) *Administrative Science Quarterly* 44(2):350（MIT の授業の読み物として大学のサーバーに置かれた誌面の走査で本文照合済。定義 p.354）／[Schein (1995)](https://hdl.handle.net/1721.1/2576) "Kurt Lewin's Change Theory in the Field and in the Classroom: Notes Toward a Model of Managed Learning", MIT Sloan Working Paper 3821（MIT の機関リポジトリにある PDF の Wayback の記録（2025 年 6 月 22 日）で本文照合済。pp.3–5）／[Duckworth, Peterson, Matthews & Kelly (2007)](https://doi.org/10.1037/0022-3514.92.6.1087) *Journal of Personality and Social Psychology* 92(6):1087（著者のペンシルベニア大学の頁にあった誌面の PDF の Wayback の記録（2014 年 7 月 26 日）で本文照合済。定義 pp.1087–1088）／[Luthar, Cicchetti & Becker (2000)](https://doi.org/10.1111/1467-8624.00164) *Child Development* 71(3):543（米国国立医学図書館の PMC にある著者稿 PMC1885202 で本文照合済。p.543）／[Ryan & Deci (2000)](https://doi.org/10.1037/0003-066X.55.1.68) *American Psychologist* 55(1):68（著者たちの Center for Self-Determination Theory のサイトにある誌面の PDF で本文照合済。pp.70–72）／[Keats, letter to George and Thomas Keats (1817 年 12 月)](https://www.gutenberg.org/ebooks/35698)（Colvin 編 *Letters of John Keats to His Family and Friends*, Macmillan, 1891 年初版・1925 年の刷の Letter XXIV を、Project Gutenberg の公開版で本文照合済。定義の文とコールリッジ・美の感覚の文は p.48）／[Ujihara, Onashi, Suzuki ほか (2026)](https://doi.org/10.7759/cureus.101208) "Negative Capability-Related Dimensions Among Local Government Public Health Nurses in Japan and Their Associated Factors", *Cureus* 18(1):e101208（出版社の公開版〔CC BY〕で本文照合済。紹介の文 p.2）／[Kilmann & Thomas (1977)](https://doi.org/10.1177/001316447703700204) "Developing a forced-choice measure of conflict-handling behavior: The 'MODE' instrument", *Educational and Psychological Measurement* 37(2):309–325（共著者 Kilmann の会社のサイトにある誌面の PDF で本文照合済。五つの型 p.309 の要旨、Thomas と Kilmann の 1974 年の質問紙 p.313・p.325、二つの軸 p.310）／[Greer, Saygi, Aaldering & de Dreu (2012)](https://doi.org/10.1111/j.1365-2923.2012.04321.x) "Conflict in medical teams: opportunity or danger?", *Medical Education* 46(10):935–942（出版社の無料公開版で本文照合済。節 Introduction・Conflict types・Effective conflict management）／[Festinger & Carlsmith (1959)](https://doi.org/10.1037/h0041593) "Cognitive consequences of forced compliance", *Journal of Abnormal and Social Psychology* 58:203–210（York University の Classics in the History of Psychology の打ち直しで本文照合済。pp.203–204・207–208。照合は「創造の探索」の心理学の記録）／[『最新 心理学事典』「葛藤」](https://kotobank.jp/word/%E8%91%9B%E8%97%A4)（佐藤健二・大渕憲一 執筆。コトバンクの公開版で本文照合済）／[『デジタル大辞泉』「認知的不協和」](https://kotobank.jp/word/%E8%AA%8D%E7%9F%A5%E7%9A%84%E4%B8%8D%E5%8D%94%E5%92%8C)（小学館。コトバンクの公開版で本文照合済）／[Alvarez & Barney (2007)](https://doi.org/10.1002/sej.4) "Discovery and creation: alternative theories of entrepreneurial action", *Strategic Entrepreneurship Journal* 1(1–2):11–26（研究の拠点 effectuation.org に置かれた誌面の PDF で本文照合済。機会を見つける見方とつくる見方を二つの理論として並べる要旨 p.11）。葛藤の表を除き、よくある誤解の例は、出典のない見聞です。
+出典：[Edmondson (1999)](https://doi.org/10.2307/2666999) *Administrative Science Quarterly* 44(2):350（MIT の授業の読み物として大学のサーバーに置かれた誌面の走査で本文照合済。定義 p.354）／[Schein (1995)](https://hdl.handle.net/1721.1/2576) "Kurt Lewin's Change Theory in the Field and in the Classroom: Notes Toward a Model of Managed Learning", MIT Sloan Working Paper 3821（MIT の機関リポジトリにある PDF の Wayback の記録（2025 年 6 月 22 日）で本文照合済。pp.3–5）／[Duckworth, Peterson, Matthews & Kelly (2007)](https://doi.org/10.1037/0022-3514.92.6.1087) *Journal of Personality and Social Psychology* 92(6):1087（著者のペンシルベニア大学の頁にあった誌面の PDF の Wayback の記録（2014 年 7 月 26 日）で本文照合済。定義 pp.1087–1088）／[Luthar, Cicchetti & Becker (2000)](https://doi.org/10.1111/1467-8624.00164) *Child Development* 71(3):543（米国国立医学図書館の PMC にある著者稿 PMC1885202 で本文照合済。p.543）／[Ryan & Deci (2000)](https://doi.org/10.1037/0003-066X.55.1.68) *American Psychologist* 55(1):68（著者たちの Center for Self-Determination Theory のサイトにある誌面の PDF で本文照合済。pp.70–72）／[Keats, letter to George and Thomas Keats (1817 年 12 月)](https://www.gutenberg.org/ebooks/35698)（Colvin 編 *Letters of John Keats to His Family and Friends*, Macmillan, 1891 年初版・1925 年の刷の Letter XXIV を、Project Gutenberg の公開版で本文照合済。定義の文とコールリッジ・美の感覚の文は p.48）／[Ujihara, Onashi, Suzuki ほか (2026)](https://doi.org/10.7759/cureus.101208) "Negative Capability-Related Dimensions Among Local Government Public Health Nurses in Japan and Their Associated Factors", *Cureus* 18(1):e101208（出版社の公開版〔CC BY〕で本文照合済。紹介の文 p.2）／[Kilmann & Thomas (1977)](https://doi.org/10.1177/001316447703700204) "Developing a forced-choice measure of conflict-handling behavior: The 'MODE' instrument", *Educational and Psychological Measurement* 37(2):309–325（共著者 Kilmann の会社のサイトにある誌面の PDF で本文照合済。五つの型 p.309 の要旨、Thomas と Kilmann の 1974 年の質問紙 p.313・p.325、二つの軸 p.310）／[Greer, Saygi, Aaldering & de Dreu (2012)](https://doi.org/10.1111/j.1365-2923.2012.04321.x) "Conflict in medical teams: opportunity or danger?", *Medical Education* 46(10):935–942（出版社の無料公開版で本文照合済。節 Introduction・Conflict types・Effective conflict management）／[Festinger & Carlsmith (1959)](https://doi.org/10.1037/h0041593) "Cognitive consequences of forced compliance", *Journal of Abnormal and Social Psychology* 58:203–210（York University の Classics in the History of Psychology の打ち直しで本文照合済。pp.203–204・207–208。照合は「創造の探索」の心理学の記録）／[『最新 心理学事典』「葛藤」](https://kotobank.jp/word/%E8%91%9B%E8%97%A4)（佐藤健二・大渕憲一 執筆。コトバンクの公開版で本文照合済）／[『デジタル大辞泉』「認知的不協和」](https://kotobank.jp/word/%E8%AA%8D%E7%9F%A5%E7%9A%84%E4%B8%8D%E5%8D%94%E5%92%8C)（小学館。コトバンクの公開版で本文照合済）／[Alvarez & Barney (2007)](https://doi.org/10.1002/sej.4) "Discovery and creation: alternative theories of entrepreneurial action", *Strategic Entrepreneurship Journal* 1(1–2):11–26（研究の拠点 effectuation.org に置かれた誌面の PDF で本文照合済。機会を見つける見方とつくる見方を二つの理論として並べる要旨 p.11）。葛藤の表を除き、よくある誤解の例は、出典のない見聞です。葛藤のメタ分析は [de Wit, Greer & Jehn (2012)](https://doi.org/10.1037/a0024844) "The paradox of intragroup conflict: A meta-analysis", *Journal of Applied Psychology* 97(2):360–390（要旨で照合。本文は読んでいない）。
 
 </details>
 

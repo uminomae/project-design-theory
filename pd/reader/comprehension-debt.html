@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 comprehension-debt-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>昔から積もった理解負債は、AI で清算されるのか | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/comprehension-debt-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="昔から積もった理解負債は AI で清算されるのかを問う読み物。使うものに理解が追いつかない差を、文字から AI までの時代にたどり、過去の差がどう埋まり、誰が払い、なぜ止まらなかったのかを見る。AI が差を広げるのか埋めるのかと、一人の人生に残る同じ形の差も探る。">
     <meta property="og:title" content="昔から積もった理解負債は、AI で清算されるのか">
@@ -93,6 +96,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="comprehension-debt.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="comprehension-debt-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -110,7 +117,7 @@
                 注記：清算の章の五段階の表の一部は工事中です。心の段階と理解負債がどうつながるかは、まだ確かめていない問いです。一人の人生の話（第九章）は、まだ結論につながっていません。
             </div>
             <header class="reader-hero">
-                <h1>昔から積もった理解負債は、AI で清算されるのか <span class="reader-version" data-reader-version="1.286" title="版。直すたびに 0.001 上がります">ver. 1.286</span></h1>
+                <h1>昔から積もった理解負債は、AI で清算されるのか <span class="reader-version" data-reader-version="1.287" title="版。直すたびに 0.001 上がります">ver. 1.287</span></h1>
                 <p class="reader-subtitle">なぜ、負債を負ってまで進むのか</p>
             </header>
             <article class="reader-article prose-block">

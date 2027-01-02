@@ -1,6 +1,6 @@
 ---
 title: How Far Do the Ideas of Management Studies Work?
-status: English edition of READER-management-drivers.md, translated by Claude (2026-12-25) from the Japanese version last updated on 2026-12-26. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-management-drivers.md, translated by Claude (2026-12-25, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-28. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-26
 ---
 
@@ -21,7 +21,7 @@ date: 2026-12-26
 This page's assessment is that each of the 21 ways of thinking lined up in the seven divisions works in situations that suit it. When one way of thinking is treated as the right answer that works in every situation, misreadings arise in the situations where it does not work. For example, shareholder value maximization works when decisions about gathering and allocating resources are made with a single yardstick; when it is spread, and the profit figures are taken to reflect all of a company's workings, things that do not easily show up in numbers, such as trust and motivation, drop out of the decision.
 </div>
 
-"[Love-Driven Development: What Has Management Studies Seen as the Driving Source?](ldd-drivers-en.html#ldr-seven)" lined up representative ways of thinking in a table of seven rows, by the difference in driving source. This page takes those ways of thinking out one at a time and looks, in one table for each division, at the situations where each works well and at the misreadings likely to arise when it is spread as the right answer that works in every situation. The way the tables are divided, and the content of the two columns, are Claude's arrangement.
+"[Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory](ldd-drivers-en.html#ldr-seven)" lined up representative ways of thinking in a table of seven rows, by the difference in driving source. This page takes those ways of thinking out one at a time and looks, in one table for each division, at the situations where each works well and at the misreadings likely to arise when it is spread as the right answer that works in every situation. The way the tables are divided, and the content of the two columns, are Claude's arrangement.
 
 ## External environment
 
@@ -40,7 +40,7 @@ This page's assessment is that each of the 21 ways of thinking lined up in the s
 
 </div>
 
-The table that looks at it, as one of Mintzberg's ten schools, by driving source and the five stages of creation is in [Mintzberg's schools, seen through driving sources and the flow of creation](mintzberg-schools-en.html#the-environmental-school).
+The table that looks at it, as one of Mintzberg's ten schools, by driving source and the five stages of creation is in [Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation](mintzberg-schools-en.html#the-environmental-school).
 
 <details><summary>More — origins and ways of thinking</summary>
 
@@ -153,7 +153,7 @@ pjdhiro writes of having a feeling of collecting "things that are believed to be
 
 </div>
 
-The table that looks at it, as one of Mintzberg's ten schools, by driving source and the five stages of creation is in [Mintzberg's schools, seen through driving sources and the flow of creation](mintzberg-schools-en.html#the-entrepreneurial-school).
+The table that looks at it, as one of Mintzberg's ten schools, by driving source and the five stages of creation is in [Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation](mintzberg-schools-en.html#the-entrepreneurial-school).
 
 <details><summary>More — origins and ways of thinking</summary>
 

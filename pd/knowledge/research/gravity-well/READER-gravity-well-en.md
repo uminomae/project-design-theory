@@ -1,6 +1,6 @@
 ---
 title: "What Is a Gravity Well"
-status: English edition of READER-gravity-well.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-gravity-well.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -33,7 +33,9 @@ A gravity well is a schematic picture that draws the gravitational field around 
 
 <a id="gw-what"></a>A gravity well is a picture that draws the working of gravity as a hollow shaped like a mortar. This site uses that name for this picture.
 
-Here gravity is seen as a gravitational field. A gravitational field arises around a mass. In general relativity, this is written as the curvature of spacetime. In Newtonian mechanics, the gravitational field around a mass can be drawn as the depth of a hollow (the gravitational potential). The deeper the hollow at a place, the more energy it takes to get out of there. The picture that makes this hollow three-dimensional is the gravity well.
+Here gravity is seen as a gravitational field. A gravitational field arises around a mass. In general relativity, this is written as the curvature of spacetime.
+
+In Newtonian mechanics, the gravitational field around a mass can be drawn as the depth of a hollow (the gravitational potential). The deeper the hollow at a place, the more energy it takes to get out of there. The picture that makes this hollow three-dimensional is the gravity well.
 
 <div class="microworld glow-card" data-gravity-love role="group" aria-label="An interactive figure placing a gravity well and a well of love side by side">
 <p class="mw-title">Two wells of the same shape</p>
@@ -46,7 +48,9 @@ Here gravity is seen as a gravitational field. A gravitational field arises arou
 <p class="mw-fallback">(Where JavaScript runs, two 3D wells appear here side by side. In both, a grid sinks toward the center and five points orbit around it. The center on the left is the Sun; the center on the right is love. Press "View from the center" to look around from the bottom of the hollow.)</p>
 </div>
 
-Figure A on the left is the gravity well. The flat grid is the surface of the gravitational potential, and the mass of the Sun at the center makes it sink downward. The points around it turn faster the closer in they are and more slowly the farther out they are (the form of Kepler's laws. The speeds of the points were given separately, imitating circular orbits around the Sun; they were not calculated from the shape of the hollow in the figure). The figure can be turned by dragging. Press "View from the center" to stand at the bottom of the well and look around.
+Figure A on the left is the gravity well. The flat grid is the surface of the gravitational potential, and the mass of the Sun at the center makes it sink downward. The points around it turn faster the closer in they are and more slowly the farther out they are (the form of Kepler's laws. The speeds of the points were given separately, imitating circular orbits around the Sun; they were not calculated from the shape of the hollow in the figure).
+
+The figure can be turned by dragging. Press "View from the center" to stand at the bottom of the well and look around.
 
 Figure B on the right places love at the center of a hollow of the same shape and draws people, intentions, actions, feelings and relations turning around it. The two shapes are exactly the same; only the labels and the colors differ. When one of them is dragged, the other turns by the same angle. The figure on the right is an analogy.
 
@@ -123,7 +127,9 @@ Sources: [Rubin & Ford (1970)](https://doi.org/10.1086/150317) *ApJ* 159:379 / [
 - **The center becomes an engine.** From the center of M87, a jet spouting out at close to the speed of light extends over several thousand light-years. In January 2026, from EHT observations, signs of a component thought to be the base of that jet were caught very close to the black hole (about 0.09 light-years as projected on the sky). This is a still provisional detection from observational data of 2021, and the researchers themselves treat its brightness as an upper limit. As for the source of the jet's power, one leading model holds that the energy of the black hole's rotation is drawn out through a magnetic field.
 - **A center that things turn around.** At the center of the Milky Way galaxy, stars go around a heavy point that cannot be seen with the eyes (at the position of the radio source Sagittarius A\*). Half of the 2020 Nobel Prize in Physics went to two researchers, Reinhard Genzel and Andrea Ghez, who followed those orbits for decades and showed that there is a supermassive compact object at the center (thought to be a black hole).
 
-A black hole also differs from the Sun. The Sun, too, rotates, but for the black hole of M87 there are observations indicating that it is rotating, and the jet is thought to get its power from that rotation. In the sense that the rotation itself is a source of power, it is not a center that completely "does not move". Also, the Sun makes up 99.8% of the mass of the solar system. By contrast, the range in which the gravity of the black hole at the center of the Milky Way galaxy dominates its surroundings is, as a rough guide, about six to ten light-years from the center (2 to 3 parsecs). From the way the gas and stars in the outer parts of galaxies turn, there is inferred to be mass that cannot be seen by light (thought to be dark matter).
+A black hole also differs from the Sun. The Sun, too, rotates, but for the black hole of M87 there are observations indicating that it is rotating, and the jet is thought to get its power from that rotation. In the sense that the rotation itself is a source of power, it is not a center that completely "does not move". Also, the Sun makes up 99.8% of the mass of the solar system.
+
+By contrast, the range in which the gravity of the black hole at the center of the Milky Way galaxy dominates its surroundings is, as a rough guide, about six to ten light-years from the center (2 to 3 parsecs). From the way the gas and stars in the outer parts of galaxies turn, there is inferred to be mass that cannot be seen by light (thought to be dark matter).
 
 The "center" of elementary particles such as the electron is covered in "[What Is a Gravity Well: What Happens When You Look Ever Closer?](looking-closer-en.html)".
 
@@ -175,11 +181,29 @@ How gravity is described differs from theory to theory. There is the view that w
 
 ## Applied to the five stages of creation
 
-🚧 Under construction.
+<a id="gw-five"></a>Claude's reading: might the gravity well be read as corresponding to the "field" in the five stages of creation? The field is a state like a stable sea, before waves rise. In the picture of the well, the hollowed field is there first, and the movement around it is decided from there. Here the stages are tentatively applied to the story of the discovery of Neptune, in which that field turned out to have a center not yet seen.
+
+- **Field**: The planets go around in the deep hollow made by the Sun. Uranus, found in 1781, is one of them.
+- **Wave**: A wobble that does not fit the calculations is found in the movement of Uranus.
+- **Edge**: Even when the tables are remade with the pull of the other planets included, they do not fit. The path derived from the law of gravity and the position actually seen face each other.
+- **Vortex**: Le Verrier and Adams each suppose that there is an unseen planet farther out, and calculate where it is. The law and the position that does not fit become one, with neither thrown away.
+- **Bundle**: In September 1846, Galle points a telescope in Berlin and finds a new planet only 1 degree away from the calculated place.
+
+Where the unseen thing was became known from the way the thing drawn by it wobbled. When one is being pulled by something and does not know what it is, a clue may lie not only in looking directly for the center but also in seeing which way one's own movement is shifted from its usual path.
+
+It cannot be said that, whenever there is a shift, there is always an unseen center. Bouvard, who remade the tables of Uranus, left to the future, without deciding, whether the old observations were wrong or something unknown was at work. Carrying this over to the human mind is [an analogy](#gw-facts).
+
+<details><summary>Sources</summary>
+
+Sources: [175 Years Ago: Astronomers Discover Neptune, the Eighth Planet](https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/) (NASA, 2021; the year Uranus was discovered, the disturbance of its orbit, the calculations of the two, and Galle's observation and the difference of 1 degree) / [Neptune and Pluto](https://mathshistory.st-andrews.ac.uk/HistTopics/Neptune_and_Pluto/) (MacTutor, University of St Andrews; Bouvard's tables and the words about leaving it to the future). The paraphrases are by Claude.
+
+</details>
 
 ## How it may be received at different stages of development
 
-🚧 Under construction.
+It can be inferred that the term gravity well may be received in different directions depending on the stage of development of the mind. The same analogy, "being drawn in as if by a gravity well", can sound like a trap one cannot escape, like a force that can be measured, or like talk of the place where one stands. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:gravity-well-en-->
 
 ## Where this analogy appears
 
@@ -200,7 +224,7 @@ There is also a page that began from this picture.
 
 🚧 Under construction.
 
-## How this page was made
+## About this page
 
 <!--OPEN-->
 

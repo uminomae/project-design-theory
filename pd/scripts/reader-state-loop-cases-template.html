@@ -6,12 +6,15 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 state-loop-cases-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  人と、いまの状態を分けて、同じ問いへの応じ方の変わり方を書き表すやり方。書く所の六つ、状態のプロパティの決め方、六つの手順、幅の違う出来事の見方、『走れメロス』『葬送のフリーレン』と AI との協働の事例、ステートでは足りない場面、発達の段階ごとの読まれ方（Claude の推測）を書いています。
+この文書は「二つの物語で、心の状態の移り変わりを見る」のページです（工事中）。恐れと囚われの状態遷移モデルを、『走れメロス』と『葬送のフリーレン』に当てた結果の記録。言葉の意味は state-loop.html、手順は psyche-asis-loop.html にある。
+  開発の区分：① 見方（心理のモデル）。モデルを二つの物語に当てた記録。アプリで漫画・アニメを図にした例（state-figure-gallery.html）とは別。
+  全体の地図は docs/state-transition-map.md。
   文責は Claude。
   ============================================================================
 -->
@@ -39,6 +42,8 @@
     <meta name="pd-dita-note" content="読む：一つだけ：モデルを二つの物語に当てた結果を、物語ごとに、場面の順にたどる">
     <title>二つの物語で、心の状態の移り変わりを見る | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/state-loop-cases-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="恐れと囚われの状態遷移モデルを、『走れメロス』の一日と『葬送のフリーレン』の何十年に当ててみた記録です。場面ごとに、恐れ・囚われ・耐性・圧・支えの五つの値と状態の名前を書き、現状と目標・成果の図（As-Is/To-Be 分析）に載せています。当てはめは Claude の読みです。">
@@ -84,6 +89,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="state-loop-cases.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="state-loop-cases-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

@@ -1,0 +1,84 @@
+{
+  "_about": "English edition of design-words.json, translated by Claude (2026-12-29). The Japanese file is the source: when it changes, change this file in the same piece of work. pd/scripts/design_words_markup.py builds the table and the sources of reader/design-words-en.html from it. The ids are the same as in the Japanese file, because other pages point to them.",
+  "updated": "2026-12-29",
+  "words": [
+    {
+      "id": "rule",
+      "name": "Design rules",
+      "origin": {
+        "text": "What is decided in advance so that the parts, even when designed separately, work as one when they are connected",
+        "who": "Baldwin and Clark, 2000",
+        "see": "ldd-input-en.html#ldd-thinking"
+      },
+      "use": "When pointing to agreements decided in advance so that parts can be connected later"
+    },
+    {
+      "id": "pattern",
+      "name": "Design patterns",
+      "origin": {
+        "text": "A name given to a pair: a design problem met again and again, and the way of solving it",
+        "who": "the provisional definition in “What Is a Design Pattern?”",
+        "see": "design-patterns-en.html"
+      },
+      "use": "When calling by name a pair: a trouble met again and again, and the way of solving it. Examples: [Facade](project-pattern-facade-en.html), [Adapter](project-pattern-adapter-en.html)"
+    },
+    {
+      "id": "methodology",
+      "name": "Design methodology (dezain hōhōron)",
+      "origin": {
+        "text": "What proposes techniques for design",
+        "ref": "taura-nagai-2010",
+        "p": "p. 389"
+      },
+      "use": "When pointing broadly, all together, to talk about methods of design. The word alone does not settle whether it means the method itself or how the method is made. When speaking only of how the method is made, use “[metadesign of projects](metadesign-names-en.html)”"
+    },
+    {
+      "id": "design-ron",
+      "name": "Account of design (dezain-ron)",
+      "origin": {
+        "text": "What explains design. It is placed as a pair with methodology",
+        "ref": "taura-nagai-2010",
+        "p": "p. 389"
+      },
+      "use": "When explaining what project design is. Example: [Project Design Theory: Contents](susumekata-en.html) (the “Theory” in this title is this -ron)"
+    },
+    {
+      "id": "theory",
+      "name": "Design theory (dezain riron)",
+      "origin": {
+        "text": "Knowledge for making things, put in order as a coherent whole. It includes principles of form and function, methods, and the justification of why it works",
+        "ref": "gregor-hevner-2013",
+        "p": "p. A3 of the appendix"
+      },
+      "use": "When pointing to something complete with the justification of why it works. It is not yet used for what is gathered on this site"
+    },
+    {
+      "id": "knowledge",
+      "name": "Design knowledge",
+      "origin": {
+        "text": "It includes all of these: terms, models, methods, things actually made, and design theory",
+        "ref": "gregor-hevner-2013",
+        "p": "p. A3 of the appendix"
+      },
+      "use": "When pointing broadly, all together, to terms, models, methods and things made"
+    }
+  ],
+  "refs": {
+    "gregor-hevner-2013": {
+      "who": "Gregor and Hevner, 2013",
+      "cite": "Gregor & Hevner (2013)",
+      "title": "Positioning and Presenting Design Science Research for Maximum Impact",
+      "venue": "MIS Quarterly 37(2), 337–355",
+      "url": "https://researchportalplus.anu.edu.au/en/publications/positioning-and-presenting-design-science-research-for-maximum-im/",
+      "checked": "checked against the text: Table 1 on p. 342 and Appendix A"
+    },
+    "taura-nagai-2010": {
+      "who": "Taura and Nagai, 2010",
+      "cite": "Toshiharu Taura and Yukari Nagai (2010)",
+      "title": "デザイン学の課題と研究方法 — 未来・理想・構成の視点から [Issues and research methods in the study of design: from the viewpoints of the future, ideals and composition]",
+      "venue": "認知科学 [Cognitive Studies] 17(3), 389–402",
+      "url": "https://www.jstage.jst.go.jp/article/jcss/17/3/17_3_389/_article/-char/ja",
+      "checked": "in Japanese; checked against the text: p. 389"
+    }
+  }
+}

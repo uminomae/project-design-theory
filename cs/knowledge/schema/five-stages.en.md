@@ -1,4 +1,4 @@
-<!-- ja-source-sha: 8c2c1e46dccbd676 -->
+<!-- ja-source-sha: d0257b1aedc2d03c -->
 # Five Stages of Creation — English copy of the current definition
 
 This file is the English translation of the part of `five-stages.md` that appears on the "Current Definition" page. The Japanese file is the source. `python3 cs/scripts/build-five-stages.py` builds `cs/reader/five-stages-en.html` from the text below the line. When the Japanese source changes, the build stops and prints a new hash: translate the changed part again and put that hash on the first line.
@@ -13,7 +13,7 @@ This file is the English translation of the part of `five-stages.md` that appear
 | 2 | 波 | Wave | Differences arise in the field and rise as a sway. The situation changes; the differences part and face each other. | Change | Wave | Sway, opposition | Separation |
 | 3 | 縁 | Edge | The border where different things meet and collide. New relations and rules arise there. | Collision | Between the waves | Border, relation | Meeting, collision |
 | 4 | 渦 | Vortex | Rises as one whole. The two remain distinguishable, yet it is as if they were one. | Integration | Vortex | Individual, rising | Embracing |
-| 5 | 束 | Bundle | Vortices affect one another and remain together as a new form. It becomes the next field. | New stability | Ocean current | Direction | Gathering |
+| 5 | 束 | Bundle | A gathering of several vortices that appear in the same era as the field sways. When they affect one another and remain as a new form, it becomes the next field. | New stability | Ocean current | Direction | Gathering |
 
 "Situation" and "Sea image" are two sequences in which pjdhiro restated the five stages (stability, change, collision, integration, new stability; sea, wave, between the waves, vortex, ocean current). "Integration" here does not mean mixing until the difference disappears. It means that the two stay distinguishable and yet can no longer be separated (see the notes on Vortex).
 
@@ -47,7 +47,7 @@ It is not that things mix and the difference disappears. A vortex in the sea can
 
 ### Bundle (束)
 
-**Vortices affect one another and remain together as a new form. It becomes the next field.**
+**A gathering of several vortices that appear in the same era as the field sways. When they affect one another and remain as a new form, it becomes the next field.**
 
 A bundle has two sides, and both hold. One is the side that remains as a product with an outline. The other is the side that has a direction and a gathering, and supports the next field. A bundle becomes a new stability and then the next field, so the five stages form a loop.
 
@@ -69,9 +69,14 @@ A bundle has two sides, and both hold. One is the side that remains as a product
 
 - It is easy to read the five stages as one road walked in a fixed order. It is also easy to read them, the other way round, as all running in parallel. The five stages look like steps taken one after another, and they also look as if they happen at the same time; neither can be said for certain.
 - It is easy to read the borders between stages as sharp lines. Just as Edge and Vortex happen almost at the same time, the stages overlap.
+- It is easy to read one thing as always belonging to the same stage. The same thing looks like a different stage depending on the span of time and space in which it is seen. For example, a plant can be seen as a Vortex that arises with the soil as its Field. In a larger span, if the meeting of soil and plant is seen as Edge, the ecosystem that arises there becomes the Vortex.
 - It is easy to read Edge as any kind of relating. Edge is the border where different things meet and collide, and where new relations and rules arise.
+- It is easy to read Edge as present only where words such as "opposition" or "collision" appear. Edge is read as a meeting that is as if it were an opposition or a collision. Different things coming into contact are included. Merely being side by side is not Edge.
 - It is easy to read the "integration" of the Vortex as things mixing until the difference disappears. Integration here means that the two that collided become inseparable while staying distinguishable.
+- It is easy to read anything new that appears as a Vortex. Vortex here means that, by way of a fluctuation (Wave) and the meeting at the Edge, one thing that was not there before rises up and can be pointed to and called "that". Unless both a fluctuation and an Edge are described, it is not read as a Vortex. Two things merely acting on each other, or something that was already there merely increasing, are seen separately from Vortex.
+- It is easy to read a single thing and its kind as Vortices of the same span. For example, the birth of one document is a Vortex in its own span. The current in which many similar documents are made in the same era is seen in a larger span, from the side of the Bundle.
 - It is easy to read the Bundle as the goal to reach. A bundle becomes a new stability and then the next field.
+- It is easy to read a single whole that remains as a Bundle for that reason alone. A Bundle is a gathering of several vortices that appeared in the same era, out of the swaying of the same field. For example, the birth of one tree is a Vortex, and the gathering of trees that appeared on the same land in the same era is called a forest. A forest looks like a single whole, but it counts as a Bundle because there are many trees within it. When the trees affect one another and the form of the forest remains, it becomes the next field. The way they affect one another cannot always be seen.
 - It is easy to read the step from Bundle to Field either as a closed loop back to the same field, or as a spiral that always moves forward. A bundle becomes a new stability and then the next field, so the five stages form a loop. The view that it never returns to the same place (a spiral) is among the Layer 2 candidates.
 - It is easy to read rotation as something that belongs only to the Vortex. Rotation can be seen at every stage, the Wave included.
 - It is easy to read every phenomenon as explainable by the five stages. It can end without reaching integration, and a form in which something new arises without passing through opposition or collision does not resemble these five stages.
@@ -133,3 +138,5 @@ Features reported in the survey of 30 fields, to be discussed alongside Layer 1.
 | 2026-12-24 | "What is called creation" added to Layer 1. A note added to Edge: "collide" is itself a metaphor. The one-sentence definitions are unchanged. |
 | 2026-12-26 | The sentence saying that the five stages "run at the same time and enter into one another" replaced: they look like steps taken one after another, and they also look as if they happen at the same time. The one-sentence definitions are unchanged. |
 | 2026-12-28 | The date of the aggregate that Layer 2 draws on corrected from April to March 2026. |
+| 2027-01-01 | Five more easy misreadings added to Layer 1 (the span in which one looks, how to read Edge, what can be called a Vortex, a single thing and its kind, influence within a Bundle). The one-sentence definitions are unchanged. |
+| 2027-01-02 | Added to the easy misreadings: something is read as a Vortex when a fluctuation and an Edge are described before it. The rules for judging the stages were gathered into one place in the source definition, with the added rule that a person's noticing is basically read as a Vortex. The one-sentence definition of Bundle was changed: it no longer requires that the vortices affect one another, and now says that a Bundle is a gathering of several vortices that appear in the same era as the field sways. The other four are unchanged. |

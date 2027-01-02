@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルはテンプレート。生成物 reader/wave-vortex-en.html を直接編集しないでください。
+  正本:   evidence/themes/TH-001-wave-vortex-ontology/READER-wave-vortex-en.md
+  再生成: python3 scripts/build-reader-th.py
+  手順:   reader/README.md
+
+  デザイン制約:
+  - cs の VI を継承する。背景はメインサイトと同じ Three.js シーン
+    （src/graphics-entry.js createEmbeddedGraphic、?graphic= で 忍/意 切替・既定 i）
+  - WebGL 不可・prefers-reduced-motion 時は radial-gradient の cosmic ambient にフォールバック
+  - カラーは src/styles/tokens.css の CSS 変数経由。生 rgba(数値) 直書き禁止
+  - ページ固有 semantic 色（--green/--amber）は dashboard.html の page-local palette を踏襲
+-->
+<html lang="en" data-site-bar-site="creation" data-site-bar-theme="dark" data-page-toc="article.reader-article">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="pd-knowledge-place" content="src">
+<meta name="pd-knowledge-authorship" content="pjdhiro-view">
+<meta name="pd-knowledge-type" content="own-lib">
+<meta name="pd-dita-type" content="pdInquiry">
+<meta name="pd-dita-note" content="読む：pdInquiry: chapters 1 to 6 take the intuition “like vortices between the waves” as a question, climb step by step to check it, and give the present answer in chapter 6. pdRecord: “Where the research stands” records its progress. reference: the list “Sources (footnotes)”. Inner topics: “Where the research stands” is an inner pdRecord, “Sources (footnotes)” an inner reference">
+<title>Vortices Between the Waves: Is the Universe Made of “Things” or of “Flow”? | Exploring Creation</title>
+<link rel="canonical" href="https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex-en.html">
+<link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html">
+<link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex-en.html">
+<meta name="description" content="A reader that checks how far physics and the history of ideas support the intuition that “the universe is made of phenomena like vortices in the sea”, marking off what is verified, what is interpretation and what is conjecture without mixing them.">
+<meta property="og:title" content="Vortices Between the Waves: Is the Universe Made of “Things” or of “Flow”?">
+<meta property="og:description" content="A reader that checks how far physics and the history of ideas support the intuition that “the universe is made of phenomena like vortices in the sea”, marking off what is verified, what is interpretation and what is conjecture without mixing them.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex-en.html">
+<meta property="og:site_name" content="Exploring Creation">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="article:modified_time" content="2026-12-29">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Vortices Between the Waves: Is the Universe Made of “Things” or of “Flow”?">
+<meta name="twitter:description" content="A reader that checks how far physics and the history of ideas support the intuition that “the universe is made of phenomena like vortices in the sea”, marking off what is verified, what is interpretation and what is conjecture without mixing them.">
+<meta name="robots" content="noindex">
+<meta name="pd-page-status" content="draft">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Exploring Creation",
+          "item": "https://uminomae.github.io/project-design-theory/cs/?lang=en"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Vortices Between the Waves: Is the Universe Made of “Things” or of “Flow”?",
+          "item": "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex-en.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Vortices Between the Waves: Is the Universe Made of “Things” or of “Flow”?",
+      "description": "A reader that checks how far physics and the history of ideas support the intuition that “the universe is made of phenomena like vortices in the sea”, marking off what is verified, what is interpretation and what is conjecture without mixing them.",
+      "url": "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex-en.html",
+      "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex-en.html",
+      "inLanguage": "en",
+      "creativeWorkStatus": "Draft",
+      "dateModified": "2026-12-29",
+      "author": {
+        "@type": "Person",
+        "name": "Claude",
+        "description": "Anthropic's AI. Responsible for the text and the translation"
+      },
+      "contributor": {
+        "@type": "Person",
+        "name": "pjdhiro",
+        "description": "Raised the question. The views written with attribution (translated by Claude)"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Exploring Creation",
+        "url": "https://uminomae.github.io/project-design-theory/cs/?lang=en"
+      },
+      "isBasedOn": "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html",
+      "datePublished": "2026-12-29"
+    }
+  ]
+}
+</script>
+
+<!-- Analytics (dashboard.html と同一の localhost ガード付きスニペット) -->
+<script>
+  if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-X5WQCB3JYT');
+  }
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../src/styles/tokens.css">
+<link rel="stylesheet" href="../../src/styles/page-top.css">
+
+<!-- Vendor modules (index.html と同一バージョン) -->
+<script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.183.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.183.0/examples/jsm/"
+    }
+  }
+</script>
+
+<style>
+  /* creation-space design-system aligned palette (cosmic blue).
+     dashboard.html と同じく、page-local var を design-system token に
+     remap してメインサイトの雰囲気を継承する。 */
+  :root{
+    --bg:var(--ds-color-bg-body);                 /* #050508 深い暗背景 */
+    --panel:var(--cs-surface-2);                  /* card/panel 面 */
+    --panel2:var(--cs-surface-3);                 /* 一段手前の面 */
+    --ink:rgb(var(--ds-color-highlight));
+    --muted:rgb(var(--ds-color-sub-text));
+    --faint:rgba(var(--ds-color-sub-text),.55);
+    --line:rgba(var(--ds-color-accent),.14);
+    --accent:rgb(var(--ds-color-accent));
+    --link:rgb(var(--ds-color-link));
+    /* page-local semantic status (dashboard.html の cool-harmonized palette を踏襲) */
+    --green:#5cc2a3; --amber:#e0ad4e;
+    --radius:var(--ds-radius-lg);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;color:var(--ink);
+    font-family:var(--cs-font-sans-ui);
+    line-height:1.85;padding:calc(1.5rem + 3.5rem + 14px) 18px 70px;
+    /* cosmic ambient (DESIGN.md §1): radial-gradient は Three.js 背景の
+       フォールバック（WebGL 不可・reduced-motion・ロード失敗時）。
+       WebGL 成功時は #canvas-container が手前に重なる。 */
+    background:
+      radial-gradient(1100px 760px at 18% -8%, rgba(var(--ds-color-accent),.10), transparent 60%),
+      radial-gradient(1000px 720px at 100% 4%, rgba(var(--ds-color-accent),.07), transparent 55%),
+      var(--bg);
+    background-attachment:fixed;}
+
+  /* Three.js 背景（index.html #canvas-container と同役）。
+     可読性は読書カラムのガラス面が担う（シーンは減光しない）。 */
+  #canvas-container{position:fixed;inset:0;z-index:var(--cs-z-base);pointer-events:none;}
+  #canvas-container canvas{display:block;width:100%;height:100%;}
+
+  /* 読書カラム: シーンの上に敷くガラス面（可読性のためのスクリム） */
+  .wrap{max-width:860px;margin:0 auto;position:relative;z-index:var(--cs-z-content);
+    background:var(--cs-surface-2);
+    border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px clamp(16px,4vw,36px) 40px;
+    backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);}
+
+  /* 草稿バナー */
+  .draft-banner{background:rgba(var(--ds-color-accent),.08);
+    border:1px solid var(--line);border-left:4px solid var(--amber);
+    border-radius:var(--radius);padding:12px 16px;margin:0 0 26px;
+    font-size:13.5px;color:var(--muted);}
+  .draft-banner b{color:var(--ink);}
+
+  /* hero */
+  .reader-hero h1{font-family:var(--ds-font-serif-display);font-size:clamp(1.4rem,4vw,2rem);
+    margin:0 0 8px;font-weight:500;letter-spacing:var(--ds-letter-ui-tight);color:rgb(var(--ds-color-heading));}
+  .reader-subtitle{color:var(--muted);font-size:15px;margin:0 0 10px;}
+  .reader-meta{font-size:12.5px;color:var(--faint);margin:0 0 8px;}
+  .reader-meta a{color:var(--link);text-decoration:none;}
+  .reader-meta a:hover{text-decoration:underline;}
+
+  /* 信頼度バッジ（実証済み [P] / 解釈 [M] / 推測 [S]） */
+  .badge-p,.badge-m,.badge-s{font-size:.82em;font-weight:700;
+    padding:1px 8px;border-radius:20px;white-space:nowrap;}
+  .badge-p{background:rgba(var(--ds-color-accent),.0);color:var(--green);border:1px solid var(--green);}
+  .badge-m{background:rgba(var(--ds-color-link),.18);color:var(--link);border:1px solid rgba(var(--ds-color-link),.35);}
+  .badge-s{background:rgba(var(--ds-color-accent),.0);color:var(--amber);border:1px solid var(--amber);}
+
+  /* article body */
+  .reader-article{margin-top:30px;font-size:15.5px;}
+  .reader-article p{margin:0 0 1.1em;}
+  .reader-heading{font-family:var(--ds-font-serif-display);font-weight:500;
+    color:rgb(var(--ds-color-heading));letter-spacing:var(--ds-letter-ui-tight);
+    border-bottom:1px solid var(--line);padding-bottom:.3em;}
+  h2.reader-heading{font-size:1.35rem;margin:2.2em 0 .8em;}
+  h3.reader-heading{font-size:1.1rem;margin:1.8em 0 .6em;border-bottom:none;}
+  .reader-article a{color:var(--link);}
+  .reader-article code{font-family:var(--cs-font-mono-system);font-size:.9em;
+    background:var(--cs-md-inline-code-bg);color:var(--cs-md-inline-code);
+    padding:.1em .35em;border-radius:var(--ds-radius-sm);}
+  .reader-article strong{color:var(--cs-md-strong);}
+  .reader-article em{color:var(--cs-md-em);}
+  .reader-article hr{border:none;border-top:1px solid var(--line);margin:2em 0;}
+
+  /* card panel（表・引用を面に載せる） */
+  .reader-card{background:var(--panel);border:1px solid var(--line);
+    border-radius:var(--radius);}
+  .reader-table{padding:6px 14px;margin:0 0 1.3em;overflow-x:auto;}
+  .reader-table table{border-collapse:collapse;width:100%;font-size:.94em;}
+  .reader-table th{color:var(--cs-md-table-head-text);background:var(--cs-md-table-head-bg);
+    text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);}
+  .reader-table td{color:var(--cs-md-table-cell-text);padding:8px 10px;
+    border-bottom:1px solid var(--line);}
+  .reader-table tr:last-child td{border-bottom:none;}
+  blockquote.reader-callout{margin:0 0 1.3em;padding:12px 18px;
+    border-left:4px solid rgba(var(--ds-color-accent),.45);
+    color:var(--cs-md-quote);font-size:.97em;}
+  blockquote.reader-callout p:last-child{margin-bottom:0;}
+
+  /* アコーディオン補足（「くわしく」畳み。本文=本筋 / 畳み=深掘り の3レベル分離） */
+  details.reader-fold{background:var(--cs-surface-1);border:1px solid var(--line);
+    border-radius:var(--radius);margin:0 0 1.3em;padding:0;}
+  details.reader-fold summary{cursor:pointer;padding:10px 16px;
+    font-size:.93em;font-weight:700;color:var(--link);
+    list-style-position:inside;}
+  details.reader-fold summary:hover{color:var(--ink);}
+  details.reader-fold[open] summary{border-bottom:1px solid var(--line);}
+  details.reader-fold .fold-body{padding:12px 18px 4px;font-size:.95em;color:var(--muted);}
+  details.reader-fold .fold-body p{margin:0 0 .9em;}
+  details.reader-fold .fold-body strong{color:var(--ink);}
+
+  /* 理解度チェック（埋め込みクイズ = speed regulator）。答えは畳んで隠す */
+  details.reader-quiz{background:var(--cs-surface-2);border:1px solid var(--cs-accent-line, var(--line));
+    border-left:3px solid var(--link);border-radius:var(--radius);margin:1.4em 0;padding:0;}
+  details.reader-quiz summary{cursor:pointer;padding:11px 16px;
+    font-size:.95em;font-weight:700;color:var(--ink);list-style-position:inside;}
+  details.reader-quiz summary::before{content:"Check  ";font-size:.8em;font-weight:700;
+    color:var(--link);letter-spacing:var(--ds-letter-ui-wide);}
+  details.reader-quiz summary:hover{color:var(--link);}
+  details.reader-quiz[open] summary{border-bottom:1px solid var(--line);}
+  details.reader-quiz .quiz-body{padding:12px 18px 4px;font-size:.95em;color:var(--muted);}
+  details.reader-quiz .quiz-body p{margin:0 0 .9em;}
+  details.reader-quiz .quiz-body strong{color:var(--ink);}
+  details.reader-quiz .quiz-a{color:var(--link);font-weight:700;}
+
+  /* 目次 */
+  .reader-toc{padding:14px 20px;margin:1.6em 0;}
+  .reader-toc-title{font-weight:700;font-size:.92em;color:var(--muted);
+    letter-spacing:var(--ds-letter-ui-wide);margin:0 0 6px;}
+  .reader-toc ol{margin:0;padding-left:1.3em;font-size:.94em;}
+  .reader-toc li{margin:.25em 0;}
+  .reader-toc a{color:var(--link);text-decoration:none;}
+  .reader-toc a:hover{text-decoration:underline;}
+
+  /* 出典脚注: 本文の [n] 上付きリンクと末尾の出典リストを結ぶ */
+  sup.refnote{font-size:.72em;line-height:0;scroll-margin-top:24px;}
+  sup.refnote a{color:var(--link);text-decoration:none;padding:0 1px;font-weight:700;}
+  sup.refnote a:hover{text-decoration:underline;}
+  ol.refs{margin:0;padding:12px 16px 12px 2.6em;font-size:.9em;color:var(--muted);}
+  ol.refs li{margin:.55em 0;line-height:1.75;scroll-margin-top:24px;
+    padding:2px 6px;border-radius:var(--ds-radius-sm);}
+  ol.refs li:target{background:rgba(var(--ds-color-accent),.12);}
+  ol.refs em{color:var(--cs-md-em);}
+  ol.refs .backref{text-decoration:none;margin-left:.35em;}
+
+  footer{margin-top:44px;font-size:12px;color:var(--faint);
+    border-top:1px solid var(--line);padding-top:14px;}
+  footer a{color:var(--link);text-decoration:none;}
+  footer a:hover{text-decoration:underline;}
+  @media (max-width:768px){body{padding-top:calc(1rem + 3.5rem + 12px);}}
+</style>
+<!-- 右上の頭の部品（探す・Claude に質問する・☰・JA/EN）と右の目次。pd/src/site-bar.js・page-toc.js・DESIGN-RULES §17a・2026-12-18 -->
+<link rel="stylesheet" href="../../src/styles/site-bar-shell.css" data-site-bar-style="site-bar-shell">
+<link rel="stylesheet" href="../../src/styles/site-bar.css" data-site-bar-style="site-bar">
+<script type="module" src="../../src/site-bar.js"></script>
+<link rel="stylesheet" href="../../src/styles/uml-figure.css">
+</head>
+<body>
+<div id="canvas-container" aria-hidden="true"></div>
+<script type="module">
+  // メインサイトの Three.js 背景を埋め込む（?graphic=sinobi|i で切替、既定 i=意）。
+  // 失敗時は何もしない（body の radial-gradient がそのまま背景になる）。
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    import('../src/graphics-entry.js')
+      .then(function (mod) {
+        var mode = new URLSearchParams(window.location.search).get('graphic') || 'i';
+        return mod.createEmbeddedGraphic({
+          container: '#canvas-container',
+          graphicMode: mode
+        });
+      })
+      .catch(function (err) {
+        console.warn('[reader] WebGL background disabled:', err);
+      });
+  }
+</script>
+<div class="wrap">
+  <!-- 頭の注意書き：四行と注記の決まりは docs/rules/writing.md §6-8。中身は正本の front matter の banner -->
+  <div class="draft-banner">
+    <b>This article is researched, judged and written by an AI (Claude; no record of the model), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-29<br>
+    Last review: none yet for this English edition.<br>
+    Status: 🚧 <b>Under construction</b>.<br>
+    Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/themes/TH-001-wave-vortex-ontology/READER-wave-vortex-en.md">the English manuscript on GitHub</a><br>
+    Note: <b>This is a note from an ongoing exploration.</b> It is rewritten each time the research into the original sources moves forward. <b>Translated by Claude on 2026-12-29 from the Japanese version last updated on 2026-12-28.</b> The original is <a href="wave-vortex.html" hreflang="ja" lang="ja">in Japanese</a>.
+  </div>
+
+  <header class="reader-hero">
+    <h1>Vortices Between the Waves: Is the Universe Made of “Things” or of “Flow”?</h1>
+    <p class="reader-subtitle">A reader that checks the intuition “creation is like a vortex between the waves” by climbing six chapters, from the kitchen to spacetime</p>
+    <p class="reader-meta">
+      <a href="./wave-vortex.html" hreflang="ja" lang="ja">日本語</a> ・ <a href="../index.html?lang=en">Exploring Creation</a>
+    </p>
+  </header>
+
+  <article class="reader-article">
+<blockquote class="reader-card reader-callout">
+<p>pjdhiro's view (translated by Claude): “The universe is made of phenomena like vortices in the sea.” “Creation is like a vortex between the waves.” This reader starts from these intuitions and learns by following <strong>where and how they touch</strong> physics and the history of ideas. It does not give the right answer about the universe. It visits the attempts of earlier people to grasp the world not as things but as flows and patterns.</p>
+</blockquote>
+<p>This reader is part of <a href="../?lang=en">Exploring Creation</a>, a project that searches for what creation is through <a href="../?lang=en#reports-section">research into original sources in 30 domains</a>, but it is not one of the items in the plan of the 30-domain research. In the middle of the research in the physics domain, the interest “might the universe itself be a vortex?” welled up. This is <strong>a detour that branched off</strong> a little from the plan and dug deeper. At the center of the project is a model that sees creation in the five stages <strong>field → wave → edge → vortex → bundle</strong>, and the “wave” and “vortex” of the opening intuitions are <strong>core words</strong> of it. So this detour is deeply connected with the main project.</p>
+<p>This question in fact has <strong>two depths</strong>. The first asks whether the <strong>contents</strong> that are inside the vessel called spacetime (elementary particles, living things, order) are like vortices between the waves. The second goes further and asks whether <strong>the vessel itself</strong>, spacetime as such, is also like a sea of vortices between the waves.</p>
+<p>This reader has six chapters, and climbs in order from what is easier to check. <strong>Chapter 1</strong> finds “forms made by flow” in a kitchen pan, in your body and in elementary particles. <strong>Chapter 2</strong> visits a story of 300 years about people who tried to build the universe out of vortices. <strong>Chapter 3</strong> looks at modern experiments that made look-alikes of black holes in the laboratory. Up to here it is about the contents. <strong>Chapter 4</strong> at last climbs to the question about the vessel itself. <strong>Chapter 5</strong> relates the material of this detour to the domains it touches in the main 30-domain research and to the five-stage model, and <strong>Chapter 6</strong> gives the answer.</p>
+<details class="reader-fold">
+<summary>Read this first (what this page promises, and its provisos)</summary>
+<div class="fold-body">
+
+<p><strong>This is a draft that is still being researched and updated</strong>. It is rewritten as the research into the original sources moves forward. It does not declare a settled conclusion.</p>
+<p><strong>What this page does and does not do</strong>. The opening intuitions are not scientific hypotheses but <strong>an analogy (a metaphor)</strong>. The merit of an analogy holds separately from whether a physical theory is right. So the work here is not to prove the metaphor. It is to show, <strong>without mixing them</strong>, which parts of the metaphor have experimental support, which are still hypotheses, and which belong to ideas that go back a long way.</p>
+<p><strong>What the badges mean</strong> (they are attached to the claims in the text):</p>
+<ul>
+<li><strong><span class="badge-p">Verified [P]</span></strong> — a fact confirmed in a peer-reviewed paper or a primary source</li>
+<li><strong><span class="badge-m">Interpretation [M]</span></strong> — based on facts, but the way they are put together includes our own interpretation</li>
+<li><strong><span class="badge-s">Conjecture [S]</span></strong> — a conjecture tried out because the shapes are similar. It may be wrong</li>
+</ul>
+<p><strong>“Looks just like” and “is the same as” are different</strong> (a way of reading that holds for the whole page). Later on there is the story of making, in a laboratory, a phenomenon that looks just like a black hole. The representative review of this field (Barceló, Liberati and Visser, hereafter BLV) is written by people working in it, and yet it gives the warning that “<strong>analogy is not identity</strong>”<sup class="refnote" id="cite-1"><a href="#ref-1">[1]</a></sup>. That a flow of water obeys the same equations as a black hole, and that the universe actually is a fluid, are separate claims. However, what BLV denied is only the specific claim that tinkering with the equations in a laboratory would change real gravity; they did not say that every theory that thinks of spacetime as a fluid is no good. So this page goes forward keeping that line: it is surprised at “looks just like”, and does not say “is the same as”.</p>
+</div>
+</details>
+
+
+<h2 class="reader-heading" id="chapter-1-not-things-but-forms-made-by-flow-the-kitchen-the-body-elementary-particles">Chapter 1. Not “things” but “forms made by flow”: the kitchen, the body, elementary particles</h2>
+<p><strong>What you learn in this chapter</strong>: the view that “the real units are not things but the patterns that flow keeps making” has taken shape in three fields far apart from one another (chemistry, physics and biology), in each of them independently. In terms of the two-step question at the opening, this chapter first checks, on the side of the <strong>contents</strong> (convection patterns, elementary particles, living things: that is, what appears inside the vessel), how far “like vortices between the waves” is true. It sounds difficult, but at the core all three say the same one thing. Let's begin from the place closest to us, the kitchen.</p>
+<p><strong>1. Dissipative structures (Prigogine, 1977 Nobel Prize in Chemistry): order made by flow</strong></p>
+<p>Imagine putting oil in a shallow pan and heating it quietly from below. While the temperature difference is small, nothing happens. But once it <strong>passes a certain boundary</strong>, the oil starts to move by itself, and seen from above the flow divides into small cells. At first the cells are a mixture, from four-sided to seven-sided, and they slowly approach a honeycomb-like <strong>pattern of hexagonal convection</strong> (a phenomenon called Bénard convection, which can be seen in a laboratory or in a kitchen)<sup class="refnote" id="cite-28"><a href="#ref-28">[28]</a></sup>. Nobody pressed a mold onto it, and yet order <strong>rises by itself</strong>. And if the heat is turned off, the pattern disappears. In other words, this order is not a “thing” but <strong>a form maintained only while heat keeps flowing</strong>. In his Nobel lecture Prigogine described this as “<strong>a giant fluctuation stabilized by exchanges of energy with the outside world</strong>”, and wrote that “<strong>non-equilibrium may be a source of order</strong>” (non-equilibrium: a state that is out of balance). To the common sense of thermodynamics, that everything crumbles and scatters if left alone, he added the other side: if there is flow, order is born instead. <span class="badge-p">Verified [P]</span> (confirmed in the original text of the Nobel lecture)<sup class="refnote" id="cite-2"><a href="#ref-2">[2]</a></sup></p>
+<p><strong>2. Quantum field theory (the foundation of modern physics): particles are “ripples in a field”</strong></p>
+<p>We learn that electrons and light are “small grains”. But in the most basic framework of modern physics (<a href="https://uminomae.github.io/project-design-theory/reader/quantum-field-theory-en.html">quantum field theory</a>) the story is the other way round. First there is a “<strong>field</strong>” that fills the whole of space, and <strong>a particle is understood as a wave (a ripple) that arises in that field</strong>. Think of a guitar string. The note C is not a <strong>thing</strong> sitting on the string; it is <strong>the way</strong> the whole string <strong>vibrates</strong>. In the same way, an electron can be seen as one form of vibration of the “electron field”. The physicist Hobson goes a step further and says “<strong>Particles are epiphenomena arising from fields</strong>” and, of the electron field, “<strong>this field is the electron</strong>”. He explains that one electron spreads over both slits at the same time in the double-slit experiment because an electron is not a grain but a wave in a field. However, whether what <strong>really</strong> exists is the field is a point of interpretation that is not settled among physicists, and Hobson's way of putting it is one strong position among them (for an objection, see the [More] folds below). <span class="badge-p">Verified [P]</span> (that is, the framework “particles are excitations of fields” itself is confirmed in a peer-reviewed paper; reading it as a claim about what is real is <span class="badge-m">Interpretation [M]</span>)<sup class="refnote" id="cite-3"><a href="#ref-3">[3]</a></sup></p>
+<p><strong>3. Autopoiesis (biology): the materials are replaced, the organization goes on</strong></p>
+<p>The materials that make up your body are constantly being replaced. Even so, “you” go on. The biologists Maturana and Varela thought that the essence of a living thing is not “what materials it is made of” but “<strong>that the mechanism (organization) by which it keeps making its own parts goes on turning</strong>”. This is autopoiesis (self-production). In the original text of the founding paper (1974), a cell “<strong>remains as such only insofar as this organization is continuously realized under permanent turnover of matter</strong>”, even if its form changes. The view is that life is not matter but <strong>a pattern of process</strong> that passes through matter. <span class="badge-p">Verified [P]</span> (confirmed in the original text of the founding paper)<sup class="refnote" id="cite-4"><a href="#ref-4">[4]</a></sup></p>
+<details class="reader-fold">
+<summary>More — “the persistence of a pattern” in a familiar example</summary>
+<div class="fold-body">
+
+<p>Think of the flame of a candle. Is a flame a “thing”? The gas molecules that make up the flame are all replaced from moment to moment. Even so, the form called “flame” is kept. What a flame is, then, is not particular materials but <strong>a pattern that the process of burning keeps making</strong>. The three above can be said to retell this very “flame” in separate words: chemistry (convection patterns made by the flow of heat), physics (particles as waves that arise in a field) and biology (the mechanism of life that goes on turning while its materials are replaced).</p>
+</div>
+</details>
+
+<details class="reader-fold">
+<summary>More — the “grain or wave” debate in quantum field theory</summary>
+<div class="fold-body">
+
+<p>This is the objection announced in the main text. In the same year, 2013, the physicist Sassoli de Bianchi wrote a counterargument that goes even further than Hobson<sup class="refnote"><a href="#ref-3">[3]</a></sup>: they are <strong>not even fields</strong>. Quantum entities are in the first place “non-spatial”, without a settled place in space, and for the same reason that they cannot be grasped with the picture of particles, they cannot be fully grasped with the picture of fields either<sup class="refnote" id="cite-5"><a href="#ref-5">[5]</a></sup>. Experiments and calculations give the same answers in either language. This page introduces “particles are excitations of fields” not <strong>because it is the right answer</strong>, but because it is <strong>one example</strong> showing that the view “not things but patterns” is seriously discussed at the leading edge of physics too.</p>
+</div>
+</details>
+
+<p>Three things, from different fields and with different methods, touch the same one point: <strong>form is process</strong>. Up to here is what could be confirmed in the original sources.</p>
+<p>Now a question naturally arises here: “Did the three arrive at the same conclusion by chance, <strong>without knowing of one another</strong>?” If so, it would be a surprising coincidence. This was investigated by having several AIs that had not seen the table of correspondences trace the history <strong>adversarially</strong> (W8). It turned out that this is itself a piece of an interesting <strong>history of knowledge</strong>.</p>
+<p><strong>Two of the three had in fact flowed out of the same source.</strong> Autopoiesis (biology) and dissipative structures (chemistry) share the great intellectual surge of the mid-20th century that crossed between fields, “<strong>cybernetics</strong>” and “<strong>self-organization</strong>”<sup class="refnote" id="cite-29"><a href="#ref-29">[29]</a></sup>. The acknowledgments of the 1974 paper on autopoiesis thank people at the Biological Computer Laboratory of the University of Illinois for their encouragement, their discussions and their help in polishing how the ideas were put. One of the four people named is Heinz von Foerster, a central figure of cybernetics who proposed “<strong>order from noise</strong>”. And Prigogine's “<strong>order out of chaos</strong>” was also within the same current of discussion on self-organization. Quantum field theory (physics) alone came by a road inside physics, separate from this current: the lineage of the electromagnetic field from Faraday to Maxwell.</p>
+<p>So, to be exact, it is not “a miraculous agreement of three entirely unrelated things” but “<strong>two that grew from the same source, plus one independent, touching the same picture</strong>”. This does not weaken the claim; rather, it is a story from which there is <strong>much to learn</strong>. The view “not things but patterns” was one great current of thought that sprang up in many places of 20th-century science at the same time, and ideas pass from person to person across the walls between fields. That is what comes into view from this piece of history. <span class="badge-m">Interpretation [M]</span> (the names in the acknowledgments were confirmed in the paper; the connection of the currents and the meaning given to it are our reading)</p>
+<details class="reader-quiz">
+<summary>Did the three, “dissipative structures”, “quantum field theory” and “autopoiesis”, arrive at the same conclusion without knowing of one another?</summary>
+<div class="quiz-body">
+
+<p><span class="quiz-a">They were not completely independent.</span> Two of the three, dissipative structures (chemistry) and autopoiesis (biology), grew out of a shared intellectual surge of the mid-20th century, “cybernetics / self-organization” (the acknowledgments of the 1974 paper on autopoiesis include the name of von Foerster, a central figure of that movement). Only quantum field theory was independent. But this is not a disappointing story; it is interesting as <strong>a history of ideas</strong> in which the view “not things but patterns” spread beyond the bounds of fields.</p>
+</div>
+</details>
+
+<h2 class="reader-heading" id="chapter-2-people-who-tried-to-build-the-universe-out-of-vortices-a-story-of-300-years">Chapter 2. People who tried to build the universe out of vortices: a story of 300 years</h2>
+<p><strong>What you learn in this chapter</strong>: the view of chapter 1, “forms made by flow”, has a long history. This chapter follows a story of 300 years about people who tried to explain the universe with vortices: bold flashes of insight, beautiful failures, and unexpected things left behind. <strong>How certain this chapter is</strong>: the lineage of “who said what” is <span class="badge-p">Verified [P]</span>, with several independent sources agreeing. For the main figures (Kelvin and Bohm), it was confirmed down to the relevant pages of the original works.</p>
+<p>There is a clear lineage of people who tried to explain the universe with vortices. In the 17th century, Descartes thought that the planets are carried by vortices that fill space<sup class="refnote" id="cite-6"><a href="#ref-6">[6]</a></sup>. Then, in the 19th century, it was <strong>Helmholtz</strong> (1858) who turned this idea into science<sup class="refnote" id="cite-7"><a href="#ref-7">[7]</a></sup>.</p>
+<p>Helmholtz proved mathematically that in an ideal fluid without friction, vortices behave very robustly. The core is this: <strong>the core of a vortex (the vortex line) is carried along with the flow of the fluid, and never breaks off or vanishes partway</strong>. Once a vortex ring is formed, it keeps drifting as a ring, without breaking. If there is no friction, a vortex is “something permanent”, neither born nor destroyed.</p>
+<p>The physicist <strong>Kelvin</strong> leapt at this result that vortices do not vanish. What troubled physicists at the time was a hard question: why are atoms so stable, and why do they never break? Kelvin was inspired by smoke rings demonstrated by his friend Tait (the ring-shaped smoke that comes from puffing through pursed lips), and it flashed on him: <strong>what if an atom is a “vortex ring” in the fluid called ether that fills space?</strong> Then Helmholtz's theorem that vortices do not vanish becomes, just as it is, the answer to “why do atoms not break?” In his original paper Kelvin goes so far as to write that to generate or to destroy vortex motion in a perfect fluid “<strong>can only be an act of creative power</strong>”. He further thought that <strong>differences in the knots</strong> of vortex rings correspond to differences between elements. <span class="badge-p">Verified [P]</span> (this badge is attached to the facts of the lineage, that they thought so and proposed it; it does not mean that the content of the hypothesis was right)<sup class="refnote" id="cite-8"><a href="#ref-8">[8]</a></sup></p>
+<details class="reader-fold">
+<summary>More — how the vortex theory of atoms failed, and what it left behind</summary>
+<div class="fold-body">
+
+<p>The vortex theory of atoms came to a dead end when it was found that three-dimensional vortex shapes, except for very simple ones, are dynamically unstable, and it disappeared before the 20th century dawned. But it left something unexpected behind. “If the <strong>knots</strong> that can form in vortex rings are the differences between elements, we must first classify every kind of knot.” So thinking, Tait set to work on ordering knots by the number of their crossings. This work became the starting point of a branch of mathematics called <strong>knot theory</strong> (today knot theory is used even for the tangling of DNA and for the theory of quantum computers). The hypothesis in physics was thrown away, but the mathematics born for its sake survived: an example of an idea bearing fruit in an unexpected form<sup class="refnote" id="cite-9"><a href="#ref-9">[9]</a></sup>.</p>
+<p>A caution here: if one makes this into a <strong>story</strong>, “the discarded vortex left behind a bundle called mathematics; look, it is vortex → bundle”, there is a danger of trimming the facts to suit the five-stage model that appears in chapter 5. The certain fact goes only as far as the relation of a trigger: the vortex theory of atoms was the occasion for knot theory. Reading it as “an instance of vortex → bundle” is our <span class="badge-m">Interpretation [M]</span>.</p>
+</div>
+</details>
+
+<p>Then who among earlier thinkers is closest to the opening intuitions? It is the image of <strong>vortices in a river</strong> in the physicist David Bohm. When the original work, <em>Wholeness and the Implicate Order</em> (1980), was checked directly, Bohm was found to introduce this metaphor quite early in the book (pages 12–13, with a figure): vortices are “stable patterns of flow”; there is “no sharp division between them”, nor are they “to be regarded as separately or independently existent entities”. On page 24 he writes that the flowing stream “<strong>creates, maintains, and ultimately dissolves the totality of vortex structures</strong>”, and on page 38 he goes so far as to say that apparently static and separately existent things are “relatively invariant states of continuing movement (e.g., recall the example of the vortex)”. Flow (process) comes first, and form after. That Bohm clearly wrote a thought facing in the same direction as the opening intuitions is a fact that could be confirmed in the original work. <span class="badge-p">Verified [P]</span> (pages of the original confirmed)<sup class="refnote" id="cite-10"><a href="#ref-10">[10]</a></sup>. (To be fair, it should be added that Bohm's main concern in this book is not the vortices of a river themselves. What he aims at is a criticism of <strong>fragmentation</strong>, thinking that grasps the world cut into small pieces, and a framework of his own that he places behind it, the <strong>implicate order</strong>; the vortices of a river are a metaphor at the entrance to them. In a check that went through the whole of the original, the view of vortices is told consistently through chapters 1 to 3: vortices, ripples and waves are abstracted from the flowing movement and “have no independent existence as such” (chapter 3, p.62, which writes “The best image of process is perhaps that of the flowing stream”). It is also carried over without contradiction into the implicate order and the holomovement of the later chapters. However, Bohm himself repeatedly makes the point that a vortex is an <strong>abstraction</strong> cut out by our way of seeing, and warns that even the proposition that all is flow must not be hardened into a fixed, absolute doctrine. So it should be understood that when chapter 5 takes out only the metaphor of the vortex as a part for the model, that is a cutting made on our side.) As for the placing of “this lineage is the closest to the opening intuitions”, that is our interpretation. <span class="badge-m">Interpretation [M]</span></p>
+<details class="reader-quiz">
+<summary>Why did Kelvin leap at the idea “atom = vortex ring”?</summary>
+<div class="quiz-body">
+
+<p><span class="quiz-a">Because Helmholtz's theorem that “vortices do not vanish” looked, just as it was, like the answer to the hard question of the time, “why do atoms not break?”</span> In a fluid without friction, vortices are neither born nor destroyed. Then might not the unbreakable atom be a vortex ring in the fluid that fills space? That was the flash. The hypothesis itself failed, but its by-product, “we must classify knots”, gave birth to the mathematics called knot theory.</p>
+</div>
+</details>
+
+<h2 class="reader-heading" id="chapter-3-making-a-black-hole-in-the-laboratory-the-contents-obey-the-mathematics-of-the-vessel">Chapter 3. Making a black hole in the laboratory: the contents obey “the mathematics of the vessel”</h2>
+<p><strong>What you learn in this chapter</strong>: from the story of history to the modern laboratory. This chapter is not yet about the vessel. It is about a surprising demonstration: the <strong>contents</strong> of a flowing medium (sound and waves in water or in ultracold atoms) obey <strong>the same mathematics</strong> as the vessel (curved spacetime). This strange agreement is the entrance to the question of the next chapter, “then is the vessel itself a fluid too?” <strong>How certain this chapter is</strong>: the central part is <span class="badge-p">Verified [P]</span>. However, the full text of some of the experimental papers has not yet been read, and where that is so it is said honestly.</p>
+<details class="reader-fold">
+<summary>More — what is Hawking radiation in the first place?</summary>
+<div class="fold-body">
+
+<p>A black hole was thought to be a celestial body that “swallows everything and lets nothing out”. But in 1974 Hawking predicted, by theoretical calculation, that “from the edge of a black hole (the horizon) a very faint light leaks out”. This is Hawking radiation<sup class="refnote" id="cite-11"><a href="#ref-11">[11]</a></sup>. It is so weak that it has never once been observed in a real black hole. “It cannot be seen in the real thing. Then let's make a similar situation in a laboratory and look.” That is the starting point of the story in this section.</p>
+</div>
+</details>
+
+<p>The starting point is Unruh's flash of insight in 1981. Imagine a place where the flow of a river gets faster and faster until at last it becomes <strong>faster than sound</strong>. From downstream of that place, sound cannot go back upstream. An “edge that sound cannot escape” is formed. Unruh showed that around this “horizon for sound”, too, <strong>the same mathematics</strong> holds as for the Hawking radiation of black holes<sup class="refnote" id="cite-12"><a href="#ref-12">[12]</a></sup>. In other words, Hawking radiation is not a phenomenon reserved for black holes but a more general one that happens wherever there is a “horizon”: this is how the BLV review places the paper<sup class="refnote"><a href="#ref-1">[1]</a></sup>. <span class="badge-p">Verified [P]</span></p>
+<details class="reader-fold">
+<summary>More — what is a BEC (Bose–Einstein condensate)?</summary>
+<div class="fold-body">
+
+<p>When a collection of atoms is cooled to near absolute zero, a great many atoms enter a special state in which they behave as if “all of them were one wave”. This is a BEC. Unlike ordinary water, it flows without friction (viscosity), so it is used as an experimental material in which delicate situations such as a “horizon for sound” can be made cleanly.</p>
+</div>
+</details>
+
+<p>Then was it actually observed? Steinhauer and colleagues made a “black hole for sound” in an ultracold atomic gas (a BEC), and in 2016 reported that they had observed spontaneous Hawking radiation<sup class="refnote" id="cite-13"><a href="#ref-13">[13]</a></sup>. But another researcher (Leonhardt) reanalyzed the published data and raised severe doubts: was there not a lack both of statistical significance and of consistency with the limits set by theory?<sup class="refnote" id="cite-14"><a href="#ref-14">[14]</a></sup> The team rebuilt the apparatus substantially (reducing magnetic-field noise, redesigning the optics and so on). In the paper of 2019 they repeated the experiment <strong>7,400 times</strong>, and showed that the spectrum of the radiation is “thermal”, as the theory predicts, and that its temperature (0.35 nanokelvin: a world not even a billionth of a degree above absolute zero) agrees with Hawking's prediction<sup class="refnote" id="cite-15"><a href="#ref-15">[15]</a></sup>. In the paper of 2021 they went on to repeat the experiment <strong>97,000 times, over 124 days of continuous measurement</strong>, and confirmed at six points in time that the radiation keeps coming out unchanged as time passes (stationarity)<sup class="refnote" id="cite-16"><a href="#ref-16">[16]</a></sup>. Leonhardt, who had been critical at first, also came to a different assessment, saying publicly of the 2019 result: “I really congratulate Jeff [Steinhauer] on his work, which is an important step for the community”<sup class="refnote" id="cite-17"><a href="#ref-17">[17]</a></sup>. It is not one great discovery in a single shot; it firms up in the back-and-forth of objection and improvement. This is a textbook-like course of how science builds up certainty. <span class="badge-p">Verified [P]</span> (the text of the 2019 and 2021 papers has been confirmed)</p>
+<p>The latest point reached is the experiment of Švančara and colleagues in 2024 (in Nature; the text of this one has been confirmed)<sup class="refnote" id="cite-18"><a href="#ref-18">[18]</a></sup>. In superfluid helium they stably made <strong>a giant quantum vortex in which about 10,000 small vortices</strong>, which would normally scatter apart, <strong>are bundled into one core</strong>. And in the waves traveling around that vortex they measured behavior closely resembling that of waves around a rotating black hole. In the counter-rotating modes they also recorded a signal that the paper itself calls “the very first hints” of a process corresponding to a black hole's <strong>ringdown</strong> taking place in a quantum fluid. Ringdown is the vibration by which, just after two black holes merge, the result “rings” with a definite pitch and decay, like a bell that has been struck. Something closely resembling that vibration pattern appeared in the waves around the giant vortex too. <span class="badge-p">Verified [P]</span></p>
+<details class="reader-fold">
+<summary>More — “quantum vortices”, and what is remarkable about this experiment</summary>
+<div class="fold-body">
+
+<p>In a superfluid, the “strength of rotation” of a vortex can take only discrete values (the quantization of circulation). Normally only small vortices of this smallest unit form, scattered about, and even if one tries to gather them into a large vortex it soon splits. Precisely because this tendency to split at once was held down and the vortex kept as one, it became possible to measure in detail, on a laboratory bench, how waves behave around something that works like a rotating black hole.</p>
+</div>
+</details>
+
+<p>Here care is needed in how to put it. It is a fact that “a signal that the paper <strong>named</strong> ringdown was observed”. But the paper itself states clearly that the part corresponding to what is called the ergoregion in a black hole (the region just outside a rotating black hole where spacetime itself is dragged around) has not yet been directly observed, and within the range that could be confirmed it cannot be judged how strictly this naming corresponds to the mathematics of a real rotating black hole. One <strong>cannot</strong> say that “a rotating spacetime really existed in the helium”. <span class="badge-m">Interpretation [M]</span></p>
+<blockquote class="reader-card reader-callout">
+<p><strong>Summary of this section: what can and cannot be said</strong> What can be said: that sound and waves obey exactly the same equations as in “curved spacetime” has been demonstrated by experiment. What cannot be said: “therefore spacetime actually is a fluid”. Mainstream physics does not step into this. BLV line up many motives for researching this field. Among them are learning how robust phenomena are that appear in many systems, including the world with gravity, and gaining clues to new ways of handling emergent gravity and quantum gravity. <span class="badge-p">Verified [P]</span></p>
+</blockquote>
+<details class="reader-quiz">
+<summary>Was the black hole in the laboratory “the same thing” as a black hole in the universe?</summary>
+<div class="quiz-body">
+
+<p><span class="quiz-a">No.</span> What could be made was “<strong>a phenomenon that obeys the same mathematics (equations)</strong>”. That sound and waves obey equations just like those of curved spacetime was confirmed by experiment. But one cannot say “therefore spacetime is a real fluid”. That is a separate claim, and mainstream physics does not step into it. It is as promised at the start: “looks just like” and “is the same as” are different.</p>
+</div>
+</details>
+
+<h2 class="reader-heading" id="chapter-4-is-the-vessel-itself-a-superfluid-the-highest-step">Chapter 4. Is the vessel itself a superfluid? The highest step</h2>
+<p><strong>What you learn in this chapter</strong>: this is the heart of this reader. The previous chapter went as far as “the contents obey the same mathematics as the vessel”. This chapter climbs the last step and visits the theories that ask head-on: <strong>is the vessel itself, spacetime as such, a superfluid (a sea of vortices between the waves)?</strong> <strong>How certain this chapter is</strong>: it divides greatly according to whether something has passed peer review and whether it is a majority view in cosmology, so it is shown in <strong>three layers</strong>, from the more certain down. After that, the chapter introduces the <strong>gate</strong> that every theory of this kind must get through (Lorentz invariance), and checks how each theory passes it, or does not.</p>
+<details class="reader-fold">
+<summary>More — what is a superfluid?</summary>
+<div class="fold-body">
+
+<p>When liquid helium is cooled to near absolute zero, it enters a strange state in which it <strong>flows with zero friction</strong>. This is a superfluid. It climbs up the walls of a cup by itself, and a flow that has once started to turn does not stop: the common sense of ordinary liquids does not apply. “Might the vacuum (space with nothing in it) in fact be a special fluid of this kind?” That is the idea shared by the hypotheses that appear in this section.</p>
+</div>
+</details>
+
+<p><strong>The first layer (the most solid): research that uses superfluids as “simulators of spacetime”</strong>. The physicist Volovik gave a systematic account of how, in superfluid helium-3, structures just like elementary particles, force fields and “curved spacetime” <strong>naturally arise</strong> (a textbook of 2003)<sup class="refnote" id="cite-19"><a href="#ref-19">[19]</a></sup>. The papers that form its foundation were published in mainstream journals, so the footing is firm. <span class="badge-p">Verified [P]</span>. What has been confirmed in this layer goes as far as “structures closely resembling spacetime form inside a superfluid, so it can be used as material for research”; it does not show that “spacetime really is a superfluid”. In the abstract of a text that can be read in its place (a review of 2001), Volovik himself begins from the view that relativistic quantum field theory is an emergent phenomenon that appears at low energies in a medium whose identity is unknown.</p>
+<p><strong>The second layer (peer-reviewed, but a minority): theories that step in and say “it really is a superfluid”</strong>. Two theories appear here. They will be referred to many times later, so let us settle on names for them. The first is <strong>the “vacuum = superfluid” theory</strong>: a model that treats the vacuum (spacetime itself) as a special condensate and reproduces ordinary general relativity at low energies (represented by the physicist Zloshchastiev)<sup class="refnote" id="cite-20"><a href="#ref-20">[20]</a></sup>. The second is <strong>the “superfluid dark matter” theory</strong>: here it is not spacetime itself but the invisible matter that surrounds galaxies (dark matter) that is thought to behave like a superfluid (Berezhiani and Khoury)<sup class="refnote" id="cite-21"><a href="#ref-21">[21]</a></sup>. Both continue to be published in peer-reviewed journals and cannot be treated as crank theories. But relative to the standard theory of cosmology they remain in a <strong>minority</strong> position. <span class="badge-m">Interpretation [M]</span></p>
+<p><strong>The third layer (the fringe): items whose bibliographic details cannot be confirmed</strong>. There is also a group that develops the same idea in places of self-publication without peer review. For the documents among them whose origin could not be confirmed in this research, <strong>the content is not introduced</strong> (so as not to spread unconfirmed information).</p>
+<blockquote class="reader-card reader-callout">
+<p><strong>The gate: the universe does not prefer a “direction” (Lorentz invariance)</strong> From here it is a story about a checkpoint. What is stopped for inspection is only the type in the second layer that claims “<strong>spacetime itself is a superfluid</strong>”, that is, only the “vacuum = superfluid” theory (the laboratory work of chapter 3 is not stopped, because it only demonstrated “looks just like” and does not claim “spacetime really is a fluid”). The inspection goes like this. If spacetime were a medium like water (something like a kind of matter), the speed of light should change ever so slightly depending on the direction of travel. But in <strong>precision experiments that measure differences in the speed of light by direction</strong>, no such deviation has been found, even when searching down to the level of 10 to the minus 17th power (1 divided by 10, and the result divided by 10 again, 17 times in all: an extraordinary fineness)<sup class="refnote" id="cite-27"><a href="#ref-27">[27]</a></sup>. This property, that “physics does not change with direction”, is called Lorentz invariance. A theory of the “spacetime = medium” type must first of all be compatible with this observed fact. The escape route, “the deviation appears only at scales so extremely small that they cannot be observed”, is also being closed off. A specialist review of this field (a review of 2013 by the physicist Liberati, one of the authors of the BLV review that appeared in chapter 3; full text confirmed)<sup class="refnote" id="cite-22"><a href="#ref-22">[22]</a></sup> points out a hard fact: small deviations at extreme scales <strong>leak out into the low energies we can observe</strong>, through the calculations of the theory (the percolation problem). Without a quite unnatural adjustment, one cannot get away with “it is only at extreme scales”. The same review also introduces theoretical mechanisms that prevent this leak by means of symmetry, and what is given as a model for them is a theoretical model that combines several of the laboratory analogue-gravity systems of chapter 3. The laboratory systems appear here not on the side that is caught at the checkpoint but as a reference example of “a blueprint for getting through the checkpoint”: an interesting supporting role. <span class="badge-m">Interpretation [M]</span></p>
+</blockquote>
+<p>Then how do the two theories of the second layer get through this gate? When the full texts of both papers were checked, the results were a contrast, and what the contrast came from was the very backbone of this reader, <strong>the difference between the vessel and the contents</strong>. First, <strong>the “superfluid dark matter” theory</strong> is not stopped for inspection in the first place. This is because it leaves the vessel (spacetime itself) ordinary and says that “the <strong>contents</strong> (dark matter) are a superfluid”. In water, a “direction” arises in how sound travels, but that is not because the laws of physics chose a direction; it is only because the water is there. A claim about the contents does not have to go through the checkpoint for the vessel. <strong>The “vacuum = superfluid” theory</strong>, on the other hand, is a claim about the vessel itself and so is subject to inspection, but no answer to the percolation problem was found in Zloshchastiev's paper. That is, at present, within the range of this research, <strong>no theory has been found</strong> that claims “vessel = superfluid” head-on and still gets through this gate. <span class="badge-p">Verified [P]</span> (a confirmation of what is not written in the papers)</p>
+<p>In a further search, the theorist who <strong>faces this gate most squarely</strong> could also be identified. It is Volovik himself, who wrote the textbook of the first layer. Volovik's own theory (the Fermi point scenario, in a peer-reviewed journal, 2008)<sup class="refnote" id="cite-23"><a href="#ref-23">[23]</a></sup> is original, as introduced in the next [More] fold, and he himself states clearly that this requirement is “the most crucial test”. Part of an answer is ready (that the mass of the particles is zero is protected by mathematical topology and needs no fine-tuning). But there is no head-on answer to the crucial percolation problem, and, ironically, another paper of Volovik's own shows that in real helium the symmetry breaks again, even on the low-energy side<sup class="refnote" id="cite-24"><a href="#ref-24">[24]</a></sup>. <strong>There is a theory that takes the gate seriously. But there is not yet a theory that has got through it.</strong> This is where the research stands. <span class="badge-p">Verified [P]</span> (a confirmation of what is and is not written in each paper)</p>
+<details class="reader-fold">
+<summary>More — Volovik's idea that “the universe is like a drop of helium”</summary>
+<div class="fold-body">
+
+<p>Volovik's idea starts from a substance that really exists, superfluid helium. When helium is cooled a great deal, the “waves” and “vortices” in it behave just like elementary particles and light. Stranger still, <strong>structures just like curved spacetime (= gravity)</strong> also appear naturally in the helium. From here he boldly turns the question back: “Then might not our universe, too, be <strong>something like a drop of helium</strong> in which the same thing is happening?”</p>
+<p>Whereas ordinary analogue gravity (black holes in the laboratory) stops at “we made a phenomenon resembling spacetime”, Volovik takes one more step. What he focuses on is a special point called the “Fermi point”, which determines the behavior of elementary particles. The very fact that the elementary particles of our universe (quarks and electrons) show a certain symmetric behavior <strong>agrees well</strong> with this theory of “universe = quantum fluid”, he says. And in this view elementary particles, light, gravity and “the property of not preferring a direction (Lorentz invariance)” all <strong>arise together</strong> from one quantum fluid. It is the most ambitious version in physics of the theme that runs through this page: “not things, but forms that flow gives rise to”.</p>
+<p>Please read this not as “a correct theory” but as an example showing <strong>the range of an idea</strong>: if the universe is thought of as a flow of patterns, one can conceive this far.</p>
+</div>
+</details>
+
+<details class="reader-quiz">
+<summary>Was a theory found that claims head-on that “spacetime is a superfluid” and also gets through the gate of Lorentz invariance?</summary>
+<div class="quiz-body">
+
+<p><span class="quiz-a">No, none has been found so far.</span> There was a theory that <strong>slips past the gate by its structure</strong> (the “superfluid dark matter” theory), but it takes the position that not “spacetime itself” but “the contents of spacetime” are a superfluid. The side that says head-on that “the vacuum itself is a superfluid” (Zloshchastiev's “vacuum = superfluid” theory, and Volovik's Fermi point scenario) has not been able to prepare a complete answer to the gate. So where this page stands is: “<strong>there is a theory that takes the gate seriously. But there is not yet a theory that has got through it</strong>”. That there is no answer yet is also one honest result.</p>
+</div>
+</details>
+
+<h2 class="reader-heading" id="chapter-5-bringing-it-back-to-the-main-30-domain-research-related-domains-and-correspondence-with-the-five-stage-model">Chapter 5. Bringing it back to the main 30-domain research: related domains, and correspondence with the five-stage model</h2>
+<p><strong>What you learn in this chapter</strong>: <strong>which domains</strong> of the parent project's 30-domain research the material of this page seems related to, and <strong>which parts of the five-stage model</strong> the theories in the text seem to correspond to.</p>
+<p>The parent project “Exploring Creation” researches “what is creation?” comprehensively through <a href="../?lang=en#reports-section">original sources in 30 academic domains</a>, and at its center is a model that sees the process of creation in the five stages <strong>field → wave → edge → vortex → bundle</strong>. The material confirmed down to the original sources on this detour can become parts for that research.</p>
+<p><strong>Domains that seem related</strong>:</p>
+<ul>
+<li><strong>Physics</strong> — the starting point of this detour. Analogue gravity experiments (chapter 3), superfluid vacuum theory (chapter 4), quantum field theory (chapter 1), Kelvin's vortex atoms (chapter 2; the original paper of 1867 confirmed)</li>
+<li><strong>Philosophy</strong> — Bohm's <em>Wholeness and the Implicate Order</em> (pages of the original confirmed), Whitehead's process philosophy, Simondon's theory of individuation (chapters 2 and 5)</li>
+<li><strong>Complex systems science</strong> — Prigogine's dissipative structures (chapter 1; the original of the Nobel lecture has also been secured in the main research)</li>
+<li><strong>Mathematics</strong> — the history of the birth of knot theory, which came out of vortex atoms (chapter 2)</li>
+</ul>
+<p><strong>Candidates for correspondence with the five-stage model</strong>. Among the theories that appeared in the text, those that seem to correspond to a stage of the five-stage model are lined up here (the badge is the certainty of the claim). Examining whether these correspondences are genuine, and judging whether to take them into the model, are done in the reports on the side of the parent 30-domain research.</p>
+<div class="reader-card reader-table"><table>
+<thead>
+<tr>
+<th>Lineage / concept</th>
+<th>Corresponding stage</th>
+<th>Content of the correspondence</th>
+<th>Badge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bohm's vortices in a river<sup class="refnote"><a href="#ref-10">[10]</a></sup></td>
+<td>wave → vortex</td>
+<td>From the flow rises a relatively stable vortex. Process first, form after (that the metaphor exists has been confirmed in the original; relating it to a stage is interpretation)</td>
+<td><span class="badge-m">Interpretation [M]</span></td>
+</tr>
+<tr>
+<td>Prigogine's dissipative structures<sup class="refnote"><a href="#ref-2">[2]</a></sup></td>
+<td>vortex → bundle</td>
+<td>Order goes on being kept under a flow of energy</td>
+<td><span class="badge-m">Interpretation [M]</span></td>
+</tr>
+<tr>
+<td>Simondon's individuation<sup class="refnote" id="cite-25"><a href="#ref-25">[25]</a></sup></td>
+<td>edge → vortex</td>
+<td>An “individual” rises from a field that holds instability within it</td>
+<td><span class="badge-m">Interpretation [M]</span></td>
+</tr>
+<tr>
+<td>Kelvin's vortex atoms + knot theory<sup class="refnote"><a href="#ref-8">[8]</a></sup></td>
+<td>vortex → bundle</td>
+<td>Vortices are woven together as knots, that is, bundles, and remain as a structure that can be classified (the history that one “was the occasion” for the other is verified; reading it as an instance of “vortex → bundle” is our interpretation)</td>
+<td><span class="badge-s">Conjecture [S]</span>, weak correspondence</td>
+</tr>
+<tr>
+<td>Whitehead's process philosophy<sup class="refnote" id="cite-26"><a href="#ref-26">[26]</a></sup></td>
+<td>wave → vortex → bundle</td>
+<td>Events arise and perish, and their traces persist by being carried over to the next events</td>
+<td><span class="badge-s">Conjecture [S]</span>, weak correspondence</td>
+</tr>
+</tbody>
+</table></div>
+<h2 class="reader-heading" id="chapter-6-so-what-about-the-vessel-the-present-answer">Chapter 6. So what about the vessel? The present answer</h2>
+<p>The two-step question at the opening is answered honestly here with the material so far.</p>
+<p><strong>The contents were to a large extent “like vortices between the waves”.</strong> Convection patterns are vortices that stand only while the flow of heat continues (dissipative structures), elementary particles are ripples that arise in the sea called a field (quantum field theory), and living things were patterns that go on turning while their materials keep being replaced (autopoiesis). In the laboratory it has even been demonstrated that waves in a flowing medium obey the same mathematics as curved spacetime. <strong>For the things that appear inside the vessel, the view “not things but the persistence of patterns” is firmly supported by primary sources in several fields</strong>. <span class="badge-p">Verified [P]</span></p>
+<p><strong>The vessel itself remained an open question.</strong> Theories that say head-on that “spacetime as such is a sea of superfluid” exist, and are published in peer-reviewed journals. But within the range of this research, no theory has yet been found that has got through the gate of Lorentz invariance (the percolation problem). Even the most serious program (Volovik's) acknowledges the gate as “the most crucial test” and then stays at a partial answer. <strong>Whether the vessel is a sea of vortices between the waves cannot be decided by present-day physics</strong>: this is the honest answer for now. <span class="badge-p">Verified [P]</span> (a confirmation of what is and is not written in each theory)</p>
+<p>Then how is this asymmetry to be taken: the contents supported, the vessel left open? One way to take it is this. The intuition “creation is like a vortex between the waves” is, <strong>in the world of the contents, a view deeply supported by physics and the history of ideas</strong>, and <strong>in the world of the vessel it is alive as a riddle to which nobody yet has an answer</strong>. A question without an answer is not a failure of the intuition. Just as Kelvin's vortex atoms gave birth to knot theory, the question about the vessel itself gives birth to tools for thinking. In the research for this page too, the very distinction “the vessel or the contents” became the key to explaining in a word why superfluid dark matter can pass the gate. <span class="badge-m">Interpretation [M]</span> (how it is taken is our reading)</p>
+<details class="reader-quiz">
+<summary>In the end, how did the answer differ between “the contents of spacetime” and “the vessel of spacetime itself”?</summary>
+<div class="quiz-body">
+
+<p><span class="quiz-a">For the contents, “to a large extent yes”; for the vessel, “not yet known”.</span> That the contents (convection patterns, elementary particles, living things) are “patterns in a flow” is supported by primary sources and experiments in three fields. But whether the vessel itself, spacetime as such, is a sea of fluid remains <strong>an open question</strong>: there are theories that claim it head-on, but none has yet got through the gate of Lorentz invariance. This line, “how far is it supported, and from where is it a riddle?”, is just what this page most wanted to check.</p>
+</div>
+</details>
+
+<h2 class="reader-heading" id="where-the-research-stands">Where the research stands</h2>
+<p>This page is rewritten as the research moves forward. What has been done so far:</p>
+<ul>
+<li>Primary confirmation in the original sources (completed as far as checking the full text of the stored originals)</li>
+<li>Putting it into plain language as a reader, and recomposing the chapters</li>
+<li>Adversarial checks by several AIs (a reading-comprehension test, physical accuracy, a blind test)</li>
+<li>The only thing being continued is keeping watch for independent replications of the new experiments</li>
+</ul>
+<h2 class="reader-heading" id="sources-footnotes">Sources (footnotes)</h2>
+<p>You can jump to this list from numbers such as “[1]” in the text (the “↩︎” at the end of each item takes you back to the relevant place). Lined up here are the works this reader actually relies on. Where there is <strong>an open version whose full text anyone can read free of charge</strong> (the authors' version on arXiv, an official archive and so on), it is linked directly, so that readers can check with their own eyes whether the summary in the text agrees with the original. All links and bibliographic details were confirmed to be reachable and in agreement on 2026-07-11 (where there is no free version it is marked “paid”, and an alternative that can be read is added). For the free open versions, records of the date obtained, the sha256 and the checking are kept in the project's repository (<a href="https://github.com/uminomae/project-design-theory/tree/main/cs/evidence/themes/TH-001-wave-vortex-ontology/sources">sources/</a>) (the PDFs themselves are stored offline and are not published). Where the main 30-domain research has a close-reading note in Japanese, that is linked too.</p>
+<div class="reader-card">
+<ol class="refs">
+<li id="ref-1">Barceló, C., Liberati, S. &amp; Visser, M. “Analogue Gravity”, <em>Living Reviews in Relativity</em> 14, 3 (2011). The representative review of the field of analogue gravity (“BLV” in the text). <a href="https://arxiv.org/abs/gr-qc/0505065">Full text open on arXiv (revised November 2024)</a> / <a href="https://doi.org/10.12942/lrr-2011-3">publisher's version (open access)</a>. <a class="backref" href="#cite-1" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-2">Prigogine, I. “Time, Structure and Fluctuations”, Nobel Lecture, Nobel Prize in Chemistry 1977. <a href="https://www.nobelprize.org/prizes/chemistry/1977/prigogine/lecture/">Full text open on the official Nobel Prize site (in English)</a>. The main 30-domain research (complex systems science) has also secured the original and read it closely in full: <a href="https://github.com/uminomae/project-design-theory/blob/main/cs/knowledge/source-notes/D29/D29-S01_prigogine-1977.md">close-reading note (in Japanese)</a>. <a class="backref" href="#cite-2" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-3">Hobson, A. “There are no particles, there are only fields”, <em>American Journal of Physics</em> 81, 211 (2013). <a href="https://arxiv.org/abs/1204.4616">Author's version open in full on arXiv</a>. <a class="backref" href="#cite-3" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-4">Varela, F. G., Maturana, H. R. &amp; Uribe, R. “Autopoiesis: The organization of living systems, its characterization and a model”, <em>BioSystems</em> 5, 187 (1974). <a href="https://monoskop.org/images/d/dd/Varela_Maturana_Uribe_1974_Autopoiesis.pdf">Open scan (Monoskop, PDF)</a> / <a href="https://doi.org/10.1016/0303-2647(74)90031-8">publisher's version (paid)</a>. This full-text scan has also been handed over to the ledger of the main 30-domain research (philosophy) (until then the main research had been able to obtain only the one cover page). <a class="backref" href="#cite-4" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-5">Sassoli de Bianchi, M. “Quantum fields are not fields”, <em>American Journal of Physics</em> 81, 707 (2013). A direct reply to Hobson (footnote 3). Note: this was at first wrongly given under the name of Stenger; the misattribution was noticed when checking page 1 of the stored original PDF, and corrected (2026-07-11). <a href="https://arxiv.org/abs/1204.6384">Author's version open in full on arXiv</a>. <a class="backref" href="#cite-5" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-6">Slowik, E. “Descartes’ Physics”, <em>Stanford Encyclopedia of Philosophy</em>. A well-regarded account of Descartes' vortex cosmology (in English). <a href="https://plato.stanford.edu/entries/descartes-physics/">Full text open</a>. <a class="backref" href="#cite-6" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-7">Helmholtz, H. “Über Integrale der hydrodynamischen Gleichungen, welche den Wirbelbewegungen entsprechen”, <em>Journal für die reine und angewandte Mathematik</em> 55, 25 (1858). The original paper on the vortex theorems. <a href="https://zenodo.org/record/1448878">Scan of the original paper open in full on Zenodo (in German)</a> / <a href="https://doi.org/10.1515/crll.1858.55.25">publisher's version</a>. The content can also be confirmed in the review of footnote 9. <a class="backref" href="#cite-7" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-8">Thomson, W. (Lord Kelvin) “On Vortex Atoms”, <em>Proceedings of the Royal Society of Edinburgh</em> 6, 94 (1867). <a href="https://zapatopi.net/kelvin/papers/on_vortex_atoms.html">Full text open in a volunteer archive (in English)</a>. <a class="backref" href="#cite-8" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-9">Moffatt, H. K. “Vortex Dynamics: The Legacy of Helmholtz and Kelvin” (Springer IUTAM Bookseries, 2008). A specialist review that sets out the lineage Helmholtz → Kelvin → Tait. <a href="https://doi.org/10.1007/978-1-4020-6744-0_1">Publisher's version (paid)</a>. A Russian translation of the same lecture is <a href="http://nd.ics.org.ru/upload/iblock/443/ND_2006_v2_n4_02.pdf">open free of charge on a journal mirror</a> (Нелинейная динамика 2(4), 2006). <a class="backref" href="#cite-9" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-10">Bohm, D. <em>Wholeness and the Implicate Order</em> (Routledge, 1980). The metaphor of vortices in a river is on pp.12–13, 24, 38 (page numbers are those of the 2002 Routledge Classics edition). <a href="https://archive.org/details/bohm-wholeness-and-the-implicate-order">Full text open on the Internet Archive</a>. <a class="backref" href="#cite-10" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-11">Hawking, S. W. “Black hole explosions?”, <em>Nature</em> 248, 30 (1974). The first prediction of Hawking radiation. <a href="https://doi.org/10.1038/248030a0">Publisher's version (paid)</a>. An alternative that can be read free of charge: the follow-up paper that amounts to the complete technical version, Hawking “Particle creation by black holes”, <em>Communications in Mathematical Physics</em> 43, 199 (1975), is <a href="https://projecteuclid.org/journals/communications-in-mathematical-physics/volume-43/issue-3/Particle-creation-by-black-holes/cmp/1103899181.full">open in full on Project Euclid</a>. <a class="backref" href="#cite-11" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-12">Unruh, W. G. “Experimental Black-Hole Evaporation?”, <em>Physical Review Letters</em> 46, 1351 (1981). <a href="https://doi.org/10.1103/PhysRevLett.46.1351">Publisher's version (paid)</a>. No free open version has been found, and what the text says is confirmed by way of the review of footnote 1. An alternative that can be read free of charge: “Has Hawking radiation been measured?” (2014), a later review by Unruh, discussing the state of experimental verification, is <a href="https://arxiv.org/abs/1401.6612">open in full on arXiv</a>. <a class="backref" href="#cite-12" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-13">Steinhauer, J. “Observation of quantum Hawking radiation and its entanglement in an analogue black hole”, <em>Nature Physics</em> 12, 959 (2016). <a href="https://arxiv.org/abs/1510.00621">Author's version open in full on arXiv</a>. <a class="backref" href="#cite-13" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-14">Leonhardt, U. “Questioning the recent observation of quantum Hawking radiation”, arXiv:1609.03803 (2016, revised 2018). <a href="https://arxiv.org/abs/1609.03803">Full text open on arXiv</a>. <a class="backref" href="#cite-14" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-15">Muñoz de Nova, J. R., Golubkov, K., Kolobov, V. I. &amp; Steinhauer, J. “Observation of thermal Hawking radiation and its temperature in an analogue black hole”, <em>Nature</em> 569, 688 (2019). 7,400 runs of the experiment. <a href="https://arxiv.org/abs/1809.00913">Author's version open in full on arXiv</a>. <a class="backref" href="#cite-15" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-16">Kolobov, V. I., Golubkov, K., Muñoz de Nova, J. R. &amp; Steinhauer, J. “Observation of stationary spontaneous Hawking radiation and the time evolution of an analogue black hole”, <em>Nature Physics</em> 17, 362 (2021). 97,000 runs over 124 days. <a href="https://arxiv.org/abs/1910.09363">Author's version open in full on arXiv</a>. <a class="backref" href="#cite-16" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-17">Physics World, “Thermal spectrum of analogue black hole puts Hawking radiation in a new light” (2019). The source of the comment showing Leonhardt's change of assessment (a reported article in the science media). <a href="https://physicsworld.com/a/thermal-spectrum-of-analogue-black-hole-puts-hawking-radiation-in-a-new-light/">Article open (in English)</a>. <a class="backref" href="#cite-17" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-18">Švančara, P. et al. “Rotating curved spacetime signatures from a giant quantum vortex”, <em>Nature</em> 628, 66 (2024). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10990935/">Full text open on PubMed Central</a> / <a href="https://doi.org/10.1038/s41586-024-07176-8">publisher's version</a>. <a class="backref" href="#cite-18" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-19">Volovik, G. E. <em>The Universe in a Helium Droplet</em> (Oxford University Press, 2003). <a href="https://doi.org/10.1093/acprof:oso/9780199564842.001.0001">Publisher's page (paid)</a>. An alternative that can be read free of charge: the author's own long review that is the forerunner of this book, “Superfluid analogies of cosmological phenomena”, <em>Physics Reports</em> 351, 195 (2001), is <a href="https://arxiv.org/abs/gr-qc/0005091">open in full on arXiv</a>. <a class="backref" href="#cite-19" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-20">Zloshchastiev, K. G. “An Alternative to Dark Matter and Dark Energy: Scale-Dependent Gravity in Superfluid Vacuum Theory”, <em>Universe</em> 6, 180 (2020). <a href="https://doi.org/10.3390/universe6100180">Publisher's version (open access)</a> / <a href="https://arxiv.org/abs/2011.12565">arXiv</a>. <a class="backref" href="#cite-20" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-21">Berezhiani, L. &amp; Khoury, J. “Theory of Dark Matter Superfluidity”, <em>Physical Review D</em> 92, 103510 (2015). <a href="https://arxiv.org/abs/1507.01019">Authors' version open in full on arXiv</a>. <a class="backref" href="#cite-21" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-22">Liberati, S. “Tests of Lorentz invariance: a 2013 update”, <em>Classical and Quantum Gravity</em> 30, 133001 (2013). The source of the “percolation problem” in the text (the problem that a slight violation at high energies leaks out into the low energies that can be observed). <a href="https://arxiv.org/abs/1304.5795">Author's version open in full on arXiv</a>. <a class="backref" href="#cite-22" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-23">Volovik, G. E. “Emergent physics: Fermi point scenario”, <em>Philosophical Transactions of the Royal Society A</em> 366, 2935 (2008). <a href="https://arxiv.org/abs/0801.0724">Author's version open in full on arXiv</a>. <a class="backref" href="#cite-23" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-24">Volovik, G. E. “Reentrant violation of special relativity in the low-energy corner”, <em>JETP Letters</em> 73, 162 (2001). <a href="https://arxiv.org/abs/hep-ph/0101286">Author's version open in full on arXiv</a>. <a class="backref" href="#cite-24" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-25">Simondon, G. <em>L’individuation à la lumière des notions de forme et d’information</em> (thesis submitted in 1958; published as a whole by Millon, 2005). No free open version of the whole of this main work could be confirmed, but an English translation of the introductory part, “The Genesis of the Individual” (in <em>Incorporations</em>, Zone Books, 1992), can be read in <a href="https://monoskop.org/images/b/bc/Simondon_Gilbert_1964_1992_The_Genesis_of_the_Individual.pdf">an open scan (Monoskop, PDF)</a>. In relation to it, a review by his contemporary Deleuze is <a href="https://www.plijournal.com/files/12_4_Deleuze.pdf">open free of charge in the journal Pli</a> (the main research has <a href="https://github.com/uminomae/project-design-theory/blob/main/cs/knowledge/source-notes/D13/D13-S03_deleuze-1966.md">a close-reading note</a>, in Japanese). <a class="backref" href="#cite-25" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-26">“Process Philosophy”, <em>Stanford Encyclopedia of Philosophy</em>. A well-regarded account of process philosophy, including Whitehead (in English). His main work is <em>Process and Reality</em> (1929); the main 30-domain research (philosophy) has secured the original and read it closely: the original PDF is stored offline (not published) / <a href="https://github.com/uminomae/project-design-theory/blob/main/cs/knowledge/source-notes/D13/D13-S10_whitehead-1929.md">close-reading note (in Japanese)</a>. The account is <a href="https://plato.stanford.edu/entries/process-philosophy/">open in full on the SEP</a>. <a class="backref" href="#cite-26" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-27">Herrmann, S., Senger, A., Möhle, K., Nagel, M., Kovalchuk, E. V. &amp; Peters, A. “Rotating optical cavity experiment testing Lorentz invariance at the 10⁻¹⁷ level”, <em>Physical Review D</em> 80, 105011 (2009). The source of “10 to the minus 17th power” in the text (a precision experiment that searched for differences in the speed of light by direction with a rotating optical cavity). <a href="https://arxiv.org/abs/1002.1284">Authors' version open in full on arXiv</a>. <a class="backref" href="#cite-27" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-28">Rayleigh, Lord “On convection currents in a horizontal layer of fluid, when the higher temperature is on the under side”, <em>Philosophical Magazine</em> 32, 529-546 (1916). The original paper that became the starting point for the theoretical analysis of Bénard convection (it includes a discussion of the form in which the cells become hexagons). The main 30-domain research (physics) has secured the original and read it closely in full: the original PDF is stored offline (public domain; not published here) / <a href="https://github.com/uminomae/project-design-theory/blob/main/cs/knowledge/source-notes/D02/D02-S08_rayleigh-1916.md">close-reading note (in Japanese)</a>. <a class="backref" href="#cite-28" aria-label="Back to the citation in the text">↩</a></li>
+<li id="ref-29">Wiener, N. <em>Cybernetics: Or Control and Communication in the Animal and the Machine</em> (MIT Press, 1948; 2nd edition 1961). The book that named “cybernetics”. In the main 30-domain research (engineering) it was read in a copy uploaded by an unknown person (the 2nd edition), so it is marked as not yet checked against the original. The original PDF is stored offline (not published) / <a href="https://github.com/uminomae/project-design-theory/blob/main/cs/knowledge/source-notes/D07/D07-S01_wiener-1948.md">close-reading note (in Japanese)</a>. <a class="backref" href="#cite-29" aria-label="Back to the citation in the text">↩</a></li>
+</ol>
+</div>
+
+<hr />
+<p><em>Responsibility for the text and the translation: Claude. pjdhiro's intuitions are treated as quotations. The sources are listed in “Sources (footnotes)” above.</em></p>
+
+  </article>
+
+  <footer>
+    This reader is added to each time the research moves forward.<br>
+    <a href="../index.html?lang=en">Exploring Creation</a> ・
+    <a href="../sources.html">Source ledger (in Japanese)</a> ・
+    <a href="https://github.com/uminomae/project-design-theory/tree/main/cs">GitHub</a>
+  </footer>
+</div>
+<script type="module" src="../../src/page-top.js"></script>
+<script src="../../src/reader-peek.js" data-peek-mode="remote" defer></script>
+</body>
+</html>

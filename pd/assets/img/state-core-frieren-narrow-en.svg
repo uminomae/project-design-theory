@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 1010" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="img" aria-label="State transitions in Frieren's mind (on the scale of years)"><rect width="430" height="1010" fill="#ffffff"/><defs><marker id="cffnN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="17" markerHeight="17" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e3a6e"/></marker><marker id="cffnR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="17" markerHeight="17" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a04a2a"/></marker></defs><text x="12" y="22" font-size="17" fill="#0f172a" text-anchor="start" font-weight="700">State transitions in Frieren's mind (on the scale</text>
+<text x="12" y="42" font-size="17" fill="#0f172a" text-anchor="start" font-weight="700">of years)</text>
+<text x="12" y="61" font-size="14" fill="#334155" text-anchor="start">From top to bottom, toward the goal</text>
+<circle cx="66" cy="110" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
+<text x="66" y="107" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">As</text>
+<text x="66" y="125" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">usual</text>
+<text x="120" y="88" font-size="14" fill="#334155" text-anchor="start">Current state (As-Is)</text>
+<text x="120" y="110" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">From the end of the journey</text>
+<text x="120" y="131" font-size="14" fill="#334155" text-anchor="start">About 50 years</text>
+<path d="M66,152 V210" stroke="#2e3a6e" stroke-width="6" marker-end="url(#cffnN)"/>
+<text x="96" y="178" font-size="13" fill="#2e3a6e" text-anchor="start">Doing</text>
+<text x="136" y="178" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">Seeing him off</text>
+<text x="136" y="198" font-size="14" fill="#2e3a6e" text-anchor="start">At the funeral</text>
+<path d="M66,218 V293" stroke="#a04a2a" stroke-width="4" stroke-dasharray="9 5" marker-end="url(#cffnR)"/>
+<text x="96" y="236" font-size="13" fill="#a04a2a" text-anchor="start">Falling</text>
+<text x="96" y="257" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">Being shaken</text>
+<text x="96" y="276" font-size="14" fill="#a04a2a" text-anchor="start">Tears come at the parting</text>
+<circle cx="66" cy="336" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
+<text x="66" y="342" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">Shaken</text>
+<text x="120" y="336" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">Himmel's funeral</text>
+<path d="M66,378 V436" stroke="#2e3a6e" stroke-width="6" marker-end="url(#cffnN)"/>
+<text x="96" y="404" font-size="13" fill="#2e3a6e" text-anchor="start">Doing</text>
+<text x="136" y="404" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">Setting out on a journey</text>
+<text x="136" y="424" font-size="14" fill="#2e3a6e" text-anchor="start">To get to know humans</text>
+<path d="M66,444 V519" stroke="#a04a2a" stroke-width="4" stroke-dasharray="9 5" marker-end="url(#cffnR)"/>
+<text x="96" y="462" font-size="13" fill="#a04a2a" text-anchor="start">Falling</text>
+<text x="96" y="483" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">Being able to go on holding</text>
+<text x="96" y="502" font-size="14" fill="#a04a2a" text-anchor="start">The Himmel she has internalized helps</text>
+<circle cx="66" cy="562" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
+<text x="66" y="568" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">Holding</text>
+<text x="120" y="562" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">From the journey to Heiter's house</text>
+<text x="120" y="583" font-size="14" fill="#334155" text-anchor="start">Through the years there</text>
+<path d="M66,604 V662" stroke="#2e3a6e" stroke-width="6" marker-end="url(#cffnN)"/>
+<text x="96" y="630" font-size="13" fill="#2e3a6e" text-anchor="start">Doing</text>
+<text x="136" y="630" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">Asking why</text>
+<text x="136" y="650" font-size="14" fill="#2e3a6e" text-anchor="start">Why did he save Fern?</text>
+<path d="M66,670 V745" stroke="#a04a2a" stroke-width="6" stroke-dasharray="9 5" marker-end="url(#cffnR)"/>
+<text x="96" y="688" font-size="13" fill="#a04a2a" text-anchor="start">Changing</text>
+<text x="96" y="709" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">The grip loosens</text>
+<text x="96" y="728" font-size="14" fill="#a04a2a" text-anchor="start">Accepts Heiter's interpretation</text>
+<text x="96" y="746" font-size="14" fill="#a04a2a" text-anchor="start">Prepares herself, waits, sees him off</text>
+<circle cx="66" cy="788" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
+<text x="66" y="785" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">As</text>
+<text x="66" y="803" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">usual</text>
+<text x="120" y="788" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">Journeying with Fern</text>
+<path d="M66,830 V888" stroke="#2e3a6e" stroke-width="6" marker-end="url(#cffnN)"/>
+<text x="96" y="856" font-size="13" fill="#2e3a6e" text-anchor="start">Doing</text>
+<text x="136" y="856" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">Journeying</text>
+<text x="136" y="876" font-size="14" fill="#2e3a6e" text-anchor="start">With her pupil</text>
+<rect x="12" y="904" width="406" height="94" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+<text x="28" y="932" font-size="15" fill="#0f172a" text-anchor="start" font-weight="700">Goal or outcome (To-Be)</text>
+<text x="28" y="957" font-size="14.5" fill="#334155" text-anchor="start">At first: blank</text>
+<text x="28" y="980" font-size="14.5" fill="#334155" text-anchor="start">Partway on: to get to know humans</text></svg>
