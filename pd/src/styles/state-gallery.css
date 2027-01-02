@@ -11,6 +11,17 @@
 .sg-chip:hover { border-color: var(--sf-act); }
 .sg-chip[aria-pressed="true"], .sg-filter.is-on > summary { color: var(--sf-paper); background: var(--sf-act); border-color: var(--sf-act); }
 .sg-chip svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+/* だれ向けかのスイッチ。切は左で灰色、入は右で塗り */
+.sg-for { display: flex; flex-wrap: wrap; gap: 0 var(--sf-4); }
+.sg-switch { display: inline-flex; align-items: center; gap: var(--sf-2); min-height: var(--sf-tap); padding: 0; font: 500 var(--sf-fs-text)/1.4 var(--sans); color: var(--sf-mid); background: none; border: 0; cursor: pointer; white-space: nowrap; }
+.sg-switch i { position: relative; flex: none; box-sizing: border-box; width: 40px; height: 24px; background: var(--sf-paper); border: 2px solid var(--sf-mid); border-radius: 12px; transition: background .15s, border-color .15s; }
+.sg-switch i::after { content: ""; position: absolute; top: 3px; left: 3px; width: 14px; height: 14px; background: var(--sf-mid); border-radius: 50%; transition: transform .15s, background .15s; }
+.sg-switch:hover i { border-color: var(--sf-act); }
+.sg-switch[aria-checked="true"] { color: var(--sf-act); }
+.sg-switch[aria-checked="true"] i { background: var(--sf-act); border-color: var(--sf-act); }
+.sg-switch[aria-checked="true"] i::after { background: var(--sf-paper); transform: translateX(16px); }
+@media (prefers-reduced-motion: reduce) { .sg-switch i, .sg-switch i::after { transition: none; } }
+@media (forced-colors: active) { .sg-switch i::after { background: ButtonText; } .sg-switch[aria-checked="true"] i { forced-color-adjust: none; background: Highlight; } }
 .sg-filter summary { list-style: none; }
 .sg-filter summary::-webkit-details-marker { display: none; }
 .sg-filter[open] { flex-basis: 100%; order: 1; }

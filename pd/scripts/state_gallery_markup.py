@@ -15,7 +15,8 @@ OUT = ROOT / "content/state-gallery"
 ORDER = ["slamdunk", "dokidoki-precure", "kiminitodoke", "aquarion", "bocchi", "chi", "frieren", "naruto", "dragonball",
          "evangelion", "cowboy-bebop", "ghost-in-the-shell-sac", "kingdom", "onepiece"]
 ORIGINAL = "アニメが原作"
-FOR = ["エンジニア", "起業家", "デザイナー"]   # 「向き」に書ける言葉と、ボタンの並び
+FOR = ["エンジニア", "起業家", "デザイナー"]   # 「向き」に書ける言葉と、スイッチの並び
+OTHER = "そのほか"   # 「向き」の無い作品が入るスイッチ
 CAP = "似た心の動き、身近な場面では"   # 例の見出し
 
 
@@ -42,6 +43,11 @@ def made(w):
     return o.get("出版社", ORIGINAL), o["年"]
 
 
+def switch(who):
+    """だれ向けかのスイッチ。入・切が、つまみの位置と色で分かる。始めは全部が入"""
+    return f'<button type="button" class="sg-switch" role="switch" data-for="{who}" aria-checked="true"><i aria-hidden="true"></i>{who if who == OTHER else who + "向け"}</button>'
+
+
 def cases(w):
     """現実の場面の例（作った話）。図のどの場面に当たるかは、場面の名で示す。状態の名は、図を描くときに JS が足す"""
     e = html.escape
@@ -60,7 +66,7 @@ def card(name, w):
     links = "".join(f'<li><a href="{e(r["url"])}" target="_blank" rel="noopener">{e(r["名"])}</a></li>' for r in w["参照"])
     items = cases(w)
     ul = lambda part: f'<ul class="sg-cases">{"".join(part)}</ul>\n' if part else ""
-    return (f'<article class="sg-card" id="{name}" data-src="../content/state-gallery/{name}.json" data-yomi="{e(w["よみ"])}" data-pub="{e(pub)}" data-year="{year}" data-for="{" ".join(w.get("向き", []))}">\n'
+    return (f'<article class="sg-card" id="{name}" data-src="../content/state-gallery/{name}.json" data-yomi="{e(w["よみ"])}" data-pub="{e(pub)}" data-year="{year}" data-for="{" ".join(w.get("向き", [OTHER]))}">\n'
             f'<div class="sg-top"><div class="sg-fig"></div>\n'
             f'<header><h2>{e(w["作品"])}</h2><p class="sg-who">{e(d["人"])}</p><p class="sg-made">{e(pub)}・{year}年</p><p class="sg-range">{e(w["範囲"])}の内容に触れます</p></header></div>\n'
             f'<p class="sg-states"></p>\n'
@@ -82,7 +88,7 @@ def bar(works):
             '<button type="button" class="sg-chip" data-sort="yomi" aria-pressed="false">あいうえお順</button>'
             '<button type="button" class="sg-chip" data-sort="old" aria-pressed="false">古い順</button>'
             '<button type="button" class="sg-chip" data-sort="new" aria-pressed="false">新しい順</button></div>\n'
-            f'<div class="sg-sort" role="group" aria-label="だれ向けか">{"".join(chip("for", f, f"{f}向け") for f in FOR)}</div>\n'
+            f'<div class="sg-for" role="group" aria-label="だれ向けか">{"".join(switch(f) for f in [*FOR, OTHER])}</div>\n'
             '<details class="sg-filter" id="sg-filter"><summary class="sg-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6H20M7 12H17M10 18H14"/></svg>絞り込み</summary>\n'
             f'<div class="sg-group" role="group" aria-label="原作の出版社"><b>原作の出版社</b>{"".join(chip("pub", p, p) for p in pubs)}</div>\n'
             f'<div class="sg-group" role="group" aria-label="原作の年"><b>原作の年</b>{"".join(chip("ten", t, f"{t}年代") for t in tens)}</div></details>\n'

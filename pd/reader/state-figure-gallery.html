@@ -101,7 +101,7 @@
     <div id="content">
         <main class="sf sg">
             <header class="reader-hero" id="overview">
-                <h1>心の状態遷移ギャラリー <span class="reader-version" data-reader-version="1.005" title="版。直すたびに 0.001 上がります">ver. 1.005</span></h1>
+                <h1>心の状態遷移ギャラリー <span class="reader-version" data-reader-version="1.006" title="版。直すたびに 0.001 上がります">ver. 1.006</span></h1>
                 <svg class="sg-wip" viewBox="0 0 24 24" role="img" aria-label="工事中"><title>工事中</title><path d="M12 3L22 20H2ZM12 9V14M12 17V17.500"/></svg>
                 <button class="sf-i" id="sg-info" type="button" aria-label="見方と説明" title="見方と説明" hidden><i aria-hidden="true">i</i></button>
                 <p class="sf-sub">漫画・アニメのあらすじを、アプリ「<a href="state-figure.html">心の状態遷移を描く</a>」で図にした例</p>
@@ -110,13 +110,13 @@
             <noscript><p class="sg-note">図は、JavaScript が動くときに出ます。</p></noscript>
 <div class="sg-bar" id="sg-bar" hidden>
 <div class="sg-sort" role="group" aria-label="並べ替え"><button type="button" class="sg-chip" data-sort="add" aria-pressed="true">追加順</button><button type="button" class="sg-chip" data-sort="yomi" aria-pressed="false">あいうえお順</button><button type="button" class="sg-chip" data-sort="old" aria-pressed="false">古い順</button><button type="button" class="sg-chip" data-sort="new" aria-pressed="false">新しい順</button></div>
-<div class="sg-sort" role="group" aria-label="だれ向けか"><button type="button" class="sg-chip" data-for="エンジニア" aria-pressed="false">エンジニア向け</button><button type="button" class="sg-chip" data-for="起業家" aria-pressed="false">起業家向け</button><button type="button" class="sg-chip" data-for="デザイナー" aria-pressed="false">デザイナー向け</button></div>
+<div class="sg-for" role="group" aria-label="だれ向けか"><button type="button" class="sg-switch" role="switch" data-for="エンジニア" aria-checked="true"><i aria-hidden="true"></i>エンジニア向け</button><button type="button" class="sg-switch" role="switch" data-for="起業家" aria-checked="true"><i aria-hidden="true"></i>起業家向け</button><button type="button" class="sg-switch" role="switch" data-for="デザイナー" aria-checked="true"><i aria-hidden="true"></i>デザイナー向け</button><button type="button" class="sg-switch" role="switch" data-for="そのほか" aria-checked="true"><i aria-hidden="true"></i>そのほか</button></div>
 <details class="sg-filter" id="sg-filter"><summary class="sg-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6H20M7 12H17M10 18H14"/></svg>絞り込み</summary>
 <div class="sg-group" role="group" aria-label="原作の出版社"><b>原作の出版社</b><button type="button" class="sg-chip" data-pub="小学館" aria-pressed="false">小学館</button><button type="button" class="sg-chip" data-pub="芳文社" aria-pressed="false">芳文社</button><button type="button" class="sg-chip" data-pub="講談社" aria-pressed="false">講談社</button><button type="button" class="sg-chip" data-pub="集英社" aria-pressed="false">集英社</button><button type="button" class="sg-chip" data-pub="アニメが原作" aria-pressed="false">アニメが原作</button></div>
 <div class="sg-group" role="group" aria-label="原作の年"><b>原作の年</b><button type="button" class="sg-chip" data-ten="1980" aria-pressed="false">1980年代</button><button type="button" class="sg-chip" data-ten="1990" aria-pressed="false">1990年代</button><button type="button" class="sg-chip" data-ten="2000" aria-pressed="false">2000年代</button><button type="button" class="sg-chip" data-ten="2010" aria-pressed="false">2010年代</button><button type="button" class="sg-chip" data-ten="2020" aria-pressed="false">2020年代</button></div></details>
 <p class="sg-count" id="sg-count" role="status"></p></div>
             <div class="sg-list">
-<article class="sg-card" id="slamdunk" data-src="../content/state-gallery/slamdunk.json" data-yomi="すらむだんく" data-pub="集英社" data-year="1990" data-for="">
+<article class="sg-card" id="slamdunk" data-src="../content/state-gallery/slamdunk.json" data-yomi="すらむだんく" data-pub="集英社" data-year="1990" data-for="そのほか">
 <div class="sg-top"><div class="sg-fig"></div>
 <header><h2>SLAM DUNK</h2><p class="sg-who">桜木花道</p><p class="sg-made">集英社・1990年</p><p class="sg-range">アニメ 第1〜5話の内容に触れます</p></header></div>
 <p class="sg-states"></p>
@@ -136,7 +136,7 @@
 <ul class="sg-cases"><li><p class="sg-at"><b>友人</b><span data-scene="4">過去を明かす</span> → <span data-scene="5">友だちになる</span></p><p>たとえば、催しの準備が間に合うか危ない夜に、前に失敗して落ち込んだことを、初めて仲間に話す。その日は一緒に乗り切れた。帰り道、ほかの三人は昔からの友だちだと思い、急にさびしくなる。さびしいと口にできたころには、もう輪の中にいる。</p></li><li><p class="sg-at"><b>家族</b><span data-scene="2">心を開かない</span> → <span data-scene="3">料理を一緒に練習する</span> → <span data-scene="4">過去を明かす</span></p><p>たとえば、家の用事を一人で抱え、手伝おうかと言われても「大丈夫」と返している。ある日、夕食を焦がして、一人では無理だったと認め、一緒に作ってほしいと頼む。それからは、忙しい週が迫ると、実は困っていると自分から話すようになる。</p></li></ul>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/1/" target="_blank" rel="noopener">第1話（東映アニメーション）</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/2/" target="_blank" rel="noopener">第2話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/3/" target="_blank" rel="noopener">第3話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/4/" target="_blank" rel="noopener">第4話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/5/" target="_blank" rel="noopener">第5話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/6/" target="_blank" rel="noopener">第6話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/7/" target="_blank" rel="noopener">第7話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/8/" target="_blank" rel="noopener">第8話</a></li></ul></div></details>
 </article>
-<article class="sg-card" id="kiminitodoke" data-src="../content/state-gallery/kiminitodoke.json" data-yomi="きみにとどけ" data-pub="集英社" data-year="2006" data-for="">
+<article class="sg-card" id="kiminitodoke" data-src="../content/state-gallery/kiminitodoke.json" data-yomi="きみにとどけ" data-pub="集英社" data-year="2006" data-for="そのほか">
 <div class="sg-top"><div class="sg-fig"></div>
 <header><h2>君に届け</h2><p class="sg-who">黒沼爽子</p><p class="sg-made">集英社・2006年</p><p class="sg-range">アニメ 第1〜8話の内容に触れます</p></header></div>
 <p class="sg-states"></p>
@@ -156,7 +156,7 @@
 <ul class="sg-cases"><li><p class="sg-at"><b>友人</b><span data-scene="2">訓練で息が合わない</span> → <span data-scene="3">一人で抜け出す</span></p><p>たとえば、しばらく連絡の取れない友人を思いながら、合唱の練習に出ている。隣の人と声が合わず、その日は早く終わるが、一人だけ残っている。次の週、練習を抜けて会いに行こうとすると、どこにいるのかと、仲間から何度も電話がかかってくる。</p></li></ul>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127001" target="_blank" rel="noopener">第1話（dアニメストア）</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127002" target="_blank" rel="noopener">第2話</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127003" target="_blank" rel="noopener">第3話</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127004" target="_blank" rel="noopener">第4話</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127005" target="_blank" rel="noopener">第5話</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127006" target="_blank" rel="noopener">第6話</a></li></ul></div></details>
 </article>
-<article class="sg-card" id="bocchi" data-src="../content/state-gallery/bocchi.json" data-yomi="ぼっちざろっく" data-pub="芳文社" data-year="2018" data-for="">
+<article class="sg-card" id="bocchi" data-src="../content/state-gallery/bocchi.json" data-yomi="ぼっちざろっく" data-pub="芳文社" data-year="2018" data-for="そのほか">
 <div class="sg-top"><div class="sg-fig"></div>
 <header><h2>ぼっち・ざ・ろっく！</h2><p class="sg-who">後藤ひとり</p><p class="sg-made">芳文社・2018年</p><p class="sg-range">アニメ 第1〜5話の内容に触れます</p></header></div>
 <p class="sg-states"></p>
@@ -271,7 +271,7 @@
 <p>読んだのは、アニメのあらすじです。多くは第 1 話から数話の冒頭で、間の話を飛ばした作品もあります。何話を読んだかは、カードに書いてあります。「参照」は、読んだあらすじのページです。作品の全部は見ていません。別の話や、別のあらすじを読むと、違う図になります。</p>
 </div></details><details class="sec" id="並べ替えと絞り込み"><summary><h2 class="sec-h2">並べ替えと絞り込み</h2></summary><div class="secbody">
 <p>年は、原作の始まりの年です。漫画は連載が始まった号の年、アニメが原作の作品は放送が始まった年で数えました。</p>
-<p>「エンジニア向け」は、アメリカの技術者が多い掲示板 Hacker News で、コメントに作品名がよく出るものです（2027-01-02 に数えました）。件数は手がかりで、人気の調査ではありません。「起業家向け」と「デザイナー向け」は、pjdhiro が選びました。</p>
+<p>だれ向けかのスイッチは、入れたものの作品だけを出します。どれにも当たらない作品は「そのほか」です。「エンジニア向け」は、アメリカの技術者が多い掲示板 Hacker News で、コメントに作品名がよく出るものです（2027-01-02 に数えました）。件数は手がかりで、人気の調査ではありません。「起業家向け」と「デザイナー向け」は、pjdhiro が選びました。</p>
 </div></details><details class="sec" id="身近な場面の例"><summary><h2 class="sec-h2">身近な場面の例</h2></summary><div class="secbody">
 <p>「似た心の動き、身近な場面では」は、読む人が自分の状況を見るときの足場として置いています。好きな作品の図と並べて読むと、状態の名前が、どんな場面を指すのかをつかむ手がかりになります。例は、作品の出来事でなく、図の状態の移り方に合わせています。図のどの場面に当たるかは、例の頭に書いてあります。</p>
 <p>pjdhiro は、好きな作品には投影が働いていて、自分の人生に繰り返し現れる形が見えているのかもしれない、と見ています。当てはまるとは限りません。自分に置き換えてみるときの、手がかりの一つです。投影という語が論でどう書かれてきたかは、「共感とは」の節「<a href="empathy.html#投影転移投影同一視は原典でどう書かれているか">投影・転移・投影同一視は、原典でどう書かれているか</a>」にあります。</p>

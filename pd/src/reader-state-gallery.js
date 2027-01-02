@@ -47,8 +47,8 @@ const near = new IntersectionObserver((seen) => {
 const cards = [...document.querySelectorAll('.sg-card')], list = document.querySelector('.sg-list'), bar = $('sg-bar');
 cards.forEach((c) => near.observe(c));
 
-// 並べ替えと絞り込み。同じ組の中は「どれか」、組どうしは「どちらも」。何も選ばなければ、全部を出す
-const on = (key) => [...bar.querySelectorAll(`[data-${key}][aria-pressed="true"]`)].map((b) => b.dataset[key]);
+// 並べ替えと絞り込み。同じ組の中は「どれか」、組どうしは「どちらも」。だれ向けかのスイッチは、入のものだけを出す。出版社と年は、何も選ばなければ全部を出す
+const on = (key) => [...bar.querySelectorAll(`[data-${key}]:is([aria-pressed="true"], [aria-checked="true"])`)].map((b) => b.dataset[key]);
 const ORDERS = {
     add: () => 0,
     yomi: (a, b) => a.dataset.yomi.localeCompare(b.dataset.yomi, 'ja'),
@@ -59,17 +59,20 @@ function arrange() {
     const [sort] = on('sort'), pubs = on('pub'), tens = on('ten'), fors = on('for');
     list.append(...[...cards].sort(ORDERS[sort]));
     for (const c of cards) {
-        c.hidden = !((!fors.length || fors.some((f) => c.dataset.for.split(' ').includes(f))) && (!pubs.length || pubs.includes(c.dataset.pub)) && (!tens.length || tens.includes(`${Math.floor(c.dataset.year / 10) * 10}`)));
+        c.hidden = !(fors.some((f) => c.dataset.for.split(' ').includes(f)) && (!pubs.length || pubs.includes(c.dataset.pub)) && (!tens.length || tens.includes(`${Math.floor(c.dataset.year / 10) * 10}`)));
     }
     const n = cards.filter((c) => !c.hidden).length, cut = pubs.length + tens.length;
     $('sg-filter').classList.toggle('is-on', cut > 0);
-    $('sg-count').textContent = cut || fors.length ? `${cards.length} 作のうち ${n} 作` : `${n} 作`;
+    $('sg-count').textContent = !fors.length ? 'スイッチを入れると、作品が出ます' : n < cards.length ? `${cards.length} 作のうち ${n} 作` : `${n} 作`;
 }
 bar.addEventListener('click', ({ target }) => {
     const b = target.closest('button');
     if (!b) return;
     if (b.dataset.sort) bar.querySelectorAll('[data-sort]').forEach((x) => x.setAttribute('aria-pressed', x === b));
-    else b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
+    else {
+        const state = b.dataset.for ? 'aria-checked' : 'aria-pressed';   // だれ向けかは、スイッチ
+        b.setAttribute(state, b.getAttribute(state) !== 'true');
+    }
     arrange();
 });
 bar.hidden = false;
