@@ -88,6 +88,15 @@ test('広い図も狭い図も、全部の範囲・読めない段・気づき�
   assert.ok(titleOf(samples.club).endsWith('どう生まれてきたか'));
 });
 
+test('束は「見える」でも、影響し合いの見えない所を持て、図の枠の中に出る', () => {
+  const d = copy(samples.frieren), r = middle(d);
+  assert.equal(r.段.束.読み, '見える');
+  assert.deepEqual(check(d), []);
+  for (const f of [draw, drawNarrow]) assert.ok(f(d).replace(/<[^>]+>/g, '').includes(`見えない所：${r.段.束.見えない所}`.slice(0, 8)));
+  r.段.渦.見えない所 = '渦の見えない所';
+  assert.ok(check(d).some(m => m.includes('渦：見えない所があるのに')));
+});
+
 test('縁で出会う二つの行が離れているときは、矢印でなく、一本の線で結ぶ', () => {
   const d = copy(samples.mitsui), r = middle(d), dots = s => (s.match(/r="8"/g) ?? []).length, before = dots(draw(d));
   r.段.縁.側 = r.段.縁.側.filter(a => a.だれ !== 2);

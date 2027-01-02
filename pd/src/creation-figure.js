@@ -38,7 +38,8 @@ function checkRange(r, outer) {
     if (!isObject(s)) { out.push(`${k}が無い`); continue; }
     if (!SEEN.includes(s.読み)) { out.push(`${k}：読みは「${SEEN.join('」「')}」のどれか`); continue; }
     if (s.読み !== '見える') need(s.見えない所, `${k}：見えない所`);
-    else if (!isBlank(s.見えない所)) out.push(`${k}：見えない所があるのに「見える」になっている`);
+    // 束は、いくつもの渦が現れたと読めれば「見える」。影響し合いが読めないことは、見えない所に残す
+    else if (k !== '束' && !isBlank(s.見えない所)) out.push(`${k}：見えない所があるのに「見える」になっている`);
     if (s.読み === '読めない') {
       if (!isBlank(s.中身) || !isBlank(s.引用) || s.側?.length || s.出来事?.length) out.push(`${k}：「読めない」なのに、中身が書いてある`);
       continue;
@@ -127,7 +128,7 @@ const ICON = {
   束: (x, y, c, off) => [0, 7, 14].map(d => line(`M${x},${y + 2 + d} h46`, c, 2.5, off ? '1 7' : '')).join(''),
 };
 const ICON_H = { 場: 18, 渦: 50, 束: 28 };
-const noteOf = s => (s.読み === '読めない' ? `読めない：${s.見えない所}` : s.読み === '一部' ? `見えない所：${s.見えない所}` : '');
+const noteOf = s => (s.読み === '読めない' ? `読めない：${s.見えない所}` : isBlank(s.見えない所) ? '' : `見えない所：${s.見えない所}`);
 export const titleOf = d => { const n = d.入れ子.find(r => r.位置 === '中').生まれるもの; return `${n.includes('「') ? n : `「${n}」`}は、どう生まれてきたか`; };
 
 /** 図の上の帯。凪いだ海が揺れ、ぶつかり、渦になり、束になる。決まった絵で、値は表さない */
