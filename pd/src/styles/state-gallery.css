@@ -1,0 +1,30 @@
+/* 「心の状態遷移を描く」のギャラリー（reader/state-figure-gallery.html・2027-01-02）。色・字・角・間は state-figure.css の頭の変数だけを使う。
+   画面はアプリの続きの形。題の下に注記を一行、その下に作品のカードを並べる。説明は i の窓 */
+@media (min-width: 901px) { .sf.sg { height: auto; min-height: 100dvh; } }
+.sg .sf-sub a { color: var(--sf-act); }
+.sg-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 480px), 1fr)); gap: var(--sf-4); align-items: start; }
+.sg-card { display: flex; flex-direction: column; gap: var(--sf-2); min-width: 0; padding: var(--sf-4); background: var(--sf-paper); border: 1px solid var(--sf-line); border-radius: var(--sf-r); scroll-margin-top: 76px; }
+.sg-card header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--sf-3); }
+body.reader-flow .sg-card h2 { margin: 0; padding: 0; border: 0; font: 500 var(--sf-fs-ui)/1.5 var(--sans); color: var(--sf-ink); }
+.sg-card p { margin: 0; }
+.sg-who { font: 400 var(--sf-fs-text)/1.5 var(--sans); color: var(--sf-mid); }
+.sg-range { flex-basis: 100%; font: 400 var(--sf-fs-small)/1.5 var(--sans); color: var(--sf-bad); }
+.sg-fig { position: relative; display: grid; place-items: center; aspect-ratio: 1280 / 760; font-size: var(--sf-fs-small); background: var(--sf-pale); border-radius: var(--sf-r); overflow: hidden; }
+.sg-open { position: absolute; inset: 0; display: grid; place-items: center; width: 100%; height: 100%; padding: 0; background: var(--sf-paper); border: 1px solid var(--sf-line); border-radius: var(--sf-r); cursor: zoom-in; }
+.sg-open:hover { border-color: var(--sf-act); }
+.sg-open svg { display: block; width: 100%; height: auto; max-height: 100%; }
+.sg-states { font: 500 var(--sf-fs-text)/1.6 var(--sans); color: var(--sf-ink); text-wrap: pretty; }
+.sg-cases { font: 400 var(--sf-fs-text)/1.7 var(--sans); color: var(--sf-ink); }
+.sg-cases summary { min-height: var(--sf-tap); line-height: var(--sf-tap); font-weight: 500; color: var(--sf-act); cursor: pointer; }
+.sg-cases ul { display: grid; gap: var(--sf-3); margin: 0; padding: 0; list-style: none; }
+.sg-cases li { padding: var(--sf-3); background: var(--sf-pale); border-radius: var(--sf-r); }
+body.reader-flow .sg-cases li p { margin: 0; font: 400 var(--sf-fs-text)/1.7 var(--sans); color: var(--sf-ink); }
+body.reader-flow .sg-cases li .sg-at { font-size: var(--sf-fs-small); color: var(--sf-mid); }
+.sg-at b { margin-right: var(--sf-2); font-weight: 500; color: var(--sf-ink); }
+.sg-src { display: flex; gap: var(--sf-3); font: 400 var(--sf-fs-small)/1.5 var(--sans); color: var(--sf-mid); }
+.sg-src b { flex: none; min-width: 3em; font-weight: 500; line-height: 24px; }
+.sg-src ul { display: flex; flex-wrap: wrap; gap: 0 var(--sf-3); margin: 0; padding: 0; list-style: none; }
+.sg-src a { display: inline-block; min-height: 24px; line-height: 24px; color: var(--sf-act); }
+.sg-note { margin: var(--sf-4) 0 0; font: 400 var(--sf-fs-small)/1.6 var(--sans); color: var(--sf-mid); }
+@media (max-width: 700px) { .sg-src a { min-height: var(--sf-tap); line-height: var(--sf-tap); } .sg-src b { line-height: var(--sf-tap); } }
+.sg-wip { flex: none; width: 24px; height: 24px; fill: none; stroke: var(--sf-mid); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }

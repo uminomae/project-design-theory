@@ -573,6 +573,7 @@ page	state-loop-cases	-	reader/state-loop-cases.html	二つの物語で、心の
 page	state-loop-cases-en	-	reader/state-loop-cases-en.html	英語版
 page	state-figure	-	reader/state-figure.html	心の状態遷移を描く（道具。主に扱う小区分は置かない）
 page	state-figure-stable	-	reader/state-figure-stable.html	心の状態遷移を描くの安定版（道具。主に扱う小区分は置かない）
+page	state-figure-gallery	-	reader/state-figure-gallery.html	心の状態遷移ギャラリー（アプリの出力の例・工事中。主に扱う小区分は置かない）
 page	project-pattern-state	-	reader/project-pattern-state.html	転送のページ（心の動きを、状態の移り変わりで見るへ）
 page	creation-framework-patterns	-	reader/creation-framework-patterns.html	創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中。区分は中身が固まってから当てる）
 page	creation-framework-patterns-en	-	reader/creation-framework-patterns-en.html	英語版
