@@ -1,6 +1,6 @@
 ---
 title: "What Is Trust in Knowledge?"
-status: English edition of READER-knowledge-trust.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-knowledge-trust.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -47,7 +47,9 @@ date: 2026-12-29
 
 Knowledge flows from the person conveying to the person receiving. That flow is carried on trust on two sides. On the side of the person receiving, it is believing the person conveying. On the side of the person conveying, it is being worthy of that trust. In a paper of 1991 Hardwig wrote that the person receiving must trust, and the person conveying must be trustworthy.
 
-The person conveying may be a single expert, someone in a higher position, or a group whose members keep track among them of who knows what. The person receiving comes to know through the person conveying, without having the evidence and at times without fully understanding. In a paper of 1985 Hardwig argues that, if joint research is to produce knowledge, one must either accept that a person can know vicariously, without having the evidence and perhaps without fully understanding, or think that what knows is not each single person but the community of researchers.
+The person conveying may be a single expert, someone in a higher position, or a group whose members keep track among them of who knows what. The person receiving comes to know through the person conveying, without having the evidence and at times without fully understanding.
+
+In a paper of 1985 Hardwig argues that, if joint research is to produce knowledge, one must either accept that a person can know vicariously, without having the evidence and perhaps without fully understanding, or think that what knows is not each single person but the community of researchers.
 
 <details><summary>Sources</summary>
 
@@ -65,13 +67,19 @@ Original text: "In short, A must TRUST B … And B must be TRUSTWORTHY" (Hardwig
 
 ### In philosophy, relying was held to be one form of rational belief
 
-In a paper of 1985 the philosopher Hardwig wrote that much of what people believe, they believe without having the evidence themselves. This is because the human intellect is small and life is too short. Hardwig then argued that a layperson's reliance on experts is not a lack of rational belief but one form of it. The form is this: if one has good reasons to believe that an expert has good reasons, one can believe with good reasons too.
+In a paper of 1985 the philosopher Hardwig wrote that much of what people believe, they believe without having the evidence themselves. This is because the human intellect is small and life is too short.
 
-In the follow-up paper of 1991, Hardwig writes that in most disciplines those who do not trust cannot know. The reliability of the receiver's belief depends on the reliability of the conveyer's honesty and competence. So the person receiving must trust and the person conveying must be trustworthy, Hardwig wrote. Hardwig also writes that, since the alternative to trust is often ignorance, one must not be quick to decide that arrangements should be remade so as to reduce the role trust plays in knowledge.
+Hardwig then argued that a layperson's reliance on experts is not a lack of rational belief but one form of it. The form is this: if one has good reasons to believe that an expert has good reasons, one can believe with good reasons too.
+
+In the follow-up paper of 1991, Hardwig writes that in most disciplines those who do not trust cannot know. The reliability of the receiver's belief depends on the reliability of the conveyer's honesty and competence. So the person receiving must trust and the person conveying must be trustworthy, Hardwig wrote.
+
+Hardwig also writes that, since the alternative to trust is often ignorance, one must not be quick to decide that arrangements should be remade so as to reduce the role trust plays in knowledge.
 
 ### In research on psychotherapy, it was held to be a stance for receiving knowledge
 
-In a paper of 2014 the psychotherapy researchers Fonagy and Allison give the name epistemic trust to the willingness to receive knowledge conveyed by another person as trustworthy, as applying elsewhere too, and as relevant to oneself. For a person to become open to receiving knowledge in this way, the two write, the experience of having one's own way of seeing and feeling understood is indispensable. They also write that a person who can trust neither caregivers, nor other people, nor their own experience may become excessively vigilant and seek confirmation without end, and that without trust it becomes hard to revise one's own understanding through what others convey, and the capacity to learn from those who teach is reduced for a time.
+In a paper of 2014 the psychotherapy researchers Fonagy and Allison give the name epistemic trust to the willingness to receive knowledge conveyed by another person as trustworthy, as applying elsewhere too, and as relevant to oneself. For a person to become open to receiving knowledge in this way, the two write, the experience of having one's own way of seeing and feeling understood is indispensable.
+
+They also write that a person who can trust neither caregivers, nor other people, nor their own experience may become excessively vigilant and seek confirmation without end, and that without trust it becomes hard to revise one's own understanding through what others convey, and the capacity to learn from those who teach is reduced for a time.
 
 ### In research on cognition, it was held to be hard to see that one is relying
 
@@ -81,7 +89,9 @@ In a paper of 2021 Sloman and colleagues write that people's knowledge depends o
 
 ### In research on groups, it was held to be remembering who knows what
 
-The social psychologist Wegner wrote that a group, by its members remembering who knows what, becomes a memory system larger than that of any individual. This view is called transactive memory. Within transactive memory there is a type in which everyone knows the same things and a type in which people divide what they are in charge of and know different things. In the latter type, if one knows the other person as the location of a piece of knowledge, one can reach it without holding the content oneself. Wegner writes that this advantage can also become a motive for forming groups that would otherwise not have been formed.
+The social psychologist Wegner wrote that a group, by its members remembering who knows what, becomes a memory system larger than that of any individual. This view is called transactive memory.
+
+Within transactive memory there is a type in which everyone knows the same things and a type in which people divide what they are in charge of and know different things. In the latter type, if one knows the other person as the location of a piece of knowledge, one can reach it without holding the content oneself. Wegner writes that this advantage can also become a motive for forming groups that would otherwise not have been formed.
 
 <details><summary>Sources</summary>
 
@@ -97,13 +107,19 @@ Original text: "I believe too much; there is too much relevant evidence … inte
 
 <a id="kt-origin"></a>Trust in knowledge is this site's name. On the side of research, different names have been given to the same place, one for each side being looked at.
 
-In 1985 Hardwig called a layperson's reliance on experts epistemic dependence (dependence in matters of knowing). The title of the 1991 paper is "The Role of Trust in Knowledge", and it rewrites the same dependence from the side of trust. Wegner's transactive memory and the community of knowledge of Sloman and colleagues are names given to the side on which knowledge is placed not in one person's head but between people. The epistemic trust of Fonagy and Allison also uses the word trust, but it is a term of developmental and clinical theory, and its context differs from that of Hardwig's trust. This page does not treat the two as the same concept, and sets them side by side on one point only: when knowledge passes through people, trust is needed on the receiving side.
+In 1985 Hardwig called a layperson's reliance on experts epistemic dependence (dependence in matters of knowing). The title of the 1991 paper is "The Role of Trust in Knowledge", and it rewrites the same dependence from the side of trust.
+
+Wegner's transactive memory and the community of knowledge of Sloman and colleagues are names given to the side on which knowledge is placed not in one person's head but between people.
+
+The epistemic trust of Fonagy and Allison also uses the word trust, but it is a term of developmental and clinical theory, and its context differs from that of Hardwig's trust. This page does not treat the two as the same concept, and sets them side by side on one point only: when knowledge passes through people, trust is needed on the receiving side.
 
 ## Why was the term trust in knowledge singled out?
 
 <!--OPEN-->
 
-<a id="kt-why"></a>According to Hardwig, the model of rationality up to then had "think for yourself" at its core. Hardwig writes that this model is extremely pervasive. In that model, believing by relying on others can only look like a lack of rationality. Hardwig called this model an unrealistic ideal. In a complex culture, more is known than one person could know alone, so if people are asked to check everything for themselves, Hardwig writes, they end up holding cruder beliefs instead. Hardwig called this way of relying "epistemic dependence" and placed it back within rationality.
+<a id="kt-why"></a>According to Hardwig, the model of rationality up to then had "think for yourself" at its core. Hardwig writes that this model is extremely pervasive. In that model, believing by relying on others can only look like a lack of rationality.
+
+Hardwig called this model an unrealistic ideal. In a complex culture, more is known than one person could know alone, so if people are asked to check everything for themselves, Hardwig writes, they end up holding cruder beliefs instead. Hardwig called this way of relying "epistemic dependence" and placed it back within rationality.
 
 <details><summary>Sources</summary>
 
@@ -138,7 +154,9 @@ Original text: "most of an individual's knowledge is just more or less shallow u
 
 <!--OPEN-->
 
-The application is on hold. Whether trust in knowledge can be seen as one process of the five stages of creation (field, wave, edge, vortex, bundle) has not yet been judged. There are three statements in the original sources that look likely to be clues: a culture in which more is known than one person could know alone (Hardwig 1985, p.339); that the person receiving trusts and the person conveying is worthy of trust (Hardwig 1991, p.700); and that the advantage of transactive memory becomes a motive for forming groups (Wegner 1987, p.197).
+The application is on hold. Whether trust in knowledge can be seen as one process of the five stages of creation (field, wave, edge, vortex, bundle) has not yet been judged.
+
+There are three statements in the original sources that look likely to be clues: a culture in which more is known than one person could know alone (Hardwig 1985, p.339); that the person receiving trusts and the person conveying is worthy of trust (Hardwig 1991, p.700); and that the advantage of transactive memory becomes a motive for forming groups (Wegner 1987, p.197).
 
 ## Within this site, what does trust in knowledge connect?
 
@@ -148,7 +166,9 @@ The application is on hold. Whether trust in knowledge can be seen as one proces
 
 pjdhiro sees trust in knowledge as something that leads to the theme of trust that runs through the reading pages of this site (see [Signals of Survival and Trust](survival-trust-signals-en.html#ldd-signals)). pjdhiro also sees it as one of the important concepts in between, which connect the head and the heart when project design is integrated. There should be other sides to the connection between the head and the heart as well.
 
-Another side is the vertical stacking within one person. "[Looking at it stacked vertically: the layers of the mind and the seven layers of communication](emotional-processing-en.html#ep-layers)" in What Is Emotional Processing? likens the way the layer of thought and words runs on the results of processing signals and emotions beneath it to the seven layers of the OSI reference model of communication. The resemblance goes only as far as this: the side of symbols (knowledge and thought) does not run on its own, apart from the side of the mind. Trust is not placed in any one of those layers; the flow between people and the stacking within one person are looked at separately, as different directions.
+Another side is the vertical stacking within one person. "[Looking at it stacked vertically: the layers of the mind and the seven layers of communication](emotional-processing-en.html#ep-layers)" in What Is Emotional Processing? likens the way the layer of thought and words runs on the results of processing signals and emotions beneath it to the seven layers of the OSI reference model of communication.
+
+The resemblance goes only as far as this: the side of symbols (knowledge and thought) does not run on its own, apart from the side of the mind. Trust is not placed in any one of those layers; the flow between people and the stacking within one person are looked at separately, as different directions.
 
 How trust in knowledge appears elsewhere on this site is on the following pages.
 
@@ -161,7 +181,17 @@ How trust in knowledge appears elsewhere on this site is on the following pages.
 
 - **Believing the person conveying**: the side receiving the knowledge believes the person conveying it.
 
-What to do in what order is 🚧 Under construction.
+What to do in what order is 🚧 Under construction. Only the following way is placed here first, briefly. The reasons for it are in the other chapters of this page. The wording is a draft that Claude drew out from the content of this page.
+
+<details class="ps-sub" id="howto-explain" data-peek><summary>Try writing down something you think you know</summary>
+
+1. Choose one thing you think you know well, and write how it proceeds from beginning to end, without looking at anything.
+2. Mark the places where you stopped while writing, and the places you joined with "probably" or "usually".
+3. Leave the marked places as they are, without filling them in. If someone who is likely to know comes to mind, write their name beside it.
+
+**What stays in your hands:** the explanation you were able to write, and the places that are marked.
+
+</details>
 
 ## How might it be received, depending on the stage of development?
 

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/einstein-rosen-bridge-en.html directly.
+  Source: knowledge/research/einstein-rosen-bridge/READER-einstein-rosen-bridge-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of einstein-rosen-bridge.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: einstein-rosen-bridge.html, "アインシュタイン＝ローゼン橋とは") of "What Is an Einstein–Rosen Bridge?". A separate page that reads the Einstein–Rosen bridge (wormhole) in the original sources: the 1935 paper of Einstein and Rosen (describing particles by a "bridge" that connects two sheets), Carroll's lecture notes on general relativity (another exterior that appears when the Schwarzschild solution is extended; the throat closes at once and cannot be crossed; this holds for an idealized solution and does not appear in the collapse of a star), the 2013 paper of Maldacena and Susskind (not traversable under energy conditions; the conjecture ER = EPR), and the 2016 paper of Gao, Jafferis and Wall (an example that becomes traversable when the two sides are connected by a suitable interaction). It places textbook, history, the front line of research and analogy separately.
+  This is an account of physics kept apart into textbook matter, history, the research front and analogy. ER = EPR is a conjecture, and the extended solution is an idealized one that does not arise in stellar collapse. The page does not claim that minds or relationships follow this physics.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="ext-lib">
+    <meta name="pd-dita-type" content="pdExplainer">
+    <meta name="pd-dita-note" content="読む：物理の考えを五段で説明し、「このサイトで、この話を使っているところ」で使い所を添える">
+    <title>What Is an Einstein–Rosen Bridge? | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="A separate page that reads the Einstein–Rosen bridge (wormhole) in the original sources: the 1935 paper of Einstein and Rosen (describing particles by a &quot;bridge&quot; that connects two sheets), Carroll&#x27;s lecture notes on general relativity (another exterior that appears when the Schwarzschild solution is extended; the throat closes at once and cannot be crossed; this holds for an idealized solution and does not appear in the collapse of a star), the 2013 paper of Maldacena and Susskind (not traversable under energy conditions; the conjecture ER = EPR), and the 2016 paper of Gao, Jafferis and Wall (an example that becomes traversable when the two sides are connected by a suitable interaction). It places textbook, history, the front line of research and analogy separately.">
+    <meta property="og:title" content="What Is an Einstein–Rosen Bridge?">
+    <meta property="og:description" content="A separate page that reads the Einstein–Rosen bridge (wormhole) in the original sources: the 1935 paper of Einstein and Rosen (describing particles by a &quot;bridge&quot; that connects two sheets), Carroll&#x27;s lecture notes on general relativity (another exterior that appears when the Schwarzschild solution is extended; the throat closes at once and cannot be crossed; this holds for an idealized solution and does not appear in the collapse of a star), the 2013 paper of Maldacena and Susskind (not traversable under energy conditions; the conjecture ER = EPR), and the 2016 paper of Gao, Jafferis and Wall (an example that becomes traversable when the two sides are connected by a suitable interaction). It places textbook, history, the front line of research and analogy separately.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="What Is an Einstein–Rosen Bridge?">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is an Einstein–Rosen Bridge?",
+          "description": "A separate page that reads the Einstein–Rosen bridge (wormhole) in the original sources: the 1935 paper of Einstein and Rosen (describing particles by a \"bridge\" that connects two sheets), Carroll's lecture notes on general relativity (another exterior that appears when the Schwarzschild solution is extended; the throat closes at once and cannot be crossed; this holds for an idealized solution and does not appear in the collapse of a star), the 2013 paper of Maldacena and Susskind (not traversable under energy conditions; the conjecture ER = EPR), and the 2016 paper of Gao, Jafferis and Wall (an example that becomes traversable when the two sides are connected by a suitable interaction). It places textbook, history, the front line of research and analogy separately.",
+          "keywords": "Einstein–Rosen bridge, wormhole, Schwarzschild solution, Kruskal coordinates, event horizon, black hole, ER = EPR, quantum entanglement, general relativity, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge-en.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "Einstein–Rosen bridge", "url": "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Concept pages of Project Design Theory", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Einstein–Rosen bridge"}, {"@type": "Thing", "name": "wormhole"}, {"@type": "Thing", "name": "black hole"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "Partner in the dialogue"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="einstein-rosen-bridge.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="einstein-rosen-bridge-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: einstein-rosen-bridge.html, "アインシュタイン＝ローゼン橋とは") of "What Is an Einstein–Rosen Bridge?". A separate page that reads the Einstein–Rosen bridge (wormhole) in the original sources: the 1935 paper of Einstein and Rosen (describing particles by a "bridge" that connects two sheets), Carroll's lecture notes on general relativity (another exterior that appears when the Schwarzschild solution is extended; the throat closes at once and cannot be crossed; this holds for an idealized solution and does not appear in the collapse of a star), the 2013 paper of Maldacena and Susskind (not traversable under energy conditions; the conjecture ER = EPR), and the 2016 paper of Gao, Jafferis and Wall (an example that becomes traversable when the two sides are connected by a suitable interaction). It places textbook, history, the front line of research and analogy separately. This is an account of physics kept apart into textbook matter, history, the research front and analogy. ER = EPR is a conjecture, and the extended solution is an idealized one that does not arise in stellar collapse. The page does not claim that minds or relationships follow this physics. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/einstein-rosen-bridge/READER-einstein-rosen-bridge-en.md">the English manuscript on GitHub</a><br>
+                Note: <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-29.</b> The original is <a href="einstein-rosen-bridge.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>What Is an Einstein–Rosen Bridge?</h1>
+                <p class="reader-subtitle">A bridge that connects but cannot be crossed</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="erb-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude, at pjdhiro's request, looks into original sources and textbooks and introduces the form that Einstein and Rosen called a "bridge" in 1935.</p>
+<p>Question: what is an Einstein–Rosen bridge, and why can it not be crossed?</p>
+<p>Answer for now: in a solution that idealizes a black hole, it is a throat that connects two outsides for a while; the throat closes right away, so neither people nor light can cross.</p>
+<p>Outline: the page starts from the two trying to picture particles with bridges, looks at the other outside that appears when the solution is extended, at the bridge that cannot be crossed, and at the conjecture of a link with entanglement, and goes on to how far it is textbook knowledge.</p>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Question</span>
+What is an Einstein–Rosen bridge? Why, though it connects, can it not be crossed?
+</div>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+In 1935 Einstein and Rosen read a solution of the equations of gravity as two "sheets" of the same form connected by a "bridge", and tried to represent particles by it. In today's textbooks, when the solution for a black hole is extended as far as it can be, another outside spacetime appears, and the two connect for a while through a throat and then part. The throat closes right away, and neither people nor light signals can cross. This holds for a solution that idealizes a black hole that has always existed, and it does not appear in black holes made by the collapse of stars. In 2013 a conjecture was put forward that this bridge is linked with quantum entanglement (ER = EPR).
+</div>
+
+<details class="acc"><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
+
+<p>🚧 Under construction.</p>
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="how-can-an-einsteinrosen-bridge-be-provisionally-defined" open><summary><h2 class="sec-h2">How can an Einstein–Rosen bridge be provisionally defined?</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="einstein-and-rosen-tried-to-picture-particles-with-a-bridge"><summary><h2 class="sec-h2">Einstein and Rosen tried to picture particles with a "bridge"</h2></summary><div class="secbody">
+<p><a id="erb-1935"></a>In 1935 Einstein and Rosen considered whether particles of matter could be represented using only the quantities of the gravitational field of general relativity and of the electromagnetic field. The aim was to represent particles by solutions without singularities, without adding new quantities. For this they slightly rewrite the equations of gravity.</p>
+<p>What they took as a clue was the Schwarzschild solution, which represents a gravitational field that is spherically symmetric and does not change in time. In this solution one of the values in the expression becomes infinite at the radius r = 2m (m is a quantity corresponding to mass). In place of r the two brought in a new variable u, and set u² = r − 2m.</p>
+<p>The components of the expression in this form then do not become infinite at any value of u. At u = 0, however, one of the values in the expression becomes 0, so the two check that, with the rewritten equations of gravity, it is a solution here as well. While u moves from −∞ to +∞, r goes down from +∞ to 2m and back again from 2m to +∞.</p>
+<p>In this way space was pictured as two parts of the same form (sheets) connected at the surface r = 2m. The two called this connection a "bridge", and saw the bridge as a way of representing an elementary particle without electric charge (a neutron or a neutrino).</p>
+<p>They also write that many particles would probably be represented by a form in which many bridges connect the two sheets. The paper itself states, however, that the case of many particles has not yet been treated.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Einstein, A. &amp; Rosen, N. (1935). <a href="https://doi.org/10.1103/PhysRev.48.73">The Particle Problem in the General Theory of Relativity. <em>Physical Review</em>, 48, 73–77</a> (checked against the text in the PDF that opens free of charge from the <a href="https://journals.aps.org/pr/abstract/10.1103/PhysRev.48.73">APS page</a>). Abstract (p.73): "These solutions involve the mathematical representation of physical space by a space of two identical sheets, a particle being represented by a "bridge" connecting these sheets.", "The many-particle problem, which would decide the value of the theory, has not yet been treated." §2 (p.75): of the two parts connected at the surface r = 2m, "We call such a connection between the two sheets a "bridge."", read as "the mathematical representation of an elementary particle (neutron or neutrino)". That r goes from +∞ to 2m and again from 2m to +∞ as u moves from −∞ to +∞ is on the same page. In the Japanese original of this page, the translations are by Claude.</p>
+</details>
+
+</div></details><details class="sec" id="when-the-black-hole-solution-is-extended-another-outside-appears"><summary><h2 class="sec-h2">When the black hole solution is extended, another outside appears</h2></summary><div class="secbody">
+<p><a id="erb-kruskal"></a>Today's textbooks read the same Schwarzschild solution as the solution for a black hole. The surface r = 2m, crossed when falling into the black hole from outside, is the (future) event horizon (a border from which nothing comes out once it has gone in), and it is known that the value in the expression becomes infinite because of the choice of coordinates.</p>
+<p>When this solution is extended as far as it can be, in what are called Kruskal coordinates, spacetime divides into four regions: the outside where we are; the inside of the black hole; the white hole, which is that inside with time reversed; and another outside.</p>
+<p>The other outside is a spacetime that spreads out far away, with a form like a mirror image of our side. It cannot be reached from here, whether toward the future or toward the past, and nothing can reach us from there either.</p>
+<p>If a slice of space is taken at each moment and the slices are lined up in order of time, it can be pictured like this: the two outsides come toward each other, connect for a while at a narrow place like a neck, and then move apart. The throat of this connection is a wormhole, and in today's research it is also called an Einstein–Rosen bridge.</p>
+<p>There are conditions for this picture, however. The Schwarzschild solution holds only where there is no matter (for example, outside a star). The whole that has been extended belongs to a solution that idealizes a black hole that has always existed.</p>
+<p>In a black hole made when a star collapses under its own weight, the past side is replaced by the inside of the star, and neither the white hole, nor the other outside, nor the wormhole appears.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Carroll, S. M. (1997). <a href="https://arxiv.org/abs/gr-qc/9712019"><em>Lecture Notes on General Relativity</em></a> (checked against the text on arXiv), chapter 7. r = 2GM is only a singularity of the original coordinates (p.184: "r = 2GM is simply a coordinate singularity in our original (t, r, θ, φ) system"). Kruskal coordinates and the four regions, the white hole (pp.187–190). The other outside (p.190: "It is another asymptotically flat region of spacetime, a mirror image of ours. It can be thought of as being connected to region I by a "wormhole," a neck-like configuration joining two distinct regions."). Neither can be reached from the other (p.190: "cannot be reached from our region I either forward or backward in time (nor can anybody from over there reach us)"). In the collapse of a real star it does not appear (pp.190–191: "it is not expected to happen in the real world", "there is no need to fret about white holes and wormholes").</p>
+<p>Maldacena, J. &amp; Susskind, L. (2013). <a href="https://arxiv.org/abs/1306.0533">Cool horizons for entangled black holes</a> (<em>Fortschritte der Physik</em>, 61, 781–811. <a href="https://doi.org/10.1002/prop.201300020">DOI</a>. Checked against the text in the second version on arXiv). Abstract (first sheet of the PDF; no page number): "two distant black holes are connected through the interior via a wormhole, or Einstein-Rosen bridge".</p>
+</details>
+
+</div></details><details class="sec" id="the-bridge-connects-and-yet-cannot-be-crossed"><summary><h2 class="sec-h2">The bridge connects, and yet cannot be crossed</h2></summary><div class="secbody">
+<p><a id="erb-closed"></a>The time for which this throat can stay open is too short. The textbook writes that no observer moving slower than light can finish crossing to the other side before the throat closes. Light signals do not get there either. In a figure that draws both sides of the black hole on one sheet (a Penrose diagram), one can see that there is no signal that reaches from one outside to the other.</p>
+<p>That the bridge cannot be crossed in this Schwarzschild solution is seen from the causal form in the figure. In more general spacetimes, one can say that the bridge cannot be crossed even when matter is added to it when certain conditions hold, such as that the energy added up along the path of light is not negative.</p>
+<p>Maldacena and Susskind take this condition to be a correct one in classical theory (even in classical theory, examples of fields that break it are known). In quantum theory it can be slightly violated, but, as far as is known, not by enough to make the bridge crossable, the two write as of 2013.</p>
+<p><a id="erb-coupled"></a>Up to here, this has been the case in which the two outsides are not made to act on each other.</p>
+<p>In 2016 Gao, Jafferis and Wall calculated an example in which, when the boundaries of the two outsides are connected by an interaction, the average along the path of light of the energy of the quantum matter fields becomes negative, and by the gravitational effect of those fields the bridge becomes crossable. The calculation is for a black hole that has always existed in three-dimensional anti-de Sitter space (a BTZ black hole).</p>
+<p>In this example one can say separately that, if the two boundaries are not coupled by an interaction, the bridge cannot be crossed, and that, if they are coupled by an interaction of the appropriate sign, it can. However, this cannot be used to violate causality, the three write.</p>
+<p>The property of being connected and yet not allowing passage is much like quantum entanglement. With two entangled particles too, an operation on one cannot send a signal to the other faster than light.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Carroll (1997), chapter 7 (<a href="https://arxiv.org/abs/gr-qc/9712019">text on arXiv</a>), p.190: "the Schwarzschild geometry really describes two asymptotically flat regions which reach toward each other, join together via a wormhole for a while, and then disconnect. But the wormhole closes up too quickly for any timelike observer to cross it from one region into the next."</p>
+<p>Maldacena &amp; Susskind (2013. <a href="https://arxiv.org/abs/1306.0533">Text on arXiv</a>), p.2: "Einstein Rosen bridges do not allow us to send a signal from one asymptotic region to the other, at least when suitable positive energy conditions are obeyed". Note 1 on the same page: it is a correct condition in classical theory, and in quantum theory it can be slightly violated, but "not by enough to make wormholes traversable". p.16 (§3.1): "no signal can propagate through the wormhole from one exterior region to the other"; on entanglement, "no local operation on one member of a entangled pair can influence the other, before a classical signal can propagate between them".</p>
+<p>Later, an example was calculated in which the bridge becomes crossable when the two sides are connected by an interaction (Gao, P., Jafferis, D. L. &amp; Wall, A. C. (2016). <a href="https://arxiv.org/abs/1608.05687">Traversable Wormholes via a Double Trace Deformation</a>. Abstract: "After turning on an interaction that couples the two boundaries of an eternal BTZ black hole, we find a quantum matter stress tensor with negative average null energy, whose gravitational backreaction renders the Einstein-Rosen bridge traversable"). This cannot be used to violate causality (same abstract: "cannot be used to violate causality").</p>
+</details>
+
+</div></details><details class="sec" id="might-entanglement-and-the-bridge-be-connected"><summary><h2 class="sec-h2">Might entanglement and the bridge be connected?</h2></summary><div class="secbody">
+<p><a id="erb-er-epr"></a>In 2013 Maldacena and Susskind thought that the likeness between the bridge and entanglement is not a coincidence. The extended Schwarzschild solution, as a whole with two outsides, can be read as two black holes far from each other that are in a certain definite state of maximal entanglement.</p>
+<p>The two claimed that any pair of entangled black holes is connected by some kind of Einstein–Rosen bridge.</p>
+<p>They go one step further: even without black holes, between two entangled particles there should also be, in a theory of quantum gravity, a very quantum bridge that probably cannot be described by classical geometry (in the introduction they write this as a conjecture).</p>
+<p>They wrote this idea as ER = EPR, putting side by side the initials of Einstein–Rosen (ER) and of EPR (Einstein–Podolsky–Rosen), which refers to the correlations of quantum entanglement.</p>
+<p>This is a conjecture, not confirmed physics. The two themselves wrote in 2013 that, if signals could be sent through the bridge while the two entangled sides do not act on each other, ER = EPR would be wrong. The "connection" meant here is not a passage through which signals can be sent, but the correlation called entanglement.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Maldacena &amp; Susskind (2013. <a href="https://arxiv.org/abs/1306.0533">Text on arXiv</a>). p.2: "We argue that the Einstein Rosen bridge between two black holes is created by EPR-like correlations between the microstates of the two black holes.", "We call this the ER = EPR relation."; note 1: "If this were not true, the ER=EPR connection would be wrong." p.17: "We make the conjecture that they will also be connected by an Einstein-Rosen bridge."; for a pair of entangled particles too, "a very quantum-mechanical bridge which probably cannot be described by classical geometry". p.39 (§6): "The full Kruskal geometry … represents the geometry of two distant black holes, which have been created in a certain maximally entangled state.", "We claim that any pair of entangled black holes will be connected by some kind of Einstein-Rosen bridge."</p>
+</details>
+
+</div></details><details class="sec" id="how-far-is-it-textbook-knowledge-and-where-does-conjecture-begin"><summary><h2 class="sec-h2">How far is it textbook knowledge, and where does conjecture begin?</h2></summary><div class="secbody">
+<p><a id="erb-levels"></a>In the story of this bridge, things of different certainty are layered. Divided, they are as follows.</p>
+<div class="tablefit"><div class="tablewrap"><div class="tablewrap"><table>
+<thead><tr><th>Kind</th><th>Content</th></tr></thead>
+<tbody>
+<tr><td data-label="Kind">Textbook</td><td data-label="Content">When the Schwarzschild solution is extended as far as it can be, another outside appears, and the two connect for a while through a throat and then part. The throat closes right away, and neither things slower than light nor light signals can cross. This holds for an idealized solution, and does not appear in black holes made by the collapse of stars.</td></tr>
+<tr><td data-label="Kind">History</td><td data-label="Content">The "bridge" of Einstein and Rosen in 1935 was drawn as a way of representing particles. Calling the throat of a black hole by this name is a later use.</td></tr>
+<tr><td data-label="Kind">The front line of research</td><td data-label="Content">Whether the bridge stays uncrossable in quantum theory too, when the two sides are not made to act on each other. How to read, in terms of ER = EPR, the examples in which it becomes crossable when the two sides are connected by an interaction (from 2016 onward). Whether two entangled black holes, and further a pair of entangled particles, are also connected by a bridge (ER = EPR, a conjecture).</td></tr>
+<tr><td data-label="Kind">Analogy</td><td data-label="Content">To lay the form "connected, and yet what is happening over there does not reach here" over matters outside physics. Only the form overlaps; it is not a claim of physics.</td></tr>
+</tbody>
+</table></div></div></div>
+
+</div></details><details class="sec" id="why-was-the-term-einsteinrosen-bridge-singled-out" open><summary><h2 class="sec-h2">Why was the term Einstein–Rosen bridge singled out?</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="fine-points-hidden-in-the-shadow-of-the-einsteinrosen-bridge" open><summary><h2 class="sec-h2">Fine points hidden in the shadow of the Einstein–Rosen bridge</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="where-this-site-uses-this-subject"><summary><h2 class="sec-h2">Where this site uses this subject</h2></summary><div class="secbody">
+<p><a id="erb-uses"></a>This bridge appears as an analogy on several pages of this site.</p>
+<ul>
+<li>"<a href="gravity-love-en.html#gl-manager">Isn't love like gravity?</a>": in the part of chapter 4 about being stable although one cannot see ahead, it is set, as something similar in structure, beside pjdhiro's image that the I that can only look is connected, by a cord beyond the top of the head, to something ahead that cannot be seen.</li>
+<li>"<a href="ldd-love-en.html#ldd-love-scale">Love-Driven Development: What I Want to Call Love</a>": in the passage on the measure that tells of a gap, it is added at the place where pjdhiro likened to a wormhole something like a connection with others, felt when only the one who observes remains.</li>
+</ul>
+</div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="about-this-page" open><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="This series"><p class="reader-trail__row"><span class="reader-trail__label">This series</span><a class="reader-trail__up" href="shelf-number-en.html">Contents: Numbers and Rotation</a><a class="reader-trail__prev" rel="prev" href="gravity-well-en.html">← Previous：What Is a Gravity Well</a><a class="reader-trail__next" rel="next" href="looking-closer-en.html">Next：What Is a Gravity Well: What Happens When You Look Ever Closer? →</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="gravity-love-en.html">Isn't love like gravity?</a> ・
+                <a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a> ・
+                <a href="einstein-rosen-bridge.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

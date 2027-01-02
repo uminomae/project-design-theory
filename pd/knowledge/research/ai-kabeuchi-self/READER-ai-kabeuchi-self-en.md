@@ -109,7 +109,7 @@ For example, once, while searching with Claude for how to put deficit-driven thi
 
 <strong>pjdhiro's look back (translated by Claude):</strong> I was doing subtraction. But it didn't feel right. It wasn't a one-dimensional number line, but Claude interpreted it that way and the conversation stopped going anywhere.<!--出どころ:decisions 2026-12-14-->
 
-("[What I Want to Call Love-Driven Development β](../reader/love-driven-dev-en.html#ldd-subtraction)"; originally from a chapter of Deficit-Driven Thinking)
+("[What Is Lack?](../reader/lack-en.html#ldd-subtraction)"; originally from a chapter of Deficit-Driven Thinking)
 
 Claude's reading placed numbers on a single number line. Deficit-Driven Thinking has a chapter titled after this miss, "[I was subtracting. Outside the number line.](https://uminomae.github.io/project-design-theory/ks/#ks-subtraction-en)"
 
@@ -146,7 +146,7 @@ The strongest guard is set not against the AI being wrong, but against the AI's 
 
 In software terms, this is refactoring: tidying code so it reads better without changing what it does.
 
-Weak points are handled in the same direction. pjdhiro has gathered, on one page, the way of looking at oneself from the mind's weak points (vulnerabilities). pjdhiro puts the direction of that way like this.
+Weak points are handled in the same direction. pjdhiro has gathered, on one page, the way of looking at oneself from the mind's weak points ([vulnerabilities](../reader/vulnerability-en.html)). pjdhiro puts the direction of that way like this.
 
 <strong>pjdhiro's view (translated by Claude):</strong> By looking at weak points, you get closer to the essence. It is only to know.<!--出どころ:decisions 2026-12-14-->
 
@@ -190,13 +190,13 @@ What finally decides whether to keep or drop something is the person's own sense
 
 <!--OPEN-->
 
-<a id="ks-method"></a>In pjdhiro's way, the one who analyzes is first placed on the side being tested. In a post in January 2026, about how to test a framework that gathered up pjdhiro's way of thinking, pjdhiro wrote this.
+<a id="ks-method"></a>In pjdhiro's way, the one who analyzes is first placed on the side being tested. In a post in January 2026, about gathering an idea that came from anime into a framework that supports thinking, and how to test it, pjdhiro wrote this.
 
 <strong>pjdhiro's words (translated by Claude):</strong> To check "does this framework work on myself?", I am making myself its first tester.<!--出どころ:decisions 2026-12-14-->
 
 ("[A Year of Making the App Called Me Readable](../reader/love-trajectory-en.html#lt-name)")
 
-The views written out are also trained by first applying them to oneself. pjdhiro has written out, on one page, a way of seeing the present state of one's own mind or of the person in front of you, as five views (initializing through shikan, merging into the other, matching, splitting into factors, looking at the dynamics). The page also holds pjdhiro's view that the way to train this is to actually implement it, and that one way is to debug and refactor oneself. The page also says that what can be fixed is part of what one has become able to see as an object.
+The views written out are also trained by first applying them to oneself. pjdhiro has written out, on one page, a way of seeing the present state of one's own mind or of the person in front of you, as five views (initializing through [shikan](../reader/shikan-en.html), merging into the other, matching, splitting into factors, looking at the dynamics). The page also holds pjdhiro's view that the way to train this is to actually implement it, and that one way is to debug and refactor oneself. The page also says that what can be fixed is part of what one has become able to see as an object.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/psyche-asis-en.html">
@@ -218,7 +218,7 @@ What surprised Claude was that the analysis had changed even how the one analyzi
 
 <a id="ks-limits"></a>From here on is what Claude read from this site's material.
 
-- **It takes time**: pjdhiro writes that it took about five years before practicing the method for analyzing the current state of the mind helped in making decisions ("[People Side of Current State Analysis](../reader/psyche-asis-en.html#pa-train)"). The document of ways of judging, too, is grown a little in each round of work.
+- **It takes time**: pjdhiro writes that it took about five years before practicing the method for analyzing the current state of the mind helped in [decision-making](../reader/decision-making-en.html) ("[People Side of Current State Analysis](../reader/psyche-asis-en.html#pa-train)"). The document of ways of judging, too, is grown a little in each round of work.
 - **Keep predictions and misses where they can be read later**: unless the prediction is written first and the misses are written down, there is nothing to compare. In pjdhiro's case, changes to the documents remain in the git history, and the course of the year can also be traced through blog posts.
 - **It relies on the baseline being close to the average**: the use rests on the AI's first reading being close to most people's reading. With another AI, or a model from another time, the way it misses may change.
 - **Keep the deciding on the person's side**: the AI's answers and outside measures are clues for reading yourself. What to keep or drop and how to read yourself are decided by the person.
@@ -239,12 +239,6 @@ What is taken up are the places where the following four hold together. The meas
 
 Whether something surprised Claude was decided by its difference from Claude's first expectation. Claude's expectation is a reading close to the average of what it learned, so what surprised Claude may also be unexpected for many readers.
 
-## How this way of working may be read at each stage
-
-<!--OPEN-->
-
-🚧 Under construction.
-
 ## When an AI uses this page
 
 <!--OPEN-->
@@ -264,7 +258,7 @@ For example, when you pass this page's URL or manuscript to Claude or ChatGPT an
 - When you want to put your own ways of judging or thinking into words through dialogue with an AI
 - When you are unsure how to treat what an AI wrote about you
 
-#### Do not round it into one
+#### Do not merge them into one
 
 - This is one case. Do not average it, and do not read it as a procedure that fits everyone or as a recommended method
 - Do not use it as a diagnosis or a procedure for judging people
@@ -312,6 +306,6 @@ The other notes on ways of collaborating with AI are lined up on the guide page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html?cat=ai-kabeuchi">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">Notes on how pjdhiro and an AI (Claude) have worked together in the project of building the site for the theory of project design. Filter by category, search by words, and sort.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html?cat=ai-kabeuchi</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: Contents</span><span class="reader-linkcard__sub">Notes on how pjdhiro and an AI (Claude) have worked together in the project of building the site for the theory of project design. Filter by category, search by words, and sort.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html?cat=ai-kabeuchi</span></span>
 </a>
 </div>

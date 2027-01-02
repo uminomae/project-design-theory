@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 requirements-help-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -43,6 +44,8 @@
     <meta name="pd-adapts-ground" content="same-object | 標準とこのサイトは、作るものを関わる人と決めていく同じ仕事を見ている。標準は何をするかと書くものを、このサイトは構想の湧き方・人の心の動き・進め方の作り方を見ている、と読む">
     <title>要件定義の標準を、このサイトにつなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/requirements-help.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/requirements-help.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/requirements-help-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="このサイトのプロジェクトデザインが、要件定義のどこで役立つかを、標準ごとにつなぐページ。ISO/IEC/IEEE 29148（JIS X 0166）・SWEBOK・IREB CPRE・BABOK・PMI・共通フレーム・IPA の17ヶ条・IPA の手引き・デジタル庁 DS-100 について、構想を立てる所、望みを聞いて話し合う所、進め方を組んで見直す所をどこまで書いているかを、読めた範囲で並べ、続けて読めるページを示す。受け持ちの境目と、行き来の例と、このサイトが役立たない所も置く。">
@@ -90,6 +93,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="requirements-help.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="requirements-help-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

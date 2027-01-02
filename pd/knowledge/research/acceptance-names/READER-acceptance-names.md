@@ -240,7 +240,7 @@ pjdhiro は、謝罪を、許すという心の働きが健康に働いている
 
 合わない所もあります。クラインは、絶望がいちばん深いときに愛する気持ちが湧く、と書いています。第 2 話までのフリーレンに、そこまでの絶望は見えません。
 
-この動きを、状態の移り変わりとして図にしたものは「[プロジェクトのデザインパターン：ステート](project-pattern-state.html#pps-frieren)」（工事中）にあります。
+この動きを、状態の移り変わりとして図にしたものは「[二つの物語で、心の状態の移り変わりを見る](state-loop-cases.html#slc-frieren)」（工事中）にあります。
 
 </details>
 
@@ -316,7 +316,7 @@ pjdhiro は、謝罪を、許すという心の働きが健康に働いている
 - Cook-Greuter, S. R. (2013). *Nine Levels of Increasing Embrace in Ego Development*. [著者のサイトに置かれていた版の写し](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)。引いた所：p.50（達成者の落ち込み）、pp.55–56（多元の段階で、関心が移ること）
 - hiro「About Acceptance: Discussion & Guide」（2023-09-10、英語）。[pjdhiro.blogspot.com/2023/09/understanding-acceptance.html](https://pjdhiro.blogspot.com/2023/09/understanding-acceptance.html)
 - Klein, M. (1940). Mourning and its relation to manic-depressive states。読んだのは再録の *Contributions to Psycho-Analysis 1921–1945*（1948、Hogarth Press）で、[Internet Archive の写し](https://archive.org/details/klein-1948-contributions)。引いた所：再録の p.319・p.322（勝ち誇り）、p.328（つらい経験と喪の共通するところ、亡くした相手を心の中に保つこと）、pp.329–330（波のように進むこと、悲しみを分け合う人の助け）
-- 『葬送のフリーレン』の場面を確かめた記事は、「[プロジェクトのデザインパターン：ステート](project-pattern-state.html#pps-sources)」の出典にあります。原作は読んでいません。
+- 『葬送のフリーレン』の場面を確かめた記事は、「[二つの物語で、心の状態の移り変わりを見る](state-loop-cases.html#slc-sources)」（工事中）の出典にあります。原作は読んでいません。
 - キューブラー＝ロス・ストローブたち・新田信也・ヘイズたち・リフの書誌は、「[受容とは](acceptance.html#出典)」の出典にあります。
 - 現実検討の定義と、逃避の二つの分け方の書誌は、「[心理的防衛機制とは](defense-mechanisms.html#dfm-reality)」のそれぞれの節の出典にあります。
 - カーヴェス・クライン・フィグリオ・シューマンの書誌は、「[赦しと救いとは](forgiveness-salvation.html#fs-evade)」のその章の出典にあります。

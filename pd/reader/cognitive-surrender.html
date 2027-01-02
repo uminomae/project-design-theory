@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 cognitive-surrender-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="機械：pdTerm：台帳に載り、本文は語の言われ方・来歴・研究・オフロードとの違い・一旦の定義と、語の型の章で説明する。pdInquiry：「照らし合わせると、何に見えるか」で Claude が仮説を当てる。reference：研究の表と「出典」。内側の topic：「照らし合わせると、何に見えるか」を内側の pdInquiry、表と「出典」を内側の reference">
     <title>認知の降伏とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/cognitive-surrender-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="AI の出力に、判断と努力と責任を委ね、確かめないまま自分の推論の代わりに受け取ってしまう傾向（認知の降伏）を定義する概念ページ。ショウとネイヴの定義と実験（誤った答えの 73.2% に従った）、オスマニの任せ方の帯、認知のオフロードとの違いを原典で並べ、キーガンの主体と客体を借りて、出力を眺められるもの（客体）として扱えないまま、それに動かされている形として仮に読む。">
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="cognitive-surrender.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="cognitive-surrender-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -109,7 +116,7 @@
                 注記：まだ中途半端なページです。語が切り出された文脈、陰に隠れる細かな事柄、五段階への当てはめ、段階の受け取られ方、図は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>認知の降伏とは <span class="reader-version" data-reader-version="1.051" title="版。直すたびに 0.001 上がります">ver. 1.051</span></h1>
+                <h1>認知の降伏とは <span class="reader-version" data-reader-version="1.052" title="版。直すたびに 0.001 上がります">ver. 1.052</span></h1>
                 <p class="reader-subtitle">AI の出力を、確かめないまま受け取ること</p>
             </header>
             <article class="reader-article prose-block">
@@ -442,7 +449,7 @@
 </tr>
 <tr>
 <td data-label="段階">多元</td>
-<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-self-1">1 文化を見る側へ移る</a>（p.55）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules-2">17 序列を抑圧と見る</a>（p.59）</li></ul></td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-self-1">1 文化を見る側へ移る</a>（p.55）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules-2">17 急進的な多元主義の支持者の多くは、どの序列も抑圧と見る</a>（p.59）</li></ul></td>
 <td data-label="認知の降伏の受け取られ方（推測）"><ul class="cell-list"><li>AI の答えも、誰かの見方で作られた解釈の一つとして受け取られるのかもしれない</li><li>答えの中で、誰の声が消えているかが気になるのかもしれない</li></ul></td>
 </tr>
 <tr>

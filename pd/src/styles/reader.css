@@ -145,6 +145,16 @@ body:not(.reader-flow) .draft-banner a { color: var(--navy); text-decoration: un
     clip-path: inset(0 round 12px);
 }
 
+/* あわせて見たい：縦の動画（YouTube ショート。9:16）。大きすぎないように幅を止め、まん中に置く（2027-01-01） */
+.reader-article .reader-listening__short {
+    display: block;
+    width: min(100%, 300px);
+    aspect-ratio: 9 / 16;
+    margin-inline: auto;
+    border: 0;
+    border-radius: 12px;
+}
+
 /* 説明書（help）の形に、ページで足した行を色で見せる（2026-11-26・euler-unfolded） */
 .reader-article pre.help-doc {
     font-family: "SF Mono", "Consolas", monospace;

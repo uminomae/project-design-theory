@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/debt-en.html directly.
+  Source: knowledge/research/debt/READER-debt-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of debt.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: debt.html, "負債とは") of "What Is Debt?". A concept page that sees debt as a promise between a lender and a borrower. Through the eyes of accounting it is the part one has promised to pay back; through the eyes of finance (Merton) it is a promise to share out uncertain future value between the lender and the shareholders. As a single line drawn across an uncertain range, it lines up what lies between certainty and uncertainty, between now and ahead, and between oneself and others.
+  This is a concept page, not financial or accounting advice. The main text holds only what could be checked in original sources; pjdhiro's views, not yet checked against originals, are placed at the end of the held questions (#db-views). The provisional definition and the number example (future value 50 to 150, borrowing 100) were put together by Claude from Merton (1974), and reading the borrower as holding a put is this page's reading of the formulas. The history of the word, why it was singled out, and the five stages of creation are under construction or on hold. The term comprehension debt is defined in comprehension-debt-term-en.html.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：pdTerm：台帳に載り、負債の言われ方・一旦の定義・「照らし合わせると」の間ごとの見え方を説明する。reference：数の例や表。内側の topic：表を内側の reference">
+    <title>What Is Debt? | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/debt-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/debt.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/debt-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="A concept page that sees debt as a promise between a lender and a borrower. Through the eyes of accounting it is the part one has promised to pay back; through the eyes of finance (Merton) it is a promise to share out uncertain future value between the lender and the shareholders. As a single line drawn across an uncertain range, it lines up what lies between certainty and uncertainty, between now and ahead, and between oneself and others.">
+    <meta property="og:title" content="What Is Debt?">
+    <meta property="og:description" content="A concept page that sees debt as a promise between a lender and a borrower. Through the eyes of accounting it is the part one has promised to pay back; through the eyes of finance (Merton) it is a promise to share out uncertain future value between the lender and the shareholders. As a single line drawn across an uncertain range, it lines up what lies between certainty and uncertainty, between now and ahead, and between oneself and others.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/debt-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:title" content="What Is Debt?">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-02">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <link rel="stylesheet" href="../src/styles/cd-debt-3d.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is Debt?",
+          "description": "A concept page that sees debt as a promise between a lender and a borrower. Through the eyes of accounting it is the part one has promised to pay back; through the eyes of finance (Merton) it is a promise to share out uncertain future value between the lender and the shareholders. As a single line drawn across an uncertain range, it lines up what lies between certainty and uncertainty, between now and ahead, and between oneself and others.",
+          "keywords": "debt, lender, borrower, leverage, balance sheet, double-entry bookkeeping, Merton, put option, uncertainty, technical debt, comprehension debt, concept page, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/debt-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/debt-en.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "Debt", "url": "https://uminomae.github.io/project-design-theory/reader/debt-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Concept pages of Project Design Theory", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-02",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "debt"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/debt.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="debt.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="debt-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: debt.html, "負債とは") of "What Is Debt?". A concept page that sees debt as a promise between a lender and a borrower. Through the eyes of accounting it is the part one has promised to pay back; through the eyes of finance (Merton) it is a promise to share out uncertain future value between the lender and the shareholders. As a single line drawn across an uncertain range, it lines up what lies between certainty and uncertainty, between now and ahead, and between oneself and others. This is a concept page, not financial or accounting advice. The main text holds only what could be checked in original sources; pjdhiro's views, not yet checked against originals, are placed at the end of the held questions (#db-views). The provisional definition and the number example (future value 50 to 150, borrowing 100) were put together by Claude from Merton (1974), and reading the borrower as holding a put is this page's reading of the formulas. The history of the word, why it was singled out, and the five stages of creation are under construction or on hold. The term comprehension debt is defined in comprehension-debt-term-en.html. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-02<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/debt/READER-debt-en.md">the English manuscript on GitHub</a><br>
+                Note: This page is still a rough draft, and its title is provisional. Much of the history of the word, and the view through the five stages, are under construction. <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-31.</b> The original is <a href="debt.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>What Is Debt?</h1>
+                <p class="reader-subtitle">A single line drawn between lender and borrower</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="db-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude, looking into sources, answers a question from pjdhiro and explains the concept of debt through the eyes of accounting and the eyes of finance.</p>
+<p>Question: What kind of promise is debt, and why does it look both like a burden to pay back and like leverage for moving ahead?</p>
+<p>Answer for now: Debt is a promise to receive first and hand over later. It can be read as looking like a burden to pay back through the eyes of accounting, and like leverage that shares out future value through the eyes of finance.</p>
+<p>Outline: The page first places a provisional definition, looks at how debt has been described and at the history of the word, passes through how it looks when compared from several sides, and goes on to the five stages of creation and to what it means within project design.</p>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>What kind of promise is debt, and between whom? Why does it look both like a burden to pay back and like leverage for moving ahead?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>Debt is a promise between a lender and a borrower. The borrower receives first and hands over a fixed amount later. Through the eyes of accounting, it looks like an amount the borrower will pay back some day. Through the eyes of finance, it looks like a promise to share out uncertain future value between the lender and the shareholders. The lender takes the certain side, which has a ceiling; the shareholders take the uncertain side, which has a floor.</p>
+<p>This page reads it this way: the same promise may look like a burden to pay back or like leverage, depending on which side it is seen from.</p>
+</div>
+
+<details class="acc"><summary>Key points — definition of the word, this page's viewpoint, conditions where it works</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">This page's definition of the word</td>
+<td data-label="Content">Debt is what is promised between a lender and a borrower when the borrower receives first and promises to hand over a fixed amount later. When the value ahead is uncertain, debt becomes a line that says where in its range to cut, and what to hand to whom</td>
+</tr>
+<tr>
+<td data-label="Item">This page's viewpoint</td>
+<td data-label="Content">Debt is seen not only from the borrower's side but as one relationship between lender and borrower, through the eyes of accounting and the eyes of finance</td>
+</tr>
+<tr>
+<td data-label="Item">Conditions where it works</td>
+<td data-label="Content">When the word "debt" comes up, it gives a foothold for checking not only the side of paying back but also the side of leverage, and who is bearing what</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="how-can-debt-be-provisionally-defined" open><summary><h2 class="sec-h2">How can debt be provisionally defined?</h2></summary><div class="secbody">
+
+
+<p><a id="db-dictionary"></a>In dictionaries, and in a discussion paper that sets out the thinking of accounting, debt (負債, <em>fusai</em>) is written of as follows (translated by Claude).</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Whose definition</th>
+<th>Definition of debt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Whose definition">A Japanese dictionary (<em>Dejitaru Daijisen</em>)</td>
+<td data-label="Definition of debt">To borrow money or goods from others and take on the duty to pay them back; also, what is borrowed in this way. Borrowed money. An obligation.</td>
+</tr>
+<tr>
+<td data-label="Whose definition">A Japanese dictionary (<em>Seisenban Nihon Kokugo Daijiten</em>)</td>
+<td data-label="Definition of debt">To borrow money or things from others and take on the duty to pay them back; also, what is borrowed in this way. What one owes. A loan. Borrowed property. Borrowed coin. Borrowed money. <em>Fuzai</em> (負財).</td>
+</tr>
+<tr>
+<td data-label="Whose definition">Accounting (Accounting Standards Board of Japan, "Conceptual Framework of Financial Accounting")</td>
+<td data-label="Definition of debt">An obligation, as a result of past transactions or events, to give up or hand over economic resources that the reporting entity controls, or the equivalent of such an obligation</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: Shogakukan, <em>Dejitaru Daijisen</em> (デジタル大辞泉), "負債", sense 1, and <em>Seisenban Nihon Kokugo Daijiten</em> (精選版 日本国語大辞典), "負債" (both checked in the text on <a href="https://kotobank.jp/word/%E8%B2%A0%E5%82%B5-179159">Kotobank's page for "負債"</a>, 2026-12-08) / Accounting Standards Board of Japan (企業会計基準委員会) (2006), <em><a href="https://www.asb-j.jp/jp/wp-content/uploads/sites/4/begriff_20061228.pdf">討議資料「財務会計の概念フレームワーク」</a></em> (Discussion Paper: Conceptual Framework of Financial Accounting), chapter 3, "Elements of financial statements", paragraph 5 (p.15; checked in the text). All in Japanese</p>
+</details>
+
+<div class="reader-lead" id="db-definition"><span class="reader-lead__label">Provisional definition</span>
+<p>Debt is what is promised between a lender and a borrower when the borrower receives first and promises to hand over a fixed amount later. When the value ahead is uncertain, debt becomes a line that says where in its range to cut, and what to hand to whom.</p>
+</div>
+
+<p><a id="db-example"></a>Let us look at an example in numbers. Suppose the value of a company at a later date will fall somewhere between 50 and 150, and the company has borrowed 100 and promised to pay back 100 on the due date.</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Value ahead</th>
+<th>What the lender receives</th>
+<th>What the shareholders receive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Value ahead">If 150</td>
+<td data-label="What the lender receives">100 (the promised amount)</td>
+<td data-label="What the shareholders receive">50 (the rest)</td>
+</tr>
+<tr>
+<td data-label="Value ahead">If 100</td>
+<td data-label="What the lender receives">100</td>
+<td data-label="What the shareholders receive">0</td>
+</tr>
+<tr>
+<td data-label="Value ahead">If 80</td>
+<td data-label="What the lender receives">80 (takes over the company)</td>
+<td data-label="What the shareholders receive">0 (pays nothing more)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>The lender's share stops at a ceiling of 100. The shareholders' share stops at a floor of 0, and upward it grows as the value ahead grows. <strong>It can be seen as drawing one line at 100 across the range from 50 to 150, and handing what is below the line to the lender and what is above it to the shareholders.</strong></p>
+</div></details><details class="sec" id="how-has-debt-been-described-until-now" open><summary><h2 class="sec-h2">How has debt been described until now?</h2></summary><div class="secbody">
+
+
+<p><a id="db-sayings"></a>How debt is described differs with the eyes that look at it. Here the eyes of accounting, the eyes of finance, and the way of speaking in software, which borrowed the word debt, are lined up.</p>
+<p>The balance sheet of accounting lines up assets (what the money was used for) on the left, and debt and equity (where the money was gathered from) on the right. <strong>Through the eyes of accounting, debt looks like an amount stacked on the right, to be paid back some day.</strong></p>
+<p>The eyes of finance look at the same debt by placing it on top of the company's value ahead. In a 1974 paper the economist Robert Merton treated a company's debt as a promise to pay back a fixed amount on a fixed day, with the lenders taking over the company if it cannot pay, and showed that the shareholders' share takes the same formula as a call option (the right to buy at a fixed price).</p>
+<p>A later paper, of which Merton was one of the authors, writes of a company's debt as debt with no danger of default, minus a put option (the right to sell at a fixed price) on the company's assets. <strong>Seen from the borrowing side, the borrower has, along with the duty to pay back, a right as well: if things go wrong, to hand over the company and be done.</strong></p>
+<p>On the side of software, the word debt has been borrowed as an analogy. The programmer Ward Cunningham, in a report of 1992, wrote that shipping first-time code is like going into debt. Comprehension debt, too, is a name that stands in this line (see: <a href="comprehension-debt-term-en.html">What Is Comprehension Debt?</a>).</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: <a href="https://doi.org/10.1111/j.1540-6261.1974.tb03058.x">Merton (1974)</a> "On the Pricing of Corporate Debt: The Risk Structure of Interest Rates", <em>The Journal of Finance</em> 29(2), pp.449–470 (text checked in the <a href="https://web.archive.org/web/20230818151015/https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.1974.tb03058.x">Wayback record</a> [2023-08-18] of the PDF of the publisher's version; the promise is on pp.452–453, "the firm promises to pay a total of B dollars to the bondholders on the specified calendar date T", "in the event this payment is not met, the bondholders immediately take over the company"; the same formula as a call is on p.454, "This isomorphic price relationship between levered equity of the firm and a call option") / Gray, Merton &amp; Bodie (2006) "A New Framework for Analyzing and Managing Macrofinancial Risks of an Economy", NBER Working Paper 12637 (<a href="https://www.nber.org/papers/w12637.pdf">PDF at NBER</a>; a company's debt is on p.12, "The debt of the corporate sector can be described as default-free debt combined with a short of a put option on corporate assets"; a company's balance sheet is in Figure 1 on p.5, "Debt (default-free value minus put option)", "Equity (call option on corporate assets)") / Cunningham (1992) "<a href="http://c2.com/doc/oopsla92.html">The WyCash Portfolio Management System</a>", OOPSLA '92 Experience Report (checked in the full text on the author's site; "Shipping first time code is like going into debt."; the DOI is <a href="https://doi.org/10.1145/157709.157715">10.1145/157709.157715</a>). The gist in the text is Claude's</p>
+</details>
+
+</div></details><details class="sec" id="where-did-the-word-debt-come-from" open><summary><h2 class="sec-h2">Where did the word debt come from?</h2></summary><div class="secbody">
+
+
+<p><a id="db-origin"></a>🚧 Under construction. The history of the words 負債 (<em>fusai</em>, debt), 借方 (<em>karikata</em>, debit) and 貸方 (<em>kashikata</em>, credit) has not yet been looked into in original sources.</p>
+<p>Among the words for lending and borrowing, the history of the English word credit (trust; a loan) can be checked in dictionaries. Credit comes from the Latin crēdere.</p>
+<p>A Latin dictionary of 1879 writes that crēdere was originally a word of business, for lending, and that from there it widened to entrusting, relying on and believing. <strong>Lending and believing stand side by side in one verb.</strong></p>
+<p>The link between the words, however, is not evidence that lending and believing have the same form. Believing in a person does not give rise to a promise of repayment or a due date.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: Skeat, <em>An Etymological Dictionary of the English Language</em>, 3rd edition (Clarendon Press, 1898), entry CREED (<a href="https://archive.org/details/etymologicaldict00skea_1">copy at the Internet Archive</a>; "Lat. credere, to believe", "credit (from Lat. pp. creditus)") / Lewis &amp; Short, <em>A Latin Dictionary</em> (1879), entry crēdo (<a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=credo">edition at Perseus</a>; "Orig. belonging to the lang. of business, to give as a loan, to loan, lend", "to trust to or confide in a person or thing", "crēdĭtum, i, n., a loan"). The gist in the text is Claude's</p>
+</details>
+
+</div></details><details class="sec" id="why-was-the-word-debt-singled-out" open><summary><h2 class="sec-h2">Why was the word debt singled out?</h2></summary><div class="secbody">
+
+
+<p><a id="db-why"></a>🚧 Under construction. What was missing when the word debt came to be needed has not yet been looked into in original sources.</p>
+</div></details><details class="sec" id="fine-details-hidden-behind-debt" open><summary><h2 class="sec-h2">Fine details hidden behind debt</h2></summary><div class="secbody">
+
+
+<p><a id="db-shadow"></a>Beneath the one word debt there are a number of fine dividing points.</p>
+<details class="acc"><summary>A detour — when the person buying stock borrows, and when the company borrows</summary>
+
+<p><a id="db-margin"></a>The physician George Beard, in a book of 1881, also touched on the form of debt. Buying stock by putting up part of the price oneself and borrowing the rest (buying on margin) is worse for the nerves than ordinary gambling, Beard wrote. There are two reasons. An ordinary gambler usually stakes all that they have, whereas a person buying on margin exposes to danger far more than they have. And a person buying stock exposes to danger not only money but also their standing in commercial, social and religious life.</p>
+<p>Compared with a company's debt, both use borrowing, but the borrower differs. In Beard's margin buying, the person buying the stock borrows; in Merton's promise, the company borrows. If the company borrows, the shareholders may lose the money they paid for the stock, but they do not pay in more to cover a shortfall on the due date. The weight of debt seems to change less with whether there is borrowing than with who borrows and who bears the shortfall. This comparison is this page's reading.</p>
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: Beard, <em>American Nervousness: Its Causes and Consequences</em>, Putnam, 1881 (text checked in the <a href="https://archive.org/details/cu31924031269248">copy at the Internet Archive</a> [Cornell University Library]; the two reasons about margin are on p.117, "the gambler risks usually all that he has; while the stock buyer risks very much more than he has", "Secondly. The stock buyer usually has a certain commercial, social, and religious position, which is thrown into the risk"). The bibliographic details of Merton are in the sources of the chapter "How has debt been described until now?" (that the shareholders do not have to pay in the shortfall is on p.453, "otherwise the equity holders would have to pay in additional money"). The gist in the text is Claude's</p>
+</details>
+
+</div></details><details class="sec" id="what-does-it-look-like-when-compared-from-several-sides" open><summary><h2 class="sec-h2">What does it look like when compared from several sides?</h2></summary><div class="secbody">
+
+
+<p><a id="db-facets"></a>This single line seems to be drawn in many "betweens".</p>
+<h3 id="between-the-eyes-of-accounting-and-the-eyes-of-finance"><span class="toc-sec"></span>Between the eyes of accounting and the eyes of finance</h3>
+<p><a id="db-two-eyes"></a><figure class="glow-card reader-figure" data-cd-debt-3d data-zoom data-zoom-title="The balance sheet of accounting, and the same B and E placed on the company value V at the due date, with the profit and loss of shareholders and creditors"><div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;align-items:flex-start"><svg viewBox="0 0 250 270" xmlns="http://www.w3.org/2000/svg" role="img" class="fig-pair-sub" aria-label="The balance sheet of accounting. The left column is assets V, with V = B + E; it writes what was invested in (the uses). In the right column, debt B (the promise to pay back) is above and equity E (the money put in by shareholders) is below; it writes where the money was gathered from. An arrow for raising funds comes in from the right, and an arrow for investing goes out to the left."><defs><marker id="cd-acc-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><g font-size="11" fill="var(--ink)"><text x="125" y="14" text-anchor="middle" font-weight="bold">Accounting: money raised, invested</text><text x="60" y="34" text-anchor="middle" fill="var(--mid)">Left: uses</text><text x="140" y="34" text-anchor="middle" fill="var(--mid)">Right: sources</text><rect x="20" y="42" width="80" height="180" fill="none" stroke="var(--ink)" stroke-width="1.2"/><rect x="100" y="42" width="80" height="120" fill="var(--navy)" fill-opacity="0.18" stroke="var(--navy)" stroke-width="1.2"/><rect x="100" y="162" width="80" height="60" fill="var(--coral)" fill-opacity="0.25" stroke="var(--coral)" stroke-width="1.2"/><text x="60" y="80" text-anchor="middle">V = assets</text><text x="60" y="95" text-anchor="middle">= B + E</text><text x="140" y="80" text-anchor="middle">B = debt</text><text x="140" y="96" text-anchor="middle" fill="var(--mid)">promise to pay</text><text x="140" y="110" text-anchor="middle" fill="var(--mid)">(+ interest)</text><text x="140" y="186" text-anchor="middle">E = equity</text><text x="140" y="202" text-anchor="middle" fill="var(--mid)">money put in by</text><text x="140" y="215" text-anchor="middle" fill="var(--mid)">shareholders</text><line x1="240" y1="132" x2="186" y2="132" stroke="var(--mid)" stroke-width="1.4" marker-end="url(#cd-acc-arrow)"/><text x="214" y="124" text-anchor="middle" fill="var(--mid)">raised</text><line x1="96" y1="150" x2="30" y2="150" stroke="var(--mid)" stroke-width="1.4" marker-end="url(#cd-acc-arrow)"/><text x="62" y="142" text-anchor="middle" fill="var(--mid)">invested</text><text x="125" y="244" text-anchor="middle">Debt looks like an amount stacked</text><text x="125" y="259" text-anchor="middle">on the right, to pay back some day</text></g></svg><svg viewBox="0 0 360 420" xmlns="http://www.w3.org/2000/svg" role="img" class="fig-pair-main" aria-label="The figure of the view of finance. The horizontal axis is the company value at the due date, V = assets = B + E. At the top, along the horizontal axis, is a band in which 0 to B is debt B (principal and interest) and B to B + E is equity E. The band below it is the assets at the time of borrowing, V = B + E; V at the due date may become less or more than that. A vertical dotted line stands where V = B. Below are two lines of profit and loss. The upper line is the shareholders, in the shape of buying a call option: where V is smaller than B it is flat at the height of having lost the money put in, E, and does not go lower (limited liability); when V passes B it rises by the amount above, and it is open upward. The lower line is the creditors, in the shape of selling a put option: where V is smaller than B they lose the amount that falls short, and if V is 0 they lose all of B; when V passes B it is flat at a limited gain such as interest."><defs><marker id="cd-fin-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker><marker id="cd-fin-arrow-co" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--coral)" stroke-width="1.6"/></marker><marker id="cd-fin-arrow-nv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--navy)" stroke-width="1.6"/></marker></defs><g font-size="11" fill="var(--ink)"><text x="190" y="14" text-anchor="middle" font-weight="bold">Finance: the balance sheet laid over V at the due date</text><rect x="60" y="26" width="110" height="30" fill="var(--navy)" fill-opacity="0.18" stroke="var(--navy)" stroke-width="1.2"/><rect x="170" y="26" width="44" height="30" fill="var(--coral)" fill-opacity="0.25" stroke="var(--coral)" stroke-width="1.2"/><text x="115" y="45" text-anchor="middle">B = principal + interest</text><text x="192" y="38" text-anchor="middle">E =</text><text x="192" y="51" text-anchor="middle">equity</text><rect x="60" y="56" width="154" height="26" fill="none" stroke="var(--ink)" stroke-width="1.2"/><text x="137" y="73" text-anchor="middle">When borrowed, V = B + E</text><rect x="214" y="56" width="108" height="26" fill="none" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><text x="268" y="73" text-anchor="middle" fill="var(--mid)">if it grows →</text><text x="190" y="98" text-anchor="middle" fill="var(--mid)">V at the due date may be less, or more</text><line x1="170" y1="104" x2="170" y2="236" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><line x1="170" y1="272" x2="170" y2="382" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><rect x="170" y="106" width="132" height="96" fill="var(--coral)" fill-opacity="0.12" stroke="var(--coral)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="60" y1="170" x2="312" y2="170" stroke="var(--mid)" stroke-width="0.8" stroke-dasharray="2 3"/><text x="54" y="174" text-anchor="end" fill="var(--mid)">0</text><polyline points="60,202 170,202 302,106" fill="none" stroke="var(--coral)" stroke-width="2.6" marker-end="url(#cd-fin-arrow-co)"/><text x="64" y="120" fill="var(--coral)">Shareholders</text><text x="64" y="134" fill="var(--coral)">= buying a call</text><text x="236" y="120" text-anchor="middle">Gain: open upward</text><text x="176" y="218">Loss: at most E (money put in)</text><text x="176" y="232">Limited liability</text><text x="115" y="248" text-anchor="middle">V &lt; B</text><text x="236" y="248" text-anchor="middle">B &lt; V</text><text x="170" y="266" text-anchor="middle" fill="var(--mid)">At the due date, B is paid first; E is the rest</text><rect x="60" y="292" width="110" height="80" fill="var(--navy)" fill-opacity="0.12" stroke="var(--navy)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="60" y1="292" x2="312" y2="292" stroke="var(--mid)" stroke-width="0.8" stroke-dasharray="2 3"/><text x="54" y="296" text-anchor="end" fill="var(--mid)">0</text><polyline points="60,372 170,292 302,292" fill="none" stroke="var(--navy)" stroke-width="2.6" marker-end="url(#cd-fin-arrow-nv)"/><text x="176" y="284" fill="var(--navy)">Creditors = selling a put</text><text x="176" y="310">Gain: limited (interest etc.)</text><text x="62" y="388">Loss: at most B (not recovered)</text><line x1="26" y1="372" x2="26" y2="110" stroke="var(--mid)" stroke-width="1.2" marker-end="url(#cd-fin-arrow)"/><text x="14" y="236" text-anchor="middle">gain</text><text x="14" y="250" text-anchor="middle">loss</text><line x1="60" y1="410" x2="322" y2="410" stroke="var(--mid)" stroke-width="1.2" marker-end="url(#cd-fin-arrow)"/><text x="181" y="404" text-anchor="middle">V = company value at the due date = assets = B + E</text></g></svg></div><figcaption>The balance sheet of accounting, and the same B and E placed on the company value V at the due date, with the profit and loss of shareholders and creditors. The sizes are made up to show the shape. To make the shape easier to see, interest is not included in the height of the lines, and the amount borrowed and the amount paid back on the due date are taken to be the same B. E is the equity at the time of borrowing (the difference between assets and debt), which in this example is the money the shareholders put in</figcaption></figure></p>
+<p>The figure is placed here in order to reset, for a moment, the image of debt in which the side of paying back comes up first. It lets one see at once the good side and the bad side, that is, who gains when things go well and who takes the loss when there is a shortfall.</p>
+<p>The upper line in the finance figure is the profit and loss of the shareholders. The part that opens upward is the side of leverage, and the place where the loss stops at the money put in, E, is the floor. The lower line is the profit and loss of the people who lent (the creditors): their gain is limited to the interest, and they take the loss for the shortfall. <strong>This page reads the eyes of accounting as overlapping the lower line, and the eyes of finance as overlapping the whole that combines the two lines.</strong></p>
+<details class="acc"><summary>More — reading the figure from the top</summary>
+
+<p>In the view of finance, the B and E of the balance sheet of accounting are placed on the horizontal axis of V, the assets at the due date. At the due date, B is first paid to the creditors, and the rest becomes the shareholders' share. This is why the profit and loss of the shareholders and of the creditors can be drawn on the same horizontal axis.</p>
+<p>The band at the very top is the right-hand side of the balance sheet (debt B and equity E) laid on its side, along the horizontal axis of the company value V at the due date. Leaving out interest, the assets at the time of borrowing are B + E. V at the due date grows if the business goes well and shrinks if it does not.</p>
+<p>The vertical dotted line is where V equals B. Because the order of payment is fixed, the shape of the two parties' profit and loss changes depending on which side of the dotted line V falls.</p>
+<p>The upper line is the shareholders' profit and loss. It draws the shareholders' share minus the money E they first put in. If V falls below B, their share is zero, and the loss stops at E and does not go lower (limited liability). If V goes above B, it rises by the amount above, and becomes a gain from the point where V passes B + E. In finance this shape is called buying a call option.</p>
+<p>The lower line is the creditors' profit and loss. Even if V goes above B, they receive only up to B (principal and interest), and their gain is limited to the interest. Because interest is left out of the figure, this part is drawn flat at height 0. If V falls below B, they lose the amount by which it falls short, and if V is zero they recover none of B. This shape is called selling a put option.</p>
+<p>Adding to the number example in the chapter on the definition that the money E the shareholders first put in was 40, it goes like this. If the assets at the due date are 150, 100 goes to the creditors and 50 to the shareholders; the shareholders put in 40 and get back 50, a gain of 10. If 100, then 100 goes to the creditors and 0 to the shareholders, and the shareholders lose 40. If 80, then 80 goes to the creditors and 0 to the shareholders, and 20 is lacking. The missing 20 becomes the creditors' loss, and the shareholders pay nothing more.</p>
+</details>
+
+<details class="acc"><summary>More — comparing with the formulas in the originals</summary>
+
+<p>Merton showed that the shareholders' share at the due date, Max[0, V − B] (V is the company value at the due date), is the same formula as a call option (the right to buy at a fixed price). The same share is the sum of V − B and Max[0, B − V]. V − B is the form of holding the company and bearing the duty to pay back B, and Max[0, B − V] is the same as the payoff of having bought a put option (the right to sell at a fixed price). The later paper of which Merton was one of the authors writes of debt as debt with no danger of default minus a put, and of the lending side as the side that sold this put. Reading the borrowing side as the buyer of the put is arithmetic from this formula, and is this page's reading.</p>
+<p>The way out, by which one can hand over the company and be done if things go wrong, is not free either. Merton writes that the shareholders' share in a company that has borrowed is at least as risky as the whole company, and calls the amount by which the yield the lending side gets if paid as promised exceeds the yield without risk (R(τ) − r) a risk premium. This page reads this premium as the price of the floor, that is, the price of the way out.</p>
+</details>
+
+<h3 id="between-certainty-and-uncertainty"><span class="toc-sec"></span>Between certainty and uncertainty</h3>
+<p><a id="db-certainty"></a>In the number example, the lender takes the certain side, with 100 as its ceiling, and the shareholders take the uncertain side, which grows as the value ahead grows. <strong>Debt can be seen as a line that says where to cut the uncertainty and to whom to hand it.</strong> The lender's certainty, however, is not complete either. If the value ahead is 80, the lender too can receive only 80.</p>
+<h3 id="between-now-and-ahead"><span class="toc-sec"></span>Between now and ahead</h3>
+<p><a id="db-now-later"></a>Debt is turning value ahead that does not yet exist into money now, and using it. <strong>Between moving ahead and the burden coming into view, there is a gap in time.</strong></p>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="Until the due date one moves on without paying back; whether to pay or hand over is settled at the single point of the due date"><svg viewBox="0 0 360 262" xmlns="http://www.w3.org/2000/svg" role="img" class="fig-compact" aria-label="A figure with time on the horizontal axis and the company value V on the vertical axis. There is a horizontal dotted line at the height of the promised amount B. From now to the due date T is a colored band, the time of putting off repayment and moving ahead with leverage. During this time the company value goes up and down bit by bit. There is a vertical line at the due date T, where the settlement comes all at once. Two paths start from the same place: one ends above B at the due date, paying back and keeping the rest; the other ends below B, handing over the whole company."><defs><marker id="cd-time-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><rect x="40" y="30" width="190" height="180" fill="var(--navy)" fill-opacity="0.08"/><g fill="none" stroke="var(--mid)" stroke-width="1"><line x1="40" y1="210" x2="350" y2="210" marker-end="url(#cd-time-arrow)"/><line x1="40" y1="210" x2="40" y2="22" marker-end="url(#cd-time-arrow)"/></g><line x1="40" y1="130" x2="236" y2="130" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><line x1="230" y1="30" x2="230" y2="210" stroke="var(--ink)" stroke-width="2"/><polyline points="40,112 60,104 78,116 96,96 114,104 132,86 150,98 168,80 186,90 204,72 218,78 230,66" fill="none" stroke="var(--coral)" stroke-width="2.4"/><polyline points="40,112 58,122 76,110 94,128 112,120 130,142 148,134 166,156 184,148 202,170 216,164 230,182" fill="none" stroke="var(--navy)" stroke-width="2.4"/><circle cx="230" cy="66" r="4" fill="var(--coral)"/><circle cx="230" cy="182" r="4" fill="var(--navy)"/><g font-size="12" fill="var(--mid)"><text x="44" y="20">Company value V</text><text x="34" y="134" text-anchor="end">B</text><text x="348" y="226" text-anchor="end">time</text><text x="40" y="226" text-anchor="middle">now</text><text x="230" y="226" text-anchor="middle">due date T</text></g><g font-size="12" fill="var(--ink)"><text x="135" y="46" text-anchor="middle">Repayment is put off while</text><text x="135" y="60" text-anchor="middle">moving ahead with leverage</text><text x="135" y="200" text-anchor="middle" fill="var(--mid)">The value moves bit by bit</text><text x="238" y="46">Settled all at once</text><text x="240" y="70" fill="var(--coral)">If above: pay back</text><text x="240" y="84" fill="var(--coral)">and keep the rest</text><text x="240" y="178" fill="var(--navy)">If below: hand over</text><text x="240" y="192" fill="var(--navy)">the whole company</text></g><g font-size="11.5" fill="var(--mid)"><text x="16" y="250">The paths are made up, to show the shape</text></g></svg><figcaption>Until the due date one moves on without paying back; whether to pay or hand over is settled at the single point of the due date</figcaption></figure>
+
+<p>Until the due date, one moves on with repayment put off, and the company's value moves bit by bit. If, as in this example, there is no promise to pay along the way, the settlement comes all at once, at the single point of the due date.</p>
+<p>Technical debt and comprehension debt do not have a fixed day for paying back. What this page wants to borrow here is that there can be a gap in time between moving ahead and the burden coming into view.</p>
+<h3 id="between-what-one-bears-oneself-and-what-others-bear"><span class="toc-sec"></span>Between what one bears oneself and what others bear</h3>
+<p><a id="db-self-other"></a>In the number example, when the value ahead is 80, the lender bears the missing 20. The shareholders may lose the money they put in, but they do not pay the shortfall as well. <strong>The line of debt is also a line that says how far one bears things oneself and from where others bear them.</strong></p>
+<h3 id="if-the-shareholder-and-the-lender-are-the-same-person"><span class="toc-sec"></span>If the shareholder and the lender are the same person</h3>
+<p><a id="db-future-self"></a>So far, the shareholders and the creditors have been different people. The shareholders' loss stops at E (limited liability), and the part that falls short is taken by other people, the creditors.</p>
+<p><a id="db-same"></a>If one and the same person held all the shares and had also lent the company all the money it borrowed, the two lines would come together and become one. This is because the shareholders' share Max[0, V − B] and the creditors' share min[V, B] add up to V, whatever V is.</p>
+<p>In terms of profit and loss, leaving out interest, it is V − (B + E), a slanting line with no bend. This addition is arithmetic from the two lines in the figure.</p>
+<p>Coming together does not mean that the debt disappears. <strong>Because there is no other person to take on the loss, everything, both what has grown and what has shrunk, comes back to that person.</strong> If one asks who bears it, the answer becomes oneself.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: The bibliographic details of Merton, and of the later paper of which Merton was one of the authors, are in the sources of the chapter "How has debt been described until now?". The places drawn on in this chapter are as follows. <a href="https://doi.org/10.1111/j.1540-6261.1974.tb03058.x">Merton (1974)</a>: the creditors' share at the due date, min[V, B], and the passage on whether to pay or hand over the company are on pp.452–453. That the shareholders' share Max[0, V − B] is the same as the formula for a call option is on p.454, "(10) and (11) are identical to the equations for a European call option on a non-dividend-paying common stock where firm value … corresponds to stock price and B corresponds to the exercise price". The riskiness is on p.463, "the equity of a levered firm must always be at least as risky as the firm". The premium for risk is on p.454, "It seems reasonable to call R(τ) − r a risk premium" (τ is the time left until the due date). Dividing it into a put, and reading the premium as the price of the floor, are this page's reading / <a href="https://www.nber.org/papers/w12637.pdf">Gray, Merton &amp; Bodie (2006)</a>: the view that derives the shares of debt and equity from assets is on p.3, "the values of liabilities are derived from assets", "Default happens when assets cannot service debt payments"; p.12, "The debt of the corporate sector can be described as default-free debt combined with a short of a put option on corporate assets"; and Figure 4, "Debt (=Default-free value of debt minus implicit put option)", "Equity (Implicit call option)". The gist in the text is Claude's</p>
+</details>
+
+</div></details><details class="sec" id="applied-to-the-five-stages-of-creation" open><summary><h2 class="sec-h2">Applied to the five stages of creation</h2></summary><div class="secbody">
+
+
+<p>Applying it is on hold. Whether debt can be seen as one process rising up from a field has not yet been judged.</p>
+</div></details><details class="sec" id="what-does-debt-refer-to-within-project-design" open><summary><h2 class="sec-h2">What does debt refer to within project design?</h2></summary><div class="secbody">
+
+
+<p><a id="db-site"></a>This site has been following the driving source of projects. If debt is leverage, one can ask why people go so far as to take on debt in order to move ahead. <strong>This question is one side of the question of what moves a project.</strong> The reader "<a href="comprehension-debt-en.html#cd-why">Will AI Settle the Comprehension Debt Built Up over Time?</a>" follows this question as a matter of comprehension debt and the growth of the mind.</p>
+<p>Debt is one of what this site calls concepts in between: concepts that stand among several things and connect them while keeping their distinctions. At present it is placed between accounting and finance (see: <a href="knowledge-map-en.html">Contents: Concepts in Between</a>).</p>
+</div></details><details class="sec" id="how-might-it-be-received-depending-on-the-stage" open><summary><h2 class="sec-h2">How might it be received depending on the stage?</h2></summary><div class="secbody">
+
+
+<p><a id="db-stages"></a>The word debt, too, may sound like borrowed money to pay back, or like leverage for moving ahead, depending on the stage of development of the person who receives it.</p>
+<p>That the same word is received differently depending on the receiver's stage of development is the basic hypothesis that the reader pages on this site place. The features of each stage as a whole are in "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>".</p>
+<p>Here that hypothesis is tried on the word debt. The table below lines up in pairs, one row per stage, the statements in the original source on which the inference was based (main anxieties and fears) and, inferred from them, which side of the word debt seems likely to be seen first. The order of the stages is not a ranking of better and worse (see: <a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>The stages are not a ranking of better and worse</a>).</p>
+<div id="db-stages-table" data-peek-title="How &quot;debt&quot; is received">
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis (Cook-Greuter) (short headings and pages)</th>
+<th>How debt may be received (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">Self-protective</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Anxiety and fear: Being destroyed or enslaved (p.27)</td>
+<td data-label="How debt may be received (inference)">Borrowing may be felt as being held in the other party's grip. If one borrows, it is as a means of gaining what is right in front of one</td>
+</tr>
+<tr>
+<td data-label="Stage">Conformist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Anxiety and fear: Having no place in the group, or being driven out; Not being approved of by people who matter (p.34)</td>
+<td data-label="How debt may be received (inference)">It may be received first by its negative side, with not paying back felt as falling out of the group</td>
+</tr>
+<tr>
+<td data-label="Stage">Expert</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Anxiety and fear: Losing what makes one special; Losing certainty (p.40)</td>
+<td data-label="How debt may be received (inference)">Debt may look like a flaw in the rightness of one's own skill, an error to be fixed</td>
+</tr>
+<tr>
+<td data-label="Stage">Achiever</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Anxiety and fear: Guilt at having fallen short of one’s ideals (p.50)</td>
+<td data-label="How debt may be received (inference)">Its positive side may be seen first, as leverage for reaching a goal. At the same time, out of fear of losing control, one may try to bind it with a repayment plan</td>
+</tr>
+<tr>
+<td data-label="Stage">Pluralist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Anxiety and fear: Pulled back into the Achiever’s competition (p.58)</td>
+<td data-label="How debt may be received (inference)">It may be seen as a relationship, a question of who takes it on and who pays, from both the borrowing side and the lending side</td>
+</tr>
+<tr>
+<td data-label="Stage">Strategist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Anxiety and fear: Falling short of one’s potential; Being unable to live by universal principles; Losing courage (p.72)</td>
+<td data-label="How debt may be received (inference)">It may be seen as a form in which one chooses which debts to take on and how much, holding both the side of paying back and the side of moving ahead</td>
+</tr>
+<tr>
+<td data-label="Stage">Construct-aware / Ego-aware</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Time: Time and the ego, too, are constructs (p.73). Anxiety and fear: Being understood by almost no one (p.85)</td>
+<td data-label="How debt may be received (inference)">The very word debt may be seen as a word people made, whose name was handed over from the analogy of borrowed money</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — about the table of How "debt" is received</summary>
+
+<p>The basis column lines up, in short form, the anxieties and fears Cook-Greuter (2013) wrote for each stage. The Construct-aware row also includes the statement that one notices that even purposes and time were made by people. The inference column is Claude's inference, from the basis in the same row, of which side of the word debt seems likely to be seen first. Cook-Greuter writes of anxiety and fear under different headings depending on the stage: “main anxiety”, “depression”, “fear”. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74).</p>
+<p>The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either.</p>
+</details>
+
+</div>
+
+<p>When the inferences in the table are lined up, the word debt seems, at every stage, to touch what one does not want to lose at that time. Being abandoned, losing certainty, losing control, not fulfilling one's potential: these are the fears. For people at any stage, debt may be a word that reaches some part of their own fear. This reading is Claude's conjecture.</p>
+<p>How people seem likely to deal with the gap itself, when they notice that they do not fully understand what they are using, is placed separately in the table in "<a href="comprehension-debt-term-en.html#cdt-gap-stages">What Is Comprehension Debt?</a>".</p>
+<h3 id="what-pain-is-being-unable-to-pay-back-received-as-stage-by-stage">What pain is being unable to pay back received as, stage by stage?</h3>
+<p><a id="db-shame"></a>Being unable to pay back is sometimes received not only as interest and collection but also as a feeling of shame or guilt. That tie remains inside words too.</p>
+<p>The German word Schuld means both debt and guilt (blame). The philosopher Friedrich Nietzsche, in the second essay of <em>On the Genealogy of Morality</em> of 1887, wrote that Schuld (guilt), a central concept of morality, came out of the very material concept Schulden (debts) (§4).</p>
+<p>Nietzsche goes on to write that in old arrangements the creditor was allowed to look down on a debtor who could not pay as someone beneath the creditor, and to mistreat them (§5). It is a view in which being unable to pay back was also to be placed on the side that is looked down on.</p>
+<p>Whether that pain comes as shame or as guilt may also differ by stage. Cook-Greuter writes about shame and guilt, too, stage by stage.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Cook-Greuter's statements</th>
+<th>Applied to debt (this page's reading)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">Conformist</td>
+<td data-label="Cook-Greuter&#x27;s statements">Shame is a common response to breaking the rules and to undesired consequences of one's actions (p.32). The shame and embarrassment when "shoulds" are not fulfilled can be crushing (p.34)</td>
+<td data-label="Applied to debt (this page&#x27;s reading)">Being unable to pay back comes as shame before one's group</td>
+</tr>
+<tr>
+<td data-label="Stage">Achiever</td>
+<td data-label="Cook-Greuter&#x27;s statements">They may feel guilt even for consequences that were unintentional or unavoidable (p.48). Depression most often comes in the form of guilt for not having fulfilled their goals and ideals (p.50)</td>
+<td data-label="Applied to debt (this page&#x27;s reading)">Being unable to pay back comes as guilt toward one's own goals</td>
+</tr>
+</tbody>
+</table></div>
+<p>That the one word Schuld says debt and guilt together also looks like the form in which one of these ways of receiving has remained inside a word. This overlaying is this page's reading.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: <a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Cook-Greuter (2013)</a> "Nine Levels of Increasing Embrace in Ego Development" (checked in the text; the table is from pp.27, 34, 40, 50, 58, 72, 73, 85; the passages on shame and guilt are on p.32, "Shame is a common response to transgressions and for undesired consequences of one's actions"; p.34, "The sense of "shoulds" and "oughts" and sense of shame and embarrassment if those shoulds are not fulfilled can be crushing"; p.48, "They now may feel guilt for consequences of actions even when these were unintentional or unavoidable"; p.50, "Conscientious persons most often suffer depression in the form of guilt for not having fulfilled their goals and ideals"; page numbers are those printed in the paper) / Nietzsche, <em>Zur Genealogie der Moral. Eine Streitschrift</em>, 2nd edition (Leipzig: C. G. Naumann, 1892; first edition 1887), second essay (text checked in the <a href="https://archive.org/details/zurgenealogieder00niet">copy at the Internet Archive</a> [a book of the University of North Carolina Library]). §4, "jener moralische Hauptbegriff „Schuld" seine Herkunft aus dem sehr materiellen Begriff „Schulden" genommen hat"; §5, "ein Wesen als ein „Untersich" verachten und misshandeln zu dürfen". The English translation is Samuel's <em>The Genealogy of Morals</em> (T. N. Foulis, 1913; <a href="https://www.gutenberg.org/ebooks/52319">Project Gutenberg #52319</a>, text checked in the copy at the mirror <a href="https://gutenberg.pglaf.org/5/2/3/1/52319/52319-0.txt">gutenberg.pglaf.org</a>), where a translator's note says ""schuld" means both debt and guilt". The gist in the text is Claude's</p>
+</details>
+
+</div></details><details class="sec" id="how-far-is-it-fact-and-from-where-is-it-analogy" open><summary><h2 class="sec-h2">How far is it fact, and from where is it analogy?</h2></summary><div class="secbody">
+
+
+<p><a id="db-metaphor"></a>Debt in accounting and finance is a duty fixed by contract or law (in accounting it also includes what is close to a legal duty). In borrowing like that of the number example, who receives what and who takes the loss are decided by the terms of the contract. The shares in the number example, too, can be calculated from that promise.</p>
+<p>Technical debt, comprehension debt and debt that remains in the mind are names that borrowed this promise as an analogy. Cunningham, too, writes that shipping first-time code is "like" going into debt. <strong>The lenders when one takes on comprehension debt (one's own future selves, and the people who rely on one) are not lenders under a contract.</strong></p>
+</div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+
+
+<ul>
+<li>In the analogies of technical debt and comprehension debt, who corresponds to the shareholders' side (the people who take what is above the line and hold the side of leverage)?</li>
+<li>Besides between accounting and finance, among what other things does the concept of debt stand?</li>
+<li>How is the rule of double-entry bookkeeping, by which one transaction is written on both the debit side and the credit side, written in the originals (such as Pacioli's book of 1494)?</li>
+</ul>
+<p><a id="db-views"></a>Next are pjdhiro's views (translated by Claude). They have not yet been checked against original sources, so they are placed here and not in the main text.</p>
+<ul>
+<li>In accounting, debt tends to be seen through a negative image, as borrowed money to be paid back some day, but in finance it is also leverage. The places where the word debt comes up may also be sources of value.</li>
+<li>Debt in accounting and in finance is easy to understand when read as a contrast between a conservative view that prepares for uncertainty from the side of loans that are never paid back, and a view of it as a creative arrangement of society that draws out a company's value by dividing up who takes on the loss.</li>
+<li>Debt raises the danger, so it is a cause of fear and also an expression of desire.</li>
+<li>Profit can be produced by quietly making customers or society carry the loss. No judgment of good or bad is made about this form.</li>
+<li>Is debt not a matter of the mind in the first place? Contracts, money and knowledge are seen as its expressions.</li>
+<li>The driving source that makes one want to move ahead even at the cost of taking on debt may be something that cannot be stopped, like Falling (see: <a href="falling-en.html">What Is Falling?</a>) (as a conjecture).</li>
+</ul>
+</div></details><details class="sec" id="related" open><summary><h2 class="sec-h2">Related</h2></summary><div class="secbody">
+
+
+<ul>
+<li><a href="comprehension-debt-en.html">Will AI Settle the Comprehension Debt Built Up over Time?</a>: a reader that applies the shape of debt to comprehension debt. To whom does the burden go, and why do people take on debt?</li>
+<li><a href="comprehension-debt-term-en.html">What Is Comprehension Debt?</a>: the definition and history of the term comprehension debt</li>
+<li><a href="shape-of-debt-en.html">What Is the Shape of Debt?</a>: borrows the promise called debt as an analogy and looks at what becomes of a gap that was put off</li>
+<li><a href="debt-shapes-en.html">Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt</a>: applies the shape of debt to technical debt, management and organizational debt, ego development, comprehension debt and the innovator's dilemma, and lines them up in tables with the same columns</li>
+<li><a href="knowledge-map-en.html">Contents: Concepts in Between</a>: a place for gathering this site's important concepts and thinking while sorting them</li>
+</ul>
+</div></details><details class="sec" id="about-this-page"><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+<p>pjdhiro decided to make debt an independent page as a concept separate from comprehension debt, to place debt between accounting and finance as a concept in between, and to put in the main text only what can be checked in original sources, with pjdhiro's views placed in the held questions. The title is provisional. The provisional definition and the number example were put together by Claude from Merton's promise. The figure of accounting and finance, the passage on the same person, the detour on margin buying and the history of credit were moved from the reader "Will AI Settle the Comprehension Debt Built Up over Time?". Only originals whose text could be read were used.</p>
+</div></details><details class="sec" id="sources"><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+<p>They are in the "Sources" folds of each chapter.</p>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="This series"><p class="reader-trail__row"><span class="reader-trail__label">This series</span><a class="reader-trail__up" href="shelf-org-en.html">Contents: Management Studies and Finance</a><a class="reader-trail__prev" rel="prev" href="influences-en.html">← Previous：Theories and Books That Influenced pjdhiro</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="comprehension-debt-en.html">Will AI Settle the Comprehension Debt Built Up over Time?</a> ・
+                <a href="comprehension-debt-term-en.html">What Is Comprehension Debt?</a> ・
+                <a href="knowledge-map-en.html">Contents: Concepts in Between</a> ・
+                <a href="debt.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script src="../src/cd-debt-figure.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

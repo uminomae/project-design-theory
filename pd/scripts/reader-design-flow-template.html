@@ -9,6 +9,7 @@
     node scripts/build-design-flow-static.mjs が src/content/design-flow.json から入れる。手で書かない
   - 共有画像 assets/ogp/design-flow.png も同じスクリプト（--ogp）で作る
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 design-flow-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <html lang="ja">
 <head>
@@ -35,6 +36,8 @@
     <meta name="robots" content="noindex">
     <title>プロジェクトデザインのフローの目次 — 自分から、作業を通って環境へ出る流れ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/design-flow.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/design-flow.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/design-flow-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="プロジェクトデザイン論のサイトの全体を、一枚の流れの図にまとめたページ。自分（頭・心・身体）から、作業（現状を分析する・構想する・設計する・実行する）を通って、環境へ出る。上に駆動源があり、駆動源が Love の場合が Love駆動開発。図の緑のラベルは、サイトのページへのリンク。">
     <meta property="og:title" content="プロジェクトデザインのフローの目次 — 自分から、作業を通って環境へ出る流れ">
@@ -95,6 +98,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="design-flow.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="design-flow-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="webgl-container" aria-hidden="true"></div>

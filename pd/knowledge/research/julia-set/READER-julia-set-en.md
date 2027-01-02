@@ -1,6 +1,6 @@
 ---
 title: "What Is the Julia Set?"
-status: English edition of READER-julia-set.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-julia-set.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -47,7 +47,9 @@ date: 2026-12-29
 
 **The Julia set is the set of points around which, however closely one looks, the behavior is wild when a formula is iterated. If the formula is a polynomial of degree 2 or more, such as <code>z → z² + c</code>, it is the boundary of the set of points that do not go off to infinity under iteration (the filled Julia set).**
 
-The exact definition in the lecture notes uses the term normal family. A family of mappings is normal if, from every infinite sequence of mappings in it, one can pick out a subsequence that converges (locally uniformly) to a limit. If the sequence of iterated mappings forms a normal family around a point, that point belongs to the Fatou set. If it does not, the point belongs to the Julia set (p.3-1). The lecture notes, prefacing it with "Roughly speaking", put this in other words: whether the behavior around the point is tame or wild (p.3-1). The word wild on this page is taken from there; the Japanese original uses Claude's translation of it.
+The exact definition in the lecture notes uses the term normal family. A family of mappings is normal if, from every infinite sequence of mappings in it, one can pick out a subsequence that converges (locally uniformly) to a limit. If the sequence of iterated mappings forms a normal family around a point, that point belongs to the Fatou set. If it does not, the point belongs to the Julia set (p.3-1).
+
+The lecture notes, prefacing it with "Roughly speaking", put this in other words: whether the behavior around the point is tame or wild (p.3-1). The word wild on this page is taken from there; the Japanese original uses Claude's translation of it.
 
 ## How has the Julia set been described until now?
 
@@ -55,7 +57,9 @@ The exact definition in the lecture notes uses the term normal family. A family 
 
 <a id="js-sayings"></a>This chapter looks at how the Julia set has been described through examples, figures, and the plane for choosing <code>c</code>. The simplest example is when <code>c</code> is 0, that is, the formula that only squares. Points inside the circle of radius 1 approach 0 under iteration. Points outside it go off to infinity. The circle of radius 1 between them is the Julia set (Milnor's lecture notes, p.3-1).
 
-When the formula changes, the shape changes. Figure 1 of the lecture notes lines up a single closed curve, scattered dust, and a branching, tree-like shape (pp.3-2–3-3). In a Julia set, the shape around a point that is not a critical point corresponds, by a way of mapping that preserves angles (a conformal mapping), to the shape around the point it is sent to by the formula. The lecture notes call this self-similarity (p.3-4).
+When the formula changes, the shape changes. Figure 1 of the lecture notes lines up a single closed curve, scattered dust, and a branching, tree-like shape (pp.3-2–3-3).
+
+In a Julia set, the shape around a point that is not a critical point corresponds, by a way of mapping that preserves angles (a conformal mapping), to the shape around the point it is sent to by the formula. The lecture notes call this self-similarity (p.3-4).
 
 The set on the plane for choosing <code>c</code> (the parameter plane) is the Mandelbrot set. A Julia set is a shape on the plane of <code>z</code>, and the Mandelbrot set is a shape on the plane of <code>c</code>. The Mandelbrot set is the set of <code>c</code> for which the filled Julia set contains 0, and this is the same as the set of <code>c</code> for which the filled Julia set is in one connected piece (Appendix F, p.F-1).
 
@@ -67,7 +71,9 @@ That the shape of the Mandelbrot set also appears in the parameter planes of oth
 
 <!--OPEN-->
 
-<a id="js-origin"></a>The name comes from the mathematician Gaston Julia. Except for one very simple case studied by Cayley, nothing was known about how the iteration of formulas behaves over the whole plane until 1906, when Pierre Fatou showed a startling example. After the First World War, Fatou and Julia studied it in depth. The lecture notes write that the most fundamental contributions were those of Fatou himself. Julia received the grand prize of the Paris Academy of Sciences in 1918 for this work (Milnor's lecture notes, p.3-1).
+<a id="js-origin"></a>The name comes from the mathematician Gaston Julia. Except for one very simple case studied by Cayley, nothing was known about how the iteration of formulas behaves over the whole plane until 1906, when Pierre Fatou showed a startling example. After the First World War, Fatou and Julia studied it in depth.
+
+The lecture notes write that the most fundamental contributions were those of Fatou himself. Julia received the grand prize of the Paris Academy of Sciences in 1918 for this work (Milnor's lecture notes, p.3-1).
 
 The lecture notes write that the choice of which of the two sets to name after Julia and which after Fatou is rather arbitrary. The name Julia set is firmly established, but the Fatou set is also called by other names, such as the stable set (p.3-1).
 
@@ -81,7 +87,9 @@ The name Mandelbrot set was given by Douady and Hubbard in their work of 1982 (A
 
 In Fatou's example of 1906, almost every point approaches 0 under iteration, and yet the exceptional points formed a Cantor set and stayed away from 0. The lecture notes write that this example aroused great interest (p.3-1).
 
-After the First World War, Fatou and Julia studied this behavior of the whole in depth (p.3-1). After giving this history, the lecture notes define things by dividing the points of the plane (the Riemann sphere, with the point at infinity added) into two kinds, points where the behavior is tame and points where it is wild (p.3-1). With a name for the set of wild points, it may be that the whole of the iteration can be studied as the shape of that set. In the case of polynomials, the set of wild points corresponds to the boundary of the set of points that do not go off to infinity under iteration.
+After the First World War, Fatou and Julia studied this behavior of the whole in depth (p.3-1). After giving this history, the lecture notes define things by dividing the points of the plane (the Riemann sphere, with the point at infinity added) into two kinds, points where the behavior is tame and points where it is wild (p.3-1).
+
+With a name for the set of wild points, it may be that the whole of the iteration can be studied as the shape of that set. In the case of polynomials, the set of wild points corresponds to the boundary of the set of points that do not go off to infinity under iteration.
 
 <details><summary>Note — on the reason for the name</summary>
 
@@ -102,7 +110,12 @@ That having a name may make it possible to study the whole of the iteration as a
 - **Small copies are scattered over the places where the behavior changes suddenly.** In a family that lines up fractional formulas (rational functions) by one number, places such as those where, however closely one looks, the number of attracting periodic orbits does not become constant are called the bifurcation locus (McMullen, p.1). The bifurcation locus, unless it is empty, contains copies of the boundary of the Mandelbrot set of some degree d (the one for the formula that adds <code>c</code> to the d-th power of <code>z</code>), copies whose distortion can be made as small as one likes (Theorems 1.1 and 4.3). However close to whichever point of the bifurcation locus one looks, there are small copies (Corollary 1.2). The bifurcation locus does not contain a single open disc of the plane. Even so, unless it is empty, the degree to which it spreads (its Hausdorff dimension) is 2, the same as the plane (p.1; Corollary 1.6). Inside the Mandelbrot set itself, too, small grains resembling the main body are scattered (Douady and Hubbard, p.289).
 - **A Julia set also appears at the border in a model of phase transitions.** There is a model called the Potts model on a hierarchical lattice, in which grains are placed on a special lattice. Each grain takes one of q states (Peitgen and Richter, p.112). When this lattice is looked at again one level more coarsely, the number <code>x</code>, which corresponds to temperature, changes to its next value by a fractional formula (p.115). <code>x</code> is considered with its range widened to the complex numbers (p.114). This one step of looking at the lattice again is the two-to-one formula <code>((x + q − 1)/(x − 1))²</code> iterated twice (p.124; that it is two-to-one can be confirmed by calculation). When the step of looking at the lattice again is iterated, some values approach 1 and some approach ∞. 1 is the point that corresponds to the hot phase, and ∞ the point that corresponds to the cold phase (p.124). The boundary shared by the two regions is the Julia set (p.116). That the two regions correspond directly to the two phases is written as a conjecture (p.116). When q is 4, this boundary is a single closed curve, and it crosses the axis of positive real numbers at exactly one point, which is the point of the phase transition (p.129). In the parameter plane where q is moved as a complex number, shapes that look like copies of the Mandelbrot set can also be seen, but that they are copies is written as a conjecture (p.120 and p.124). The way the lattice is made is far from real materials, and Peitgen and Richter themselves caution that its meaning as physics is doubtful (p.111 and p.112). The connection between this model and Julia sets was shown in a paper by Derrida, De Seze and Itzykson (1983). The three derived that the set of (complex) values of <code>x</code> that make a formula called the partition function 0 becomes this Julia set in the limit where the lattice is made infinitely large (Derrida et al., p.562 and p.563). Peitgen and Richter place the same thing as a conjecture, and make it a question for which q it holds (p.116 and p.117). Derrida et al. also write that, on ordinary lattices, it is quite possible that this shape does not remain (p.560).
 
-There are four limits to the fourth and fifth points. First, the copies are not congruent but distorted. The degree d of McMullen's copies is not necessarily 2; in a generic family, d is 2 (McMullen, Corollary 4.4). Second, McMullen's theorem is about families of fractional formulas lined up holomorphically over the unit disc, and if the bifurcation locus is empty there are no copies. In algebraic families, bifurcation occurs except in trivial families and a very limited set of exceptional families (Theorems 1.1 and 1.9, Corollary 1.10). Third, even in a family that lines up mappings that behave like quadratic polynomials, there are cases where the set on the parameter plane (the parameters for which the filled Julia set is in one connected piece) is empty, and cases where it takes a shape that covers the Mandelbrot set many times over. When that set is compact, it becomes a single copy (homeomorphic) when the degree with respect to the parameter is 1 (Douady and Hubbard, p.328). Fourth, Douady and Hubbard write that this way of appearing is very general, and then say that copies appear "often" (p.292).
+There are four limits to the fourth and fifth points.
+
+- First, the copies are not congruent but distorted. The degree d of McMullen's copies is not necessarily 2; in a generic family, d is 2 (McMullen, Corollary 4.4).
+- Second, McMullen's theorem is about families of fractional formulas lined up holomorphically over the unit disc, and if the bifurcation locus is empty there are no copies. In algebraic families, bifurcation occurs except in trivial families and a very limited set of exceptional families (Theorems 1.1 and 1.9, Corollary 1.10).
+- Third, even in a family that lines up mappings that behave like quadratic polynomials, there are cases where the set on the parameter plane (the parameters for which the filled Julia set is in one connected piece) is empty, and cases where it takes a shape that covers the Mandelbrot set many times over. When that set is compact, it becomes a single copy (homeomorphic) when the degree with respect to the parameter is 1 (Douady and Hubbard, p.328).
+- Fourth, Douady and Hubbard write that this way of appearing is very general, and then say that copies appear "often" (p.292).
 
 <details><summary>More — why copies appear in the parameter plane of Newton's method</summary>
 
@@ -137,15 +150,17 @@ Even when <code>c</code> is added, it does not change that two are sent to one. 
 <a id="js-in-site"></a>This site draws on the Julia set in the following places.
 
 - [The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html): a page that reads an entrepreneur's path in terms of the iteration of the formula <code>z → z² + c</code>
-- [An entrepreneur's path and the Julia set formula](julia-potential-hs.html) (in Japanese): the same reading, put into a form that can be read with high school mathematics
-- [Contents: The Complex Plane](complex-plane.html) (in Japanese): it places the Julia set third among seventeen mathematical topics that involve complex numbers
+- [An entrepreneur's path and the Julia set formula](julia-potential-hs-en.html): the same reading, put into a form that can be read with high school mathematics
+- [Contents: The Complex Plane](complex-plane-en.html): it places the Julia set third among seventeen mathematical topics that involve complex numbers
 - [Current State Analysis Framework for Creation](creation-framework-en.html): as one of the analogies, it is applied to the five words
 
 ## How might it be received, depending on the stage of development?
 
 <!--OPEN-->
 
-🚧 Under construction
+It can be inferred that the term Julia set may be received in different directions depending on the stage of development of the mind. The same phrase, "It is like a Julia set", can sound like words meant to confuse, like a mathematical term that should be used correctly, or like a metaphor for seeing where things divide. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:julia-set-en-->
 
 ## Held questions
 
@@ -153,7 +168,7 @@ Even when <code>c</code> is added, it does not change that two are sent to one. 
 
 - In the parameter plane of what kind of family does a single copy of the Mandelbrot set appear? The original source writes "often", but how wide is that?
 
-## How this page was made
+## About this page
 
 Claude read and checked, in the text itself, chapter 3, chapter 17 and Appendix F of J. Milnor's lecture notes "Dynamics in One Complex Variable" (v1 on arXiv); the introduction, chapter 1, chapter 4 and section 1 of chapter 6 of the paper by A. Douady and J. H. Hubbard (1985); chapters 1 and 4 of the paper by C. T. McMullen (2000); the text of the paper by B. Derrida, L. De Seze and C. Itzykson (1983); and the relevant pages of the survey by H.-O. Peitgen and P. H. Richter (1985). The page numbers for McMullen are those of the preprint on the author's site. The title and chapters of the video were checked against the video's information on YouTube. The content of the video is not used as a source for the text of this page. How the Julia set is used within this site was compiled by Claude from the public pages. The defining sentences are Claude's proposal and are waiting for pjdhiro's judgment.
 

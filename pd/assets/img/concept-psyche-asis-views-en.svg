@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 710" width="880" height="710" role="img" aria-labelledby="t d">
 <title id="t">The five views of the method, placed on the skeleton of the design flow</title>
-<desc id="d">Inside the Self frame, vertical bands stand to the right of the head-heart-body circles for input, processing and output. 1 initialize covers input to processing, 4 split into factors covers processing, and 3 match and 5 look at the dynamics cover processing to output. 2 merge sits on the input arrow at the border between the Self and the environment, where the other person is. A thick arrow runs from the bands to Analyze in the work box. A dashed line around Envision to Execute is marked Responses (related links): responses apply to the work, before the output.</desc>
+<desc id="d">Inside the Self frame, vertical bands stand to the right of the head-heart-body circles for input, processing and output. 1 initialize covers input to processing, 4 split into factors covers processing, and 3 match and 5 look at the dynamics cover processing to output. 2 merge sits on the input arrow at the border between the Self and the environment, where the other person is. A thick arrow runs from the bands to Analyze in the work box. A dashed line around Conceive to Execute is marked Responses (related links): responses apply to the work, before the output.</desc>
 <style>text{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif}</style>
 <rect width="880" height="710" fill="#ffffff"/>
 <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c9692c"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#b0367a"/></marker></defs>
@@ -82,7 +82,7 @@
 <text x="208" y="278" font-size="10" fill="#1f2937" text-anchor="end" opacity="0.85">Information processing</text>
 <text x="650" y="551" font-size="11" fill="#1f2937" text-anchor="middle" font-weight="700">Work</text>
 <text x="650" y="338" font-size="11" fill="#1f2937" text-anchor="middle" font-weight="700">Analyze</text>
-<text x="650" y="392" font-size="11" fill="#1f2937" text-anchor="middle" font-weight="700">Envision</text>
+<text x="650" y="392" font-size="11" fill="#1f2937" text-anchor="middle" font-weight="700">Conceive</text>
 <text x="650" y="446" font-size="11" fill="#1f2937" text-anchor="middle" font-weight="700">Design</text>
 <text x="650" y="500" font-size="11" fill="#1f2937" text-anchor="middle" font-weight="700">Execute</text>
 <text x="658" y="523" font-size="9" fill="#1f2937" text-anchor="middle" opacity="0.85">Nesting: the flow</text>
@@ -96,8 +96,8 @@
 <text x="761" y="478" font-size="9" fill="#1f2937" text-anchor="middle" opacity="0.85">Outputs</text>
 <text x="761" y="490" font-size="9" fill="#1f2937" text-anchor="middle" opacity="0.85">Outcomes</text>
 <text x="650" y="580" font-size="9" fill="#1f2937" text-anchor="middle">Adaptation (management, PMBOK)</text>
-<text x="828" y="64" font-size="9" fill="#1f2937" text-anchor="middle" font-weight="700">External /</text>
-<text x="828" y="75" font-size="9" fill="#1f2937" text-anchor="middle" font-weight="700">environment</text>
+<text x="828" y="64" font-size="8" fill="#1f2937" text-anchor="middle" font-weight="700">External /</text>
+<text x="828" y="74" font-size="8" fill="#1f2937" text-anchor="middle" font-weight="700">environment</text>
 <text x="792" y="624" font-size="10" fill="#1f2937" text-anchor="end" opacity="0.85">The whole (system)</text>
 <text x="54" y="678" font-size="12" fill="#1f2937">Circles and boxes = Being / state / resource</text>
 <text x="374" y="678" font-size="12" fill="#1f2937">Arrows = Doing / behavior / change</text>

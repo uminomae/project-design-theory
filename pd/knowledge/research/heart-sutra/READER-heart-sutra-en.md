@@ -1,6 +1,6 @@
 ---
 title: "What Is the Heart Sutra?"
-status: English edition of READER-heart-sutra.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-heart-sutra.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -103,7 +103,9 @@ The sutra begins: when the bodhisattva Avalokiteśvara was practicing the deep p
 
 <a id="hs-shiki"></a>Calling out to 舎利子 (Śāriputra, the disciple of Śākyamuni whose name is also written 舎利弗), the sutra goes on: form does not differ from emptiness, and emptiness does not differ from form; form is emptiness, and emptiness is form. Sensation, perception, volition and consciousness, it says, are the same.
 
-Form points to what exists as a thing, such as visible shapes and sounds. Emptiness has been read as form having no fixed content, not as there being nothing (<a href="#hs-sayings">What has been said of the Heart Sutra?</a>). The phrase says that there is no emptiness apart from form, and no form apart from emptiness. The place where this phrase is seen as not two (nonduality) is in the concept page “[What Is Funi (Nonduality)](nondual.html#nd-shingyo)” (in Japanese).
+Form points to what exists as a thing, such as visible shapes and sounds. Emptiness has been read as form having no fixed content, not as there being nothing (<a href="#hs-sayings">What has been said of the Heart Sutra?</a>).
+
+The phrase says that there is no emptiness apart from form, and no form apart from emptiness. The place where this phrase is seen as not two (nonduality) is in the concept page “[What Is Funi (Nonduality)?](nondual-en.html#nd-shingyo)”.
 
 ### The pairs are negated one by one
 
@@ -115,7 +117,7 @@ Claude's conjecture: this form, which negates one by one the pairs of arising an
 
 Because there is nothing to attain, the bodhisattva, relying on prajñāpāramitā, has no hindrance in the mind; because there is no hindrance, there is no fear; and leaving upside-down delusions behind, the bodhisattva reaches nirvāṇa to the full, the sutra says. The buddhas of past, present and future, it continues, have also attained the highest awakening through this.
 
-What the sutra speaks of here is 「恐怖」 (fear). On this site, fear and anxiety are treated as separate emotions (the concept page “[What Is Anxiety](anxiety.html)”, in Japanese). The sutra's “there is no fear” is not read as the same as there being no anxiety.
+What the sutra speaks of here is 「恐怖」 (fear). On this site, fear and anxiety are treated as separate emotions (the concept page “[What Is Anxiety](anxiety-en.html)”). The sutra's “there is no fear” is not read as the same as there being no anxiety.
 
 ### It ends with a mantra
 
@@ -134,7 +136,9 @@ At the end, the sutra says that prajñāpāramitā is a mantra of great wonder, 
 
 <a id="hs-origin"></a>The Sanskrit title is Prajñāpāramitāhṛdayasūtra. In the title of the Chinese translation, 「般若波羅蜜多」 are characters that copy the sound of prajñāpāramitā, 「心」 (heart) corresponds to hṛdaya, and 「経」 to sūtra. The Japanese name *Hannya shingyō* (般若心経) is a shortened form of this title.
 
-The sutra has a short text and a long text. The short text has only the part read above. The long text places before it an introduction (序分) that begins “Thus have I heard”, and after it a conclusion (流通分) saying that those who listened received it with joy. About seven Chinese translations remain. Besides Xuanzang's, the Taishō canon contains 『摩訶般若波羅蜜大明呪経』, held to be Kumārajīva's translation, and five translations of the long text.
+The sutra has a short text and a long text. The short text has only the part read above.
+
+The long text places before it an introduction (序分) that begins “Thus have I heard”, and after it a conclusion (流通分) saying that those who listened received it with joy. About seven Chinese translations remain. Besides Xuanzang's, the Taishō canon contains 『摩訶般若波羅蜜大明呪経』, held to be Kumārajīva's translation, and five translations of the long text.
 
 In China, Korea and Japan, the short text in Xuanzang's translation has been at the center of chanting, copying and commentary. A palm-leaf manuscript (貝葉) with the short text in Sanskrit was handed down at the temple Hōryūji.
 
@@ -175,7 +179,9 @@ Harada writes that scholars agree on one point: the short text came first, and t
 
 <a id="hs-research"></a>One of the major debates in modern research is about the sutra's history.
 
-In 1992 Jan Nattier put forward the theory that the Heart Sutra was made in China by joining a passage of the Large Prajñāpāramitā in Chinese with a mantra, and that the Sanskrit text was translated from that Chinese (the content of the theory follows the summaries in the three papers below). Attwood takes up this theory and argues that the unnatural places in the wording of the Sanskrit text fit what the theory leads one to expect.
+In 1992 Jan Nattier put forward the theory that the Heart Sutra was made in China by joining a passage of the Large Prajñāpāramitā in Chinese with a mantra, and that the Sanskrit text was translated from that Chinese (the content of the theory follows the summaries in the three papers below).
+
+Attwood takes up this theory and argues that the unnatural places in the wording of the Sanskrit text fit what the theory leads one to expect.
 
 Against this, Kōsei Ishii argues that the form of the Sanskrit phrases cannot be explained as a translation back from Chinese, and concludes that Nattier's theory does not hold as a proof. Kengo Harimoto compares the central part of the Sanskrit Heart Sutra with two Chinese translations of the Large Prajñāpāramitā older than Kumārajīva's, and concludes that the Sanskrit Heart Sutra cannot be called a translation from Chinese.
 
@@ -233,10 +239,10 @@ The phrases of negation (「不生不滅・不垢不淨・不增不減」, neith
 
 <a id="hs-in-site"></a>On this site, the Heart Sutra is touched on in the following places. The last one does not touch on the Heart Sutra, but is connected with it through shikan.
 
-- [What Is Funi (Nonduality)](nondual.html#nd-shingyo) (in Japanese): where form and emptiness are seen as not two
+- [What Is Funi (Nonduality)?](nondual-en.html#nd-shingyo): where form and emptiness are seen as not two
 - [Love-Driven Development: Seen from five viewpoints](ldd-viewpoints-en.html#ldd-zen): in the chapter on the viewpoint of Zen, as one of the words cited
 - [A Year of Making the App Called Me Readable](love-trajectory-en.html#ldd-shingyo): in “From emotion processing to what is not two”, as a clue by which the yardsticks of good and bad come off
-- [What Is Shikan (Stopping and Seeing)](shikan.html) (in Japanese): where the opening of the sutra, in which Avalokiteśvara sees the five aggregates by the light of wisdom, overlaps with the practice of contemplation
+- [What Is Shikan (Stopping and Seeing)?](shikan-en.html): where the opening of the sutra, in which Avalokiteśvara sees the five aggregates by the light of wisdom, overlaps with the practice of contemplation
 - [People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html#pa-zero): where the mind of the one who looks is brought by shikan to a calm baseline state (through shikan)
 
 In the chapter on the viewpoint of Zen in Love-Driven Development, pjdhiro sees the closeness of this sutra and this theory as follows.
@@ -264,7 +270,7 @@ In the chapter on the viewpoint of Zen in Love-Driven Development, pjdhiro sees 
 - What way of saying it would convey emptiness without its being mistaken for there being nothing?
 - How far does the sutra's form of “affirming neither side of the pair” overlap with this site's view of not two (nonduality), and where does it differ?
 
-## How this page was made
+## About this page
 
 The explanations of the Heart Sutra had been scattered between the passage on form and emptiness in What Is Funi (Nonduality) and the chapter on the viewpoint of Zen and the background passage in Love-Driven Development. They were gathered into this one page (2026-12-12). In the original places, about one sentence and a link to this page remain.
 

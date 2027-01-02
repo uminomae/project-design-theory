@@ -5,7 +5,7 @@
 <div class="reader-lead glow-card" id="st-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の見方を Claude がまとめ、人が何で世界を切り取っているのかを、二つの信号から解説しています。</p>
 <p>問い：人は、何で世界を切り取っているのでしょうか。</p>
-<p>今のところの答え：生き延びられるか（生存）と、つながっていられるか（信頼）の二つの値を見込んで、切り取っているのかもしれません。</p>
+<p>今のところの答え：意識に上る信号には、生き延びることにかかわるもの（生存）と、人とつながっていることにかかわるもの（信頼）の二種があり、いつも混ざって出るのかもしれません。人は、この二つの信号から、何を大事なものとして拾うかを選んでいる、という見方です。</p>
 <p>骨格：受け取る側が切り取り方を決めることから始め、二つの入り込み合い、記号に乗りきらない値、体の内側から湧く信号、役立て方、まだ分からないことへ進みます。</p>
 </div>
 
@@ -16,7 +16,7 @@
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>人は、目や耳で受け取ったものの中から、何を大事なものとして拾うかを選んでいます。pjdhiro は、その選び方に、生存と信頼の二つの向きがあると見ています。</p><!--出どころ:発言 2026-11-05-->
 <p>二つは分けて書くと見やすくなりますが、切り離されてはいません。一つの気持ちの中で、取り違えられ、入り込み合っています。</p>
-<p>研究の側には、この二つとちょうど同じ線で分けたものは見当たりませんでした。二つの値は、確かめる対象として置いています。</p>
+<p>研究の側には、この二つとちょうど同じ線で分けたものは見当たりませんでした。二種の信号があるという見方は、確かめる対象として置いています。</p>
 </div>
 
 <!--UML:class 生存と信頼の信号-->
@@ -34,9 +34,9 @@
 
 | 項目 | 中身 |
 |---|---|
-| このページの定義 | 人が、生き延びられるか（生存）と、つながっていられるか（信頼）の二つの値を見込んで、世界を切り取っているのかもしれない、という見立てで使う呼び名です |
+| このページの定義 | 意識に上る信号には、生き延びることにかかわるもの（生存）と、人とつながっていることにかかわるもの（信頼）の二種があり、いつも混ざって出るのかもしれない、という仮説で使う呼び名です |
 | このページの視点 | 切り取られたものの側でなく、受け取る側を見ます |
-| 固さ | pjdhiro の見立てです。「生存と信頼の信号」は便宜上の呼び名です |
+| 固さ | pjdhiro の仮説です。「生存と信頼の信号」は便宜上の呼び名です |
 
 </div>
 
@@ -47,7 +47,7 @@
 <!--CP:definition-->
 <!--OPEN-->
 
-<a id="st-definition"></a>**生存と信頼の信号は、人が世界を切り取るときに見込んでいるのかもしれない、生き延びられるか（生存）と、つながっていられるか（信頼）の二つの値を指す、便宜上の呼び名です。**
+<a id="st-definition"></a>**生存と信頼の信号は、意識に上る信号には、生き延びることにかかわるもの（生存）と、人とつながっていることにかかわるもの（信頼）の二種があり、いつも混ざって出るのかもしれない、という仮説で使う、便宜上の呼び名です。**
 
 信号という語の広い意味は、「[信号とは](signal.html)」にあります。
 
@@ -69,13 +69,17 @@ pjdhiro は、精神分析や発達心理学、神経伝達物質、神経経済
 
 <details><summary>詳しく — なぜ、生存とは別に信頼を置くのか</summary>
 
-生存の信号は、脅威・安全・地位・資源にかかわります。信頼の信号は、愛着・所属・信頼・間主観性にかかわります。間主観性は、人と人のあいだで、経験や意味が分かち合われることを指す言葉です。このページは、意識が人と人の関係の中でどう立ち上がるかも問うています。
+生存の信号は、物質的な生命維持にかかわります。体の危険や空腹のように、医学でいえば、精神の外の領域に当たるものです。pjdhiro は、これを、意識のゲートに届く信号と仮に置いています。「[心と身体の間の仮説](consciousness-hypothesis.html#ch-rise)」の図では、体や外からの信号のうち、ゲートを通ったものが意識に上ります。<!--出どころ:発言 2027-01-02-->
 
-間主観性の側では、二人のやり取りを身体の次元で書く研究があります。やり取りは、どちらか一人には帰せられない型を生む、と書かれます（Fuchs と De Jaegher 2009 年、Froese と Fuchs 2012 年）。理論と模型の段で、読み方には批判もあります。近年は、やり取りする二人の脳や体の活動がそろうことを測る研究が増えました。そろうことがやり取りの経験をなしているのか、同じものを見聞きした副産物なのかは、決着していません（Czeszumski ら 2022 年、Holroyd 2022 年）。
+<a id="st-after-gate"></a>届いた信号が、どのような力動で心を動かすのかは、まだ整理されていません。このページでは、心理的防衛機制とは分けて書いておきます。ただし、[心理的防衛機制](defense-mechanisms.html)は、意識に上る前に働くことが多いものです。ゲートの前と後で、きれいに分けられるわけではありません。意識と無意識の境も、曖昧なままです。逃走・闘争・凍結と、心理的な防衛とを分ける見方は、「[心理的安全性とは](psychological-safety.html#爬虫類の語はどこに出てくるか)」にもあります。
+
+信頼の信号は、愛着・所属・信頼・間主観性にかかわります。間主観性は、人と人のあいだで、経験や意味が分かち合われることを指す言葉です。このページは、意識が人と人の関係の中でどう立ち上がるかも問うています。
+
+間主観性の側では、二人のやり取りを身体の次元で書く研究があります。やり取りは、どちらか一人に帰せられるとは限らない意味や型を生む、と書かれます（Fuchs と De Jaegher 2009 年、Froese と Fuchs 2012 年）。理論と模型の段で、読み方には批判もあります。近年は、協力の課題をする二人の脳の活動がそろうことを測った研究が、まとめて見直されています（Czeszumski ら 2022 年）。脳がそろうことがやり取りを進める働きを持つのか、同じものを見聞きし、同じように動いた副産物なのかは、決着していません（Holroyd 2022 年）。
 
 「生存と信頼の信号」は、便宜上の呼び名です。pjdhiro は、厳密には、闘争と逃避の生存の信号と、信頼と嫌悪のような快・不快の精神的な信号ではないか、と見ています。
 
-研究の側には、この二つとちょうど同じ線で分けたものは見当たりませんでした。近いものはあります。体の自己を守る動機と並べて、人からの評価や地位という、人との間での自分を守る系を置く研究です（Dickerson と Kemeny 2004 年）。この研究は、二つが同じ体の反応を使うとも書いています。
+研究の側には、この二つとちょうど同じ線で分けたものは見当たりませんでした。近いものはあります。体の自己を守る動機と並べて、人からの評価や地位という、人との間での自分を守る系を置く研究です（Dickerson と Kemeny 2004 年）。この研究は、体の安全への脅威でコルチゾールというホルモンが上がりうると述べ、人との間での自分を守る系も同じ反応に支えられている、と提案しています。ただし、人に見られると、コルチゾールだけでなく心拍なども同じように強まったので、一つの系に特有の反応ではないかもしれない、という反論があります（Bosch ら 2009 年）。評価される課題でも、コルチゾールが上がらなかった実験もあります（Craw ら 2021 年）。
 
 嫌悪は、病原体を避けて体を守る働きから始まった、と書く研究があります（Curtis ら 2011 年）。精神的な信号の側に置いたものが、体を守る側から育っている例として読むこともできます。
 
@@ -98,6 +102,12 @@ pjdhiro は、精神分析や発達心理学、神経伝達物質、神経経済
 <strong>pjdhiro の例：</strong>お金を追っていたつもりが、実は、負けると惨めだから、つまり人との間での自分の位置を気にしていた。
 
 お金は、生き延びるための条件に見えます。けれど、本人が追っていると思っていたものと、本当に気にしていたものが、違っていました。
+
+<a id="st-status"></a>地位でも、二つの信号が混ざって出ているように見えます。人に認められたい気持ちにも、お金を生み出すものにも、人を動かす力にも見え、生き延びるための欲求のようにも感じられます。pjdhiro は、ほかの人を利用しようとしている、という括りで見れば、信頼の信号に近いかもしれない、と見ています。<!--出どころ:発言 2027-01-02-->
+
+<a id="st-basis"></a>どちらの信号か、と一つに決める見方ではありません。pjdhiro は、生存と信頼を、直角に交わる二本の基底ベクトル（組み合わせの元になる二つの向き）とする仮説を置いています。二つは同時に出ていて、いつも混ざっています。
+
+ただし、人が状態として捉え、言葉にしているのは、極端なときなのかもしれません。両方が強く出たときは、[葛藤](conflict.html)です。片方が強く出たときは、そのときの行いに、状態を表す言葉が付きます。これは、確かめる前の見立てです。<!--出どころ:発言 2027-01-02-->
 
 <details><summary>詳しく — これまでの「誤適用」という見方</summary>
 
@@ -143,11 +153,17 @@ pjdhiro は、精神分析や発達心理学、神経伝達物質、神経経済
 
 入ってきた実験者は「何をしたの？　どのキーを押したの？」と尋ね、課題は初めからやり直しだと告げます。実験者の振る舞いは、誰に対しても同じです。
 
-それでも、空腹で来た学生は、先に自分の気持ちに目を向ける課題をしていなければ、憎しみのような強い不快をより多く感じ、実験者をより「決めつける人」と評しました（この評し方の結果は、著者たち自身が予備的なものとしています）。先に気持ちに目を向けていた学生では、空腹による差は出ませんでした。
+それでも、食べずに来て空腹だと答えた学生は、先に写真の人の怒りや悲しみについて書く課題をしていなければ、憎しみのような強い不快をより多く感じ、実験者をより「決めつける人」と評しました（この評し方の結果は、著者たち自身が予備的なものとしています）。先に怒りや悲しみについて書いていた学生では、空腹による差は出ませんでした。なお、自分の怒りだけを尋ねた答えには、はっきりした差は出ていません。
 
-家庭の中でも、同じ向きのことが測られています。107 組の夫婦が三週間、毎晩寝る前に血糖を測り、配偶者に見立てた人形に、その日の腹立ちに応じて針を刺すと、血糖の低い夜ほど、刺す針が多くなりました。
+家庭の中でも、同じ向きのことが測られています。107 組の夫婦が三週間、毎晩寝る前に血糖を測り、配偶者に見立てた人形に、その日の腹立ちに応じて針を刺すと、血糖の低い夜ほど、刺す針が多くなりました。この研究は、空腹を感じていたかを尋ねていません。血糖と針の数が一緒に動いたことまでを示しています。
 
 違っていたのは相手でなく体の状態で、苛立ちの出どころの一部は、空腹という体の内側の信号だったようです。体の内側の信号が、誰への何の感じなのかは、その場で読まれ、読み違えられることもあります。
+
+<a id="st-life-events"></a>pjdhiro は、心を、生命に関わるイベント（出来事）の解釈と見ています。人は、物質的な身体に関わるイベントを、心や脳で解釈しています。そのとき、生命に関係しないものも、「恐れ」として処理しているのではないか、という仮説です。愛着も、栄養を取ることと、半分くらいは関連する概念のはずだ、と見ています。<!--出どころ:発言 2027-01-02-->
+
+近い論も、そのままは重ならない結果もあります。ルドゥーは、脅威に応じて体を守る回路の働きと、意識される恐れの感じとを分けます（「[感情は、どう言われてきたか](emotion-history.html#emo-words)」）。ハーロウの実験では、子猿は、乳の出る針金の母でなく、柔らかい布の母にしがみついて過ごしました（「[Love とは](love-history.html#lh-k4)」）。愛着を、栄養だけで説明することは難しそうです。
+
+<a id="st-not-covered"></a>怪我の治癒のように、生命体として自動的に進む働きは、このサイトでは扱っていません。認知とは分けて書いていますが、地続きのものと見ています。体の働きが意識に上ってくる所は、「[人の情報処理の語を、意識とはの地図につなぐ](human-information-processing.html#免疫の働き)」に例があります。<!--出どころ:発言 2027-01-02-->
 
 [「意識とは」](https://uminomae.github.io/project-design-theory/as/)は、作業の枠組み（意識を四つの層に分けて書く見立て）で、信号の出どころを、体が自分の内側の状態を受け取る感覚に置いています。心拍や呼吸、内臓の具合を受け取るこの感覚は、内受容感覚と呼ばれます。
 
@@ -166,7 +182,7 @@ pjdhiro は、精神分析や発達心理学、神経伝達物質、神経経済
 
 体の内側の感覚の多くは、予測でできている、と考える研究があります（Barrett と Simmons 2015 年、Seth 2013 年）。脳は、瞬間ごとに体の状態を先に予測し、体から届いた信号で、その予測を直していきます。この見方では、信号として目立つのは、予測と、受け取ったものとのずれです。
 
-ずれの全部が、意識に上るわけではありません。研究は、予測とのずれが見過ごされることもあると書いています（Barrett と Simmons 2015 年）。「意識とは」の作業の枠組みも、ずれの多くは気づかれないまま吸収され、一部だけが先へ送られる、と置いています。
+ずれの全部が、意識に上るわけではありません。体から届く信号の雑音が増えると、予測とのずれが見過ごされることもある、と書く研究があります（Barrett と Simmons 2015 年。うつの始まりを説明する仮説の中の記述です）。「意識とは」の作業の枠組みも、ずれの多くは気づかれないまま吸収され、一部だけが先へ送られる、と置いています。
 
 体の内側の感覚は、ふつう、快いか不快か、落ち着いているか高ぶっているか、くらいの大まかな感じとして経験される、とも書かれています（Barrett 2017 年）。言葉になる前に、ぼんやりした感じとして届く、ということです。同じ研究は、体の内側の同じ感覚にもいくつもの原因がありえ、脳がそれまでに覚えた概念でその場ごとに感覚を読み分けて情動をつくっている、と考えています（Barrett 2017 年）。章の頭の、空腹の不快さが家族への苛立ちとして感じられる例は、この見方に近いものです。
 
@@ -273,6 +289,8 @@ pjdhiro は、精神分析や発達心理学、神経伝達物質、神経経済
 
 この問いは、神経現象学（体験の記述と、神経の働きの知見を突き合わせる見方）や心理学の研究を材料にして調べています。調べた記録は、「[意識とは](../as/#as-records)」の「調べてきたこと」にあります。
 
+生存と信頼の信号は、意識のゲートの前と後で、どのような力動で心を動かすのでしょうか。心理的防衛機制は、そのどこで働くのでしょうか（[なぜ、生存とは別に信頼を置くのか](#st-after-gate)）。
+
 <details><summary>詳しく — 不確かさと、不安</summary>
 
 不安を、先の脅威が不確かなことへの備えとして捉える研究があります（Grupe と Nitschke 2013 年）。不確かさが生存の信号を鳴らしている、と読むこともできます。
@@ -294,6 +312,8 @@ pjdhiro は、精神分析や発達心理学、神経伝達物質、神経経済
 <details><summary>出典</summary>
 
 - Dickerson, S. S., & Kemeny, M. E. (2004). Acute stressors and cortisol responses: A theoretical integration and synthesis of laboratory research. *Psychological Bulletin*, 130(3), 355–391. [DOI 10.1037/0033-2909.130.3.355](https://doi.org/10.1037/0033-2909.130.3.355)
+- Bosch, J. A., de Geus, E. J. C., Carroll, D., et al. (2009). A general enhancement of autonomic and cortisol responses during social evaluative threat. *Psychosomatic Medicine*, 71(8), 877–885. [DOI 10.1097/PSY.0b013e3181baef05](https://doi.org/10.1097/PSY.0b013e3181baef05)
+- Craw, O. A., Smith, M. A., & Wetherell, M. A. (2021). Manipulating levels of socially evaluative threat and the impact on anticipatory stress reactivity. *Frontiers in Psychology*, 12, 622030. [DOI 10.3389/fpsyg.2021.622030](https://doi.org/10.3389/fpsyg.2021.622030)
 - Fuchs, T., & De Jaegher, H. (2009). Enactive intersubjectivity: Participatory sense-making and mutual incorporation. *Phenomenology and the Cognitive Sciences*, 8(4), 465–486. [DOI 10.1007/s11097-009-9136-4](https://doi.org/10.1007/s11097-009-9136-4)
 - Curtis, V., de Barra, M., & Aunger, R. (2011). Disgust as an adaptive system for disease avoidance behaviour. *Philosophical Transactions of the Royal Society B*, 366(1563), 389–401. [DOI 10.1098/rstb.2010.0117](https://doi.org/10.1098/rstb.2010.0117)
 - Froese, T., & Fuchs, T. (2012). The extended body: a case study in the neurophenomenology of social interaction. *Phenomenology and the Cognitive Sciences*, 11(2), 205–235. [DOI 10.1007/s11097-012-9254-2](https://doi.org/10.1007/s11097-012-9254-2)
@@ -306,7 +326,7 @@ pjdhiro は、精神分析や発達心理学、神経伝達物質、神経経済
 
 <!--REF:神経と情動-->
 
-出典：[Seth (2013)](https://doi.org/10.1016/j.tics.2013.09.007) "Interoceptive inference, emotion, and the embodied self", *Trends in Cognitive Sciences* 17:565（[サセックス大学の機関リポジトリにある誌面の PDF](http://sro.sussex.ac.uk/id/eprint/49586/1/SethInteroceptive.pdf) で本文照合済。内受容感覚の定義（Craig 2002 を引く）と内受容の推論 p.565、予測とのずれで直す箇所 p.566 の Box 1、図 2 p.568）／[MacCormack & Lindquist (2019)](https://doi.org/10.1037/emo0000422) "Feeling hangry? When hunger is conceptualized as emotion", *Emotion* 19(2):301（[著者のサイトに置かれた Online First 版の PDF](https://static1.squarespace.com/static/5b46330c5417fc0e0e8ede63/t/5c9bb953652dea139b99a537/1553709396008/MacCormack%26Lindquist_Emotion_2018.pdf) で本文照合済。Study 3 の方法〔五時間以上の絶食・パソコンの故障を装う場面・実験者の言葉〕と結果〔空腹の操作を確かめられた参加者の主分析で、気持ちに目を向けなかった空腹の組の、強い不快の自己評定の平均が高い。実験者の評し方の結果は予備的とする断り〕。頁は Online First 版のもの）／[Bushman, DeWall, Pond & Hanus (2014)](https://doi.org/10.1073/pnas.1400619111) "Low glucose relates to greater aggression in married couples", *PNAS* 111(17):6254（米国国立医学図書館の PMC にある [PMC4035998](https://pmc.ncbi.nlm.nih.gov/articles/PMC4035998/) で本文照合済。107 組・21 日・夜の血糖と針の数。相関の研究で、著者の結びは低い血糖が一つの要因かもしれない、という控えめなもの）／[Barrett & Simmons (2015)](https://doi.org/10.1038/nrn3950) "Interoceptive predictions in the brain", *Nature Reviews Neuroscience* 16:419（米国国立医学図書館の PMC にある著者稿 [PMC4731102](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/) で本文照合済。誌面の頁番号が無い稿）／[Barrett (2017)](https://doi.org/10.1093/scan/nsw154) "The theory of constructed emotion: an active inference account of interoception and categorization", *Social Cognitive and Affective Neuroscience* 12(1):1–23（[PMC5390700](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/) の全文で本文照合済。概念で感覚を分類して情動をつくる箇所は「The computational architecture of the brain is a conceptual system plus pattern generators」の節、同じ感覚にいくつもの原因がありうる箇所は脚注 14）／[Khalsa ら (2008)](https://doi.org/10.1111/j.1469-8986.2008.00666.x) "Interoceptive awareness in experienced meditators", *Psychophysiology* 45(4):671（米国国立医学図書館の PMC にある著者稿 [PMC2637372](https://pmc.ncbi.nlm.nih.gov/articles/PMC2637372/) で本文照合済。心拍の検出に群の差が無かったことは要旨と結果の節、成績と難しさの自己評価は結果の節）／[Garfinkel ら (2015)](https://doi.org/10.1016/j.biopsycho.2014.11.004) "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", *Biological Psychology* 104:65（[サセックス大学の機関リポジトリにある誌面の PDF](http://sro.sussex.ac.uk/id/eprint/52974/1/Garfinkel_-_KnowingYourOwnHeart.pdf)（CC BY-NC-ND 3.0 の公開）で本文照合済。三つの次元の区別 p.65 の要旨）。
+出典：[Seth (2013)](https://doi.org/10.1016/j.tics.2013.09.007) "Interoceptive inference, emotion, and the embodied self", *Trends in Cognitive Sciences* 17:565（[サセックス大学の機関リポジトリにある誌面の PDF](http://sro.sussex.ac.uk/id/eprint/49586/1/SethInteroceptive.pdf) で本文照合済。内受容感覚の定義（Craig 2002 を引く）と内受容の推論 p.565、予測とのずれで直す箇所 p.566 の Box 1、図 2 p.568）／[MacCormack & Lindquist (2019)](https://doi.org/10.1037/emo0000422) "Feeling hangry? When hunger is conceptualized as emotion", *Emotion* 19(2):301（[著者のサイトに置かれた Online First 版の PDF](https://static1.squarespace.com/static/5b46330c5417fc0e0e8ede63/t/5c9bb953652dea139b99a537/1553709396008/MacCormack%26Lindquist_Emotion_2018.pdf) で本文照合済。Study 3 の方法〔五時間以上の絶食・パソコンの故障を装う場面・実験者の言葉〕と結果〔空腹の操作を確かめられた参加者の主分析で、感情について書かなかった空腹の組の、強い不快の自己評定の平均が高い。実験者の評し方の結果は予備的とする断り〕。頁は Online First 版のもの）／[Bushman, DeWall, Pond & Hanus (2014)](https://doi.org/10.1073/pnas.1400619111) "Low glucose relates to greater aggression in married couples", *PNAS* 111(17):6254（米国国立医学図書館の PMC にある [PMC4035998](https://pmc.ncbi.nlm.nih.gov/articles/PMC4035998/) で本文照合済。107 組・21 日・夜の血糖と針の数。相関の研究で、著者の結びは低い血糖が一つの要因かもしれない、という控えめなもの）／[Barrett & Simmons (2015)](https://doi.org/10.1038/nrn3950) "Interoceptive predictions in the brain", *Nature Reviews Neuroscience* 16:419（米国国立医学図書館の PMC にある著者稿 [PMC4731102](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/) で本文照合済。誌面の頁番号が無い稿）／[Barrett (2017)](https://doi.org/10.1093/scan/nsw154) "The theory of constructed emotion: an active inference account of interoception and categorization", *Social Cognitive and Affective Neuroscience* 12(1):1–23（[PMC5390700](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/) の全文で本文照合済。概念で感覚を分類して情動をつくる箇所は「The computational architecture of the brain is a conceptual system plus pattern generators」の節、同じ感覚にいくつもの原因がありうる箇所は脚注 14）／[Khalsa ら (2008)](https://doi.org/10.1111/j.1469-8986.2008.00666.x) "Interoceptive awareness in experienced meditators", *Psychophysiology* 45(4):671（米国国立医学図書館の PMC にある著者稿 [PMC2637372](https://pmc.ncbi.nlm.nih.gov/articles/PMC2637372/) で本文照合済。心拍の検出に群の差が無かったことは要旨と結果の節、成績と難しさの自己評価は結果の節）／[Garfinkel ら (2015)](https://doi.org/10.1016/j.biopsycho.2014.11.004) "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", *Biological Psychology* 104:65（[サセックス大学の機関リポジトリにある誌面の PDF](http://sro.sussex.ac.uk/id/eprint/52974/1/Garfinkel_-_KnowingYourOwnHeart.pdf)（CC BY-NC-ND 3.0 の公開）で本文照合済。三つの次元の区別 p.65 の要旨）。
 
 </details>
 

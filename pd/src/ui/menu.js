@@ -44,8 +44,11 @@ export function renderSiteMenu({ menuElement, items, knowledgeEntries, translate
             ? knowledgeEntries[item.key].titleKey
             : item.labelKey;
 
+        // 英語の画面では、英語版のあるページへ（行き先は site-data.mjs の hrefEn）
+        const href = (lang === 'en' && item.hrefEn) || item.href;
+
         parts.push(
-            `<a href="${escapeHtml(resolveHref(item.href, siteRoot))}"${className}${dataKnowledge} data-i18n-key="${escapeHtml(labelKey)}">${escapeHtml(translate(labelKey, lang))}</a>`,
+            `<a href="${escapeHtml(resolveHref(href, siteRoot))}"${className}${dataKnowledge} data-i18n-key="${escapeHtml(labelKey)}">${escapeHtml(translate(labelKey, lang))}</a>`,
         );
     }
 

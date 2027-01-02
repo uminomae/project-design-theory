@@ -1,6 +1,6 @@
 ---
 title: "What Is the Shape of Debt?"
-status: English edition of READER-shape-of-debt.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-shape-of-debt.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -85,7 +85,7 @@ The gap here is the distance between what there is now and what is needed. In th
 <tr><td>2015 (<a href="https://steveblank.com/2015/05/19/organizational-debt-is-like-technical-debt-but-worse/">article</a>)</td><td>The entrepreneur Blank gives the name organizational debt to all the compromises about people and culture made to get things done quickly in the start-up days</td></tr>
 </tbody></table></div></div>
 
-How the name was handed on is traced in "[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt.html#名が似ているから同じ形なのか)" (in Japanese).
+How the name was handed on is traced in "[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt-en.html#is-it-the-same-shape-because-the-names-are-similar)".
 
 ## Why was the term the shape of debt needed?
 
@@ -96,7 +96,7 @@ If one relies only on names, there are two things one overlooks.
 - **Things that are not called debt:** on the side of the mind, the past remaining undigested has been called fixation or repression. Even if the course of events is similar, one cannot notice it from the name.
 - **Things whose names are similar but that are not necessarily the same:** technical debt and organizational debt are names given by likening. That the names are similar is not proof that the contents are the same.
 
-So this page sets the names aside and looks at the course of events. The result of actually lining up five gaps is in "[The Shape of Debt Across Code, Management, Mind and Comprehension](debt-shapes-en.html)".
+So this page sets the names aside and looks at the course of events. The result of actually lining up five gaps is in "[Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt](debt-shapes-en.html)".
 
 ## Fine points hidden in the shadow of the shape of debt
 
@@ -121,7 +121,7 @@ Even with the same shape, how things look while the gap is building up differs.
 
 <!--OPEN-->
 
-The page "[What Is Debt?](debt.html)" (in Japanese) defines debt as a promise: the borrower receives money or goods first, and promises to hand over a fixed amount later. The shape of debt borrows this promise as an analogy.
+The page "[What Is Debt?](debt-en.html)" defines debt as a promise: the borrower receives money or goods first, and promises to hand over a fixed amount later. The shape of debt borrows this promise as an analogy.
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th></th><th>Debt (a promise)</th><th>The shape of debt (a course of events)</th></tr></thead><tbody>
 <tr><td>What is gained first</td><td>Money or goods</td><td>Moving ahead</td></tr>
@@ -142,15 +142,19 @@ Applying the stages is on hold. Whether the shape of debt can be seen as one pro
 
 <!--OPEN-->
 
-- [The Shape of Debt Across Code, Management, Mind and Comprehension](debt-shapes-en.html): lines up five gaps in tables with the same columns
-- [Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt.html#cd-shape) (in Japanese): looks at comprehension debt through this shape. pjdhiro's view is also there, in the chapter "[Is the Shape of Debt Everywhere?](comprehension-debt.html#cd-everywhere)" (in Japanese)
+- [Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt](debt-shapes-en.html): lines up five gaps in tables with the same columns
+- [Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt-en.html#cd-shape): looks at comprehension debt through this shape. pjdhiro's view is also there, in the chapter "[Is the Shape of Debt Everywhere?](comprehension-debt-en.html#cd-everywhere)"
 - [Connecting This Site to Design Patterns](site-design-patterns-en.html#sdp-own): gives this page as one of the pages that put a name to something that comes up again and again
 
 ## How might it be received, depending on the stage of development?
 
 <!--OPEN-->
 
-🚧 Under construction. How the word "debt" may be received depending on the stage is in "[What Is Debt?](debt.html#db-stages)" (in Japanese).
+It can be inferred that the term the shape of debt may be received in different directions depending on the stage of development of the mind. The same question, "What was put off until later?", can sound like a voice calling someone to account, like a check for gaps in the work, or like noticing a place that cannot be seen. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:shape-of-debt-en-->
+
+How the word "debt" may be received depending on the stage is in "[What Is Debt?](debt-en.html#db-stages)".
 
 ## Held questions
 
@@ -161,7 +165,7 @@ Applying the stages is on hold. Whether the shape of debt can be seen as one pro
 
 ## About this page
 
-This page was written by Claude at pjdhiro's request (2026-12-24). The shape was drawn from what was seen when five gaps were lined up in "[The Shape of Debt Across Code, Management, Mind and Comprehension](debt-shapes-en.html)". The example of putting two people in one job was written by reading the text of Horowitz's article and putting it together again in Japanese. Dividing the example into six questions, and the way of comparing it with debt as a promise, are this site's reading.
+This page was written by Claude at pjdhiro's request (2026-12-24). The shape was drawn from what was seen when five gaps were lined up in "[Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt](debt-shapes-en.html)". The example of putting two people in one job was written by reading the text of Horowitz's article and putting it together again in Japanese. Dividing the example into six questions, and the way of comparing it with debt as a promise, are this site's reading.
 
 ## Sources
 
@@ -169,4 +173,4 @@ This page was written by Claude at pjdhiro's request (2026-12-24). The shape was
 - Horowitz, B. (2012). [Management Debt](https://a16z.com/management-debt/). a16z.
 - Blank, S. (2015). [Organizational Debt is like Technical debt – but worse](https://steveblank.com/2015/05/19/organizational-debt-is-like-technical-debt-but-worse/). The author's blog.
 
-The sources for how technical debt, comprehension debt and ego development look are in the sources of "[The Shape of Debt Across Code, Management, Mind and Comprehension](debt-shapes-en.html)".
+The sources for how technical debt, comprehension debt and ego development look are in the sources of "[Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt](debt-shapes-en.html)".

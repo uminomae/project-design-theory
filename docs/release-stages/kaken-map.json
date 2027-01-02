@@ -1,6 +1,6 @@
 {
  "counts": {
-  "pages": 461,
+  "pages": 614,
   "mapped_pages": 148,
   "sho": 296,
   "touched": 44,
@@ -8,7 +8,7 @@
   "chu_touched": 19,
   "dai": 13,
   "dai_touched": 8,
-  "unmapped_n": 313
+  "unmapped_n": 466
  },
  "dai": [
   {
@@ -2626,7 +2626,7 @@
   "thinking": "思考とは",
   "thinking-dispositions": "能力とは：思考を動かす構えと体力",
   "thomson-heat-ja": "トムソン「熱」（『ブリタニカ百科事典』第 9 版・1880）を、日本語で読む",
-  "three-and-seven": "なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説（読み物）",
+  "three-and-seven": "なぜ 3 と 7 だけが特別なのか — 可除代数‑組織仮説（読み物）",
   "to-james": "ジェームズに辿り着くまで",
   "via-vulnerability": "脆弱性から、全体を知る",
   "vulnerability": "脆弱性とは",
@@ -2660,6 +2660,6 @@
   "stage-descriptions": "クック＝グロイターの段階の記述",
   "structural-similarity": "構造類似とは",
   "blind-men-elephant": "群盲象を評すとは",
-  "saintification": "聖人化：良い意味だけが残った言葉を集める"
+  "saintification": "聖人化：良い意味だけで使われる言葉を集める"
  }
 }

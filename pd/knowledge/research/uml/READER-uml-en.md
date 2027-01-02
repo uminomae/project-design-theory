@@ -1,6 +1,6 @@
 ---
 title: "What Is UML?"
-status: English edition of READER-uml.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-uml.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -82,7 +82,7 @@ The result of applying the elements and marks of UML to this site is on the foll
 
 <!--OPEN-->
 
-🚧 Under construction
+🚧 Under construction. <a id="uml-five"></a>How UML came about cannot be written yet. The specification writes that three methods became its basis, but it does not write how the three collided and how they came together.
 
 ## What does UML show within this site?
 
@@ -102,7 +102,9 @@ What to do in what order is 🚧 under construction.
 
 <!--OPEN-->
 
-🚧 Under construction
+It can be inferred that the term UML may be received in different directions depending on the stage of development of the mind. The same phrase, "Draw it in UML", can sound like having tiresome rules imposed, like a test of correct notation, or like a request for a rough draft to talk over. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:uml-en-->
 
 ## Held questions
 
@@ -110,7 +112,7 @@ What to do in what order is 🚧 under construction.
 
 🚧 Under construction
 
-## How this page was made
+## About this page
 
 <div><p>The text of the specification was checked with a copy at hand of the PDF of version 2.5.1 issued by OMG (OMG Document Number: formal/2017-12-05). The page numbers are those printed in the specification. The set of standard marks was also checked against the machine-readable version (StandardProfile.xmi). The definitions of each element, the thinking on extension and the standard marks were moved from the adapter "<a href="site-uml-en.html">Connecting This Site to UML</a>", and were checked again sentence by sentence against the text of the PDF on 2026-12-18. Claude is responsible for the text.</p></div>
 

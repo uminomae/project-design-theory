@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 inseparable-abilities-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="読む：今の答えで面を六つに並べると言い、六つの論の章のあと「分けられない面を並べる」でまとめる">
     <title>能力とは：思考・心理・身体知が分けられないところ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/inseparable-abilities.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/inseparable-abilities.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/inseparable-abilities-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="頭の働きを、心や身体から切り離せないと見てきた論は、何を言ってきたのか。暗黙知や現場力は、その中のどこにあるのか（「能力の目次」のモジュールの一つ）。ポランニーの暗黙知（1964 年の講演・1965 年の論文）、ドレイファス兄弟の技能習得の五段階（1980）とアリストテレスの実践知、トンプソンとヴァレラのエナクション（2001）とバーサルーのグラウンデッド認知（2008）、ジェンドリンのフェルトセンスと「辺縁で考える」（1992・2004）、内受容と感情（ガーフィンケルら 2015・セス 2013）、湯浅泰雄の東洋の身体論（1987）を原典で読み、分けられない面を六つに並べる。暗黙知を測る試み（スタンバーグらの米陸軍研究所の報告）、野中の暗黙知と形式知、ものづくり白書の技術と技能の区別を読み、現場力について白書が置いた仮の定義を、暗黙の知と、考えることを動かす構えと体力の二つに分けて照らす。">
@@ -93,6 +96,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="inseparable-abilities.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="inseparable-abilities-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -109,7 +116,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/inseparable-abilities/READER-inseparable-abilities.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>能力とは：思考・心理・身体知が分けられないところ <span class="reader-version" data-reader-version="1.049" title="版。直すたびに 0.001 上がります">ver. 1.049</span></h1>
+                <h1>能力とは：思考・心理・身体知が分けられないところ <span class="reader-version" data-reader-version="1.050" title="版。直すたびに 0.001 上がります">ver. 1.050</span></h1>
                 <p class="reader-subtitle">言葉にできない知・身体で覚える技・感じから考えること</p>
             </header>
             <article class="reader-article prose-block">

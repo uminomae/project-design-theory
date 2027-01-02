@@ -87,7 +87,7 @@ created: 2026-07-16
 | B16 | Carton & Cummings (2013) | Subgroup type and configuration on team performance. *JAP* 98(5), 732–758（PMID 23915429） | △ | RR-005 | abstract/二次 |
 | B17 | Pentland, A. (2012) | The new science of building great teams. *HBR* 90(4), 60–69 | ○ | RR-005, READER | ソシオメトリックバッジ実測。PDF 二次配布で本文確認。READER「センサーバッジ」の出典 |
 | B18 | Faust, K. (2010) | A puzzle concerning triads in social networks. *Social Networks* 32(3), 221–233 | △ | RR-005 | abstract/二次。三つ組分布の9割が密度で説明される（検証物差しの根拠） |
-| B19 | Faust, K. (2007) | Very local structure in social networks. *Sociological Methodology* 37 | △ | RR-005 | 二次（PDF リンクあり・精読記録なし） |
+| B19 | Faust, K. (2007) | Very local structure in social networks. *Sociological Methodology* 37 | △ | RR-005 | 導入（p.212）の「more than 90% of the triadic structure」と結論（pp.242–243）を本文で確認 |
 | B20 | Balkundi & Harrison (2006) | Ties, leaders, and time in teams. *AMJ* 49(1), 49–68 | △ | RR-005 | 二次。内部密度メタ分析・リーダー中心性 |
 | B21 | Simmel, G. (1908) | *Soziologie*（dyad/triad の質的転換・第三者の3役割 mediator/tertius gaudens/divide et impera） | △ | RR-003, RR-013, RR-023, RR-024 | 原典📚未精読・二次（Britannica 等）。RR-013 C3 で3類型 |
 | B22 | Scrum Guide (2017 / 2020) | 開発チーム推奨サイズの推移（3–9人→10 or fewer） | ○ | RR-009, RR-023 | RR-023 で 2020 原文一次確認。RR-009 は folklore 級 |

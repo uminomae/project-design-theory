@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 test-driven-development-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>テスト駆動開発とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/test-driven-development.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/test-driven-development.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/test-driven-development-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="テスト駆動開発という語を定義する概念ページ（工事中）。作る前に置いたテストの結果に導かれて、一つずつ作っていく開発のやり方。そこでいうテストの働きを、ふつうのソフトウェアテストと並べ、テストとテスト駆動開発の種類・言われ方・来歴・似た語・一つのテストの中身・人に任せる所・論の比べ・画面や動画の確かめ方・種類を分ける軸・言えないことを見る。">
@@ -87,6 +90,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="test-driven-development.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="test-driven-development-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

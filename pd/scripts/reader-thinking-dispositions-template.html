@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 thinking-dispositions-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="読む：研究者が何を言い何を測ったかを章で並べ、「並べて見えること」「原典と、読む順」を持つ">
     <title>能力とは：思考を動かす構えと体力 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/thinking-dispositions.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/thinking-dispositions.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/thinking-dispositions-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="考える力があっても、それが働かないことがあるのはなぜか（「能力の目次」のモジュールの一つ）。力を働かせる側の面を原典で並べる：「できる」と「する」は別（デューイ 1910・米国哲学会の批判的思考の専門家の合意 1990・ファシオネ 2000 の技能と気質の弱い相関）、気づくこと・向かうこと・できること（パーキンスほか 1993・2000。調べた課題では、気づきが一番のボトルネックに見える）、頭の良さと別に測れる考える構え（スタノヴィッチとウェスト 1997 の開かれた心で考える構え・カシオッポとペティ 1982 の認知欲求）、続ける構え（ダックワースほか 2007 のやり抜く力・ブラックウェルほか 2007 と、シスクほか 2018 のメタ分析）、疲れ・眠り・追い込まれ（カーネマン 1973 の努力と容量・リムとディンゲス 2010 の睡眠不足・アーンステン 2009 のストレスと前頭前野・ヴィーラーほか 2022・自我消耗の追試 2016）。現場では、気づき・向かう気持ち・続けること・体の状態が同時に効いている、というのがこのページの仮説。">
@@ -88,6 +91,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="thinking-dispositions.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="thinking-dispositions-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

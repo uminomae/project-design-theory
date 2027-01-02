@@ -6,12 +6,13 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 love-history-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  この文書は「Love とは」のページです（工事中）。Love と呼ばれてきたものを、仏教の流れ（渇愛・慈・慈悲）と西洋哲学の流れ（エンペドクレス・プラトン・アリストテレス・ストア派・新約のアガペー・アウグスティヌス・トマス・ダンテ・スピノザ・フーリエ・パース・テイヤール）に沿って歴史の順に並べ、現代の恋愛・ロマンスの定義と心理学の分類（ボウルビィ・ハットフィールド・スタンバーグ）、神経科学の研究を足す。誰が何を Love と呼んだかを、原典の本文を読めた出典だけで並べる。Love や愛と訳されてきた言葉は、原典では別々の語で、何として書かれているかも一つではない。冒頭の概要に、対象（向ける先）の近いものを寄せた表と、部ごとの語の表を置く。終わりの結論に、語ごとの対象（範囲）の表と、原典が自分で立てている区別（種類）の表を置く。
+  この文書は「Love とは」のページです（工事中）。Love と呼ばれてきたものを、仏教の流れ（渇愛・慈・慈悲）と西洋哲学の流れ（エンペドクレス・プラトン・アリストテレス・ストア派・新約のアガペー・アウグスティヌス・トマス・ダンテ・スピノザ・フーリエ・パース・テイヤール）に沿って歴史の順に並べ、現代の恋愛・ロマンスの定義と心理学の分類（ボウルビィ・ハットフィールド・スタンバーグ）、神経科学の研究を足す。誰が何を Love と呼んだかを、原典の本文を読めた出典だけで並べる。Love や愛と訳されてきた言葉は、原典では別々の語で、何として書かれているかも一つではない。冒頭の概要に、対象（向ける先）の近いものを寄せた表と、部ごとの語の表を置く。続く章で、集めた論を「その愛は、何をしているか」で十の種類（求める愛・とらわれる恋・気づかう愛・なじんだ絆・あいだの愛・見いだす愛・ささげる愛・性の引き合い・世界を結ぶ愛・決まりとしての愛）に分ける。終わりの結論に、語ごとの対象（範囲）の表と、原典が自分で立てている区別（種類）の表を置く。
   文責は Claude。
   ============================================================================
 -->
@@ -40,23 +41,25 @@
     <meta name="robots" content="noindex">
     <title>Love とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/love-history.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/love-history.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/love-history-en.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="Love と呼ばれてきたものを、仏教の流れ（渇愛・慈・慈悲）と西洋哲学の流れ（エンペドクレス・プラトン・アリストテレス・ストア派・新約のアガペー・アウグスティヌス・トマス・ダンテ・スピノザ・フーリエ・パース・テイヤール）に沿って歴史の順に並べ、現代の恋愛・ロマンスの定義と心理学の分類（ボウルビィ・ハットフィールド・スタンバーグ）、神経科学の研究を足す。誰が何を Love と呼んだかを、原典の本文を読めた出典だけで並べる。Love や愛と訳されてきた言葉は、原典では別々の語で、何として書かれているかも一つではない。冒頭の概要に、対象（向ける先）の近いものを寄せた表と、部ごとの語の表を置く。終わりの結論に、語ごとの対象（範囲）の表と、原典が自分で立てている区別（種類）の表を置く。">
+    <meta name="description" content="Love と呼ばれてきたものを、仏教の流れ（渇愛・慈・慈悲）と西洋哲学の流れ（エンペドクレス・プラトン・アリストテレス・ストア派・新約のアガペー・アウグスティヌス・トマス・ダンテ・スピノザ・フーリエ・パース・テイヤール）に沿って歴史の順に並べ、現代の恋愛・ロマンスの定義と心理学の分類（ボウルビィ・ハットフィールド・スタンバーグ）、神経科学の研究を足す。誰が何を Love と呼んだかを、原典の本文を読めた出典だけで並べる。Love や愛と訳されてきた言葉は、原典では別々の語で、何として書かれているかも一つではない。冒頭の概要に、対象（向ける先）の近いものを寄せた表と、部ごとの語の表を置く。続く章で、集めた論を「その愛は、何をしているか」で十の種類（求める愛・とらわれる恋・気づかう愛・なじんだ絆・あいだの愛・見いだす愛・ささげる愛・性の引き合い・世界を結ぶ愛・決まりとしての愛）に分ける。終わりの結論に、語ごとの対象（範囲）の表と、原典が自分で立てている区別（種類）の表を置く。">
     <meta property="og:title" content="Love とは">
-    <meta property="og:description" content="Love と呼ばれてきたものを、仏教の流れ（渇愛・慈・慈悲）と西洋哲学の流れ（エンペドクレス・プラトン・アリストテレス・ストア派・新約のアガペー・アウグスティヌス・トマス・ダンテ・スピノザ・フーリエ・パース・テイヤール）に沿って歴史の順に並べ、現代の恋愛・ロマンスの定義と心理学の分類（ボウルビィ・ハットフィールド・スタンバーグ）、神経科学の研究を足す。誰が何を Love と呼んだかを、原典の本文を読めた出典だけで並べる。Love や愛と訳されてきた言葉は、原典では別々の語で、何として書かれているかも一つではない。冒頭の概要に、対象（向ける先）の近いものを寄せた表と、部ごとの語の表を置く。終わりの結論に、語ごとの対象（範囲）の表と、原典が自分で立てている区別（種類）の表を置く。">
+    <meta property="og:description" content="Love と呼ばれてきたものを、仏教の流れ（渇愛・慈・慈悲）と西洋哲学の流れ（エンペドクレス・プラトン・アリストテレス・ストア派・新約のアガペー・アウグスティヌス・トマス・ダンテ・スピノザ・フーリエ・パース・テイヤール）に沿って歴史の順に並べ、現代の恋愛・ロマンスの定義と心理学の分類（ボウルビィ・ハットフィールド・スタンバーグ）、神経科学の研究を足す。誰が何を Love と呼んだかを、原典の本文を読めた出典だけで並べる。Love や愛と訳されてきた言葉は、原典では別々の語で、何として書かれているかも一つではない。冒頭の概要に、対象（向ける先）の近いものを寄せた表と、部ごとの語の表を置く。続く章で、集めた論を「その愛は、何をしているか」で十の種類（求める愛・とらわれる恋・気づかう愛・なじんだ絆・あいだの愛・見いだす愛・ささげる愛・性の引き合い・世界を結ぶ愛・決まりとしての愛）に分ける。終わりの結論に、語ごとの対象（範囲）の表と、原典が自分で立てている区別（種類）の表を置く。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/love-history.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-history.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「Love」のクラスの箱。性質の名は、対象。働きの名は、愛する・愛してしまう">
+    <meta property="og:image:alt" content="「Love」のクラスの箱。性質の名は、対象・欠け。働きの名は、愛する・愛してしまう">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-history.png">
     <meta name="twitter:title" content="Love とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-09">
-    <meta property="article:modified_time" content="2026-12-30">
+    <meta property="article:modified_time" content="2026-12-31">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -88,14 +91,14 @@
         {
           "@type": "Article",
           "headline": "Love とは",
-          "description": "Love と呼ばれてきたものを、仏教の流れ（渇愛・慈・慈悲）と西洋哲学の流れ（エンペドクレス・プラトン・アリストテレス・ストア派・新約のアガペー・アウグスティヌス・トマス・ダンテ・スピノザ・フーリエ・パース・テイヤール）に沿って歴史の順に並べ、現代の恋愛・ロマンスの定義と心理学の分類（ボウルビィ・ハットフィールド・スタンバーグ）、神経科学の研究を足す。誰が何を Love と呼んだかを、原典の本文を読めた出典だけで並べる。Love や愛と訳されてきた言葉は、原典では別々の語で、何として書かれているかも一つではない。冒頭の概要に、対象（向ける先）の近いものを寄せた表と、部ごとの語の表を置く。終わりの結論に、語ごとの対象（範囲）の表と、原典が自分で立てている区別（種類）の表を置く。",
+          "description": "Love と呼ばれてきたものを、仏教の流れ（渇愛・慈・慈悲）と西洋哲学の流れ（エンペドクレス・プラトン・アリストテレス・ストア派・新約のアガペー・アウグスティヌス・トマス・ダンテ・スピノザ・フーリエ・パース・テイヤール）に沿って歴史の順に並べ、現代の恋愛・ロマンスの定義と心理学の分類（ボウルビィ・ハットフィールド・スタンバーグ）、神経科学の研究を足す。誰が何を Love と呼んだかを、原典の本文を読めた出典だけで並べる。Love や愛と訳されてきた言葉は、原典では別々の語で、何として書かれているかも一つではない。冒頭の概要に、対象（向ける先）の近いものを寄せた表と、部ごとの語の表を置く。続く章で、集めた論を「その愛は、何をしているか」で十の種類（求める愛・とらわれる恋・気づかう愛・なじんだ絆・あいだの愛・見いだす愛・ささげる愛・性の引き合い・世界を結ぶ愛・決まりとしての愛）に分ける。終わりの結論に、語ごとの対象（範囲）の表と、原典が自分で立てている区別（種類）の表を置く。",
           "keywords": "愛, Love, エロス, フィリア, アガペー, 慈悲, 渇愛, 仁, プラトン, アリストテレス, アウグスティヌス, トマス・アクィナス, スピノザ, フーリエ, パース, テイヤール・ド・シャルダン, 進化的な愛, 愛の三角理論, 愛着, ロマンティック・ラブ, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/love-history.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/love-history.html",
           "mainEntity": {"@type": "DefinedTerm", "name": "Love", "url": "https://uminomae.github.io/project-design-theory/reader/love-history.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-09",
-          "dateModified": "2026-12-30",
+          "dateModified": "2026-12-31",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "愛"}, {"@type": "Thing", "name": "哲学史"}, {"@type": "Thing", "name": "仏教"}, {"@type": "Thing", "name": "心理学"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -110,23 +113,27 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="love-history.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="love-history-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「Love とは」のページです（工事中）。Love と呼ばれてきたものを、仏教の流れ（渇愛・慈・慈悲）と西洋哲学の流れ（エンペドクレス・プラトン・アリストテレス・ストア派・新約のアガペー・アウグスティヌス・トマス・ダンテ・スピノザ・フーリエ・パース・テイヤール）に沿って歴史の順に並べ、現代の恋愛・ロマンスの定義と心理学の分類（ボウルビィ・ハットフィールド・スタンバーグ）、神経科学の研究を足す。誰が何を Love と呼んだかを、原典の本文を読めた出典だけで並べる。Love や愛と訳されてきた言葉は、原典では別々の語で、何として書かれているかも一つではない。冒頭の概要に、対象（向ける先）の近いものを寄せた表と、部ごとの語の表を置く。終わりの結論に、語ごとの対象（範囲）の表と、原典が自分で立てている区別（種類）の表を置き、何として書かれているかを寄せた表、良いものとしてだけ書かれてきたのではないこと、信頼や安心と重ねて書かれてきたことを続ける。</p>
+        <p>これは「Love とは」のページです（工事中）。Love と呼ばれてきたものを、仏教の流れ（渇愛・慈・慈悲）と西洋哲学の流れ（エンペドクレス・プラトン・アリストテレス・ストア派・新約のアガペー・アウグスティヌス・トマス・ダンテ・スピノザ・フーリエ・パース・テイヤール）に沿って歴史の順に並べ、現代の恋愛・ロマンスの定義と心理学の分類（ボウルビィ・ハットフィールド・スタンバーグ）、神経科学の研究を足す。誰が何を Love と呼んだかを、原典の本文を読めた出典だけで並べる。Love や愛と訳されてきた言葉は、原典では別々の語で、何として書かれているかも一つではない。冒頭の概要に、対象（向ける先）の近いものを寄せた表と、部ごとの語の表を置く。続く章で、集めた論を「その愛は、何をしているか」で十の種類（求める愛・とらわれる恋・気づかう愛・なじんだ絆・あいだの愛・見いだす愛・ささげる愛・性の引き合い・世界を結ぶ愛・決まりとしての愛）に分ける。終わりの結論に、語ごとの対象（範囲）の表と、原典が自分で立てている区別（種類）の表を置き、何として書かれているかを寄せた表、良いものとしてだけ書かれてきたのではないこと、信頼や安心と重ねて書かれてきたことを続ける。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-31<br>
                 最終レビュー：Claude Fable 5.2・2026-12-25・<a href="https://github.com/uminomae/project-design-theory/blob/0286e5c92b45669ea036ccef0af231c4dcba3b63/pd/knowledge/research/love-history/READER-love-history.md">ver. 1.056</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-history/READER-love-history.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>Love とは <span class="reader-version" data-reader-version="1.070" title="版。直すたびに 0.001 上がります">ver. 1.070</span></h1>
+                <h1>Love とは <span class="reader-version" data-reader-version="1.071" title="版。直すたびに 0.001 上がります">ver. 1.071</span></h1>
                 <p class="reader-subtitle">Love と呼ばれてきたものを、仏教と西洋哲学の流れに沿って並べる</p>
             </header>
             <article class="reader-article prose-block">
@@ -134,10 +141,10 @@
 <p>このページは、pjdhiro の問いに Claude が出典を調べて答え、誰が何を Love と呼んだかを原典で並べて、Love という概念を解説しています。</p>
 <p>問い：Love は、誰に、何として書かれてきたのでしょうか。</p>
 <p>今のところの答え：原典を並べると、Love は一つの語でなく、渇き・育てる心・欲求・関係・神について言われるものなど、別々のものとして書かれてきました。</p>
-<p>骨格：仏教の流れと西洋哲学の流れを成立の順にたどり、辞書・心理学・神経科学を足して、Love の範囲と種類の表へと進みます。</p>
+<p>骨格：先に、「その愛は、何をしているか」で分けた十の種類を見ます。そのあと、仏教の流れと西洋哲学の流れを成立の順にたどり、辞書・心理学・神経科学を足して、Love の範囲と種類の表へと進みます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/love-history.png" width="1200" height="630" alt="「Love」のクラスの箱。性質の名は、対象。働きの名は、愛する・愛してしまう" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/love-history.png" width="1200" height="630" alt="「Love」のクラスの箱。性質の名は、対象・欠け。働きの名は、愛する・愛してしまう" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>Love（愛）は、誰に、いつ、何と呼ばれ、何として書かれてきたのでしょうか。</p>
@@ -174,10 +181,11 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「Love」</li>
-<li>性質（属性）：「対象」</li>
+<li>性質（属性）：「対象」「欠け」</li>
 <li>メソッド：「愛する」「愛してしまう」</li>
+<li>つながり（関連）：「欠け」</li>
 <li>制約：「Love や愛と訳されてきた言葉を、原典で一つの語と読まない」</li>
-<li>下位の組（何として書かれてきたか）：「苦の原因としての渇き」「育てる心」「欠けているものを求める欲求」「互いに善を願う関係」「神について言われるもの」「自分を運ぶ重さ」「喜びの一種」「進化の様式」「切望の状態」「三つの成分の組み合わせ」</li>
+<li>下位の組（働き）：「求める愛」「とらわれる恋」「気づかう愛」「なじんだ絆」「あいだの愛」「見いだす愛」「ささげる愛」「性の引き合い」「世界を結ぶ愛」「決まりとしての愛」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
 </ul>
@@ -186,93 +194,103 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 <p class="fig-title"><b>Love のクラス図</b> <a class="info-i" href="#fig-love-history-definition-props" aria-label="Love のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-love-history-definition" data-zoom data-zoom-title="Love のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 877" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「Love」のクラスがあります。性質は、「対象」（原典ごとに違う）です。メソッドは、「愛する」（何を対象にするかは、原典ごとに違う）です。下位の組「何として書かれてきたか」に、「苦の原因としての渇き」「育てる心」「欠けているものを求める欲求」「互いに善を願う関係」「神について言われるもの」「自分を運ぶ重さ」「喜びの一種」「進化の様式」「切望の状態」「三つの成分の組み合わせ」が並びます。読み違えを止める一つの制約の注があります：「Love や愛と訳されてきた言葉を、原典で一つの語と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
-<rect width="1200" height="877" fill="#ffffff"/>
-<rect x="410.0" y="110" width="380" height="331" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love</text>
-<rect x="410.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="485.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="485.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="485.0,70 485.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,94.0 L485.0,110 L493.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="495.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="410.0" y1="178" x2="790.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<rect x="411.5" y="244" width="377" height="34.5" fill="#fff1c2"/>
-<text x="428.0" y="268" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
-<rect x="411.5" y="405" width="377" height="34.5" fill="#fff1c2"/>
-<text x="428.0" y="429" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 897" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「Love」のクラスがあります。性質は、「対象」（原典ごとに違う）です。メソッドは、「愛する」（何を対象にするかは、原典ごとに違う）です。下位の組「何として書かれてきたか」に、「苦の原因としての渇き」「育てる心」「欠けているものを求める欲求」「互いに善を願う関係」「神について言われるもの」「自分を運ぶ重さ」「喜びの一種」「進化の様式」「切望の状態」「三つの成分の組み合わせ」が並びます。読み違えを止める一つの制約の注があります：「Love や愛と訳されてきた言葉を、原典で一つの語と読まない」。未完成の印が、プロパティの欄（確認待ち）に付いています。">
+<rect width="1440" height="897" fill="#ffffff"/>
+<rect x="565.4" y="110" width="549.2" height="351" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love</text>
+<rect x="565.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="640.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="640.4" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="640.4,70 640.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M632.4,94.0 L640.4,110 L648.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="650.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="565.4" y1="178" x2="1114.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="566.9" y="300" width="546.2" height="34.5" fill="#fff1c2"/>
+<text x="583.4" y="324" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#このページは何を並べるか" aria-label="性質「対象」の章へ"><title>性質「対象」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="185" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">対象 = 原典ごとに違う</text>
+<rect class="uml-link__hit" x="571.4" y="185" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="583.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">対象 = 原典ごとに違う</text>
 </a>
-<line x1="410.0" y1="280" x2="790.0" y2="280" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#求める愛" aria-label="性質「欠け」の章へ"><title>性質「欠け」の章へ</title>
+<rect class="uml-link__hit" x="571.4" y="241" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="583.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">欠け = 「求める愛」の始まり。欠けているものを、求める</text>
+</a>
+<line x1="565.4" y1="336" x2="1114.6" y2="336" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#このページは何を並べるか" aria-label="メソッド「愛する」の章へ"><title>メソッド「愛する」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="287" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="321" font-size="19" text-anchor="start" fill="#0f172a">愛する()</text>
+<rect class="uml-link__hit" x="571.4" y="343" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="583.4" y="377" font-size="19" text-anchor="start" fill="#0f172a">愛する()</text>
 </a>
 <a class="uml-link" href="#このページは何を並べるか" aria-label="メソッド「愛してしまう」の章へ"><title>メソッド「愛してしまう」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="343" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="377" font-size="19" text-anchor="start" fill="#0f172a">愛してしまう()</text>
+<rect class="uml-link__hit" x="571.4" y="399" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="583.4" y="433" font-size="19" text-anchor="start" fill="#0f172a">愛してしまう()</text>
 </a>
-<polyline points="600,477 600.0,457.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,441 L608.0,457.0 L592.0,457.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="612" y="469" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 何として書かれてきたか</text>
-<line x1="12" y1="477" x2="1035.0" y2="477" stroke="#6d28d9" stroke-width="2"/>
-<line x1="165.0" y1="477" x2="165.0" y2="511" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「苦の原因としての渇き」の章へ"><title>「苦の原因としての渇き」の章へ</title>
-<rect x="35.0" y="511" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="546" font-size="17" text-anchor="middle" fill="#0f172a">苦の原因としての渇き</text>
+<a class="uml-link" href="lack.html" aria-label="欠けのページへ"><title>欠けのページへ</title>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">欠け</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<line x1="455.0" y1="477" x2="455.0" y2="511" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「育てる心」の章へ"><title>「育てる心」の章へ</title>
-<rect x="325.0" y="511" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="546" font-size="17" text-anchor="middle" fill="#0f172a">育てる心</text>
+<text x="238" y="44.0" font-size="13" text-anchor="start" fill="#334155">「求める愛」は、欠けているものを求</text>
+<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">めることとして書かれてきた</text>
+<polyline points="230,66.0 476,66.0 565.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="840,497 840.0,477.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,461 L848.0,477.0 L832.0,477.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="489" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 働き</text>
+<line x1="12" y1="497" x2="1275.0" y2="497" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="497" x2="405.0" y2="531" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#求める愛" aria-label="「求める愛」の章へ"><title>「求める愛」の章へ</title>
+<rect x="275.0" y="531" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="566" font-size="17" text-anchor="middle" fill="#0f172a">求める愛</text>
 </a>
-<line x1="745.0" y1="477" x2="745.0" y2="511" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「欠けているものを求める欲求」の章へ"><title>「欠けているものを求める欲求」の章へ</title>
-<rect x="615.0" y="511" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="546" font-size="17" text-anchor="middle" fill="#0f172a">欠けているものを求める欲求</text>
+<line x1="695.0" y1="497" x2="695.0" y2="531" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#とらわれる恋" aria-label="「とらわれる恋」の章へ"><title>「とらわれる恋」の章へ</title>
+<rect x="565.0" y="531" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="566" font-size="17" text-anchor="middle" fill="#0f172a">とらわれる恋</text>
 </a>
-<line x1="1035.0" y1="477" x2="1035.0" y2="511" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「互いに善を願う関係」の章へ"><title>「互いに善を願う関係」の章へ</title>
-<rect x="905.0" y="511" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="546" font-size="17" text-anchor="middle" fill="#0f172a">互いに善を願う関係</text>
+<line x1="985.0" y1="497" x2="985.0" y2="531" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#気づかう愛" aria-label="「気づかう愛」の章へ"><title>「気づかう愛」の章へ</title>
+<rect x="855.0" y="531" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="566" font-size="17" text-anchor="middle" fill="#0f172a">気づかう愛</text>
 </a>
-<line x1="12" y1="577" x2="1035.0" y2="577" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="477" x2="12" y2="577" stroke="#6d28d9" stroke-width="2"/>
-<line x1="165.0" y1="577" x2="165.0" y2="611" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「神について言われるもの」の章へ"><title>「神について言われるもの」の章へ</title>
-<rect x="35.0" y="611" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="646" font-size="17" text-anchor="middle" fill="#0f172a">神について言われるもの</text>
+<line x1="1275.0" y1="497" x2="1275.0" y2="531" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#なじんだ絆" aria-label="「なじんだ絆」の章へ"><title>「なじんだ絆」の章へ</title>
+<rect x="1145.0" y="531" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="566" font-size="17" text-anchor="middle" fill="#0f172a">なじんだ絆</text>
 </a>
-<line x1="455.0" y1="577" x2="455.0" y2="611" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「自分を運ぶ重さ」の章へ"><title>「自分を運ぶ重さ」の章へ</title>
-<rect x="325.0" y="611" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="646" font-size="17" text-anchor="middle" fill="#0f172a">自分を運ぶ重さ</text>
+<line x1="12" y1="597" x2="1275.0" y2="597" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="497" x2="12" y2="597" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="597" x2="405.0" y2="631" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#あいだの愛" aria-label="「あいだの愛」の章へ"><title>「あいだの愛」の章へ</title>
+<rect x="275.0" y="631" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="666" font-size="17" text-anchor="middle" fill="#0f172a">あいだの愛</text>
 </a>
-<line x1="745.0" y1="577" x2="745.0" y2="611" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「喜びの一種」の章へ"><title>「喜びの一種」の章へ</title>
-<rect x="615.0" y="611" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="646" font-size="17" text-anchor="middle" fill="#0f172a">喜びの一種</text>
+<line x1="695.0" y1="597" x2="695.0" y2="631" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#見いだす愛" aria-label="「見いだす愛」の章へ"><title>「見いだす愛」の章へ</title>
+<rect x="565.0" y="631" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="666" font-size="17" text-anchor="middle" fill="#0f172a">見いだす愛</text>
 </a>
-<line x1="1035.0" y1="577" x2="1035.0" y2="611" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「進化の様式」の章へ"><title>「進化の様式」の章へ</title>
-<rect x="905.0" y="611" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="646" font-size="17" text-anchor="middle" fill="#0f172a">進化の様式</text>
+<line x1="985.0" y1="597" x2="985.0" y2="631" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#ささげる愛" aria-label="「ささげる愛」の章へ"><title>「ささげる愛」の章へ</title>
+<rect x="855.0" y="631" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="666" font-size="17" text-anchor="middle" fill="#0f172a">ささげる愛</text>
 </a>
-<line x1="12" y1="677" x2="745.0" y2="677" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="477" x2="12" y2="677" stroke="#6d28d9" stroke-width="2"/>
-<line x1="455.0" y1="677" x2="455.0" y2="711" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「切望の状態」の章へ"><title>「切望の状態」の章へ</title>
-<rect x="325.0" y="711" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="746" font-size="17" text-anchor="middle" fill="#0f172a">切望の状態</text>
+<line x1="1275.0" y1="597" x2="1275.0" y2="631" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#性の引き合い" aria-label="「性の引き合い」の章へ"><title>「性の引き合い」の章へ</title>
+<rect x="1145.0" y="631" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="666" font-size="17" text-anchor="middle" fill="#0f172a">性の引き合い</text>
 </a>
-<line x1="745.0" y1="677" x2="745.0" y2="711" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「三つの成分の組み合わせ」の章へ"><title>「三つの成分の組み合わせ」の章へ</title>
-<rect x="615.0" y="711" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="746" font-size="17" text-anchor="middle" fill="#0f172a">三つの成分の組み合わせ</text>
+<line x1="12" y1="697" x2="985.0" y2="697" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="497" x2="12" y2="697" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="697" x2="695.0" y2="731" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#世界を結ぶ愛" aria-label="「世界を結ぶ愛」の章へ"><title>「世界を結ぶ愛」の章へ</title>
+<rect x="565.0" y="731" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="766" font-size="17" text-anchor="middle" fill="#0f172a">世界を結ぶ愛</text>
 </a>
-<path class="uml-link__edge" d="M20 801H1168L1180 813V857H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1168 801V813H1180" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="835" font-size="17" text-anchor="start" fill="#0f172a">{Love や愛と訳されてきた言葉を、原典で一つの語と読まない}</text>
-<polyline points="790.0,421 1192,421 1192,829.0 1180,829.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<line x1="985.0" y1="697" x2="985.0" y2="731" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#決まりとしての愛" aria-label="「決まりとしての愛」の章へ"><title>「決まりとしての愛」の章へ</title>
+<rect x="855.0" y="731" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="766" font-size="17" text-anchor="middle" fill="#0f172a">決まりとしての愛</text>
+</a>
+<path class="uml-link__edge" d="M20 821H1408L1420 833V877H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 821V833H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="855" font-size="17" text-anchor="start" fill="#0f172a">{Love や愛と訳されてきた言葉を、原典で一つの語と読まない}</text>
+<polyline points="1114.6,441 1432,441 1432,849.0 1420,849.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>Love を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -362,6 +380,120 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 </div>
 
 <p>項目ごとに、出どころ、何を Love と呼んだか、Love を何として書いているか（感情、力、原理、関係、欠乏、徳、神 など）、鍵の文を表にしています。</p>
+</div></details><details class="sec" id="その-love-は何をしているのか--十の種類" open><summary><h2 class="sec-h2">その Love は、何をしているのか — 十の種類</h2></summary><div class="secbody">
+
+
+<p><a id="lh-kinds"></a>同じ人に向けた愛でも、中身は同じとは限りません。子どもを心配することも、子どもに会いたくなることも、愛と呼ばれます。だれに向けるかだけでは、この違いが見えません。</p>
+<p>そこで、愛や Love を扱った論を 231 件集め（同じ論の重なりを含みます）、全部を並べてから、<strong>その愛は、何をしているか</strong>で分けると、十の種類になりました。分け方と十の名は Claude の案です。二つ以上にまたがる論もあり、数もこれで終わりではありません。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>種類</th>
+<th>何をしているか</th>
+<th>代表の論</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="種類"><a href="#lh-k1">求める愛</a></td>
+<td data-label="何をしているか">欠けているもの・欲しいものを、自分の側へ得ようとする</td>
+<td data-label="代表の論">プラトンのエロース、渇愛、有島武郎</td>
+</tr>
+<tr>
+<td data-label="種類"><a href="#lh-k2">とらわれる恋</a></td>
+<td data-label="何をしているか">一人の相手に、心と注意を占められる</td>
+<td data-label="代表の論">スタンダールの情熱の恋、湯顕祖の情、フィッシャーの魅惑</td>
+</tr>
+<tr>
+<td data-label="種類"><a href="#lh-k3">気づかう愛</a></td>
+<td data-label="何をしているか">相手のために善かれと願い、世話をする</td>
+<td data-label="代表の論">慈、隣人への愛、仁、トマスの友愛の愛</td>
+</tr>
+<tr>
+<td data-label="種類"><a href="#lh-k4">なじんだ絆</a></td>
+<td data-label="何をしているか">共に居るうちに育ち、離れると求め、居ると安らぐ</td>
+<td data-label="代表の論">ボウルビィの愛着、ハーロウ、『孝経』の親しみ</td>
+</tr>
+<tr>
+<td data-label="種類"><a href="#lh-k5">あいだの愛</a></td>
+<td data-label="何をしているか">どちらか一人のものでなく、二人のあいだに生まれる</td>
+<td data-label="代表の論">三木清、モンテーニュの友情</td>
+</tr>
+<tr>
+<td data-label="種類"><a href="#lh-k6">見いだす愛</a></td>
+<td data-label="何をしているか">相手の値打ちや美しさを見て取り、喜ぶ</td>
+<td data-label="代表の論">スピノザ、ライプニッツ</td>
+</tr>
+<tr>
+<td data-label="種類"><a href="#lh-k7">ささげる愛</a></td>
+<td data-label="何をしているか">自分より大きいと見るものへ、自分を向け、渡す</td>
+<td data-label="代表の論">アウグスティヌスの神への愛、バクティ</td>
+</tr>
+<tr>
+<td data-label="種類"><a href="#lh-k8">性の引き合い</a></td>
+<td data-label="何をしているか">体が引き合い、交わりへ向かう</td>
+<td data-label="代表の論">ジェームズの性の本能、ショーペンハウアー</td>
+</tr>
+<tr>
+<td data-label="種類"><a href="#lh-k9">世界を結ぶ愛</a></td>
+<td data-label="何をしているか">人に限らず、物や生き物や世界を結び、生み、育てる</td>
+<td data-label="代表の論">エンペドクレス、朱熹、パース</td>
+</tr>
+<tr>
+<td data-label="種類"><a href="#lh-k10">決まりとしての愛</a></td>
+<td data-label="何をしているか">何を愛と呼び、どう愛するかを、社会や物語が形づくる</td>
+<td data-label="代表の論">折口信夫、スタンバーグの物語としての愛</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>十を一つずつ見ます。紛れやすい種類には、分かれ目を添えました。</p>
+<h3 id="求める愛">求める愛</h3>
+<p><a id="lh-k1"></a><a href="#lh-plato">プラトン</a>の『饗宴』でソクラテスは、エロースを、欠けているもの（<a href="lack.html">欠け</a>）を求めることとして問います。<a href="#lh-tanha">渇愛</a>も、楽しみや存在を求める渇きです。有島武郎は、自分の体験から、愛は与える本能でなく奪う本能だと書きました。小鳥を愛して世話をするときも、小鳥を自分の個性の中へ取り込んでいる、と見ます。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">欠け → 欠け</span></p>
+
+<h3 id="とらわれる恋">とらわれる恋</h3>
+<p><a id="lh-k2"></a>スタンダールは、情熱の恋を熱病にたとえました。意志とは関わりなく生まれ、消えていきます。恋する人は、塩坑に入れた枝が結晶で覆われるように、相手に次々と新しい美点を見つけます。湯顕祖は、夢で会った人を思って死に、また生き返る娘を描き、情は、どこから起こるのか分からないまま深くなる、と書きました。</p>
+<p>「求める愛」との分かれ目は、手に入れば静まるか、得たかどうかに関わらず、その人のことで占められるか、です。</p>
+<h3 id="気づかう愛">気づかう愛</h3>
+<p><a id="lh-k3"></a><a href="#lh-metta">慈</a>は、生きるものの幸いを願う心です。<a href="#lh-agape">隣人への愛</a>や<a href="#lh-ren">仁</a>も、ここに入れました。トマス・アクィナスは、愛するとはだれかに善を願うことだとし、願う善いものへ向かう愛と、善を願う相手へ向かう愛を分けて、後の方を友愛の愛と呼びます。</p>
+<p>「求める愛」との分かれ目は、自分が得るためか、相手のためか、です。有島のように、相手のためと見える世話を、自分のためと読む論もあります。</p>
+<h3 id="なじんだ絆">なじんだ絆</h3>
+<p><a id="lh-k4"></a><a href="#lh-psychology">ボウルビィ</a>は、子の母への結びつきを、しがみつく、後を追うなどの反応から説明しました。ハーロウの実験では、子猿は、乳の出る針金の母でなく、柔らかい布の母にしがみついて過ごしました。『孝経』は、親への親しみが膝もとで生まれ、聖人はその親しみに因って愛を教える、と書いています。</p>
+<p>「気づかう愛」は見知らぬ人にも向けられますが、「なじんだ絆」は、共に居た相手とのあいだで育ちます。「とらわれる恋」が人を落ち着かなくさせるのに対し、こちらは、相手が居ると安らぎます。</p>
+<h3 id="あいだの愛">あいだの愛</h3>
+<p><a id="lh-k5"></a>三木清は、愛は私にあるのでも相手にあるのでもなく、その間にある、と書きました。モンテーニュは、友との結びつきを、二つの魂が混ざり合い、継ぎ目が見つからないほどになることとして書いています。</p>
+<p>「なじんだ絆」との分かれ目は、一人ひとりの側に育つ結びつきを見ているか、二人のあいだにできた一つのものを見ているか、です。</p>
+<h3 id="見いだす愛">見いだす愛</h3>
+<p><a id="lh-k6"></a><a href="#lh-spinoza">スピノザ</a>は、愛を、外にある原因の観念を伴った喜びとします。ライプニッツは、愛することを、相手の完全さや幸いを喜ぶ側へ傾いていることとして書きました。相手の幸いが、自分の喜びの一部になります。</p>
+<p>「求める愛」との分かれ目は、自分のものにしたいか、相手がそうあることを喜ぶか、です。</p>
+<h3 id="ささげる愛">ささげる愛</h3>
+<p><a id="lh-k7"></a><a href="#lh-augustine">アウグスティヌス</a>は、自分を軽んじるまでの神への愛が、神の国を作ったと書きます。ナーラダに帰せられるインドの経は、バクティを、極まった献身とします。それを得た人は満ち足りて、もう何も欲しがりません。</p>
+<p>「気づかう愛」との分かれ目は、相手に足りないものを渡すか、自分より大きいと見るものへ身を向けるか、です。</p>
+<h3 id="性の引き合い">性の引き合い</h3>
+<p><a id="lh-k8"></a>ジェームズは「Love」の見出しの下で性の衝動を扱い、教わらずにひとりでに働く本能の、いちばんはっきりした例としました。<a href="#lh-spinoza">ショーペンハウアー</a>は、恋愛の根に、性の衝動を見ます。</p>
+<p>「とらわれる恋」とは重なります。<a href="#lh-neuro">フィッシャー</a>は、性欲と、一人の候補に注意が集まる魅惑を、別の系として分けました。</p>
+<h3 id="世界を結ぶ愛">世界を結ぶ愛</h3>
+<p><a id="lh-k9"></a><a href="#lh-empedocles">エンペドクレス</a>の愛は、四つの根を一つに集める働きです。朱熹は、天地は物を生むことを心とし、人はその心を得て自分の心とする、と書きました。人の心では、それが、温かに人を愛し物を利する心になります。</p>
+<p><a href="#lh-peirce">パース</a>の創造的な愛も、宇宙の進化の様式としてここに入ります。ただしパースの愛は、相手を慈しんで育てる愛でもあるので、「気づかう愛」にもまたがります。</p>
+<p>ほかの種類との分かれ目は、人を主語にしなくても言えるか、です。</p>
+<h3 id="決まりとしての愛">決まりとしての愛</h3>
+<p><a id="lh-k10"></a>折口信夫は、万葉集などの古い恋の歌の多くを、恋の実感からでなく、神祭りの夜の歌の掛け合いから出たものと見ました。スタンバーグは、人は触れてきた多くの物語から、愛とは何か、どうあるべきかの物語を作り、それに合う相手を求める、と書きます。</p>
+<p>ほかの九つは、愛の中で人や世界がしていることを見ています。この種類は、その形を決めている側を見ています。</p>
+<h3 id="十は重なっている">十は、重なっている</h3>
+<p><a id="lh-kinds-overlap"></a>十は、別々の愛に付けた名札というより、一つの愛を見る十の向きです。『饗宴』のエロースは、欠けたものを求めることから始まり、段を上って、美そのものを見ることへ進みます。「求める愛」が「見いだす愛」へ移っていく、とも読めます。</p>
+<p>愛を、することとして書くか、なってしまうこととして書くかも、種類を分ける線にはなりませんでした。「気づかう愛」は、することとして、「とらわれる恋」と「なじんだ絆」は、なってしまうこととして書かれることが多めです。それでも、集めた論の中に、片方だけで書かれている種類はありませんでした。することは「<a href="#lh-howto">やり方</a>」に、なってしまうことは「<a href="#lh-falling">Falling</a>」に置いています。</p>
+<details class="acc"><summary>種類に入れなかった論</summary>
+
+<ul>
+<li><strong>いくつもの愛を並べた論</strong>：<a href="#lh-psychology">スタンバーグの三つの成分</a>や<a href="#lh-neuro">フィッシャーの三つの系</a>は、一つの論が何種類もの愛を扱います。並べられた一つずつは、十のどれかに入ります。原典が立てた区別は「<a href="#lh-scope-kinds">種類</a>」の表にあります。</li>
+<li><strong>決められなかった論</strong>：動物は愛せるのかを論じたものなど、三件あります。</li>
+</ul>
+</details>
+
 </div></details><details class="sec" id="loveという語はどこから来たか" open><summary><h2 class="sec-h2">Loveという語は、どこから来たか</h2></summary><div class="secbody">
 
 
@@ -1823,7 +1955,7 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 </div>
 
 <h3 id="種類--原典が立てている区別">種類 — 原典が立てている区別</h3>
-<p><a id="lh-scope-kinds"></a>原典が自分で立てている区別を、誰がどの文献で分けたかとともに並べます。区別の数は、二つから八つまであります。</p>
+<p><a id="lh-scope-kinds"></a>このページがした分け方は「<a href="#lh-kinds">十の種類</a>」にあります。ここでは、原典が自分で立てている区別を、誰がどの文献で分けたかとともに並べます。区別の数は、二つから八つまであります。</p>
 <p>エロース・フィリア・アガペーの三つを、一つの原典が並べて分けている例は、この表にありません。この表が主に扱ったのは、『饗宴』と『パイドロス』のエロース、『ニコマコス倫理学』のフィリア、新約聖書のアガペーです（『饗宴』179c にはフィリアの語も出て、『ニコマコス倫理学』もエロースに触れます）。『饗宴』と『パイドロス』に名詞のアガペーは出てきません。</p>
 <p>ヨハネ 21 章では、アガパオーとフィレオーの二つの動詞が、同じ問答の中で使われています。</p>
 <div class="tablefit scope">
@@ -2035,19 +2167,23 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 </div></details><details class="sec" id="やり方" open><summary><h2 class="sec-h2">やり方</h2></summary><div class="secbody">
 
 
+<p><a id="lh-howto"></a></p>
 <ul>
 <li><strong>愛する</strong>：隣人を愛し、限りの無い心を育てる。何に向けるかは、原典ごとに違う。</li>
 </ul>
 <p>愛することを、することとして書いた原典から取りました。<a href="#lh-agape">マタイによる福音書 22 章</a>は、隣人を自分のように愛することを掟として挙げ、<a href="#lh-metta">慈経</a>は、すべての生きものに限りの無い心を育てよ、と説いています。</p>
+<p>「愛する」が何をすることなのかは、種類によって違います。「<a href="#lh-k3">気づかう愛</a>」なら、相手のために善かれと願い、世話をすること。「<a href="#lh-k1">求める愛</a>」なら、欠けているものを得ようとすること。種類ごとの中身は、「<a href="#lh-kinds">その Love は、何をしているのか</a>」の章に書きました。</p>
 <p>どの順で何をするかは、🚧 工事中です。</p>
 <p>Love には、なってしまう側もあります。次の章に分けて置きます。</p>
 </div></details><details class="sec" id="falling" open><summary><h2 class="sec-h2">Falling</h2></summary><div class="secbody">
 
 
+<p><a id="lh-falling"></a></p>
 <ul>
 <li><strong>愛してしまう</strong>：しようとしなくても、気づくと引き寄せられている。</li>
 </ul>
 <p>ここでは、なってしまう側（<a href="falling.html">Falling</a>）を書いています。近い言い方には、愛を、自分を運ぶ重さとして書いた<a href="#lh-augustine">アウグスティヌス</a>や、注意とエネルギーが相手の候補に集まる「魅惑」を書いた<a href="#lh-neuro">フィッシャー</a>があります。どちらも、Falling という語を使っているわけではありません。</p>
+<p>何に引き寄せられるかも、種類によって違います。「<a href="#lh-k2">とらわれる恋</a>」では一人の相手に、「<a href="#lh-k4">なじんだ絆</a>」では共に居た相手に引き寄せられます。</p>
 </div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 
 
@@ -2058,7 +2194,7 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 <p><a id="lh-method"></a>載せた出典は、原典の本文を開き、該当箇所を位置（節・番号・ページ）つきで確かめました。確かめ先には、多くの項目で、だれでもブラウザで開けるもの（SuttaCentral、CBETA、Perseus、Internet Archive、PMC など）を使いました。訳で読んだものには訳者を、著者や大学のサイトにある写しで読んだものには、だれのサイトかを添えました。</p>
 <p>原典の項目は、出どころ・何を Love と呼んだか・Love を何として書いているか・鍵の文・出典と照合の状態、の表にしました。Love を何として書いているかは、原文の語で書きました。心理学の理論は、定義・よくある誤解・Love駆動開発の視点で見た解釈・効く条件、の表にしました。</p>
 </div></details><details class="sec" id="参照"><summary><h2 class="sec-h2">参照</h2></summary><div class="secbody">
-<p><a id="lh-refs"></a><a id="lh-status"></a>このページに載せた出典です（43 件。38 件は 2026-11-09、3 件は 2026-12-03、2 件は 2026-12-23 に足しました）。読んだ形の欄には、原文か訳か、誰が上げた写しかを書いています。</p>
+<p><a id="lh-refs"></a><a id="lh-status"></a>このページに載せた出典です（56 件。38 件は 2026-11-09、3 件は 2026-12-03、2 件は 2026-12-23、13 件は 2026-12-31 に足しました）。読んだ形の欄には、原文か訳か、誰が上げた写しかを書いています。</p>
 <div class="tablefit refs">
 
 <div class="tablewrap"><table>
@@ -2223,7 +2359,7 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 </tr>
 <tr>
 <td data-label="分野">中世</td>
-<td data-label="出典">Thomas Aquinas, <em>Summa Theologiae</em> I–II, q.26, a.1</td>
+<td data-label="出典">Thomas Aquinas, <em>Summa Theologiae</em> I–II, q.26, a.1・a.4</td>
 <td data-label="読んだ形">英訳</td>
 <td data-label="確かめ先"><a href="https://www.newadvent.org/summa/2026.htm">New Advent</a>（英国ドミニコ会の英訳・1920）</td>
 </tr>
@@ -2318,6 +2454,84 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 <td data-label="確かめ先"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3277362/">PMC</a></td>
 </tr>
 <tr>
+<td data-label="分野">日本と中国</td>
+<td data-label="出典">『今文孝経』士章・聖治章</td>
+<td data-label="読んだ形">原文</td>
+<td data-label="確かめ先"><a href="https://zh.wikisource.org/wiki/今文孝經">zh.wikisource</a></td>
+</tr>
+<tr>
+<td data-label="分野">日本と中国</td>
+<td data-label="出典">朱熹「仁説」『晦庵先生朱文公文集』巻六十七（四部叢刊本）</td>
+<td data-label="読んだ形">原文</td>
+<td data-label="確かめ先"><a href="https://zh.wikisource.org/wiki/晦庵先生朱文公文集_(四部叢刊本)/卷第六十七">zh.wikisource</a></td>
+</tr>
+<tr>
+<td data-label="分野">日本と中国</td>
+<td data-label="出典">湯顕祖『牡丹亭』題詞（1598）</td>
+<td data-label="読んだ形">原文</td>
+<td data-label="確かめ先"><a href="https://zh.wikisource.org/wiki/牡丹亭">zh.wikisource</a></td>
+</tr>
+<tr>
+<td data-label="分野">日本と中国</td>
+<td data-label="出典">有島武郎『惜みなく愛は奪う』（1920）</td>
+<td data-label="読んだ形">原文</td>
+<td data-label="確かめ先"><a href="https://www.aozora.gr.jp/cards/000025/card1144.html">青空文庫</a></td>
+</tr>
+<tr>
+<td data-label="分野">日本と中国</td>
+<td data-label="出典">折口信夫「古代生活に見えた恋愛」（1926）</td>
+<td data-label="読んだ形">原文</td>
+<td data-label="確かめ先"><a href="https://www.aozora.gr.jp/cards/000933/card46950.html">青空文庫</a></td>
+</tr>
+<tr>
+<td data-label="分野">日本と中国</td>
+<td data-label="出典">三木清『人生論ノート』「希望について」</td>
+<td data-label="読んだ形">原文</td>
+<td data-label="確かめ先"><a href="https://www.aozora.gr.jp/cards/000218/card1914.html">青空文庫</a></td>
+</tr>
+<tr>
+<td data-label="分野">インド</td>
+<td data-label="出典"><em>Nârada Sûtra: An Inquiry into Love</em>, sūtra 2・4–5（Sturdy 訳 1896）</td>
+<td data-label="読んだ形">訳</td>
+<td data-label="確かめ先"><a href="https://archive.org/details/nradastraaninqu00sturgoog">Internet Archive</a></td>
+</tr>
+<tr>
+<td data-label="分野">近代以降の哲学</td>
+<td data-label="出典">Montaigne, <em>Essais</em> I.28 « De l’amitié »</td>
+<td data-label="読んだ形">原文</td>
+<td data-label="確かめ先"><a href="https://fr.wikisource.org/wiki/Essais/Livre_I/Chapitre_28">fr.wikisource</a></td>
+</tr>
+<tr>
+<td data-label="分野">近代以降の哲学</td>
+<td data-label="出典">Leibniz, <em>New Essays Concerning Human Understanding</em> II.20（Langley 訳 1896, pp.167–168）</td>
+<td data-label="読んだ形">訳</td>
+<td data-label="確かめ先"><a href="https://archive.org/details/newessaysconcern00leibuoft">Internet Archive</a></td>
+</tr>
+<tr>
+<td data-label="分野">現代の恋愛</td>
+<td data-label="出典">Stendhal, <em>On Love</em> 第 1・2・5 章（英訳 1915）</td>
+<td data-label="読んだ形">訳</td>
+<td data-label="確かめ先"><a href="https://archive.org/details/onlove01sten">Internet Archive</a></td>
+</tr>
+<tr>
+<td data-label="分野">心理学</td>
+<td data-label="出典">James, W. (1890) <em>The Principles of Psychology</em> II, ch.24</td>
+<td data-label="読んだ形">原文</td>
+<td data-label="確かめ先"><a href="http://psychclassics.yorku.ca/James/Principles/prin24.htm">Classics in the History of Psychology</a></td>
+</tr>
+<tr>
+<td data-label="分野">心理学</td>
+<td data-label="出典">Harlow, H. F. (1958) The nature of love. <em>American Psychologist</em> 13</td>
+<td data-label="読んだ形">原文</td>
+<td data-label="確かめ先"><a href="http://psychclassics.yorku.ca/Harlow/love.htm">Classics in the History of Psychology</a></td>
+</tr>
+<tr>
+<td data-label="分野">心理学</td>
+<td data-label="出典">Sternberg, R. J. (2013) Searching for love. <em>The Psychologist</em></td>
+<td data-label="読んだ形">原文</td>
+<td data-label="確かめ先"><a href="https://www.bps.org.uk/psychologist/searching-love">英国心理学会</a></td>
+</tr>
+<tr>
 <td data-label="分野">精神分析と分類</td>
 <td data-label="出典">APA, "What are Personality Disorders?"（2024）／PID-5 成人版（2013）</td>
 <td data-label="読んだ形">原文</td>
@@ -2334,7 +2548,7 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 </div>
 </div></details>
             </article>
-            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-love.html">Love と駆動源の目次</a><a class="reader-trail__next" rel="next" href="life-drivers.html">次へ：駆動源とは：人生の駆動源は、何として見られてきたか →</a></p></nav>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-love.html">Love と駆動源の目次</a><a class="reader-trail__next" rel="next" href="love-adapter.html">次へ：Love を、Love と呼びたいものにつなぐ →</a></p></nav>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="shelf-love.html">Love と駆動源の目次</a> ・

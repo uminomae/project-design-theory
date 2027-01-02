@@ -4,6 +4,18 @@
 (function () {
     'use strict';
 
+    // 学問の地図の決まった字。html の lang が en のページだけ英語
+    var EN = document.documentElement.lang === 'en';
+    var T = EN ? {
+        none: 'No reader page of this site touches this section yet.',
+        head: function (n) { return 'Reader pages matched (' + n + ')'; },
+        close: 'Close'
+    } : {
+        none: 'このサイトの読み物のページは、まだ触れていません。',
+        head: function (n) { return '当てた読み物のページ（' + n + '）'; },
+        close: '閉じる'
+    };
+
     function el(tag, cls, text) {
         var e = document.createElement(tag);
         if (cls) e.className = cls;
@@ -21,10 +33,10 @@
         var c = data.cells[code];
         panel.appendChild(el('p', 'rmap-detail__title', code + ' ' + c.n));
         if (!c.p.length) {
-            panel.appendChild(el('p', 'rmap-detail__none', 'このサイトの読み物のページは、まだ触れていません。'));
+            panel.appendChild(el('p', 'rmap-detail__none', T.none));
             return;
         }
-        panel.appendChild(el('p', 'rmap-detail__head', '当てた読み物のページ（' + c.p.length + '）'));
+        panel.appendChild(el('p', 'rmap-detail__head', T.head(c.p.length)));
         var ul = el('ul');
         c.p.forEach(function (id) {
             var li = el('li');
@@ -81,7 +93,7 @@
             cell.setAttribute('aria-pressed', 'true');
             var key = cell.getAttribute('data-rmap-cell');
             if (data.kind === 'kaken') fillKaken(panel, key, data); else fillScale(panel, key, data);
-            var shut = el('button', 'rmap-detail__close', '閉じる');
+            var shut = el('button', 'rmap-detail__close', T.close);
             shut.type = 'button';
             shut.addEventListener('click', function () { var c = current; close(); if (c) c.focus(); });
             panel.appendChild(shut);

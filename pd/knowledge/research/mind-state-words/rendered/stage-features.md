@@ -98,7 +98,7 @@
 
 - **不安・おそれ**
     - <span class="sf-item" id="sf-sp-main"><span class="sf-no">13</span>滅ぼされる・隷属させられる（p.27）</span>
-    - <span class="sf-item" id="sf-sp-preocc"><span class="sf-no">14</span>支配され、操られ、だまされる（p.27）</span>
+    - <span class="sf-item" id="sf-sp-preocc"><span class="sf-no">14</span>だれかに支配され、操られ、だまされるおそれ（p.27）</span>
     - <span class="sf-item" id="sf-sp-dep"><span class="sf-no">15</span>欲しいものが手に入らない（p.27）</span>
 
 </div>
@@ -272,7 +272,7 @@
 
 <details class="acc stage-features__fold" id="stage-features-achiever" data-peek-title="達成者"><summary>達成者</summary>
 
-自分で選んだ目標へ、計画と見直しを重ねて進む段階です。人の話も自分の内側も、目標に生かす手がかりになります。思いどおりに進められないことが、重くのしかかります。（pp.41–50）
+自分で選んだ目標へ、計画と見直しを重ねて進む段階です。人の話も自分の内側も、目標に生かす手がかりになります。目標を果たせないことに罪悪感を持ち、自分で決めて進める力を失うことをおそれます。（pp.41–50）
 
 <div class="sf-aspect" id="sf-achiever-other" data-peek-title="達成者 › 自分と他人">
 
@@ -321,7 +321,7 @@
     - <span class="sf-item" id="sf-ach-frame"><span class="sf-no">18</span>問題の立て方そのもの（p.42）</span>
     - <span class="sf-item" id="sf-ach-society"><span class="sf-no">19</span>社会は統制でき、良くできる（p.47）</span>
     - <span class="sf-item" id="sf-ach-control"><span class="sf-no">20</span>統制できる度合いを高く見る（p.48）</span>
-    - <span class="sf-item" id="sf-ach-control-2"><span class="sf-no">21</span>皆のために一方的に決める（pp.48–49）</span>
+    - <span class="sf-item" id="sf-ach-control-2"><span class="sf-no">21</span>責任者のとき、皆の利益になると考えて一方的に決める（pp.48–49）</span>
     - <span class="sf-item" id="sf-ach-measure"><span class="sf-no">22</span>知識と測定と予測で統制する（p.50）</span>
 
 </div>
@@ -354,7 +354,7 @@
 
 <details class="acc stage-features__fold" id="stage-features-pluralist" data-peek-title="多元"><summary>多元</summary>
 
-慣れた見方も数ある見方の一つだと気づき、自分の感じ方や、場による違いに目が向く段階です。多くの声を大事にする分、決めることや、よりどころを持つことが難しくなります。（pp.53–61）
+慣れた見方も数ある見方の一つだと気づき、自分の感じ方や、場による違いに目が向く段階です。多くの声を大事にします。どの意見も同じ重さで扱うことが行き過ぎると、集まりで決められなくなることもあります。（pp.53–61）
 
 <div class="sf-aspect" id="sf-pluralist-other" data-peek-title="多元 › 自分と他人">
 
@@ -393,7 +393,7 @@
 - **規則や正しさ**
     - <span class="sf-item" id="sf-pl-rules"><span class="sf-no">15</span>どの見方も等しい（p.53）</span>
     - <span class="sf-item" id="sf-pl-distrust"><span class="sf-no">16</span>常識と理屈を信頼しにくい（p.55）</span>
-    - <span class="sf-item" id="sf-pl-rules-2"><span class="sf-no">17</span>序列を抑圧と見る（p.59）</span>
+    - <span class="sf-item" id="sf-pl-rules-2"><span class="sf-no">17</span>急進的な多元主義の支持者の多くは、どの序列も抑圧と見る（p.59）</span>
     - <span class="sf-item" id="sf-pl-love"><span class="sf-no">18</span>力のある立場と愛（p.95）</span>
 
 </div>

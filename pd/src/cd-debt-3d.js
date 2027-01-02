@@ -8,18 +8,21 @@ import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.183.0/build/three.m
    満期の V は自動で往復し、誰が損をしているかを下に書く。利息や手数料などのコストは省く。
    回すのは横のドラッグ（縦のドラッグはページの送りに残す）。字は自前で画面に投影する（importmap を使わないため）。 */
 
+// 英語版（<html lang="en">）のときだけ、英語の字を出す
+const EN = document.documentElement.lang === 'en';
+const tr = (ja, en) => (EN ? en : ja);
 const B = 100, E = 40, VMAX = 200, ZS = 45;
 const sh = v => Math.max(0, v - B) - E, cr = v => Math.min(v, B) - B;
 const clamp = x => Math.max(0, Math.min(1, x)), ease = t => t * t * (3 - 2 * t);
 const sg = x => (x > 0 ? '+' : x < 0 ? '−' : '±') + Math.abs(x);
 
 const STEPS = [
-  { t: '会計の視点', at: 0, cam: 'sheet', h: '① 会計の視点：集めて投資したことの記録',
-    p: '貸借対照表は、左に会社が何に投資したか（投資先。資産 V）を、右にどこからお金を集めたか（負債 B と純資産 E）を書く表です。V＝B＋E が成り立ちます。負債は、右に積まれた、いつか返す額に見えます。' },
-  { t: '金融オプションの視点', at: 2, cam: 'side', h: '② 金融オプションの視点：同じ B と E を満期の V の上に置き、債権者と債務者の損益を立てる',
-    p: '金融では、同じ負債 B と純資産 E を、満期の会社の価値 V の軸の上に置いて見ます。満期には、0 から B までを先に債権者へ払い、残りが債務者（借りた側。会社の株主）の取り分になります。満期の V は、増えることも、減ることもあります。同じ軸の上に、二人の損益を立てます。手前が債務者、奥が債権者です。債務者の損は、出したお金 E で止まり（有限責任）、上は開いています。上に開いた所が梃子で、下の止まりが床です。債権者の利益は利息までで、V が B を下回ると、届かない分を失い、最大で B を失います。V を動かすと、二人の取り分が変わります。' },
-  { t: '同じ人なら', at: 3, cam: 'side', h: '③ 債務者と債権者が同じ人なら',
-    p: '二人が同じ人なら、二枚の面は重なり、足すと一本の斜めの線 V −（B＋E）になります。損を受け持つ別の人がいないので、増えた分も減った分も、全部その人に戻ります。享受したメリットも、引き受けるリスクも、同じ人が負担する形です。利息は、払う人と受け取る人が同じなので打ち消し合い、段差は残りません。' },
+  { t: tr('会計の視点', 'The view of accounting'), at: 0, cam: 'sheet', h: tr('① 会計の視点：集めて投資したことの記録', '① The view of accounting: a record of money raised and invested'),
+    p: tr('貸借対照表は、左に会社が何に投資したか（投資先。資産 V）を、右にどこからお金を集めたか（負債 B と純資産 E）を書く表です。V＝B＋E が成り立ちます。負債は、右に積まれた、いつか返す額に見えます。', 'The balance sheet is a table that writes on the left what the company invested in (the uses: assets V), and on the right where the money was gathered from (debt B and equity E). V = B + E holds. Debt looks like an amount stacked on the right, to be paid back some day.') },
+  { t: tr('金融オプションの視点', 'The view of financial options'), at: 2, cam: 'side', h: tr('② 金融オプションの視点：同じ B と E を満期の V の上に置き、債権者と債務者の損益を立てる', '② The view of financial options: the same B and E are placed on V at the due date, and the profit and loss of the creditor and the debtor are set upright on it'),
+    p: tr('金融では、同じ負債 B と純資産 E を、満期の会社の価値 V の軸の上に置いて見ます。満期には、0 から B までを先に債権者へ払い、残りが債務者（借りた側。会社の株主）の取り分になります。満期の V は、増えることも、減ることもあります。同じ軸の上に、二人の損益を立てます。手前が債務者、奥が債権者です。債務者の損は、出したお金 E で止まり（有限責任）、上は開いています。上に開いた所が梃子で、下の止まりが床です。債権者の利益は利息までで、V が B を下回ると、届かない分を失い、最大で B を失います。V を動かすと、二人の取り分が変わります。', "Finance looks at the same debt B and equity E by placing them on the axis of the company value V at the due date. At the due date, 0 to B is first paid to the creditor, and the rest becomes the share of the debtor (the borrowing side; the company's shareholders). V at the due date may grow, or may shrink. On the same axis, the profit and loss of the two are set upright. The debtor is in front, and the creditor is at the back. The debtor's loss stops at the money put in, E (limited liability), and upward it is open. The part that opens upward is the leverage, and the stop below is the floor. The creditor's gain is limited to the interest; if V falls below B, the creditor loses the amount that falls short, and at most loses B. Moving V changes the shares of the two.") },
+  { t: tr('同じ人なら', 'If the same person'), at: 3, cam: 'side', h: tr('③ 債務者と債権者が同じ人なら', '③ If the debtor and the creditor are the same person'),
+    p: tr('二人が同じ人なら、二枚の面は重なり、足すと一本の斜めの線 V −（B＋E）になります。損を受け持つ別の人がいないので、増えた分も減った分も、全部その人に戻ります。享受したメリットも、引き受けるリスクも、同じ人が負担する形です。利息は、払う人と受け取る人が同じなので打ち消し合い、段差は残りません。', 'If the two are one and the same person, the two faces overlap, and added together they become one slanting line, V − (B + E). Because there is no other person to take on the loss, everything, both what has grown and what has shrunk, comes back to that person. In this form the same person bears both the merits enjoyed and the risks taken on. Interest cancels out, because the one who pays it and the one who receives it are the same, and no step remains.') },
 ];
 
 function html(fig) {
@@ -28,16 +31,16 @@ function html(fig) {
   el.hidden = true;
   el.innerHTML = `
 <div class="cdd__stage"><div class="cdd__lab" aria-hidden="true"></div></div>
-<p class="cdd__hint">横にドラッグすると回ります。</p>
-<div class="cdd__steps" role="group" aria-label="段">${STEPS.map((s, i) => `<button type="button" data-i="${i}" aria-pressed="false">${i + 1}. ${s.t}</button>`).join('')}</div>
-<div class="cdd__views"><button type="button" data-cam="front">正面から</button><button type="button" data-cam="side">斜めから</button></div>
+<p class="cdd__hint">${tr('横にドラッグすると回ります。', 'Drag sideways to turn it.')}</p>
+<div class="cdd__steps" role="group" aria-label="${tr('段', 'Steps')}">${STEPS.map((s, i) => `<button type="button" data-i="${i}" aria-pressed="false">${i + 1}. ${s.t}</button>`).join('')}</div>
+<div class="cdd__views"><button type="button" data-cam="front">${tr('正面から', 'From the front')}</button><button type="button" data-cam="side">${tr('斜めから', 'From an angle')}</button></div>
 <div class="cdd__cap" aria-live="polite"></div>
 <div class="cdd__vbox">
-  <div class="cdd__row"><label for="cdd-v">満期の会社の価値 V</label><input type="range" id="cdd-v" min="0" max="${VMAX}" step="1" value="160"><span class="cdd__vv"></span></div>
-  <div class="cdd__row"><button type="button" class="cdd__play" aria-pressed="false">再生：企業価値 V を動かす</button>${[160, 130, 80].map(v => `<button type="button" data-v="${v}">V＝${v}</button>`).join('')}</div>
-  <div class="cdd__read"><div class="n"><b>債権者</b><span data-r="1"></span></div><div class="c"><b>債務者</b><span data-r="2"></span></div><div class="t"><b>二人を足すと</b><span data-r="3"></span></div></div>
+  <div class="cdd__row"><label for="cdd-v">${tr('満期の会社の価値 V', 'Company value V at the due date')}</label><input type="range" id="cdd-v" min="0" max="${VMAX}" step="1" value="160"><span class="cdd__vv"></span></div>
+  <div class="cdd__row"><button type="button" class="cdd__play" aria-pressed="false">${tr('再生：企業価値 V を動かす', 'Play: move the company value V')}</button>${[160, 130, 80].map(v => `<button type="button" data-v="${v}">${tr('V＝', 'V = ')}${v}</button>`).join('')}</div>
+  <div class="cdd__read"><div class="n"><b>${tr('債権者', 'Creditor')}</b><span data-r="1"></span></div><div class="c"><b>${tr('債務者', 'Debtor')}</b><span data-r="2"></span></div><div class="t"><b>${tr('二人を足すと', 'The two added together')}</b><span data-r="3"></span></div></div>
   <p class="cdd__who" aria-live="polite"></p>
-  <p class="cdd__note">損益は、満期に受け取る額から、はじめに出したお金（債権者は B、債務者は E、二人を足すと B＋E）を引いた額です。図は、簡単のために、利息や手数料などのコストを省いて描いています（債権者の利益は 0 の高さ）。</p>
+  <p class="cdd__note">${tr('損益は、満期に受け取る額から、はじめに出したお金（債権者は B、債務者は E、二人を足すと B＋E）を引いた額です。図は、簡単のために、利息や手数料などのコストを省いて描いています（債権者の利益は 0 の高さ）。', "Profit and loss is the amount received at the due date minus the money first put in (B for the creditor, E for the debtor, B + E for the two added together). For simplicity, the figure is drawn leaving out costs such as interest and fees (the creditor's gain is at height 0).")}</p>
 </div>`;
   fig.insertBefore(el, fig.querySelector('figcaption'));
   return el;
@@ -95,12 +98,12 @@ export function createView(fig) {
   const W = 40, D = 16, TH = .12;
   const sheet = new THREE.Group(); scene.add(sheet);
   const vCol = box(W, B + E, D, INK, .06); vCol.position.set(-60 - W / 2, (B + E) / 2, 0); sheet.add(vCol);
-  label('V＝資産', '', [0, 12, 0], vCol); label('＝B＋E', 'm', [0, -4, 0], vCol);
-  label('貸借対照表', 't', [-60, B + E + 30, 0], sheet); label('左：投資先', 'm', [-60 - W / 2, B + E + 12, 0], sheet); label('右：集め方', 'm', [-60 + W / 2, B + E + 12, 0], sheet);
+  label(tr('V＝資産', 'V = assets'), '', [0, 12, 0], vCol); label(tr('＝B＋E', '= B + E'), 'm', [0, -4, 0], vCol);
+  label(tr('貸借対照表', 'Balance sheet'), 't', [-60, B + E + 30, 0], sheet); label(tr('左：投資先', 'Left: uses'), 'm', [-60 - W / 2, B + E + 12, 0], sheet); label(tr('右：集め方', 'Right: sources'), 'm', [-60 + W / 2, B + E + 12, 0], sheet);
   const right = new THREE.Group(); scene.add(right);
   const bBox = box(W, B, D, NAVY, .22); bBox.position.y = (B + E) / 2 - B / 2; right.add(bBox);
   const eBox = box(W, E, D, CORAL, .3); eBox.position.y = -(B + E) / 2 + E / 2; right.add(eBox);
-  const boxLabs = [label('B＝負債', 'n', [0, 0, 0], bBox), label('E＝純資産', 'c', [0, 0, 0], eBox)];
+  const boxLabs = [label(tr('B＝負債', 'B = debt'), 'n', [0, 0, 0], bBox), label(tr('E＝純資産', 'E = equity'), 'c', [0, 0, 0], eBox)];
   const R0 = { p: new THREE.Vector3(-60 + W / 2, (B + E) / 2, 0), q: new THREE.Quaternion() };
   const R1 = { p: new THREE.Vector3((B + E) / 2, -W * TH / 2 - 1, 0), q: new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), Math.PI / 2) };
 
@@ -108,10 +111,10 @@ export function createView(fig) {
   const axis = new THREE.Group(); scene.add(axis);
   axis.add(tube([[0, 0, 0], [VMAX + 8, 0, 0]], MID, .6));
   const head = new THREE.Mesh(new THREE.ConeGeometry(3, 8, 12), new THREE.MeshBasicMaterial({ color: MID, transparent: true })); head.rotation.z = -Math.PI / 2; head.position.set(VMAX + 12, 0, 0); axis.add(head);
-  label('満期の会社の価値 V', 'm', [VMAX - 10, -38, 0], axis);
-  label('0', 'm', [0, -36, 0], axis); label('B', 'n', [B, -36, 0], axis); label('B＋E', 'c', [B + E, -36, 0], axis);
+  label(tr('満期の会社の価値 V', 'V at the due date'), 'm', [VMAX - 10, -38, 0], axis);
+  label('0', 'm', [0, -36, 0], axis); label('B', 'n', [B, -36, 0], axis); label(tr('B＋E', 'B + E'), 'c', [B + E, -36, 0], axis);
   axis.add(line([[B + E, -26, 0], [VMAX, -26, 0]], MID, true));
-  label('増えることも、減ることもある', 'm', [170, -48, 0], axis);
+  label(tr('増えることも、減ることもある', 'may grow, or may shrink'), 'm', [170, -48, 0], axis);
 
   const op = run => run.some(([, y]) => y < -0.01) ? .38 : .12; // 損の側を濃く、得の側を薄く
   function payoffWall(f, z, c, kinks) {
@@ -127,27 +130,27 @@ export function createView(fig) {
   }
   const wallS = payoffWall(sh, ZS, CORAL, [B, B + E]); scene.add(wallS);
   const wallC = payoffWall(cr, -ZS, NAVY, [B]); scene.add(wallC);
-  const labS = [label('債務者＝コールの買いの形', 'c', [12, 22, 0], wallS), label('上は開く', 'c', [182, 66, 0], wallS), label('損は E で止まる（有限責任）', 'c', [40, -54, 0], wallS)];
-  const labC = [label('債権者＝プットの売りの形', 'n', [150, 14, 0], wallC), label('利益は利息まで（図では 0 の高さ）', 'n', [150, -2, 0], wallC), label('損は最大で B', 'n', [6, -108, 0], wallC)];
+  const labS = [label(tr('債務者＝コールの買いの形', 'Debtor: shape of buying a call'), 'c', [12, 22, 0], wallS), label(tr('上は開く', 'Open upward'), 'c', [182, 66, 0], wallS), label(tr('損は E で止まる（有限責任）', 'Loss stops at E (limited liability)'), 'c', [40, -54, 0], wallS)];
+  const labC = [label(tr('債権者＝プットの売りの形', 'Creditor: shape of selling a put'), 'n', [150, 14, 0], wallC), label(tr('利益は利息まで（図では 0 の高さ）', 'Gain: up to interest (drawn at height 0)'), 'n', [150, -2, 0], wallC), label(tr('損は最大で B', 'Loss: at most B'), 'n', [6, -108, 0], wallC)];
   const kink = new THREE.Group(); scene.add(kink);
   const rect = x => [[x, -105, -ZS - 10], [x, 70, -ZS - 10], [x, 70, ZS + 10], [x, -105, ZS + 10], [x, -105, -ZS - 10]];
   kink.add(line(rect(B), NAVY, true)); kink.add(line(rect(B + E), CORAL, true));
   const kTxt = [
-    [label('', 'n', [B, 80, ZS + 10], kink), 'V＝B：ここより左は、債権者も損', 'V＝B：債権者への返済の線（同じ人なら、自分に返す）'],
-    [label('', 'c', [B + E + 4, 94, ZS + 10], kink), 'V＝B＋E：債務者の損益分岐点', 'V＝B＋E：同じ人の損益分岐点'],
+    [label('', 'n', [B, 80, ZS + 10], kink), tr('V＝B：ここより左は、債権者も損', 'V = B: left of here, creditor loses too'), tr('V＝B：債権者への返済の線（同じ人なら、自分に返す）', 'V = B: repayment line to the creditor (same person: repays oneself)')],
+    [label('', 'c', [B + E + 4, 94, ZS + 10], kink), tr('V＝B＋E：債務者の損益分岐点', "V = B + E: debtor's break-even point"), tr('V＝B＋E：同じ人の損益分岐点', "V = B + E: same person's break-even point")],
   ];
-  const zones = [label('0〜B：二人とも損', 'z', [B / 2, 96, -ZS], kink), label('B〜B＋E：債務者だけが損', 'z', [B + E / 2, 112, -ZS], kink), label('B＋E〜：誰も損をしない', 'z', [(B + E + VMAX) / 2, 96, -ZS], kink)];
+  const zones = [label(tr('0〜B：二人とも損', '0 to B: both lose'), 'z', [B / 2, 96, -ZS], kink), label(tr('B〜B＋E：債務者だけが損', 'B to B + E: only debtor loses'), 'z', [B + E / 2, 112, -ZS], kink), label(tr('B＋E〜：誰も損をしない', 'From B + E: no one loses'), 'z', [(B + E + VMAX) / 2, 96, -ZS], kink)];
 
   /* ③ 同じ人なら一本 */
   const sum = tube([[0, -B - E, 0], [VMAX, VMAX - B - E, 0]], PURPLE, 1.8); scene.add(sum);
-  const labSum = label('同じ人なら一本：V −（B＋E）', 'p t', [190, 72, 0]);
+  const labSum = label(tr('同じ人なら一本：V −（B＋E）', 'Same person, one line: V − (B + E)'), 'p t', [190, 72, 0]);
 
   /* 満期の V の印と、その V での損益の柱 */
   const vMark = new THREE.Group(); scene.add(vMark);
   const dot = c => { const m = new THREE.Mesh(new THREE.SphereGeometry(3.2, 16, 12), new THREE.MeshBasicMaterial({ color: c, transparent: true })); vMark.add(m); return m; };
   const dotS = dot(CORAL), dotC = dot(NAVY), dotT = dot(PURPLE);
   const vLine = line([[0, -110, -ZS], [0, -110, ZS], [0, 70, ZS], [0, 70, -ZS], [0, -110, -ZS]], VCOL, true); vMark.add(vLine);
-  const vLab = label('いまの V', 'v', [0, -122, ZS], vMark);
+  const vLab = label(tr('いまの V', 'V now'), 'v', [0, -122, ZS], vMark);
   const bar = c => { const m = new THREE.Mesh(new THREE.BoxGeometry(5, 1, 5), new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: .9 })); vMark.add(m); return m; };
   const barS = bar(CORAL), barC = bar(NAVY), barT = bar(PURPLE);
   const setBar = (m, x, y, z) => { m.scale.y = Math.max(.01, Math.abs(y)); m.position.set(x, y / 2, z); };
@@ -173,23 +176,23 @@ export function createView(fig) {
   const vIn = root.querySelector('#cdd-v'), vv = root.querySelector('.cdd__vv'), who = root.querySelector('.cdd__who');
   const r = n => root.querySelector(`[data-r="${n}"]`);
   function setV() {
-    const v = +vIn.value; vv.textContent = 'V＝' + v;
-    r(1).textContent = `満期に受け取る ${Math.min(v, B)}／損益 ${sg(cr(v))}`;
-    r(2).textContent = `満期に受け取る ${Math.max(0, v - B)}／損益 ${sg(sh(v))}`;
-    r(3).textContent = `満期に受け取る ${v}／損益 ${sg(v - B - E)}`;
+    const v = +vIn.value; vv.textContent = tr('V＝', 'V = ') + v;
+    r(1).textContent = tr(`満期に受け取る ${Math.min(v, B)}／損益 ${sg(cr(v))}`, `Receives ${Math.min(v, B)} at the due date / profit and loss ${sg(cr(v))}`);
+    r(2).textContent = tr(`満期に受け取る ${Math.max(0, v - B)}／損益 ${sg(sh(v))}`, `Receives ${Math.max(0, v - B)} at the due date / profit and loss ${sg(sh(v))}`);
+    r(3).textContent = tr(`満期に受け取る ${v}／損益 ${sg(v - B - E)}`, `Receives ${v} at the due date / profit and loss ${sg(v - B - E)}`);
     const lc = -cr(v), ls = Math.max(0, -sh(v));
-    who.innerHTML = cur === 2 ? `同じ人なら（紫）、損も得も全部その人に戻る（損益 ${sg(v - B - E)}）。ほかに損を受け持つ人はいない`
-      : (lc > 0 && ls > 0) ? `損をしているのは、<span class="c">債務者（${ls}）</span>と<span class="n">債権者（${lc}）</span>。債務者の損は E で止まり、残りは債権者が受け持つ`
-      : ls > 0 ? `損をしているのは、<span class="c">債務者だけ（${ls}）</span>。債権者は B を全額受け取る`
-      : `誰も損をしていない。増えた分は<span class="c">債務者</span>のもの（+${v - B - E}）`;
+    who.innerHTML = cur === 2 ? tr(`同じ人なら（紫）、損も得も全部その人に戻る（損益 ${sg(v - B - E)}）。ほかに損を受け持つ人はいない`, `If the same person (purple), all the loss and all the gain come back to that person (profit and loss ${sg(v - B - E)}). There is no other person to take on the loss`)
+      : (lc > 0 && ls > 0) ? tr(`損をしているのは、<span class="c">債務者（${ls}）</span>と<span class="n">債権者（${lc}）</span>。債務者の損は E で止まり、残りは債権者が受け持つ`, `Those losing are <span class="c">the debtor (${ls})</span> and <span class="n">the creditor (${lc})</span>. The debtor's loss stops at E, and the creditor takes on the rest`)
+      : ls > 0 ? tr(`損をしているのは、<span class="c">債務者だけ（${ls}）</span>。債権者は B を全額受け取る`, `The one losing is <span class="c">only the debtor (${ls})</span>. The creditor receives all of B`)
+      : tr(`誰も損をしていない。増えた分は<span class="c">債務者</span>のもの（+${v - B - E}）`, `No one is losing. What has grown belongs to <span class="c">the debtor</span> (+${v - B - E})`);
     dotS.position.set(v, sh(v), 0); dotC.position.set(v, cr(v), 0); dotT.position.set(v, v - B - E, 0);
-    vLine.position.x = v; vLab.position.x = v; vLab.userData.el.textContent = 'いまの V＝' + v;
+    vLine.position.x = v; vLab.position.x = v; vLab.userData.el.textContent = tr('いまの V＝', 'V now = ') + v;
     const zi = v < B ? 0 : v < B + E ? 1 : 2; zones.forEach((l, i) => l.userData.el.classList.toggle('on', i === zi));
   }
   vIn.addEventListener('input', setV);
   const playBtn = root.querySelector('.cdd__play');
   let playing = false, vPos = 160, vDir = -1, lastStep = 0;
-  function setPlay(on) { if (on === playing) return; playing = on; vPos = +vIn.value; playBtn.textContent = on ? '止める' : '再生：企業価値 V を動かす'; playBtn.setAttribute('aria-pressed', on ? 'true' : 'false'); if (on && cur === 0) go(1); }
+  function setPlay(on) { if (on === playing) return; playing = on; vPos = +vIn.value; playBtn.textContent = on ? tr('止める', 'Stop') : tr('再生：企業価値 V を動かす', 'Play: move the company value V'); playBtn.setAttribute('aria-pressed', on ? 'true' : 'false'); if (on && cur === 0) go(1); }
   playBtn.addEventListener('click', () => setPlay(!playing));
   vIn.addEventListener('pointerdown', () => setPlay(false));
   vbox.addEventListener('click', e => { const b = e.target.closest('button[data-v]'); if (b) { setPlay(false); vIn.value = b.dataset.v; setV(); } });

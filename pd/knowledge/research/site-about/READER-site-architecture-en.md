@@ -46,7 +46,7 @@ This site is read as software that is loaded into an LLM agent and used.
 
 This site is read as a model of the concepts of Project Design Theory.
 
-<div><ul><li>Applied to this site (adapter): <a href="site-uml-en.html">Connecting This Site to UML</a></li><li>What UML is (external library): <a href="uml-en.html">What Is UML?</a></li></ul></div>
+<div><ul><li>Applied to this site (adapter): <a href="site-uml-en.html">Connecting This Site to UML</a></li><li>What UML is (external library): <a href="uml-en.html">What Is UML?</a></li><li>One map of how the concept and method pages connect (under construction): <a href="uml-overview-en.html">UML Overview Map - Contents</a></li></ul></div>
 
 ## Connecting this site to DITA
 

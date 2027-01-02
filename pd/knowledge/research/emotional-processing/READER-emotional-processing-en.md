@@ -1,6 +1,6 @@
 ---
 title: "What Is Emotional Processing?"
-status: English edition of READER-emotional-processing.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-emotional-processing.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -50,7 +50,7 @@ Its counterpart, symbolic information processing, is defined in the same form. I
 | Definition | A flow of transformation, from the input in which emotion arises to the output (a provisional definition put together from pjdhiro's view and descriptions in research) |
 | Desired emotional processing | The process of noticing, feeling, naming and expressing the emotion that arose on contact with a disturbing event, and settling it to the point where other experiences and behavior are not disrupted |
 | Use on this site | A repeated process of taking in, sorting out and digesting emotion (pjdhiro's view) |
-| Counterpart | Symbolic information processing, seen mainly in terms of words and symbols ("[What Is Symbolic Information Processing](symbolic-processing-en.html)") |
+| Counterpart | Symbolic information processing, seen mainly in terms of words and symbols ("[What Is Symbolic Information Processing?](symbolic-processing-en.html)") |
 | Conditions where it works | 🚧 Under construction |
 
 </div>
@@ -147,17 +147,21 @@ Emotional processing as this site uses it is a way of speaking that pjdhiro bega
 
 <!--OPEN-->
 
-Rachman stated that people process most unpleasant events well, but that when they cannot absorb an emotional disturbance, feelings intrude often and it becomes hard to concentrate on daily matters (as introduced in Martino et al. 2019). A state in which memories intrude again and again is seen as a sign that the event has not yet been processed enough (as introduced in Gay et al. 2017). Emotional processing can be read as having been a term for looking at this difference between when things settle and when they do not (Claude's reading).
+<a id="ep-why-rachman"></a>Rachman stated that people process most unpleasant events well, but that when they cannot absorb an emotional disturbance, feelings intrude often and it becomes hard to concentrate on daily matters (as introduced in Martino et al. 2019).
+
+A state in which memories intrude again and again is seen as a sign that the event has not yet been processed enough (as introduced in Gay et al. 2017). Emotional processing can be read as having been a term for looking at this difference between when things settle and when they do not (Claude's reading).
 
 <a id="ep-why"></a>On this site there is a different reason. pjdhiro sees that something is missed when communication in projects is looked at through symbolic information processing alone.
 
 <strong>pjdhiro's view (translated by Claude):</strong> Communication has, broadly, two sides. There is the side of words and information, caught with the ears and eyes, and the side of emotion, felt through the reactions of the mind.
 
-Symbolic information processing is connecting input, processing and output, and linking pieces of work together as in a process diagram. Gantt charts, which show the schedule of work, and the WBS (work breakdown structure), which divides the scope of work, are also placed on this side. pjdhiro sees this side as the one that project textbooks such as the PMBOK Guide have treated in detail. pjdhiro also sees conveying and understanding information through words and symbols as something treated in detail in logic and sociology too, with information science at the center. On their own blog, pjdhiro has left out explanation of the side of symbolic information processing and written with the focus on emotional processing.
+Symbolic information processing is connecting input, processing and output, and linking pieces of work together as in a process diagram. Gantt charts, which show the schedule of work, and the WBS (work breakdown structure), which divides the scope of work, are also placed on this side. pjdhiro sees this side as the one that project textbooks such as the PMBOK Guide have treated in detail.
+
+pjdhiro also sees conveying and understanding information through words and symbols as something treated in detail in logic and sociology too, with information science at the center. On their own blog, pjdhiro has left out explanation of the side of symbolic information processing and written with the focus on emotional processing.
 
 Some people see the workings of the brain and the workings of the mind as separate things. When communication is talked about, too, information and emotion are sometimes spoken of separately, and communication between computers has no emotion. On the other hand, taking the broad view of processing signals, pjdhiro sees people as processing symbols and emotions at the same time, each relying on the other. Emotional processing is a term that, from that view, singles out one aspect of information processing in the broad sense of processing signals.
 
-The provisional definition of information processing in the broad sense is on the concept page "[What Is Information Processing](information-processing-en.html#ip-definition)". Its counterpart, symbolic information processing, is in "[What Is Symbolic Information Processing](symbolic-processing-en.html)".
+The provisional definition of information processing in the broad sense is on the concept page "[What Is Information Processing?](information-processing-en.html#ip-definition)". Its counterpart, symbolic information processing, is in "[What Is Symbolic Information Processing?](symbolic-processing-en.html)".
 
 ## Fine points hidden in the shadow of emotional processing
 
@@ -201,7 +205,7 @@ The first is that the processing of the lower layers cannot be seen from the upp
 
 The second is that, though making up for things in the upper layers works, the source of the disturbance remains in the lower layer. In OSI, the data link layer detects errors that occur in the physical layer and in some cases corrects them. Errors it cannot correct are reported to the upper layer. The transport layer, too, in the connection mode, sometimes detects end-to-end errors and recovers from them. But no layer's making up for things quiets the very disturbance riding on the lines of the physical layer. In the mind, too, one can reread the results that have arrived through words and knowledge. But when the layer of signals itself is disturbed, pjdhiro sees, putting only the layer of words in order does not settle the disturbance. What is alike is the form: making up for things in the upper layers works, but does not reach the source of the disturbance. This is not to say that even which layer corrects errors, and by what procedure, is the same. The defense that tries to handle emotion by retreating into words and abstraction (intellectualization) can also, in some cases, be read as this form.
 
-That the body's signals affect emotion and cognition is treated in research on interoception. The research on interoception is gathered in the chapter "[Emotion and the sense of the inside of the body](inseparable-abilities.html#ia-feeling)" of "Where thought, psyche, and bodily knowing cannot be separated" (in Japanese). The neuroscientist Anil Seth, introduced there, puts forward the hypothesis that the content of an emotion is decided by the brain inferring what caused the changes in the state of the body. This inferring is not a prediction that the person makes consciously. Seth and the neuroscientist Karl Friston describe the hypotheses and beliefs in this inferring not as consciously held mental states but as probability distributions encoded in neurons.
+That the body's signals affect emotion and cognition is treated in research on interoception. The research on interoception is gathered in the chapter "[Emotion and the sense of the inside of the body](inseparable-abilities-en.html#ia-feeling)" of "Where thought, psyche, and bodily knowing cannot be separated" (in Japanese). The neuroscientist Anil Seth, introduced there, puts forward the hypothesis that the content of an emotion is decided by the brain inferring what caused the changes in the state of the body. This inferring is not a prediction that the person makes consciously. Seth and the neuroscientist Karl Friston describe the hypotheses and beliefs in this inferring not as consciously held mental states but as probability distributions encoded in neurons.
 
 <details><summary>Note — the limits of the analogy</summary>
 
@@ -211,7 +215,7 @@ The analogy has its limits. The layers of OSI were designed by people, who drew 
 
 <details><summary>Sources</summary>
 
-Sources: ITU-T Recommendation X.200 (07/1994) | ISO/IEC 7498-1:1994. *Information technology – Open Systems Interconnection – Basic Reference Model: The basic model* (checked against the text in the PDF taken from the [public page of ITU-T](https://www.itu.int/rec/T-REC-X.200-199407-I/en). The seven layers are in 6.1.2 [p.28]; that a lower layer passes on services, in 6.1.4 and 6.1.5 [p.28]; the principle that changes inside a layer should not affect the other layers, in 6.2.1 j) [p.30]; the principle that the boundaries of a layer are placed only with the layers just above and just below, in 6.2.1 k) [p.30]; that the application layer is the only entrance, in 7.1.2.1 [p.32]; that the transport layer takes over the details of delivery, in 7.4.2.1 [p.37]; the detection of and recovery from end-to-end errors, in 7.4.4.1.1 e) and f) [p.39]; that the data link layer detects errors of the physical layer and in some cases corrects them, in 7.6.2.2 [p.46]; that errors it cannot correct are reported to the upper layer, in 7.6.3.7 [p.47]; the purpose of the physical layer, in 7.7.2 [p.49]). Russell, J. A. ([2003](https://doi.org/10.1037/0033-295x.110.1.145)) Core affect and the psychological construction of emotion. *Psychological Review* 110(1), 145–172 (checked against the text in the [Wayback record of the version on the page of the author's university](https://web.archive.org/web/20060908060247/http://www2.bc.edu/~russeljm/publications/psyc-rev2003.pdf). That people do not have "direct access" to these causal connections is on p.145; the definition of core affect is in Table 1 on p.147; the definition of emotional meta-experience is in Table 2 on the same page; that meta-experience is not looking inside and naming but a categorization of one's own state is on p.150). Seth, A. K. ([2013](https://doi.org/10.1016/j.tics.2013.09.007)) Interoceptive inference, emotion, and the embodied self. *Trends in Cognitive Sciences* 17(11), 565–573 (checked against the text in the [version in the institutional repository of the University of Sussex](https://sussex.figshare.com/articles/journal_contribution/23407619) [CC BY 4.0]. That the content of an emotion is decided by inference about the causes of changes in the body is on p.567; that the supporting evidence is indirect is on p.569). Seth, A. K., & Friston, K. J. ([2016](https://doi.org/10.1098/rstb.2016.0007)) Active interoceptive inference and the emotional brain. *Philosophical Transactions of the Royal Society B* 371(1708), 20160007 (checked against the text in the [publisher's version at PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5062097/) [CC BY]. The hypotheses and beliefs are described "not as consciously held mental states, but as neuronally encoded probability distributions" in the introduction). Barrett, L. F., & Simmons, W. K. ([2015](https://doi.org/10.1038/nrn3950)) Interoceptive predictions in the brain. *Nature Reviews Neuroscience* 16(7), 419–429 (checked against the text in the [author manuscript at PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/). "interoceptive experience may largely reflect limbic predictions about the expected state of the body that are constrained by ascending visceral sensations" is in the abstract). Diehl, M., Chui, H., Hay, E. L., Lumley, M. A., Grühn, D., & Labouvie-Vief, G. ([2014](https://doi.org/10.1037/a0033619)) Change in coping and defense mechanisms across adulthood: Longitudinal findings in a European-American sample. *Developmental Psychology* 50(2), 634–648 (checked against the text in the [author manuscript at PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3936469/). The place that reads an increase in intellectualization as an increase in a more mature defense, which tries to handle emotion by retreating into words and abstraction, is the "Discussion"). The kinds and levels of defense are in "[What Are Psychological Defense Mechanisms](defense-mechanisms.html)" (in Japanese).
+Sources: ITU-T Recommendation X.200 (07/1994) | ISO/IEC 7498-1:1994. *Information technology – Open Systems Interconnection – Basic Reference Model: The basic model* (checked against the text in the PDF taken from the [public page of ITU-T](https://www.itu.int/rec/T-REC-X.200-199407-I/en). The seven layers are in 6.1.2 [p.28]; that a lower layer passes on services, in 6.1.4 and 6.1.5 [p.28]; the principle that changes inside a layer should not affect the other layers, in 6.2.1 j) [p.30]; the principle that the boundaries of a layer are placed only with the layers just above and just below, in 6.2.1 k) [p.30]; that the application layer is the only entrance, in 7.1.2.1 [p.32]; that the transport layer takes over the details of delivery, in 7.4.2.1 [p.37]; the detection of and recovery from end-to-end errors, in 7.4.4.1.1 e) and f) [p.39]; that the data link layer detects errors of the physical layer and in some cases corrects them, in 7.6.2.2 [p.46]; that errors it cannot correct are reported to the upper layer, in 7.6.3.7 [p.47]; the purpose of the physical layer, in 7.7.2 [p.49]). Russell, J. A. ([2003](https://doi.org/10.1037/0033-295x.110.1.145)) Core affect and the psychological construction of emotion. *Psychological Review* 110(1), 145–172 (checked against the text in the [Wayback record of the version on the page of the author's university](https://web.archive.org/web/20060908060247/http://www2.bc.edu/~russeljm/publications/psyc-rev2003.pdf). That people do not have "direct access" to these causal connections is on p.145; the definition of core affect is in Table 1 on p.147; the definition of emotional meta-experience is in Table 2 on the same page; that meta-experience is not looking inside and naming but a categorization of one's own state is on p.150). Seth, A. K. ([2013](https://doi.org/10.1016/j.tics.2013.09.007)) Interoceptive inference, emotion, and the embodied self. *Trends in Cognitive Sciences* 17(11), 565–573 (checked against the text in the [version in the institutional repository of the University of Sussex](https://sussex.figshare.com/articles/journal_contribution/23407619) [CC BY 4.0]. That the content of an emotion is decided by inference about the causes of changes in the body is on p.567; that the supporting evidence is indirect is on p.569). Seth, A. K., & Friston, K. J. ([2016](https://doi.org/10.1098/rstb.2016.0007)) Active interoceptive inference and the emotional brain. *Philosophical Transactions of the Royal Society B* 371(1708), 20160007 (checked against the text in the [publisher's version at PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5062097/) [CC BY]. The hypotheses and beliefs are described "not as consciously held mental states, but as neuronally encoded probability distributions" in the introduction). Barrett, L. F., & Simmons, W. K. ([2015](https://doi.org/10.1038/nrn3950)) Interoceptive predictions in the brain. *Nature Reviews Neuroscience* 16(7), 419–429 (checked against the text in the [author manuscript at PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/). "interoceptive experience may largely reflect limbic predictions about the expected state of the body that are constrained by ascending visceral sensations" is in the abstract). Diehl, M., Chui, H., Hay, E. L., Lumley, M. A., Grühn, D., & Labouvie-Vief, G. ([2014](https://doi.org/10.1037/a0033619)) Change in coping and defense mechanisms across adulthood: Longitudinal findings in a European-American sample. *Developmental Psychology* 50(2), 634–648 (checked against the text in the [author manuscript at PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3936469/). The place that reads an increase in intellectualization as an increase in a more mature defense, which tries to handle emotion by retreating into words and abstraction, is the "Discussion"). The kinds and levels of defense are in "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)".
 
 </details>
 
@@ -221,7 +225,31 @@ Sources: ITU-T Recommendation X.200 (07/1994) | ISO/IEC 7498-1:1994. *Informatio
 
 <!--OPEN-->
 
-🚧 Under construction
+<a id="ep-five"></a>How does emotional processing come into being? Let us line up what was written in [the table from input to output](#ep-general-flow) and in [why the term was singled out](#ep-why-rachman) along the five stages of creation.
+
+Claude's reading: might emotional processing correspond to the vortex? An emotion that has arisen intrudes on other experiences and behavior and collides with them, and from there a flow of transformation is born.
+
+- **Field**: one has not yet come into contact with the disturbing event. Nor does one feel that anything is being disrupted.
+- **Wave**: one comes into contact with the event. Its meaning is estimated quickly, without awareness, and emotion arises.
+- **Edge**: the emotion that has arisen intrudes on other experiences and behavior. The feeling and the matter at hand collide, and it can become hard to concentrate.
+- **Vortex**: as one feels the emotion, notices it and names it, what was received changes form and goes out as words and behavior. This flow of transformation, from the input in which emotion arises to the output, is emotional processing.
+- **Bundle**: the disturbance settles, and other experiences and behavior go on without being disrupted. When the emotion is avoided or held down for a long time, it can also remain in a form in which thoughts intrude again and again.
+
+Not every emotional processing settles in a good form. Some of it, like the "no" phase of small children, goes on while colliding with the people around ([desired emotional processing](#ep-desired)).
+
+When a feeling intrudes again and again, the clue may lie not only in concentrating once more on the matter at hand but also in seeing whether there is an event that has not yet been fully felt.
+
+What Rachman wrote about is the emotion that arises from unpleasant events. Whether the same can be said of happy emotions has not yet been looked at on this page. It is Claude who read the place where emotion intrudes and collides as the edge.
+
+<details><summary>Sources — where the five stages were taken from</summary>
+
+- **Field**: written by Claude, from the descriptions of the wave and the edge below, as the state before the intrusion occurs
+- **Wave**: "Input" and "Processing: appraisal" in [the table from input to output](#ep-general-flow). The model of Baker and colleagues (as introduced in Martino et al. 2019)
+- **Edge**: the intrusion of feelings, in [why the term was singled out](#ep-why-rachman). Rachman 1980 (as introduced in the same paper)
+- **Vortex**: the sentence of the [provisional definition](#ep-definition)
+- **Bundle**: Rachman's definition in [emotional processing as used in research](#ep-research), and "When something remains" in [the table from input to output](#ep-general-flow)
+
+</details>
 
 ## What does emotional processing refer to within this site?
 
@@ -239,13 +267,13 @@ In seeing everything from receiving to putting out as one flow, it is the same a
 
 | Frame | Group | Elements | Where to look in detail |
 |---|---|---|---|
-| Input | Settling oneself; noticing | Bringing the mind back into order and, with one's own bodily reactions and sense of something being off as clues, catching feelings and thoughts within awareness | [What Is Shikan](shikan.html) (in Japanese); [What Is a Signal](signal-en.html) |
-| Input | Receiving from the other person | Emotional contagion. Receiving emotional stimuli from the outside environment and from involvement with people | [What Is Emotional Contagion](emotional-contagion-en.html); [What Is Empathy](empathy.html#気持ちがうつる情動伝染) (in Japanese) |
-| Processing | Dividing and knowing (separation) | Emotional metacognition and psychological boundaries. Watching emotions and seeing one's own reactions from outside. Separating other people's emotions from one's own | [What Is Metacognition](metacognition.html) (in Japanese); [What is the self-other boundary?](self-other-boundary.html) (in Japanese) |
-| Processing | Accepting and holding (inclusion) | Acceptance. Not denying the emotion, and accepting that it is there | [What Is Acceptance?](acceptance.html) (in Japanese); [What Is Holding (*hōji*)](holding.html) (in Japanese) |
-| Processing | Digesting | Value. Sensing value from intricate movements of the mind | [What Is Value](value-en.html); [What Are Forgiveness and Salvation](forgiveness-salvation.html) (in Japanese) |
-| Output | Passing on | Interpretation and compassion. Putting out the emotion after processing | [What Is Interpretation](interpretation-en.html); [What Is Compassion](compassion-en.html) |
-| Output | Accumulating, leaking | What cannot be fully processed accumulates or leaks (projection, acting out and so on) | [What Are Psychological Defense Mechanisms](defense-mechanisms.html) (in Japanese) |
+| Input | Settling oneself; noticing | Bringing the mind back into order and, with one's own bodily reactions and sense of something being off as clues, catching feelings and thoughts within awareness | [What Is Shikan](shikan-en.html); [What Is a Signal?](signal-en.html) |
+| Input | Receiving from the other person | Emotional contagion. Receiving emotional stimuli from the outside environment and from involvement with people | [What Is Emotional Contagion?](emotional-contagion-en.html); [What Is Empathy](empathy-en.html#feelings-passing-from-person-to-person-emotional-contagion) |
+| Processing | Dividing and knowing (separation) | Emotional metacognition and psychological boundaries. Watching emotions and seeing one's own reactions from outside. Separating other people's emotions from one's own | [What Is Metacognition](metacognition-en.html); [What Is the Self-Other Boundary?](self-other-boundary-en.html) |
+| Processing | Accepting and holding (inclusion) | Acceptance. Not denying the emotion, and accepting that it is there | [What Is Acceptance?](acceptance-en.html); [What Is Holding (Hōji)?](holding-en.html) |
+| Processing | Digesting | Value. Sensing value from intricate movements of the mind | [What Is Value?](value-en.html); [What Are Forgiveness and Salvation?](forgiveness-salvation-en.html) |
+| Output | Passing on | Interpretation and compassion. Putting out the emotion after processing | [What Is Interpretation?](interpretation-en.html); [What Is Compassion?](compassion-en.html) |
+| Output | Accumulating, leaking | What cannot be fully processed accumulates or leaks (projection, acting out and so on) | [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html) |
 
 </div>
 
@@ -257,7 +285,7 @@ From here, for each element, what is received, what happens and what is passed o
 
 *Shikan* is quieting the mind and watching what has arisen as it is. Meditation is included in it as one kind. When scattered awareness is settled and the mind is brought to 0, one comes into a quiet state in which even slight changes in emotion can be noticed. What matters, pjdhiro sees, is noticing what "feeling" is, more than being particular about the correct form.
 
-*Shikan* also continues into the emotional metacognition that comes next. Watching what has arisen and pointing at it in the mind as "that" corresponds to dividing. The details are in "[What Is Shikan](shikan.html)" (in Japanese).
+*Shikan* also continues into the emotional metacognition that comes next. Watching what has arisen and pointing at it in the mind as "that" corresponds to dividing. The details are in "[What Is Shikan](shikan-en.html)".
 
 </details>
 
@@ -267,7 +295,7 @@ Emotional contagion is one person's emotion passing to another person naturally,
 
 <strong>pjdhiro's view (translated by Claude):</strong> What is important is not the strict definition of the term "emotional contagion" itself. What matters first is noticing that an exchange of emotions is actually taking place.
 
-How emotional contagion has been defined in research is in "[Feelings passing from person to person: emotional contagion](empathy.html#気持ちがうつる情動伝染)" (in Japanese) of "What Is Empathy". The content of the term for this stage is in "[What Is Emotional Contagion](emotional-contagion-en.html)".
+How emotional contagion has been defined in research is in "[Feelings passing from person to person: emotional contagion](empathy-en.html#feelings-passing-from-person-to-person-emotional-contagion)" of "What Is Empathy". The content of the term for this stage is in "[What Is Emotional Contagion?](emotional-contagion-en.html)".
 
 </details>
 
@@ -277,11 +305,11 @@ Emotional metacognition is being aware of one's own emotions as if observing the
 
 <div id="ep-labeling" data-peek-title="What Is Emotional Processing? — from the stage of emotional metacognition">
 
-One way of dividing the inside of the mind is to give a name in words to the emotion one is feeling now. Psychology calls this affect labeling, and has studied how finely emotions can be told apart under the name emotional granularity. The account of the research is in "[Naming emotions, and how finely to tell them apart](metacognition.html#mc-labeling)" (in Japanese) of "What Is Metacognition".
+One way of dividing the inside of the mind is to give a name in words to the emotion one is feeling now. Psychology calls this affect labeling, and has studied how finely emotions can be told apart under the name emotional granularity. The account of the research is in "[Naming emotions, and how finely to tell them apart](metacognition-en.html#mc-labeling)" of "What Is Metacognition".
 
 </div>
 
-How the term metacognition has been defined in research is in "[What Is Metacognition](metacognition.html)" (in Japanese), and pjdhiro's practice of pointing at the movements in the mind one by one is in "[What Is Shikan](shikan.html)" (in Japanese).
+How the term metacognition has been defined in research is in "[What Is Metacognition](metacognition-en.html)", and pjdhiro's practice of pointing at the movements in the mind one by one is in "[What Is Shikan](shikan-en.html)".
 
 </details>
 
@@ -291,11 +319,11 @@ Psychological boundaries are the ability to distinguish one's own emotions from 
 
 <div id="ep-bowen" data-peek-title="What Is Emotional Processing? — from the stage of psychological boundaries">
 
-Family psychology has given the name "differentiation of self" to something close to the form in which one separates oneself from others and still stays connected. The account of the research is in "[Separate while connected: differentiation of self](self-other-boundary.html#sb-bowen)" (in Japanese) of "What is the self-other boundary?".
+Family psychology has given the name "differentiation of self" to something close to the form in which one separates oneself from others and still stays connected. The account of the research is in "[Separate while connected: differentiation of self](self-other-boundary-en.html#sb-bowen)" of "What is the self-other boundary?".
 
 </div>
 
-Going from a place where one's own and other people's emotions are not separated to separating them, and sharing them after separating them, are in "[What is the self-other boundary?](self-other-boundary.html)" (in Japanese). The view of empathy as feeling another person's emotions as if they were one's own without being drawn into them is in "[Keeping the 'as if': empathic understanding](empathy.html#かのようにを保つ共感的理解)" (in Japanese) of "What Is Empathy".
+Going from a place where one's own and other people's emotions are not separated to separating them, and sharing them after separating them, are in "[What Is the Self-Other Boundary?](self-other-boundary-en.html)". The view of empathy as feeling another person's emotions as if they were one's own without being drawn into them is in "[Keeping the 'as if': empathic understanding](empathy-en.html#empathic-understanding-which-keeps-the-as-if)" of "What Is Empathy".
 
 </details>
 
@@ -303,7 +331,7 @@ Going from a place where one's own and other people's emotions are not separated
 
 pjdhiro sees people as sensing "value" from the various emotions of themselves and others and from intricate movements of the mind, such as feeling something to be good or bad, liking and disliking. pjdhiro also sees this value as existing as a balance of many dimensions, like a radar chart, and sees defining and evaluating it as important.
 
-The content of the term for this stage is in "[What Is Value](value-en.html)".
+The content of the term for this stage is in "[What Is Value?](value-en.html)".
 
 </details>
 
@@ -311,17 +339,17 @@ The content of the term for this stage is in "[What Is Value](value-en.html)".
 
 In this stage, one does not deny the emotion and accepts that the emotion is there. This becomes a way toward accepting, in one's emotions too, the reality that has happened. pjdhiro sees acceptance as having sides that resemble resignation and endurance, but also sees that being together with the emotion calms the mind and becomes a foundation for building trust and confidence.
 
-The content of the term for this stage is in "[What Is Acceptance?](acceptance.html)" (in Japanese). Accepting oneself is in "[What Is Self-Acceptance?](self-acceptance.html)" (in Japanese), and a way of reading that tells apart by depth the things called acceptance, such as the acceptance of death and giving up, is in "[Reading Kinds of Acceptance by Depth](acceptance-names.html)" (in Japanese).
+The content of the term for this stage is in "[What Is Acceptance?](acceptance-en.html)". Accepting oneself is in "[What Is Self-Acceptance?](self-acceptance-en.html)", and a way of reading that tells apart by depth the things called acceptance, such as the acceptance of death and giving up, is in "[Reading Kinds of Acceptance by Depth](acceptance-names-en.html)".
 
 </details>
 
 <details class="ps-sub" id="what-cannot-be-fully-processed" open><summary>Output, and what cannot be fully processed</summary>
 
-Processed emotion goes out. pjdhiro writes of this output with two terms, interpretation and compassion. The content of the two terms is in "[What Is Interpretation](interpretation-en.html)" (🚧 Under construction) and "[What Is Compassion](compassion-en.html)".
+Processed emotion goes out. pjdhiro writes of this output with two terms, interpretation and compassion. The content of the two terms is in "[What Is Interpretation?](interpretation-en.html)" (🚧 Under construction) and "[What Is Compassion?](compassion-en.html)".
 
 What cannot be fully processed accumulates, or leaks out in forms such as projection and acting out.
 
-Projection and acting out are names of what psychology has called defenses (movements that protect the mind from anxiety and pain). The kinds of defense and how they appear to the people around are in "[What Are Psychological Defense Mechanisms](defense-mechanisms.html)" (in Japanese), and how what looks threatening has been described as differing by stage of ego development is in "[What Are Developmental Stages](developmental-stages-en.html#what-looks-threatening-and-how-one-protects-oneself-changes-with-the-stage)".
+Projection and acting out are names of what psychology has called defenses (movements that protect the mind from anxiety and pain). The kinds of defense and how they appear to the people around are in "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)", and how what looks threatening has been described as differing by stage of ego development is in "[What Are Developmental Stages?](developmental-stages-en.html#what-looks-threatening-and-how-one-protects-oneself-changes-with-the-stage)".
 
 </details>
 
@@ -347,7 +375,7 @@ In the figure "[The flow of project design](../index.html#pd-flow-title)" on HOM
 
 <details class="ps-sub" id="ep-two" open data-peek-title="Running side by side with symbolic information processing (What Is Emotional Processing?)"><summary>Running side by side with symbolic information processing</summary>
 
-pjdhiro divides the practical work of projects into adapting to the environment, which fits the conditions of things, and communication, which handles conditions that are not things, and further divides communication into symbolic information processing and emotional processing. pjdhiro sees the two as being processed in parallel while depending on each other. Its counterpart, symbolic information processing, is covered by "[What Is Symbolic Information Processing](symbolic-processing-en.html)", and information processing in the broad sense, which contains the two, by "[What Is Information Processing](information-processing-en.html)".
+pjdhiro divides the practical work of projects into adapting to the environment, which fits the conditions of things, and communication, which handles conditions that are not things, and further divides communication into symbolic information processing and emotional processing. pjdhiro sees the two as being processed in parallel while depending on each other. Its counterpart, symbolic information processing, is covered by "[What Is Symbolic Information Processing?](symbolic-processing-en.html)", and information processing in the broad sense, which contains the two, by "[What Is Information Processing?](information-processing-en.html)".
 
 <figure class="glow-card reader-figure reader-figure--zoom" id="ep-flow" data-zoom data-zoom-title="The communication flow chart made by pjdhiro"><img src="../assets/img/emotional-processing-comflow.png" alt="pjdhiro's communication flow chart. On the left is a column for symbolic information processing (labeled Information Processing) and on the right a column for Emotional Processing, each divided into three stages: Input, Processing and Output. At the top center are Meditation and Feedback, with Double bind below them. Around the middle of the processing stage runs a frame, Acknowledging Diverse Values; on the information side are Decode, Interpreter and Encode, and on the emotional side Emotional Metacognition, Personal Boundaries, As-Is Analysis of Emotions, Value, Dilemmas and Acceptance. The output is Message for information processing and Emotional Contagion for emotional processing, and both return to Feedback." style="width:100%;height:auto"><figcaption>The communication flow chart made by pjdhiro. This is the original chart, in English. It can be opened large with the enlarge button at the top right. How to read it is in the fold below.</figcaption></figure>
 
@@ -380,15 +408,15 @@ The two columns can be read as not flowing separately but crossing at the double
 <a id="ep-practice"></a>What to do, and what pjdhiro actually does, are placed separately on two pages.
 
 - The structure from taking in an emotion that has arisen to passing it on, and where actions fall in it: "[The Process of Emotional Processing](emotional-processing-mine-en.html)" (🚧 Under construction)
-- Looking at the present state of one's own or another person's mind (one case in practice, based on this theory): "[People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html)". A short summary is "[People Side of Current State Analysis: Contents Page](psyche-asis-summary-en.html)"
+- Looking at the present state of one's own or another person's mind (one case in practice, based on this theory): "[People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html)". A short summary is "[People Side of Current State Analysis: Summary](psyche-asis-summary-en.html)"
 
 </details>
 
 <a id="ep-links"></a>The idea of emotional processing flows into a number of readers on this site.
 
 - Why people talk past each other with project words even when the definitions are matched: "[Project Design Theory: Contents](susumekata-en.html#communication-not-well-understood)"
-- The emotion that arises when one cannot see ahead: "[What Is Anxiety](anxiety.html)" (in Japanese)
-- Whether *anshin* (reassurance) loosens the protection or hardens it: "[What is *anshin*?](anshin.html)" (in Japanese)
+- The emotion that arises when one cannot see ahead: "[What Is Anxiety](anxiety-en.html)"
+- Whether *anshin* (reassurance) loosens the protection or hardens it: "[What is *anshin*?](anshin-en.html)"
 - Whether people in a team can say what they think: "[What Is Psychological Safety?](psychological-safety-en.html)"
 - What has been grouped together as abilities for relating to people: "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)"
 - The central reader of this site: "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)"
@@ -398,6 +426,7 @@ The two columns can be read as not flowing separately but crossing at the double
 
 <!--OPEN-->
 
+- **Processing emotion**: repeating the taking in, sorting out and digesting of emotion. The five below are what happens within it.
 - **Appraising**: estimating the meaning of the event quickly, without awareness.
 - **Experiencing**: feeling the emotion as one whole.
 - **Noticing**: noticing the emotion and telling it apart.
@@ -406,11 +435,23 @@ The two columns can be read as not flowing separately but crossing at the double
 
 What to do in what order is in "[The Process of Emotional Processing](emotional-processing-mine-en.html)".
 
+Emotional processing also has a side of ending up. It is placed separately in the next chapter.
+
+## Falling
+
+<!--OPEN-->
+
+- **Arising**: one comes into contact with an event, and emotion arises.
+
+What is written here is the side of ending up ([Falling](falling-en.html)). What one can do after the emotion has arisen is in "[The Process of Emotional Processing](emotional-processing-mine-en.html)".
+
 ## How might it be received, depending on the stage of development?
 
 <!--OPEN-->
 
-🚧 Under construction
+It can be inferred that the term emotional processing may be received in different directions depending on the stage of development of the mind. The same remark, "let's process that emotion", may be heard as advice to hide a weakness, as an instruction to clear it away quickly, or as permission to go on holding it. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:emotional-processing-en-->
 
 ## Held questions
 

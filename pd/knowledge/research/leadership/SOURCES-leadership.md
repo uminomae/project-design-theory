@@ -18,12 +18,14 @@
 | World Economic Forum (2025). *Global Skills Taxonomy Adoption Toolkit* | https://reports.weforum.org/docs/WEF_Global_Skills_Taxonomy_Adoption_Toolkit_2025.pdf （出版社の版） | 定義の文は無い。p.33・p.34 で「Leadership and social influence」は Level 3、上の Level 2 は「Working with others」。p.33 の例の表で、その下の Level 4 に Persuasion and negotiation／Liaising, networking and exchanging information／Building trust／Ethical leadership（「an example for a group of skills」と断った例） |
 | Rooke, D., & Torbert, W. R. (1998). *Organization Development Journal* 16(1), 11–28 | 写しと頁は `pd/knowledge/research/flow-patterns/ANALYSIS-stages-to-components-20261205.md` のとおり | p.11（要旨）「the 5 CEOs measuring at the late Strategist stage of development supported 15 progressive organizational transformations. By contrast, the 5 CEOs measuring at pre-Strategist stages of development supported a total of 0 progressive organizational transformations.」（文字の層から） |
 | Laloux, F. (2014). *Reinventing Organizations* | `pd/knowledge/research/love-driven-dev/SURVEY-teal-laloux-20261116.md` のとおり | p.41「This means that an organization cannot evolve beyond its leadership's stage of development.」 |
-| Hartley, J., & Benington, J. (2010). Leadership concepts. In *Leadership for Healthcare*, 13–23. Policy Press. https://www.jstor.org/stable/j.ctt9qgmjk.6 | https://www.vumc.org/faculty/sites/default/files/leadership%20concepts.pdf 。ヴァンダービルト大学医療センターの教員向けのサイトに置かれた、JSTOR の出版社の版。写しの権利は未確認 | p.15「we use a threefold typology of leadership concepts」。p.16 表 2.1（人・地位・過程）。p.17「The disadvantage of such approaches is that they can idealise particular individuals」。p.18「the exercise of authority is not necessarily leadership」。p.20「Each has something to contribute to our understanding of leadership but each is deficient if applied in isolation on its own.」p.23「leadership may have elements of all three」 |
+| Hartley, J., & Benington, J. (2010). Leadership concepts. In *Leadership for Healthcare*, 13–24. Policy Press. https://www.jstor.org/stable/j.ctt9qgmjk.6 | https://www.vumc.org/faculty/sites/default/files/leadership%20concepts.pdf 。ヴァンダービルト大学医療センターの教員向けのサイトに置かれた、JSTOR の出版社の版。写しの権利は未確認 | p.15「we use a threefold typology of leadership concepts」。p.16 表 2.1（人・地位・過程）。p.17「The disadvantage of such approaches is that they can idealise particular individuals」。p.18「the exercise of authority is not necessarily leadership」。p.20「Each has something to contribute to our understanding of leadership but each is deficient if applied in isolation on its own.」p.23「leadership may have elements of all three」 |
 | Dinh, J. E., Lord, R. G., Gardner, W., Meuser, J. D., Liden, R. C., & Hu, J. (2014). *The Leadership Quarterly* 25(1), 36–62. https://doi.org/10.1016/j.leaqua.2013.11.005 | https://web.archive.org/web/20240602071139/https://durham-repository.worktribe.com/preview/1437484/11980.pdf 。ダラム大学の機関リポジトリの著者稿の Wayback の記録。頁は著者稿 | pp.77–78 表 2（752 本・10 誌・2000–2012。前からある論 9 種・新しい論 8 種）。p.13「only in 11 instances were traits solely investigated」 |
 | Judge, T. A., Bono, J. E., Ilies, R., & Gerhardt, M. W. (2002). *Journal of Applied Psychology* 87(4), 765–780. https://doi.org/10.1037/0021-9010.87.4.765 | 著者のサイトの写しの Wayback の記録（2024-06-29） | p.765「222 correlations from 73 samples」「multiple correlation of .48 with leadership」。p.767 leader emergence と leadership effectiveness の定め。p.772 emergence .53・effectiveness .39 |
 | Uhl-Bien, M. (2006). *The Leadership Quarterly* 17(6), 654–676. https://doi.org/10.1016/j.leaqua.2006.10.007 | https://web.archive.org/web/20261031001605/https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1018&context=leadershipfacpub 。機関リポジトリの写しの Wayback の記録 | p.655「starts with processes and not persons」「This perspective does not restrict leadership to hierarchical positions or roles.」p.656 どちらが最善かを争わない |
 | Day, D. V., et al. (2014). *The Leadership Quarterly* 25(1), 63–82. https://doi.org/10.1016/j.leaqua.2013.11.004 | https://harrt.ucla.edu/wp-content/uploads/2016/05/25-Year-Review-of-Leader-Development-Day-et-al.-2014-LQ.pdf 。大学のサイトの出版社の版。写しの権利は未確認 | p.64「Leader development focuses on developing individual leaders whereas leadership development focuses on a process of development that inherently involves multiple individuals」 |
 | McCauley, C. (2014). *Making Leadership Happen*. Center for Creative Leadership | https://www.ccl.org/wp-content/uploads/2016/10/MakingLeadershipHappen.pdf （発行元の白書） | p.1「happens in the interactions and exchanges among people with shared work」「the only way to know if leadership has happened is to look for the presence of these three outcomes」。p.2「Sometimes it simply emerges in the conversations and interactions among people working together.」 |
+| Uhl-Bien, M., Marion, R., & McKelvey, B. (2007). *The Leadership Quarterly* 18(4), 298–318. https://doi.org/10.1016/j.leaqua.2007.04.002 | https://digitalcommons.unl.edu/leadershipfacpub/18/ 。ネブラスカ大学リンカーン校の機関リポジトリの写し | p.299「requires that we distinguish between leadership and leaders」「leadership as an emergent, interactive dynamic that is productive of adaptive outcomes」「leaders as individuals who act in ways that influence this dynamic and the outcomes」。使うのは `leadership-names/` |
+| DeRue, D. S., & Ashford, S. J. (2010). *Academy of Management Review* 35(4), 627–647. https://doi.org/10.5465/amr.2010.53503267 | https://web.archive.org/web/2022/https://www.up.ac.za/media/shared/78/ZP_Files/2020/derue_ashford-2010.zp195280.pdf 。プレトリア大学のサイトに置かれた出版社の版の、Wayback の記録。写しの権利は未確認 | p.627「why some supervisors are not seen as leaders」。p.638「Granting can occur both in response to claiming acts and without a prior claim by the focal person」。p.640「leadership is not synonymous with holding a supervisory position」。理論の論文。使うのは `leadership-names/` |
 
 ## 二次資料（辞書）
 
@@ -44,3 +46,19 @@ Stogdill (1950)・Lewin, Lippitt & White (1939)・Heifetz & Laurie (1997)・OED 
 ## 本文に使わなかったもの（2026-12-14 の点検で外した）
 
 - Merron, Fisher & Torbert (1987) p.283：前の調べの記録に「本文照合済（ボストン・カレッジの機関リポジトリの写しの Wayback）」とあるが、写しの URL が記録に無く、読者が開ける写しへのリンクを張れないため、ページからは外した。
+
+## 探索の記録だけで使ったもの（2026-12-31）
+
+リーダーとリーダーシップの書き分けを調べたときの出典のうち、Shaughnessy ほか 2017 などは、ページに載せていない。読んだ写しと頁は `../leadership-names/EXPLORE-leader-and-leadership-20261231.md` に置く。
+
+## 状況に合わせる論と、リーダーの見え方（2026-12-31）
+
+ページに使ったもの：Pascarella 1985・The Center for Leadership Studies の頁・Ito ほか 2020・Gruda & Kafetsios 2022・Hayden & Molenkamp（どれも本文照合済。頁と写しはページの出典の行）。Freud・Fletcher & Jacques・Baum・Greenleaf は `leadership-names.html` の出典の行。
+
+使わなかったもの：
+
+- Hersey & Blanchard (1969)・Vecchio (1987)・Blanchard, Zigarmi & Nelson (1993)・Thompson & Vecchio (2009)・Bennis & Shepard (1956)：未照合（有料）。
+- Fox (2018)、ダラム大学の博士論文（https://etheses.durham.ac.uk/id/eprint/12569/ ）：要旨照合済。愛着の回避が高い人ほど、相手を見るより、自分の持つリーダー像に頼って評価した。
+- 状況対応 II 型の 2001 年の記事：第三者が上げた写しだけなので使わない。
+- オーストラリア陸軍のサイトにあった 9 頁の要約：書いた人が分からないので使わない。
+- 検証の広い跡は `../flow-patterns/SURVEY-situation-analysis-20261205.md` の 5 節。

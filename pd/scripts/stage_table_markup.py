@@ -6,6 +6,7 @@
 - <!--STAGE-FEATURES-->：段階の特徴（features。段階ごとに面の箇条で並べ、段階ごとに閉じた畳みにする）。本文に置くのはまとめのページの
   一か所だけで、ほかからは小窓（stage-descriptions.html#stage-features。2026-12-19 に心の状態の言葉から一枚に分けた）で呼ぶ。段階へは #stage-features-<段階の id> で跳べる。
 - <!--MIND-STATE-SUMMARY-->：まとめのページ。日本語の言葉の表を、言葉ごとに畳んで並べる（表と特記事項）。
+  英語版は <!--MIND-STATE-SUMMARY-EN-->。英語版の表のある言葉だけを並べ、畳みの id は日本語版と同じにする（2027-01-01）。
 - <!--STAGE-TABLE:名前-->：推測の無い段階の表（tables[名前]）。表を包む div は正本 MD の側に書く。
   やり方のページの「どう読まれるか」の表（tables[method-…]・列は推測）も同じ印で置く（2026-12-23）。
 - <!--WORD-PEEK:id-->・<!--WORD-PEEKS:id,id-->（2026-12-07・Love駆動開発）：まとめのページの言葉の表を小窓で開くリンク。
@@ -139,6 +140,12 @@ def table_md(name, data):
 
 
 SUMMARY = "<!--MIND-STATE-SUMMARY-->"
+SUMMARY_EN = "<!--MIND-STATE-SUMMARY-EN-->"  # 英語版（2027-01-01）
+
+
+def _unquote(t):
+    """頭の title: を "…" で包んだ正本の、包みだけを外す"""
+    return t[1:-1].replace('\\"', '"') if len(t) > 1 and t[0] == t[-1] == '"' else t
 
 
 def _page_title(page):
@@ -149,7 +156,7 @@ def _page_title(page):
         p = next(DATA.parents[1].glob(f"*/READER-{page}.md"), p)
     text = p.read_text(encoding="utf-8")
     m = re.search(r"^# (.+)$", text, re.M) if not text.startswith("---") else re.search(r"^title: (.+?)(?: — 読み物)?$", text, re.M)
-    return m.group(1).strip() if m else page
+    return _unquote(m.group(1).strip()) if m else page
 
 
 FEATURES = "<!--STAGE-FEATURES-->"
@@ -157,6 +164,7 @@ FEATURES_EN = "<!--STAGE-FEATURES-EN-->"  # 英語版（2026-12-29）
 WORD = re.compile(r"<!--WORD-TABLE:([a-z0-9-]+)-->")
 FEATURES_URL = "stage-descriptions.html#stage-features"
 COMMON_NOTE = "段階の上下は、優劣ではありません"
+COMMON_NOTE_EN = "The order of the stages is not a ranking of better and worse"
 
 TXT = {
     "ja": {"stage": "段階", "notes": "詳しく — {title}の表について", "page": "「[{t}]({p}.html)」の表です。",
@@ -213,7 +221,7 @@ def word_block(wid, data, short=False):
         ref_basis = {row["stage"]: set(readings[row["reading"]]["basis"]["items"]) for row in words[ref]["rows"]}
         lines = [_row([TXT[lang]["stage"], w["heads"]["reading"]]), "|---|---|"]
     else:
-        bh = w["heads"]["basis"] + ("（番号と見出し）" if lang == "ja" else " (short headings and pages)")
+        bh = w["heads"]["basis"] + ("（番号と見出し）" if lang == "ja" else " (number and heading)" if short else " (short headings and pages)")
         lines = [_row([TXT[lang]["stage"], bh, w["heads"]["reading"]]), "|---|---|---|"]
     extra = []
     for row in w["rows"]:
@@ -228,7 +236,7 @@ def word_block(wid, data, short=False):
                 # 根拠の表の同じ行に無い記述から推測した行は、根拠を表の下に書き出す
                 extra.append(f"- {label}：{basis_cell(ids, data, lang)}")
         else:
-            basis = basis_ref_cell(ids, row["stage"], data, lang) if lang == "ja" else basis_cell(ids, data, lang)
+            basis = basis_ref_cell(ids, row["stage"], data, lang) if lang == "ja" or short else basis_cell(ids, data, lang)
             lines.append(_row([label, basis, reading_cell(r["text"], lang)]))
     lead = ""
     if ref:
@@ -380,8 +388,11 @@ def basis_ref_cell(ids, stage, data, lang):
         if not g:
             continue
         # 小窓には、その段階の要約と見出しの全部を出し、指した見出しに印を付ける（data-peek-mark・2026-12-25）
-        links = "・".join(f'<a href="stage-descriptions.html#stage-features-{stage}" data-peek-remote data-peek-mark="sf-{i}">'
-                          f'{nums[i]} {items[i]["label"]}</a>（{_pp(items[i]["page"])}）' for i in g)
+        ref = lambda it: " ".join(x for x in (data["sources"][it["source"]].get("short" if lang == "ja" else "short_en", ""), _pp(it["page"])) if x)
+        par = "（{}）" if lang == "ja" else " ({})"
+        links = ("・" if lang == "ja" else "; ").join(
+            f'<a href="{TXT[lang]["stages"]}#stage-features-{stage}" data-peek-remote data-peek-mark="sf-{i}">'
+            f'{nums[i]} {items[i]["label" if lang == "ja" else "label_en"]}</a>{par.format(ref(items[i]))}' for i in g)
         lis.append(f'<li><span class="cell-list__k">{ja if lang == "ja" else en}</span>{links}</li>')
     return '<ul class="cell-list cell-list--basis">' + "".join(lis) + "</ul>"
 
@@ -443,8 +454,9 @@ def _readers():
 
 
 def _title_of(text, name):
-    m = re.search(r"^title: (.+?)(?: — 読み物)?$", text, re.M) if text.startswith("---") else re.search(r"^# (.+)$", text, re.M)
-    return m.group(1).strip() if m else name
+    m = re.search(r"^title: (.+?)(?: — 読み物)?$", text, re.M) if text.startswith("---") else None
+    m = m or re.search(r"^# (.+)$", text, re.M)
+    return _unquote(m.group(1).strip()) if m else name
 
 
 def _where(data):
@@ -491,11 +503,26 @@ def _updated(path):
     return got or date.today().isoformat()
 
 
-def _link(name, titles):
-    return f"「[{titles.get(name, name)}]({name}.html)」"
+def _link(name, titles, lang="ja"):
+    a = f"[{titles.get(name, name)}]({name}.html)"
+    return f"「{a}」" if lang == "ja" else a
 
 
-def summary_md(data, used=None):
+# まとめのページの決まった字（言語ごと）
+MSW = {
+    "ja": {"meta": "{host}・{n} 段階・最終更新 {d}", "on": "載っている", "concept": "概念ページ", "mark": "（概念ページ）",
+           "peek": "小窓", "and": "・", "sep": "｜", "notes": "この表について", "common": COMMON_NOTE},
+    "en": {"meta": "{host} · {n} stages · last updated {d}", "on": "On the page", "concept": "Concept page", "mark": "",
+           "peek": "Small window", "and": ", ", "sep": " | ", "notes": "About this table", "common": COMMON_NOTE_EN},
+}
+
+
+def _yomi(w):
+    """並べ替えの読み。英語は、題でなく言葉そのものの綴り"""
+    return w.get("yomi") if w["lang"] == "ja" else re.sub(r"[^a-z0-9 ]", "", w["term"].lower()).strip()
+
+
+def summary_md(data, used=None, lang="ja"):
     """まとめのページ：日本語の言葉の表を、言葉ごとに畳んで並べる（表と特記事項。各ページと同じ形）。
     並べ替え（2026-12-07）のために、畳みごとに読み・最終更新・載っているページ・段階の行の数・根拠の記述の数を
     data- の属性に持たせる。既定の並び（JS が無いときも）は、最終更新の新しい順。日付は rendered/word-<id>.md の履歴から取る"""
@@ -505,10 +532,13 @@ def summary_md(data, used=None):
     readings = {r["id"]: r for r in data["readings"]}
     page_order = []
     entries = []
+    t = MSW[lang]
+    ja = {w["id"]: w for w in data["words"] if w["lang"] == "ja"}
     for w in data["words"]:
-        if w["lang"] != "ja" or w.get("summary") is False:
-            continue  # 英語版の表と、言葉でない表（進め方の部品の組み方。summary: false）は、まとめに出さない
-        if not w.get("yomi"):
+        base = w if lang == "ja" else ja.get(w["id"].removesuffix("-en"), {})
+        if w["lang"] != lang or not base or base.get("summary") is False:
+            continue  # ほかの言語の表と、言葉でない表（進め方の部品の組み方。summary: false）は、まとめに出さない
+        if not _yomi(w):
             raise ValueError(f"言葉 {w['id']} に yomi（五十音順に使う読み）が無い")
         wid = w["id"]
         # 言葉の表の写し（各ページの WORD-TABLE と同じ中身）を置き、その履歴から最終更新の日付を取る
@@ -523,40 +553,41 @@ def summary_md(data, used=None):
         basis = {i for row in w["rows"] for i in readings[row["reading"]]["basis"]["items"]}
         entries.append((updated, w, on, len(w["rows"]), len(basis)))
     # 既定は最終更新の新しい順。同じ日は五十音順
-    entries.sort(key=lambda e: e[1]["yomi"])
+    entries.sort(key=lambda e: _yomi(e[1]))
     entries.sort(key=lambda e: e[0], reverse=True)
     out = []
     for updated, w, on, nrows, nbasis in entries:
         wid = w["id"]
+        mid = wid if lang == "ja" else wid.removesuffix("-en")  # 畳みの id は、両方の言語で同じ
         host = titles.get(w["page"], _page_title(w["page"]))
         titles.setdefault(w["page"], host)
-        attrs = (f'class="msw-word" data-yomi="{w["yomi"]}" data-updated="{updated}" '
+        attrs = (f'class="msw-word" data-yomi="{_yomi(w)}" data-updated="{updated}" '
                  f'data-page="{page_order.index(w["page"])}" data-page-title="{html.escape(host)}" '
                  f'data-rows="{nrows}" data-basis="{nbasis}"')
         out += [f'<details {attrs}><summary><span class="msw-head">{w["title"]}'
-                f'<span class="msw-meta">{host}・{nrows} 段階・最終更新 {updated}</span></span></summary>', "",
-                f'<div id="msw-word-{wid}" data-peek-title="{w["title"]}">', ""]
+                f'<span class="msw-meta">{t["meta"].format(host=host, n=nrows, d=updated)}</span></span></summary>', "",
+                f'<div id="msw-word-{mid}" data-peek-title="{html.escape(w["title"])}">', ""]
         # 載っているページ・小窓で開いているページを、ラベル付きの一行に（最終更新は見出しにあるので置かない・2026-12-11）
         meta = []
         concept = concepts.get(wid)
         pk = [p for p in peeks.get(wid, []) if p not in on]
         if on:
-            here = "・".join(_link(p, titles) + ("（概念ページ）" if concept and concept[0] == p else "") for p in on)
-            meta.append(f'<span class="msw-where__k">載っている</span>{here}')
+            here = t["and"].join(_link(p, titles, lang) + (t["mark"] if concept and concept[0] == p else "") for p in on)
+            meta.append(f'<span class="msw-where__k">{t["on"]}</span>{here}')
         if concept and concept[0] not in on:
-            meta.append(f'<span class="msw-where__k">概念ページ</span>{_link(concept[0], {concept[0]: concept[1]})}')
+            meta.append(f'<span class="msw-where__k">{t["concept"]}</span>{_link(concept[0], {concept[0]: concept[1]}, lang)}')
         if pk:
-            meta.append('<span class="msw-where__k">小窓</span>' + "・".join(_link(p, titles) for p in pk))
+            meta.append(f'<span class="msw-where__k">{t["peek"]}</span>' + t["and"].join(_link(p, titles, lang) for p in pk))
         if meta:
-            out += ['<p class="msw-where">' + "｜".join(_md_links(m) for m in meta) + "</p>", ""]
+            out += ['<p class="msw-where">' + t["sep"].join(_md_links(m) for m in meta) + "</p>", ""]
         lead, table, extra = word_block(wid, data, short=True)
         out += ([lead, ""] if lead else []) + ['<div class="tablefit ks-stack">', "", table, "", "</div>", ""]
         if extra:
             out += [extra, ""]
         # 特記事項は閉じた畳みに。どの言葉にも出る断り（優劣でない・段階の特徴への案内）は、ページの頭に一度だけ置くので外す（2026-12-11）
-        notes = [n for n in w.get("notes", []) if not n.startswith(COMMON_NOTE)]
+        notes = [n for n in w.get("notes", []) if not n.startswith(t["common"])]
         if notes:
-            out += ['<details class="msw-notes"><summary>この表について</summary>', ""]
+            out += [f'<details class="msw-notes"><summary>{t["notes"]}</summary>', ""]
             for n in notes:
                 out += [n, ""]
             out += ["</details>", ""]
@@ -650,7 +681,7 @@ def list_link(wid):
 
 def expand(md):
     """md の印を表に置き換える。戻り値は (md, 日付を取るファイルの並び)。印が無ければ空の並び。"""
-    if (not MARK.search(md) and not WORD.search(md) and SUMMARY not in md and FEATURES not in md and FEATURES_EN not in md
+    if (not MARK.search(md) and not WORD.search(md) and SUMMARY not in md and SUMMARY_EN not in md and FEATURES not in md and FEATURES_EN not in md
             and not PEEK.search(md) and not PEEKS.search(md) and STAGE_CP not in md):
         return md, []
     data = json.loads(DATA.read_text(encoding="utf-8"))
@@ -659,6 +690,8 @@ def expand(md):
     md = LIST_MARK.sub(lambda m: list_link(m.group(1)), md)
     if SUMMARY in md:
         md = md.replace(SUMMARY, _keep("summary", summary_md(data, used), used))
+    if SUMMARY_EN in md:
+        md = md.replace(SUMMARY_EN, _keep("summary-en", summary_md(data, used, "en"), used))
     # 小窓で開くリンク（2026-12-07・Love駆動開発）。中身は まとめのページにあるので、日付を取る写しは持たない
     md = PEEKS.sub(lambda m: peeks_md(m.group(1), data), md)
     md = PEEK.sub(lambda m: peek_link(m.group(1), data), md)

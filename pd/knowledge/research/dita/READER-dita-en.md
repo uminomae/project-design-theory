@@ -1,6 +1,6 @@
 ---
 title: "What Is DITA?"
-status: English edition of READER-dita.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-dita.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -77,7 +77,7 @@ The result of applying DITA's types to the pages of this site is on the followin
 
 <!--OPEN-->
 
-🚧 Under construction
+🚧 Under construction. <a id="dita-five"></a>How DITA came about cannot be written yet. It can be read up to the point where writing so that each piece can be read by itself, and bundling the pieces into one flow, face each other, but no statement of what happens to the people who write or read has been found in the specification.
 
 ## What does DITA show within this site?
 
@@ -98,7 +98,9 @@ What to do in what order is 🚧 under construction.
 
 <!--OPEN-->
 
-🚧 Under construction
+It can be inferred that the term DITA may be received in different directions depending on the stage of development of the mind. The same phrase, "Let's write it in separate pieces, as in DITA", can sound like a mold that restricts freedom, like a format that is safe as long as one keeps to it, or like a way of opening more paths for the reader. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:dita-en-->
 
 ## Held questions
 
@@ -106,7 +108,7 @@ What to do in what order is 🚧 under construction.
 
 🚧 Under construction
 
-## How this page was made
+## About this page
 
 <div><p>The name, the purpose for which it was made and the parts were checked by opening the text of the sections given in the source column of the table, in the OASIS specification DITA 1.3 (errata02, part3 all-inclusive) (2026-12-17). The definitions of each type and the rules for adding types were moved from the adapter "<a href="site-dita-en.html">Connecting This Site to DITA</a>", and were checked again against the text of each section on 2026-12-18. In the Japanese original, the translations are by Claude. Claude is responsible for the text.</p></div>
 

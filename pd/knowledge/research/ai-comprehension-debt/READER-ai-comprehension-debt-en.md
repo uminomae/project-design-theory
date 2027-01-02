@@ -1,6 +1,6 @@
 ---
 title: "AI and Comprehension Debt: See as a Whole Where to Borrow and Where to Repay"
-status: English edition of READER-ai-comprehension-debt.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-ai-comprehension-debt.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -33,9 +33,11 @@ When we team up with AI and make things fast, how should we manage the gap that 
 
 When we team up with AI, the amount written exceeds the amount a person can read. Between November 7 and December 17, the number of pages on this site, counting its own articles and its translations of original texts, rose from 13 to 198. The main writer is Claude. A gap opens in which the understanding of the person who made something cannot keep up with what was made. This gap is called <a href="../reader/comprehension-debt-term-en.html">comprehension debt</a>.
 
-<details><summary>Note — where the numbers come from</summary><p>The page counts are in the note “<a href="ai-42days-1.html" hreflang="ja">42 days of AI collaboration, the record</a>” (in Japanese).</p></details>
+<details><summary>Note — where the numbers come from</summary><p>The page counts are in the note “<a href="ai-42days-1-en.html">42 days of AI collaboration, the record</a>”.</p></details>
 
-The reader “[Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html)” (in Japanese) sees two sides in the word debt: the side of repaying someday, and the side of moving ahead. Borrowing lets one move on a larger scale than one's own capital allows. In exchange, a promise to repay remains.
+<a id="cd-stages"></a>The same comprehension debt is likely to be received differently depending on a person's stage of development. There are two tables of conjecture: <a href="../reader/comprehension-debt-term-en.html#cdt-stages-table" data-peek-remote>how the term "comprehension debt" is received</a>, and <a href="../reader/comprehension-debt-term-en.html#cdt-gap-stages-table" data-peek-remote>how the gap in which understanding does not keep up is handled</a>.
+
+The reader “[Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt-en.html)” sees two sides in the word debt: the side of repaying someday, and the side of moving ahead. Borrowing lets one move on a larger scale than one's own capital allows. In exchange, a promise to repay remains.
 
 This note looks at comprehension debt as borrowing. What it asks is where to borrow, and where to repay.
 
@@ -44,7 +46,7 @@ This note looks at comprehension debt as borrowing. What it asks is where to bor
 | What this chapter does | Pages that give a method | Pages that explain the thinking |
 |---|---|---|
 | Call the gap between what was made and the understanding of it comprehension debt | — | [What Is Comprehension Debt?](../reader/comprehension-debt-term-en.html) |
-| See comprehension debt as borrowing, from the side of repaying someday and the side of moving ahead | — | [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese) / [What is debt?](../reader/debt.html) (in Japanese) |
+| See comprehension debt as borrowing, from the side of repaying someday and the side of moving ahead | — | [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt-en.html) / [What Is Debt?](../reader/debt-en.html) |
 
 </div>
 
@@ -68,7 +70,7 @@ The borrowing in the periphery is repaid in batches from time to time. The revie
 
 This division also shows in the number of revisions. The Love-Driven Development reader, which is part of the core, was revised 355 times between November 9 and 23. For many pages in the periphery, the revisions that touched only that page are clustered around the day the page was added and in the periods of review.
 
-<details><summary>Note — where the numbers come from</summary><p>The periods of review by an outside AI and the numbers of revisions were counted from the history of the repo by the note “<a href="ai-42days-2.html" hreflang="ja">Use AI's weak points and write the core yourself</a>” (in Japanese).</p></details>
+<details><summary>Note — where the numbers come from</summary><p>The periods of review by an outside AI and the numbers of revisions were counted from the history of the repo by the note “<a href="ai-42days-2-en.html">Use AI's weak points and write the core yourself</a>”.</p></details>
 
 On this site, the places where the debt of understanding is repaid and the places where it is taken on are kept apart as core and periphery.
 
@@ -76,9 +78,9 @@ On this site, the places where the debt of understanding is repaid and the place
 
 | What this chapter does | Pages that give a method | Pages that explain the thinking |
 |---|---|---|
-| See as a whole which debts to take on and which to repay | — | [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese) |
-| Repay in the core by writing it oneself, and borrow in the periphery by leaving it to AI | [Use AI's weak points and write the core yourself](ai-42days-2.html) (in Japanese) | [What I Want to Call Love-Driven Development](../reader/love-driven-dev-en.html) |
-| Repay in the periphery in batches, with a review from time to time | [Use AI's weak points and write the core yourself](ai-42days-2.html) (in Japanese) | — |
+| See as a whole which debts to take on and which to repay | — | [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt-en.html) |
+| Repay in the core by writing it oneself, and borrow in the periphery by leaving it to AI | [Use AI's weak points and write the core yourself](ai-42days-2-en.html) | [What I Want to Call Love-Driven Development](../reader/love-driven-dev-en.html) |
+| Repay in the periphery in batches, with a review from time to time | [Use AI's weak points and write the core yourself](ai-42days-2-en.html) | — |
 
 </div>
 
@@ -100,14 +102,14 @@ In Claude's view, though, the shield can protect only the places that a machine 
 
 Seen in this form, the rules and blueprints are on the side of the capacity to repay. This is because, in place of a person judging things one by one, the rules and checks bring what Claude writes into line beforehand.
 
-One part of the capacity to repay is the flow by which rules are turned into mechanisms. It is described in <a href="ai-10x-2027.html#ch-gov" hreflang="ja">the chapter on governance</a> of the note “AI collaboration status test” (in Japanese).
+One part of the capacity to repay is the flow by which rules are turned into mechanisms. It is described in <a href="ai-10x-2027-en.html#ch-gov">the chapter on governance</a> of the note “AI collaboration status test” (in Japanese).
 
 <div class="tablefit cols-3">
 
 | What this chapter does | Pages that give a method | Pages that explain the thinking |
 |---|---|---|
-| Recast it in financial terms (own capital, borrowing, the capacity to repay, the part that cannot be repaid) | — | [What is debt?](../reader/debt.html) (in Japanese) |
-| Move human judgment into rules and checks to increase the capacity to repay | [AI collaboration status test: the chapter on governance](ai-10x-2027.html#ch-gov) (in Japanese) | — |
+| Recast it in financial terms (own capital, borrowing, the capacity to repay, the part that cannot be repaid) | — | [What Is Debt?](../reader/debt-en.html) |
+| Move human judgment into rules and checks to increase the capacity to repay | [AI collaboration status test: the chapter on governance](ai-10x-2027-en.html#ch-gov) | — |
 | Mark the part that cannot be repaid as under construction, or place it in a layer that only AI reads | — | — |
 
 </div>
@@ -132,7 +134,7 @@ Claude reads this as showing that the places where much human judgment is needed
 
 | What this chapter does | Pages that give a method | Pages that explain the thinking |
 |---|---|---|
-| Match the records to places in the flow and count the mismatch rate | [Use AI's weak points and write the core yourself](ai-42days-2.html) (in Japanese) | — |
+| Match the records to places in the flow and count the mismatch rate | [Use AI's weak points and write the core yourself](ai-42days-2-en.html) | — |
 | See from the mismatch rate where much human judgment is needed | — | — |
 
 </div>
@@ -156,18 +158,6 @@ There is no correct ratio for how far to borrow. In pjdhiro's view, it differs b
 There are also conditions of the situation. In pjdhiro's view, this site is a personal repo, not many people read it yet, and it is not routine work that calls for reproducibility. That is why pjdhiro can work without fearing comprehension debt and apply the leverage of understanding (borrowing to move on a larger scale than one's own capital allows) to the full.
 
 In a setting with many people reading, in a repo shared with others, or in work that needs the same result every time, more people pay when something goes wrong. There, it may be necessary to borrow less and repay in more places. How far this applies has not been checked yet.
-
-## How this way of working may be read at each stage
-
-<!--OPEN-->
-
-<a id="cd-stages"></a>Here is how this way of working may be read at each stage of development, and what can be used with that reading as it is. The names of the stages follow the table in the reader “<a href="../reader/developmental-stages-en.html#how-are-the-stages-of-development-generally-divided">What are developmental stages?</a>”. The two columns on the right are Claude's conjecture. The reading at any stage can be used as it is.
-
-<div class="tablefit cols-3">
-
-<!--STAGE-TABLE:method-ai-comprehension-debt-en-->
-
-</div>
 
 ## When an AI uses this page
 
@@ -212,14 +202,14 @@ For example, you might hand this page's URL or manuscript to Claude or ChatGPT a
 <a id="ks-links"></a>This way of working is connected with the other notes on this site, which is made with AI, and with the reader on comprehension debt.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/comprehension-debt.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Will AI Settle the Comprehension Debt Built Up over Time? (in Japanese)</span><span class="reader-linkcard__sub">A reader that traces the word and the form of comprehension debt through history and the mind.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/comprehension-debt-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Will AI Settle the Comprehension Debt Built Up over Time?</span><span class="reader-linkcard__sub">A reader that traces the word and the form of comprehension debt through history and the mind.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="ai-10x-2027.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI collaboration status test: a one-person repo with Claude Code against Gil's 2027 forecast (in Japanese)</span><span class="reader-linkcard__sub">A test that holds this repo up against Elad Gil's forecast for 2027, in the order of the sections of the post.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html</span></span>
+<a class="reader-linkcard glow-link" href="ai-10x-2027-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI Collaboration Status Test: A One-Person Repo with Claude Code Against Gil's 2027 Forecast</span><span class="reader-linkcard__sub">A test that holds this repo up against Elad Gil's forecast for 2027, in the order of the sections of the post.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="ai-42days-2.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 days of AI collaboration, the approach: use AI's weak points and write the core yourself (in Japanese)</span><span class="reader-linkcard__sub">How core and periphery are divided, and how the work divides between AI and person as seen in the counts of the records.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
+<a class="reader-linkcard glow-link" href="ai-42days-2-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 Days of AI Collaboration, the Approach: Use AI's Weak Points and Write the Core Yourself</span><span class="reader-linkcard__sub">How core and periphery are divided, and how the work divides between AI and person as seen in the counts of the records.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-collab-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</span><span class="reader-linkcard__sub">The overall approach: writing down where judgments differed and turning rules into mechanisms.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html</span></span>
@@ -230,7 +220,7 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">A list of notes on how pjdhiro and AI have worked together in the project of building the site for Project Design Theory.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: Contents</span><span class="reader-linkcard__sub">A list of notes on how pjdhiro and AI have worked together in the project of building the site for Project Design Theory.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html</span></span>
 </a>
 </div>
 
@@ -240,9 +230,9 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 
 The numbers and facts on this page were taken from the following pages of this site.
 
-- [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese)
+- [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt-en.html)
 - [What Is Comprehension Debt?](../reader/comprehension-debt-term-en.html)
-- [What is debt?](../reader/debt.html) (in Japanese)
+- [What Is Debt?](../reader/debt-en.html)
 - [What I Want to Call Love-Driven Development](../reader/love-driven-dev-en.html)
-- [42 days of AI collaboration, the approach: use AI's weak points and write the core yourself](ai-42days-2.html) (in Japanese)
-- [AI collaboration status test: a one-person repo with Claude Code against Gil's 2027 forecast](ai-10x-2027.html) (in Japanese)
+- [42 days of AI collaboration, the approach: use AI's weak points and write the core yourself](ai-42days-2-en.html)
+- [AI Collaboration Status Test: A One-Person Repo with Claude Code Against Gil's 2027 Forecast](ai-10x-2027-en.html)

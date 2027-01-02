@@ -7,6 +7,7 @@
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 学問の地図（docs/RELEASE-STAGES.md 3.2 の段 1・pjdhiro 2026-11-26 の判断のページ「公開ページにする（工事中）」「升目の絵（触れた所を塗る）」）
   - noindex を外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 kaken-map-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="robots" content="noindex">
     <title>科研費の審査区分で測った、このサイトの範囲 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/kaken-map.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/kaken-map.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/kaken-map-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="このサイトの読み物のページが、文部科学省の科研費の審査区分表（大区分・中区分・小区分）のどの区分に触れているかを、その表の上に塗った地図。升を押すと、当てたページが出る。測ったのは触れているかどうか（範囲）で、研究としての確かさや深さはまだ測っていない。">
     <meta property="og:title" content="科研費の審査区分で測った、このサイトの範囲">
@@ -86,6 +89,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="kaken-map.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="kaken-map-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

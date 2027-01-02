@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 mind-in-thinking-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>思考は心理の影響を受けるのか | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/mind-in-thinking.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/mind-in-thinking.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/mind-in-thinking-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="思考が、体の状態・感情・心の守り・性格・発達の段階・信頼から受ける影響を一枚で見渡す、pjdhiro の見方をまとめた概念ページ（工事中）。考えの何が変わるか、助けになる面、影響に気づく道を並べ、心理と思考のつなぎ方を書き溜める。">
@@ -57,7 +60,7 @@
     <meta name="twitter:title" content="思考は心理の影響を受けるのか">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-24">
-    <meta property="article:modified_time" content="2026-12-31">
+    <meta property="article:modified_time" content="2027-01-01">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -78,7 +81,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "思考は心理の影響を受けるのか", "url": "https://uminomae.github.io/project-design-theory/reader/mind-in-thinking.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-24",
-          "dateModified": "2026-12-31",
+          "dateModified": "2027-01-01",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "思考は心理の影響を受けるのか"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="mind-in-thinking.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="mind-in-thinking-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -102,14 +109,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-31<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2027-01-01<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/mind-in-thinking/READER-mind-in-thinking.md">GitHub の原稿</a><br>
                 注記：まだ中途半端なページです。題は仮です。「心理と思考を、どうつなぐか」は書き溜めの途中です。
             </div>
             <header class="reader-hero">
-                <h1>思考は心理の影響を受けるのか <span class="reader-version" data-reader-version="1.034" title="版。直すたびに 0.001 上がります">ver. 1.034</span></h1>
+                <h1>思考は心理の影響を受けるのか <span class="reader-version" data-reader-version="1.035" title="版。直すたびに 0.001 上がります">ver. 1.035</span></h1>
                 <p class="reader-subtitle">考えは、心の影響を、どこから、どのように受けるのか</p>
             </header>
             <article class="reader-article prose-block">
@@ -408,7 +415,7 @@
 
 <p>六つは、一つの場面で重なることもありそうです。ここに無い所も、まだあるかもしれません。</p>
 <h3 id="体の状態考えられる広さが変わる">体の状態：考えられる広さが変わる</h3>
-<p>五時間以上食べずに嫌な目にあった学生は、食事をしてきた学生より、相手を「決めつける人」と評しました。先に自分の気持ちに目を向けていた学生では、この差は出ていません。著者たちが、予備的な結果だとしている実験です。</p>
+<p>五時間以上食べずに嫌な目にあった学生は、食事をしてきた学生より、相手を「決めつける人」と評しました。先に写真の人の怒りや悲しみについて書いていた学生では、この差は出ていません。著者たちが、予備的な結果だとしている実験です。</p>
 <p>神経科学者のアーンステンは、自分では何とかできないと感じる急なストレスは、軽くても、考えや行動を調整する脳の場所の働きを大きく失わせうる、と書いています。行動は、身についた反応の側へ切り替わるといいます。昔の実験では、自分で何とかできると感じていた人は、多くの場合、働きが落ちませんでした。</p>
 <p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">入り込む所 → 生存と信頼の信号</span></p>
 
@@ -452,7 +459,7 @@
 </div></details><details class="sec" id="影響に気づくことはできるか" open><summary><h2 class="sec-h2">影響に、気づくことはできるか</h2></summary><div class="secbody">
 
 
-<p><a id="mt-notice"></a>空腹の実験には、続きがあります。嫌な目にあう前に、自分の気持ちに目を向けていた学生では、空腹による差が出ませんでした。考えの側から、心へ目を向けることもできるようです。</p>
+<p><a id="mt-notice"></a>空腹の実験には、続きがあります。嫌な目にあう前に、写真の人の怒りや悲しみについて書いていた学生では、空腹による差が出ませんでした。著者たちは、感情に注意が向いていたためだと見ています。考えの側から、心へ目を向けることもできるようです。</p>
 <p>pjdhiro は、心が育つために大切なことを、二つ挙げています。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>認知行動療法や止観やメタ認知のような心に指差しするような能動的なことと、共感や信頼関係のような防衛を解くような状況にあることの 2 点が精神成長に大切だと思っています。その二つだけで良いと思うほどに。</p>
@@ -489,7 +496,7 @@
 
 <p><a id="mt-shadow"></a>「影響を受ける」という言い方の下には、取り違えやすい所があります。</p>
 <ul>
-<li><strong>影響を受けることと、決まってしまうこと</strong>：状態が、考えの答えを一つに決めるわけではありません。同じ空腹でも、気持ちに目を向けていた学生には差が出ませんでした。</li>
+<li><strong>影響を受けることと、決まってしまうこと</strong>：状態が、考えの答えを一つに決めるわけではありません。同じ空腹でも、先に感情について書いていた学生には差が出ませんでした。</li>
 <li><strong>一時の影響と、長く続く影響</strong>：空腹や眠気は、その日のうちに変わります。性格や発達の段階は、長い時間をかけて変わります。</li>
 <li><strong>考えに集中できないことと、考えが守りに使われること</strong>：前のほうは本人にも分かります。後のほうは、よく考えられたと感じることもあり、気づきにくいのかもしれません。</li>
 </ul>

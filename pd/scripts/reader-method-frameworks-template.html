@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 method-frameworks-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="robots" content="noindex">
     <title>経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/method-frameworks.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/method-frameworks.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/method-frameworks-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="プロジェクトの状況を見立てるとき、経営学の分析の枠組みは、いつ・どう使えばよいのか。7S・バランスト・スコアカード・ブルーオーシャンの原典が何を見ると定めたかと、BCG マトリクス・PESTEL・破壊的な技術・ジョブ理論・エフェクチュエーションを確かめた論文が何を見つけたかを、分けて並べる。枠組みは、進め方を決める前と進めている途中に、状況の見立ての見落としを点検するために使い、結論は手法の論文の条件と現場の様子で確かめる、という使い方を置く。">
     <meta property="og:title" content="経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として">
@@ -86,6 +89,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="method-frameworks.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="method-frameworks-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -100,7 +107,7 @@
                 <!--LAST-REVIEW--><br>
                 <!--STATUS--><br>
                 <!--SOURCE--><br>
-                注記：<b>まだ中途半端なページです。</b>
+                注記：<b>まだ途中のページです。</b>
             </div>
             <header class="reader-hero">
                 <h1>経営学の分析の枠組みを、いつ・どう使うか</h1>

@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 acceptance-names-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="pd-adapts-ground" content="same-word | 受容という一つの語が、着いた所・そこへ向かう道・どこかまでは言わないものを指しているので、深さのグラデーションに合わせて読み替える">
     <title>受容と呼ばれるものを、深さのグラデーションにつなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/acceptance-names.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/acceptance-names.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/acceptance-names-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="「受容」と呼ばれてきたものを、このサイトの言葉に読み替えるページ（工事中）。受容を、否認・現実逃避（受容の手前）から、仕方なく認める所を通って、腹に落ちる所までのグラデーションで見る。それに合わせると、死の受容（キューブラー＝ロス）と期待外れの受容（新田信也の諦念）と、喪の受容（クライン。例は『葬送のフリーレン』）は深い所、ACT の受容はそこへ向かう道と読める。目印と合わせ方は Claude が置いたもので、段階や診断の基準ではない。">
@@ -59,7 +62,7 @@
     <meta name="twitter:title" content="受容と呼ばれるものを、深さのグラデーションにつなぐ">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-25">
-    <meta property="article:modified_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-30">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -79,7 +82,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-25",
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-30",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "受容"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -93,6 +96,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="acceptance-names.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="acceptance-names-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -103,14 +110,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/acceptance-names/READER-acceptance-names.md">GitHub の原稿</a><br>
                 注記：目印と合わせ方は、使いながら見直します。
             </div>
             <header class="reader-hero">
-                <h1>受容と呼ばれるものを、深さのグラデーションにつなぐ <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
+                <h1>受容と呼ばれるものを、深さのグラデーションにつなぐ <span class="reader-version" data-reader-version="1.015" title="版。直すたびに 0.001 上がります">ver. 1.015</span></h1>
                 <p class="reader-subtitle">現実逃避から、腹に落ちるまでのグラデーションに合わせる</p>
             </header>
             <article class="reader-article prose-block">
@@ -506,7 +513,7 @@
 </div>
 
 <p>合わない所もあります。クラインは、絶望がいちばん深いときに愛する気持ちが湧く、と書いています。第 2 話までのフリーレンに、そこまでの絶望は見えません。</p>
-<p>この動きを、状態の移り変わりとして図にしたものは「<a href="project-pattern-state.html#pps-frieren">プロジェクトのデザインパターン：ステート</a>」（工事中）にあります。</p>
+<p>この動きを、状態の移り変わりとして図にしたものは「<a href="state-loop-cases.html#slc-frieren">二つの物語で、心の状態の移り変わりを見る</a>」（工事中）にあります。</p>
 </details>
 
 <p><strong>うまくいったあとに、悲しみが来ます。</strong>この例では、旅は果たされています。期待が外れたのではありません。だから、何が悲しいのか、自分でもすぐには分からないことがありそうです。涙が先に出て、わけはあとから知りたくなる、という順もあるのでしょう。クラインの論に、達成のあとという条件はありません。この例から見えてくる所です。</p>
@@ -583,7 +590,7 @@
 <li>Cook-Greuter, S. R. (2013). <em>Nine Levels of Increasing Embrace in Ego Development</em>. <a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">著者のサイトに置かれていた版の写し</a>。引いた所：p.50（達成者の落ち込み）、pp.55–56（多元の段階で、関心が移ること）</li>
 <li>hiro「About Acceptance: Discussion &amp; Guide」（2023-09-10、英語）。<a href="https://pjdhiro.blogspot.com/2023/09/understanding-acceptance.html">pjdhiro.blogspot.com/2023/09/understanding-acceptance.html</a></li>
 <li>Klein, M. (1940). Mourning and its relation to manic-depressive states。読んだのは再録の <em>Contributions to Psycho-Analysis 1921–1945</em>（1948、Hogarth Press）で、<a href="https://archive.org/details/klein-1948-contributions">Internet Archive の写し</a>。引いた所：再録の p.319・p.322（勝ち誇り）、p.328（つらい経験と喪の共通するところ、亡くした相手を心の中に保つこと）、pp.329–330（波のように進むこと、悲しみを分け合う人の助け）</li>
-<li>『葬送のフリーレン』の場面を確かめた記事は、「<a href="project-pattern-state.html#pps-sources">プロジェクトのデザインパターン：ステート</a>」の出典にあります。原作は読んでいません。</li>
+<li>『葬送のフリーレン』の場面を確かめた記事は、「<a href="state-loop-cases.html#slc-sources">二つの物語で、心の状態の移り変わりを見る</a>」（工事中）の出典にあります。原作は読んでいません。</li>
 <li>キューブラー＝ロス・ストローブたち・新田信也・ヘイズたち・リフの書誌は、「<a href="acceptance.html#出典">受容とは</a>」の出典にあります。</li>
 <li>現実検討の定義と、逃避の二つの分け方の書誌は、「<a href="defense-mechanisms.html#dfm-reality">心理的防衛機制とは</a>」のそれぞれの節の出典にあります。</li>
 <li>カーヴェス・クライン・フィグリオ・シューマンの書誌は、「<a href="forgiveness-salvation.html#fs-evade">赦しと救いとは</a>」のその章の出典にあります。</li>

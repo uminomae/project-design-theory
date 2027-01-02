@@ -14,7 +14,7 @@
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
 この文書は「メタデザインとは」のページです。メタデザインとは何か。作る物の手前にある、デザインの進め方や、人がデザインに加われる環境のほうを、デザインの対象にすることです。フィッシャーとジャカルディなどの原典から二つの向きを見て、一旦の定義を置きます。AI の時代の使われ方と、プロジェクトの進め方のデザインと重なる所も並べています。
-  標準ライブラリの概念ページ（2026-12-26）。引いた外の出典は Fischer & Giaccardi (2006)・Giaccardi (2005)・水野 (2014)・Fischer (2026)・Fogli ほか (2026) で、Claude が本文を確かめた。ヤングブラッド・デ・ケルコフ・ヴィリリオの言い方は Giaccardi (2005) による。pjdhiro の言葉は引いていない。
+  標準ライブラリの概念ページ（2026-12-26）。引いた外の出典は Fischer & Giaccardi (2006)・Giaccardi (2005)・水野 (2014)・Fischer (2026)・Fogli ほか (2026)・Cook-Greuter (2013。段階ごとの受け取られ方の表のもと) で、Claude が本文を確かめた。ヤングブラッド・デ・ケルコフ・ヴィリリオの言い方は Giaccardi (2005) による。pjdhiro の言葉は引いていない。
   文責は Claude。
   ============================================================================
 -->
@@ -61,7 +61,7 @@
     <meta name="twitter:description" content="メタデザインとは何か。作る物の手前にある、デザインの進め方や、人がデザインに加われる環境のほうを、デザインの対象にすることです。フィッシャーとジャカルディなどの原典から二つの向きを見て、一旦の定義を置きます。AI の時代の使われ方と、プロジェクトの進め方のデザインと重なる所も並べています。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-26">
-    <meta property="article:modified_time" content="2026-12-31">
+    <meta property="article:modified_time" content="2027-01-02">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -83,7 +83,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "メタデザイン", "url": "https://uminomae.github.io/project-design-theory/reader/metadesign.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-26",
-          "dateModified": "2026-12-31",
+          "dateModified": "2027-01-02",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "メタデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -111,14 +111,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-31<br>
-                最終レビュー：まだ受けていません。<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2027-01-02<br>
+                最終レビュー：ChatGPT（GPT-6.2 Sol）・2027-01-02・<a href="https://github.com/uminomae/project-design-theory/blob/e98dc634edcaf50b90f5f98599fe753e59ac1463/pd/knowledge/research/metadesign/READER-metadesign.md">ver. 1.028</a>。そのあとに更新があります。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/metadesign/READER-metadesign.md">GitHub の原稿</a><br>
                 注記：随時追記中です。用語と定義は、一旦置いたものです。
             </div>
             <header class="reader-hero">
-                <h1>メタデザインとは <span class="reader-version" data-reader-version="1.029" title="版。直すたびに 0.001 上がります">ver. 1.029</span></h1>
+                <h1>メタデザインとは <span class="reader-version" data-reader-version="1.030" title="版。直すたびに 0.001 上がります">ver. 1.030</span></h1>
                 <p class="reader-subtitle">デザインの進め方や環境を、デザインする</p>
             </header>
             <article class="reader-article prose-block">
@@ -136,6 +136,7 @@
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>この語は、一つの決まった手法の名にはなっていません。読んだ原典では、おもに二つのことを指しています。一つは、デザインの進め方そのものをデザインすることです。もう一つは、使う人が、使いながら自分で作り変えていける環境をデザインすることです。フィッシャーとジャカルディの 2006 年の論文は、この二つを一つの枠組みの中に置いています。</p>
+<p>たとえば、何人かで使う持ち物の一覧表なら、だれがいつ書き込むかの決め方をデザインするのが一つめです。使う人が、あとから欄を足せるようにしておくのが二つめです。</p>
 <p>このサイトと重なるのは、おもに一つめです。二つめの、使う人が作り手になれる環境は、このサイトの「プロジェクトデザインの方法のデザイン」では主題にしていません。</p>
 </div>
 
@@ -287,11 +288,11 @@
 </tr>
 <tr>
 <td data-label="項目">これまでの言われ方</td>
-<td data-label="中身">応用の分野では「デザインの過程のデザイン」。芸術と情報技術の分野では、使う人が自分で作れる道具と環境のデザイン</td>
+<td data-label="中身">応用の分野では「デザインの過程のデザイン」。芸術や情報技術の分野では、使う人が自分で作ったり、作り変えたりできるように、道具や環境を整えること</td>
 </tr>
 <tr>
 <td data-label="項目">このサイトとの重なり</td>
-<td data-label="中身">進め方そのものを、見直して作る対象にする所。使う人が作り手になれる環境づくりは、このサイトの主題には入っていない</td>
+<td data-label="中身">進め方そのものを、見直して作る対象にする所。使う人が作り手になれる環境づくりは、このサイトの「プロジェクトデザインの方法のデザイン」では主題にしていない</td>
 </tr>
 </tbody>
 </table></div>
@@ -332,7 +333,7 @@
 </tr>
 <tr>
 <td data-label="誰が・どこで">ヴィリリオ（1995 年）</td>
-<td data-label="メタデザインを何として言ったか">情報技術が人の知覚と認知を形作っていった、その先を呼ぶ名。来ることを恐れて書いた</td>
+<td data-label="メタデザインを何として言ったか">社会が技術の型に合わせて変わった、その先の状態を呼ぶ名。情報技術が人の知覚と認知を形作るようになることを恐れて書いた</td>
 </tr>
 <tr>
 <td data-label="誰が・どこで">応用の分野での訳し方</td>
@@ -354,7 +355,7 @@
 <p>並べると、おもな向きは二つに見えます。デザインの進め方をデザインすることと、使う人がデザインできる環境をデザインすることです。ヴィリリオの使い方は、この二つと違い、技術が人を作り変えることへの警戒です。二つに分けたのは、このページの整理です。</p>
 <p>ヴィリリオが恐れたのは、情報処理によって、人の知覚と認知のしくみを形作る、神経のデザインでした。生き物としての人が、機械の型に合わせて組み直されていくことです。</p>
 <p>人が物をデザインするのでなく、人のほうがデザインの対象になります。ジャカルディは、生物学者のマトゥラーナがこれに反対し、人の変わり方を決まった成り行きと見ることを退けた、とも紹介しています（ジャカルディ・2005、p.5）。</p>
-<p>フィッシャーとジャカルディの論文では、二つの向きが重なっています。二人はメタデザインを、デザインの過程をデザインすることが主な仕事になる企画に役立つ見方だ、とも書いています。論文の終わりでは、この語が使われるうちに広がった意味を、デザインをデザインすること、一緒にデザインすること、あいだをデザインすること、の三つに分けています。</p>
+<p>フィッシャーとジャカルディの論文では、二つの向きが重なっています。二人はメタデザインを、デザインの過程をデザインすることが主な仕事になる企画に役立つ見方だ、とも書いています。論文の終わりでは、この語が使われるうちに広がった意味を、デザインをデザインすること、一緒にデザインすること、あいだをデザインすること、の三つに分けています。三つめの「あいだ」は、人と人、人と技術の関わり合いのことです。二人は、三つを合わせて一つのデザインの場と見ています。</p>
 </div></details><details class="sec" id="メタデザインという語はどこから来たか" open><summary><h2 class="sec-h2">メタデザインという語は、どこから来たか</h2></summary><div class="secbody">
 
 
@@ -370,7 +371,7 @@
 
 
 <p><a id="md-why"></a>作った道具が、使ってみると合わないことがあります。作る前にどれだけ考えても、使う場面の全部は予想できません。</p>
-<p>フィッシャーとジャカルディは、ここから始めています。作る時には、使う時に起きることを予想しきれません。使う人は、使いながら、自分に要ることと道具の働きが合わない所を見つけます。そこで行き詰まることが、新しい見方や知識のもとになる、と二人は書いています。</p>
+<p>フィッシャーとジャカルディは、ここから始めています。作る時には、使う時に起きることを予想しきれません。使う人は、使いながら、自分に要ることと道具の働きが合わない所を見つけます。そこで行き詰まることが、新しい見方や知識のもとになりうる、と二人は書いています。</p>
 <p>そうすると、作る人の仕事が変わります。完成した物を渡して終わりにはできません。二人は、作る時にわざと作りきらずにおくことを、メタデザインを特徴づける仕事に挙げました。手間を減らすことではありません。解を渡す代わりに、問題を抱えている本人が、使う時に自分で解を作れる環境を作ることです。</p>
 <p>物そのもののデザインと、その手前にある環境や進め方のデザインを、分けて言う語が要ったのだと読めます（このページの読み）。</p>
 </div></details><details class="sec" id="作りきらずにどう育てるのか" open><summary><h2 class="sec-h2">作りきらずに、どう育てるのか</h2></summary><div class="secbody">
@@ -382,11 +383,11 @@
 <li><strong>進化的な育ち（evolutionary growth）：</strong> 使う人が、自分の問題を解きながら、種に書き足していきます。作った人は、直には関わりません。書き足したものは、ほかとうまくつながらないことがあります。</li>
 <li><strong>種のまき直し（reseeding）：</strong> 育ったものを、作る人と使う人が、意図して整理し、まとめ直します。まとめ直したものが、次の種になります。</li>
 </ol>
-<p>うまくいかない例も、同じ論文にあります。使う人がデザインできるようにしたしくみは、作り手の期待ほどうまくいかないことが、よくあるといいます。調べてみると、作り変えるために新しく学ぶ手間をかけようとする人は、あまり多くありませんでした。</p>
+<p>うまくいかない例も、同じ論文にあります。使う人がデザインできるようにしたしくみは、作り手の期待ほどうまくいかないことが、よくあるといいます。もとから機能の多い複雑なソフトウェアに、作り変えるための機能まで足すと、覚えることがさらに増えます。そうしたしくみを二人が調べると、その手間をかけようとする人は、あまり多くありませんでした。一方で二人は、自分の問題を抱えた創造的な人は、役に立つ道具なら苦労して覚える、とも書いています。</p>
 <h3 id="ai-の時代にこの語はどう使われているか">AI の時代に、この語はどう使われているか</h3>
 <p><a id="md-ai"></a>読んだ範囲では、使う人が自分でソフトウェアを作り変える研究（エンドユーザー開発）の続きとして使われています。2026 年 6 月の研究会の論文から、二つを見ます。</p>
 <ul>
-<li><strong>使う人が、育て続けられるか：</strong> フォーリらは、介護をする人が、大規模言語モデル（LLM）との会話で治療の計画を作り、直していくしくみを作りました。使う人が自分のしくみを育て続けられるように、という向きは、それまでのメタデザインと同じです。そのうえで、LLM の誤りや、答えが毎回変わることに備えて、確かめのしくみで囲む必要があると書いています。</li>
+<li><strong>使う人が、育て続けられるか：</strong> フォーリらは、介護をする人が、大規模言語モデル（LLM）との会話で、服薬や運動などの予定を組み、直していくしくみを作りました。予定は、医師などの処方に沿うことが条件です。使う人が自分で作り、直し続けられるように、という向きは、それまでのメタデザインと同じです。そのうえで、LLM の誤りや、答えが毎回変わることに備えて、確かめのしくみで囲む必要があると書いています。予定の重なりなどは決まった手順で調べ、変更は、介護をする人が確かめてから決まります。実際の介護の場で確かめるのは、これからの課題だとしています。</li>
 <li><strong>使う人が、手を入れられるか：</strong> フィッシャーは、LLM は、一か所で訓練され、中が見えにくく、使う人の側ではほとんど直せない、と書いています。それは、使う人が育てていけることを求めるメタデザインと食い違います。フィッシャーは、LLM を使うしくみに、どのモデルのどの版かが分かることや、使う共同体が見張れることなどを求めています。</li>
 </ul>
 <p>どちらも、AI に任せる範囲が広がったときに、使う人が決め、直せる余地をどう残すかを問うています（このページの読み）。</p>
@@ -431,7 +432,7 @@
 <li><strong>責任は、使う人に移らない：</strong> 使う人が作り変えられるようにすることは、よいデザインの責任を使う人に渡すことではない、とフィッシャーとジャカルディは書いています。</li>
 <li><strong>作り手になりたくない時もある：</strong> 使う人と作る人は、二つに分かれません。同じ人が、ある場面では受け取る側に、別の場面では作る側になろうとします。受け取る側でいるのは悪いことではない、とも書いています。</li>
 <li><strong>作る人は、手放す：</strong> 使う人が決められることを増やすには、作る人が、決める力をいくらか手放すことになります。</li>
-<li><strong>まとめ直す人が要る：</strong> 使う人が書き足すだけでは、つながりが悪くなっていきます。まき直しの時期には、作る人の手も要ります。</li>
+<li><strong>まとめ直す人が要る：</strong> 使う人が書き足したものは、ほかとうまくつながらないことがあります。まき直しの時期には、作る人の手も要ります。</li>
 </ul>
 </div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
 
@@ -455,7 +456,7 @@
 </div></details><details class="sec" id="このサイトのプロジェクトデザインの方法のデザインとどこが重なるか" open><summary><h2 class="sec-h2">このサイトの「プロジェクトデザインの方法のデザイン」と、どこが重なるか</h2></summary><div class="secbody">
 
 
-<p><a id="md-in-site"></a>このサイトは、「<a href="design-rules.html">プロジェクトデザインの方法の目次</a>」を扱っています。メタデザインと並べてみると、似ている所があります。</p>
+<p><a id="md-in-site"></a>このサイトは、プロジェクトの進め方をどう作り、どう作り直すかを扱っています。使うものは「<a href="design-rules.html">プロジェクトデザインの方法の目次</a>」に集めました。メタデザインと並べてみると、似ている所があります。</p>
 <div class="tablefit cols-2">
 
 <div class="tablewrap"><table>
@@ -472,7 +473,7 @@
 </tr>
 <tr>
 <td data-label="似ている所">はじめに作りきらず、使いながら直す</td>
-<td data-label="このサイトの、どこか">決めたことと起きたことのずれに気づいて、デザイン、方法、見直し方の順に、見直す範囲を広げます</td>
+<td data-label="このサイトの、どこか">決めたことと起きたことのずれに気づいたら、まずデザインを直します。同じずれが残れば方法を、それでも残れば方法の作り方を見直します</td>
 </tr>
 </tbody>
 </table></div>
@@ -513,7 +514,7 @@
 </table></div>
 </div>
 
-<p>似ているのは、対象を一段手前に移すという形です。同じことをしている、とまでは言えません。このサイトの使い方は「プロジェクトのメタデザイン」と呼び、ほかの使い方と分けます（「<a href="metadesign-names.html">メタデザインを、名前で読み分ける</a>」）。デザインという語そのものは、「<a href="design.html">デザインとは</a>」で見ています。</p>
+<p>似ているのは、対象を一段手前に移すという形です。同じことをしている、とまでは言えません。このサイトでは、進め方をどう作り、どう作り直すかのほうを「プロジェクトのメタデザイン」と呼び、ほかの使い方と分けます（「<a href="metadesign-names.html">メタデザインを、名前で読み分ける</a>」）。デザインという語そのものは、「<a href="design.html">デザインとは</a>」で見ています。</p>
 <p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">メタデザインのフローをやる() → デザイン</span></p>
 
 </div></details><details class="sec" id="やり方" open><summary><h2 class="sec-h2">やり方</h2></summary><div class="secbody">
@@ -536,15 +537,15 @@
     デザインする(デザインの方法)
     デザインする(その方法の作り方)</code></pre>
 <p>どの行でも、していることは同じ「デザインする」です。違うのは、かっこの中の対象です。プロジェクトを入れると、ふつうのプロジェクトデザインになります。デザインの方法を入れると、一段手前に移ります。その方法の作り方を入れると、もう一段手前に移ります。</p>
-<p>入れ子は、段が増えるほど、いまどの段の話かが分かりにくくなります。そこで、実際に進めるときは、入れ子のまま呼ばず、「メタデザインのフロー」という名前を一つ付けて呼びます。</p>
+<p>入れ子は、段が増えるほど、いまどの段の話かが分かりにくくなります。そこで、実際に進めるときは、入れ子のまま呼ばず、「メタデザインのフロー」という名前を一つ付けて呼びます。デザインの方法と、その方法の作り方の、二つの段をまとめた名前です。</p>
 </details>
 
-<p>人や AI に任せる場合の進め方は「<a href="letting-design.html">デザインさせる方法</a>」にあります。ほかは 🚧 工事中です。</p>
+<p>人や AI に任せる場合の進め方は「<a href="letting-design.html">デザインさせる方法</a>」にあります。</p>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
-<p><a id="md-stages"></a>このページのはじめに一旦の定義を置きましたが、同じ定義を読んでも、同じものが伝わるとは限りません。「進め方のほうをデザインする」「作り変えられるように渡す」という言葉は、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。</p>
-<p>ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに並べます。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。</p>
+<p><a id="md-stages"></a>「使いながら、自由に直してください」と渡されたとき、相手はそれをどう受け取るでしょうか。このページのはじめに一旦の定義を置きましたが、同じ定義を読んでも、同じものが伝わるとは限りません。「進め方のほうをデザインする」「作り変えられるように渡す」という言葉は、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。</p>
+<p>ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに並べます。取り上げるのは、段階のうちの七つです。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。</p>
 <div id="md-stages-table" data-peek-title="「メタデザイン」の受け取られ方">
 
 <div class="tablefit ks-stack cases even">
@@ -561,7 +562,7 @@
 <tr>
 <td data-label="段階"><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote>自己保護</a></td>
 <td data-label="「メタデザイン」の受け取られ方と例（推測）">だれが決める力を握るのか、の話に聞こえるのかもしれない。「好きに作り変えてよい」と渡されても、裏があると構えることも起こりそう。<br>例：「変えて、あとで責められないか」と先に確かめる</td>
-<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">支配され、操られ、だまされる</a>（p.27）<br><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">目先の得か罰を避けるために守る</a>（p.25）</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">だれかに支配され、操られ、だまされるおそれ</a>（p.27）<br><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">目先の得か罰を避けるために守る</a>（p.25）</td>
 </tr>
 <tr>
 <td data-label="段階"><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote>順応</a></td>
@@ -644,6 +645,7 @@
 
 </div></details>
             </article>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-org.html">経営学と金融の目次</a><a class="reader-trail__prev" rel="prev" href="design.html">← 前へ：デザインとは</a><a class="reader-trail__next" rel="next" href="method-design.html">次へ：プロジェクトの進め方をデザインする →</a></p></nav>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="design-rules.html">プロジェクトデザインの方法の目次</a> ・

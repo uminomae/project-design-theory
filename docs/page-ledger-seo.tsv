@@ -134,3 +134,5 @@ pd/joushiki/think-and-decide.html	2026-12-29	1.005	9345deecf02e7f1dde4b7d9983bd6
 pd/joushiki/shelf-joushiki.html	2026-12-29	1.007	7a16da6b95ddf88078f7522ccac4315249c7d92a	随時更新中にして検索に出す。llms の読み物の節へ
 pd/joushiki/good-intentions.html	2026-12-29	1.003	7a16da6b95ddf88078f7522ccac4315249c7d92a	随時更新中にして検索に出す。llms の読み物の節へ
 pd/joushiki/who-moves-first.html	2026-12-29	1.004	7a16da6b95ddf88078f7522ccac4315249c7d92a	随時更新中にして検索に出す。llms の読み物の節へ
+pd/ai-collab/ai-use-2months.html	2027-01-01	1.028	1f64987b8c70d4e9020bac092aa5e2e4f65d115e	検索の語「AI 判断」で、検索の題・説明文・keywords・機械向けの要約・llms を整えた
+pd/reader/state-figure.html	2027-01-01	1.013	18194f7e65286dc4245297fb8ded1cdd89cc2598	題・説明文・og・twitter・JSON-LD・llms を、カスタマージャーニーマップの語で整え、noindex を外した（#304）

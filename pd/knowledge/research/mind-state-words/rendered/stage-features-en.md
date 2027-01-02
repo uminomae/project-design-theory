@@ -98,7 +98,7 @@ A stage at which protecting oneself and gaining in the moment come first. Dealin
 
 - **Anxiety and fear**
     - <span class="sf-item" id="sf-sp-main"><span class="sf-no">13</span>Being destroyed or enslaved (p.27)</span>
-    - <span class="sf-item" id="sf-sp-preocc"><span class="sf-no">14</span>Being dominated, manipulated, deceived (p.27)</span>
+    - <span class="sf-item" id="sf-sp-preocc"><span class="sf-no">14</span>Fear of being dominated, controlled or deceived (p.27)</span>
     - <span class="sf-item" id="sf-sp-dep"><span class="sf-no">15</span>Not getting what one wants (p.27)</span>
 
 </div>
@@ -272,7 +272,7 @@ A stage at which one sets oneself up as different from others through the knowle
 
 <details class="acc stage-features__fold" id="stage-features-achiever" data-peek-title="Achiever"><summary>Achiever</summary>
 
-A stage at which one moves toward goals of one’s own choosing, through repeated planning and review. What others say and what goes on inside oneself both become clues to be used for the goals. Not being able to proceed as one wishes weighs heavily. (pp.41–50)
+A stage at which one moves toward goals of one’s own choosing, through repeated planning and review. What others say and what goes on inside oneself both become clues to be used for the goals. One feels guilt at not fulfilling one’s goals, and fears losing control and autonomy. (pp.41–50)
 
 <div class="sf-aspect" id="sf-achiever-other" data-peek-title="Achiever › Self and others">
 
@@ -321,7 +321,7 @@ A stage at which one moves toward goals of one’s own choosing, through repeate
     - <span class="sf-item" id="sf-ach-frame"><span class="sf-no">18</span>The very way a problem is framed (p.42)</span>
     - <span class="sf-item" id="sf-ach-society"><span class="sf-no">19</span>Society can be controlled and made better (p.47)</span>
     - <span class="sf-item" id="sf-ach-control"><span class="sf-no">20</span>A high estimate of what can be controlled (p.48)</span>
-    - <span class="sf-item" id="sf-ach-control-2"><span class="sf-no">21</span>Deciding one-sidedly for everyone’s sake (pp.48–49)</span>
+    - <span class="sf-item" id="sf-ach-control-2"><span class="sf-no">21</span>When in charge, deciding one-sidedly in what one sees as everyone’s interest (pp.48–49)</span>
     - <span class="sf-item" id="sf-ach-measure"><span class="sf-no">22</span>Control through knowledge, measurement and prediction (p.50)</span>
 
 </div>
@@ -354,7 +354,7 @@ A stage at which one moves toward goals of one’s own choosing, through repeate
 
 <details class="acc stage-features__fold" id="stage-features-pluralist" data-peek-title="Pluralist"><summary>Pluralist</summary>
 
-A stage at which one notices that one’s accustomed view is one of many, and attention turns to one’s own way of feeling and to differences from setting to setting. To the extent that many voices are valued, it becomes hard to decide and to have something to stand on. (pp.53–61)
+A stage at which one notices that one’s accustomed view is one of many, and attention turns to one’s own way of feeling and to differences from setting to setting. Many voices are valued. When treating every opinion with the same weight goes too far, a group may become unable to decide. (pp.53–61)
 
 <div class="sf-aspect" id="sf-pluralist-other" data-peek-title="Pluralist › Self and others">
 
@@ -393,7 +393,7 @@ A stage at which one notices that one’s accustomed view is one of many, and at
 - **Rules and rightness**
     - <span class="sf-item" id="sf-pl-rules"><span class="sf-no">15</span>All views seem equally valid (p.53)</span>
     - <span class="sf-item" id="sf-pl-distrust"><span class="sf-no">16</span>Hard to trust common sense and reasoning (p.55)</span>
-    - <span class="sf-item" id="sf-pl-rules-2"><span class="sf-no">17</span>Hierarchy seen as oppression (p.59)</span>
+    - <span class="sf-item" id="sf-pl-rules-2"><span class="sf-no">17</span>Many supporters of radical pluralism see every hierarchy as oppression (p.59)</span>
     - <span class="sf-item" id="sf-pl-love"><span class="sf-no">18</span>Positions of power, and love (p.95)</span>
 
 </div>

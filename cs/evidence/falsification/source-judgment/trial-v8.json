@@ -1,0 +1,9 @@
+{
+  "about": "第 8 版（渦の「一つのもの」の読み方を直した版）を試す組。三本は、これまで使っていない原典、control は五段階に当たらないはずの対照。pages は PDF の頁",
+  "items": [
+    {"id": "t1", "file": "D04_waddington_1953_genetic-assimilation.pdf", "pages": [[1, 9]], "cut_after": ["^\\s*ACKNOWLEDGMENT"], "min_chars": 100},
+    {"id": "t2", "file": "D21_north_1991_institutions.pdf", "pages": [[1, 15]], "cut_after": ["^.{0,3}I would like to thank", "^\\s*References\\s*$"]},
+    {"id": "t3", "file": "D21_nelson-winter_2002_evolutionary-theorizing.pdf", "pages": [[1, 20]], "cut_after": ["^\\s*References\\s*$"]},
+    {"id": "t4", "file": "D09_attwell-laughlin_2001_energy-budget-signaling.pdf", "pages": [[1, 11]], "cut_after": ["^\\s*Acknowledgments", "^\\s*REFERENCES\\s*$"], "control": true}
+  ]
+}

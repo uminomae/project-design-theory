@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img" aria-label="メロスの心の状態遷移（一日の単位）。歌って歩くはいつも通り、峠の下で、投げ出すは守っている、泉のあと、走り出すは守っている、夕日の中を走るは抱えている。刑場で、友に打ち明けるが、変わっている矢印。値は、下の表と同じ。"><rect width="1280" height="720" fill="#ffffff"/><defs><marker id="cfm334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="cfm2e3a6e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="23" markerHeight="23" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e3a6e"/></marker><marker id="cfma04a2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="21" markerHeight="21" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a04a2a"/></marker></defs><rect x="16" y="506" width="1248" height="196" rx="10" fill="#f8fafc" stroke="#c3ccd8" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img" aria-label="メロスの心の状態遷移（一日の単位）。歌って歩くはいつも通り（仮）、峠の下で、投げ出すは守っている、泉のあと、走り出すは守っている、夕日の中を走るは抱えている。刑場で、友に打ち明けるが、変わっている矢印。値は、下の表と同じ。"><rect width="1280" height="720" fill="#ffffff"/><defs><marker id="cfm334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="cfm2e3a6e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="23" markerHeight="23" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e3a6e"/></marker><marker id="cfma04a2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="21" markerHeight="21" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a04a2a"/></marker></defs><rect x="16" y="506" width="1248" height="196" rx="10" fill="#f8fafc" stroke="#c3ccd8" stroke-width="1.5"/>
 <rect x="1007" y="506" width="247" height="196" fill="#fbf1ec"/>
 <path d="M16,528 H1264" stroke="#c3ccd8"/>
 <path d="M16,550 H1264" stroke="#c3ccd8"/>
@@ -30,8 +30,9 @@
 <path d="M28,390 V85" stroke="#334155" stroke-width="2.5" marker-start="url(#cfm334155)" marker-end="url(#cfm334155)"/>
 <path d="M1205,190 V127" fill="none" stroke="#a04a2a" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#cfma04a2a)"/>
 <circle cx="116" cy="390" r="42" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/>
-<text x="116" y="386" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">いつも</text>
-<text x="116" y="406" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">通り</text>
+<text x="116" y="375" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">いつも</text>
+<text x="116" y="396" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">通り</text>
+<text x="116" y="417" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">（仮）</text>
 <circle cx="365" cy="425" r="42" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/>
 <text x="365" y="420" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">守って</text>
 <text x="365" y="442" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">いる</text>
@@ -53,12 +54,12 @@
 <text x="116" y="453" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">現状（As-Is）</text>
 <text x="116" y="472" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">歌って歩く</text>
 <text x="116" y="491" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">ゆっくり歩こう</text>
-<text x="233" y="312" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">能動</text>
-<text x="233" y="333" font-size="18" fill="#2e3a6e" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">泳ぐ、走る</text>
-<text x="233" y="354" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">川を渡り、峠へ</text>
-<text x="257" y="286" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Falling</text>
-<text x="257" y="307" font-size="18" fill="#a04a2a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">力が尽きる</text>
-<text x="257" y="328" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">がくりと膝を折る</text>
+<text x="259" y="286" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">能動</text>
+<text x="259" y="307" font-size="18" fill="#2e3a6e" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">泳ぐ、走る</text>
+<text x="259" y="328" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">川を渡り、峠へ</text>
+<text x="271" y="286" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Falling</text>
+<text x="271" y="307" font-size="18" fill="#a04a2a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">力が尽きる</text>
+<text x="271" y="328" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">がくりと膝を折る</text>
 <text x="365" y="488" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">峠の下</text>
 <text x="365" y="507" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">もう、どうでもいい</text>
 <text x="451" y="343" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">能動</text>
@@ -69,9 +70,9 @@
 <text x="481" y="365" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">水を、一くち飲む</text>
 <text x="600" y="478" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">泉のあと</text>
 <text x="600" y="497" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">悪い夢だ、と遠ざける</text>
-<text x="694" y="323" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">能動</text>
-<text x="694" y="344" font-size="18" fill="#2e3a6e" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">走る</text>
-<text x="694" y="365" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">信頼に報いる</text>
+<text x="710" y="323" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">能動</text>
+<text x="710" y="344" font-size="18" fill="#2e3a6e" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">走る</text>
+<text x="710" y="365" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">信頼に報いる</text>
 <text x="724" y="303" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Falling</text>
 <text x="724" y="324" font-size="18" fill="#a04a2a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">引かれる</text>
 <text x="724" y="345" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">大きいものの為に</text>
@@ -85,7 +86,7 @@
 <text x="943" y="297" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">友が、受けとめる</text>
 <text x="1085" y="435" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">刑場のあと</text>
 <text x="1085" y="454" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">材料から読めない</text>
-<text x="78" y="522" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">いつも通り</text>
+<text x="78" y="522" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">いつも通り（仮）</text>
 <text x="300" y="522" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">守っている</text>
 <text x="530" y="522" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">守っている</text>
 <text x="770" y="522" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">抱えている</text>
@@ -93,13 +94,13 @@
 <text x="26" y="544" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">恐れ</text>
 <text x="78" y="544" font-size="14" fill="#334155" text-anchor="start">裏切り者になりうる自分（悪）を、守れないこと（ずっと、同じ）</text>
 <text x="26" y="574" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">囚われ</text>
-<text x="78" y="574" font-size="14" fill="#334155" text-anchor="start">中くらい</text>
+<text x="78" y="574" font-size="14" fill="#334155" text-anchor="start">仮。守り方は見えない</text>
 <text x="300" y="566" font-size="14" fill="#334155" text-anchor="start">強い。「これが、私の定った運命</text>
 <text x="300" y="583" font-size="14" fill="#334155" text-anchor="start">なのかも知れない」</text>
 <text x="530" y="566" font-size="14" fill="#334155" text-anchor="start">強いまま。「悪い夢だ。</text>
 <text x="530" y="583" font-size="14" fill="#334155" text-anchor="start">忘れてしまえ」</text>
-<text x="770" y="566" font-size="14" fill="#334155" text-anchor="start">強くは見えない。</text>
-<text x="770" y="583" font-size="14" fill="#334155" text-anchor="start">「間に合わぬは問題でない」</text>
+<text x="770" y="566" font-size="14" fill="#334155" text-anchor="start">強くは見えない。「間に合う、</text>
+<text x="770" y="583" font-size="14" fill="#334155" text-anchor="start">間に合わぬは問題でないのだ」</text>
 <text x="1015" y="574" font-size="14" fill="#334155" text-anchor="start">さらに、ゆるむ。「悪い夢を見た」</text>
 <text x="26" y="612" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">耐性</text>
 <text x="78" y="612" font-size="14" fill="#334155" text-anchor="start">余裕が戻る。「ゆっくり歩こう」</text>
