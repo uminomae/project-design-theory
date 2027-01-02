@@ -101,7 +101,7 @@
     <div id="content">
         <main class="sf sg">
             <header class="reader-hero" id="overview">
-                <h1>心の状態遷移ギャラリー <span class="reader-version" data-reader-version="1.004" title="版。直すたびに 0.001 上がります">ver. 1.004</span></h1>
+                <h1>心の状態遷移ギャラリー <span class="reader-version" data-reader-version="1.005" title="版。直すたびに 0.001 上がります">ver. 1.005</span></h1>
                 <svg class="sg-wip" viewBox="0 0 24 24" role="img" aria-label="工事中"><title>工事中</title><path d="M12 3L22 20H2ZM12 9V14M12 17V17.500"/></svg>
                 <button class="sf-i" id="sg-info" type="button" aria-label="見方と説明" title="見方と説明" hidden><i aria-hidden="true">i</i></button>
                 <p class="sf-sub">漫画・アニメのあらすじを、アプリ「<a href="state-figure.html">心の状態遷移を描く</a>」で図にした例</p>
@@ -110,12 +110,13 @@
             <noscript><p class="sg-note">図は、JavaScript が動くときに出ます。</p></noscript>
 <div class="sg-bar" id="sg-bar" hidden>
 <div class="sg-sort" role="group" aria-label="並べ替え"><button type="button" class="sg-chip" data-sort="add" aria-pressed="true">追加順</button><button type="button" class="sg-chip" data-sort="yomi" aria-pressed="false">あいうえお順</button><button type="button" class="sg-chip" data-sort="old" aria-pressed="false">古い順</button><button type="button" class="sg-chip" data-sort="new" aria-pressed="false">新しい順</button></div>
+<div class="sg-sort" role="group" aria-label="だれ向けか"><button type="button" class="sg-chip" data-for="エンジニア" aria-pressed="false">エンジニア向け</button><button type="button" class="sg-chip" data-for="起業家" aria-pressed="false">起業家向け</button><button type="button" class="sg-chip" data-for="デザイナー" aria-pressed="false">デザイナー向け</button></div>
 <details class="sg-filter" id="sg-filter"><summary class="sg-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6H20M7 12H17M10 18H14"/></svg>絞り込み</summary>
 <div class="sg-group" role="group" aria-label="原作の出版社"><b>原作の出版社</b><button type="button" class="sg-chip" data-pub="小学館" aria-pressed="false">小学館</button><button type="button" class="sg-chip" data-pub="芳文社" aria-pressed="false">芳文社</button><button type="button" class="sg-chip" data-pub="講談社" aria-pressed="false">講談社</button><button type="button" class="sg-chip" data-pub="集英社" aria-pressed="false">集英社</button><button type="button" class="sg-chip" data-pub="アニメが原作" aria-pressed="false">アニメが原作</button></div>
 <div class="sg-group" role="group" aria-label="原作の年"><b>原作の年</b><button type="button" class="sg-chip" data-ten="1980" aria-pressed="false">1980年代</button><button type="button" class="sg-chip" data-ten="1990" aria-pressed="false">1990年代</button><button type="button" class="sg-chip" data-ten="2000" aria-pressed="false">2000年代</button><button type="button" class="sg-chip" data-ten="2010" aria-pressed="false">2010年代</button><button type="button" class="sg-chip" data-ten="2020" aria-pressed="false">2020年代</button></div></details>
 <p class="sg-count" id="sg-count" role="status"></p></div>
             <div class="sg-list">
-<article class="sg-card" id="slamdunk" data-src="../content/state-gallery/slamdunk.json" data-yomi="すらむだんく" data-pub="集英社" data-year="1990">
+<article class="sg-card" id="slamdunk" data-src="../content/state-gallery/slamdunk.json" data-yomi="すらむだんく" data-pub="集英社" data-year="1990" data-for="">
 <div class="sg-top"><div class="sg-fig"></div>
 <header><h2>SLAM DUNK</h2><p class="sg-who">桜木花道</p><p class="sg-made">集英社・1990年</p><p class="sg-range">アニメ 第1〜5話の内容に触れます</p></header></div>
 <p class="sg-states"></p>
@@ -125,7 +126,7 @@
 <ul class="sg-cases"><li><p class="sg-at"><b>習い事</b><span data-scene="5">練習を投げ出す</span> → <span data-scene="6">体育館に戻る</span></p><p>たとえば、英会話を始めて一か月、発音の練習ばかりで嫌になり、休んで友人と出かける。楽しいはずなのに、先生の「続かないね」が頭から離れない。これだけは手放せないと気づき、翌週、気まずい顔のまま教室に戻ると、いつもの席が空けてある。</p></li><li><p class="sg-at"><b>友人</b><span data-scene="1">バスケのまねごと</span> → <span data-scene="2">バスケをけなす</span></p><p>たとえば、友人に誘われた集まりで、声をかけられて舞い上がる。帰り際、その友人が頼りにしているのは別の人だと知り、「あんな集まり、暇つぶしだ」と口にしてしまう。けなしているのは集まりでも、痛かったのは、自分が選ばれなかったこと。</p></li></ul>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://www.b-ch.com/titles/2604/001" target="_blank" rel="noopener">第1話（バンダイチャンネル）</a></li><li><a href="https://www.b-ch.com/titles/2604/002" target="_blank" rel="noopener">第2話</a></li><li><a href="https://www.b-ch.com/titles/2604/003" target="_blank" rel="noopener">第3話</a></li><li><a href="https://www.b-ch.com/titles/2604/004" target="_blank" rel="noopener">第4話</a></li><li><a href="https://www.b-ch.com/titles/2604/005" target="_blank" rel="noopener">第5話</a></li></ul></div></details>
 </article>
-<article class="sg-card" id="dokidoki-precure" data-src="../content/state-gallery/dokidoki-precure.json" data-yomi="どきどきぷりきゅあ" data-pub="アニメが原作" data-year="2013">
+<article class="sg-card" id="dokidoki-precure" data-src="../content/state-gallery/dokidoki-precure.json" data-yomi="どきどきぷりきゅあ" data-pub="アニメが原作" data-year="2013" data-for="デザイナー">
 <div class="sg-top"><div class="sg-fig"></div>
 <header><h2>ドキドキ！プリキュア</h2><p class="sg-who">剣崎真琴</p><p class="sg-made">アニメが原作・2013年</p><p class="sg-range">アニメ 第1〜8話の内容に触れます</p></header></div>
 <p class="sg-states"></p>
@@ -135,7 +136,7 @@
 <ul class="sg-cases"><li><p class="sg-at"><b>友人</b><span data-scene="4">過去を明かす</span> → <span data-scene="5">友だちになる</span></p><p>たとえば、催しの準備が間に合うか危ない夜に、前に失敗して落ち込んだことを、初めて仲間に話す。その日は一緒に乗り切れた。帰り道、ほかの三人は昔からの友だちだと思い、急にさびしくなる。さびしいと口にできたころには、もう輪の中にいる。</p></li><li><p class="sg-at"><b>家族</b><span data-scene="2">心を開かない</span> → <span data-scene="3">料理を一緒に練習する</span> → <span data-scene="4">過去を明かす</span></p><p>たとえば、家の用事を一人で抱え、手伝おうかと言われても「大丈夫」と返している。ある日、夕食を焦がして、一人では無理だったと認め、一緒に作ってほしいと頼む。それからは、忙しい週が迫ると、実は困っていると自分から話すようになる。</p></li></ul>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/1/" target="_blank" rel="noopener">第1話（東映アニメーション）</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/2/" target="_blank" rel="noopener">第2話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/3/" target="_blank" rel="noopener">第3話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/4/" target="_blank" rel="noopener">第4話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/5/" target="_blank" rel="noopener">第5話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/6/" target="_blank" rel="noopener">第6話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/7/" target="_blank" rel="noopener">第7話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/8/" target="_blank" rel="noopener">第8話</a></li></ul></div></details>
 </article>
-<article class="sg-card" id="kiminitodoke" data-src="../content/state-gallery/kiminitodoke.json" data-yomi="きみにとどけ" data-pub="集英社" data-year="2006">
+<article class="sg-card" id="kiminitodoke" data-src="../content/state-gallery/kiminitodoke.json" data-yomi="きみにとどけ" data-pub="集英社" data-year="2006" data-for="">
 <div class="sg-top"><div class="sg-fig"></div>
 <header><h2>君に届け</h2><p class="sg-who">黒沼爽子</p><p class="sg-made">集英社・2006年</p><p class="sg-range">アニメ 第1〜8話の内容に触れます</p></header></div>
 <p class="sg-states"></p>
@@ -145,7 +146,7 @@
 <ul class="sg-cases"><li><p class="sg-at"><b>近所</b><span data-scene="2">話せる相手ができる</span> → <span data-scene="3">距離をおこうとする</span></p><p>たとえば、町内の集まりで、ようやく挨拶を交わす人ができる。自分が当番を忘れたせいで、その人まで小言を言われたと知り、迷惑をかけまいと、顔を合わせない時間に出かけるようになる。相手は怒っていないのに、離れるのが優しさに思えてくる。</p></li><li><p class="sg-at"><b>家族</b><span data-scene="4">噂は誤解だと話す</span> → <span data-scene="5">一緒にラーメンへ</span></p><p>たとえば、きょうだいの間で、自分の言ったことが違う形で伝わっている。黙っていれば収まると思いながら、集まりの席で、それは誤解だと自分から言う。その場はかえって騒がしくなる。しばらくして食事に誘われ、気づくと、ふつうに笑っている。</p></li></ul>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://www.b-ch.com/titles/2428/001" target="_blank" rel="noopener">第1話（バンダイチャンネル）</a></li><li><a href="https://www.b-ch.com/titles/2428/002" target="_blank" rel="noopener">第2話</a></li><li><a href="https://www.b-ch.com/titles/2428/003" target="_blank" rel="noopener">第3話</a></li><li><a href="https://www.b-ch.com/titles/2428/004" target="_blank" rel="noopener">第4話</a></li><li><a href="https://www.b-ch.com/titles/2428/005" target="_blank" rel="noopener">第5話</a></li><li><a href="https://www.b-ch.com/titles/2428/006" target="_blank" rel="noopener">第6話</a></li><li><a href="https://www.b-ch.com/titles/2428/007" target="_blank" rel="noopener">第7話</a></li><li><a href="https://www.b-ch.com/titles/2428/008" target="_blank" rel="noopener">第8話</a></li></ul></div></details>
 </article>
-<article class="sg-card" id="aquarion" data-src="../content/state-gallery/aquarion.json" data-yomi="そうせいのあくえりおん" data-pub="アニメが原作" data-year="2005">
+<article class="sg-card" id="aquarion" data-src="../content/state-gallery/aquarion.json" data-yomi="そうせいのあくえりおん" data-pub="アニメが原作" data-year="2005" data-for="デザイナー">
 <div class="sg-top"><div class="sg-fig"></div>
 <header><h2>創聖のアクエリオン</h2><p class="sg-who">アポロ</p><p class="sg-made">アニメが原作・2005年</p><p class="sg-range">アニメ 第1〜6話の内容に触れます</p></header></div>
 <p class="sg-states"></p>
@@ -155,7 +156,7 @@
 <ul class="sg-cases"><li><p class="sg-at"><b>友人</b><span data-scene="2">訓練で息が合わない</span> → <span data-scene="3">一人で抜け出す</span></p><p>たとえば、しばらく連絡の取れない友人を思いながら、合唱の練習に出ている。隣の人と声が合わず、その日は早く終わるが、一人だけ残っている。次の週、練習を抜けて会いに行こうとすると、どこにいるのかと、仲間から何度も電話がかかってくる。</p></li></ul>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127001" target="_blank" rel="noopener">第1話（dアニメストア）</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127002" target="_blank" rel="noopener">第2話</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127003" target="_blank" rel="noopener">第3話</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127004" target="_blank" rel="noopener">第4話</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127005" target="_blank" rel="noopener">第5話</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20127&amp;partId=20127006" target="_blank" rel="noopener">第6話</a></li></ul></div></details>
 </article>
-<article class="sg-card" id="bocchi" data-src="../content/state-gallery/bocchi.json" data-yomi="ぼっちざろっく" data-pub="芳文社" data-year="2018">
+<article class="sg-card" id="bocchi" data-src="../content/state-gallery/bocchi.json" data-yomi="ぼっちざろっく" data-pub="芳文社" data-year="2018" data-for="">
 <div class="sg-top"><div class="sg-fig"></div>
 <header><h2>ぼっち・ざ・ろっく！</h2><p class="sg-who">後藤ひとり</p><p class="sg-made">芳文社・2018年</p><p class="sg-range">アニメ 第1〜5話の内容に触れます</p></header></div>
 <p class="sg-states"></p>
@@ -165,7 +166,7 @@
 <ul class="sg-cases"><li><p class="sg-at"><b>習い事</b><span data-scene="4">作詞で思い悩む</span> → <span data-scene="5">オーディションへ</span></p><p>たとえば、教室の発表会で、紹介文を書く役を任される。明るい文にしようとするほど自分らしくなく、悩みながら何度も書き直す。出る前に、まず先生に見せてと言われる。通るかは分からないまま、これまでの練習を振り返り、出てみようと決める。</p></li><li><p class="sg-at"><b>家族</b><span data-scene="3">声をかけられずにいる</span> → <span data-scene="4">作詞で思い悩む</span></p><p>たとえば、親戚の集まりで、いとこたちの話に入りたいのに、皿を運んで通り過ぎてばかりいる。そのあと、寄せ書きの言葉を頼まれ、気の利いたことは書けないと悩む。悩みを無いことにせず、自分の言葉を探しながら、机に向かい続けている。</p></li></ul>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://bocchi.rocks/tv/story/?id=01" target="_blank" rel="noopener">第1話（公式サイト）</a></li><li><a href="https://bocchi.rocks/tv/story/?id=02" target="_blank" rel="noopener">第2話</a></li><li><a href="https://bocchi.rocks/tv/story/?id=03" target="_blank" rel="noopener">第3話</a></li><li><a href="https://bocchi.rocks/tv/story/?id=04" target="_blank" rel="noopener">第4話</a></li><li><a href="https://bocchi.rocks/tv/story/?id=05" target="_blank" rel="noopener">第5話</a></li></ul></div></details>
 </article>
-<article class="sg-card" id="chi" data-src="../content/state-gallery/chi.json" data-yomi="ちちきゅうのうんどうについて" data-pub="小学館" data-year="2020">
+<article class="sg-card" id="chi" data-src="../content/state-gallery/chi.json" data-yomi="ちちきゅうのうんどうについて" data-pub="小学館" data-year="2020" data-for="デザイナー">
 <div class="sg-top"><div class="sg-fig"></div>
 <header><h2>チ。―地球の運動について―</h2><p class="sg-who">ラファウ</p><p class="sg-made">小学館・2020年</p><p class="sg-range">アニメ 第1〜3話の内容に触れます</p></header></div>
 <p class="sg-states"></p>
@@ -175,7 +176,7 @@
 <ul class="sg-cases"><li><p class="sg-at"><b>仕事</b><span data-scene="1">神学へ進むと宣言</span> → <span data-scene="2">地動説に惹かれる</span></p><p>たとえば、上司の期待に応えて、管理の仕事を引き受けると言う。前から続けている調べものは、手放せずに残してある。社外の人から、会社の方針とは逆の考え方を聞く。職場では言いにくいと分かっていながら、帰り道もその続きを考えている。</p></li></ul>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://anime-chi.jp/story/detail.php?id=1" target="_blank" rel="noopener">第1話（公式サイト）</a></li><li><a href="https://anime-chi.jp/story/detail.php?id=2" target="_blank" rel="noopener">第2話</a></li><li><a href="https://anime-chi.jp/story/detail.php?id=3" target="_blank" rel="noopener">第3話</a></li></ul></div></details>
 </article>
-<article class="sg-card" id="frieren" data-src="../content/state-gallery/frieren.json" data-yomi="そうそうのふりーれん" data-pub="小学館" data-year="2020">
+<article class="sg-card" id="frieren" data-src="../content/state-gallery/frieren.json" data-yomi="そうそうのふりーれん" data-pub="小学館" data-year="2020" data-for="デザイナー">
 <div class="sg-top"><div class="sg-fig"></div>
 <header><h2>葬送のフリーレン</h2><p class="sg-who">フリーレン</p><p class="sg-made">小学館・2020年</p><p class="sg-range">アニメ 第1〜2話の内容に触れます</p></header></div>
 <p class="sg-states"></p>
@@ -185,7 +186,7 @@
 <ul class="sg-cases"><li><p class="sg-at"><b>近所</b><span data-scene="1">冒険を終えて別れる</span> → <span data-scene="2">ヒンメルの葬式</span></p><p>たとえば、なじみの喫茶店に、気が向けば行けばいいと思っている。ある日、店じまいの貼り紙を見る。最後の日、いつもの席で思い出すうちに目が潤む。店の人の話を、なぜもっと聞かなかったのかと、帰り道も考えている。</p></li></ul>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://www.b-ch.com/titles/8259/001/" target="_blank" rel="noopener">第1話（バンダイチャンネル）</a></li><li><a href="https://www.b-ch.com/titles/8259/002/" target="_blank" rel="noopener">第2話</a></li><li><a href="https://ciatr.jp/topics/326191" target="_blank" rel="noopener">第1話（ciatr）</a></li><li><a href="https://ciatr.jp/topics/326195" target="_blank" rel="noopener">第2話（ciatr）</a></li></ul></div></details>
 </article>
-<article class="sg-card" id="naruto" data-src="../content/state-gallery/naruto.json" data-yomi="なると" data-pub="集英社" data-year="1999">
+<article class="sg-card" id="naruto" data-src="../content/state-gallery/naruto.json" data-yomi="なると" data-pub="集英社" data-year="1999" data-for="エンジニア デザイナー">
 <div class="sg-top"><div class="sg-fig"></div>
 <header><h2>NARUTO -ナルト-</h2><p class="sg-who">ナルト</p><p class="sg-made">集英社・1999年</p><p class="sg-range">アニメ 第1〜8話の内容に触れます</p></header></div>
 <p class="sg-states"></p>
@@ -195,7 +196,7 @@
 <ul class="sg-cases"><li><p class="sg-at"><b>部活</b><span data-scene="3">火影に駄々をこねる</span> → <span data-scene="4">逃げずに踏みとどまる</span></p><p>たとえば、球拾いはもう嫌だとふくれて、試合に出してもらう。強い相手に足がすくみ、交代したいと言いかける。一緒に残って練習した友だちの顔が浮かび、次の一球だけは追おうと、もう一度構える。</p></li></ul>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://thetv.jp/program/0010000001/plot/p11/" target="_blank" rel="noopener">第1〜8話（WEBザテレビジョン）</a></li><li><a href="https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20175" target="_blank" rel="noopener">作品の紹介（dアニメストア）</a></li></ul></div></details>
 </article>
-<article class="sg-card" id="dragonball" data-src="../content/state-gallery/dragonball.json" data-yomi="どらごんぼーる" data-pub="集英社" data-year="1984">
+<article class="sg-card" id="dragonball" data-src="../content/state-gallery/dragonball.json" data-yomi="どらごんぼーる" data-pub="集英社" data-year="1984" data-for="エンジニア 起業家">
 <div class="sg-top"><div class="sg-fig"></div>
 <header><h2>ドラゴンボール</h2><p class="sg-who">ヤムチャ</p><p class="sg-made">集英社・1984年</p><p class="sg-range">アニメ 第5〜13話の内容に触れます</p></header></div>
 <p class="sg-states"></p>
@@ -205,7 +206,7 @@
 <ul class="sg-cases"><li><p class="sg-at"><b>友人</b><span data-scene="2">ボールを奪う作戦</span> → <span data-scene="3">やむなく助け舟</span></p><p>たとえば、ゲームの大会で勝つため、友だちの作戦ノートをのぞこうと企む。ところが、そのノートを別の組に持っていかれてしまう。困った友だちを見て、仕方ないなと言いながら、一緒に取り返しに行く。</p></li></ul>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://lineup.toei-anim.co.jp/ja/tv/dragon/episode/5/" target="_blank" rel="noopener">第5話（東映アニメーション）</a></li><li><a href="https://lineup.toei-anim.co.jp/ja/tv/dragon/episode/6/" target="_blank" rel="noopener">第6話</a></li><li><a href="https://lineup.toei-anim.co.jp/ja/tv/dragon/episode/10/" target="_blank" rel="noopener">第10話</a></li><li><a href="https://lineup.toei-anim.co.jp/ja/tv/dragon/episode/13/" target="_blank" rel="noopener">第13話</a></li></ul></div></details>
 </article>
-<article class="sg-card" id="evangelion" data-src="../content/state-gallery/evangelion.json" data-yomi="しんせいきえゔぁんげりおん" data-pub="アニメが原作" data-year="1995">
+<article class="sg-card" id="evangelion" data-src="../content/state-gallery/evangelion.json" data-yomi="しんせいきえゔぁんげりおん" data-pub="アニメが原作" data-year="1995" data-for="エンジニア">
 <div class="sg-top"><div class="sg-fig"></div>
 <header><h2>新世紀エヴァンゲリオン</h2><p class="sg-who">碇シンジ</p><p class="sg-made">アニメが原作・1995年</p><p class="sg-range">アニメ 第1〜5話の内容に触れます</p></header></div>
 <p class="sg-states"></p>
@@ -215,7 +216,7 @@
 <ul class="sg-cases"><li><p class="sg-at"><b>学校</b><span data-scene="3">去って、さまよう</span> → <span data-scene="4">レイに近づく</span></p><p>たとえば、転校した教室に居づらくて、放課後はあてもなく町を歩き、帰る時間を延ばす。たまたま会った同級生と話して、少し楽になる。後日、親と仲のいいいとこに、親のことが信じられないと言ってみる。</p></li></ul>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://www.b-ch.com/titles/466/001" target="_blank" rel="noopener">第1話（バンダイチャンネル）</a></li><li><a href="https://www.b-ch.com/titles/466/002" target="_blank" rel="noopener">第2話</a></li><li><a href="https://www.b-ch.com/titles/466/003" target="_blank" rel="noopener">第3話</a></li><li><a href="https://www.b-ch.com/titles/466/004" target="_blank" rel="noopener">第4話</a></li><li><a href="https://www.b-ch.com/titles/466/005" target="_blank" rel="noopener">第5話</a></li></ul></div></details>
 </article>
-<article class="sg-card" id="cowboy-bebop" data-src="../content/state-gallery/cowboy-bebop.json" data-yomi="かうぼーいびばっぷ" data-pub="アニメが原作" data-year="1998">
+<article class="sg-card" id="cowboy-bebop" data-src="../content/state-gallery/cowboy-bebop.json" data-yomi="かうぼーいびばっぷ" data-pub="アニメが原作" data-year="1998" data-for="エンジニア">
 <div class="sg-top"><div class="sg-fig"></div>
 <header><h2>カウボーイビバップ</h2><p class="sg-who">スパイク</p><p class="sg-made">アニメが原作・1998年</p><p class="sg-range">アニメ 第1・5・12・13話の内容に触れます</p></header></div>
 <p class="sg-states"></p>
@@ -225,7 +226,7 @@
 <ul class="sg-cases"><li><p class="sg-at"><b>友人</b><span data-scene="2">一人で火星へ</span> → <span data-scene="3">一人でカリストへ</span></p><p>たとえば、昔の仲間のことになると、家族が止めても一人で出かけていく。しばらくして、連絡の絶えた友だちの名前を、知らない人の投稿で見つける。平気な顔ができないまま、その晩の電車に一人で乗る。</p></li></ul>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://www.b-ch.com/titles/130/001" target="_blank" rel="noopener">第1話（バンダイチャンネル）</a></li><li><a href="https://www.b-ch.com/titles/130/005" target="_blank" rel="noopener">第5話</a></li><li><a href="https://www.b-ch.com/titles/130/012" target="_blank" rel="noopener">第12話</a></li><li><a href="https://www.b-ch.com/titles/130/013" target="_blank" rel="noopener">第13話</a></li><li><a href="https://www.cowboy-bebop.net/story/" target="_blank" rel="noopener">第1〜5話（公式サイト）</a></li></ul></div></details>
 </article>
-<article class="sg-card" id="ghost-in-the-shell-sac" data-src="../content/state-gallery/ghost-in-the-shell-sac.json" data-yomi="こうかくきどうたい" data-pub="講談社" data-year="1989">
+<article class="sg-card" id="ghost-in-the-shell-sac" data-src="../content/state-gallery/ghost-in-the-shell-sac.json" data-yomi="こうかくきどうたい" data-pub="講談社" data-year="1989" data-for="エンジニア">
 <div class="sg-top"><div class="sg-fig"></div>
 <header><h2>攻殻機動隊 STAND ALONE COMPLEX</h2><p class="sg-who">タチコマ</p><p class="sg-made">講談社・1989年</p><p class="sg-range">アニメ 第12・15話の内容に触れます</p></header></div>
 <p class="sg-states"></p>
@@ -234,6 +235,26 @@
 <details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>
 <ul class="sg-cases"><li><p class="sg-at"><b>サークル</b><span data-scene="2">存在意義を議論する</span> → <span data-scene="3">作戦を実行する</span></p><p>たとえば、先生の様子が変で、このサークルはなくされるのではと、部員で何度も話し合う。答えは出ないが、このままでは危ないと見て、自分たちが役に立つ所を見せる催しを思いつき、すぐ準備にかかる。</p></li></ul>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://www.b-ch.com/titles/209/012" target="_blank" rel="noopener">第12話（バンダイチャンネル）</a></li><li><a href="https://www.b-ch.com/titles/209/015" target="_blank" rel="noopener">第15話（バンダイチャンネル）</a></li><li><a href="https://www.production-ig.co.jp/works/ghost-in-the-shell-sac/episodes/15.html" target="_blank" rel="noopener">第15話（Production I.G）</a></li></ul></div></details>
+</article>
+<article class="sg-card" id="kingdom" data-src="../content/state-gallery/kingdom.json" data-yomi="きんぐだむ" data-pub="集英社" data-year="2006" data-for="起業家">
+<div class="sg-top"><div class="sg-fig"></div>
+<header><h2>キングダム</h2><p class="sg-who">信</p><p class="sg-made">集英社・2006年</p><p class="sg-range">アニメ 第1〜7話の内容に触れます</p></header></div>
+<p class="sg-states"></p>
+<p class="sg-cap">似た心の動き、身近な場面では</p>
+<ul class="sg-cases"><li><p class="sg-at"><b>仕事</b><span data-scene="3">政についていく</span> → <span data-scene="4">漂の最期を聞く</span></p><p>たとえば、一緒に店を出すはずだった友人が、急に辞めてしまう。辞めさせた会社に腹が立ち、文句を言いに行く。そこで、友人が最後まで堂々と働いていたと聞く。怒りがしぼみ、自分はまだまだだと認めて、一から教わりたいと頼む。</p></li></ul>
+<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>
+<ul class="sg-cases"><li><p class="sg-at"><b>友人</b><span data-scene="2">影武者と知り怒る</span> → <span data-scene="3">政についていく</span></p><p>たとえば、仲のよかった先輩が部を去り、代わりに来た人とは組みたくない。先輩が納得して決めたことだと知り、試合のために使うだけだと言って組む。それでも、去らせた監督を見ると、怒りがまた込み上げる。</p></li></ul>
+<div class="sg-src"><b>参照</b><ul><li><a href="https://kingdom-anime.com/bd_recommend/story/" target="_blank" rel="noopener">第1〜9話（公式サイト）</a></li><li><a href="https://thetv.jp/program/0000006773/3/" target="_blank" rel="noopener">第3話（WEBザテレビジョン）</a></li></ul></div></details>
+</article>
+<article class="sg-card" id="onepiece" data-src="../content/state-gallery/onepiece.json" data-yomi="わんぴーす" data-pub="集英社" data-year="1997" data-for="起業家">
+<div class="sg-top"><div class="sg-fig"></div>
+<header><h2>ONE PIECE</h2><p class="sg-who">ウソップ</p><p class="sg-made">集英社・1997年</p><p class="sg-range">アニメ 第9〜17話の内容に触れます</p></header></div>
+<p class="sg-states"></p>
+<p class="sg-cap">似た心の動き、身近な場面では</p>
+<ul class="sg-cases"><li><p class="sg-at"><b>仕事</b><span data-scene="2">父を侮辱される</span> → <span data-scene="3">一人で迎え撃つ</span></p><p>たとえば、いつも冗談ばかりの人が、取引先の怪しい動きに気づく。本気で知らせても、またかと笑われ、親しい同僚にも叱られる。落ち込みながらも、誰にも言わずに残って書類を直し、何も無かったことにしておこうとする。</p></li></ul>
+<details class="sg-more"><summary><span>詳細を開く</span><span>閉じる</span></summary>
+<ul class="sg-cases"><li><p class="sg-at"><b>家族</b><span data-scene="3">一人で迎え撃つ</span> → <span data-scene="4">海賊団を解散する</span></p><p>たとえば、留守番の夜に水もれが起き、心配をかけまいと、黙って片づけると決める。様子を見に来た友だちが、手伝わせてと言う。二人で朝までに直し終えると、長く続けた一人での留守番は、もう終わりでいいと思える。</p></li></ul>
+<div class="sg-src"><b>参照</b><ul><li><a href="https://one-piece.com/anime/9/index.html" target="_blank" rel="noopener">第9話（ONE PIECE.com）</a></li><li><a href="https://one-piece.com/anime/10/index.html" target="_blank" rel="noopener">第10話</a></li><li><a href="https://one-piece.com/anime/11/index.html" target="_blank" rel="noopener">第11話</a></li><li><a href="https://one-piece.com/anime/12/index.html" target="_blank" rel="noopener">第12話</a></li><li><a href="https://one-piece.com/anime/17/index.html" target="_blank" rel="noopener">第17話</a></li></ul></div></details>
 </article>
             </div>
             <p class="sg-note">作品の権利は、それぞれの権利者にあります。公式のページではありません。どの作品も、筋の内容に触れます。「似た心の動き、身近な場面では」は、Claude が作った例で、実在の人の話ではありません。作品は、随時足します。</p>
@@ -250,6 +271,7 @@
 <p>読んだのは、アニメのあらすじです。多くは第 1 話から数話の冒頭で、間の話を飛ばした作品もあります。何話を読んだかは、カードに書いてあります。「参照」は、読んだあらすじのページです。作品の全部は見ていません。別の話や、別のあらすじを読むと、違う図になります。</p>
 </div></details><details class="sec" id="並べ替えと絞り込み"><summary><h2 class="sec-h2">並べ替えと絞り込み</h2></summary><div class="secbody">
 <p>年は、原作の始まりの年です。漫画は連載が始まった号の年、アニメが原作の作品は放送が始まった年で数えました。</p>
+<p>「エンジニア向け」は、アメリカの技術者が多い掲示板 Hacker News で、コメントに作品名がよく出るものです（2027-01-02 に数えました）。件数は手がかりで、人気の調査ではありません。「起業家向け」と「デザイナー向け」は、pjdhiro が選びました。</p>
 </div></details><details class="sec" id="身近な場面の例"><summary><h2 class="sec-h2">身近な場面の例</h2></summary><div class="secbody">
 <p>「似た心の動き、身近な場面では」は、読む人が自分の状況を見るときの足場として置いています。好きな作品の図と並べて読むと、状態の名前が、どんな場面を指すのかをつかむ手がかりになります。例は、作品の出来事でなく、図の状態の移り方に合わせています。図のどの場面に当たるかは、例の頭に書いてあります。</p>
 <p>pjdhiro は、好きな作品には投影が働いていて、自分の人生に繰り返し現れる形が見えているのかもしれない、と見ています。当てはまるとは限りません。自分に置き換えてみるときの、手がかりの一つです。投影という語が論でどう書かれてきたかは、「共感とは」の節「<a href="empathy.html#投影転移投影同一視は原典でどう書かれているか">投影・転移・投影同一視は、原典でどう書かれているか</a>」にあります。</p>

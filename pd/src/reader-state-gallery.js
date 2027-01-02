@@ -56,14 +56,14 @@ const ORDERS = {
     new: (a, b) => b.dataset.year - a.dataset.year,
 };
 function arrange() {
-    const [sort] = on('sort'), pubs = on('pub'), tens = on('ten');
+    const [sort] = on('sort'), pubs = on('pub'), tens = on('ten'), fors = on('for');
     list.append(...[...cards].sort(ORDERS[sort]));
     for (const c of cards) {
-        c.hidden = !((!pubs.length || pubs.includes(c.dataset.pub)) && (!tens.length || tens.includes(`${Math.floor(c.dataset.year / 10) * 10}`)));
+        c.hidden = !((!fors.length || fors.some((f) => c.dataset.for.split(' ').includes(f))) && (!pubs.length || pubs.includes(c.dataset.pub)) && (!tens.length || tens.includes(`${Math.floor(c.dataset.year / 10) * 10}`)));
     }
     const n = cards.filter((c) => !c.hidden).length, cut = pubs.length + tens.length;
     $('sg-filter').classList.toggle('is-on', cut > 0);
-    $('sg-count').textContent = cut ? `${cards.length} 作のうち ${n} 作` : `${n} 作`;
+    $('sg-count').textContent = cut || fors.length ? `${cards.length} 作のうち ${n} 作` : `${n} 作`;
 }
 bar.addEventListener('click', ({ target }) => {
     const b = target.closest('button');
