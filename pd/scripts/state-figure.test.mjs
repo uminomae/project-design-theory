@@ -417,12 +417,16 @@ test('ギャラリーの読みは、どれも検査と字数と接点の数を�
   const files = (await readdir(at(`${DIR}gallery/`))).filter(f => f.endsWith('.json'));
   assert.ok(files.length);
   for (const f of files) {
-    const { 参照, 映画化, 範囲, 読み: d } = await json(`${DIR}gallery/${f}`);
+    const { 参照, 映画化, 範囲, 例 = [], 読み: d } = await json(`${DIR}gallery/${f}`);
     assert.deepEqual(check(d), [], f);
     assert.deepEqual(tidy(structuredClone(d)).notes, [], f);
     assert.equal(overlap(d), 0, f);
     assert.ok(touchesOf(d).length <= MOST_TOUCH, f);
     assert.ok(範囲 && 参照.length && [...参照, 映画化].every(r => r.名 && r.url.startsWith('https://')), f);
+    for (const { 場, 場面, 文 } of 例) {   // 現実の場面の例：「たとえば」で始め、140 字程度まで。図の続いた場面に当たる
+      assert.ok(場 && 文.startsWith('たとえば、') && [...文].length <= 150, `${f} ${場}`);
+      assert.ok(場面.length > 1 && 場面.every((n, i) => d.場面[n - 1] && (!i || n === 場面[i - 1] + 1)), `${f} ${場}`);
+    }
     drawTouch(d);
     drawNarrow(d);
   }

@@ -94,14 +94,14 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「心の状態遷移ギャラリー」のページです（工事中）。漫画・アニメのあらすじを Claude が読み、登場人物の心の状態の移り変わりを、アプリ「心の状態遷移を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの簡易判定で、正解ではありません。言葉の意味は state-loop.html、図を描くアプリは state-figure.html にあります。</p>
+        <p>これは「心の状態遷移ギャラリー」のページです（工事中）。漫画・アニメのあらすじを Claude が読み、登場人物の心の状態の移り変わりを、アプリ「心の状態遷移を描く」の図にした例です。作品ごとに、何話までかと、読んだあらすじのページへのリンクを添えています。文章からの簡易判定で、正解ではありません。一部の作品に付けた「現実の場面なら」は、図と同じ形で状態が移る場面を Claude が作った例で、実話でも、読者への診断でもありません。言葉の意味は state-loop.html、図を描くアプリは state-figure.html にあります。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <!-- 画面はアプリの続きの形。説明と帯は i の窓（#sg-help）に入れる（2027-01-02） -->
     <div id="content">
         <main class="sf sg">
             <header class="reader-hero" id="overview">
-                <h1>心の状態遷移ギャラリー <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <h1>心の状態遷移ギャラリー <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
                 <svg class="sg-wip" viewBox="0 0 24 24" role="img" aria-label="工事中"><title>工事中</title><path d="M12 3L22 20H2ZM12 9V14M12 17V17.500"/></svg>
                 <button class="sf-i" id="sg-info" type="button" aria-label="見方と説明" title="見方と説明" hidden><i aria-hidden="true">i</i></button>
                 <p class="sf-sub">漫画・アニメのあらすじを、アプリ「<a href="state-figure.html">心の状態遷移を描く</a>」で図にした例</p>
@@ -113,6 +113,7 @@
 <header><h2>SLAM DUNK</h2><p class="sg-who">桜木花道</p><p class="sg-range">アニメ 第1〜5話の内容に触れます</p></header>
 <div class="sg-fig"></div>
 <p class="sg-states"></p>
+<details class="sg-cases"><summary>現実の場面なら</summary><ul><li><p class="sg-at"><b>仕事</b><span data-scene="2">バスケをけなす</span> → <span data-scene="3">赤木との一対一</span> → <span data-scene="4">入部を願う</span></p><p>たとえば、企画を断られた日に、「あんな部署、行きたくもない」と言ってしまう。けれど、手伝いを頼まれると、負けたくない気持ちで夜まで粘っている。そのうち、次の会議に入れてほしいと自分から頼み、断られても、資料を作って持っていく。</p></li><li><p class="sg-at"><b>習い事</b><span data-scene="5">練習を投げ出す</span> → <span data-scene="6">体育館に戻る</span></p><p>たとえば、英会話を始めて一か月、発音の練習ばかりで嫌になり、休んで友人と出かける。楽しいはずなのに、先生の「続かないね」が頭から離れない。これだけは手放せないと気づき、翌週、気まずい顔のまま教室に戻ると、いつもの席が空けてある。</p></li><li><p class="sg-at"><b>友人</b><span data-scene="1">バスケのまねごと</span> → <span data-scene="2">バスケをけなす</span></p><p>たとえば、友人に誘われた集まりで、声をかけられて舞い上がる。帰り際、その友人が頼りにしているのは別の人だと知り、「あんな集まり、暇つぶしだ」と口にしてしまう。けなしているのは集まりでも、痛かったのは、自分が選ばれなかったこと。</p></li></ul></details>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://www.b-ch.com/titles/2604/001" target="_blank" rel="noopener">第1話（バンダイチャンネル）</a></li><li><a href="https://www.b-ch.com/titles/2604/002" target="_blank" rel="noopener">第2話</a></li><li><a href="https://www.b-ch.com/titles/2604/003" target="_blank" rel="noopener">第3話</a></li><li><a href="https://www.b-ch.com/titles/2604/004" target="_blank" rel="noopener">第4話</a></li><li><a href="https://www.b-ch.com/titles/2604/005" target="_blank" rel="noopener">第5話</a></li></ul></div>
 <div class="sg-src"><b>映画化</b><ul><li><a href="https://slamdunk-movie.jp/" target="_blank" rel="noopener">THE FIRST SLAM DUNK</a></li></ul></div>
 </article>
@@ -120,6 +121,7 @@
 <header><h2>ドキドキ！プリキュア</h2><p class="sg-who">剣崎真琴</p><p class="sg-range">アニメ 第1〜8話の内容に触れます</p></header>
 <div class="sg-fig"></div>
 <p class="sg-states"></p>
+<details class="sg-cases"><summary>現実の場面なら</summary><ul><li><p class="sg-at"><b>仕事</b><span data-scene="2">心を開かない</span> → <span data-scene="3">料理を一緒に練習する</span></p><p>たとえば、転職したばかりで、昼食に誘われても「仕事がありますから」と断り、一人で片づけている。慣れない発表の準備でつまずき、もっと早く聞けばよかったと認めて、同僚に一緒に見てほしいと頼む。仕事の量は同じでも、抱え方が変わっている。</p></li><li><p class="sg-at"><b>友人</b><span data-scene="4">過去を明かす</span> → <span data-scene="5">友だちになる</span></p><p>たとえば、催しの準備が間に合うか危ない夜に、前に失敗して落ち込んだことを、初めて仲間に話す。その日は一緒に乗り切れた。帰り道、ほかの三人は昔からの友だちだと思い、急にさびしくなる。さびしいと口にできたころには、もう輪の中にいる。</p></li><li><p class="sg-at"><b>家族</b><span data-scene="2">心を開かない</span> → <span data-scene="3">料理を一緒に練習する</span> → <span data-scene="4">過去を明かす</span></p><p>たとえば、家の用事を一人で抱え、手伝おうかと言われても「大丈夫」と返している。ある日、夕食を焦がして、一人では無理だったと認め、一緒に作ってほしいと頼む。それからは、忙しい週が迫ると、実は困っていると自分から話すようになる。</p></li></ul></details>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/1/" target="_blank" rel="noopener">第1話（東映アニメーション）</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/2/" target="_blank" rel="noopener">第2話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/3/" target="_blank" rel="noopener">第3話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/4/" target="_blank" rel="noopener">第4話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/5/" target="_blank" rel="noopener">第5話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/6/" target="_blank" rel="noopener">第6話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/7/" target="_blank" rel="noopener">第7話</a></li><li><a href="https://www.toei-anim.co.jp/tv/dokidoki_precure/episode/summary/8/" target="_blank" rel="noopener">第8話</a></li></ul></div>
 <div class="sg-src"><b>映画化</b><ul><li><a href="https://www.toei-anim.co.jp/movie/2013_dokidoki_precure/" target="_blank" rel="noopener">映画ドキドキ！プリキュア</a></li></ul></div>
 </article>
@@ -127,6 +129,7 @@
 <header><h2>君に届け</h2><p class="sg-who">黒沼爽子</p><p class="sg-range">アニメ 第1〜8話の内容に触れます</p></header>
 <div class="sg-fig"></div>
 <p class="sg-states"></p>
+<details class="sg-cases"><summary>現実の場面なら</summary><ul><li><p class="sg-at"><b>仕事</b><span data-scene="2">話せる相手ができる</span> → <span data-scene="3">距離をおこうとする</span> → <span data-scene="4">噂は誤解だと話す</span></p><p>たとえば、近寄りにくいと思われてきた人に、職場でやっと話せる相手ができる。その相手まで悪く言われていると聞き、自分のせいだと思って、昼休みをずらし始める。避けても楽にならず、噂をしている人のところへ行き、それは違うと自分で話す。</p></li><li><p class="sg-at"><b>近所</b><span data-scene="2">話せる相手ができる</span> → <span data-scene="3">距離をおこうとする</span></p><p>たとえば、町内の集まりで、ようやく挨拶を交わす人ができる。自分が当番を忘れたせいで、その人まで小言を言われたと知り、迷惑をかけまいと、顔を合わせない時間に出かけるようになる。相手は怒っていないのに、離れるのが優しさに思えてくる。</p></li><li><p class="sg-at"><b>家族</b><span data-scene="4">噂は誤解だと話す</span> → <span data-scene="5">一緒にラーメンへ</span></p><p>たとえば、きょうだいの間で、自分の言ったことが違う形で伝わっている。黙っていれば収まると思いながら、集まりの席で、それは誤解だと自分から言う。その場はかえって騒がしくなる。しばらくして食事に誘われ、気づくと、ふつうに笑っている。</p></li></ul></details>
 <div class="sg-src"><b>参照</b><ul><li><a href="https://www.b-ch.com/titles/2428/001" target="_blank" rel="noopener">第1話（バンダイチャンネル）</a></li><li><a href="https://www.b-ch.com/titles/2428/002" target="_blank" rel="noopener">第2話</a></li><li><a href="https://www.b-ch.com/titles/2428/003" target="_blank" rel="noopener">第3話</a></li><li><a href="https://www.b-ch.com/titles/2428/004" target="_blank" rel="noopener">第4話</a></li><li><a href="https://www.b-ch.com/titles/2428/005" target="_blank" rel="noopener">第5話</a></li><li><a href="https://www.b-ch.com/titles/2428/006" target="_blank" rel="noopener">第6話</a></li><li><a href="https://www.b-ch.com/titles/2428/007" target="_blank" rel="noopener">第7話</a></li><li><a href="https://www.b-ch.com/titles/2428/008" target="_blank" rel="noopener">第8話</a></li></ul></div>
 <div class="sg-src"><b>映画化</b><ul><li><a href="https://eiga.com/movie/55448/" target="_blank" rel="noopener">君に届け（実写）</a></li></ul></div>
 </article>
@@ -152,7 +155,7 @@
 <div class="sg-src"><b>映画化</b><ul><li><a href="https://kimetsu.com/anime/mugenresshahen_movie/story/" target="_blank" rel="noopener">劇場版「鬼滅の刃」無限列車編</a></li></ul></div>
 </article>
             </div>
-            <p class="sg-note">作品の権利は、それぞれの権利者にあります。公式のページではありません。作品は、随時足します。</p>
+            <p class="sg-note">作品の権利は、それぞれの権利者にあります。公式のページではありません。「現実の場面なら」は、Claude が作った例で、実在の人の話ではありません。作品は、随時足します。</p>
         </main>
         <dialog class="sf-dialog sf-help" id="sg-help" aria-labelledby="sg-helpcap">
             <div class="sf-bar"><span id="sg-helpcap">見方と説明</span><button class="sf-icon" type="button" data-close aria-label="閉じる" title="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button></div>
@@ -164,6 +167,9 @@
 <p>漫画・アニメのあらすじを Claude が読み、一人の登場人物の心の状態がどう移ったかを、アプリ「<a href="state-figure.html">心の状態遷移を描く</a>」の図にした例です。図を押すと、大きな図と、場面ごとの五つの値が見えます。図の印と五つの値の意味は、<a href="state-figure.html#図の見方">アプリの説明</a>にあります。</p>
 <p><strong>あらすじの文章からの簡易判定で、正解ではありません。</strong> 登場人物の診断でも、作品の解説でもありません。</p>
 <p>載せているのは、映画化された漫画・アニメです。読んだのは映画でなく、アニメの第 1 話から数話の、冒頭のあらすじです。「参照」は、読んだあらすじのページです。作品の全部は見ていません。別の話や、別のあらすじを読むと、違う図になります。</p>
+</div></details><details class="sec" id="現実の場面の例"><summary><h2 class="sec-h2">現実の場面の例</h2></summary><div class="secbody">
+<p>「現実の場面なら」の例は、作品の出来事でなく、図の状態の移り方に合わせています。図のどの場面に当たるかは、例の頭に書いてあります。</p>
+<p>pjdhiro は、好きな作品には投影が働いていて、自分の人生に繰り返し現れる形が見えているのかもしれない、と見ています。当てはまるとは限りません。自分に置き換えてみるときの、手がかりの一つです。投影という語が論でどう書かれてきたかは、「共感とは」の節「<a href="empathy.html#投影転移投影同一視は原典でどう書かれているか">投影・転移・投影同一視は、原典でどう書かれているか</a>」にあります。</p>
 </div></details><details class="sec" id="読めないが多い図"><summary><h2 class="sec-h2">「読めない」が多い図</h2></summary><div class="secbody">
 <p>あらすじに手がかりの無い値は、「読めない」にしています。場面の五つの値のうち、囚われか圧が読めないと、状態の名前も「読めない」になります。出来事を中心に書いたあらすじでは、心の持ち方が書かれていないので、「読めない」が増えます。作品に心の動きが無い、という意味ではありません。</p>
 </div></details><details class="sec" id="作品の権利"><summary><h2 class="sec-h2">作品の権利</h2></summary><div class="secbody">
@@ -171,7 +177,7 @@
 </div></details>
             <details class="sec" id="sg-about"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
             <div class="draft-banner">
-                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2027-01-02<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2027-01-02<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/state-figure/READER-state-figure-gallery.md">GitHub の原稿</a><br>

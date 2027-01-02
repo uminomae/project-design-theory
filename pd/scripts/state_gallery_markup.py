@@ -30,6 +30,19 @@ def paths():
     return [DIR / f"{n}.json" for n in ORDER]
 
 
+def cases(w):
+    """現実の場面の例（作った話）。図のどの場面に当たるかは、場面の名で示す。状態の名は、図を描くときに JS が足す"""
+    e = html.escape
+    if not w.get("例"):
+        return ""
+    scenes = w["読み"]["場面"]
+    items = "".join(
+        f'<li><p class="sg-at"><b>{e(x["場"])}</b>'
+        + " → ".join(f'<span data-scene="{n}">{e(scenes[n - 1]["名"])}</span>' for n in x["場面"])
+        + f'</p><p>{e(x["文"])}</p></li>' for x in w["例"])
+    return f'<details class="sg-cases"><summary>現実の場面なら</summary><ul>{items}</ul></details>\n'
+
+
 def card(name, w):
     e = html.escape
     d = w["読み"]
@@ -39,6 +52,7 @@ def card(name, w):
             f'<header><h2>{e(w["作品"])}</h2><p class="sg-who">{e(d["人"])}</p><p class="sg-range">{e(w["範囲"])}の内容に触れます</p></header>\n'
             f'<div class="sg-fig"></div>\n'
             f'<p class="sg-states"></p>\n'
+            f'{cases(w)}'
             f'<div class="sg-src"><b>参照</b><ul>{links}</ul></div>\n'
             f'<div class="sg-src"><b>映画化</b><ul><li><a href="{e(film["url"])}" target="_blank" rel="noopener">{e(film["名"])}</a></li></ul></div>\n'
             f'</article>')

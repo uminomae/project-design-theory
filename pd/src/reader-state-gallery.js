@@ -35,6 +35,7 @@ async function fill(card) {
         b.addEventListener('click', () => open(d, `『${work}』${d.人}の心の状態遷移`));
         box.replaceChildren(b);
         card.querySelector('.sg-states').textContent = d.場面.map(nameOf).join(' → ');
+        card.querySelectorAll('[data-scene]').forEach((s) => { s.textContent += `（${nameOf(d.場面[s.dataset.scene - 1]).replace('（仮）', '・仮')}）`; });
     } catch {
         box.textContent = '図を読み込めませんでした。ページを読み直してください。';
     }
