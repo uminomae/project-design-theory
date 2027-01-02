@@ -61,7 +61,9 @@ pjdhiro had knowledge in the head from books on psychoanalysis, developmental ps
 
 <details><summary>More — why trust is placed separately from survival</summary>
 
-The signals of survival have to do with threat, safety, status and resources. The signals of trust have to do with attachment, belonging, trust and intersubjectivity. Intersubjectivity is a word for experience and meaning being shared between people. This page also asks how consciousness arises within the relations between people.
+The signals of survival have to do with keeping the physical body alive. Bodily danger and hunger are examples. In medical terms, they belong to areas outside psychiatry. They are separate from psychological defense mechanisms. In this theory they are treated as events that influence the depths of the mind. The view that divides flight, fight and freeze from psychological defenses also appears in "[What Is Psychological Safety](psychological-safety-en.html#where-does-the-word-reptile-appear)".
+
+The signals of trust have to do with attachment, belonging, trust and intersubjectivity. Intersubjectivity is a word for experience and meaning being shared between people. This page also asks how consciousness arises within the relations between people.
 
 On the side of intersubjectivity, there is research that writes about the interaction of two people on the level of the body. It is written that the interaction gives rise to patterns that cannot be attributed to either one alone (Fuchs and De Jaegher 2009, Froese and Fuchs 2012). This is at the stage of theory and models, and there is also criticism of how it is read. In recent years, more research has measured how the brain and bodily activity of two people interacting comes into step. Whether coming into step makes up the experience of interaction, or is a by-product of having seen and heard the same thing, is not settled (Czeszumski et al. 2022, Holroyd 2022).
 
@@ -90,6 +92,12 @@ Typical conditions for staying alive are money and safety. In the following exam
 <strong>pjdhiro's example (translated by Claude):</strong> I thought I was chasing money, but actually I was worried about my position among people, because losing would be miserable.
 
 Money looks like a condition for staying alive. Yet what pjdhiro thought they were chasing and what they actually cared about were different.
+
+<a id="st-status"></a>In status, too, the two signals seem to come out mixed. It can look like a wish to be recognized, like something that produces money, or like power to move people. It can also feel like a need tied to staying alive. pjdhiro sees it as possibly closer to the signal of trust, when it is grouped as trying to make use of other people.
+
+<a id="st-basis"></a>This is not a view that settles on one signal or the other. pjdhiro holds a hypothesis that survival and trust are two basis vectors at right angles (two directions from which combinations are made). The two come out at the same time and are always mixed.
+
+Yet what people grasp as a state and put into words may be the extreme cases. When both come out strongly, it is [conflict](conflict-en.html). When one comes out strongly, words for a state attach to what the person does then. This is a conjecture that has not been checked yet.
 
 <details><summary>More — the earlier view of "misapplication"</summary>
 
