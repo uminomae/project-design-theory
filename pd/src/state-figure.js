@@ -30,6 +30,8 @@ export const CREDIT = '接点の書き方は、CJML v3.0（© SINTEF、CC BY-SA 
 export const UNREAD = '読めない';
 export const NO_NAME = '名前が無い';
 export const TEMP_NAME = 'いつも通り（仮）';
+/** 圧が耐性を超えたのに、囚われが強いとは読めない所の、仮の名前（2027-01-02）。図では、名前の無い所と同じ破線の丸にする */
+export const LOW_NAME = '持ちこたえられない（仮）';
 
 export const INK = '#0f172a', MID = '#334155', NAVY = '#2e3a6e', RUST = '#a04a2a', WHITE = '#ffffff';
 export const PALE = '#eef2f7', PANEL = '#f8fafc', LINE = '#c3ccd8', WARM = '#fbf1ec';
@@ -39,7 +41,7 @@ export const FONT = 'Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif
 export function judge(hold, press) {
   if (hold === '強い') return '守っている';
   if (hold === UNREAD || press === UNREAD) return UNREAD;
-  return { 小さい: 'いつも通り', 迫る: '揺れている', '続くが、収まる': '抱えている' }[press] ?? NO_NAME;
+  return { 小さい: 'いつも通り', 迫る: '揺れている', '続くが、収まる': '抱えている', 超える: LOW_NAME }[press] ?? NO_NAME;
 }
 
 const isText = v => typeof v === 'string' && v.trim() !== '';
@@ -187,6 +189,7 @@ function ballRows(s, max) {
   if (s === 'いつも通り') return ['いつも', '通り'];
   if (s === TEMP_NAME) return ['いつも', '通り', '（仮）'];
   if (s === NO_NAME) return ['名前が', '無い'];
+  if (s === LOW_NAME) return ['持ちこたえ', 'られない', '（仮）'];
   if (s === UNREAD) return ['？'];
   if (/^.{2,3}ている$/.test(s)) return [s.slice(0, -2), s.slice(-2)];
   const packed = [''];
@@ -215,7 +218,7 @@ function ball(x, y, rows, { r = 42, color = INK, fill = PALE, dash = '', size = 
     + rows.map((s, i) => text(x, y + fit * .35 - (step / 2) * (rows.length - 1) + step * i, s, { size: fit, fill: color, bold: true, halo: false })).join('');
 }
 function stateBall(x, y, name, r) {
-  const open = name === UNREAD || name === NO_NAME;
+  const open = name === UNREAD || name === NO_NAME || name === LOW_NAME;
   return ball(x, y, ballRows(name, 3), open ? { r, color: MID, fill: WHITE, dash: '6 5' } : { r });
 }
 /** 表に書く値。見分けた言葉を先に、本文の様子を後ろに置く */

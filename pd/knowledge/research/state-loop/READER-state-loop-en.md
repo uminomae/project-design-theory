@@ -119,6 +119,27 @@ The names are landmarks, not clear dividing lines. pjdhiro sees a state not as s
 
 Protecting is not a bad state. "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)" sees protecting not as a sign of illness but as a coping response.
 
+### Provisional names for places the four do not describe well
+
+<a id="sl-provisional"></a>There are places where putting what is happening under one of the four names makes it disappear. Two provisional names are set for them.
+
+<div><div class="tablefit ks-stack"><table><thead><tr><th>Provisional name</th><th>By the five values</th><th>To "What happened with that matter?"</th></tr></thead><tbody>
+<tr><td><b>In conflict</b> (provisional)</td><td>Movements in opposite directions are at work at the same time, and it stays settled on neither. The values do not settle on one point but have a range</td><td>Thinks "I have to say it," yet cannot bring it up</td></tr>
+<tr><td><b>Unable to hold out</b> (provisional)</td><td>The pressure goes over the tolerance, and the tolerance is near the bottom. The grip may also be strong</td><td>The mind goes blank, and the person is about to run from the spot</td></tr>
+</tbody></table></div></div>
+
+"In conflict" is a name for when two movements pull against each other at the same time ([what conflict is](conflict-en.html)). It covers not only what someone wants to do and wants to avoid, but also holding two thoughts that do not easily go together. If someone was shaken and then held it, two states came one after the other. In that case, the scenes are written separately.
+
+"Unable to hold out" does not refer only to someone whose strength has run out and who cannot move. Freezing, throwing something aside, and trying to run away are also included. When a movement that protects a weak place is seen too, it is given together with "protecting".
+
+<details><summary>Note — how far this has been checked</summary>
+
+An AI read the synopses of the 14 works in the "[gallery of state transitions of the mind](state-figure-gallery.html)" (in Japanese, under construction) twice each, by the five values alone. The works in which a name was given to the same sentence both times were 5 for "in conflict" and 6 for "unable to hold out". At that time the latter was called "used up".
+
+Going back to the synopses, Claude saw "in conflict" as clearly fitting in only 2 works. The conditions above are a proposal revised after seeing that, and they have not yet been checked with other material.
+
+</details>
+
 ### Before giving a name, decide the span of time
 
 <a id="sl-span"></a>Suppose you were asked "What happened with that matter?" and bristled. It may have been only for that one moment. Or you may have been avoiding the subject ever since the morning. When the span of time being looked at differs, the name given changes too.
@@ -447,7 +468,8 @@ This is not something one does by trying to do it, but something that happens to
 <!--OPEN-->
 
 - In the place of holding, when does the grip begin to loosen?
-- What should we call the place where the pressure has gone beyond tolerance but the grip has not yet tightened?
+- Is the place of being "unable to hold out" (provisional) just before one goes into protecting? Or is it a place apart from protecting?
+- Would it be better to have a separate name, apart from "as usual", for the place where the pressure has gone but the tolerance has not come back?
 - When one is shaken from being as usual, may we say that the state has shifted even if the strength of the grip has not yet changed?
 - Pressure and support arise between the environment and the person who receives them. How should they be drawn in a figure?
 - The strength of fixation seems to bear both on tolerance and on the grip. How should it be written while leaving the overlap as it is?
