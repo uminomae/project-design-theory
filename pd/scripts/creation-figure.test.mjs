@@ -56,7 +56,7 @@ test('渡す文は JSON の一か所から、三つのページに同じ字で�
 
 test('短い文は、URL を足してもリンクに収まる', () => {
   const url = `https://claude.ai/new?q=${encodeURIComponent(flat('link'))}`;
-  assert.ok(url.length < 11700 - 700, String(url.length));
+  assert.ok(url.length < 11700 - 500, String(url.length));   // 記事の URL と、それを開いて読む頼みで、400 字あまりを足す
 });
 
 test('描けない値を、どこが悪いか分かる文で返す', () => {
