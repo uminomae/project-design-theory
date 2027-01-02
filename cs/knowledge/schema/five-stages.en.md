@@ -1,4 +1,4 @@
-<!-- ja-source-sha: 5fe307edfb1ad7c4 -->
+<!-- ja-source-sha: d3a0b23eb3b68371 -->
 # Five Stages of Creation — English copy of the current definition
 
 This file is the English translation of the part of `five-stages.md` that appears on the "Current Definition" page. The Japanese file is the source. `python3 cs/scripts/build-five-stages.py` builds `cs/reader/five-stages-en.html` from the text below the line. When the Japanese source changes, the build stops and prints a new hash: translate the changed part again and put that hash on the first line.
@@ -73,7 +73,7 @@ A bundle has two sides, and both hold. One is the side that remains as a product
 - It is easy to read Edge as any kind of relating. Edge is the border where different things meet and collide, and where new relations and rules arise.
 - It is easy to read Edge as present only where words such as "opposition" or "collision" appear. Edge is read as a meeting that is as if it were an opposition or a collision. Different things coming into contact are included. Merely being side by side is not Edge.
 - It is easy to read the "integration" of the Vortex as things mixing until the difference disappears. Integration here means that the two that collided become inseparable while staying distinguishable.
-- It is easy to read anything new that appears as a Vortex. Vortex here means that, out of the meeting at the Edge, one thing that was not there before rises up and can be pointed to and called "that". Two things merely acting on each other, or something that was already there merely increasing, are seen separately from Vortex.
+- It is easy to read anything new that appears as a Vortex. Vortex here means that, by way of a fluctuation (Wave) and the meeting at the Edge, one thing that was not there before rises up and can be pointed to and called "that". Unless both a fluctuation and an Edge are described, it is not read as a Vortex. Two things merely acting on each other, or something that was already there merely increasing, are seen separately from Vortex.
 - It is easy to read a single thing and its kind as Vortices of the same span. For example, the birth of one document is a Vortex in its own span. The current in which many similar documents are made, influence one another and remain is seen in a larger span, from the side of the Bundle.
 - It is easy to read the Bundle as the goal to reach. A bundle becomes a new stability and then the next field.
 - It is easy to read a single whole that remains as a Bundle for that reason alone. A Bundle is a gathering of many vortices that influence one another and remain. For example, the birth of one tree is a Vortex, and the gathering of trees that have influenced one another and remained is called a forest. A forest looks like a single whole, but it counts as a Bundle because the trees within it influence one another.
@@ -139,3 +139,4 @@ Features reported in the survey of 30 fields, to be discussed alongside Layer 1.
 | 2026-12-26 | The sentence saying that the five stages "run at the same time and enter into one another" replaced: they look like steps taken one after another, and they also look as if they happen at the same time. The one-sentence definitions are unchanged. |
 | 2026-12-28 | The date of the aggregate that Layer 2 draws on corrected from April to March 2026. |
 | 2027-01-01 | Five more easy misreadings added to Layer 1 (the span in which one looks, how to read Edge, what can be called a Vortex, a single thing and its kind, influence within a Bundle). The one-sentence definitions are unchanged. |
+| 2027-01-02 | Added to the easy misreadings: something is read as a Vortex when a fluctuation and an Edge are described before it. The rules for judging the stages were gathered into one place in the source definition. The one-sentence definitions are unchanged. |

@@ -2,7 +2,7 @@
 
 概念ページの章「創造の5段階にあてはめると」を、Claude が書くときの手順。100 近いページに同じ手順を当てるので、ずれが出るたびに、この文書を直してから次へ進む（2026-12-30 に第 2 版。前の版は git の履歴）。
 
-章の置き場・題・印は `concept-pages.md` §3・§4。段の定義は `cs/knowledge/schema/five-stages.md` の第 1 層。どのページがどうなっているかは `pd/knowledge/research/concept-pages/five-stages-birth-ledger.md`。
+章の置き場・題・印は `concept-pages.md` §3・§4。段の定義は `cs/knowledge/schema/five-stages.md` の第 1 層、どの段に当たるかの判定は、同じファイルの「判定のルール」（正本はその一か所。ここには写さない）。どのページがどうなっているかは `pd/knowledge/research/concept-pages/five-stages-birth-ledger.md`。
 
 ## 1. 何をする作業か
 
