@@ -4,7 +4,7 @@
 <p>このページは、pjdhiro の問いに Claude が手法の原典を調べて答え、現状分析の手法を、何を見るかで分けて並べています。</p>
 <p>問い：現状を分析するとき、どの手法で、どこを見ればよいのでしょうか。</p>
 <p>今のところの答え：どの手法も現状の一部を見るもので、環境や組織を見る手法は人の心の状態を見ないため、見る所で分けて並べ、見ていない所を確かめます。</p>
-<p>骨格：手法を、環境・入力・組織・人の心・作業・出力を見るものと突き合わせるものに分けて並べ、今の姿とありたい姿を並べる使い方へと進みます。</p>
+<p>骨格：手法を、環境・入力・組織・人の心・作業・出力を見るものと突き合わせるものに分けて並べ、今の姿とありたい姿を並べる使い方、状態の移り変わりを見る分析へと進みます。</p>
 </div>
 
 人の心の、いまの状態を見るやり方を探していた方には、別のページがあります。
@@ -33,6 +33,8 @@
 ここに挙げた手法は、人の心の状態を見ません。人の心は、適応型リーダーシップや変化への免疫など、別の論が見ています。そこで、手法を見る所で分けて並べ、今の分析がどこを見ていないかを確かめる案を、このページは置きます。
 
 見た今の姿は、As-Is/To-Be のように、ありたい姿と並べて差を見ると、構想へ渡せます。流れの図の作業に当てれば、As-Is が現状の分析、To-Be が構想、差を埋めるのが設計です。
+
+状態が生まれ、移っていく動きを見たいときは、創造の現状分析フレームワークなどの、状態を見る分析を使います。
 
 この使い方そのものを確かめた論文は、まだ見つけていません。
 </div>
@@ -229,6 +231,39 @@ pjdhiro が現場で心を見るときのやり方は、次のページにあり
 出典：[Gross ほか (2021)](https://doi.org/10.1108/BPMJ-03-2020-0116)「The business process design space for exploring process redesign alternatives」*Business Process Management Journal* 27(8), pp.25–56（[ウィーン経済大学のリポジトリにある出版社の版](https://research.wu.ac.at/ws/files/16972305/10-1108_BPMJ-03-2020-0116.pdf)で確認。CC BY 4.0。2.2 節）／[Puyt, Lie and Madsen (2025)](https://doi.org/10.1108/JMH-05-2023-0047)（上の SWOT の出典と同じ。PDF の 16 枚目・17 枚目）／Davenport and Short (1990)「[The new industrial engineering](https://sloanreview.mit.edu/article/the-new-industrial-engineering-information-technology-and-business-process-redesign/)」（上の「作業を見る」の出典と同じ）
 
 </details>
+
+## 状態を見る：状態が生まれ、移っていく動き
+
+<!--OPEN-->
+
+今の姿も、ありたい姿も、ある時点での状態です。その状態がどう生まれ、どう移っていくかを見ると、いま何が起きているかをつかみやすくなります。この章も、時間の軸で見ます。
+
+組織の状態の移り変わりや、状況の見分け方を扱ってきた論を、三つ置きます。
+
+- **組織の変化の弁証法の型**：相反するもののぶつかりから、状態が変わる動きを見ます。ファン・デ・フェンとプールは、力がつり合う間は今の状態が保たれ、対立する側が十分な力を持つと変化が起きる、とまとめました。ぶつかりから生まれたものは、次の出発点になりえます。新しいものが生まれず、一方が倒されて終わることもあります（1995 年、p.517）。
+- **パラドックスの論**：相反するものが、長く続いている状態を見ます。スミスとルイスは、守りに入ると悪い循環に、緊張を受け入れると良い循環に向かいうる、と見ています（2011 年、pp.391–392）。
+- **クネビン（Cynefin）**：いまの状況の性質を、原因と結果がどう見えるかで見分けます。カーツとスノーデンは、これを、分類のためでなく、集まった人が状況の意味をつかむための枠組みだと書いています（2003 年、p.468）。
+
+<details><summary>出典</summary>
+
+出典：[Van de Ven and Poole (1995)](https://doi.org/10.2307/258786)「Explaining development and change in organizations」*Academy of Management Review* 20(3), pp.510–540（[大学の授業で配られた出版社の版](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Organizational_Learning_and_Change/Ven_de_Ven_Pool_Explaining_Development_and_Change_in_Orgs.pdf)で確認）／[Smith and Lewis (2011)](https://doi.org/10.5465/amr.2009.0223)「Toward a theory of paradox: A dynamic equilibrium model of organizing」*Academy of Management Review* 36(2), pp.381–403（[デラウェア大学のリポジトリにある版](https://udspace.udel.edu/bitstreams/fcc8b283-9ae0-462c-b416-fd6514b5b13c/download)で確認）／[Kurtz and Snowden (2003)](https://doi.org/10.1147/sj.423.0462)「The new dynamics of strategy: Sense-making in a complex and complicated world」*IBM Systems Journal* 42(3), pp.462–483（[学校のサイトにある出版社の版の写し](https://vdc.edu.au/wp-content/uploads/2018/02/Sense-making-in-a-complex-and-complicated-world.pdf)で確認。写しの権利は未確認）
+
+</details>
+
+pjdhiro が状態を見るときに使う分析は、次のページにあります。一つの事例として置きます。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="creation-framework.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/creation-framework.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造の現状分析フレームワークとは</span><span class="reader-linkcard__sub">pjdhiro の実践の一事例。物事が生まれる動きを、場・波・縁・渦・束の五つの語で見て、いまどこで何が起きているかを捉える</span><span class="reader-linkcard__url">project-design-theory/reader/creation-framework.html</span></span>
+</a>
+</div>
+
+見る範囲を先に決めてから、五つの語に当てはめます。先を予測する道具ではない、とそのページは書いています。
+
+三つの論と、この分析には、重なる所が多くあります。ぶつかりから新しいものが生まれること、それが次の出発点になること、語を当てて状況の意味をつかむことは、どれかの論にもあります。三つの論は、主に組織の変化や意思決定を見ます。pjdhiro の分析は、ぶつかる前の安定や揺らぎから見始め、組織に限らず、生まれる途中の物事に同じ五つの語を当てます。
+
+人の心の状態は、上の「人の心を見る」の手法で見ます。二つを重ねると、物事に起きている動きと、そこにいる人の心を、合わせて見られます。
 
 ## 使うときに気をつけること
 

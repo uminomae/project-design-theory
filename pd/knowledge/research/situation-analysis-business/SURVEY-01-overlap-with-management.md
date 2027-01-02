@@ -5,6 +5,7 @@
 - 日付：2027-01-02。「[心の現状分析手法](../psyche-asis/READER-psyche-asis.md)」と「[創造の現状分析フレームワーク](../creation-framework/READER-creation-framework.md)」が、経営の分野でもう言われてきたものと、どこが重なり、どこが違うかを照らした。
 - 重なりの判定は Claude の見立て。物差しの五つと、二つの「違いとして残ったもの」は、pjdhiro がこれでよいと判定した（2027-01-02）。
 - 公開ページでは、読み物「プロジェクトの現状分析の目次」の「人の心を見る」の節に、心の側の近い論を四つ足した（2027-01-02）。
+- 創造の側は、同じ読み物の「状態を見る」の章に、近い論を三つと、創造の現状分析フレームワークへのリンクを置いた（2027-01-02）。
 - 判定の語：もう言われている／一部が重なる／見つからなかった。「見つからなかった」は、下の一覧の資料の、読んだ範囲に無かったことだけを言う。無いこと・新しいことは言わない。
 - 照合の状態は `docs/rules/sources.md` §3 の語で書く。原典の PDF は git に入れていない。
 - 前の記録を使ったもの：`cs/evidence/evidence-D22-business-management.md`（野中・デザイン思考・エフェクチュエーション・U 理論）、`../conflict/READER-conflict.md`（Follett）、`../psychological-safety/SURVEY-11-near-laloux-theory-u.md`（Rooke と Torbert）。

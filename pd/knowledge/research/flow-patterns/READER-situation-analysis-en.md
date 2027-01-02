@@ -10,7 +10,7 @@ date: 2027-01-01
 <p>On this page Claude looks into the original sources for the methods, answers a question from pjdhiro, and groups and lists methods for analyzing the current state by what they look at.</p>
 <p>Question: when analyzing the current state, which method should be used to look at which part?</p>
 <p>Answer for now: each method looks at part of the current state, and those that look at the environment or the organization do not look at the state of people's minds. So the methods are grouped and listed by what they look at to check what is left out.</p>
-<p>Outline: the page groups and lists the methods that look at the environment, input, the organization, people's minds, work and output, and those that set things against each other. It then turns to how to put the current state alongside where one wants to be.</p>
+<p>Outline: the page groups and lists the methods that look at the environment, input, the organization, people's minds, work and output, and those that set things against each other. It then turns to how to put the current state alongside where one wants to be, and to analyses that look at how states move on.</p>
 </div>
 
 There is a separate page for those looking for a way to see the current state of a person's mind.
@@ -39,6 +39,8 @@ Each of the methods examined was meant to look at part of the current state. PES
 The methods named here do not look at the state of people's minds. Other approaches, such as adaptive leadership and immunity to change, do. So this page proposes grouping and listing the methods by what they look at and checking what the current analysis leaves out.
 
 The current state as observed can be handed over to the work of conceiving the project by putting it alongside where one wants to be and looking at the gap, as in As-Is/To-Be. In terms of the work in the flow diagram, As-Is is analyzing the current state, To-Be is conceiving the project, and closing the gap is designing it.
+
+To see how a state comes into being and moves on, use an analysis for looking at states, such as the Current State Analysis Framework for Creation.
 
 No paper that has tested this use itself has been found yet.
 </div>
@@ -235,6 +237,39 @@ This is how this page places As-Is/To-Be in the flow diagram.
 Sources: [Gross et al. (2021)](https://doi.org/10.1108/BPMJ-03-2020-0116) “The business process design space for exploring process redesign alternatives” *Business Process Management Journal* 27(8), pp.25–56 (checked against the [publisher's version in the Vienna University of Economics and Business repository](https://research.wu.ac.at/ws/files/16972305/10-1108_BPMJ-03-2020-0116.pdf). CC BY 4.0. Section 2.2) / [Puyt, Lie and Madsen (2025)](https://doi.org/10.1108/JMH-05-2023-0047) (same source as for SWOT above. Pages 16 and 17 of the PDF) / Davenport and Short (1990) “[The new industrial engineering](https://sloanreview.mit.edu/article/the-new-industrial-engineering-information-technology-and-business-process-redesign/)” (same source as for “Look at work” above)
 
 </details>
+
+## Look at states: how a state comes into being and moves on
+
+<!--OPEN-->
+
+The current state and where one wants to be are both states at a point in time. Looking at how a state comes into being and moves on makes it easier to grasp what is happening now. This chapter also goes by the axis of time.
+
+Here are three approaches that have dealt with how the state of an organization shifts, or with how to tell situations apart.
+
+- **The dialectical type of organizational change**: looks at how a state changes when opposing things collide. Van de Ven and Poole summarize it this way: the present state holds while the forces are in balance, and change occurs when the opposing side gains enough power. What is born from the collision can become the next starting point. It can also end with one side overthrown and nothing new created (1995, p.517).
+- **The theory of paradox**: looks at states in which opposing things persist for a long time. Smith and Lewis hold that defensive responses can lead to a vicious cycle and accepting the tension can lead to a virtuous one (2011, pp.391–392).
+- **Cynefin**: tells apart the nature of the present situation by how cause and effect appear. Kurtz and Snowden write that it is a framework for a group to make sense of a situation, not one for categorizing (2003, p.468).
+
+<details><summary>Sources</summary>
+
+Sources: [Van de Ven and Poole (1995)](https://doi.org/10.2307/258786) “Explaining development and change in organizations” *Academy of Management Review* 20(3), pp.510–540 (checked in [the publisher's version distributed for a university course](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Organizational_Learning_and_Change/Ven_de_Ven_Pool_Explaining_Development_and_Change_in_Orgs.pdf)) / [Smith and Lewis (2011)](https://doi.org/10.5465/amr.2009.0223) “Toward a theory of paradox: A dynamic equilibrium model of organizing” *Academy of Management Review* 36(2), pp.381–403 (checked in [the version in the University of Delaware repository](https://udspace.udel.edu/bitstreams/fcc8b283-9ae0-462c-b416-fd6514b5b13c/download)) / [Kurtz and Snowden (2003)](https://doi.org/10.1147/sj.423.0462) “The new dynamics of strategy: Sense-making in a complex and complicated world” *IBM Systems Journal* 42(3), pp.462–483 (checked in [a copy of the publisher's version on a school's website](https://vdc.edu.au/wp-content/uploads/2018/02/Sense-making-in-a-complex-and-complicated-world.pdf); the rights to the copy have not been confirmed)
+
+</details>
+
+The next page sets out the analysis pjdhiro uses when looking at states. It is placed here as one example.
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="creation-framework-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/creation-framework-en.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Current State Analysis Framework for Creation</span><span class="reader-linkcard__sub">One example of pjdhiro's practice. Look at the movement by which things come into being with five terms, to grasp where things stand now and what is happening there</span><span class="reader-linkcard__url">project-design-theory/reader/creation-framework-en.html</span></span>
+</a>
+</div>
+
+The range to look at is decided first, and the five terms are applied within it. That page says it is not a tool for predicting what comes next.
+
+The three approaches and this analysis overlap in many places. That something new is born from a collision, that it becomes the next starting point, and that terms are applied to make sense of a situation can each be found in one of the three. The three mainly look at organizational change and decision-making. pjdhiro's analysis starts from the stability and fluctuation before the collision and applies the same five terms to things that are coming into being, not only in organizations.
+
+The state of people's minds is seen with the methods under “Look at people's minds” above. Laying the two over each other shows the movement in things together with the minds of the people involved.
 
 ## What to watch for when using the methods
 
