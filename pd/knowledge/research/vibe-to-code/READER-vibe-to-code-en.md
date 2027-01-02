@@ -1,6 +1,6 @@
 ---
 title: "pjdhiro's Way, Set Beside Vibe to Code"
-status: English edition of READER-vibe-to-code.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-vibe-to-code.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -41,7 +41,9 @@ pjdhiro has been writing about their own way in the reader "[What I Want to Call
 
 <a id="vc-paper"></a>The paper is an exploratory qualitative study written by Sato, D., of the graduate school of knowledge science at the Japan Advanced Institute of Science and Technology (JAIST). It was placed on Jxiv, the preprint server of JST, in August 2026.
 
-Its question concerns the stage that a theory of organizational knowledge (the SECI model of Ikujiro Nonaka and Hirotaka Takeuchi) calls "externalization", that is, the stage of putting into words knowledge that is hard to put into words (tacit knowledge). It asks how dialogue with a generative AI changes that stage. Five designers with 11 to 20 years of practice in UI/UX were asked to make the section at the top of a web page in 30 minutes, giving a generative AI tool (Figma Make) nothing but written instructions in Japanese. While they worked they were asked to say aloud what they were thinking (think-aloud), and those words were analyzed.
+Its question concerns the stage that a theory of organizational knowledge (the SECI model of Ikujiro Nonaka and Hirotaka Takeuchi) calls "externalization", that is, the stage of putting into words knowledge that is hard to put into words (tacit knowledge). It asks how dialogue with a generative AI changes that stage.
+
+Five designers with 11 to 20 years of practice in UI/UX were asked to make the section at the top of a web page in 30 minutes, giving a generative AI tool (Figma Make) nothing but written instructions in Japanese. While they worked they were asked to say aloud what they were thinking (think-aloud), and those words were analyzed.
 
 What it found is mainly three things.
 
@@ -75,7 +77,9 @@ Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowle
 
 <a id="vc-gap"></a>In the paper, the AI's output being off from what was expected became the occasion for looking again at one's own words.
 
-pjdhiro has reviewed what Claude writes and has written down, together with the reasons, the places where pjdhiro's judgment and Claude's judgment diverged ("[How the Collaboration with AI Proceeds](../ai-collab/ai-collab-en.html)"). What was written down goes into the instructions that Claude reads every time before starting to write. The gaps are treated less as something to erase than as material for the next judgment. Love-Driven Development also sees the collision of different things as indispensable to the shape in which things are born ("[What shape does creation take?](ldd-creation-en.html)").
+pjdhiro has reviewed what Claude writes and has written down, together with the reasons, the places where pjdhiro's judgment and Claude's judgment diverged ("[How the Collaboration with AI Proceeds](../ai-collab/ai-collab-en.html)"). What was written down goes into the instructions that Claude reads every time before starting to write. The gaps are treated less as something to erase than as material for the next judgment.
+
+Love-Driven Development also sees the collision of different things as indispensable to the shape in which things are born ("[What shape does creation take?](ldd-creation-en.html)").
 
 ### Going back and forth between vague words and concrete words
 
@@ -85,7 +89,7 @@ pjdhiro likens the way development proceeds to depth-first search.
 
 <strong>pjdhiro's view (translated by Claude):</strong> The image is like a depth-first search algorithm. I think there is something like exhaustive search that assumes misses. It isn't perfect.
 
-It is the form of going on to a dead end, coming back, and searching for the next path ("[Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development-when)"). In words, too, the core term of Love-Driven Development is left vague as what pjdhiro wants to call Love, and the words that point to it are likened to a finger pointing at the moon ([the parable of the finger pointing at the moon](ldd-concept-en.html#ldd-finger)). On the other hand, the instructions given to Claude are put into words in fine detail. A term held vague and sentences narrowed down finely seem to stand side by side within the same work.
+It is the form of going on to a dead end, coming back, and searching for the next path ("[Love-Driven Development: Connecting the Word “Development” to This Theory](ldd-development-en.html#ldd-development-when)"). In words, too, the core term of Love-Driven Development is left vague as what pjdhiro wants to call Love, and the words that point to it are likened to a finger pointing at the moon ([the parable of the finger pointing at the moon](ldd-concept-en.html#ldd-finger)). On the other hand, the instructions given to Claude are put into words in fine detail. A term held vague and sentences narrowed down finely seem to stand side by side within the same work.
 
 ### Having the AI put out proposals, and leaving the final decision to people
 
@@ -149,7 +153,9 @@ On this site, Claude researches and writes the body text, and pjdhiro's words ar
 
 <a id="vc-attribution"></a>In the paper, the four people for whom it went well placed the cause of the gaps on the side of their own words, and the one who lost the will to go on kept placing it on the side of the AI's understanding (p.44).
 
-In pjdhiro's way, the gaps written down are named on the AI's side, as errors in what Claude wrote. What gets corrected, however, is the instructions that pjdhiro gives Claude every time. This is likened to a regression test: human judgment is written as the expected output, and it is checked whether an error corrected before is being repeated ("[How the Collaboration with AI Proceeds](../ai-collab/ai-collab-en.html)"). The cause does not seem to be placed on one side only, inside or outside; the work seems to turn with it placed on both. pjdhiro looks back as follows on entrusting their arguments to AI.
+In pjdhiro's way, the gaps written down are named on the AI's side, as errors in what Claude wrote. What gets corrected, however, is the instructions that pjdhiro gives Claude every time. This is likened to a regression test: human judgment is written as the expected output, and it is checked whether an error corrected before is being repeated ("[How the Collaboration with AI Proceeds](../ai-collab/ai-collab-en.html)").
+
+The cause does not seem to be placed on one side only, inside or outside; the work seems to turn with it placed on both. pjdhiro looks back as follows on entrusting their arguments to AI.
 
 <strong>pjdhiro's view (translated by Claude):</strong> For me, this year of collaborating with AI was exactly a sense of reassurance between me and a boundless AI, the brain of the world. Connected by an umbilical cord, entrusting my arguments with reassurance.
 
@@ -159,9 +165,13 @@ In pjdhiro's way, the gaps written down are named on the AI's side, as errors in
 
 <a id="vc-answer"></a>The paper's framework is a loop: expecting, running into a gap, reflecting, changing (ECRT). Read through the five stages of creation (field, wave, edge, vortex, bundle), running into a gap looks like the edge, where different things meet, and the words after the change look like the vortex. It may be possible to read it as one small change, from the self before noticing to the self that has noticed, happening again and again within the 30 minutes.
 
-The paper writes of this under the name "externalization", the putting into words of tacit knowledge. It writes that the reasons the experienced designers switched to a form of consultation differed from person to person. One said that it was faster, and another said that the AI might have more options (pp.41–42). But what drives people to this work in the first place is not part of the paper's question. That is the question of the driving source, which Love-Driven Development is pursuing, and it is where the two ways look furthest apart.
+The paper writes of this under the name "externalization", the putting into words of tacit knowledge. It writes that the reasons the experienced designers switched to a form of consultation differed from person to person. One said that it was faster, and another said that the AI might have more options (pp.41–42).
 
-One more thing: the paper's conclusion goes as far as suggesting that AI may serve as a catalyst for reflection that dialogue between people alone does not reach. In pjdhiro's way, a public record that the two of them read and write (this site and the history of its changes) is placed between pjdhiro and Claude. pjdhiro sees that the repo remembers, that they may be reading and rebuilding the memory inside themself, and that this resembles Claude, which does not remember across sessions (1-2 of "[pjdhiro's views and ways of judging](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)" in this site's rules, in Japanese). It also seems possible to see it as a third thing, the record, being added to dialogue with an other.
+But what drives people to this work in the first place is not part of the paper's question. That is the question of the driving source, which Love-Driven Development is pursuing, and it is where the two ways look furthest apart.
+
+One more thing: the paper's conclusion goes as far as suggesting that AI may serve as a catalyst for reflection that dialogue between people alone does not reach. In pjdhiro's way, a public record that the two of them read and write (this site and the history of its changes) is placed between pjdhiro and Claude.
+
+pjdhiro sees that the repo remembers, that they may be reading and rebuilding the memory inside themself, and that this resembles Claude, which does not remember across sessions (1-2 of "[pjdhiro's views and ways of judging](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)" in this site's rules, in Japanese). It also seems possible to see it as a third thing, the record, being added to dialogue with an other.
 
 ## Method and sources
 

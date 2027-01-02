@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 service12-lib-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="読む：pdPractice：小さなやり方ごとに、呼ぶとき・すること・手に残るもの・もとにした見方を並べる">
     <title>サービス設計12箇条で使う、小さなやり方 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/service12-lib.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/service12-lib.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/service12-lib-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="サービス設計12箇条を条ごとに手順にするとき、くり返し使う小さなやり方を集める。出どころを添えて推測を分ける、ありうることを並べる、起きたことと解釈を分けて書く、平均に隠れた一件を探す、などを、条のページから小窓で呼び出す。">
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="service12-lib.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="service12-lib-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -109,7 +116,7 @@
                 注記：いまは、第1条と第2条から取り出したやり方を置いています。
             </div>
             <header class="reader-hero">
-                <h1>サービス設計12箇条で使う、小さなやり方 <span class="reader-version" data-reader-version="1.010" title="版。直すたびに 0.001 上がります">ver. 1.010</span></h1>
+                <h1>サービス設計12箇条で使う、小さなやり方 <span class="reader-version" data-reader-version="1.011" title="版。直すたびに 0.001 上がります">ver. 1.011</span></h1>
                 <p class="reader-subtitle">条をまたいで、小窓で呼び出す</p>
             </header>
             <article class="reader-article prose-block">

@@ -1,6 +1,6 @@
 ---
 title: "What Is Effectuation?"
-status: English edition of READER-effectuation.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-effectuation.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -57,7 +57,9 @@ The Darden School paper writes that it is in the early stages of a new venture t
 <a id="ef-sayings"></a>This chapter looks at what Sarasvathy and co-researchers have set against effectuation in their papers, and at the principles they have used to describe it.
 
 <a id="ef-2001"></a>**Choosing effects from means (the 2001 paper)**<br>
-The 2001 paper shows the pair in the current answer with the example of a chef. In the first arrangement, the person who makes the request chooses a menu beforehand, and the chef lists the ingredients needed, buys them and cooks. In the second arrangement, the person asks the chef to look at the ingredients and utensils in the kitchen cupboards and make a meal. The chef pictures menus that seem possible with the ingredients and utensils at hand, chooses a menu and cooks (p. 245). The larger aspiration of making a meal is the same in both arrangements (p. 245).
+The 2001 paper shows the pair in the current answer with the example of a chef. In the first arrangement, the person who makes the request chooses a menu beforehand, and the chef lists the ingredients needed, buys them and cooks.
+
+In the second arrangement, the person asks the chef to look at the ingredients and utensils in the kitchen cupboards and make a meal. The chef pictures menus that seem possible with the ingredients and utensils at hand, chooses a menu and cooks (p. 245). The larger aspiration of making a meal is the same in both arrangements (p. 245).
 
 On the same page it writes that the model of causation is a mapping from many means to one effect, and that the model of effectuation is a mapping from one set of means to many effects (p. 245).
 
@@ -69,7 +71,9 @@ The same paper uses the metaphor of a bet on drawing balls from an urn to work o
 - "Controlling an unpredictable future rather than predicting an uncertain one": to the extent that one can control the future, there is no need to predict it.
 
 <a id="ef-darden"></a>**It does not begin with a specific goal (the Darden School paper)**<br>
-In "What makes entrepreneurs entrepreneurial?", a paper of the Darden Graduate School of Business Administration at the University of Virginia, Sarasvathy writes that effectual reasoning does not begin with a specific goal. It begins with a given set of means, and "allows goals to emerge contingently over time from the varied imagination and diverse aspirations of the founders and the people they interact with". The best entrepreneurs can use both, and in the early stages of a new venture they prefer effectual reasoning (p. 2).
+In "What makes entrepreneurs entrepreneurial?", a paper of the Darden Graduate School of Business Administration at the University of Virginia, Sarasvathy writes that effectual reasoning does not begin with a specific goal.
+
+It begins with a given set of means, and "allows goals to emerge contingently over time from the varied imagination and diverse aspirations of the founders and the people they interact with". The best entrepreneurs can use both, and in the early stages of a new venture they prefer effectual reasoning (p. 2).
 
 <a id="ef-table"></a>**Set beside predictive thinking (the 2009 marketing paper)**<br>
 The 2009 paper by Read, Sarasvathy and others lines up the differences between predictive thinking and effectual thinking in its Table 1. Table 1 is taken from another 2005 paper by Sarasvathy and Dew (the one published in the Scandinavian Journal of Management) (p. 3).
@@ -83,7 +87,9 @@ The 2009 paper by Read, Sarasvathy and others lines up the differences between p
 On the same page, the means are counted from three things: "who they are, what they know, and who they know". It writes that two cycles are at work: one in which the resources that can be used increase each time someone joins, and one in which constraints on the venture pile up and converge over time into specific goals (p. 3).
 
 <a id="ef-2005"></a>**The amount one can lose, and how partners join (the 2005 evolutionary economics paper)**<br>
-In a 2005 paper published in the Journal of Evolutionary Economics, Sarasvathy and Dew write that the amount of affordable loss does not depend on a prediction of how much the venture will be worth, and can be decided from what is already known, such as the assets one has now, reliable prospects of income and the expenses one needs to live (pp. 554–555). They also write that the selection of partners is largely a process in which people choose for themselves to join (p. 556).
+In a 2005 paper published in the Journal of Evolutionary Economics, Sarasvathy and Dew write that the amount of affordable loss does not depend on a prediction of how much the venture will be worth, and can be decided from what is already known, such as the assets one has now, reliable prospects of income and the expenses one needs to live (pp. 554–555).
+
+They also write that the selection of partners is largely a process in which people choose for themselves to join (p. 556).
 
 <a id="ef-five"></a>**The names of the five principles (effectuation.org)**<br>
 The names of the five principles that are well known today are lined up, together with short phrases, in "Effectuation 101" on effectuation.org, a site that gathers the research of Sarasvathy and others.
@@ -100,19 +106,23 @@ The names of the five principles that are well known today are lined up, togethe
 
 </div>
 
-This page lined up the correspondence of the rows from the content of each phrase. The five names, lined up as names of principles, do not appear in the papers this page was able to read. However, the 2005 evolutionary economics paper has the bird-in-hand expression where it speaks of commitments with the people one deals with ("the bird in hand is always worth more than imagined birds in mythical bushes"; pp. 552, 556), and also a sentence that likens the market to a quilt stitched together through the network of partners (p. 548).
+This page lined up the correspondence of the rows from the content of each phrase. The five names, lined up as names of principles, do not appear in the papers this page was able to read.
+
+However, the 2005 evolutionary economics paper has the bird-in-hand expression where it speaks of commitments with the people one deals with ("the bird in hand is always worth more than imagined birds in mythical bushes"; pp. 552, 556), and also a sentence that likens the market to a quilt stitched together through the network of partners (p. 548).
 
 ## Where did the word effectuation come from?
 
 <!--OPEN-->
 
-<a id="ef-origin"></a>Sarasvathy's 2001 paper quotes, at its opening, sentences from a 1912 book by the philosopher William James. The sentences describe what happens while one is striving to find a word: if the word comes, it will seem as though the striving itself had drawn the word in. James writes that to strive, to hold out and at last to accomplish an intention, this is action, "this is effectuation", and goes on: "Here is creation in its first intention, here is causality at work" (James 1912, pp. 181, 183, quoted on p. 243).
+<a id="ef-origin"></a>Sarasvathy's 2001 paper quotes, at its opening, sentences from a 1912 book by the philosopher William James. The sentences describe what happens while one is striving to find a word: if the word comes, it will seem as though the striving itself had drawn the word in.
+
+James writes that to strive, to hold out and at last to accomplish an intention, this is action, "this is effectuation", and goes on: "Here is creation in its first intention, here is causality at work" (James 1912, pp. 181, 183, quoted on p. 243).
 
 In James's sentences, effectuation is the name for the act of accomplishing an intention, and the place where causality is at work. Sarasvathy used the same word as the name of a process paired with causation. On the pages this page was able to read, the 2001 paper does not explain the origin of the word apart from this quotation.
 
 In Japanese it is written in katakana as エフェクチュエーション (*efekuchuēshon*). How its translations have changed is 🚧 under construction.
 
-## Why was the word effectuation needed?
+## Why was the word effectuation singled out?
 
 <!--OPEN-->
 
@@ -120,7 +130,9 @@ In Japanese it is written in katakana as エフェクチュエーション (*efe
 
 The same page gives examples of the decisions dealt with in business school classrooms (pricing, market research, hiring), and writes that beneath almost all of them lies the assumption that the main artifacts of the business setting already exist. The estimate is that decisions involved in creating firms, markets and economies are hardly dealt with in the curriculum (p. 243).
 
-<a id="ef-simon"></a>Behind the idea is the work of Herbert Simon. The 2009 marketing paper writes: "Effectuation research was inspired by Simon's work and was developed in close collaboration with him" (p. 2). Simon's work, which reconsidered what rationality is in light of the limits of the human mind, is looked at in "[What Is Decision-Making](decision-making.html#dm-simon)" (in Japanese). The 2001 paper names, from the research on bounded rationality, the side that shows biases and errors (Tversky and Kahneman, and others), and then, citing the research of Gigerenzer and others, sums up that this does not mean that those who decide are irrational: "the evidence suggests that within certain bounds, decision makers use heuristics and inductive logics that often lead to very effective decisions" (p. 252).
+<a id="ef-simon"></a>Behind the idea is the work of Herbert Simon. The 2009 marketing paper writes: "Effectuation research was inspired by Simon's work and was developed in close collaboration with him" (p. 2). Simon's work, which reconsidered what rationality is in light of the limits of the human mind, is looked at in "[What Is Decision-Making](decision-making-en.html#dm-simon)".
+
+The 2001 paper names, from the research on bounded rationality, the side that shows biases and errors (Tversky and Kahneman, and others), and then, citing the research of Gigerenzer and others, sums up that this does not mean that those who decide are irrational: "the evidence suggests that within certain bounds, decision makers use heuristics and inductive logics that often lead to very effective decisions" (p. 252).
 
 ## How has it been studied in research?
 
@@ -129,32 +141,48 @@ The same page gives examples of the decisions dealt with in business school clas
 <a id="ef-method"></a>This chapter looks at what kind of studies the principles were taken from, and how far they have been confirmed.
 
 **A study of thinking aloud (1997)**<br>
-In 1997 Sarasvathy traveled through 17 US states and met 30 founders who had created companies ranging in size from 200 million to 6.5 billion dollars. Over about two hours, each worked through a 17-page problem set while continuously thinking aloud. All of them solved the same ten decision problems, about building a company from the same product idea. The recordings were transcribed and analyzed, and the principles were taken from them (the Darden School paper, p. 2).
+In 1997 Sarasvathy traveled through 17 US states and met 30 founders who had created companies ranging in size from 200 million to 6.5 billion dollars. Over about two hours, each worked through a 17-page problem set while continuously thinking aloud.
+
+All of them solved the same ten decision problems, about building a company from the same product idea. The recordings were transcribed and analyzed, and the principles were taken from them (the Darden School paper, p. 2).
 
 **Comparing expert entrepreneurs with people of little experience (2009)**<br>
-The 2009 paper by Read, Sarasvathy and others compared, on a marketing problem, 27 expert entrepreneurs and 37 people with little experience of starting a business. The expert entrepreneurs were chosen from a list of the 100 most successful entrepreneurs from 1960 to 1985 and a list of winners of an entrepreneur award; they had created one or more companies and had stayed with at least one of them through ten years of operation, an initial public offering, and sales of at least 200 million dollars a year. All were men, 90% were American, and their ages were from 40 to 82. The people compared were 37 graduate students in business administration, aged from 26 to 46 (p. 8).
+The 2009 paper by Read, Sarasvathy and others compared, on a marketing problem, 27 expert entrepreneurs and 37 people with little experience of starting a business. The expert entrepreneurs were chosen from a list of the 100 most successful entrepreneurs from 1960 to 1985 and a list of winners of an entrepreneur award; they had created one or more companies and had stayed with at least one of them through ten years of operation, an initial public offering, and sales of at least 200 million dollars a year.
+
+All were men, 90% were American, and their ages were from 40 to 82. The people compared were 37 graduate students in business administration, aged from 26 to 46 (p. 8).
 
 **A meta-analysis (2009)**<br>
-The 2009 meta-analysis by Read, Song and Smit read the variables of earlier studies as principles of effectuation, and looked, in a sample of 9,897 new ventures, into how the principles relate to venture performance (pp. 574–575). Means, partnership and leveraging contingency had a positive and significant relation to performance. Design could not be measured, and affordable loss showed no significant relation (p. 574). Four studies had measured affordable loss, 783 firms in all (p. 583).
+The 2009 meta-analysis by Read, Song and Smit read the variables of earlier studies as principles of effectuation, and looked, in a sample of 9,897 new ventures, into how the principles relate to venture performance (pp. 574–575). Means, partnership and leveraging contingency had a positive and significant relation to performance.
 
-However, when studies that measured performance subjectively were removed, partnership was reduced to seven studies and leveraging contingency to three, and neither was significant any more. The authors write that the effect was still in a positive direction, but that there were few studies and not enough power to detect it (p. 579). In a check that allowed for measurement error too, leveraging contingency was no longer significant (p. 582). The authors sum up the results as "initial empirical support" for a positive relationship between effectuation and performance (p. 584).
+Design could not be measured, and affordable loss showed no significant relation (p. 574). Four studies had measured affordable loss, 783 firms in all (p. 583).
+
+However, when studies that measured performance subjectively were removed, partnership was reduced to seven studies and leveraging contingency to three, and neither was significant any more. The authors write that the effect was still in a positive direction, but that there were few studies and not enough power to detect it (p. 579).
+
+In a check that allowed for measurement error too, leveraging contingency was no longer significant (p. 582). The authors sum up the results as "initial empirical support" for a positive relationship between effectuation and performance (p. 584).
 
 <a id="ef-critique"></a>**Criticism and response (2015, 2016)**<br>
-In 2015, Arend, Sarooghi and Burkemper criticized research on effectuation in the Academy of Management Review. Read, Sarasvathy and others, in a response in the same journal the following year, sum up the main points of the criticism as three: it is not connected with the existing literature, empirical observation is sparse, and it has not been adopted by practitioners and educators (2016, Table 1, pp. 529–530). The response answers that, of the six assumptions the criticism set out, some, such as affordable loss, are not assumptions, and others, such as unjustified optimism about the abilities of the entrepreneur, are false (p. 528). It then also writes: "we are not saying that an effectual worldview is correct for all people (including expert entrepreneurs) at all times" (p. 530).
+In 2015, Arend, Sarooghi and Burkemper criticized research on effectuation in the Academy of Management Review. Read, Sarasvathy and others, in a response in the same journal the following year, sum up the main points of the criticism as three: it is not connected with the existing literature, empirical observation is sparse, and it has not been adopted by practitioners and educators (2016, Table 1, pp. 529–530).
+
+The response answers that, of the six assumptions the criticism set out, some, such as affordable loss, are not assumptions, and others, such as unjustified optimism about the abilities of the entrepreneur, are false (p. 528). It then also writes: "we are not saying that an effectual worldview is correct for all people (including expert entrepreneurs) at all times" (p. 530).
 
 ## Effectuation and neighboring terms
 
 <!--OPEN-->
 
 <a id="ef-causation"></a>**Causation**<br>
-This is the term set as a pair with effectuation. What is the same is that both are part of human reasoning, and that the larger aspiration, such as making a meal, is the same. What differs is what is taken as given. Causation takes the effect as given and selects among means. Effectuation takes the means as given and selects among effects (2001, p. 245). The Darden School paper places in a diagram, as the way managers think, the reasoning that sets a goal and selects the means to achieve it (p. 3).
+This is the term set as a pair with effectuation. What is the same is that both are part of human reasoning, and that the larger aspiration, such as making a meal, is the same.
+
+What differs is what is taken as given. Causation takes the effect as given and selects among means. Effectuation takes the means as given and selects among effects (2001, p. 245). The Darden School paper places in a diagram, as the way managers think, the reasoning that sets a goal and selects the means to achieve it (p. 3).
 
 ## Fine points hidden in the shadow of effectuation
 
 <!--OPEN-->
 
 <a id="ef-failure"></a>**The many "failures" in the shadow of success**<br>
-In the 2001 paper, Sarasvathy looks at the success of entrepreneurs apart from the success of the companies they create. Sarasvathy writes that success and failure cannot be reduced to 0 or 1, and that "success" is not the same as "not failing". Sarasvathy then places, for any one or more "successful" firms an entrepreneur actually created, many "failed" firms that could have been created from the means at hand. If effectuation has a normative side, the paper says, that side lies in managing failures rather than in avoiding them. It adds, however, that what this consists of is a question left to later research (p. 259). The Darden School paper also writes that effectual reasoning does not necessarily increase the probability of success of new ventures, but lowers the costs of failure by letting failure happen earlier and with less investment (p. 9).
+In the 2001 paper, Sarasvathy looks at the success of entrepreneurs apart from the success of the companies they create. Sarasvathy writes that success and failure cannot be reduced to 0 or 1, and that "success" is not the same as "not failing".
+
+Sarasvathy then places, for any one or more "successful" firms an entrepreneur actually created, many "failed" firms that could have been created from the means at hand. If effectuation has a normative side, the paper says, that side lies in managing failures rather than in avoiding them.
+
+It adds, however, that what this consists of is a question left to later research (p. 259). The Darden School paper also writes that effectual reasoning does not necessarily increase the probability of success of new ventures, but lowers the costs of failure by letting failure happen earlier and with less investment (p. 9).
 
 <a id="ef-dark"></a>**The effects created are not always good**<br>
 The same paper writes that effectuation also has a dark side. Since no goal is set beforehand and the effects are left to emerge from the process, the view is that entrepreneurs and their partners may also create effects that harm the society they live in (the Darden School paper, p. 8).
@@ -181,7 +209,7 @@ The fitting is on hold. Whether effectuation can be seen as one process of the f
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">The Fine-Grained Knowledge It Takes to Put Effectuation into Practice</span><span class="reader-linkcard__sub">A guide that lines up the fine-grained knowledge one finds lacking when actually doing it, and where on this site it can be found.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-effectuation-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ldd-drivers-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development: What Has Management Studies Seen as the Driving Source?</span><span class="reader-linkcard__sub">A table that lines up ways of thinking in management studies by what they have seen as the driving source. Effectuation is in the row of ways of thinking that place the driving source in the entrepreneur's mind.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory</span><span class="reader-linkcard__sub">A table that lines up ways of thinking in management studies by what they have seen as the driving source. Effectuation is in the row of ways of thinking that place the driving source in the entrepreneur's mind.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="julia-potential-en.html#jp-effectuation">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">The Entrepreneur's Recurrence Relation, and Julia Sets: Supplement: other views in management studies that see decision-making as a tree</span><span class="reader-linkcard__sub">The place that sets the way effectuation proceeds as a nested depth-first search, moving ahead while walking through the tree.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/julia-potential-en.html#jp-effectuation</span></span>
@@ -203,7 +231,9 @@ The fine-grained knowledge for actually doing it is in "[The Fine-Grained Knowle
 
 <!--OPEN-->
 
-🚧 Under construction
+It can be inferred that the word effectuation may be received in different directions depending on the stage of development of the mind. The same remark, "let's start with what we have at hand", may be heard as being haphazard, as being lax about planning, or as an honest way of deciding when one cannot see ahead. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:effectuation-en-->
 
 ## Held questions
 
@@ -223,13 +253,13 @@ The fine-grained knowledge for actually doing it is in "[The Fine-Grained Knowle
 
 <a id="ef-related"></a>The word effectuation also appears on the following pages.
 
-- [What Is Decision-Making](decision-making.html) (in Japanese): a concept page that looks at how deciding has been described in research
+- [What Is Decision-Making](decision-making-en.html): a concept page that looks at how deciding has been described in research
 - [How Far Do the Ideas of Management Studies Work?](management-drivers-en.html)
-- [When and How to Use the Analytical Frameworks of Management Studies](method-frameworks.html) (in Japanese)
-- [Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation](mintzberg-schools-en.html)
+- [When and How to Use the Analytical Frameworks of Management Studies](method-frameworks-en.html)
+- [Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation](mintzberg-schools-en.html)
 - [The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html)
-- [What Is Kōsō (Conceiving)](kousou.html) (in Japanese)
-- [Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html)
+- [What Is Kōsō (Conceiving)](kousou-en.html)
+- [Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html)
 
 ## The originals, and an order for reading them
 
@@ -243,7 +273,7 @@ The fine-grained knowledge for actually doing it is in "[The Fine-Grained Knowle
 4. The 2009 meta-analysis by Read, Song and Smit (Journal of Business Venturing): it shows, principle by principle, how far each has been confirmed.
 5. The 2016 response by Read and others (Academy of Management Review): it shows the main points of the criticism and the open questions of the research.
 
-## How this page was made
+## About this page
 
 At pjdhiro's request, the word effectuation was gathered into one page (2026-12-14). The text holds what could be read in the text of the papers of Sarasvathy and co-researchers. The wording of the definition and key points, and the table of correspondence of the five names, are Claude's summary of the wording of the originals. The 2001 paper was read page by page in the copy of the journal pages (scanned images) placed by effectuation.org. On the Japanese page, the quotations from English are translated by Claude; on this page, they are given in the wording of the originals. On 2026-12-14 the page was corrected after checks against the originals, of the writing, by a reading without context, and for counterevidence.
 

@@ -1,10 +1,10 @@
 ---
-title: "Reading Psychological Safety Through the Four Stages of Interpersonal Skills"
-status: English edition of READER-psychological-safety-interpersonal.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+title: "Connecting Psychological Safety to Interpersonal Skills"
+status: English edition of READER-psychological-safety-interpersonal.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
-# Reading Psychological Safety Through the Four Stages of Interpersonal Skills
+# Connecting Psychological Safety to Interpersonal Skills
 
 <div class="reader-lead glow-card" id="pi-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude answers a question from pjdhiro, connects "What Is Psychological Safety", which explains psychological safety, with the four stages of interpersonal skills, and rereads abilities for relating to people in the words of psychological safety.</p>
@@ -25,17 +25,19 @@ date: 2026-12-29
 <p>At the stage of trust, however, the direction is reversed. In the 1999 definition, the confidence that the team will not embarrass, reject or punish someone for speaking up stems from mutual respect and trust. Trust is on the side of the foundation of psychological safety. As for how trust grows out of a place where people can speak, "What Is Psychological Safety" does not yet have a chapter. This question is to be developed not on this page but in "What Is Psychological Safety".</p>
 </div>
 
-The page that reads the same four stages from the side of trust is "[Reading Trust Through the Four Stages of Interpersonal Skills](trust-interpersonal-en.html)". The page that reads research on abilities for relating to people through the same four stages is "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html#ia-across)".
+The page that reads the same four stages from the side of trust is "[Connecting Trust to Interpersonal Skills](trust-interpersonal-en.html)". The page that reads research on abilities for relating to people through the same four stages is "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html#ia-across)".
 
 ## "What Is Psychological Safety" looks at the setting from the side of the person speaking
 
 <!--OPEN-->
 
-<a id="pi-sides"></a>"What Is Psychological Safety" takes Schein's 1995 theory as its axis. Psychological safety is being able to feel that one can learn something new without losing who one is or one's sense of competence ("[Schein's (1995) two anxieties](psychological-safety-en.html#scheins-1995-two-anxieties)"). It is written from the side of the one person who learns. In research on teams, it was also defined as a shared belief that the team is safe for interpersonal risk taking ("[Edmondson's (1999) definition for teams](psychological-safety-en.html#edmondsons-1999-definition-for-teams)").
+<a id="pi-sides"></a>"What Is Psychological Safety" takes Schein's 1995 theory as its axis. Psychological safety is being able to feel that one can learn something new without losing who one is or one's sense of competence ("[Schein's (1995) two anxieties](psychological-safety-en.html#scheins-1995-two-anxieties)"). It is written from the side of the one person who learns.
+
+In research on teams, it was also defined as a shared belief that the team is safe for interpersonal risk taking ("[Edmondson's (1999) definition for teams](psychological-safety-en.html#edmondsons-1999-definition-for-teams)").
 
 The same page draws the difference from trust from a 2002 working paper. Trust is a matter of whether one gives others the benefit of the doubt. Psychological safety is a matter of whether others will give oneself the benefit of the doubt, and the focus is on one's own side ("[What Is Psychological Safety](psychological-safety-en.html#ps-trust-levels)").
 
-Laid over the definition of interpersonal skills, the person who feels psychological safety is on the side that speaks up: admitting an error, asking for help, voicing disagreement. Before speaking, that person is estimating how those in the setting will receive it. "What Is Trust", which is read in "[Reading Trust Through the Four Stages of Interpersonal Skills](trust-interpersonal-en.html)", is written from the side of the other person, who receives. The two concept pages look at the same interaction from opposite sides.
+Laid over the definition of interpersonal skills, the person who feels psychological safety is on the side that speaks up: admitting an error, asking for help, voicing disagreement. Before speaking, that person is estimating how those in the setting will receive it. "What Is Trust", which is read in "[Connecting Trust to Interpersonal Skills](trust-interpersonal-en.html)", is written from the side of the other person, who receives. The two concept pages look at the same interaction from opposite sides.
 
 ## Which parts of "What Is Psychological Safety" apply to the four stages?
 
@@ -63,6 +65,6 @@ The section "[Stages of psychological safety](psychological-safety-en.html#stage
 
 No answer to this question is added on this page; it is left as a question to be developed in "What Is Psychological Safety". When chapters are added to "What Is Psychological Safety", the cells of this table will point to them too.
 
-## How this page was made
+## About this page
 
 <a id="pi-method"></a>This page was written by Claude, in answer to a question from pjdhiro, from reading "What Is Psychological Safety" and "What Are Interpersonal Skills?". No original sources were newly read. The cells contain only what is written in "What Is Psychological Safety", and the sources are listed in each of its chapters. The way it is applied to the four stages, and the reading of which side "What Is Psychological Safety" looks from, are Claude's.

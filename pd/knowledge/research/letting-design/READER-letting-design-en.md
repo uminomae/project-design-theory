@@ -1,6 +1,6 @@
 ---
 title: "How to Have Others Design — What to Hand Over When Entrusting Design to People or AI"
-status: English edition of READER-letting-design.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-letting-design.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -31,7 +31,11 @@ The developmental researcher Cook-Greuter writes that people at the Expert stage
 
 The two are written about separately, but they cannot be cut apart. Thinking about how to have others design is also a kind of design. How the subjects are separated on this site is in "[Telling Kinds of Metadesign Apart by Name](metadesign-names-en.html#mdn-let)".
 
+<details><summary>Sources</summary>
+
 Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making" (prepublication manuscript released by the author. Checked in the text). Page numbers are the printed pages of this manuscript.
+
+</details>
 
 ## The steps, from before entrusting to correcting the way of handing over
 
@@ -43,7 +47,7 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http:/
 
 <a id="lt-1"></a>First, separate the work to entrust from what one keeps for oneself. When this site was made with AI, pjdhiro wrote the core of the theory personally and entrusted the periphery to AI.
 
-How easy it was to entrust differed by the kind of work. When the records of 42 days of work were counted, the rate at which the AI's recommendation and pjdhiro's judgment diverged was roughly 15% for the work of executing and 71% for the work of conceiving the project ("[42 Days of AI Collaboration, the Approach](../ai-collab/ai-42days-2.html)", in Japanese). This is a single case, so it cannot be said that the rates would be the same in other projects.
+How easy it was to entrust differed by the kind of work. When the records of 42 days of work were counted, the rate at which the AI's recommendation and pjdhiro's judgment diverged was roughly 15% for the work of executing and 71% for the work of conceiving the project ("[42 Days of AI Collaboration, the Approach](../ai-collab/ai-42days-2-en.html)"). This is a single case, so it cannot be said that the rates would be the same in other projects.
 
 ### 2. Hand over the aim and the scope — what it is for, and how far
 
@@ -77,7 +81,7 @@ On this site, pjdhiro reviews what the AI has written, and the places where the 
 
 <a id="lt-6"></a>When the same mismatch appears again and again, do not only say it again to the other side; look at what was handed over. Search for what did not fit: how the scope was divided, the words of the aim, the level of detail, or the clues.
 
-On this site, when an error of the same type has occurred more than three times, the rule is not to reword the caution but to propose a mechanism for checking, or a change in the order of work. Once it is corrected, entrust again. This going back and forth has the same shape as the loop in "[The Flow of Project Design](design-flow.html)" (in Japanese).
+On this site, clues such as how many times an error of the same type should occur before the way is looked at again are lined up in "[When to review the method itself](asis-tobe-loops-en.html#atl-when)". Once it is corrected, entrust again. This going back and forth has the same shape as the loop in "[The Flow of Project Design](design-flow-en.html)".
 
 ## When the other side is a reader
 
@@ -114,7 +118,11 @@ What changes most is the fifth. To the extent that nothing comes back, the clues
 
 The table is not for sorting the other side into a stage and deciding how to hand things over. The psychologist Graves, while arguing for fitting the way of leading to the other person's stage, did not recommend sorting working people into stages by a test, and recommended a mechanism by which people can choose and show their own preferences ("[Research that has linked stages and organizations](method-stages-en.html#research-that-has-linked-stages-and-organizations)"). What way of handing over is good can be asked of the other side.
 
+<details><summary>Sources</summary>
+
 Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making" (prepublication manuscript released by the author. Checked in the text). Page numbers are the printed pages of this manuscript.
+
+</details>
 
 ## Before use
 

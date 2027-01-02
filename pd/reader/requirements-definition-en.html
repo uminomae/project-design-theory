@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/requirements-definition-en.html directly.
+  Source: knowledge/research/requirements-definition/READER-requirements-definition-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of requirements-definition.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: requirements-definition.html, "要件定義とは") of "What Is Requirements Definition?". A concept page that defines the term requirements definition (under construction). It lines up ISO/IEC/IEEE 29148, SWEBOK, IREB CPRE, BABOK, PMI, the Common Frame, IPA's guides and the Digital Agency's standard guidelines under the same items: range covered, work, what is written, and what is placed elsewhere. It looks at how wishes, demands, requirements, specifications and design divide, at examples of business, functional and non-functional requirements, and at how requirements that cannot be fully decided in advance are handled, and checks where requirements definition overlaps with project design.
+  An overview of what the standards decide, not a guide to writing requirements; for that, go to the standards. ISO/IEC/IEEE 29148, JIS X 0166, BABOK and PMI were checked only in public abstracts, tables of contents or introductory text. Yōkyū (demand) and yōken (requirement) are both 'requirement' in English, and the split shown is that of IPA's guides. Requirements definition and project design overlap but are not said to be the same.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>What Is Requirements Definition? | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/requirements-definition-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/requirements-definition.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/requirements-definition-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="A concept page that defines the term requirements definition (under construction). It lines up ISO/IEC/IEEE 29148, SWEBOK, IREB CPRE, BABOK, PMI, the Common Frame, IPA&#x27;s guides and the Digital Agency&#x27;s standard guidelines under the same items: range covered, work, what is written, and what is placed elsewhere. It looks at how wishes, demands, requirements, specifications and design divide, at examples of business, functional and non-functional requirements, and at how requirements that cannot be fully decided in advance are handled, and checks where requirements definition overlaps with project design.">
+    <meta property="og:title" content="What Is Requirements Definition?">
+    <meta property="og:description" content="A concept page that defines the term requirements definition (under construction). It lines up ISO/IEC/IEEE 29148, SWEBOK, IREB CPRE, BABOK, PMI, the Common Frame, IPA&#x27;s guides and the Digital Agency&#x27;s standard guidelines under the same items: range covered, work, what is written, and what is placed elsewhere. It looks at how wishes, demands, requirements, specifications and design divide, at examples of business, functional and non-functional requirements, and at how requirements that cannot be fully decided in advance are handled, and checks where requirements definition overlaps with project design.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/requirements-definition-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:title" content="What Is Requirements Definition?">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-02">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is Requirements Definition?",
+          "description": "A concept page that defines the term requirements definition (under construction). It lines up ISO/IEC/IEEE 29148, SWEBOK, IREB CPRE, BABOK, PMI, the Common Frame, IPA's guides and the Digital Agency's standard guidelines under the same items: range covered, work, what is written, and what is placed elsewhere. It looks at how wishes, demands, requirements, specifications and design divide, at examples of business, functional and non-functional requirements, and at how requirements that cannot be fully decided in advance are handled, and checks where requirements definition overlaps with project design.",
+          "keywords": "requirements definition, yōken teigi, requirements, demands, requirements engineering, ISO/IEC/IEEE 29148, JIS X 0166, SWEBOK, BABOK, IREB, Common Frame, IPA, DS-100, business requirements, functional requirements, non-functional requirements, concept page, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/requirements-definition-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/requirements-definition-en.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "Requirements definition", "url": "https://uminomae.github.io/project-design-theory/reader/requirements-definition-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Concept pages of Project Design Theory", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-02",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "requirements definition"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/requirements-definition.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="requirements-definition.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="requirements-definition-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: requirements-definition.html, "要件定義とは") of "What Is Requirements Definition?". A concept page that defines the term requirements definition (under construction). It lines up ISO/IEC/IEEE 29148, SWEBOK, IREB CPRE, BABOK, PMI, the Common Frame, IPA's guides and the Digital Agency's standard guidelines under the same items: range covered, work, what is written, and what is placed elsewhere. It looks at how wishes, demands, requirements, specifications and design divide, at examples of business, functional and non-functional requirements, and at how requirements that cannot be fully decided in advance are handled, and checks where requirements definition overlaps with project design. An overview of what the standards decide, not a guide to writing requirements; for that, go to the standards. ISO/IEC/IEEE 29148, JIS X 0166, BABOK and PMI were checked only in public abstracts, tables of contents or introductory text. Yōkyū (demand) and yōken (requirement) are both 'requirement' in English, and the split shown is that of IPA's guides. Requirements definition and project design overlap but are not said to be the same. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-02<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/requirements-definition/READER-requirements-definition-en.md">the English manuscript on GitHub</a><br>
+                Note: Many parts of this page are still under construction. <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-31.</b> The original is <a href="requirements-definition.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>What Is Requirements Definition?</h1>
+                <p class="reader-subtitle">What the standards in general use decide</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="req-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude looks into standards and public guides to answer pjdhiro's question, and explains the term requirements definition (<em>yōken teigi</em>).</p>
+<p>Question: what is it that one does in requirements definition, and what do the standards in general use decide?</p>
+<p>Answer for now: it is the work of writing down what the thing to be made has to satisfy, in a form the people involved can agree on, and the standards decide the content of that work and what is written.</p>
+<p>Outline: from a provisional definition the page goes on to an overview of the standards, looks at how the words divide, at examples of what is written, and at how requirements that cannot be fully decided are handled, and checks where it overlaps with project design.</p>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>What is it that one does in requirements definition? What standards are there in general use, and what does each decide? Can making a requirements definition generally be called project design?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>Requirements definition is the work of drawing out the wishes and needs of the people involved, writing down what the thing to be made has to satisfy, and agreeing on it. In the 2019 guide of IPA (the Information-technology Promotion Agency, Japan), it is the name of a process between planning and basic design. The English term requirements engineering points to a wide range that includes managing changes in requirements.</p>
+<p>When international standards, bodies of knowledge, a certification and public guides are lined up, then, within the range whose text could be read, the work of drawing out, analyzing, writing, checking and managing is nearly common to them. How much is included, and what is written, differ from standard to standard.</p>
+<p>No standard that treats requirements definition and project design as the same thing was found in the range looked into. The two overlap where the content and scope of the thing to be made are decided. Schedule, cost and team structure are placed elsewhere by the three whose placing could be confirmed (SWEBOK, IPA and the Digital Agency).</p>
+</div>
+
+<details class="acc"><summary>Key points — definition, standards, differences between the words, how it relates to project design</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">This page's provisional definition</td>
+<td data-label="Content">The work of drawing out from the people involved what the thing to be made or changed has to satisfy, writing it down in a form they can agree on, and correcting it when it changes</td>
+</tr>
+<tr>
+<td data-label="Item">Kinds of standards</td>
+<td data-label="Content">An international standard (ISO/IEC/IEEE 29148), bodies of knowledge (SWEBOK, BABOK, PMI), a certification (IREB CPRE), Japanese public guides (the Common Frame, IPA, the Digital Agency)</td>
+</tr>
+<tr>
+<td data-label="Item"><em>Yōbō</em>, <em>yōkyū</em> and <em>yōken</em></td>
+<td data-label="Content">In the division used by IPA's 2026 guide, <em>yōbō</em> (wishes) are hopes and troubles, <em>yōkyū</em> (demands) are what one wants to realize, and <em>yōken</em> (requirements) are matters that must be realized. In English, any of them can be called a requirement</td>
+</tr>
+<tr>
+<td data-label="Item">When it cannot be fully decided</td>
+<td data-label="Content">There are such ways of handling it as writing down what is not decided, adding to it in each short stretch, and making the rules for changes first</td>
+</tr>
+<tr>
+<td data-label="Item">How it relates to project design</td>
+<td data-label="Content">They overlap in the content and scope of the thing to be made. Schedule, cost and team structure are elsewhere in the three standards that could be confirmed</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="how-can-requirements-definition-be-provisionally-defined" open><summary><h2 class="sec-h2">How can requirements definition be provisionally defined?</h2></summary><div class="secbody">
+
+
+<p><a id="req-definition"></a>This page provisionally places requirements definition as follows.</p>
+<p><strong>Requirements definition is the work of drawing out from the people involved what the thing to be made or changed has to satisfy, writing it down in a form they can agree on, and correcting it when it changes.</strong></p>
+<p>This definition is a foothold taken from where the standards lined up in the next chapter overlap. "Agree" rests on IPA's guide and the Common Frame, and "correcting it when it changes" on IREB and SWEBOK. Some Japanese guides call it requirements definition only up to finishing the writing and handing it to the next process.</p>
+</div></details><details class="sec" id="what-do-the-standards-in-general-use-decide-about-requirements-definition" open><summary><h2 class="sec-h2">What do the standards in general use decide about requirements definition?</h2></summary><div class="secbody">
+
+
+<p><a id="req-sayings"></a><em>Dejitaru Daijisen</em> explains <em>yōken teigi</em> (requirements definition) as defining, in the development of software and information systems, the performance that is needed, the functions that should be implemented, and so on. It also writes that the stage before it is sometimes called <em>yōkyū teigi</em> (the definition of demands) and kept separate.</p>
+<p>In practice, a number of organizations have gathered the content of this work into standards and guides. The table below is an overview of them.</p>
+<p><a id="req-standards"></a></p>
+<div class="tablefit cols-5 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Standard</th>
+<th>Range covered</th>
+<th>Work it decides</th>
+<th>What is written</th>
+<th>What it places elsewhere or does not decide</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Standard"><strong>ISO/IEC/IEEE 29148:2018</strong> (international standard, 2nd edition)<br>The Japanese version is <strong>JIS X 0166:2021</strong></td>
+<td data-label="Range covered">System and software products and services. The whole life cycle</td>
+<td data-label="Work it decides">Defining requirements at three layers: business, stakeholder, and system and software. In addition, managing requirements</td>
+<td data-label="What is written">Requirements specifications for each layer (BRS, StRS, SyRS, SRS) and their content</td>
+<td data-label="What it places elsewhere or does not decide">Cannot be checked from the public abstract and table of contents</td>
+</tr>
+<tr>
+<td data-label="Standard"><strong>SWEBOK Guide v4.0</strong> (the body of knowledge of the IEEE Computer Society), the chapter on requirements</td>
+<td data-label="Range covered">Software</td>
+<td data-label="Work it decides">Eliciting, analyzing, specifying, and validating. In addition, managing</td>
+<td data-label="What is written">A specification of requirements. It names ways of writing such as prose, acceptance criteria and models</td>
+<td data-label="What it places elsewhere or does not decide">It does not deal with requirements that constrain the project, such as cost, schedule and staffing, and points to the chapters on management and on process</td>
+</tr>
+<tr>
+<td data-label="Standard"><strong>IREB CPRE</strong> Foundation Level syllabus 3.3.0 (2026, an international certification)</td>
+<td data-label="Range covered">Any kind of system. The main object at present is systems in which software plays a large part</td>
+<td data-label="Work it decides">Eliciting, documenting, validating and managing. Analysis and the resolution of conflicts are included in the work of eliciting</td>
+<td data-label="What is written">Requirements specifications, a product backlog, prototypes and others</td>
+<td data-label="What it places elsewhere or does not decide">It holds that there is no single way of proceeding that works everywhere, and asks that one be put together to fit the setting</td>
+</tr>
+<tr>
+<td data-label="Standard"><strong>BABOK Guide v3</strong> (IIBA's body of knowledge for business analysis)</td>
+<td data-label="Range covered">Cannot be checked from the public figure and table of contents</td>
+<td data-label="Work it decides">Planning and monitoring, elicitation and collaboration, requirements life cycle management, strategy analysis, requirements analysis and design definition, solution evaluation</td>
+<td data-label="What is written">Four kinds of requirements: business, stakeholder, solution and transition. Business requirements can be applied to a whole enterprise, a part of the business, or a single initiative</td>
+<td data-label="What it places elsewhere or does not decide">Cannot be checked from the public figure and table of contents</td>
+</tr>
+<tr>
+<td data-label="Standard"><strong>PMI</strong>, <em>Requirements Management: A Practice Guide</em></td>
+<td data-label="Range covered">Most projects and programs</td>
+<td data-label="Work it decides">Shows the work of developing and managing requirements as tasks, knowledge and skills</td>
+<td data-label="What is written">Cannot be checked from the public introductory text</td>
+<td data-label="What it places elsewhere or does not decide">It leaves the broad treatment to the PMBOK Guide, and the fine practice to <em>Business Analysis for Practitioners</em></td>
+</tr>
+<tr>
+<td data-label="Standard"><strong>Common Frame 2013</strong> (<em>Kyōtsū Frame</em>, IPA)</td>
+<td data-label="Range covered">From the conception of software to development, operation, maintenance and disposal. Both those who order and those who develop</td>
+<td data-label="Work it decides">Defining the requirements of the business and the requirements asked of the system, and agreeing on them with stakeholders. As separate processes there are system requirements definition and software requirements definition</td>
+<td data-label="What is written">It does not decide standard deliverables</td>
+<td data-label="What it places elsewhere or does not decide">It does not decide kinds and formats of documents, the timing of processes, or the method of development</td>
+</tr>
+<tr>
+<td data-label="Standard"><strong>IPA</strong>, <em>Guide to requirements definition for users</em>, 2nd edition (2019)</td>
+<td data-label="Range covered">Information systems of companies. Requirements definition carried out mainly by the side that uses the system</td>
+<td data-label="Work it decides">Acquiring, analyzing and documenting business demands, and specifying and confirming the demands for systematization. Also planning and monitoring the work of requirements definition itself</td>
+<td data-label="What is written">A requirements document, and the documents that support it: business flows, data, screens, non-functional matters and others</td>
+<td data-label="What it places elsewhere or does not decide">Making the systematization plan and the project plan is placed in the planning process before it</td>
+</tr>
+<tr>
+<td data-label="Standard"><strong>Digital Agency</strong> (Japan) DS-100, <em>Digital Government Standard Guidelines</em> (revised June 2026)</td>
+<td data-label="Range covered">Information systems of the government</td>
+<td data-label="Work it decides">Making the functional and non-functional requirements clear on the basis of the business requirements, and fixing them before design and development</td>
+<td data-label="What is written">A requirements document (business requirements, functional requirements, non-functional requirements, a proposal for realization)</td>
+<td data-label="What it places elsewhere or does not decide">Goals, schedule, budget and team structure are placed in the project plan</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>Note — how much was read in writing this table</summary>
+
+<ul>
+<li>ISO/IEC/IEEE 29148 was checked in the public abstract of the standard. JIS X 0166 was checked in the table of contents, introduction and scope in the Japanese Standards Association's preview. The text of the standard has to be paid for.</li>
+<li>29148 was reviewed and confirmed in 2024. ISO's page as of December 2026 says that it is expected to be replaced shortly by a draft revision (DIS).</li>
+<li>The BABOK Guide was checked in the public table of contents and the figure classifying requirements, and PMI's guide in the public introductory text.</li>
+<li>Common Frame 2013 was checked in IPA's overview document and in Appendix 1 of the <em>Guide to requirements definition for users</em>.</li>
+<li>For the other four, the relevant chapters of the text made public were read.</li>
+</ul>
+</details>
+
+<h3 id="the-work-common-to-the-standards">The work common to the standards</h3>
+<p><a id="req-flow"></a>When the flow of work is lined up across the standards whose text could be read, five kinds of work are nearly common (this page's reading). In parentheses are the names each standard uses.</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Work</th>
+<th>What is done</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Work">Draw out</td>
+<td data-label="What is done">Gather the wishes and needs of the people involved, and the problems of the present state ("elicitation" in SWEBOK and IREB; <em>kakutoku</em>, acquisition, in IPA)</td>
+</tr>
+<tr>
+<td data-label="Work">Analyze</td>
+<td data-label="What is done">Find overlaps and contradictions, adjust conflicts, and set priorities ("analysis" in SWEBOK; <em>bunseki</em>, analysis, in IPA. SWEBOK places priorities in a separate section)</td>
+</tr>
+<tr>
+<td data-label="Work">Write</td>
+<td data-label="What is done">Write it down in a form that reaches the people who come after ("specification" in SWEBOK; "documentation" in IREB; <em>bunshoka</em>, documenting, and <em>shiyōka</em>, specifying, in IPA)</td>
+</tr>
+<tr>
+<td data-label="Work">Check</td>
+<td data-label="What is done">See whether what was written has errors or omissions, and whether it fits the original purpose ("validation" in SWEBOK and IREB; <em>kenshō</em>, verification, and <em>datōsei kakunin</em>, validation, in IPA)</td>
+</tr>
+<tr>
+<td data-label="Work">Manage</td>
+<td data-label="What is done">Keep the agreed requirements, and handle changes ("management" in SWEBOK and IREB; "requirements life cycle management" in BABOK)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>The five are not always finished once each, in order. SWEBOK writes of the work on requirements as a process that begins at the start of a project and often goes on being refined throughout the life of the software. The same chapter holds that the first four can also be seen as reaching agreement on what is to be made, and management as keeping that agreement over time.</p>
+</div></details><details class="sec" id="where-does-the-term-requirements-definition-come-from" open><summary><h2 class="sec-h2">Where does the term requirements definition come from?</h2></summary><div class="secbody">
+
+
+<p><a id="req-origin"></a>In <em>Dejitaru Daijisen</em>, <em>yōken</em> has two meanings: an important matter of business, and a necessary condition. The <em>yōken</em> of <em>yōken teigi</em> (requirements definition) corresponds to the second meaning (this page's reading).</p>
+<p>How it is treated in the standards for information systems has moved as follows.</p>
+<div class="tablefit cols-2 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Year</th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Year">2007</td>
+<td data-label="What happened">IPA's "Common Frame 2007" newly places two processes, planning and requirements definition</td>
+</tr>
+<tr>
+<td data-label="Year">2008</td>
+<td data-label="What happened">The international standard ISO/IEC 12207:2008 newly places a stakeholder requirements definition process. IPA explains that the requirements definition process of Common Frame 2007 corresponds to it</td>
+</tr>
+<tr>
+<td data-label="Year">2011</td>
+<td data-label="What happened">The first edition of the international standard ISO/IEC/IEEE 29148 comes out. According to IPA, when 29148 was being developed, Common Frame 2007 and other materials were proposed from Japan</td>
+</tr>
+<tr>
+<td data-label="Year">2013</td>
+<td data-label="What happened">"Common Frame 2013" takes in the content of the stakeholder requirements definition process of 12207 as its requirements definition process</td>
+</tr>
+<tr>
+<td data-label="Year">2018</td>
+<td data-label="What happened">The 2nd edition of 29148 comes out. In 2021 the Japanese version, JIS X 0166, is revised to match it</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>Who began to use the term <em>yōken teigi</em> (requirements definition) is 🚧 under construction.</p>
+</div></details><details class="sec" id="why-was-the-work-of-requirements-definition-singled-out" open><summary><h2 class="sec-h2">Why was the work of requirements definition singled out?</h2></summary><div class="secbody">
+
+
+<p><a id="req-why"></a>IPA's overview explains that the Common Frame added planning and requirements definition in order to secure the quality of demands before development begins. The line of thought is that, because a system is made in order to make a business happen, the demands set out before one begins to make the system become important. It also writes that treating this lightly can lead to rework and rising costs.</p>
+<p>IREB's syllabus gives four main reasons why requirements come to have omissions, vagueness and errors.</p>
+<ul>
+<li>People hurry and begin to make it at once.</li>
+<li>Talk does not get through between the people involved.</li>
+<li>People assume that requirements are understood without being said.</li>
+<li>Training and skill in handling requirements are lacking.</li>
+</ul>
+<p>When those who make and those who use are separated, wishes are not conveyed if nothing is said. The term requirements definition may have given a name and a place to the work of handling the ways people talk past each other before they begin to make something (this page's reading).</p>
+<h3 id="what-do-those-who-order-and-those-who-make-each-take-on-in-requirements-definition">What do those who order and those who make each take on in requirements definition?</h3>
+<p><a id="req-seventeen"></a>There is a guide that writes of talking past each other, narrowing it to the side that orders and the side that makes. It is "17 principles for tackling the move to IT from the furthest upstream", issued in 2006 by IPA's Software Engineering Center. "The furthest upstream" points to the steps before development begins, such as planning and requirements definition.</p>
+<p>Article 1 is "The wishes of users and vendors conflict". The company that uses the system wants to work out the requirements at length, and yet wants the cost decided early. The company that makes it wishes for the opposite. The booklet writes that from this discrepancy come cases where development begins before the content is settled, and projects that end in the red.</p>
+<p>On that basis it lines up, article by article, what the ordering side and the contracted side each do. Six articles close to requirements definition are taken out here. The others are left out.</p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Article</th>
+<th>What the ordering side does</th>
+<th>What the contracted side does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Article">Article 4<br>Do not go on to the next process without agreement among the stakeholders</td>
+<td data-label="What the ordering side does">Takes confirming agreement to be its own work</td>
+<td data-label="What the contracted side does">Helps with the task of confirming, but makes clear that it cannot take the responsibility</td>
+</tr>
+<tr>
+<td data-label="Article">Article 9<br>Requirements definition is the responsibility of the ordering side</td>
+<td data-label="What the ordering side does">The business department and the IT department carry it forward together, step in step</td>
+<td data-label="What the contracted side does">Stands on the ordering side and supports it</td>
+</tr>
+<tr>
+<td data-label="Article">Article 12<br>Requirements that are not expressed are not realized as a system</td>
+<td data-label="What the ordering side does">Strives to express the requirements completely, in documents and prototypes</td>
+<td data-label="What the contracted side does">Goes forward after getting confirmation, without reading between the lines</td>
+</tr>
+<tr>
+<td data-label="Article">Article 13<br>For requirements not put into numbers, the yardstick differs from person to person</td>
+<td data-label="What the ordering side does">Works together to put into numbers the requirements that can be</td>
+<td data-label="What the contracted side does">The same</td>
+</tr>
+<tr>
+<td data-label="Article">Article 14<br>There can be no requirements definition that says "the same as now"</td>
+<td data-label="What the ordering side does">Looks not only into the functions there are now but also into how they are used</td>
+<td data-label="What the contracted side does">Asks again about "the same as now" until it becomes concrete requirements</td>
+</tr>
+<tr>
+<td data-label="Article">Article 17<br>Requirements definition comes with accountability</td>
+<td data-label="What the ordering side does">Explains the requirements correctly</td>
+<td data-label="What the contracted side does">Confirms with the ordering side the content it has understood</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: <a href="https://web.archive.org/web/20261116080128/https://www.ipa.go.jp/archive/publish/qv6pgp0000000xa0-att/000005109.pdf">IPA/SEC, 「超上流から攻める IT 化の原理原則17ヶ条」 (17 principles for tackling the move to IT from the furthest upstream)</a> (in Japanese; Articles 1, 4, 9, 12, 13, 14 and 17). The names of the articles are Claude's translation of the original names, and the two columns on what each side does were shortened by this page.</p>
+</details>
+
+<p>The division is that the side that orders decides, and the side that makes supports. But the explanation of Article 17 does not see it as something that can be decided completely without mistakes. Misjudgments and things one failed to hear do not go away, it writes, and making a system can also be called a process of clearing up such errors and omissions.</p>
+</div></details><details class="sec" id="how-do-wishes-demands-requirements-specifications-and-design-divide" open><summary><h2 class="sec-h2">How do wishes, demands, requirements, specifications and design divide?</h2></summary><div class="secbody">
+
+
+<p><a id="req-words"></a>IPA's 2019 guide writes that there is no standard definition of <em>yōkyū</em> and <em>yōken</em>. This is because a note in the JIS X 0166 of the time (the 2014 edition) holds that the English word requirement is usually translated as either <em>yōkyū</em> or <em>yōken</em>.</p>
+<p>On that basis, the guide decides to call <em>yōken</em> (requirements) those <em>yōkyū</em> (demands) that have been written down and agreed on with the people involved. IPA's 2026 guide adds <em>yōbō</em> (wishes) and divides them into three. The table below adds specification and design to that division into three, and lines them up with the handling of inquiries as the example.</p>
+<div class="tablefit cols-3 ks-stack" id="req-words-table">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th>What it refers to</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Word">Wishes (<em>yōbō</em>)</td>
+<td data-label="What it refers to">Hopes, expectations, troubles</td>
+<td data-label="Example">We want to handle inquiries faster</td>
+</tr>
+<tr>
+<td data-label="Word">Demands (<em>yōkyū</em>)</td>
+<td data-label="What it refers to">What has been sorted out, on the basis of wishes, as what one wants to realize</td>
+<td data-label="Example">We want to classify the content of inquiries</td>
+</tr>
+<tr>
+<td data-label="Word">Requirements (<em>yōken</em>)</td>
+<td data-label="What it refers to">Demands made concrete and fixed as matters that must be realized</td>
+<td data-label="Example">Inquiries shall be classified into 5 categories, and the department in charge shall be notified</td>
+</tr>
+<tr>
+<td data-label="Word">Specification (<em>shiyō</em>)</td>
+<td data-label="What it refers to">Demands or requirements written down systematically</td>
+<td data-label="Example">A document that gives the names of the categories and the conditions for notifying</td>
+</tr>
+<tr>
+<td data-label="Word">Design (<em>sekkei</em>)</td>
+<td data-label="What it refers to">The agreed requirements worked out in detail into the technical requirements of the system and the requirements of the parts of the software</td>
+<td data-label="Example">The screen for the categories, and the makeup of the mechanism that sends notifications</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>Note — where the table comes from</summary>
+
+<p>The rows for wishes, demands and requirements rest on section 1.2 of IPA's <em>Handbook of requirements management in the age of AI</em> (2026). The explanation of specification rests on "requirements specification" in IREB's glossary, and that of design on the explanation of basic design in IPA's 2019 guide; this page shortened them. The examples for specification and design were added by Claude.</p>
+</details>
+
+<p>The border between requirements and design moves with the position one looks from. SWEBOK gives the example that a design decision by the person who decides the structure of the software (the architect) becomes a requirement for the team that makes the parts under that design.</p>
+<h3 id="does-it-point-to-the-same-range-as-the-english-term-requirements-engineering">Does it point to the same range as the English term requirements engineering?</h3>
+<p><a id="req-english"></a>The ranges do not overlap exactly.</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Range it points to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Term"><em>Yōken teigi</em> (requirements definition; Japanese guides)</td>
+<td data-label="Range it points to">The process between planning and basic design (IPA's 2019 guide). Or the process of defining the requirements of the business and the requirements asked of the system (the Common Frame, which does not decide its period or order)</td>
+</tr>
+<tr>
+<td data-label="Term">requirements engineering</td>
+<td data-label="Range it points to">The whole of the approach of writing down and managing requirements (IREB's glossary). It also handles changes in requirements</td>
+</tr>
+<tr>
+<td data-label="Term">requirements analysis</td>
+<td data-label="Range it points to">Analyzing the requirements that have been drawn out, in order to understand and write them. Also used as a synonym of requirements engineering (IREB's glossary)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>On the English side too, the names are divided. SWEBOK acknowledges that requirements engineering is a widely used term, and holds that the chapter on requirements does not use it.</p>
+<p>IPA's 2026 guide writes that merely translating the Japanese <em>yōken teigi</em> as requirements definition does not let one tell it apart from <em>yōkyū teigi</em> (the definition of demands). It recommends showing, where needed, which layer the requirements belong to with words such as stakeholder or system.</p>
+</div></details><details class="sec" id="into-what-are-requirements-divided-when-they-are-written" open><summary><h2 class="sec-h2">Into what are requirements divided when they are written?</h2></summary><div class="secbody">
+
+
+<p><a id="req-details"></a>Under the one word requirements there are things of different kinds. The Digital Agency's standard guidelines decide that a requirements document contains business requirements, functional requirements, non-functional requirements and a proposal for realization. Applying the example of handling inquiries from the previous chapter to this division gives the following.</p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Division</th>
+<th>What is written</th>
+<th>Example of handling inquiries</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Division">Business requirements</td>
+<td data-label="What is written">The content of the business that uses the information system</td>
+<td data-label="Example of handling inquiries">The department in charge takes over an inquiry received at the counter and answers it</td>
+</tr>
+<tr>
+<td data-label="Division">Functional requirements</td>
+<td data-label="What is written">The functions the information system has</td>
+<td data-label="Example of handling inquiries">Classifies inquiries into 5 categories. Tells the department in charge the result. The person in charge can correct the category</td>
+</tr>
+<tr>
+<td data-label="Division">Non-functional requirements</td>
+<td data-label="What is written">What the information system has besides its functions: performance, reliability, security, migration, training, operation and others</td>
+<td data-label="Example of handling inquiries">Tells the department in charge within 1 minute of receiving an inquiry. Limits those who can see the content to the people in charge. Evaluates the accuracy of the classification every month</td>
+</tr>
+<tr>
+<td data-label="Division">Proposal for realization</td>
+<td data-label="What is written">A proposal for how it will be realized</td>
+<td data-label="Example of handling inquiries">Add a function for classifying to the service now used to manage inquiries</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>Note — where the examples come from</summary>
+
+<p>The three functional requirements, and evaluating the accuracy of the classification every month, are examples in section 1.2 of IPA's <em>Handbook of requirements management in the age of AI</em>. The other examples, and which division each is applied to, were added by Claude. The figure of 1 minute, too, is there to show a way of writing.</p>
+</details>
+
+<p>There are other points that are easily misread.</p>
+<ul>
+<li><strong>A list of functions alone is not enough</strong>: non-functional requirements include not only speed and safety but also migration, training and operation (the Digital Agency's standard guidelines).</li>
+<li><strong>There are layers from purpose to function</strong>: IIBA's public figure divides why one makes the change (business requirements), what the people involved need (stakeholder requirements), and what the solution has (solution requirements). What is needed only when moving from the present state (transition requirements) is also placed separately.</li>
+<li><strong>There are two ways of checking</strong>: <em>kenshō</em> (verification), which sees whether what was written satisfies the demands without omission or error, and <em>datōsei kakunin</em> (validation), which sees whether the demands themselves fit the purpose (IPA's 2019 guide).</li>
+<li><strong>Not all demands are made into requirements</strong>: IPA's 2019 guide puts into requirements definition the work of setting priorities and deciding what to drop and what to put off.</li>
+</ul>
+</div></details><details class="sec" id="how-are-requirements-that-cannot-be-fully-decided-in-advance-handled" open><summary><h2 class="sec-h2">How are requirements that cannot be fully decided in advance handled?</h2></summary><div class="secbody">
+
+
+<p><a id="req-unknown"></a>The standards do not always presuppose that all requirements are there at the start. IREB's syllabus places among its principles the idea that a change in requirements is not an accident but something normal. The ways of handling it can be read as divided into three (this page's reading).</p>
+<div class="tablefit cols-2" id="req-open">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Way of handling it</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Way of handling it">Write down that it is not decided</td>
+<td data-label="Content">The Digital Agency's standard guidelines hold that undecided requirements can become a factor of risk, and ask that the requirements document make clear that they are undecided</td>
+</tr>
+<tr>
+<td data-label="Way of handling it">Decide little by little</td>
+<td data-label="Content">SWEBOK writes that in agile, each time one function is made, the work on requirements is done just when it is needed and just as much as is needed. IREB gives, as a guide for choosing an iterative way of proceeding, that many requirements are not known beforehand and emerge and grow within development</td>
+</tr>
+<tr>
+<td data-label="Way of handling it">Decide first how changes are made</td>
+<td data-label="Content">Common Frame 2007 puts into the requirements definition process, along with agreement on the requirements, setting the rules for when requirements are changed. The overview of 2013 also gives making the rules for changes beforehand as one of its main ideas</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>There are also guides that ask strongly that everything be decided before going on. Article 3 of IPA's 17 articles is "Putting off the fixing of requirements that decide the success or failure of the project is strictly forbidden". It writes that they should be fixed even if the process has to be extended.</p>
+<p>Article 16 of the same booklet writes that, for a new business with many uncertain things, one should consider making it larger in divided stages. Warning against putting off, and dividing into stages, stand side by side in one booklet. Telling which requirements decide success or failure seems to be the work that lies between the two (this page's reading).</p>
+<p>There are settings, too, that suit the way of writing everything first. IREB gives, as guides for choosing a linear way of proceeding, cases where the people involved can state the requirements beforehand and cases where a basis is needed for a contract that places the work with an outside party.</p>
+<p>The guides themselves have a caution against the reading that agile needs no requirements definition. IPA's 2019 guide writes that it is a misunderstanding to think that requirements definition is unnecessary when one cannot see what lies ahead, and that what such a situation means is that the way of proceeding used until now will not work well.</p>
+<p>IREB's guide lines up Scrum's product backlog and a requirements specification as both being collections of requirements, although their names and handling differ.</p>
+<p>The way of proceeding itself, making and checking in short stretches, is looked at in "<a href="agile-en.html">What Is Agile?</a>".</p>
+</div></details><details class="sec" id="applied-to-the-five-stages-of-creation" open><summary><h2 class="sec-h2">Applied to the five stages of creation</h2></summary><div class="secbody">
+
+
+<p>The application is on hold. It has not yet been judged whether requirements definition can be seen as one of the processes of the five stages of creation (field, wave, edge, vortex, bundle).</p>
+</div></details><details class="sec" id="can-making-a-requirements-definition-be-called-project-design" open><summary><h2 class="sec-h2">Can making a requirements definition be called project design?</h2></summary><div class="secbody">
+
+
+<p><a id="req-project-design"></a>It seems one can go as far as saying that requirements definition takes on a part of project design. One cannot say that the two are generally the same thing.</p>
+<p>This site provisionally places project design as <a href="what-is-project-design-en.html#pjd-definition">the practice of conceiving, designing and, while moving forward, remaking the form of a project and the very way it proceeds</a>. The table lines up where the standards deal with each of the form and the way of proceeding in this definition.</p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>What project design decides</th>
+<th>Where it is placed in the standards</th>
+<th>Overlap with requirements definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="What project design decides">Form: for what, and toward what results</td>
+<td data-label="Where it is placed in the standards">In the Digital Agency's guidelines, requirements definition receives the goals set in the project plan. In IPA's, it receives what was set in planning, and also draws out goals within requirements definition. BABOK includes it among requirements, as business requirements</td>
+<td data-label="Overlap with requirements definition">Differs from standard to standard</td>
+</tr>
+<tr>
+<td data-label="What project design decides">Form: what is made, and how far the scope goes</td>
+<td data-label="Where it is placed in the standards">In the standards whose text could be read, the center of requirements definition (this page's reading)</td>
+<td data-label="Overlap with requirements definition">Overlaps</td>
+</tr>
+<tr>
+<td data-label="What project design decides">Way of proceeding: schedule, cost, team structure</td>
+<td data-label="Where it is placed in the standards">SWEBOK places it in chapters such as management, IPA in the planning process before, and the Digital Agency in the project plan. Common Frame 2007 also included requirements concerning schedule</td>
+<td data-label="Overlap with requirements definition">Separate, in the three that could be confirmed</td>
+</tr>
+<tr>
+<td data-label="What project design decides">Way of proceeding: how the work of requirements definition is carried forward</td>
+<td data-label="Where it is placed in the standards">IREB asks that it be put together to fit the setting. IPA puts the planning and monitoring of requirements definition into its guide</td>
+<td data-label="Overlap with requirements definition">Overlaps within the range of the work of requirements definition</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>The same can be seen from how the words are used. The uses gathered in "<a href="what-is-project-design-en.html#ps-prior">What Is Project Design?</a>" are the planning table of international cooperation, a subject in university education, methods of co-creation between companies and regions, and so on. None of them calls requirements definition project design.</p>
+<p>What comes close is Löwy (2019), in software engineering. It separates the design of the system to be made from the design of the project that makes it, and calls the latter project design. In this division, requirements definition is work closer to the side of the system to be made (this page's reading).</p>
+<p>Even so, the two cannot be cut apart. When what is to be made changes, schedule and team structure may change too. SWEBOK writes that the people involved need to understand that accepting a change means accepting either an effect on schedule or resources, or a change to other parts of the scope that matches it.</p>
+<p>As the form comes into view in requirements definition, one corrects the way of proceeding, and as one corrects the way of proceeding, the requirements that can be decided change too. Seen as this going back and forth, requirements definition may be a place one passes through many times within project design (this page's reading).</p>
+<p>Within this site, it is connected with the following pages.</p>
+<ul>
+<li><a href="requirements-help-en.html">Connecting the Standards of Requirements Definition to This Site</a> (under construction): lines up, standard by standard, how far each one's scope goes and the pages that can be read next. Places not yet touched on are listed as 🚧 under construction in <a href="requirements-help-en.html#rh-progress">How far has the connecting gone?</a></li>
+<li><a href="service-design-12-en.html">Connecting the 12 Principles of Service Design to This Site</a> (under construction): rereads the twelve articles in the Digital Agency's chapter on planning in the words of this site.</li>
+<li><a href="project-en.html">What Is a Project?</a>: looks at the undertaking with a time limit to which requirements definition gives form.</li>
+<li><a href="project-management-en.html">What is project management?</a>: in PMI's definition, meeting the requirements of the project is where it is headed.</li>
+<li><a href="plan-en.html">What Is a Plan?</a>: looks at the side of schedule and arrangements, and at why plans go off.</li>
+<li><a href="design-en.html">What Is Design?</a>: looks at the working of deciding the shape of, and the path to, something that does not yet exist.</li>
+</ul>
+</div></details><details class="sec" id="how-to-do-it" open><summary><h2 class="sec-h2">How to do it</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>Draw out</strong>: gather the wishes and needs of the people involved.</li>
+<li><strong>Analyze</strong>: examine the demands gathered.</li>
+<li><strong>Write</strong>: write them down in a form that can be agreed on.</li>
+<li><strong>Check</strong>: see whether the demands written down are right.</li>
+<li><strong>Manage</strong>: keep the agreement over time.</li>
+</ul>
+<p>In what order to do what is 🚧 under construction.</p>
+</div></details><details class="sec" id="how-might-it-be-received-depending-on-the-stage-of-development" open><summary><h2 class="sec-h2">How might it be received, depending on the stage of development?</h2></summary><div class="secbody">
+
+
+<p>One can infer that the term requirements definition may be received as pointing in different directions, depending on the stage of development of the mind. The same one remark, "let's do the requirements definition", may sound like being pinned down to one's words, like filling in a prescribed document, or like setting up the questions together. The table below pairs, stage by stage, statements from the original source with what is inferred from them.</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis (Cook-Greuter) (short headings and pages)</th>
+<th>How requirements definition may be received (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">Self-protective</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Time: Not feeling responsible for failure (p.26). Rules and rightness: Rules mostly followed for immediate advantage or to avoid punishment (p.25). Anxiety and fear: Being dominated, manipulated, deceived (p.27)</td>
+<td data-label="How requirements definition may be received (inference)">Requirements definition may be received as making evidence for pushing the responsibility onto someone later. The person may think that what is not written does not have to be done</td>
+</tr>
+<tr>
+<td data-label="Stage">Conformist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Rules and rightness: Following the rules without questioning them (p.32); Clear instructions preferred (p.34); Not making waves (p.31)</td>
+<td data-label="How requirements definition may be received (inference)">Requirements definition may be received as the work of copying into a set form what those above or the client have decided. Even when something seems wrong, it may be hard for the person to bring it up</td>
+</tr>
+<tr>
+<td data-label="Stage">Expert</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: Criticism as a rebuke to the whole person (p.37). Rules and rightness: Doing things right (p.37). Organizations: Attention goes to detail (p.37)</td>
+<td data-label="How requirements definition may be received (inference)">Requirements definition may be received as something to be written out correctly, in full and without omissions. Changes that come later may look as if they were the fault of poor writing</td>
+</tr>
+<tr>
+<td data-label="Stage">Achiever</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: Able to hear feedback (p.43). Time: Proceeding by plan, and reviewing (p.42). Rules and rightness: Bending rules with reasons (pp.48–49)</td>
+<td data-label="How requirements definition may be received (inference)">Requirements definition may be received as agreeing on what to make in order to reach the goal. Changes, too, may be decided by reasons and effects</td>
+</tr>
+<tr>
+<td data-label="Stage">Pluralist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: One’s own view is one interpretation too (p.59). Rules and rightness: Many supporters of radical pluralism see every hierarchy as oppression (p.59). Control and uncertainty: Working out what to treat as the problem (p.56)</td>
+<td data-label="How requirements definition may be received (inference)">Requirements definition may be received as work in which one is concerned with whose voices are included and whose voices are missing</td>
+</tr>
+<tr>
+<td data-label="Stage">Strategist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Rules and rightness: Weighing several views and bringing them together (p.66). Control and uncertainty: The limits of what can be controlled (p.64). Organizations: Choosing whom to involve (p.66)</td>
+<td data-label="How requirements definition may be received (inference)">Requirements definition may be received as finding out, together with people in different positions, what is needed. The person may handle both deciding and leaving things undecided</td>
+</tr>
+<tr>
+<td data-label="Stage">Construct-aware / Ego-aware</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Feelings: A feeling of "so what?" (p.78). Control and uncertainty: Making maps that take in the whole (pp.77–78); A not-knowing that reaches everywhere (p.76)</td>
+<td data-label="How requirements definition may be received (inference)">The person's eyes may turn to what the written requirements have made invisible. They may begin to question again from the very idea that things can be fully decided in words</td>
+</tr>
+<tr>
+<td data-label="Stage">Unitive</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: A catalyst in people’s lives (p.88). Control and uncertainty: Not attached to goals (p.88)</td>
+<td data-label="How requirements definition may be received (inference)">Requirements may be received as things placed as the form needed now, and let go of when they are no longer needed</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — about the table of How "requirements definition" is received</summary>
+
+<p>This table infers how the term "requirements definition" (<em>yōken teigi</em>) may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).</p>
+<p>Statements about how people are seen, about control and uncertainty, about how organizations are seen, and so on were used as the basis. The original source does not directly describe how the term requirements definition is received. The facet name at the head of the basis column shows which feature was used as the basis.</p>
+<p>The inference column is Claude's inference, applying the basis in the same row to requirements definition. The original source has no table of this form.</p>
+<p>The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.</p>
+</details>
+
+</div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+
+
+<ul>
+<li>In work outside information systems (events, building organizations, education and so on), what is the work that corresponds to requirements definition called?</li>
+<li>Where can wishes that cannot be fully written as requirements be taken up?</li>
+<li>When the people who decide the requirements and the people who decide the way of proceeding are separate, how does the going back and forth between the two happen?</li>
+</ul>
+</div></details><details class="sec" id="about-this-page"><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+<p>This page was made by Claude, who looked into the standards in general use and lined them up under the same items, for readers who have never studied requirements definition systematically. For the standards, only what was confirmed in the text, abstracts and tables of contents made public is written. Detailed ways of proceeding are not copied out; the sources let readers go to the official pages. In the Japanese original, the translations of English materials are by Claude; on this English page, the wording taken from Japanese materials is Claude's translation. "This page's reading" is attached to Claude's conjectures. The provisional definition is a foothold taken from where the standards overlap.</p>
+</div></details><details class="sec" id="sources"><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+<details class="acc"><summary>Sources</summary>
+
+<ul>
+<li>ISO/IEC/IEEE 29148:2018 <em>Systems and software engineering — Life cycle processes — Requirements engineering</em> (2nd edition, November 2018. <a href="https://web.archive.org/web/20261223200135/https://www.iso.org/standard/72089.html">Wayback record of ISO's page, December 23, 2026</a>). The abstract and the status of the edition were checked (on the public page).</li>
+<li>JIS X 0166:2021 『システム及びソフトウェア技術—ライフサイクルプロセス—要求エンジニアリング』 (Systems and software engineering — Life cycle processes — Requirements engineering) (the Japanese Standards Association's <a href="https://webdesk.jsa.or.jp/preview/pre_jis_x_00166_000_000_2021_j_ed10_ch.pdf">public preview</a>, in Japanese). The table of contents, foreword, introduction and scope were checked.</li>
+<li>IEEE Computer Society (2024) <em>Guide to the Software Engineering Body of Knowledge (SWEBOK Guide)</em>, Version 4.0, chapter 1, Software Requirements (<a href="https://www.swebok.org/">official page</a>. What was read is <a href="https://mycourses.aalto.fi/pluginfile.php/2367766/mod_resource/content/3/swebok-v4.pdf">the copy placed on a course page of Aalto University</a>). Checked against the text (printed pages 1-2 to 1-8 and 1-10 to 1-18).</li>
+<li>IREB (2026) <em>CPRE Foundation Level Syllabus</em>, Version 3.3.0 (<a href="https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf">official PDF</a>; <a href="https://cpre.ireb.org/en/downloads-and-resources/downloads">list of materials</a>). Checked against the text (pp. 11–12, 17–18, 20, 36–39).</li>
+<li>Glinz, M. (2025) <em>Glossary of Requirements Engineering Terminology</em>, Version 2.2.0, IREB (<a href="https://hub.ireb.org/media/pages/resources/cpre-glossary/bb302c52fe-1787039949/ireb_cpre_glossary_en_2.2.pdf">official PDF</a>). Checked against the text (the entries requirement, requirements analysis, requirements engineering and requirements specification).</li>
+<li>Baumann, L., et al. (2026) <em>RE@Agile Primer: Syllabus and study guide</em>, Version 1.5.0, IREB (<a href="https://hub.ireb.org/media/pages/resources/cpre-agile-primer-syllabus-and-study-guide/c119b41aae-1787039990/ireb_cpre_re@agileprimersyllabusandstudyguide_en_v1.5.pdf">official PDF</a>). Checked against the text (pp. 17–18, 30–31).</li>
+<li>IIBA (2021) "Requirements – Infograph" (a figure of the classification in section 2.3 of the BABOK Guide v3. <a href="https://www.iiba.org/contentassets/38e412c7b77d456297d953de5bf5ca61/requirement-types-infograph.pdf">Official PDF</a>). Checked against the text. The names of the knowledge areas were checked in <a href="https://www.iiba.org/knowledgehub/the-business-analysis-standard/">the public table of contents of IIBA KnowledgeHub</a>.</li>
+<li>Project Management Institute, <em>Requirements Management: A Practice Guide</em> (<a href="https://web.archive.org/web/20261024015140/https://www.pmi.org/standards/requirements-management">Wayback record of PMI's page, October 24, 2026</a>). The introductory text was checked.</li>
+<li>IPA/SEC (2013) 『共通フレーム 2013 の概説』 (Overview of Common Frame 2013) (<a href="https://web.archive.org/web/20260624174539/https://www.ipa.go.jp/archive/files/000027415.pdf">Wayback record</a>, in Japanese). Checked against the text (slides 5, 7, 9, 22, 32, 43, 46 and 47).</li>
+<li>IPA/SEC (2011) 『ソフトウェア開発の標準プロセス』 (Standard processes of software development) (an example of the provisions for the requirements definition process in Common Frame 2007, 2nd edition. <a href="https://web.archive.org/web/20260925110253/https://www.ipa.go.jp/archive/files/000004771.pdf">Wayback record</a>, in Japanese). Checked against the text (slides 15–16).</li>
+<li>IPA/SEC (2006) 『超上流から攻める IT 化の原理原則17ヶ条』 (17 principles for tackling the move to IT from the furthest upstream) (<a href="https://web.archive.org/web/20261116080128/https://www.ipa.go.jp/archive/publish/qv6pgp0000000xa0-att/000005109.pdf">Wayback record</a>, in Japanese). The whole booklet was checked against the text.</li>
+<li>IPA (2019) 『ユーザのための要件定義ガイド 第 2 版 要件定義を成功に導く 128 の勘どころ』 (Guide to requirements definition for users, 2nd edition: 128 key points that lead requirements definition to success) (<a href="https://web.archive.org/web/20261124083002/https://www.ipa.go.jp/archive/publish/qv6pgp0000000wrt-att/000079352.pdf">Wayback record</a>; <a href="https://www.ipa.go.jp/archive/publish/tn20191220.html">introductory page</a>, in Japanese). Checked against the text (pp. 10, 40, 63, 74–79, 82–83, 87–88, 474–475).</li>
+<li>IPA (2026) 『AI 時代の要求管理ハンドブック』 (Handbook of requirements management in the age of AI), Version 1.0.0 (<a href="https://www.ipa.go.jp/digital/kaihatsu/rqr7mi000000f5up-att/req-mgmt-hb.pdf">official PDF</a>, in Japanese). Checked against the text (the column on "Requirements" in international standards and <em>yōkyū</em> and <em>yōken</em> in the handbook; section 1.2).</li>
+<li>Digital Agency (2026) 『デジタル・ガバメント推進標準ガイドライン』 (Digital Government Standard Guidelines), DS-100, revised June 12, 2026 (<a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/54d8725e/20260715_resources_standard_guidelines_guideline_01.pdf">official PDF</a>, in Japanese). Checked against the text (Part 3, chapter 2, pp. 38–43; chapter 5, pp. 53–59; chapter 7, pp. 67–69).</li>
+<li><em>Dejitaru Daijisen</em> (Shogakukan), "<a href="https://kotobank.jp/word/%E8%A6%81%E4%BB%B6%E5%AE%9A%E7%BE%A9-2137">要件定義</a>" (requirements definition) and "<a href="https://kotobank.jp/word/%E8%A6%81%E4%BB%B6-652115">要件</a>" (requirement) (Kotobank, in Japanese). Checked against the text.</li>
+<li>The sources for how the term project design is used, and for Löwy (2019), are in "<a href="what-is-project-design-en.html#ps-prior">What Is Project Design?</a>".</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="This series"><p class="reader-trail__row"><span class="reader-trail__label">This series</span><a class="reader-trail__up" href="shelf-org-en.html">Contents: Management Studies and Finance</a><a class="reader-trail__prev" rel="prev" href="project-management-en.html">← Previous：What Is Project Management?</a><a class="reader-trail__next" rel="next" href="test-driven-development-en.html">Next：What Is Test-Driven Development? →</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="method-design-en.html">Designing How a Project Proceeds — Which Management Method to Take</a> ・
+                <a href="requirements-definition.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

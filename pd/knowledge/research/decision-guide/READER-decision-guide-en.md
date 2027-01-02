@@ -1,6 +1,6 @@
 ---
 title: "How to Make a Decision — Six Moves, from Before Deciding to After"
-status: English edition of READER-decision-guide.md, translated by Claude (2027-01-01) from the Japanese version last updated on 2027-01-01. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-decision-guide.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2027-01-01. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2027-01-01
 ---
 
@@ -19,7 +19,7 @@ date: 2027-01-01
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>First, settle oneself, notice a small wave that has risen in the mind, and separate what is one's own from what came from another person. Look at the words received and at the other person, consider what was seen in the light of values on many axes, and look at any remaining sense that something is off. After that, decide, act, and take in what comes back.</p>
-<p>What the word decision-making points to is in "<a href="decision-making.html#dm-definition">What Is Decision-Making</a>" (in Japanese).</p>
+<p>What the word decision-making points to is in "<a href="decision-making-en.html#dm-definition">What Is Decision-Making</a>", and how it connects with the word judgment is in "<a href="judgment-en.html#jd-do">What Is Judgment?</a>".</p>
 </div>
 
 ## The steps up to deciding, and after deciding
@@ -36,9 +36,9 @@ date: 2027-01-01
 
 | What to do | How to do it | To know more |
 |---|---|---|
-| Settle | [The Process of Emotional Processing: settling](emotional-processing-mine-en.html#epm-1) | The analogy of a quiet sea surface is in "[What Is Shikan](shikan.html#sk-pjdhiro)" (in Japanese) |
-| Notice | [The Process of Emotional Processing: noticing](emotional-processing-mine-en.html#epm-2) | Emotions that pass over from other people are in "[What Is Emotional Contagion](emotional-contagion-en.html)", and the signals received in "[What Is a Signal](signal-en.html)" |
-| Separate | [The Process of Emotional Processing: dividing and knowing](emotional-processing-mine-en.html#epm-3) | "[What Is Metacognition](metacognition.html)" (in Japanese) and "[What Is the Self-Other Boundary?](self-other-boundary.html)" (in Japanese) |
+| Settle | [The Process of Emotional Processing: settling](emotional-processing-mine-en.html#epm-1) | The analogy of a quiet sea surface is in "[What Is Shikan](shikan-en.html#sk-pjdhiro)" |
+| Notice | [The Process of Emotional Processing: noticing](emotional-processing-mine-en.html#epm-2) | Emotions that pass over from other people are in "[What Is Emotional Contagion?](emotional-contagion-en.html)", and the signals received in "[What Is a Signal?](signal-en.html)" |
+| Separate | [The Process of Emotional Processing: dividing and knowing](emotional-processing-mine-en.html#epm-3) | "[What Is Metacognition](metacognition-en.html)" and "[What Is the Self-Other Boundary?](self-other-boundary-en.html)" |
 
 </div>
 
@@ -54,7 +54,7 @@ Noticing and holding are separate ("[Where does the sense that something is off 
 |---|---|
 | In what setting the words were used | [Love-Driven Development: Arranging the Input](ldd-input-en.html) |
 | What state the other person's mind is in now | [People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html) |
-| What happens when things are taken in without checking | [What Is Cognitive Surrender?](cognitive-surrender.html) (in Japanese; the example is output from AI) |
+| What happens when things are taken in without checking | [What Is Cognitive Surrender?](cognitive-surrender-en.html) (the example is output from AI) |
 
 </div>
 
@@ -71,7 +71,7 @@ What can be learned about the other person's mind by matching it against stages 
 | What one wants to know | Page to read |
 |---|---|
 | How to look at value when deciding | [Love-Driven Development: Arranging the Input](ldd-input-en.html#ldd-use) |
-| The word value | [What Is Value](value-en.html) |
+| The word value | [What Is Value?](value-en.html) |
 | What can happen when only one yardstick is pursued | [The Self-Destruction of the Good](good-self-destruction-en.html#gs-target) |
 
 </div>
@@ -86,10 +86,10 @@ What can be learned about the other person's mind by matching it against stages 
 
 | What one wants to know | Page to read |
 |---|---|
-| Holding the sense that something is off as a question | [Connecting holding to particular kinds of holding: holding the sense that something is off](holding-names.html#hon-iwakan) (in Japanese) |
-| The word holding, and what supports it | [What Is Holding (*hōji*)](holding.html) (in Japanese) and [Connecting holding to particular kinds of holding: what supports it](holding-names.html#hon-support) (in Japanese) |
+| Holding the sense that something is off as a question | [Connecting holding to particular kinds of holding: holding the sense that something is off](holding-names-en.html#hon-iwakan) |
+| The word holding, and what supports it | [What Is Holding (Hōji)?](holding-en.html) and [Connecting holding to particular kinds of holding: what supports it](holding-names-en.html#hon-support) |
 | A provisional idea that sees the sense that something is off as telling how much would be thrown away if one decided now | [Seeing the Act of Deciding with a Circle and Two Axes: Provisional Idea 1](decision-circle-en.html) |
-| The example of Hamlet, who expected to win and yet took part in the fencing match with a bad feeling | [What Is Lack](lack-en.html#feeling-that-something-does-not-fit-while-unable-to-say-what) |
+| The example of Hamlet, who expected to win and yet took part in the fencing match with a bad feeling | [What Is Lack?](lack-en.html#feeling-that-something-does-not-fit-while-unable-to-say-what) |
 
 </div>
 
@@ -103,7 +103,7 @@ How long to hold it changes with the situation, and there is no right answer, as
 
 | What one wants to know | Page to read |
 |---|---|
-| The definition behind this way of putting it, and research on ways of deciding | [What Is Decision-Making](decision-making.html#dm-definition) (in Japanese) |
+| The definition behind this way of putting it, and research on ways of deciding | [What Is Decision-Making](decision-making-en.html#dm-definition) |
 | A way of deciding beforehand how much one can afford to lose | [The Fine-Grained Knowledge It Takes to Put Effectuation into Practice](psyche-effectuation-en.html#pe-loss) |
 
 </div>
@@ -118,8 +118,8 @@ How long to hold it changes with the situation, and there is no right answer, as
 
 | What one wants to know | Page to read |
 |---|---|
-| The view that what did not turn out as expected is reflected in later decisions | [Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development-when) |
-| The flow back from carrying out to design and to analysis of the current state | [The Flow of Project Design](design-flow.html) (in Japanese) |
+| The view that what did not turn out as expected is reflected in later decisions | [Love-Driven Development: Connecting the Word “Development” to This Theory](ldd-development-en.html#ldd-development-when) |
+| The flow back from carrying out to design and to analysis of the current state | [The Flow of Project Design](design-flow-en.html) |
 | That a failure looks different while one is in it and when one looks back on it | [The Direction of Time](no-road-ahead-en.html#nr-fail) |
 
 </div>
@@ -130,7 +130,7 @@ One reviews when a wave rises again at what has come back, or when a sense that 
 
 <!--OPEN-->
 
-<a id="dg-others"></a>The six moves are written in the form they take when one person decides alone. When several people decide, similar things happen between them as well. That tension can arise among the people taking part as they work on a problem is in "[What Is a Meeting?](meeting-en.html#mt-link)", and talking with people one by one before the occasion for deciding is in "[What Is *Nemawashi*?](nemawashi-en.html)".
+<a id="dg-others"></a>The six moves are written in the form they take when one person decides alone. When several people decide, similar things happen between them as well. That tension can arise among the people taking part as they work on a problem is in "[What Is a Meeting?](meeting-en.html#mt-link)", and talking with people one by one before the occasion for deciding is in "[What Is Nemawashi?](nemawashi-en.html)".
 
 🚧 Under construction (how the six moves change when several people decide)
 

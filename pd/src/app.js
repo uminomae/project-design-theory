@@ -62,21 +62,26 @@ const i18n = createI18n({
     translations: TRANSLATIONS,
     onLanguageChange: async (lang) => {
         speakHomeWords(lang);
+        renderMenu(lang);
         if (modalRouter) {
             await modalRouter.handleLanguageChange(lang);
         }
     },
 });
 
-renderSiteMenu({
-    menuElement: dom.menuElement,
-    items: MENU_ITEMS,
-    siteRoot: new URL('./', location.href).pathname,
-    knowledgeEntries: KNOWLEDGE_ENTRIES,
-    translate: i18n.translate,
-    lang: i18n.getCurrentLang(),
-});
-i18n.applyTranslations(dom.menuElement, i18n.getCurrentLang());
+// 言語を替えると行き先も変わる（hrefEn）ので、替えるたびに描き直す
+function renderMenu(lang) {
+    renderSiteMenu({
+        menuElement: dom.menuElement,
+        items: MENU_ITEMS,
+        siteRoot: new URL('./', location.href).pathname,
+        knowledgeEntries: KNOWLEDGE_ENTRIES,
+        translate: i18n.translate,
+        lang,
+    });
+    i18n.applyTranslations(dom.menuElement, lang);
+}
+renderMenu(i18n.getCurrentLang());
 
 // 棚（モジュールの木）が 10 件を超えたら、残りを「その他（N 件）」のモーダルへ
 const shelfOverflow = shelfMoreModal

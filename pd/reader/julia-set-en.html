@@ -51,7 +51,7 @@
     <meta name="twitter:title" content="What Is the Julia Set?">
     <meta property="og:locale" content="en_US">
     <meta property="article:published_time" content="2026-12-29">
-    <meta property="article:modified_time" content="2026-12-30">
+    <meta property="article:modified_time" content="2027-01-01">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "Julia set", "url": "https://uminomae.github.io/project-design-theory/reader/julia-set-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Concept pages of Project Design Theory", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "en",
           "datePublished": "2026-12-29",
-          "dateModified": "2026-12-30",
+          "dateModified": "2027-01-01",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "Julia set"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
@@ -101,11 +101,11 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-30<br>
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
                 Last review: ChatGPT (GPT-6.2 Sol), 2026-12-30, of this English version <a href="https://github.com/uminomae/project-design-theory/blob/d51e29264ba3f7ba0370f6ac38d4a7ec502944d3/pd/knowledge/research/julia-set/READER-julia-set-en.md">ver. d51e29264</a>. There have been updates since.<br>
                 Status: 🚧 <b>Under construction</b>.<br>
                 Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/julia-set/READER-julia-set-en.md">the English manuscript on GitHub</a><br>
-                Note: This page is still half-finished. The defining sentences are provisional. Some of the fine points hidden in its shadow, and how it may be received at each stage, are under construction. <b>Translated by Claude on 2026-12-29 from the Japanese version last updated on 2026-12-29.</b> The original is <a href="julia-set.html" hreflang="ja" lang="ja">in Japanese</a>.
+                Note: This page is still half-finished. The defining sentences are provisional. Some of the fine points hidden in its shadow, and how it may be received at each stage, are under construction. <b>Translated by Claude on 2026-12-29 and brought up to date on 2027-01-01, from the Japanese version last updated on 2026-12-30.</b> The original is <a href="julia-set.html" hreflang="ja" lang="ja">in Japanese</a>.
             </div>
             <header class="reader-hero">
                 <h1>What Is the Julia Set?</h1>
@@ -167,12 +167,14 @@
 
 <p><a id="js-definition"></a>This page provisionally places the Julia set as follows. The defining sentences are a proposal that Claude put together from chapters 3 and 17 of Milnor's lecture notes.</p>
 <p><strong>The Julia set is the set of points around which, however closely one looks, the behavior is wild when a formula is iterated. If the formula is a polynomial of degree 2 or more, such as <code>z → z² + c</code>, it is the boundary of the set of points that do not go off to infinity under iteration (the filled Julia set).</strong></p>
-<p>The exact definition in the lecture notes uses the term normal family. A family of mappings is normal if, from every infinite sequence of mappings in it, one can pick out a subsequence that converges (locally uniformly) to a limit. If the sequence of iterated mappings forms a normal family around a point, that point belongs to the Fatou set. If it does not, the point belongs to the Julia set (p.3-1). The lecture notes, prefacing it with "Roughly speaking", put this in other words: whether the behavior around the point is tame or wild (p.3-1). The word wild on this page is taken from there; the Japanese original uses Claude's translation of it.</p>
+<p>The exact definition in the lecture notes uses the term normal family. A family of mappings is normal if, from every infinite sequence of mappings in it, one can pick out a subsequence that converges (locally uniformly) to a limit. If the sequence of iterated mappings forms a normal family around a point, that point belongs to the Fatou set. If it does not, the point belongs to the Julia set (p.3-1).</p>
+<p>The lecture notes, prefacing it with "Roughly speaking", put this in other words: whether the behavior around the point is tame or wild (p.3-1). The word wild on this page is taken from there; the Japanese original uses Claude's translation of it.</p>
 </div></details><details class="sec" id="how-has-the-julia-set-been-described-until-now" open><summary><h2 class="sec-h2">How has the Julia set been described until now?</h2></summary><div class="secbody">
 
 
 <p><a id="js-sayings"></a>This chapter looks at how the Julia set has been described through examples, figures, and the plane for choosing <code>c</code>. The simplest example is when <code>c</code> is 0, that is, the formula that only squares. Points inside the circle of radius 1 approach 0 under iteration. Points outside it go off to infinity. The circle of radius 1 between them is the Julia set (Milnor's lecture notes, p.3-1).</p>
-<p>When the formula changes, the shape changes. Figure 1 of the lecture notes lines up a single closed curve, scattered dust, and a branching, tree-like shape (pp.3-2–3-3). In a Julia set, the shape around a point that is not a critical point corresponds, by a way of mapping that preserves angles (a conformal mapping), to the shape around the point it is sent to by the formula. The lecture notes call this self-similarity (p.3-4).</p>
+<p>When the formula changes, the shape changes. Figure 1 of the lecture notes lines up a single closed curve, scattered dust, and a branching, tree-like shape (pp.3-2–3-3).</p>
+<p>In a Julia set, the shape around a point that is not a critical point corresponds, by a way of mapping that preserves angles (a conformal mapping), to the shape around the point it is sent to by the formula. The lecture notes call this self-similarity (p.3-4).</p>
 <p>The set on the plane for choosing <code>c</code> (the parameter plane) is the Mandelbrot set. A Julia set is a shape on the plane of <code>z</code>, and the Mandelbrot set is a shape on the plane of <code>c</code>. The Mandelbrot set is the set of <code>c</code> for which the filled Julia set contains 0, and this is the same as the set of <code>c</code> for which the filled Julia set is in one connected piece (Appendix F, p.F-1).</p>
 <p>That the shape of the Mandelbrot set also appears in the parameter planes of other formulas is taken up in videos for a general audience too. It is in the chapter "Hidden Mandelbrot" (from 16:25) of the following video.</p>
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/LqbZpur38nw?start=985" title="Video: Beyond the Mandelbrot set, an intro to holomorphic dynamics (3Blue1Brown, YouTube)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Video: “<a href="https://www.youtube.com/watch?v=LqbZpur38nw&t=985s">Beyond the Mandelbrot set, an intro to holomorphic dynamics</a>” (3Blue1Brown, YouTube)</figcaption></figure>
@@ -180,7 +182,8 @@
 </div></details><details class="sec" id="where-did-the-name-julia-set-come-from" open><summary><h2 class="sec-h2">Where did the name Julia set come from?</h2></summary><div class="secbody">
 
 
-<p><a id="js-origin"></a>The name comes from the mathematician Gaston Julia. Except for one very simple case studied by Cayley, nothing was known about how the iteration of formulas behaves over the whole plane until 1906, when Pierre Fatou showed a startling example. After the First World War, Fatou and Julia studied it in depth. The lecture notes write that the most fundamental contributions were those of Fatou himself. Julia received the grand prize of the Paris Academy of Sciences in 1918 for this work (Milnor's lecture notes, p.3-1).</p>
+<p><a id="js-origin"></a>The name comes from the mathematician Gaston Julia. Except for one very simple case studied by Cayley, nothing was known about how the iteration of formulas behaves over the whole plane until 1906, when Pierre Fatou showed a startling example. After the First World War, Fatou and Julia studied it in depth.</p>
+<p>The lecture notes write that the most fundamental contributions were those of Fatou himself. Julia received the grand prize of the Paris Academy of Sciences in 1918 for this work (Milnor's lecture notes, p.3-1).</p>
 <p>The lecture notes write that the choice of which of the two sets to name after Julia and which after Fatou is rather arbitrary. The name Julia set is firmly established, but the Fatou set is also called by other names, such as the stable set (p.3-1).</p>
 <p>The name Mandelbrot set was given by Douady and Hubbard in their work of 1982 (Appendix F, p.F-1).</p>
 </div></details><details class="sec" id="why-was-the-term-julia-set-needed" open><summary><h2 class="sec-h2">Why was the term Julia set needed?</h2></summary><div class="secbody">
@@ -188,7 +191,8 @@
 
 <p><a id="js-why"></a>How the iteration of a formula behaves near a point that does not move (a fixed point) was already well studied by the end of the 19th century. How it behaves over the whole plane, however, was hardly known at all (Milnor's lecture notes, p.3-1).</p>
 <p>In Fatou's example of 1906, almost every point approaches 0 under iteration, and yet the exceptional points formed a Cantor set and stayed away from 0. The lecture notes write that this example aroused great interest (p.3-1).</p>
-<p>After the First World War, Fatou and Julia studied this behavior of the whole in depth (p.3-1). After giving this history, the lecture notes define things by dividing the points of the plane (the Riemann sphere, with the point at infinity added) into two kinds, points where the behavior is tame and points where it is wild (p.3-1). With a name for the set of wild points, it may be that the whole of the iteration can be studied as the shape of that set. In the case of polynomials, the set of wild points corresponds to the boundary of the set of points that do not go off to infinity under iteration.</p>
+<p>After the First World War, Fatou and Julia studied this behavior of the whole in depth (p.3-1). After giving this history, the lecture notes define things by dividing the points of the plane (the Riemann sphere, with the point at infinity added) into two kinds, points where the behavior is tame and points where it is wild (p.3-1).</p>
+<p>With a name for the set of wild points, it may be that the whole of the iteration can be studied as the shape of that set. In the case of polynomials, the set of wild points corresponds to the boundary of the set of points that do not go off to infinity under iteration.</p>
 <details class="acc"><summary>Note — on the reason for the name</summary>
 
 <p>That having a name may make it possible to study the whole of the iteration as a shape is Claude's own view. The lecture notes do not write why the name was given.</p>
@@ -206,7 +210,13 @@
 <li><strong>Small copies are scattered over the places where the behavior changes suddenly.</strong> In a family that lines up fractional formulas (rational functions) by one number, places such as those where, however closely one looks, the number of attracting periodic orbits does not become constant are called the bifurcation locus (McMullen, p.1). The bifurcation locus, unless it is empty, contains copies of the boundary of the Mandelbrot set of some degree d (the one for the formula that adds <code>c</code> to the d-th power of <code>z</code>), copies whose distortion can be made as small as one likes (Theorems 1.1 and 4.3). However close to whichever point of the bifurcation locus one looks, there are small copies (Corollary 1.2). The bifurcation locus does not contain a single open disc of the plane. Even so, unless it is empty, the degree to which it spreads (its Hausdorff dimension) is 2, the same as the plane (p.1; Corollary 1.6). Inside the Mandelbrot set itself, too, small grains resembling the main body are scattered (Douady and Hubbard, p.289).</li>
 <li><strong>A Julia set also appears at the border in a model of phase transitions.</strong> There is a model called the Potts model on a hierarchical lattice, in which grains are placed on a special lattice. Each grain takes one of q states (Peitgen and Richter, p.112). When this lattice is looked at again one level more coarsely, the number <code>x</code>, which corresponds to temperature, changes to its next value by a fractional formula (p.115). <code>x</code> is considered with its range widened to the complex numbers (p.114). This one step of looking at the lattice again is the two-to-one formula <code>((x + q − 1)/(x − 1))²</code> iterated twice (p.124; that it is two-to-one can be confirmed by calculation). When the step of looking at the lattice again is iterated, some values approach 1 and some approach ∞. 1 is the point that corresponds to the hot phase, and ∞ the point that corresponds to the cold phase (p.124). The boundary shared by the two regions is the Julia set (p.116). That the two regions correspond directly to the two phases is written as a conjecture (p.116). When q is 4, this boundary is a single closed curve, and it crosses the axis of positive real numbers at exactly one point, which is the point of the phase transition (p.129). In the parameter plane where q is moved as a complex number, shapes that look like copies of the Mandelbrot set can also be seen, but that they are copies is written as a conjecture (p.120 and p.124). The way the lattice is made is far from real materials, and Peitgen and Richter themselves caution that its meaning as physics is doubtful (p.111 and p.112). The connection between this model and Julia sets was shown in a paper by Derrida, De Seze and Itzykson (1983). The three derived that the set of (complex) values of <code>x</code> that make a formula called the partition function 0 becomes this Julia set in the limit where the lattice is made infinitely large (Derrida et al., p.562 and p.563). Peitgen and Richter place the same thing as a conjecture, and make it a question for which q it holds (p.116 and p.117). Derrida et al. also write that, on ordinary lattices, it is quite possible that this shape does not remain (p.560).</li>
 </ul>
-<p>There are four limits to the fourth and fifth points. First, the copies are not congruent but distorted. The degree d of McMullen's copies is not necessarily 2; in a generic family, d is 2 (McMullen, Corollary 4.4). Second, McMullen's theorem is about families of fractional formulas lined up holomorphically over the unit disc, and if the bifurcation locus is empty there are no copies. In algebraic families, bifurcation occurs except in trivial families and a very limited set of exceptional families (Theorems 1.1 and 1.9, Corollary 1.10). Third, even in a family that lines up mappings that behave like quadratic polynomials, there are cases where the set on the parameter plane (the parameters for which the filled Julia set is in one connected piece) is empty, and cases where it takes a shape that covers the Mandelbrot set many times over. When that set is compact, it becomes a single copy (homeomorphic) when the degree with respect to the parameter is 1 (Douady and Hubbard, p.328). Fourth, Douady and Hubbard write that this way of appearing is very general, and then say that copies appear "often" (p.292).</p>
+<p>There are four limits to the fourth and fifth points.</p>
+<ul>
+<li>First, the copies are not congruent but distorted. The degree d of McMullen's copies is not necessarily 2; in a generic family, d is 2 (McMullen, Corollary 4.4).</li>
+<li>Second, McMullen's theorem is about families of fractional formulas lined up holomorphically over the unit disc, and if the bifurcation locus is empty there are no copies. In algebraic families, bifurcation occurs except in trivial families and a very limited set of exceptional families (Theorems 1.1 and 1.9, Corollary 1.10).</li>
+<li>Third, even in a family that lines up mappings that behave like quadratic polynomials, there are cases where the set on the parameter plane (the parameters for which the filled Julia set is in one connected piece) is empty, and cases where it takes a shape that covers the Mandelbrot set many times over. When that set is compact, it becomes a single copy (homeomorphic) when the degree with respect to the parameter is 1 (Douady and Hubbard, p.328).</li>
+<li>Fourth, Douady and Hubbard write that this way of appearing is very general, and then say that copies appear "often" (p.292).</li>
+</ul>
 <details class="acc"><summary>More — why copies appear in the parameter plane of Newton's method</summary>
 
 <p>The example of Douady and Hubbard is the cubic <code>(z − 1)(z + 1/2 + λ)(z + 1/2 − λ)</code>. Its roots are looked for by Newton's method, starting from 0. When each λ is colored by which root the calculation converges to, and the λ for which it converges to no root are painted white, a shape that closely resembles the Mandelbrot set appears in white in the region enlarged in Figure 4 (p.289 and p.292). That the λ belonging to the copy are painted white is confirmed on p.337.</p>
@@ -231,21 +241,84 @@
 <p><a id="js-in-site"></a>This site draws on the Julia set in the following places.</p>
 <ul>
 <li><a href="julia-potential-en.html">The Entrepreneur's Recurrence Relation, and Julia Sets</a>: a page that reads an entrepreneur's path in terms of the iteration of the formula <code>z → z² + c</code></li>
-<li><a href="julia-potential-hs.html">An entrepreneur's path and the Julia set formula</a> (in Japanese): the same reading, put into a form that can be read with high school mathematics</li>
-<li><a href="complex-plane.html">Contents: The Complex Plane</a> (in Japanese): it places the Julia set third among seventeen mathematical topics that involve complex numbers</li>
+<li><a href="julia-potential-hs-en.html">An entrepreneur's path and the Julia set formula</a>: the same reading, put into a form that can be read with high school mathematics</li>
+<li><a href="complex-plane-en.html">Contents: The Complex Plane</a>: it places the Julia set third among seventeen mathematical topics that involve complex numbers</li>
 <li><a href="creation-framework-en.html">Current State Analysis Framework for Creation</a>: as one of the analogies, it is applied to the five words</li>
 </ul>
 </div></details><details class="sec" id="how-might-it-be-received-depending-on-the-stage-of-development" open><summary><h2 class="sec-h2">How might it be received, depending on the stage of development?</h2></summary><div class="secbody">
 
 
-<p>🚧 Under construction</p>
+<p>It can be inferred that the term Julia set may be received in different directions depending on the stage of development of the mind. The same phrase, "It is like a Julia set", can sound like words meant to confuse, like a mathematical term that should be used correctly, or like a metaphor for seeing where things divide. The table below pairs, stage by stage, the statements of the original source with an inference from them.</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis (Cook-Greuter) (short headings and pages)</th>
+<th>How the Julia set may be received (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">Self-protective</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: The more one is known, the more one is taken advantage of (p.26). Anxiety and fear: Being dominated, manipulated, deceived (p.27)</td>
+<td data-label="How the Julia set may be received (inference)">When a difficult mathematical term is brought out, it may be received as an attempt to talk one into something</td>
+</tr>
+<tr>
+<td data-label="Stage">Conformist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Rules and rightness: Not making waves (p.31); Judging by clothes and ways of speaking (p.32). Anxiety and fear: Having no place in the group, or being driven out (p.34)</td>
+<td data-label="How the Julia set may be received (inference)">The Julia set may be received as a topic only for people who understand it. It may be hard to say that one does not understand</td>
+</tr>
+<tr>
+<td data-label="Stage">Expert</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Rules and rightness: Doing things right; Standing out by expert knowledge (p.37). Organizations: Attention goes to detail (p.37)</td>
+<td data-label="How the Julia set may be received (inference)">The Julia set may be received as a term that should be used according to its definition. When it is used as a metaphor for the mind or creation, it may look like an error</td>
+</tr>
+<tr>
+<td data-label="Stage">Achiever</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Feelings: Rewarded by good results (p.45). Control and uncertainty: Control through knowledge, measurement and prediction (p.50); A high estimate of what can be controlled (p.48)</td>
+<td data-label="How the Julia set may be received (inference)">The point that a shape comes out of a fixed formula may be received as a clue to seeing ahead. The person may ask what it can be used for</td>
+</tr>
+<tr>
+<td data-label="Stage">Pluralist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: Difference itself at the center of concern (p.59). Time: The future cannot really be known (p.61)</td>
+<td data-label="How the Julia set may be received (inference)">The point that a small difference at the start changes where things go may be received as overlapping with the differences in people's paths</td>
+</tr>
+<tr>
+<td data-label="Stage">Strategist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Control and uncertainty: The limits of what can be controlled (p.64); Holding paradoxes and questions that cannot be solved (p.71)</td>
+<td data-label="How the Julia set may be received (inference)">That a shape which cannot be fully foreseen comes out of a single rule may be received as a clue for thinking about the limits of control</td>
+</tr>
+<tr>
+<td data-label="Stage">Construct-aware / Ego-aware</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: Watching thoughts and feelings come and go (p.82). Control and uncertainty: Making maps that take in the whole (pp.77–78). Anxiety and fear: The futility of describing things with maps (p.78)</td>
+<td data-label="How the Julia set may be received (inference)">The self that is drawn to the beauty of the shape, and the limits of what can be drawn with a formula, may be seen together</td>
+</tr>
+<tr>
+<td data-label="Stage">Unitive</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Feelings: A drop in the pool of life’s workings (p.88). Time: Seeing a world in a grain of sand (p.87)</td>
+<td data-label="How the Julia set may be received (inference)">That a shape like the whole appears in a part may be received as overlapping with seeing a world in a grain of sand</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — about the table of How "Julia set" is received</summary>
+
+<p>This table infers how the term "the Julia set" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).</p>
+<p>The basis uses statements about frames for seeing, control and uncertainty, how emotions are handled, and so on. The original source does not directly describe how the term the Julia set is received. The facet name at the head of the basis column shows which feature was used as the basis.</p>
+<p>The inference column is Claude's inference, applying the basis in the same row to the Julia set. The original source has no table of this form.</p>
+<p>The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.</p>
+</details>
+
 </div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
 
 
 <ul>
 <li>In the parameter plane of what kind of family does a single copy of the Mandelbrot set appear? The original source writes "often", but how wide is that?</li>
 </ul>
-</div></details><details class="sec" id="how-this-page-was-made"><summary><h2 class="sec-h2">How this page was made</h2></summary><div class="secbody">
+</div></details><details class="sec" id="about-this-page"><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
 <p>Claude read and checked, in the text itself, chapter 3, chapter 17 and Appendix F of J. Milnor's lecture notes "Dynamics in One Complex Variable" (v1 on arXiv); the introduction, chapter 1, chapter 4 and section 1 of chapter 6 of the paper by A. Douady and J. H. Hubbard (1985); chapters 1 and 4 of the paper by C. T. McMullen (2000); the text of the paper by B. Derrida, L. De Seze and C. Itzykson (1983); and the relevant pages of the survey by H.-O. Peitgen and P. H. Richter (1985). The page numbers for McMullen are those of the preprint on the author's site. The title and chapters of the video were checked against the video's information on YouTube. The content of the video is not used as a source for the text of this page. How the Julia set is used within this site was compiled by Claude from the public pages. The defining sentences are Claude's proposal and are waiting for pjdhiro's judgment.</p>
 </div></details><details class="sec" id="sources"><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
 <details class="acc"><summary>Sources</summary>
@@ -261,9 +334,10 @@
 </details>
 </div></details>
             </article>
+            <nav class="reader-trail" aria-label="This series"><p class="reader-trail__row"><span class="reader-trail__label">This series</span><a class="reader-trail__up" href="shelf-number-en.html">Contents: Numbers and Rotation</a><a class="reader-trail__prev" rel="prev" href="man-en.html">← Previous：Connecting Math Functions to the Style of Man Pages</a><a class="reader-trail__next" rel="next" href="orthogonal-axis-tools-en.html">Next：What Is an Orthogonal Axis? →</a></p></nav>
             <footer class="reader-footer">
                 <a href="../index.html?lang=en">Project Design Theory</a> ・
-                <a href="site-architecture.html" hreflang="ja">Contents: Types of Pages (in Japanese)</a> ・
+                <a href="site-architecture-en.html">Contents: Types of Pages</a> ・
                 <a href="julia-set.html" hreflang="ja" lang="ja">日本語版</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>

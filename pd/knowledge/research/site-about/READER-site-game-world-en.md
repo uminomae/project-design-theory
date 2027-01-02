@@ -1,6 +1,6 @@
 ---
 title: "Connecting This Site to a Game World Model"
-status: English edition of READER-site-game-world.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-site-game-world.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -25,7 +25,9 @@ date: 2026-12-29
 
 <!--OPEN-->
 
-pjdhiro also reads this repository as a game world model. The name is pjdhiro's; the explanation and the dictionary below are Claude's reading. The repository is read as the reference materials of a world, with which someone born without memory of a previous world feels their way toward knowing how this world works. The subject matter of the site (such as the signal processing of the mind and the emotions) corresponds to the laws of physics and the status specs of that world. This analogy looks from the side of a person who lives in the world and reads its specs. It does not go as far as saying how the pages are made or where they are placed (the figures of "[Connecting This Site to the C4 Model](site-c4-en.html)" and "[Connecting This Site to UML](site-uml-en.html)").
+pjdhiro also reads this repository as a game world model. The name is pjdhiro's; the explanation and the dictionary below are Claude's reading. The repository is read as the reference materials of a world, with which someone born without memory of a previous world feels their way toward knowing how this world works. The subject matter of the site (such as the signal processing of the mind and the emotions) corresponds to the laws of physics and the status specs of that world.
+
+This analogy looks from the side of a person who lives in the world and reads its specs. It does not go as far as saying how the pages are made or where they are placed (the figures of "[Connecting This Site to the C4 Model](site-c4-en.html)" and "[Connecting This Site to UML](site-uml-en.html)").
 
 <details id="sa-i-gw" data-peek hidden><summary>How to read the game world model figure</summary>
 

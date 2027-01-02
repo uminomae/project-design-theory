@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 psychological-well-being-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <title>心理的ウェルビーイングとは | Project Design</title>
     <meta name="robots" content="noindex">
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/psychological-well-being.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/psychological-well-being.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/psychological-well-being-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="心理学者のリフが、自己実現・十分に機能する人・個性化・成熟・生涯の発達・心の健康を論じた理論の重なりから取り出した、心理的ウェルビーイングの六つの面（自己受容・他者とのよい関係・自律・環境を扱う力・人生の目的・人としての成長）を、原典の本文で確かめて解説する独立ページ（工事中）。それまでの幸福の測り方に何が抜けていたか、自己受容の定義、六つに分かれるかの確かめと批判（スプリンガーとハウザー）。">
     <meta property="og:title" content="心理的ウェルビーイングとは">
@@ -87,6 +90,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="psychological-well-being.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="psychological-well-being-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

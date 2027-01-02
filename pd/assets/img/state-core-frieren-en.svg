@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="img" aria-label="State transitions in Frieren's mind (on the scale of years). About 50 years from the end of the journey: As usual; Himmel's funeral: Shaken; From the journey to Heiter's house through the years she spends there: Holding; Journeying with Fern: As usual. From accepting Heiter's interpretation until setting out on her journey: the arrow for Changing. The values are the same as in the table below."><rect width="1280" height="720" fill="#ffffff"/><defs><marker id="cff334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="cff2e3a6e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="23" markerHeight="23" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e3a6e"/></marker><marker id="cffa04a2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="21" markerHeight="21" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a04a2a"/></marker></defs><rect x="16" y="506" width="1248" height="205" rx="10" fill="#f8fafc" stroke="#c3ccd8" stroke-width="1.5"/>
+<rect x="782" y="506" width="250" height="205" fill="#fbf1ec"/>
+<path d="M16,527 H1264" stroke="#c3ccd8"/>
+<path d="M16,548 H1264" stroke="#c3ccd8"/>
+<path d="M16,585 H1264" stroke="#c3ccd8"/>
+<path d="M16,622 H1264" stroke="#c3ccd8"/>
+<path d="M16,659 H1264" stroke="#c3ccd8"/>
+<rect x="46" y="94" width="560" height="144" rx="10" fill="#f8fafc" stroke="#c3ccd8" stroke-width="1.5"/>
+<path d="M66,123 L122,111" fill="none" stroke="#2e3a6e" stroke-width="8" marker-end="url(#cff2e3a6e)"/>
+<text x="138" y="124" font-size="17" fill="#2e3a6e" text-anchor="start" font-weight="700">Doing</text>
+<text x="262" y="124" font-size="15.5" fill="#0f172a" text-anchor="start">Acting on the environment toward the goal</text>
+<path d="M66,144 Q104,136 118,159" fill="none" stroke="#a04a2a" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#cffa04a2a)"/>
+<text x="138" y="156" font-size="17" fill="#a04a2a" text-anchor="start" font-weight="700">Falling</text>
+<text x="262" y="156" font-size="15.5" fill="#0f172a" text-anchor="start">Not chosen; it has happened once noticed</text>
+<path d="M66,176 Q104,168 118,191" fill="none" stroke="#a04a2a" stroke-width="8" stroke-dasharray="14 7" marker-end="url(#cffa04a2a)"/>
+<text x="138" y="188" font-size="17" fill="#a04a2a" text-anchor="start" font-weight="700">Changing</text>
+<text x="262" y="188" font-size="15.5" fill="#0f172a" text-anchor="start">The kind of Falling where the grip loosens</text>
+<circle cx="94" cy="214" r="14" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/>
+<text x="138" y="220" font-size="17" fill="#0f172a" text-anchor="start" font-weight="700">State</text>
+<text x="262" y="220" font-size="15.5" fill="#0f172a" text-anchor="start">Name given to a combination of five properties</text>
+<path d="M158,384 L264,368" fill="none" stroke="#2e3a6e" stroke-width="8" marker-end="url(#cff2e3a6e)"/>
+<path d="M268,368 Q336,342 347,387" fill="none" stroke="#a04a2a" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#cffa04a2a)"/>
+<path d="M419,404 L510,367" fill="none" stroke="#2e3a6e" stroke-width="8" marker-end="url(#cff2e3a6e)"/>
+<path d="M514,367 Q598,341 627,367" fill="none" stroke="#a04a2a" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#cffa04a2a)"/>
+<path d="M696,379 L811,312" fill="none" stroke="#2e3a6e" stroke-width="8" marker-end="url(#cff2e3a6e)"/>
+<path d="M815,312 Q961,286 1052,339" fill="none" stroke="#a04a2a" stroke-width="8" stroke-dasharray="14 7" marker-end="url(#cffa04a2a)"/>
+<path d="M1101,333 L1127,270" fill="none" stroke="#2e3a6e" stroke-width="8" marker-end="url(#cff2e3a6e)"/>
+<path d="M28,82 H1163" stroke="#334155" stroke-width="1.2" stroke-dasharray="2 6"/>
+<path d="M28,390 V85" stroke="#334155" stroke-width="2.5" marker-start="url(#cff334155)" marker-end="url(#cff334155)"/>
+<path d="M1205,190 V127" fill="none" stroke="#a04a2a" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#cffa04a2a)"/>
+<circle cx="116" cy="390" r="42" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/>
+<text x="116" y="387" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">As</text>
+<text x="116" y="405" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">usual</text>
+<circle cx="380" cy="420" r="42" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/>
+<text x="380" y="426" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">Shaken</text>
+<circle cx="660" cy="400" r="42" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/>
+<text x="660" y="406" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">Holding</text>
+<circle cx="1085" cy="372" r="42" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/>
+<text x="1085" y="369" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">As</text>
+<text x="1085" y="387" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">usual</text>
+<circle cx="1205" cy="226" r="34" fill="#ffffff" stroke="#334155" stroke-width="3.5" stroke-dasharray="6 5"/>
+<text x="1205" y="232" font-size="17" fill="#334155" text-anchor="middle" font-weight="700">Blank</text>
+<circle cx="1205" cy="82" r="42" fill="#ffffff" stroke="#0f172a" stroke-width="3.5"/>
+<text x="1205" y="70" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">Get to</text>
+<text x="1205" y="88" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">know</text>
+<text x="1205" y="106" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">humans</text>
+<text x="136" y="453" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Current state (As-Is)</text>
+<text x="136" y="472" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">From the end of the journey</text>
+<text x="136" y="491" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">About 50 years</text>
+<text x="248" y="310" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Doing</text>
+<text x="248" y="331" font-size="18" fill="#2e3a6e" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Seeing him off</text>
+<text x="248" y="352" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">At the funeral</text>
+<text x="272" y="262" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Falling</text>
+<text x="272" y="283" font-size="18" fill="#a04a2a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Being shaken</text>
+<text x="272" y="304" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Tears come at the parting</text>
+<text x="380" y="483" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Himmel's funeral</text>
+<text x="494" y="309" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Doing</text>
+<text x="494" y="330" font-size="18" fill="#2e3a6e" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Setting out on a journey</text>
+<text x="494" y="351" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">To get to know humans</text>
+<text x="510" y="271" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Falling</text>
+<text x="510" y="292" font-size="18" fill="#a04a2a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Being able to go on holding</text>
+<text x="510" y="313" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">The Himmel she has internalized helps</text>
+<text x="660" y="463" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">From the journey to Heiter's house</text>
+<text x="660" y="482" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Through the years there</text>
+<text x="795" y="220" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Doing</text>
+<text x="795" y="241" font-size="18" fill="#2e3a6e" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Asking why</text>
+<text x="795" y="262" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Why did he save Fern?</text>
+<text x="825" y="222" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Changing</text>
+<text x="825" y="243" font-size="18" fill="#a04a2a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">The grip loosens</text>
+<text x="825" y="264" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Accepts Heiter's interpretation</text>
+<text x="825" y="285" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Prepares herself, waits, sees him off</text>
+<text x="1085" y="435" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Journeying with Fern</text>
+<text x="1151" y="322" font-size="15" fill="#2e3a6e" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Doing</text>
+<text x="1151" y="343" font-size="18" fill="#2e3a6e" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Journeying</text>
+<text x="1151" y="364" font-size="15" fill="#2e3a6e" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">With her pupil</text>
+<text x="104" y="522" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">As usual</text>
+<text x="300" y="522" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Shaken</text>
+<text x="530" y="522" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Holding</text>
+<text x="790" y="522" font-size="14" fill="#a04a2a" text-anchor="start" font-weight="700">→ Changing</text>
+<text x="1040" y="522" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">As usual</text>
+<text x="26" y="542" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Fear</text>
+<text x="104" y="543" font-size="14" fill="#334155" text-anchor="start">Candidate: being unable to protect her sad self (the same throughout)</text>
+<text x="26" y="572" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Grip</text>
+<text x="104" y="564" font-size="13" fill="#334155" text-anchor="start">Medium. She does not get</text>
+<text x="104" y="578" font-size="13" fill="#334155" text-anchor="start">deeply involved</text>
+<text x="300" y="571" font-size="13" fill="#334155" text-anchor="start">Medium</text>
+<text x="530" y="571" font-size="13" fill="#334155" text-anchor="start">Starts to loosen from medium</text>
+<text x="790" y="571" font-size="13" fill="#334155" text-anchor="start">From medium to loose</text>
+<text x="1040" y="571" font-size="13" fill="#334155" text-anchor="start">Loose</text>
+<text x="26" y="608" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Tolerance</text>
+<text x="104" y="608" font-size="13" fill="#334155" text-anchor="start">Enough</text>
+<text x="300" y="608" font-size="13" fill="#334155" text-anchor="start">Only just enough</text>
+<text x="530" y="600" font-size="13" fill="#334155" text-anchor="start">Enough. The Himmel she has</text>
+<text x="530" y="616" font-size="13" fill="#334155" text-anchor="start">internalized helps</text>
+<text x="790" y="600" font-size="13" fill="#334155" text-anchor="start">Increasing. She connects with the</text>
+<text x="790" y="616" font-size="13" fill="#334155" text-anchor="start">Himmel she has internalized</text>
+<text x="1040" y="608" font-size="13" fill="#334155" text-anchor="start">Enough</text>
+<text x="26" y="646" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Pressure</text>
+<text x="104" y="645" font-size="13" fill="#334155" text-anchor="start">Small</text>
+<text x="300" y="638" font-size="13" fill="#334155" text-anchor="start">Parting. Presses close to the limit</text>
+<text x="300" y="652" font-size="13" fill="#334155" text-anchor="start">of tolerance</text>
+<text x="530" y="638" font-size="13" fill="#334155" text-anchor="start">She still cannot see him. Has not gone</text>
+<text x="530" y="652" font-size="13" fill="#334155" text-anchor="start">beyond tolerance</text>
+<text x="790" y="638" font-size="13" fill="#334155" text-anchor="start">Heiter has little time left to live. Then</text>
+<text x="790" y="652" font-size="13" fill="#334155" text-anchor="start">comes the parting</text>
+<text x="1040" y="645" font-size="13" fill="#334155" text-anchor="start">Small</text>
+<text x="26" y="690" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Support</text>
+<text x="104" y="682" font-size="13" fill="#334155" text-anchor="start">She has companions but</text>
+<text x="104" y="697" font-size="13" fill="#334155" text-anchor="start">makes no use of their support</text>
+<text x="300" y="674" font-size="13" fill="#334155" text-anchor="start">Her companions are beside her.</text>
+<text x="300" y="690" font-size="13" fill="#334155" text-anchor="start">Whether she makes use of their</text>
+<text x="300" y="704" font-size="13" fill="#334155" text-anchor="start">support cannot yet be read</text>
+<text x="530" y="682" font-size="13" fill="#334155" text-anchor="start">Little at first. At the house she begins to</text>
+<text x="530" y="697" font-size="13" fill="#334155" text-anchor="start">get involved with Heiter and Fern</text>
+<text x="790" y="682" font-size="13" fill="#334155" text-anchor="start">She asks why and takes in Heiter's</text>
+<text x="790" y="697" font-size="13" fill="#334155" text-anchor="start">interpretation</text>
+<text x="1040" y="682" font-size="13" fill="#334155" text-anchor="start">She makes use of her relationship</text>
+<text x="1040" y="697" font-size="13" fill="#334155" text-anchor="start">with Fern</text>
+<text x="1151" y="70" font-size="19" fill="#0f172a" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Goal or outcome (To-Be)</text>
+<text x="1205" y="279" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Original goal</text>
+<text x="42" y="264" font-size="18" fill="#334155" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Gap</text>
+<text x="42" y="285" font-size="15" fill="#334155" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Current vs. goal</text>
+<text x="1189" y="144" font-size="15" fill="#a04a2a" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Falling</text>
+<text x="1189" y="165" font-size="18" fill="#a04a2a" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">The goal changes</text>
+<text x="1189" y="186" font-size="15" fill="#a04a2a" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Drawn, it rises</text>
+<text x="28" y="34" font-size="23" fill="#0f172a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">State transitions in Frieren's mind (on the scale of years)</text>
+<text x="28" y="58" font-size="15" fill="#334155" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">The state changes while moving toward the goal at the upper right. The way the model is applied is Claude's reading</text></svg>

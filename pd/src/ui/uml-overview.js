@@ -1,7 +1,7 @@
 // uml-overview.js — 「UML 全体図 - 目次」（reader/uml-overview.html）の図を描く（2026-12-27）。ほかのページの小窓（openDialog）も、同じ図を使う。
 // 並べ方は ../content/uml-overview.json（手で直す）。クラスと関連の線は page-relations.json（UML の印から自動で作る）。
 // views の一つが「並べ替える」ボタン一つになる。並べ方の計算は uml-overview-layout.js、三次元と点の形は uml-overview-parts.js の部品を使う。
-import { KINDS, KIND, load, el, svg, button, pageLink, shape, drawBall } from './uml-overview-parts.js';
+import { KINDS, KIND, load, el, svg, button, pageLink, shape, drawBall, t, setWords } from './uml-overview-parts.js';
 import { arrange, rows, settle, limit, narrow, BOX } from './uml-overview-layout.js';
 
 const LINES = [['関連', 'rel', '関連（ページの UML の印）'], ['要る', 'need', '要る（試し。矢の先が、要るもの）'], ['助け', 'help', '助け（試し。矢の先が、助けるもの）']];
@@ -60,7 +60,7 @@ function spaceZoom(box, root, changed) {
 
 function drawFlat(view, a, at, press, zoomed) {
   const h = a.half;
-  const root = svg('svg', { viewBox: `${-h} ${-h} ${2 * h} ${2 * h}`, role: 'group', 'aria-label': `UML 全体図。${view.button.replace(/並べ替える$/, '並べた')}平面の図` });
+  const root = svg('svg', { viewBox: `${-h} ${-h} ${2 * h} ${2 * h}`, role: 'group', 'aria-label': t('UML 全体図。#平面の図', view.button.replace(/並べ替える$/, '並べた')) });
   const defs = svg('defs', {});
   LINES.slice(1).forEach(([, key]) => defs.append(svg('marker', { id: `uo-tip-${key}`, viewBox: '0 0 10 10', refX: 9, refY: 5, markerWidth: 13, markerHeight: 13, markerUnits: 'userSpaceOnUse', orient: 'auto' }, svg('path', { class: `uo-tip-${key}`, d: 'M0 0L10 5L0 10z' }))));
   root.append(defs);
@@ -128,7 +128,7 @@ let turning = !matchMedia('(prefers-reduced-motion: reduce)').matches; // 三次
 
 /** 一つの並べ方の、図と説明の一組 */
 function build(given, base, first, start) {
-  const view = settle(given, base), auto = !!view.auto, core = view.hubs ? '二つの入口' : 'まんなか';
+  const set0 = settle(given, base), view = { ...set0, layers: set0.layers.map((l) => ({ ...l, name: t(l.name) })) }, auto = !!view.auto, core = t(view.hubs ? '二つの入口' : 'まんなか').toLowerCase();
   const a = arrange(view, base);
   const at = Object.fromEntries(base.nodes.map((n) => [n.name, n]));
   const notes = Object.fromEntries(view.layers.flatMap((l) => l.classes.map((c) => [c.class, c])));
@@ -144,9 +144,9 @@ function build(given, base, first, start) {
   const tag = el('p', 'uo-tag'); // 選んだ言葉のページへの入口。図の前にあり、読み上げもここだけが知らせる
   tag.setAttribute('role', 'status');
   let chosen = '', since = 0;
-  const select = el('select', '', new Option('（全部を見る）', ''), ...base.nodes.map((n) => new Option(n.name, n.name)));
+  const select = el('select', '', new Option(t('（全部を見る）'), ''), ...base.nodes.map((n) => new Option(n.name, n.name)));
   select.addEventListener('change', () => pick(select.value));
-  const clear = button('', '選択を外す', () => { pick(''); select.focus(); });
+  const clear = button('', t('選択を外す'), () => { pick(''); select.focus(); });
   const go = (name) => button('pr-go', name, () => { pick(name); info.querySelector('.pr-info__title').focus(); });
 
   const flat = drawFlat(view, a, at, press, (on) => markBig(on));
@@ -166,60 +166,60 @@ function build(given, base, first, start) {
     clear.disabled = !chosen;
     flat.select(chosen, near[chosen] || new Set());
     ball.select(chosen, near[chosen] || new Set());
-    tag.replaceChildren(chosen ? pageLink(`「${chosen}」のページを開く`, at[chosen].path) : '箱か名前を押すと、つながる相手が濃く残ります');
+    tag.replaceChildren(chosen ? pageLink(t('「#」のページを開く', chosen), at[chosen].path) : t('箱か名前を押すと、つながる相手が濃く残ります'));
     show();
   }
   /** 未完成のタグのあるクラスの箱：名・プロパティ・メソッドの三つの欄。足りないものは、その欄の下に出す */
   const classBox = (n) => {
-    const part = (name, items) => el('div', '', el('b', 'uo-class__part', name), ...items.map((t) => el('p', '', t)), ...(n.box.wip[name] ? [el('p', 'uo-class__wip', `🚧 未完成：${n.box.wip[name]}`)] : []));
+    const part = (name, items) => el('div', '', el('b', 'uo-class__part', t(name)), ...items.map((x) => el('p', '', x)), ...(n.box.wip[name] ? [el('p', 'uo-class__wip', t('🚧 未完成：#', n.box.wip[name]))] : []));
     return el('div', 'uo-class', el('p', 'uo-class__name', n.name), part('プロパティ', n.box.attr.map(([k, v]) => `${k} = ${v}`)), part('メソッド', n.box.op.map((k) => `${k}()`)));
   };
   function show() {
     info.replaceChildren();
     info.scrollTop = 0;
     const n = at[chosen];
-    if (!n) { info.append(el('p', '', view.lead), el('p', '', auto ? '名前を押すと、つながる相手と、どう関わるかの文が、ここに出ます。' : '箱か名前を押すと、置いた根拠の文と、つながる相手が、ここに出ます。')); return; }
+    if (!n) { info.append(el('p', '', view.lead), el('p', '', t(auto ? '名前を押すと、つながる相手と、どう関わるかの文が、ここに出ます。' : '箱か名前を押すと、置いた根拠の文と、つながる相手が、ここに出ます。'))); return; }
     const title = el('p', 'pr-info__title', n.name);
     title.tabIndex = -1;
     const layer = view.layers[a.layerOf[chosen]], c = notes[chosen];
-    const paths = (view.hubs || []).map((x, i) => (chosen in a.far[i] && x.class !== chosen ? `${x.class}から線を ${a.far[i][chosen]} 本` : '')).filter(Boolean).join('、');
-    const where = auto ? (layer ? (view.hubs ? `二つの入口の一つ（${c.side}）。${paths ? `${paths}たどると届きます。` : ''}` : 'まんなか。') : !a.step[chosen] ? `${core}から届く線がありません。` : view.hubs ? `${paths}たどると届きます。` : `まんなかから、線を ${a.step[chosen]} 本たどると届きます。`) : layer ? `層は「${layer.name}」。` : a.step[chosen] ? `層の外。線を ${a.step[chosen]} 本たどると、層の中に届きます。` : '層の外。層の中へ届く線がありません。';
-    info.append(title, el('p', '', `${n.type}。${where} `, pageLink('ページを開く', n.path)));
+    const paths = (view.hubs || []).map((x, i) => (chosen in a.far[i] && x.class !== chosen ? t('#から線を # 本', x.class, a.far[i][chosen]) : '')).filter(Boolean).join(t('、'));
+    const where = auto ? (layer ? (view.hubs ? t('二つの入口の一つ（#）。', c.side) + (paths ? t('#たどると届きます。', paths) : '') : t('まんなか。')) : !a.step[chosen] ? t('#から届く線がありません。', core) : view.hubs ? t('#たどると届きます。', paths) : t('まんなかから、線を # 本たどると届きます。', a.step[chosen])) : layer ? t('層は「#」。', layer.name) : a.step[chosen] ? t('層の外。線を # 本たどると、層の中に届きます。', a.step[chosen]) : t('層の外。層の中へ届く線がありません。');
+    info.append(title, el('p', '', t('#。# ', t(n.type), where), pageLink(t('ページを開く'), n.path)));
     if (n.box) info.append(classBox(n));
-    if (c?.quote) info.append(el('p', '', `「${c.quote}」`, ' ', el('small', '', '（', pageLink(`${c.from || chosen}のページ`, at[c.from || chosen].path), '）')));
+    if (c?.quote) info.append(el('p', '', t('「#」', c.quote), ' ', el('small', '', t('（#）').split('#')[0], pageLink(t('#のページ', c.from || chosen), at[c.from || chosen].path), t('（#）').split('#')[1])));
     if (c?.note) info.append(el('p', '', c.note));
-    if (wait[chosen]) info.append(el('p', '', `迷って、層に入れていません。${wait[chosen]}。`));
-    group(chosen).slice(1).forEach((k) => info.append(el('p', '', 'この中に含めているもの：', pageLink(k, at[k].path))));
+    if (wait[chosen]) info.append(el('p', '', t('迷って、層に入れていません。#。', wait[chosen])));
+    group(chosen).slice(1).forEach((k) => info.append(el('p', '', t('この中に含めているもの：'), pageLink(k, at[k].path))));
     const trial = (view.lines || []).filter((l) => l.from === chosen || l.to === chosen);
-    if (trial.length) info.append(el('p', 'pr-info__head', `試しの線 ${trial.length}`), el('ul', '', ...trial.map((l) => {
+    if (trial.length) info.append(el('p', 'pr-info__head', t('試しの線 #', trial.length)), el('ul', '', ...trial.map((l) => {
       const out = l.from === chosen, other = out ? l.to : l.from;
-      const how = l.kind === '要る' ? (out ? 'が要る' : 'に要る') : (out ? 'に助けられる' : 'を助ける');
-      return el('li', '', go(other), ` ${how}${l.when ? `（${l.when}）` : ''}`, el('p', '', `「${l.text}」`));
+      const how = t(l.kind === '要る' ? (out ? 'が要る' : 'に要る') : (out ? 'に助けられる' : 'を助ける'));
+      return el('li', '', go(other), ` ${how}${l.when ? t('（#）', l.when) : ''}`, el('p', '', t('「#」', l.text)));
     })));
     const mine = [...new Set(base.links.filter((l) => group(chosen).includes(l.a) || group(chosen).includes(l.b)).map((l) => (group(chosen).includes(l.a) ? l.b : l.a)).map((k) => a.inside[k] || k))].filter((k) => k !== chosen);
-    if (mine.length) info.append(el('p', 'pr-info__head', `関連の線でつながる相手 ${mine.length}`), el('ul', '', ...mine.map((k) => el('li', '', go(k), ' ', el('small', '', at[k].type),
-      ...says(chosen, k).map(([who, text]) => el('p', '', text, ' ', el('small', '', `（印は「${who}」のページ）`)))))));
+    if (mine.length) info.append(el('p', 'pr-info__head', t('関連の線でつながる相手 #', mine.length)), el('ul', '', ...mine.map((k) => el('li', '', go(k), ' ', el('small', '', t(at[k].type)),
+      ...says(chosen, k).map(([who, text]) => el('p', '', text, ' ', el('small', '', t('（印は「#」のページ）', who))))))));
   }
 
   let large = false;
-  const big = button('', '大きく見る', () => size(!large));
-  function markBig(on) { large = on; big.textContent = on ? '全体を見る' : '大きく見る'; }
+  const big = button('', t('大きく見る'), () => size(!large));
+  function markBig(on) { large = on; big.textContent = t(on ? '全体を見る' : '大きく見る'); }
   const size = (on) => { markBig(on); flat.size(on, chosen); };
   const plus = button('', '＋', () => ball.zoom(1.3)), minus = button('', '−', () => ball.zoom(1 / 1.3));
-  plus.setAttribute('aria-label', '大きくする');
-  minus.setAttribute('aria-label', '小さくする');
+  plus.setAttribute('aria-label', t('大きくする'));
+  minus.setAttribute('aria-label', t('小さくする'));
   const spin = button('', '', () => { turning = !turning; showSpin(); });
-  const showSpin = () => { spin.textContent = turning ? '回転を止める' : '回転させる'; ball.turn(turning); };
+  const showSpin = () => { spin.textContent = t(turning ? '回転を止める' : '回転させる'); ball.turn(turning); };
   showSpin();
-  const tools2 = el('span', 'pr-tools__set', big), tools3 = el('span', 'pr-tools__set', spin, plus, minus, button('', '向きを戻す', () => ball.home()));
-  const kinds = () => KINDS.map(([name, key, sign]) => el('span', '', el('b', `pr-c-${key}`, sign), ` ${name}`));
-  const legend = el('p', 'pr-kinds uo-legend', ...kinds(), ...LINES.filter(([k]) => a.links.some((l) => l.kind === k)).map(([, key, text]) => el('span', '', el('i', `uo-key uo-key--${key}`), ` ${text}`)));
-  ball.canvas.setAttribute('aria-label', '三次元の図。指かマウス、矢印キーで回せます。中身は「言葉を選ぶ」の一覧からも読めます');
+  const tools2 = el('span', 'pr-tools__set', big), tools3 = el('span', 'pr-tools__set', spin, plus, minus, button('', t('向きを戻す'), () => ball.home()));
+  const kinds = () => KINDS.map(([name, key, sign]) => el('span', '', el('b', `pr-c-${key}`, sign), ` ${t(name)}`));
+  const legend = el('p', 'pr-kinds uo-legend', ...kinds(), ...LINES.filter(([k]) => a.links.some((l) => l.kind === k)).map(([, key, text]) => el('span', '', el('i', `uo-key uo-key--${key}`), ` ${t(text)}`)));
+  ball.canvas.setAttribute('aria-label', t('三次元の図。指かマウス、矢印キーで回せます。中身は「言葉を選ぶ」の一覧からも読めます'));
   const view2 = el('div', '', flat.box, legend), view3 = el('div', '', ball.canvas, el('p', 'pr-kinds uo-legend', ...kinds()), count);
   /* 図の枠の上端：操作と印の説明を開くボタンと、選んだ言葉のページへの入口 */
-  const lists = (title, list) => [el('p', 'pr-info__head', title), el('ul', '', ...list.map((t) => el('li', '', t)))];
+  const lists = (title, list) => [el('p', 'pr-info__head', t(title)), el('ul', '', ...list.map((x) => el('li', '', typeof x === 'string' ? t(x) : x)))];
   const layered = !auto, has = (test) => a.links.some(test);
-  const how2 = el('div', '', ...lists('操作', ['箱か名前を押すと、つながる相手と線が濃く残ります。', 'もう一度押すか、「ページを開く」を押すと、そのページへ移ります。', '「大きく見る」で、字が読める大きさになります。大きくした図は、なぞるかスクロールして動かします。', el('span', 'uo-hint', '図の上でスペースを押したままスクロールすると、指した所を中心に大きさが変わります。')]),
+  const how2 = el('div', '', ...lists('操作', ['箱か名前を押すと、つながる相手と線が濃く残ります。', 'もう一度押すか、「ページを開く」を押すと、そのページへ移ります。', '「大きく見る」で、字が読める大きさになります。大きくした図は、なぞるかスクロールして動かします。', el('span', 'uo-hint', t('図の上でスペースを押したままスクロールすると、指した所を中心に大きさが変わります。'))]),
     ...lists('線と形', [
       ...(has((l) => l.when) ? ['点線は、条件つきの「要る」です。'] : []),
       ...(has((l) => l.tree === false) ? ['薄い線は、内側からたどるときに通らない関連です。'] : []),
@@ -227,13 +227,13 @@ function build(given, base, first, start) {
     ]));
   const how3 = el('div', '', ...lists('操作', ['点か名前を押すと、つながる相手と線が濃く残ります。「ページを開く」で、そのページへ移ります。', 'なぞると回り、＋と−で大きさが変わります。矢印キーでも回せます。', 'キーボードでは、「言葉を選ぶ」の一覧から選べます。']));
   const guide = el('div', 'uo-guide', button('uo-guide__close', '×', () => { open(false); ask.focus(); }), how2, how3);
-  guide.querySelector('button').setAttribute('aria-label', '使い方と凡例を閉じる');
+  guide.querySelector('button').setAttribute('aria-label', t('使い方と凡例を閉じる'));
   const open = (on) => { guide.hidden = !on; ask.setAttribute('aria-expanded', on); };
-  const ask = button('uo-ask', '使い方と凡例', () => open(guide.hidden));
+  const ask = button('uo-ask', t('使い方と凡例'), () => open(guide.hidden));
   guide.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); open(false); ask.focus(); } });
   open(false);
   const bar = el('div', 'uo-bar', ask, tag);
-  const looks = [button('', '平面', () => look(false)), button('', '三次元', () => look(true))];
+  const looks = [button('', t('平面'), () => look(false)), button('', t('三次元'), () => look(true))];
   function look(three) {
     root.three = three;
     looks[0].setAttribute('aria-pressed', !three);
@@ -244,12 +244,12 @@ function build(given, base, first, start) {
   }
   const set = el('span', 'pr-tools__set', ...looks);
   set.setAttribute('role', 'group');
-  set.setAttribute('aria-label', '見せ方');
-  const names = (list, why) => el('ul', why ? '' : 'pr-names', ...list.map((k) => el('li', '', pageLink(k, at[k].path), why ? `：${why[k]}` : '')));
+  set.setAttribute('aria-label', t('見せ方'));
+  const names = (list, why) => el('ul', why ? '' : 'pr-names', ...list.map((k) => el('li', '', pageLink(k, at[k].path), why ? t('：#', why[k]) : '')));
   const undecided = Object.keys(wait).filter((k) => at[k]);
-  const outside = el('details', 'pr-outside', el('summary', '', auto ? `${core}から線の届かないもの（${a.apart.length}）` : `迷って層に入れていないもの（${undecided.length}）と、線の届かないもの（${a.apart.length}）`),
-    ...(auto ? [] : [el('p', 'pr-info__head', '迷って層に入れていないもの'), names(undecided, wait), el('p', 'pr-info__head', '層の中へ届く線の無いもの')]), names(a.apart));
-  root.append(el('div', 'pr-tools', set, el('label', '', '言葉を選ぶ ', select), clear, tools2, tools3),
+  const outside = el('details', 'pr-outside', el('summary', '', auto ? t('#から線の届かないもの（#）', core, a.apart.length) : t('迷って層に入れていないもの（#）と、線の届かないもの（#）', undecided.length, a.apart.length)),
+    ...(auto ? [] : [el('p', 'pr-info__head', t('迷って層に入れていないもの')), names(undecided, wait), el('p', 'pr-info__head', t('層の中へ届く線の無いもの'))]), names(a.apart));
+  root.append(el('div', 'pr-tools', set, el('label', '', t('言葉を選ぶ '), select), clear, tools2, tools3),
     el('div', 'pr-see', el('div', 'pr-see__fig uo-frame', bar, guide, view2, view3), info), outside);
   look(!!start);
   pick(first || '');
@@ -291,7 +291,7 @@ function whole(all, d) {
     faces.forEach((b, i) => b.setAttribute('aria-pressed', SIDES[i][0] === side));
   }
   const usable = (v) => (v && narrow(v, base) ? v : d.views.find((x) => narrow(x, base)));
-  const faces = SIDES.map(([key, text]) => button('', text, () => { face(key); open(usable(shown)); }));
+  const faces = SIDES.map(([key, text]) => button('', t(text), () => { face(key); open(usable(shown)); }));
   function open(v, first) {
     d.views.forEach((x, i) => buttons[i].setAttribute('aria-pressed', x === v));
     const next = build(narrow(v, base), base, first ?? now?.chosen(), now?.three);
@@ -304,10 +304,10 @@ function whole(all, d) {
   }
   const group = el('div', 'pr-tools uo-views', ...buttons);
   group.setAttribute('role', 'group');
-  group.setAttribute('aria-label', '並べ方');
+  group.setAttribute('aria-label', t('並べ方'));
   const who = el('div', 'pr-tools uo-views', ...faces);
   who.setAttribute('role', 'group');
-  who.setAttribute('aria-label', 'だれの見方で見るか');
+  who.setAttribute('aria-label', t('だれの見方で見るか'));
   root.append(...(marked ? [who] : []), group, stage);
   /* from は、始めの見方。無ければプロジェクトデザインから。選んだ言葉がその見方に無いときも、全部を見せる */
   const start = (id, first, from) => {
@@ -318,12 +318,27 @@ function whole(all, d) {
   return { root, leave: () => now?.leave(), start };
 }
 
+/** 英語版のページ：クラスの名と文を、英語に替えた写しを返す。行き先は、静的な一覧のリンク（英語版があればそちら）から取る */
+async function inEnglish(base, d, place) {
+  const r = await fetch(new URL('../content/uml-overview-en.json', import.meta.url), { cache: 'no-cache' });
+  if (!r.ok) throw new Error(`uml-overview-en.json: ${r.status}`);
+  setWords(await r.json());
+  const keep = ['id', 'auto', 'color', 'date', 'kind', 'type', 'path']; // 言葉でないものと、見分けに使う種類の名
+  const ready = (x) => (typeof x === 'string' ? !/[ぁ-んァ-ヶ一-龥]/.test(t(x)) : Object.values(x).every(ready));
+  const turn = (x, key) => (key === 'from' && Array.isArray(x) ? x : typeof x === 'string' ? (keep.includes(key) ? x : t(x)) : Array.isArray(x) ? x.map((y) => turn(y)) : x && typeof x === 'object' ? Object.fromEntries(Object.entries(x).map(([k, y]) => [k, turn(y, k)])) : x);
+  const to = Object.fromEntries([...place.querySelectorAll('a')].map((a) => [a.textContent, a.getAttribute('href').replace(/^\.\.\//, '')]));
+  const all = turn({ ...base, nodes: base.nodes.map(({ box, ...n }) => (box && ready([...box.attr, box.op, Object.values(box.wip)]) ? { ...n, box } : n)) }); // プロパティとメソッドの欄は、英語がそろったクラスだけに出す
+  all.nodes.forEach((n) => { n.path = to[n.name] || n.path; });
+  return [all, turn(d)];
+}
+
 /** 図だけのページ：静的な一覧を、図に置き換える */
 async function mountPage(place) {
-  const [base, d] = await prepare();
+  let [base, d] = await prepare();
+  if (document.documentElement.lang === 'en') [base, d] = await inEnglish(base, d, place);
   const ask = new URLSearchParams(location.search), fig = whole(base, d);
   place.replaceWith(fig.root);
-  fig.start(ask.get('view'), ask.get('select'), ask.get('from'));
+  fig.start(ask.get('view'), t(ask.get('select')), ask.get('from'));
 }
 
 let dialog = null, opener = null;

@@ -1,6 +1,6 @@
 ---
 title: "What Is Nemawashi?"
-status: English edition of READER-nemawashi.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-nemawashi.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -9,7 +9,7 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="nemawashi-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, taking up a question from pjdhiro, looks into original sources and explains the concept of <em>nemawashi</em> (根回し).</p>
 <p>Question: what does doing nemawashi involve?</p>
-<p>Answer for now: it is talking individually with the people involved before a formal decision, and building agreement beforehand. In this page's view, nemawashi can work to take in people's worries in advance, and it can also work to make opposition harder to bring into the open.</p>
+<p>Answer for now: it is talking individually with the people involved before a formal decision, and building agreement beforehand, and in this page's view it can work to take in people's worries in advance, and can also work to make opposition harder to bring into the open.</p>
 <p>Outline: the page first places a provisional definition, looks at how nemawashi has been described and at the history of the word, which was once a word for the care of trees, and then compares the nemawashi of trees with the nemawashi of people.</p>
 </div>
 
@@ -77,7 +77,7 @@ The *Britannica International Encyclopaedia, Micropaedia* explains that, from th
 
 <a id="nw-why"></a>When things are decided in a meeting, what people did before the decision does not remain in the minutes. The word nemawashi gives a name to those hard-to-see moves.
 
-The *Britannica International Encyclopaedia, Micropaedia* gives the way villages decided things as the background of this practice. In Japanese villages unanimity was the principle, and a conflict of opinions was held to endanger the village's existence. For a decision to take the form of everyone agreeing together, opinions need to be brought into line before that. The way villages decided things is also touched on in "[What is a meeting?](meeting-en.html#mt-why)".
+The *Britannica International Encyclopaedia, Micropaedia* gives the way villages decided things as the background of this practice. In Japanese villages unanimity was the principle, and a conflict of opinions was held to endanger the village's existence. For a decision to take the form of everyone agreeing together, opinions need to be brought into line before that. The way villages decided things is also touched on in "[What Is a Meeting?](meeting-en.html#mt-why)".
 
 There are other words for similar moves. The same encyclopedia compares nemawashi with lobbying directed at legislators in the United States. Its explanation is that, while lobbying extends to trying to influence public opinion, nemawashi has more the character of adjusting interests among the parties concerned.
 
@@ -132,8 +132,8 @@ It is also possible to see the voices at the edge only as obstacles to getting t
 
 <a id="nw-site"></a>This site takes up nemawashi as one of the situations of interpersonal skills.
 
-- **As a mechanism that processes emotions**: the "[Contents: Interpersonal Skills](interpersonal-skills-en.html#is-conflict)" places nemawashi alongside [meetings](meeting-en.html), [negotiation](negotiation.html) (in Japanese) and [conflict](conflict-en.html). They are lined up on the reading that the four might be read as mechanisms by which an organization processes emotions.
-- **The link with the flow of receiving emotions**: "[What Is Emotional Processing](emotional-processing-en.html)" looks at the flow in which emotions are received, sorted out and digested. The third side on this page corresponds to the case where that receiving is done one person at a time, before the meeting.
+- **As a mechanism that processes emotions**: the "[Contents: Interpersonal Skills](interpersonal-skills-en.html#is-conflict)" places nemawashi alongside [meetings](meeting-en.html), [negotiation](negotiation-en.html) and [conflict](conflict-en.html). They are lined up on the reading that the four might be read as mechanisms by which an organization processes emotions.
+- **The link with the flow of receiving emotions**: "[What Is Emotional Processing?](emotional-processing-en.html)" looks at the flow in which emotions are received, sorted out and digested. The third side on this page corresponds to the case where that receiving is done one person at a time, before the meeting.
 
 ## How to do it
 

@@ -1043,7 +1043,7 @@ function mountProjectToReal(host) {
 function autoPlay(host, row, { period, onFrame }) {
     const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let playing = !reduce, visible = true, t0 = null, phase = 0, raf = 0;
-    const btn = button(row, playing ? '止める' : '動かす', () => { playing ? stop() : play(); });
+    const btn = button(row, playing ? tr('止める', 'Stop') : tr('動かす', 'Move'), () => { playing ? stop() : play(); });
     function frame(now) {
         raf = 0;
         if (!playing || !visible) return;
@@ -1052,8 +1052,8 @@ function autoPlay(host, row, { period, onFrame }) {
         onFrame(phase);
         raf = requestAnimationFrame(frame);
     }
-    function play() { playing = true; t0 = null; btn.textContent = '止める'; if (!raf) raf = requestAnimationFrame(frame); }
-    function stop() { playing = false; btn.textContent = '動かす'; }
+    function play() { playing = true; t0 = null; btn.textContent = tr('止める', 'Stop'); if (!raf) raf = requestAnimationFrame(frame); }
+    function stop() { playing = false; btn.textContent = tr('動かす', 'Move'); }
     if (typeof IntersectionObserver !== 'undefined') {
         new IntersectionObserver(es => {
             visible = es.some(e => e.isIntersecting);
@@ -1078,8 +1078,8 @@ function drawPlaneAxes(ctx, P, cx, cy, unit, N, labels) {
         ctx.textAlign = 'right'; ctx.fillText((n < 0 ? '−' : '') + (Math.abs(n) === 1 ? '' : Math.abs(n)) + 'i', cx - 6, cy - n * unit + 4);
     });
     ctx.font = '12px sans-serif'; ctx.fillStyle = P.navy;
-    ctx.textAlign = 'right'; ctx.fillText('実軸', cx + unit * (N + 0.4), cy - 8);
-    ctx.textAlign = 'left'; ctx.fillText('虚軸', cx + 8, cy - unit * (N + 0.2));
+    ctx.textAlign = 'right'; ctx.fillText(tr('実軸', 'Real axis'), cx + unit * (N + 0.4), cy - 8);
+    ctx.textAlign = 'left'; ctx.fillText(tr('虚軸', 'Imaginary axis'), cx + 8, cy - unit * (N + 0.2));
 }
 function drawArrow(ctx, x0, y0, x1, y1, color, w = 2.5) {
     ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = w;
@@ -1110,7 +1110,7 @@ function mountMagnitudeVsDifference(host) {
     const row = controls(host);
     const st = status(host);
     let b = -3;
-    slider(row, { label: 'もう一本の矢印の先', min: -4, max: 4, value: b, onInput: v => { b = v; draw(); } });
+    slider(row, { label: tr('もう一本の矢印の先', 'Tip of the other arrow'), min: -4, max: 4, value: b, onInput: v => { b = v; draw(); } });
     function line(ctx, x0, x1, y, unit, cx) {
         ctx.strokeStyle = P.mid; ctx.lineWidth = 1.2;
         ctx.beginPath(); ctx.moveTo(x0, y); ctx.lineTo(x1, y); ctx.stroke();
@@ -1132,17 +1132,17 @@ function mountMagnitudeVsDifference(host) {
         line(ctx, cx - 4.4 * unit, cx + 4.4 * unit, y1, unit, cx);
         drawArrow(ctx, cx, y1 - 12, cx + 3 * unit, y1 - 12, P.navy, 3);
         drawArrow(ctx, cx, y1 - 26, cx + b * unit, y1 - 26, P.coral, 3);
-        big('二本の矢印：3 と ' + signed(b), cx - 4.4 * unit, H * 0.07, P.ink);
+        big(tr('二本の矢印：3 と ', 'Two arrows: 3 and ') + signed(b), cx - 4.4 * unit, H * 0.07, P.ink);
         // 中：先に大きさにしてから引く＝0 から測った長さどうしの差（向きは消える）
         const x0 = cx - 4.4 * unit, ym = H * 0.52;
-        big('① 先に大きさにしてから引く：3 − ' + Math.abs(b) + ' = ' + (3 - Math.abs(b)), x0, ym - 26, P.ink);
+        big(tr('① 先に大きさにしてから引く：3 − ', '① sizes first, then subtract: 3 − ') + Math.abs(b) + ' = ' + (3 - Math.abs(b)), x0, ym - 26, P.ink);
         ctx.strokeStyle = P.navy; ctx.lineWidth = 5;
         ctx.beginPath(); ctx.moveTo(x0, ym - 10); ctx.lineTo(x0 + 3 * unit, ym - 10); ctx.stroke();
         ctx.strokeStyle = P.coral;
         ctx.beginPath(); ctx.moveTo(x0, ym); ctx.lineTo(x0 + Math.abs(b) * unit, ym); ctx.stroke();
         // 下：先に引いてから大きさにする＝数直線の上の、二本の先どうしの距離
         const yb = H * 0.84;
-        big('② 先に引いてから大きさにする：|3 − (' + signed(b) + ')| = ' + Math.abs(3 - b), x0, yb - 30, P.gold);
+        big(tr('② 先に引いてから大きさにする：|3 − (', '② subtract first, then size: |3 − (') + signed(b) + ')| = ' + Math.abs(3 - b), x0, yb - 30, P.gold);
         line(ctx, cx - 4.4 * unit, cx + 4.4 * unit, yb, unit, cx);
         const lo = Math.min(3, b), hi = Math.max(3, b);
         ctx.strokeStyle = P.gold; ctx.lineWidth = 6; ctx.globalAlpha = 0.8;
@@ -1150,9 +1150,15 @@ function mountMagnitudeVsDifference(host) {
         let msg = '① 先に大きさにしてから引くと <b>' + (3 - Math.abs(b)) + '</b>、② 先に引いてから大きさにすると <b>' + Math.abs(3 - b) + '</b> です。';
         if (b === -3) msg += '右へ 3 と左へ 3 は、長さが同じなので大きさの差は 0 ですが、向きが反対なので、先どうしは 6 離れています。';
         else if (b === 3) msg += '二本が同じ向き・同じ長さなら、どちらの順でも 0 です。';
+        if (EN) {
+            msg = '① Turned into sizes first and then subtracted: <b>' + signed(3 - Math.abs(b)) + '</b>. ② Subtracted first and then turned into a size: <b>' + Math.abs(3 - b) + '</b>.';
+            if (b === -3) msg += ' 3 to the right and 3 to the left have the same length, so the difference of sizes is 0, but their directions are opposite, so the tips are 6 apart.';
+            else if (b === 3) msg += ' When the two have the same direction and the same length, it is 0 in either order.';
+        }
         st.innerHTML = msg;
     }
-    view.canvas.setAttribute('aria-label', '数直線の上に、右へ 3 の矢印ともう一本の矢印を並べる。上の段は二本の矢印、中の段は先に大きさにしてから引いた差（長さどうしの差）、下の段は先に引いてから大きさにした差（二本の先どうしの距離）。右へ 3 と左へ 3 では、中の段が 0、下の段が 6。');
+    view.canvas.setAttribute('aria-label', tr('数直線の上に、右へ 3 の矢印ともう一本の矢印を並べる。上の段は二本の矢印、中の段は先に大きさにしてから引いた差（長さどうしの差）、下の段は先に引いてから大きさにした差（二本の先どうしの距離）。右へ 3 と左へ 3 では、中の段が 0、下の段が 6。',
+        'On the number line, an arrow of 3 to the right and one other arrow are lined up. The top row is the two arrows; the middle row is the difference when they are turned into sizes first and then subtracted (the difference of the lengths); the bottom row is the difference when they are subtracted first and then turned into a size (the distance between the two tips). For 3 to the right and 3 to the left, the middle row is 0 and the bottom row is 6.'));
     view.onResize = draw;
     draw();
 }
@@ -1188,21 +1194,27 @@ function mountRootsMerge(host) {
             ctx.strokeStyle = P.coral; ctx.lineWidth = 1.5;
             ctx.beginPath(); ctx.arc(cx, cy, 15, 0, Math.PI * 2); ctx.stroke();
             ctx.fillStyle = P.coral; ctx.font = 'bold 13px sans-serif'; ctx.textAlign = 'left';
-            ctx.fillText('根 ×2', cx + 18, cy - 16);
+            ctx.fillText(tr('根 ×2', 'root ×2'), cx + 18, cy - 16);
         }
         // x はつまみと同じ 0.01 の細かさで出し、丸めた根には「約」を付ける
         const f2 = v => (v < 0 ? '−' : '') + Math.abs(v).toFixed(2).replace(/\.?0+$/, '');
         const exact = v => Math.abs(Math.round(v * 100) / 100 - v) < 1e-9;
-        const re = v => (exact(v) ? '' : '約 ') + f2(v);
-        const im = v => (exact(v) ? '' : '約 ') + (Math.abs(Math.abs(v) - 1) < 1e-9 ? (v < 0 ? '−' : '') : f2(v)) + 'i';
+        const re = v => (exact(v) ? '' : tr('約 ', 'about ')) + f2(v);
+        const im = v => (exact(v) ? '' : tr('約 ', 'about ')) + (Math.abs(Math.abs(v) - 1) < 1e-9 ? (v < 0 ? '−' : '') : f2(v)) + 'i';
         const xs = f2(x);
         let msg;
         if (Math.abs(x) < 0.005) msg = 'x は 0 です。二つの根は 0 で一つに重なっています（二重根）。二つの根が重なるのは、ここだけです。';
         else if (x > 0) msg = 'x は ' + xs + ' です。2 乗して x になる二つの根は、' + re(s) + ' と ' + re(-s) + ' で、実軸の上にあります。';
         else msg = 'x は ' + xs + ' です。二つの根は ' + im(s) + ' と ' + im(-s) + ' で、虚軸の上にあります。実軸の向きの値は 0 です。';
+        if (EN) {
+            if (Math.abs(x) < 0.005) msg = 'x is 0. The two roots coincide as one at 0 (a <b>double root</b>). This is the only place where the two roots coincide.';
+            else if (x > 0) msg = 'x is ' + xs + '. The two roots that become x when squared are ' + re(s) + ' and ' + re(-s) + ', <b>on the real axis</b>.';
+            else msg = 'x is ' + xs + '. The two roots are ' + im(s) + ' and ' + im(-s) + ', <b>on the imaginary axis</b>. Their value in the direction of the real axis is 0.';
+        }
         st.innerHTML = msg.replace(/(二重根|実軸の上|虚軸の上)/, '<b>$1</b>');
     }
-    view.canvas.setAttribute('aria-label', 'x（金の四角）が実軸の上を 4 から −4 へ動く。2 乗して x になる二つの根（赤の点）は、x が正なら実軸の上、0 で一つに重なり、負なら虚軸の上に分かれる。');
+    view.canvas.setAttribute('aria-label', tr('x（金の四角）が実軸の上を 4 から −4 へ動く。2 乗して x になる二つの根（赤の点）は、x が正なら実軸の上、0 で一つに重なり、負なら虚軸の上に分かれる。',
+        'x (the gold square) moves on the real axis from 4 to −4. The two roots that become x when squared (the red points) are on the real axis when x is positive, coincide as one at 0, and move apart on the imaginary axis when x is negative.'));
     view.onResize = draw;
     draw();
 }
@@ -1216,12 +1228,12 @@ function mountRoot720(host) {
     const N = 4;
     let deg = 0, around = true;   // around＝0 を囲む輪
     const play = autoPlay(host, row, { period: 12000, onFrame: p => { deg = Math.round(keyframes(p, [[0, 0], [0.04, 0], [0.4, 360], [0.5, 360], [0.86, 720], [1, 720]])); input.value = deg; draw(); } });
-    const input = slider(row, { label: 'x を 0 のまわりに回した角度（度）', min: 0, max: 720, value: deg, onInput: v => { play.stop(); deg = v; draw(); } });
+    const input = slider(row, { label: tr('x を 0 のまわりに回した角度（度）', 'Turn of x (°)'), min: 0, max: 720, value: deg, onInput: v => { play.stop(); deg = v; draw(); } });
     const sliderLabel = input.previousSibling;
-    const mode = button(row, '0 を囲まない輪にする', () => {
+    const mode = button(row, tr('0 を囲まない輪にする', 'Use a ring that does not enclose 0'), () => {
         around = !around;
-        mode.textContent = around ? '0 を囲まない輪にする' : '0 を囲む輪にする';
-        sliderLabel.textContent = around ? 'x を 0 のまわりに回した角度（度）' : 'x が輪の上を進んだ角度（度）';
+        mode.textContent = around ? tr('0 を囲まない輪にする', 'Use a ring that does not enclose 0') : tr('0 を囲む輪にする', 'Use a ring that encloses 0');
+        sliderLabel.textContent = around ? tr('x を 0 のまわりに回した角度（度）', 'Turn of x (°)') : tr('x が輪の上を進んだ角度（度）', 'x on the ring (°)');
         draw();
     });
     // x と、2 から出発して追いかけた根
@@ -1264,9 +1276,21 @@ function mountRoot720(host) {
         } else {
             msg += '追いかけた根（赤の点）は約 1.2 から出て、小さな輪を描きます。' + (deg >= 360 ? '輪の内側に 0 が無いので、<b>一周で元の根に戻ります</b>。' : '輪の内側に 0 が無いので、一周すると元の根に戻ります。');
         }
+        if (EN) {
+            if (around) {
+                msg = 'x (the gold square), started from 4, has been turned ' + deg + (deg === 1 ? ' degree' : ' degrees') + ' around 0. The root being followed (the red point) has turned only half of that, ' + (deg / 2) + (deg === 2 ? ' degree.' : ' degrees.');
+                if (deg === 360) msg += ' After one turn the root is not 2 but <b>−2</b>: it has become the other root.';
+                else if (deg === 720) msg += ' With two turns (<b>720 degrees</b>) it is at last back at 2.';
+                else if (deg > 0 && deg < 720) msg += deg < 360 ? ' Where does it arrive after one turn?' : ' Turned to 720 degrees in all, it comes back to 2.';
+            } else {
+                msg = 'x (the gold square), started from 1.5, has advanced ' + deg + (deg === 1 ? ' degree' : ' degrees') + ' on a ring that does not enclose 0 (center 3, radius 1.5). The root being followed (the red point) sets out from about 1.2 and draws a small ring. '
+                    + (deg >= 360 ? '0 is not inside the ring, so <b>after one turn it is back at the original root</b>.' : '0 is not inside the ring, so after one turn it comes back to the original root.');
+            }
+        }
         st.innerHTML = msg;
     }
-    view.canvas.setAttribute('aria-label', 'x（金の四角）を 4 から出発させて 0 のまわりに回すと、2 乗して x になる根（赤の点）は 2 から出発して半分の角度だけ回る。一周で根はもう一方の根 −2 になり、二周（720 度）で 2 に戻る。0 を囲まない輪（中心 3・半径 1.5）では、根は約 1.2 から出て小さな輪を描き、一周で戻る。');
+    view.canvas.setAttribute('aria-label', tr('x（金の四角）を 4 から出発させて 0 のまわりに回すと、2 乗して x になる根（赤の点）は 2 から出発して半分の角度だけ回る。一周で根はもう一方の根 −2 になり、二周（720 度）で 2 に戻る。0 を囲まない輪（中心 3・半径 1.5）では、根は約 1.2 から出て小さな輪を描き、一周で戻る。',
+        'When x (the gold square) starts from 4 and is turned around 0, the root that becomes x when squared (the red point) starts from 2 and turns through only half the angle. After one turn the root has become the other root, −2, and after two turns (720 degrees) it is back at 2. On a ring that does not enclose 0 (center 3, radius 1.5), the root sets out from about 1.2, draws a small ring, and comes back after one turn.'));
     view.onResize = draw;
     draw();
 }
@@ -1283,13 +1307,13 @@ function ftaNum(v, d = 2) {
 }
 // 距離などの正の量：丸めて 0 になるときは「0.005 未満」と書き、ちょうど 0 に見せない
 function ftaPos(v) {
-    if (v > 1e-12 && Math.abs(Math.round(v * 100)) === 0) return '0.005 未満';
+    if (v > 1e-12 && Math.abs(Math.round(v * 100)) === 0) return tr('0.005 未満', 'under 0.005');
     return ftaNum(v);
 }
 // 丸めで変わる値には「約」を付ける
 function ftaApprox(v, d = 2) {
     const s = ftaNum(v, d);
-    return Math.abs(+s - v) > 1e-9 ? '約 ' + s : s;
+    return Math.abs(+s - v) > 1e-9 ? tr('約 ', 'about ') + s : s;
 }
 function ftaSup(n) {
     const d = '⁰¹²³⁴⁵⁶⁷⁸⁹';
@@ -1330,7 +1354,7 @@ function mountFtaSquarePlusOne(host) {
     button(row, 'x = 1', () => setX(1, 0));
     button(row, 'x = i', () => setX(0, 1));
     button(row, 'x = −i', () => setX(0, -1));
-    button(row, '数直線の上を動かす', () => {
+    button(row, tr('数直線の上を動かす', 'Move along the number line'), () => {
         trail = [];
         b = 0;
         if (reduce) {
@@ -1395,8 +1419,8 @@ function mountFtaSquarePlusOne(host) {
             ctx.textAlign = 'right'; ctx.fillText(ftaComplex(0, n), cx - 6, cy - n * unit + 4);
         }
         ctx.font = '12px sans-serif'; ctx.fillStyle = P.navy;
-        ctx.textAlign = 'left'; ctx.fillText('数直線（実軸）', cx - N * unit, cy + 30);
-        ctx.textAlign = 'left'; ctx.fillText('虚軸', cx + 8, cy - (N - 0.2) * unit);
+        ctx.textAlign = 'left'; ctx.fillText(tr('数直線（実軸）', 'Number line (real)'), cx - N * unit, cy + 30);
+        ctx.textAlign = 'left'; ctx.fillText(tr('虚軸', 'Imaginary axis'), cx + 8, cy - (N - 0.2) * unit);
         // 0 の的
         ctx.strokeStyle = P.ink; ctx.lineWidth = 1.2;
         ctx.beginPath(); ctx.arc(cx, cy, 9, 0, Math.PI * 2); ctx.stroke();
@@ -1450,9 +1474,18 @@ function mountFtaSquarePlusOne(host) {
         else if (b === 0) msg += trail.length ? 'x を数直線の上で −1.5 から 1.5 まで動かしても、x² + 1 は 1 から 3.25 のあいだにあり、0 に届きませんでした。' : 'x が数直線の上にあるあいだは、x² + 1 は 1 以上で、0 に届きません。';
         else msg += '0 からの距離は ' + ftaApprox(Math.hypot(v[0], v[1])) + ' です。';
         if (!sweep) msg += ' 平面をクリックすると、x がその近くの点（横も縦も −1.5 から 1.5 まで・0.25 刻み）へ移ります。';
+        if (EN) {
+            msg = 'When x = <b>' + xs + '</b>, x² = ' + s2 + ' and x² + 1 = <b>' + vs + '</b>.';
+            if (sweep) msg = 'x is being moved on the number line. x² + 1 (the red trail) does not go to the left of 1.';
+            else if (zero) msg += ' <b>It has become 0. x = ' + xs + ' is an answer.</b>';
+            else if (b === 0) msg += trail.length ? ' Even when x is moved on the number line from −1.5 to 1.5, x² + 1 stays between 1 and 3.25 and did not reach 0.' : ' As long as x is on the number line, x² + 1 is 1 or more and does not reach 0.';
+            else msg += ' Its distance from 0 is ' + ftaApprox(Math.hypot(v[0], v[1])) + '.';
+            if (!sweep) msg += ' Click the plane, and x moves to a point near there (from −1.5 to 1.5 both horizontally and vertically, in steps of 0.25).';
+        }
         st.innerHTML = msg;
     }
-    view.canvas.setAttribute('aria-label', '平面をクリックして x（金の四角）を決めると、x²（白抜きの赤）と x² + 1（赤の点）が出る。x が数直線の上にあると x² + 1 は 1 以上で 0 に届かない。x = i と x = −i のとき x² + 1 は 0 になる。');
+    view.canvas.setAttribute('aria-label', tr('平面をクリックして x（金の四角）を決めると、x²（白抜きの赤）と x² + 1（赤の点）が出る。x が数直線の上にあると x² + 1 は 1 以上で 0 に届かない。x = i と x = −i のとき x² + 1 は 0 になる。',
+        'Click the plane to choose x (the gold square), and x² (the hollow red ring) and x² + 1 (the red point) appear. When x is on the number line, x² + 1 is 1 or more and does not reach 0. When x = i and when x = −i, x² + 1 becomes 0.'));
     view.onResize = draw;
     draw();
 }
@@ -1475,7 +1508,7 @@ function mountFtaRootsOfUnity(host) {
     function reset() { stop(); step = -1; }
     button(row, 'n − 1', () => { if (n > 1) { n--; k = Math.min(k, n - 1); if (n === 1) k = 0; reset(); draw(); } });
     button(row, 'n + 1', () => { if (n < 12) { n++; if (k === 0 && n > 1) k = 1; reset(); draw(); } });
-    button(row, 'n 回掛ける', () => {
+    button(row, tr('n 回掛ける', 'Multiply n times'), () => {
         reset();
         step = 0; draw();
         if (reduce) { step = n; draw(); return; }
@@ -1493,7 +1526,7 @@ function mountFtaRootsOfUnity(host) {
             else { step = anim.from + 1; anim = null; draw(); if (step < n) timer = setTimeout(next, 250); }
         }
     });
-    button(row, '最初に戻す', () => { n = 3; k = 1; reset(); draw(); });
+    button(row, tr('最初に戻す', 'Back to the start'), () => { n = 3; k = 1; reset(); draw(); });
 
     function geom() {
         const { W, H } = view;
@@ -1525,8 +1558,8 @@ function mountFtaRootsOfUnity(host) {
         ctx.lineWidth = 1;
         ctx.beginPath(); ctx.moveTo(cx, cy - R * 1.3); ctx.lineTo(cx, cy + R * 1.3); ctx.stroke();
         ctx.fillStyle = P.navy; ctx.font = '12px sans-serif';
-        ctx.textAlign = 'left'; ctx.fillText('数直線（実軸）', cx - R * 1.35, cy + 18);
-        ctx.textAlign = 'left'; ctx.fillText('虚軸', cx + 8, cy - R * 1.22);
+        ctx.textAlign = 'left'; ctx.fillText(tr('数直線（実軸）', 'Number line (real)'), cx - R * 1.35, cy + 18);
+        ctx.textAlign = 'left'; ctx.fillText(tr('虚軸', 'Imaginary axis'), cx + 8, cy - R * 1.22);
         // 半径 1 の円
         ctx.strokeStyle = P.line; ctx.lineWidth = 1.2;
         ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.stroke();
@@ -1584,10 +1617,29 @@ function mountFtaRootsOfUnity(host) {
                 if (k === 0) msg = '選んだ点は 1 なので、何回掛けても 1 のままです。';
             }
         }
+        if (EN) {
+            if (n === 1) {
+                msg = 'When n = 1, the only answer of z = 1 is <b>1</b>. Click “n + 1” and the answers increase.';
+            } else if (step < 0) {
+                msg = 'When n = <b>' + n + '</b>, z' + ftaSup(n) + ' = 1 has <b>' + n + ' answers</b>, the points that divide the circle into ' + n + ' equal parts (the red rings). On the number line there ' + (n % 2 === 0 ? 'are 1 and −1.' : 'is only 1.')
+                    + (k === 0 ? ' The chosen point (gold) is 1. However many times one multiplies by it, it stays 1.' : ' The chosen point (gold) is at the place turned <b>' + deg + ' degrees</b> from 1. Click “Multiply n times” and 1 is multiplied by this point ' + times(n) + '.')
+                    + ' Click a point on the circle to choose another answer.';
+            } else {
+                const s = pos != null ? Math.floor(pos) : step;
+                msg = '1 has been multiplied by the chosen point <b>' + times(s) + '</b>. The angle turned is <b>' + ftaApprox(s * k * th) + ' degrees</b> in all.';
+                if (step === n && pos == null) {
+                    const m = n / gcd(n, k);
+                    msg = '1 has been multiplied by the chosen point <b>' + times(n) + '</b>, has turned <b>' + ftaApprox(n * k * th) + ' degrees</b> in all (' + k + (k === 1 ? ' turn' : ' turns') + '), and <b>is back at 1</b>.';
+                    if (k !== 0 && m < n) msg += ' (It was already back at 1 after being multiplied ' + times(m) + '.)';
+                    if (k === 0) msg = 'The chosen point is 1, so however many times one multiplies by it, it stays 1.';
+                }
+            }
+        }
         st.innerHTML = msg;
     }
     function gcd(x, y) { while (y) { [x, y] = [y, x % y]; } return x; }
-    view.canvas.setAttribute('aria-label', '半径 1 の円の上に、zⁿ = 1 の n 個の答えが、円を n 等分して並ぶ。円の点を選んで「n 回掛ける」と、1 から同じ角度ずつ回って、n 回で 1 に戻る。');
+    view.canvas.setAttribute('aria-label', tr('半径 1 の円の上に、zⁿ = 1 の n 個の答えが、円を n 等分して並ぶ。円の点を選んで「n 回掛ける」と、1 から同じ角度ずつ回って、n 回で 1 に戻る。',
+        'On a circle of radius 1, the n answers of zⁿ = 1 are lined up, dividing the circle into n equal parts. Choose a point of the circle and press “Multiply n times”: it turns from 1 by the same angle each time, and at the nth time it is back at 1.'));
     view.onResize = () => draw();
     draw();
 }
@@ -1613,20 +1665,20 @@ function mountEulerRepeat(host) {
     function stop() { if (timer) { clearInterval(timer); timer = null; } }
     function setW(p) { stop(); w = p; k = 0; draw(); }
 
-    button(row, '1 回掛ける', () => { stop(); if (k < MAXK) k++; draw(); });
-    button(row, '12 回掛ける', () => {
+    button(row, tr('1 回掛ける', 'Multiply once'), () => { stop(); if (k < MAXK) k++; draw(); });
+    button(row, tr('12 回掛ける', 'Multiply 12 times'), () => {
         stop();
         const goal = Math.min(MAXK, k + 12);
         if (reduce) { k = goal; draw(); return; }
         timer = setInterval(() => { if (k >= goal) { stop(); return; } k++; draw(); }, 260);
     });
-    button(row, '最初に戻す', () => { stop(); k = 0; draw(); });
+    button(row, tr('最初に戻す', 'Back to the start'), () => { stop(); k = 0; draw(); });
     const row2 = controls(host);
     button(row2, '2', () => setW([2, 0]));
     button(row2, '−1', () => setW([-1, 0]));
-    button(row2, '円の上の 30 度', () => setW(polar(1, 30)));
-    button(row2, '距離 1.1・30 度', () => setW(polar(1.1, 30)));
-    button(row2, '距離 0.9・30 度', () => setW(polar(0.9, 30)));
+    button(row2, tr('円の上の 30 度', '30° on the circle'), () => setW(polar(1, 30)));
+    button(row2, tr('距離 1.1・30 度', 'distance 1.1, 30°'), () => setW(polar(1.1, 30)));
+    button(row2, tr('距離 0.9・30 度', 'distance 0.9, 30°'), () => setW(polar(0.9, 30)));
     const st = status(host);
 
     function geom() {
@@ -1662,8 +1714,8 @@ function mountEulerRepeat(host) {
         ctx.fillStyle = P.mid; ctx.font = '11px sans-serif'; ctx.textAlign = 'center';
         [-2, -1, 1, 2].forEach(n => ctx.fillText(signed(n), cx + n * unit, cy + 15));
         ctx.fillStyle = P.navy; ctx.font = '12px sans-serif'; ctx.textAlign = 'left';
-        ctx.fillText('数直線（実軸）', cx - N * unit, cy + 30);
-        ctx.fillText('虚軸', cx + 8, cy - (N - 0.15) * unit);
+        ctx.fillText(tr('数直線（実軸）', 'Number line (real)'), cx - N * unit, cy + 30);
+        ctx.fillText(tr('虚軸', 'Imaginary axis'), cx + 8, cy - (N - 0.15) * unit);
         // 半径 1 の円
         ctx.strokeStyle = P.line; ctx.lineWidth = 1.5;
         ctx.beginPath(); ctx.arc(cx, cy, unit, 0, Math.PI * 2); ctx.stroke();
@@ -1683,7 +1735,7 @@ function mountEulerRepeat(host) {
         ctx.fillText('1', X([1, 0]) + 6, Y([1, 0]) - 7);
         // 掛ける数 w
         ctx.fillStyle = P.gold; ctx.fillRect(X(w) - 6, Y(w) - 6, 12, 12);
-        ctx.fillText('掛ける数', X(w) + 9, Y(w) + 4);
+        ctx.fillText(tr('掛ける数', '× this'), X(w) + 9, Y(w) + 4);
 
         const r = Math.hypot(w[0], w[1]);
         const deg = Math.round(Math.atan2(w[1], w[0]) * 180 / Math.PI);
@@ -1700,9 +1752,23 @@ function mountEulerRepeat(host) {
             if (!inView(cur)) msg += '（いまの点は、図の外に出ています。）';
         }
         msg += ' 平面をクリックすると、掛ける数を選べます。';
+        if (EN) {
+            msg = 'The number to multiply by (gold) is at distance <b>' + ftaApprox(r) + '</b> from 0 and at an angle of <b>' + signed(deg) + ' degrees</b>.';
+            if (k === 0) msg += ' Click “Multiply once” and 1 is multiplied by this number.';
+            else {
+                msg += ' Multiplying 1 by it <b>' + times(k) + '</b>, the distance from 0 is <b>' + ftaPos(rc) + '</b>.';
+                if (Math.abs(w[1]) < 1e-9) msg += ' The number to multiply by is on the number line, so the point does not leave the number line.';
+                else if (Math.abs(r - 1) < 1e-9) msg += ' The distance is 1, so the point only turns on the circle, <b>' + Math.abs(deg) + ' degrees at a time</b>.';
+                else if (r > 1) msg += ' The distance is greater than 1, so the point spreads outward as it turns.';
+                else msg += ' The distance is less than 1, so the point draws in toward 0 as it turns.';
+                if (!inView(cur)) msg += ' (The point is now outside the figure.)';
+            }
+            msg += ' Click the plane to choose the number to multiply by.';
+        }
         st.innerHTML = msg;
     }
-    view.canvas.setAttribute('aria-label', '平面をクリックして掛ける数（金の四角）を決め、1 に何回も掛けていく図。0 からの距離が 1 の数では、点は半径 1 の円の上を同じ角度ずつ回る。距離が 1 より大きいと回りながら外へ、小さいと回りながら 0 へ寄る。');
+    view.canvas.setAttribute('aria-label', tr('平面をクリックして掛ける数（金の四角）を決め、1 に何回も掛けていく図。0 からの距離が 1 の数では、点は半径 1 の円の上を同じ角度ずつ回る。距離が 1 より大きいと回りながら外へ、小さいと回りながら 0 へ寄る。',
+        'A figure in which one clicks the plane to choose the number to multiply by (the gold square) and goes on multiplying 1 by it. With a number at distance 1 from 0, the point turns on the circle of radius 1 by the same angle each time. When the distance is greater than 1 it goes outward as it turns, and when it is less than 1 it draws in toward 0 as it turns.'));
     view.onResize = draw;
     draw();
 }
@@ -1721,13 +1787,13 @@ function mountEulerShadow(host) {
     const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const rad = d => d * Math.PI / 180;
 
-    button(row, '回す', () => {
+    button(row, tr('回す', 'Turn'), () => {
         if (reduce) { th = MAXD; draw(); return; }
         anim = { t0: performance.now(), from: th >= MAXD ? 0 : th };
         requestAnimationFrame(tick);
     });
-    button(row, '止める', () => { anim = null; });
-    button(row, '0 度に戻す', () => { anim = null; th = 0; draw(); });
+    button(row, tr('止める', 'Stop'), () => { anim = null; });
+    button(row, tr('0 度に戻す', 'Back to 0°'), () => { anim = null; th = 0; draw(); });
     function tick(now) {
         if (!anim) return;
         th = Math.min(MAXD, anim.from + (now - anim.t0) / 1000 * 90);
@@ -1818,16 +1884,22 @@ function mountEulerShadow(host) {
         ctx.fillStyle = P.coral; ctx.beginPath(); ctx.arc(xn, gy(c), 4.5, 0, Math.PI * 2); ctx.fill();
         ctx.fillStyle = P.navy; ctx.beginPath(); ctx.arc(xn, gy(s), 4.5, 0, Math.PI * 2); ctx.fill();
         ctx.font = '12px sans-serif'; ctx.textAlign = 'left';
-        ctx.fillStyle = P.coral; ctx.fillText('横の影 cos θ', gx0 + 6, gy(1.2) + 2);
-        ctx.fillStyle = P.navy; ctx.fillText('縦の影 sin θ', gx0 + 6, gy(-1.2) + 8);
+        ctx.fillStyle = P.coral; ctx.fillText(tr('横の影 cos θ', 'horizontal shadow cos θ'), gx0 + 6, gy(1.2) + 2);
+        ctx.fillStyle = P.navy; ctx.fillText(tr('縦の影 sin θ', 'vertical shadow sin θ'), gx0 + 6, gy(-1.2) + 8);
 
         const dn = Math.round(th);
-        st.innerHTML = '点は、1 から <b>' + dn + ' 度</b>回った所です'
+        st.innerHTML = EN
+            ? 'The point is at the place turned <b>' + dn + (dn === 1 ? ' degree' : ' degrees') + '</b> from 1'
+                + (dn === 360 ? ' (one turn)' : dn === 720 ? ' (two turns)' : dn > 360 ? ' (one turn and ' + (dn - 360) + (dn === 361 ? ' degree' : ' degrees') + ' more)' : '')
+                + '. The horizontal shadow (red) is cos θ = <b>' + signed(+ftaNum(c)) + '</b>, and the vertical shadow (navy) is sin θ = <b>' + signed(+ftaNum(s)) + '</b>.'
+                + ' Click the circle or the waves to see the place turned to that angle.'
+            : '点は、1 から <b>' + dn + ' 度</b>回った所です'
             + (dn === 360 ? '（一周）' : dn === 720 ? '（二周）' : dn > 360 ? '（一周して、さらに ' + (dn - 360) + ' 度）' : '')
             + '。横の影（赤）は cos θ = <b>' + signed(+ftaNum(c)) + '</b>、縦の影（紺）は sin θ = <b>' + signed(+ftaNum(s)) + '</b> です。'
             + ' 円か波の上をクリックすると、その角度まで回した所が出ます。';
     }
-    view.canvas.setAttribute('aria-label', '左に半径 1 の円の上の点と、横の軸への影（cos θ、赤）と縦の軸への影（sin θ、紺）。右に、回った角度を横にとって二つの影の長さを並べた波。点が回り続けると、影は 1 と −1 のあいだを行き来し、二つの波になる。');
+    view.canvas.setAttribute('aria-label', tr('左に半径 1 の円の上の点と、横の軸への影（cos θ、赤）と縦の軸への影（sin θ、紺）。右に、回った角度を横にとって二つの影の長さを並べた波。点が回り続けると、影は 1 と −1 のあいだを行き来し、二つの波になる。',
+        'On the left, a point on a circle of radius 1, its shadow on the horizontal axis (cos θ, red) and its shadow on the vertical axis (sin θ, navy). On the right, waves that put the angle turned on the horizontal axis and line up the lengths of the two shadows along it. As the point goes on turning, the shadows go back and forth between 1 and −1 and become two waves.'));
     view.onResize = draw;
     draw();
 }
@@ -1928,9 +2000,17 @@ function mountEulerCompound(host) {
         msg += '円の上の、道のり θ の点（金の輪）e<sup>iθ</sup> = ' + ftaComplex(tgt[0], tgt[1]) + ' まで、あと ' + ftaPos(dist) + ' です。';
         if (n < 200) msg += ' 途中で遠ざかることもありますが、n を十分大きくすると、行き着く先は金の輪に近づきます。';
         msg += ' 円の上をクリックすると、θ を選べます。';
+        if (EN) {
+            msg = 'θ = <b>' + name + '</b>, n = <b>' + n + '</b>. The place arrived at (red) when 1 is multiplied by 1 + iθ/n ' + times(n) + ' is <b>' + ends + '</b>'
+                + (inV ? '' : ' (outside the figure)') + ', and its distance from 0 is ' + ftaPos(Math.hypot(end[0], end[1])) + ' (numbers are rounded to two decimal places).';
+            msg += ' It is ' + ftaPos(dist) + ' away from the point at distance θ along the circle (the gold ring), e<sup>iθ</sup> = ' + ftaComplex(tgt[0], tgt[1]) + '.';
+            if (n < 200) msg += ' It sometimes moves away on the way, but when n is made large enough, the place arrived at draws near to the gold ring.';
+            msg += ' Click the circle to choose θ.';
+        }
         st.innerHTML = msg;
     }
-    view.canvas.setAttribute('aria-label', '1 に 1 + iθ/n を n 回掛けた点を線でつないだ図。円の上の、1 から道のり θ の点（金の輪）が e の iθ 乗。n を大きくすると、行き着く先が金の輪に近づく。θ = π なら −1。');
+    view.canvas.setAttribute('aria-label', tr('1 に 1 + iθ/n を n 回掛けた点を線でつないだ図。円の上の、1 から道のり θ の点（金の輪）が e の iθ 乗。n を大きくすると、行き着く先が金の輪に近づく。θ = π なら −1。',
+        'A figure that connects with lines the points made by multiplying 1 by 1 + iθ/n n times. The point on the circle at distance θ from 1 (the gold ring) is e to the power iθ. As n is made larger, the place arrived at draws near to the gold ring. When θ = π it is −1.'));
     view.onResize = draw;
     draw();
 }
@@ -1959,6 +2039,13 @@ function arPi(deg) {
 function arTurns(deg) {
     const a = Math.abs(deg);
     const k = Math.floor(a / 360 + 1e-9), rest = Math.round(a - k * 360);
+    if (EN) {
+        if (a === 0) return 'not turned';
+        const parts = [];
+        if (k) parts.push(k === 1 ? 'one full rotation' : k + ' full rotations');
+        if (rest) parts.push(rest + '°');
+        return 'turned ' + parts.join(' and ') + (deg < 0 ? ' the other way' : '');
+    }
     const dir = deg < 0 ? '逆向きに' : '';
     if (a === 0) return '回っていない';
     if (k === 0) return dir + rest + '° 回った';
@@ -1980,9 +2067,9 @@ function mountAngleFaces(host) {
     let anim = null;
     const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const rad = d => d * Math.PI / 180;
-    const sl = slider(row, { label: '回った量 θ（度）', min: -360, max: 720, value: th, step: 5, onInput: v => { anim = null; th = v; draw(); } });
+    const sl = slider(row, { label: tr('回った量 θ（度）', 'Turned by θ (°)'), min: -360, max: 720, value: th, step: 5, onInput: v => { anim = null; th = v; draw(); } });
     [-90, 30, 90, 180, 360, 420].forEach(d => button(row2, (d < 0 ? '−' + (-d) : d) + '°', () => { anim = null; th = d; sl.value = d; draw(); }));
-    button(row2, '回し続ける', () => {
+    button(row2, tr('回し続ける', 'Keep turning'), () => {
         if (reduce) { th = 720; sl.value = th; draw(); return; }
         anim = { t0: performance.now(), from: th >= 720 ? 0 : th };
         requestAnimationFrame(tick);
@@ -2051,8 +2138,8 @@ function mountAngleFaces(host) {
         drawArrow(ctx, cx, cy, px, py, P.ink, 2);
         ctx.fillStyle = P.gold; ctx.beginPath(); ctx.arc(px, py, 5.5, 0, Math.PI * 2); ctx.fill();
         ctx.font = '11px sans-serif';
-        if (Math.abs(c) > 0.2) { ctx.fillStyle = P.coral; ctx.textAlign = 'center'; ctx.fillText('横 cos θ', cx + R * c / 2, cy + (s >= 0 ? 15 : -8)); }
-        if (Math.abs(s) > 0.2) { ctx.fillStyle = P.navy; ctx.textAlign = c >= 0 ? 'right' : 'left'; ctx.fillText('縦 sin θ', cx + (c >= 0 ? -6 : 6), cy - R * s / 2); }
+        if (Math.abs(c) > 0.2) { ctx.fillStyle = P.coral; ctx.textAlign = 'center'; ctx.fillText(tr('横 cos θ', 'horiz. cos θ'), cx + R * c / 2, cy + (s >= 0 ? 15 : -8)); }
+        if (Math.abs(s) > 0.2) { ctx.fillStyle = P.navy; ctx.textAlign = c >= 0 ? 'right' : 'left'; ctx.fillText(tr('縦 sin θ', 'vert. sin θ'), cx + (c >= 0 ? -6 : 6), cy - R * s / 2); }
 
         const pi = arPi(th);
         let msg = '回った量：<b>' + (th < 0 ? '−' + (-th) : th) + '°</b>（' + arTurns(th) + '）。';
@@ -2060,9 +2147,17 @@ function mountAngleFaces(host) {
         msg += '棒の先の横 cos θ ≈ <b>' + arNum(c) + '</b>、縦 sin θ ≈ <b>' + arNum(s) + '</b>。';
         msg += '複素数で書くと、およそ <b>' + ftaComplex(c, s) + '</b>（cos θ + i sin θ = e<sup>iθ</sup>）。';
         msg += ' 円をクリックするか、つまみで θ を選べます。';
+        if (EN) {
+            msg = 'Amount turned: <b>' + (th < 0 ? '−' + (-th) : th) + '°</b> (' + arTurns(th) + ').';
+            msg += ' The distance along the circle, with the direction of turning attached (radian measure; clockwise is minus): <b>' + (pi ? pi + ' ≈ ' : '') + arNum(rad(th)) + '</b>.';
+            msg += ' The tip of the rod: horizontal cos θ ≈ <b>' + arNum(c) + '</b>, vertical sin θ ≈ <b>' + arNum(s) + '</b>.';
+            msg += ' Written as a complex number, about <b>' + ftaComplex(c, s) + '</b> (cos θ + i sin θ = e<sup>iθ</sup>).';
+            msg += ' Click the circle or use the slider to choose θ.';
+        }
         st.innerHTML = msg;
     }
-    view.canvas.setAttribute('aria-label', '半径 1 の円と、0 から伸びる長さ 1 の棒。棒の先の横の位置（赤・cos θ）と縦の位置（紺・sin θ）、1 から棒の先まで円の上を進んだ道のり（金）、真ん中に回った量の印（赤い渦巻き。一回転ごとに外へずれる）を描く。');
+    view.canvas.setAttribute('aria-label', tr('半径 1 の円と、0 から伸びる長さ 1 の棒。棒の先の横の位置（赤・cos θ）と縦の位置（紺・sin θ）、1 から棒の先まで円の上を進んだ道のり（金）、真ん中に回った量の印（赤い渦巻き。一回転ごとに外へずれる）を描く。',
+        'A circle of radius 1 and a rod of length 1 extending from 0. It draws the horizontal position of the tip of the rod (red, cos θ) and its vertical position (navy, sin θ), the distance advanced along the circle from 1 to the tip of the rod (gold), and in the middle a mark of the amount turned (a red spiral that shifts outward with each full rotation).'));
     view.onResize = draw;
     draw();
 }
@@ -2077,8 +2172,8 @@ function mountAngleAdd(host) {
     const st = status(host);
     let a = 30, b = 45;
     const rad = d => d * Math.PI / 180;
-    slider(row, { label: '角度 a（度）', min: 0, max: 360, value: a, step: 5, onInput: v => { a = v; draw(); } });
-    slider(row, { label: '角度 b（度）', min: 0, max: 360, value: b, step: 5, onInput: v => { b = v; draw(); } });
+    slider(row, { label: tr('角度 a（度）', 'Angle a (degrees)'), min: 0, max: 360, value: a, step: 5, onInput: v => { a = v; draw(); } });
+    slider(row, { label: tr('角度 b（度）', 'Angle b (degrees)'), min: 0, max: 360, value: b, step: 5, onInput: v => { b = v; draw(); } });
     function draw() {
         const { ctx, W, H } = view;
         ctx.clearRect(0, 0, W, H);
@@ -2109,9 +2204,15 @@ function mountAngleAdd(host) {
         let msg = '角度 a = <b>' + a + '°</b> の点に、角度 b = <b>' + b + '°</b> の点を掛けると、角度 a + b = <b>' + (a + b) + '°</b> の点（金）に行きます。';
         msg += '横：cos a cos b − sin a sin b ≈ <b>' + arNum(re) + '</b>、cos(a + b) ≈ <b>' + arNum(Math.cos(rad(a + b))) + '</b>。';
         msg += '縦：sin a cos b + cos a sin b ≈ <b>' + arNum(im) + '</b>、sin(a + b) ≈ <b>' + arNum(Math.sin(rad(a + b))) + '</b>。';
+        if (EN) {
+            msg = 'When the point at angle a = <b>' + a + '°</b> is multiplied by the point at angle b = <b>' + b + '°</b>, it goes to the point at angle a + b = <b>' + (a + b) + '°</b> (gold).';
+            msg += ' Horizontal: cos a cos b − sin a sin b ≈ <b>' + arNum(re) + '</b>, cos(a + b) ≈ <b>' + arNum(Math.cos(rad(a + b))) + '</b>.';
+            msg += ' Vertical: sin a cos b + cos a sin b ≈ <b>' + arNum(im) + '</b>, sin(a + b) ≈ <b>' + arNum(Math.sin(rad(a + b))) + '</b>.';
+        }
         st.innerHTML = msg;
     }
-    view.canvas.setAttribute('aria-label', '半径 1 の円の上に、角度 a の点（紺）、角度 b の点（灰）、二つを掛けた角度 a + b の点（金）と、a から a + b へ回る弧を描く。');
+    view.canvas.setAttribute('aria-label', tr('半径 1 の円の上に、角度 a の点（紺）、角度 b の点（灰）、二つを掛けた角度 a + b の点（金）と、a から a + b へ回る弧を描く。',
+        'On a circle of radius 1 it draws the point at angle a (navy), the point at angle b (gray), the point at angle a + b made by multiplying the two (gold), and the arc that turns from a to a + b.'));
     view.onResize = draw;
     draw();
 }

@@ -1,0 +1,234 @@
+{
+ "説明": "state-core.json の図の英語版（build-state-core-svg.py が読む）。字＝日本語の字→英語の字、丸＝丸の中の字の行、図＝英語の図だけの置き場所。言葉は READER-state-loop-cases-en.md にそろえる",
+ "字": {
+  "能動": "Doing",
+  "変わっている": "Changing",
+  "→ 変わっている": "→ Changing",
+  "状態": "State",
+  "いつも通り": "As usual",
+  "揺れている": "Shaken",
+  "守っている": "Protecting",
+  "抱えている": "Holding",
+  "恐れ": "Fear",
+  "囚われ": "Grip",
+  "耐性": "Tolerance",
+  "圧": "Pressure",
+  "支え": "Support",
+  "目標へ向けて、環境に働きかける": "Acting on the environment toward the goal",
+  "選ばずに、気づくとなっている": "Not chosen; it has happened once noticed",
+  "Falling のうち、囚われがゆるむ動き": "The kind of Falling where the grip loosens",
+  "五つのプロパティの組み合わせに付けた名前": "Name given to a combination of five properties",
+  "現状（As-Is）": "Current state (As-Is)",
+  "目標・成果（To-Be）": "Goal or outcome (To-Be)",
+  "はじめの目標": "Original goal",
+  "ギャップ": "Gap",
+  "現状と目標の差": "Current vs. goal",
+  "目標が変わる": "The goal changes",
+  "引かれて、上がる": "Drawn, it rises",
+  "右上の目標へ動くあいだに、状態が変わっていく。当てはめは Claude の読み": "The state changes while moving toward the goal at the upper right. The way the model is applied is Claude's reading",
+  "上から下へ、目標に向かう": "From top to bottom, toward the goal",
+  "囚われがゆるむ": "The grip loosens",
+  "空": "Blank",
+  "中くらい": "Medium",
+  "ゆるい": "Loose",
+  "足りている": "Enough",
+  "ぎりぎり": "Only just enough",
+  "小さい": "Small",
+  "活用していない": "Not being made use of",
+  "メロスの心の状態遷移（一日の単位）": "State transitions in Melos's mind (on the scale of a day)",
+  "歌って歩く": "Walking and singing",
+  "ゆっくり歩こう": "“I'll walk slowly”",
+  "泳ぐ、走る": "Swimming, running",
+  "川を渡り、峠へ": "Over the river, to the pass",
+  "力が尽きる": "His strength gives out",
+  "がくりと膝を折る": "His knees buckle",
+  "峠の下": "At the foot of the pass",
+  "もう、どうでもいい": "“Nothing matters anymore”",
+  "まどろむ": "Dozing",
+  "希望が生れる": "Hope arises",
+  "水を、一くち飲む": "A sip of water",
+  "泉のあと": "After the spring",
+  "悪い夢だ、と遠ざける": "Pushes it away as a bad dream",
+  "走る": "Running",
+  "信頼に報いる": "To repay the trust",
+  "引かれる": "Being drawn",
+  "大きいものの為に": "For something larger",
+  "夕日の中": "In the light of the setting sun",
+  "まだ陽は沈まぬ": "“The sun hasn't set yet”",
+  "打ち明ける": "Confiding",
+  "刑場で、友に": "In his friend, at the execution ground",
+  "友が、受けとめる": "His friend accepts it",
+  "刑場のあと": "After the execution ground",
+  "材料から読めない": "Cannot be read from the story",
+  "はじめ：信実を見せる": "At first: to show that good faith exists",
+  "途中から：もっと大きいもの": "Partway on: something larger",
+  "峠の下で、投げ出す": "Giving up at the foot of the pass",
+  "泉のあと、走り出す": "Starting to run after drinking from the spring",
+  "夕日の中を走る": "Running in the light of the setting sun",
+  "刑場で、友に打ち明ける": "Confiding in his friend at the execution ground",
+  "裏切り者になりうる自分（悪）を、守れないこと（ずっと、同じ）": "Being unable to protect a self that could become a traitor (the same throughout)",
+  "強い。「これが、私の定った運命なのかも知れない」": "Strong. “Perhaps this is the fate appointed for me.”",
+  "強いまま。「悪い夢だ。忘れてしまえ」": "Still strong. “It was a bad dream. Forget it.”",
+  "強くは見えない。「間に合う、間に合わぬは問題でないのだ」": "It no longer looks strong. “Whether I make it in time or not is beside the point.”",
+  "さらに、ゆるむ。「悪い夢を見た」": "Loosens further. “I had a bad dream.”",
+  "余裕が戻る。「ゆっくり歩こう」": "He has room to spare again. “I'll walk slowly.”",
+  "尽きる": "Runs out",
+  "水と眠りで戻る。「私は、信じられている」": "Water and sleep restore it. “I am trusted.”",
+  "体は尽きかける。信じられていることが効く": "His body is nearly spent. Being trusted helps",
+  "使い果たしている": "Used up",
+  "日没まで、間がある": "There is time before sunset",
+  "日没と、友の命。耐性を超える": "Sunset and his friend's life. Goes beyond tolerance",
+  "日没が迫る。耐性に収まり、走れている": "Sunset is approaching. Within tolerance, and he can run",
+  "もう駄目だと言われる。それでも、走れている": "He is told it is too late. Even so, he can keep running",
+  "間に合い、解けている": "He made it in time and the pressure has lifted",
+  "湧き水を飲む": "He drinks spring water",
+  "「信じられているから走るのだ」": "“I run because I am trusted.”",
+  "友に話し、友が受けとめる": "He tells his friend, who accepts what he tells him",
+  "フリーレンの心の状態遷移（年の単位）": "State transitions in Frieren's mind (on the scale of years)",
+  "旅の終わりから": "From the end of the journey",
+  "50 年ほど": "About 50 years",
+  "見送る": "Seeing him off",
+  "葬儀で": "At the funeral",
+  "揺れる": "Being shaken",
+  "別れに、涙が出る": "Tears come at the parting",
+  "ヒンメルの葬儀": "Himmel's funeral",
+  "旅に出る": "Setting out on a journey",
+  "人間を知るために": "To get to know humans",
+  "抱えていられる": "Being able to go on holding",
+  "内面化したヒンメルが効く": "The Himmel she has internalized helps",
+  "ハイターの家へ来る途中から": "From the journey to Heiter's house",
+  "家での数年": "Through the years there",
+  "わけを尋ねる": "Asking why",
+  "なぜ、フェルンを救ったのか": "Why did he save Fern?",
+  "ハイターの解釈を、受け容れる": "Accepts Heiter's interpretation",
+  "覚悟し、待ち、見送る": "Prepares herself, waits, sees him off",
+  "フェルンとの旅": "Journeying with Fern",
+  "旅をする": "Journeying",
+  "弟子と": "With her pupil",
+  "はじめ：空": "At first: blank",
+  "途中から：人間を知る": "Partway on: to get to know humans",
+  "旅の終わりから、50 年ほど": "About 50 years from the end of the journey",
+  "ハイターの家へ来る途中から、家での数年": "From the journey to Heiter's house through the years she spends there",
+  "ハイターの解釈を受け容れてから、旅立つまで": "From accepting Heiter's interpretation until setting out on her journey",
+  "候補：悲しい自分（弱）を、守れないこと（ずっと、同じ）": "Candidate: being unable to protect her sad self (the same throughout)",
+  "中くらい。深く関わらない": "Medium. She does not get deeply involved",
+  "中くらいから、ゆるみはじめる": "Starts to loosen from medium",
+  "中くらいから、ゆるいへ": "From medium to loose",
+  "足りている。内面化したヒンメルが効いている": "Enough. The Himmel she has internalized helps",
+  "増えていく。内面化したヒンメルと、つながる": "Increasing. She connects with the Himmel she has internalized",
+  "別れ。耐性に迫る": "Parting. Presses close to the limit of tolerance",
+  "会えないことは続く。耐性は超えていない": "She still cannot see him. Has not gone beyond tolerance",
+  "ハイターの命が、長くない。続いて、別れ": "Heiter has little time left to live. Then comes the parting",
+  "仲間はいるが、活用していない": "She has companions but makes no use of their support",
+  "仲間がそばにいる。活用しているかは、まだ読めない": "Her companions are beside her. Whether she makes use of their support cannot yet be read",
+  "はじめは少ない。家で、ハイターとフェルンに関わりはじめる": "Little at first. At the house she begins to get involved with Heiter and Fern",
+  "わけを尋ね、ハイターの解釈を受けとる": "She asks why and takes in Heiter's interpretation",
+  "フェルンとの関わりを、活用している": "She makes use of her relationship with Fern"
+ },
+ "丸": {
+  "いつも通り": [
+   "As",
+   "usual"
+  ],
+  "揺れている": [
+   "Shaken"
+  ],
+  "守っている": [
+   "Protecting"
+  ],
+  "抱えている": [
+   "Holding"
+  ],
+  "？": [
+   "?"
+  ],
+  "空": [
+   "Blank"
+  ],
+  "人間を知る": [
+   "Get to",
+   "know",
+   "humans"
+  ],
+  "信実を見せる": [
+   "Show",
+   "good",
+   "faith"
+  ],
+  "もっと大きいもの": [
+   "Something",
+   "larger"
+  ]
+ },
+ "図": {
+  "melos": {
+   "cols": [
+    104,
+    310,
+    545,
+    775,
+    1020
+   ],
+   "steps": [
+    {
+     "dat": [
+      36,
+      -76,
+      "end"
+     ],
+     "fat": [
+      48,
+      -100
+     ]
+    },
+    {
+     "at": [
+      365,
+      415
+     ]
+    },
+    {},
+    {
+     "dat": [
+      -16,
+      -86,
+      "end"
+     ]
+    },
+    {}
+   ]
+  },
+  "frieren": {
+   "cols": [
+    104,
+    300,
+    530,
+    790,
+    1040
+   ],
+   "steps": [
+    {
+     "ndx": 20,
+     "fat": [
+      8,
+      -106
+     ]
+    },
+    {
+     "fat": [
+      0,
+      -96
+     ]
+    },
+    {
+     "dat": [
+      -16,
+      -92,
+      "end"
+     ]
+    },
+    {}
+   ]
+  }
+ }
+}

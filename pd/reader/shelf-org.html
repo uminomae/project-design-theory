@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 並べたページの多くが工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 shelf-org-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="robots" content="noindex">
     <title>経営学と金融の目次 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/shelf-org.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/shelf-org.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/shelf-org-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="プロジェクトの語の定義と、経営学と金融の見方を扱うモジュールの並び。プロジェクトとは・プロジェクトデザインとは・プロジェクトマネジメントとは・計画とは・構想とは・デザインとは、経営学の考え方は、どこまで効くか・ミンツバーグの学派を、駆動源と創造の流れにつなぐ・野中郁次郎の理想を目指すとき、どこに気をつけるか・Love駆動開発を、事業構想の授業につなぐ・影響を受けた論、負債とは。">
     <meta property="og:title" content="経営学と金融の目次">
@@ -90,6 +93,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="shelf-org.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="shelf-org-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -106,7 +113,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/reader-shelves/READER-shelf-org.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>経営学と金融の目次 <span class="reader-version" data-reader-version="1.065" title="版。直すたびに 0.001 上がります">ver. 1.065</span></h1>
+                <h1>経営学と金融の目次 <span class="reader-version" data-reader-version="1.066" title="版。直すたびに 0.001 上がります">ver. 1.066</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="sorg-gist"><span class="reader-lead__label">ざっくりいうと</span>

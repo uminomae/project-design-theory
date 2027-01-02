@@ -122,7 +122,7 @@ Later he applied the same view to groups. The speed of work in a factory is dete
 
 <a id="pdy-afreud"></a>Anna Freud writes that, within psychoanalytic theory, the term "defense" was the earliest expression of the dynamic standpoint. The term first appears in a study of 1894 by her father, Sigmund Freud. There it referred to the ego's struggle against painful or unbearable ideas or feelings (p.45 of the English translation).
 
-What sets defenses in motion, she says, is mainly three anxieties: anxiety about the instincts, anxiety about the outside world, and anxiety of conscience. Strife between opposing impulses alone can also set defenses in motion (pp.73–74). The order of anxiety and defense is looked at in "[What Is Anxiety](anxiety.html#不安が先か守りが先か)" (in Japanese).
+What sets defenses in motion, she says, is mainly three anxieties: anxiety about the instincts, anxiety about the outside world, and anxiety of conscience. Strife between opposing impulses alone can also set defenses in motion (pp.73–74). The order of anxiety and defense is looked at in "[What Is Anxiety](anxiety-en.html#which-comes-first-anxiety-or-protection)".
 
 </details>
 
@@ -136,7 +136,7 @@ He also writes that, although defenses often look like the marks of major psychi
 
 <details><summary>More — assessing defenses by level (Di Giuseppe and Perry)</summary>
 
-<a id="pdy-perry"></a>Di Giuseppe and Perry call defense mechanisms a psychodynamic concept, and define them as automatic processes that mediate the response to emotional [conflicts](conflict-en.html) and to internal or external stress. They describe a way of assessing defenses with a hierarchy of seven levels, which Vaillant had proposed and Perry had made usable for assessment (pp.2, 4). What the levels contain is in "[What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛の種類と水準)" (in Japanese).
+<a id="pdy-perry"></a>Di Giuseppe and Perry call defense mechanisms a psychodynamic concept, and define them as automatic processes that mediate the response to emotional [conflicts](conflict-en.html) and to internal or external stress. They describe a way of assessing defenses with a hierarchy of seven levels, which Vaillant had proposed and Perry had made usable for assessment (pp.2, 4). What the levels contain is in "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#kinds-and-levels-of-defense)".
 
 </details>
 
@@ -241,7 +241,7 @@ The object can change any number of times. When a drive is attached so closely t
 
 Freud writes that such changes in the drives can also be regarded as modes of defense against them (1915, p. 69). Taking this up, Anna Freud listed ten methods of defense: regression, repression, reaction-formation, isolation, undoing, projection, introjection, turning against the self, reversal, and sublimation (or displacement of aims) (p. 47).
 
-The ways in which a force changes direction are thus also kinds of defense. The present way of dividing them is in "[What are psychological defense mechanisms?](defense-mechanisms.html)" (in Japanese).
+The ways in which a force changes direction are thus also kinds of defense. The present way of dividing them is in "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)".
 
 For example, suppose someone was angry with a manager, could not say so, and later blames themselves. The one the anger is directed at may have changed from the manager to oneself.
 
@@ -266,7 +266,7 @@ Going back is not described only as failure. Klein writes that, in young childre
 
 There are two ways of shifting to the same place: adding to the driving forces, and reducing the restraining ones. Lewin held that, even when the place reached is the same, tension is relatively high in the first case and relatively low in the second (1947, reprint p. 217). He was writing about the pace of work in a factory; applying it to the mind is this page's reading.
 
-What loosens a defense is described in "[What are psychological defense mechanisms?](defense-mechanisms.html)" (in Japanese), and going back to an earlier stage in adulthood in "[the stages of ego development](developmental-stages.html)" (in Japanese). The "earlier stage" Freud speaks of, however, is a stage in the development of the sexual drive (libido). It uses a different yardstick from the stages of ego development.
+What loosens a defense is described in "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)", and going back to an earlier stage in adulthood in "[the stages of ego development](developmental-stages-en.html)". The "earlier stage" Freud speaks of, however, is a stage in the development of the sexual drive (libido). It uses a different yardstick from the stages of ego development.
 
 ### What are the factors, and which page does each lead to?
 
@@ -276,12 +276,12 @@ What loosens a defense is described in "[What are psychological defense mechanis
 
 | Factor | In the scene of the meeting | Page with more detail |
 |---|---|---|
-| What moves one toward something (wishes and emotions) | Wanting to answer honestly. Wanting to get help soon | [Emotion](emotion.html) (in Japanese) |
-| Anxiety | If the delay becomes known, I may be blamed | [Anxiety](anxiety.html) (in Japanese) |
-| Defenses | Falling silent. Changing the subject | [Psychological defense mechanisms](defense-mechanisms.html) (in Japanese) |
+| What moves one toward something (wishes and emotions) | Wanting to answer honestly. Wanting to get help soon | [Emotion](emotion-en.html) |
+| Anxiety | If the delay becomes known, I may be blamed | [Anxiety](anxiety-en.html) |
+| Defenses | Falling silent. Changing the subject | [Psychological defense mechanisms](defense-mechanisms-en.html) |
 | How they face each other | Wanting to say it, yet unable to | [Conflict](conflict-en.html) |
 | The side one is not aware of | Not knowing oneself why one fell silent | [The unconscious](unconscious-en.html) |
-| Going back to an earlier stage | Shrinking like a child who has been scolded | [The stages of ego development](developmental-stages.html) (in Japanese) |
+| Going back to an earlier stage | Shrinking like a child who has been scolded | [The stages of ego development](developmental-stages-en.html) |
 
 </div>
 
@@ -341,8 +341,8 @@ For someone who has fallen silent, looking at both the force that would say it a
 |---|---|---|
 | State of mind | The condition of the mind at each time. Psychodynamics are the interaction of the forces at work behind it | — |
 | A state of mind shifting | Changing from one state to another. There are also times when forces are struggling and yet the state does not change | As one model: [What Is the Fear-and-Grip State Transition Model?](state-loop-en.html) (under construction) |
-| Psychological defense mechanism | The movement on the protecting side within psychodynamics | [What Are Psychological Defense Mechanisms](defense-mechanisms.html) (in Japanese) |
-| Emotion | Something that wells up within psychodynamics, or that pushes the next movement | [What Is Emotion](emotion.html) (in Japanese) |
+| Psychological defense mechanism | The movement on the protecting side within psychodynamics | [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html) |
+| Emotion | Something that wells up within psychodynamics, or that pushes the next movement | [What Is Emotion?](emotion-en.html) |
 
 </div>
 
@@ -383,7 +383,7 @@ Even in the vortex, the two intentions can still be told apart. Without an inter
 | [People Side of Current State Analysis: the chapter on looking at the dynamics](psyche-asis-en.html#pa-axes) | The fifth view in pjdhiro's method. It divides psychodynamics into factors and looks at them in combination. It lines up three dynamics: the grip of protecting, the means of protecting, and the two signals |
 | [What Is the Fear-and-Grip State Transition Model?](state-loop-en.html) (under construction) | One model that looks at movements of the mind from fear and from the grip of protecting. It looks at how the balance of forces changes and the state shifts |
 | [Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html) (under construction) | A method that follows, in one situation, how things might move next |
-| [What Is Emotion](emotion.html#emo-drive) (in Japanese) | What pushes an emotion that is just being born into its next movement |
+| [What Is Emotion?](emotion-en.html#emo-drive) | What pushes an emotion that is just being born into its next movement |
 
 </div>
 
@@ -407,7 +407,7 @@ The five factors of pressure, fear, grip, tolerance and support are the terms of
 
 </div>
 
-All but one of these are in the chapters of "[People Side of Current State Analysis](psyche-asis-en.html)". What draws one in was added from "[What Is the Fear-and-Grip State Transition Model?](state-loop-en.html)"; it is looked at in "[What Is Falling?](falling.html)" (in Japanese), the differences in what fear tries to protect in "[the kinds of fear](protected-holes-en.html)", and the two signals in "[the signals of survival and trust](survival-trust-signals-en.html)".
+All but one of these are in the chapters of "[People Side of Current State Analysis](psyche-asis-en.html)". What draws one in was added from "[What Is the Fear-and-Grip State Transition Model?](state-loop-en.html)"; it is looked at in "[What Is Falling?](falling-en.html)", the differences in what fear tries to protect in "[the kinds of fear](protected-holes-en.html)", and the two signals in "[the signals of survival and trust](survival-trust-signals-en.html)".
 
 The chapter on looking at the dynamics lines up three dynamics, according to what is used as factors. The two columns on the left are taken from that chapter. The right-hand column is Claude's reading.
 
@@ -423,7 +423,7 @@ The chapter on looking at the dynamics lines up three dynamics, according to wha
 
 ### Where do they come from?
 
-The means of protecting are looked at with three axes: evil and weakness, defense and control, self and other. Their starting point is the integrated psychoanalytic theory of the psychiatrist Shinya Nitta. Nitta calls dissociation the stripping away of a defense, and writes that anxiety is itself dissociation ("[What Is Anxiety](anxiety.html)", in Japanese). pjdhiro takes hints from this theory. The definition on this page was not taken from Nitta's theory.
+The means of protecting are looked at with three axes: evil and weakness, defense and control, self and other. Their starting point is the integrated psychoanalytic theory of the psychiatrist Shinya Nitta. Nitta calls dissociation the stripping away of a defense, and writes that anxiety is itself dissociation ("[What Is Anxiety](anxiety-en.html)"). pjdhiro takes hints from this theory. The definition on this page was not taken from Nitta's theory.
 
 ### The first model
 
@@ -474,5 +474,5 @@ This page was written by Claude at pjdhiro's request (2026-12-28). The definitio
 - Johansson, R., Björklund, M., Hornborg, C., et al. (2013). [Affect-focused psychodynamic psychotherapy for depression and anxiety through the Internet](https://doi.org/10.7717/peerj.102). *PeerJ*, 1, e102. (Checked in the text at [PMC3709106](https://pmc.ncbi.nlm.nih.gov/articles/PMC3709106/). Introduction and Figure 2. Malan's triangles are as summed up in this paper)
 - Vierl, L., Von Bremen, C., Hagmayer, Y., Benecke, C., & Sell, C. (2023). [How are psychodynamic conflicts associated with personality functioning? A network analysis](https://doi.org/10.3389/fpsyg.2023.1152150). *Frontiers in Psychology*, 14, 1152150. (Checked in the text. pp.1–3. The contents of OPD-2 are as summed up in this paper)
 - Barnard, A., & Flotman, A.-P. (2020). [Coping Dynamics of Consulting Psychology Doctoral Students Transitioning a Professional Role Identity: A Systems Psychodynamic Perspective](https://doi.org/10.3390/ijerph17155492). *International Journal of Environmental Research and Public Health*, 17(15), 5492. (Checked in the text at [PMC7432064](https://pmc.ncbi.nlm.nih.gov/articles/PMC7432064/). Section 2.1. The account of systems psychodynamics is as summed up in this paper)
-- The page "[解離理論](https://www.seishin-bunseki.jp/category/2010409.html)" (Dissociation theory) in the section 精神分析統合理論 (Integrated psychoanalytic theory) of the website of 新田信也 (Shinya Nitta) (in Japanese; the text was checked for "[What Is Anxiety](anxiety.html)" (in Japanese))
+- The page "[解離理論](https://www.seishin-bunseki.jp/category/2010409.html)" (Dissociation theory) in the section 精神分析統合理論 (Integrated psychoanalytic theory) of the website of 新田信也 (Shinya Nitta) (in Japanese; the text was checked for "[What Is Anxiety](anxiety-en.html)")
 - Kotobank, "[力動](https://kotobank.jp/word/%E5%8A%9B%E5%8B%95-408684)" (*rikidō*) (*Seisen-ban Nihon Kokugo Daijiten*) and "[力動精神医学](https://kotobank.jp/word/%E5%8A%9B%E5%8B%95%E7%B2%BE%E7%A5%9E%E5%8C%BB%E5%AD%A6-148455)" (dynamic psychiatry) (*Kaitei Shinpan Sekai Daihyakka Jiten*; *Britannica Kokusai Daihyakka Jiten: Shō-kōmoku Jiten*) (in Japanese)

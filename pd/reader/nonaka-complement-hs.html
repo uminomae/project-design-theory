@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 nonaka-complement-hs-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="読む：野中の知識創造の説明から「二つの問い」を立て、心の守り・条件・規範で答えを組み直し「理想を目指すときの注意点」に至る。SECI の説明もその問いの内">
     <title>やさしく読む 野中の知識創造 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/nonaka-complement-hs.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/nonaka-complement-hs.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/nonaka-complement-hs-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="読み物「野中郁次郎の理想を目指すとき、どこに気をつけるか」を、高校生にも読めるように短く、やさしく言い直した解説。野中郁次郎の知識創造（暗黙知と形式知・SECI・らせん・場）を紹介し、「共感」「愛」「ケア」「信頼」「共通善」の五つの言葉に、分かれてぶつかる側と心が自分を守る動きが抜けているように見えることを見る。同じ言葉が逆の向きにも働くこと、言葉を支えていた終身雇用のような条件、それでもそこそこうまくいく理由（未熟な守りと、家族を営むような規範）、理想を目指すときに当てる八つの問いまでをたどる（工事中）。">
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="nonaka-complement-hs.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="nonaka-complement-hs-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -108,7 +115,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/nonaka-complement/READER-nonaka-complement-hs.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>やさしく読む 野中の知識創造 <span class="reader-version" data-reader-version="1.039" title="版。直すたびに 0.001 上がります">ver. 1.039</span></h1>
+                <h1>やさしく読む 野中の知識創造 <span class="reader-version" data-reader-version="1.040" title="版。直すたびに 0.001 上がります">ver. 1.040</span></h1>
                 <p class="reader-subtitle">野中郁次郎の理想を目指すとき、どこに気をつけるか（高校生向けのやさしい解説）</p>
             </header>
             <article class="reader-article prose-block">

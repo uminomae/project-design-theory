@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/situation-analysis-en.html directly.
+  Source: knowledge/research/flow-patterns/READER-situation-analysis-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of situation-analysis.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: situation-analysis.html, "プロジェクトの現状分析の目次") of "Contents: Analyzing the Current State of a Project". When analyzing the current state of a project, which method should be used to look at which part? Using the terms in the flow diagram on HOME, this page groups and lists PESTEL, Five Forces, 7S, As-Is analysis of business processes, SWOT, BCG's product portfolio and the method for analyzing the current state of the mind, one example of pjdhiro's practice. The seven groups cover methods that look at the environment, input, the organization, people's minds, work and output, and those that set one's own side against the environment. A chapter on the time axis adds As-Is/To-Be, which puts the current state alongside where one wants to be. In the flow diagram, As-Is corresponds to analyzing the current state, To-Be to conceiving the project, and closing the gap to designing it. The original SOFT and its participatory use were checked against a paper that reconstructed its origins from historical records. Since each method looks at part of the current state, this page proposes using the methods to check what the current analysis leaves out.
+  This page is a contents page that groups current state analysis methods by what they look at. It does not offer a single method for assessing an entire project or a procedure for diagnosing people.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="map">
+    <meta name="pd-dita-type" content="pdCatalog">
+    <meta name="pd-dita-note" content="読む：「環境を見る」から「突き合わせる」までの章が、見る所ごとに手法（PESTEL・7S・SWOT ほか）を一つずつ並べる一覧。「手法を、何を見るかで分ける」「今の姿と、ありたい姿を並べる」が分け方の説明。「使うときに気をつけること」が使い方。内側の topic：concept（分け方の説明）・pdPractice（使うときに気をつけること）">
+    <meta name="robots" content="noindex">
+    <title>Contents: Analyzing the Current State of a Project | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/situation-analysis-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/situation-analysis.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/situation-analysis-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="When analyzing the current state of a project, which method should be used to look at which part? Using the terms in the flow diagram on HOME, this page groups and lists PESTEL, Five Forces, 7S, As-Is analysis of business processes, SWOT, BCG&#x27;s product portfolio and the method for analyzing the current state of the mind, one example of pjdhiro&#x27;s practice. The seven groups cover methods that look at the environment, input, the organization, people&#x27;s minds, work and output, and those that set one&#x27;s own side against the environment. A chapter on the time axis adds As-Is/To-Be, which puts the current state alongside where one wants to be. In the flow diagram, As-Is corresponds to analyzing the current state, To-Be to conceiving the project, and closing the gap to designing it. The original SOFT and its participatory use were checked against a paper that reconstructed its origins from historical records. Since each method looks at part of the current state, this page proposes using the methods to check what the current analysis leaves out.">
+    <meta property="og:title" content="Contents: Analyzing the Current State of a Project">
+    <meta property="og:description" content="When analyzing the current state of a project, which method should be used to look at which part? Using the terms in the flow diagram on HOME, this page groups and lists PESTEL, Five Forces, 7S, As-Is analysis of business processes, SWOT, BCG&#x27;s product portfolio and the method for analyzing the current state of the mind, one example of pjdhiro&#x27;s practice. The seven groups cover methods that look at the environment, input, the organization, people&#x27;s minds, work and output, and those that set one&#x27;s own side against the environment. A chapter on the time axis adds As-Is/To-Be, which puts the current state alongside where one wants to be. In the flow diagram, As-Is corresponds to analyzing the current state, To-Be to conceiving the project, and closing the gap to designing it. The original SOFT and its participatory use were checked against a paper that reconstructed its origins from historical records. Since each method looks at part of the current state, this page proposes using the methods to check what the current analysis leaves out.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/situation-analysis-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/situation-analysis-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Contents: Analyzing the Current State of a Project. Two groups joined by branching lines">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/situation-analysis-en.png">
+    <meta name="twitter:title" content="Contents: Analyzing the Current State of a Project">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Contents: Analyzing the Current State of a Project",
+          "description": "When analyzing the current state of a project, which method should be used to look at which part? Using the terms in the flow diagram on HOME, this page groups and lists PESTEL, Five Forces, 7S, As-Is analysis of business processes, SWOT, BCG's product portfolio and the method for analyzing the current state of the mind, one example of pjdhiro's practice. The seven groups cover methods that look at the environment, input, the organization, people's minds, work and output, and those that set one's own side against the environment. A chapter on the time axis adds As-Is/To-Be, which puts the current state alongside where one wants to be. In the flow diagram, As-Is corresponds to analyzing the current state, To-Be to conceiving the project, and closing the gap to designing it. The original SOFT and its participatory use were checked against a paper that reconstructed its origins from historical records. Since each method looks at part of the current state, this page proposes using the methods to check what the current analysis leaves out.",
+          "keywords": "current state analysis, situation analysis, SWOT, SOFT, PESTEL, Five Forces, 7S, product portfolio, BCG matrix, As-Is/To-Be, gap analysis, method for analyzing the current state of the mind, project design, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/situation-analysis-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/situation-analysis-en.html",
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Current state analysis"}, {"@type": "Thing", "name": "SWOT analysis"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "Partner in the dialogue. The direction of the page and its decisions"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="situation-analysis.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="situation-analysis-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: situation-analysis.html, "プロジェクトの現状分析の目次") of "Contents: Analyzing the Current State of a Project". When analyzing the current state of a project, which method should be used to look at which part? Using the terms in the flow diagram on HOME, this page groups and lists PESTEL, Five Forces, 7S, As-Is analysis of business processes, SWOT, BCG's product portfolio and the method for analyzing the current state of the mind, one example of pjdhiro's practice. The seven groups cover methods that look at the environment, input, the organization, people's minds, work and output, and those that set one's own side against the environment. A chapter on the time axis adds As-Is/To-Be, which puts the current state alongside where one wants to be. In the flow diagram, As-Is corresponds to analyzing the current state, To-Be to conceiving the project, and closing the gap to designing it. The original SOFT and its participatory use were checked against a paper that reconstructed its origins from historical records. Since each method looks at part of the current state, this page proposes using the methods to check what the current analysis leaves out. This page is a contents page that groups current state analysis methods by what they look at. It does not offer a single method for assessing an entire project or a procedure for diagnosing people. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/flow-patterns/READER-situation-analysis-en.md">the English manuscript on GitHub</a><br>
+                Note: This page is still half-finished. <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-29.</b> The original is <a href="situation-analysis.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>Contents: Analyzing the Current State of a Project</h1>
+                <p class="reader-subtitle">Grouping and listing methods by what they look at</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="sa-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude looks into the original sources for the methods, answers a question from pjdhiro, and groups and lists methods for analyzing the current state by what they look at.</p>
+<p>Question: when analyzing the current state, which method should be used to look at which part?</p>
+<p>Answer for now: each method looks at part of the current state, and none looks at the state of people's minds. So the methods are grouped and listed by what they look at to check what is left out.</p>
+<p>Outline: the page groups and lists the methods that look at the environment, input, the organization, people's minds, work and output, and those that set things against each other. It then turns to how to put the current state alongside where one wants to be.</p>
+</div>
+
+<p>There is a separate page for those looking for a way to see the current state of a person's mind.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind — A framework for analyzing the current state, one example of pjdhiro's practice</span><span class="reader-linkcard__sub">Use shikan (stopping and seeing) to initialize the mind of the one who looks, and lay five views over one another to see the current state of a person's mind</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+</a>
+</div>
+
+<p>Which management method to adopt, as a whole, is surveyed in the general discussion.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="method-design-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/method-design-en.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Designing How a Project Proceeds — Which management method to adopt</span><span class="reader-linkcard__sub">A general discussion surveying how to choose a way of proceeding (a management method) and how to put it together</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design-en.html</span></span>
+</a>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/situation-analysis-en.png" width="1200" height="630" alt="Contents: Analyzing the Current State of a Project. Two groups joined by branching lines" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>When analyzing the current state of a project, which method should be used to look at which part?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+Each of the methods examined was meant to look at part of the current state. PESTEL looks at the shape of the environment (Five Forces is under construction). 7S looks inside the organization. As-Is analysis of business processes looks at the current flow of work. BCG's product portfolio looks at how products already released are doing in the market. SWOT looks at what comes into view when one's own side is set against the environment.
+
+<p>None of them looks at the state of people's minds. So this page proposes grouping and listing the methods by what they look at and checking what the current analysis leaves out.</p>
+<p>The current state as observed can be handed over to the work of conceiving the project by putting it alongside where one wants to be and looking at the gap, as in As-Is/To-Be. In terms of the work in the flow diagram, As-Is is analyzing the current state, To-Be is conceiving the project, and closing the gap is designing it.</p>
+<p>No paper that has tested this use itself has been found yet.</p>
+</div>
+
+<details class="acc"><summary>Key points — Definition of the term, this page's perspective and when this page is meant to be used</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">Definition of the term on this page</td>
+<td data-label="Details">Current state analysis means looking at what is happening now before conceiving a project. In the flow diagram on HOME, it corresponds to the first part of the work, “Analyze”</td>
+</tr>
+<tr>
+<td data-label="Item">This page's perspective</td>
+<td data-label="Details">For each method, the original sources are checked to see what it looks at. The methods are grouped and listed using the terms in the flow diagram</td>
+</tr>
+<tr>
+<td data-label="Item">When this page is meant to be used</td>
+<td data-label="Details">When analyzing the current state before conceiving a project. When the analysis seems complete and it is time to check whether anything has been left out</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="grouping-methods-by-what-they-look-at" open><summary><h2 class="sec-h2">Grouping methods by what they look at</h2></summary><div class="secbody">
+
+
+<p>Before listing the methods, this page explains why they are grouped. Each method brings things that are hard to see into view by narrowing the focus. The narrower the focus, the more is left out. Knowing where each method looks also shows what the current analysis leaves out.</p>
+<p>The terms used to group the methods come from the diagram in “<a href="design-flow-en.html">Contents: The Flow of Project Design</a>” on HOME.</p>
+<p>In the diagram, changes and events come into the self from outside, from the environment, and are processed. Requests enter the work, and responses (outputs and outcomes) go out from the work into the environment. The work of analyzing the current state can also be grouped by where in this diagram the focus falls.</p>
+<ul>
+<li><strong>Look at the environment</strong>: methods that look at the shape of the outside environment itself (the state of the industry, society and technology).</li>
+<li><strong>Look at input</strong>: methods that look at changes, events and requests coming in from the environment.</li>
+<li><strong>Look at the organization</strong>: methods that look at how things are organized inside the organization and how they are connected.</li>
+<li><strong>Look at people's minds</strong>: methods that look at the state of one's own mind and the mind of the person in front of one. In the diagram the other person is on the environment side. The methods for looking at the mind are the same, so both go in one category.</li>
+<li><strong>Look at work</strong>: methods that look at the current flow of work.</li>
+<li><strong>Look at output</strong>: methods that look at how what has been put out (products and responses) is doing in the environment.</li>
+<li><strong>Set things against each other</strong>: methods that look at one's own side and the environment side by side.</li>
+</ul>
+<p>This page places each method according to what the original sources say. The originators of the methods did not group them this way.</p>
+</div></details><details class="sec" id="look-at-the-environment-the-shape-of-the-outside-environment" open><summary><h2 class="sec-h2">Look at the environment: the shape of the outside environment</h2></summary><div class="secbody">
+
+
+<p>If the shape of the outside environment is overlooked, the project is conceived on assumptions that no longer hold. The methods in this category break down what to look at outside into items that serve as reminders.</p>
+<div id="sa-pestel" data-peek-title="PESTEL">
+<p><b>PESTEL</b>: a framework for looking at the outside environment by dividing it into politics, the economy, society, technology and other areas. One criticism is that the more widely one searches, the more there is too much information, so that what to give priority to is never settled and the result is a checklist that merely lines up changes (<a href="method-frameworks-en.html#mf-pestel" data-peek-remote>criticism of PESTEL</a>).</p>
+</div>
+
+<div id="sa-five-forces" data-peek-title="Five Forces (🚧 Under construction)">
+<p><b>Five Forces</b> (Porter): 🚧 Under construction.</p>
+</div>
+
+</div></details><details class="sec" id="look-at-input-changes-and-requests-coming-in-from-the-environment" open><summary><h2 class="sec-h2">Look at input: changes and requests coming in from the environment</h2></summary><div class="secbody">
+
+
+<p>Even when the shape of the environment is known, what it asks of one needs to be looked at separately. This category contains methods that look at incoming requests and changes.</p>
+<div id="sa-stakeholder" data-peek-title="Stakeholder analysis (🚧 Under construction)">
+<p><b>Stakeholder analysis</b>: 🚧 Under construction.</p>
+</div>
+
+</div></details><details class="sec" id="look-at-the-organization-how-things-are-organized-inside-it" open><summary><h2 class="sec-h2">Look at the organization: how things are organized inside it</h2></summary><div class="secbody">
+
+
+<p>Even after looking outside, what can be done remains undecided unless the state of the organization receiving the input is known. The methods in this category look at how things are organized inside the organization and how they are connected.</p>
+<div id="sa-7s" data-peek-title="7S">
+<p><b>7S</b>: a framework that takes the view that effective organizational change depends on the relationships among seven elements: structure, strategy, systems, style, skills, staff and superordinate goals (<a href="method-frameworks-en.html#mf-7s" data-peek-remote>the original source for 7S</a>).</p>
+</div>
+
+</div></details><details class="sec" id="look-at-peoples-minds-the-state-of-ones-own-mind-and-the-other-persons" open><summary><h2 class="sec-h2">Look at people's minds: the state of one's own mind and the other person's</h2></summary><div class="secbody">
+
+
+<p>People move a project forward, and the state of their minds can make the same plan look different. The methods covered so far look at industries, organizations and products. They do not look at the state of people's minds. What is placed in this category is not a textbook method but, as one example, pjdhiro's way of looking at the mind in the field.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">One example of pjdhiro's practice. Even out the starting assumptions with shikan (stopping and seeing), match what is seen against the Enneagram, split it into holes and pressure, and look at the dynamics along three axes to see the state of the mind</span><span class="reader-linkcard__url">project-design-theory/reader/psyche-asis-en.html</span></span>
+</a>
+</div>
+
+<p>This is pjdhiro's own way of proceeding. It is neither a guide to diagnosis nor a procedure for judging people. That page says the comparisons should serve only as clues.</p>
+</div></details><details class="sec" id="look-at-work-the-current-flow-of-work" open><summary><h2 class="sec-h2">Look at work: the current flow of work</h2></summary><div class="secbody">
+
+
+<p>Even within the same organization, the organization chart does not show how work actually flows. The methods in this category map and measure the current flow of work.</p>
+<div id="sa-process-asis" data-peek-title="As-Is analysis of business processes">
+<p><b>As-Is analysis of business processes</b>: a method for mapping and measuring the current flow of work (as-is). A survey paper that deals with models of business processes says that descriptive models drawn by hand are made to depict either the current situation or the desired situation (van der Aalst, 2013, section 4.1.1).</p>
+<p>Davenport and Short set out a procedure for redesigning business processes. The third of their five steps was to understand and measure the current process.</p>
+<p>The current process is measured to avoid repeating the same problems and to establish a baseline for improvement. At the same time, they caution that it is easy to give this step too much weight. They say that only what is needed for the goals of the redesign needs to be measured (1990, section “Redesigning Business Processes with IT: Five Steps”).</p>
+<p>One limitation that has been pointed out is that integrated software for managing business processes (BPM suites) relies on ideal processes drawn up by experts and does not help those involved understand the current process (van der Aalst, 2013, section 5.4).</p>
+</div>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: <a href="https://doi.org/10.1155/2013/507984">van der Aalst (2013)</a> “Business process management: A comprehensive survey” <em>ISRN Software Engineering</em> 2013, pp.1–37 (checked against the <a href="https://onlinelibrary.wiley.com/doi/full/10.1155/2013/507984">full text from the publisher</a>. CC BY 3.0. The page numbers have not been checked, so sections are given. Sections 4.1.1 and 5.4) / Davenport and Short (1990) “<a href="https://sloanreview.mit.edu/article/the-new-industrial-engineering-information-technology-and-business-process-redesign/">The new industrial engineering: Information technology and business process redesign</a>” <em>Sloan Management Review</em> Summer 1990 (checked against the text on the MIT Sloan Management Review website. There are no page numbers, so sections are given)</p>
+</details>
+
+</div></details><details class="sec" id="look-at-output-how-what-has-been-put-out-is-doing-in-the-market" open><summary><h2 class="sec-h2">Look at output: how what has been put out is doing in the market</h2></summary><div class="secbody">
+
+
+<p>How what has been put out is doing in the environment determines where to direct effort next. The methods in this category look at where one's own products and businesses stand in the market.</p>
+<div id="sa-ppm" data-peek-title="The product portfolio (Henderson, 1970)">
+<p><b>The product portfolio</b>: Henderson of the Boston Consulting Group looked at a company's products by dividing them according to whether their market share was high or low and whether the market was growing fast or slowly (1970).</p>
+<ul>
+<li>Cash cows: products with a high share in a slow-growing market</li>
+<li>Stars: products with a high share in a fast-growing market</li>
+<li>Question marks: products with a low share in a fast-growing market</li>
+<li>Pets: products with a low share in a slow-growing market</li>
+</ul>
+<p>As the reason for looking at these things, he writes that market share determines profit margins and the cash generated, and that growth requires cash to add assets. He describes a balanced portfolio as one with stars to carry the future, cash cows to fund their growth, and question marks to be turned into stars with those funds.</p>
+<p>In one experiment, those who used this classification to make decisions chose the less profitable options more often (<a href="method-frameworks-en.html#mf-bcg" data-peek-remote>an experiment using the BCG matrix</a>).</p>
+</div>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: Henderson (1970) “<a href="https://www.bcg.com/publications/1970/strategy-the-product-portfolio">The product portfolio</a>” <em>BCG Perspectives</em> (checked against the text on the Boston Consulting Group website. There are no page numbers)</p>
+</details>
+
+</div></details><details class="sec" id="set-things-against-each-other-put-ones-own-side-alongside-the-environment" open><summary><h2 class="sec-h2">Set things against each other: put one's own side alongside the environment</h2></summary><div class="secbody">
+
+
+<p>Looking at one thing alone leaves it unclear whether it will be a strength or a weakness until it is put alongside conditions outside. The methods in this category look at one's own side and the environment side by side.</p>
+<div id="sa-swot" data-peek-title="SWOT (originally SOFT, 1965)">
+<p><b>SWOT</b>: now known as a method for setting out one's own strengths and weaknesses alongside outside opportunities and threats in a 2×2 table.</p>
+<p>According to a paper that reconstructed its origins from historical records, the method was originally called SOFT. Stewart and his group at the Stanford Research Institute developed it from 1964 to 1965 and included it in a 1965 report. It divides things into what is satisfactory now (Satisfactory), future opportunities (Opportunity), current faults (Fault) and future threats (Threat) (Puyt et al., 2023, p.1 and p.7).</p>
+<p>The authors write that SWOT today is in many cases used as a generic template or as a brainstorming diagram, and not as its originators intended (ibid., p.15).</p>
+<details class="acc"><summary>More — The original use and the origin of today's 2×2 format</summary>
+<p>The original use went beyond filling in a single table. It was part of a participatory procedure in which all the company's managers wrote down the planning problems in their own departments and divided them into four groups. A planner or the executive planning committee then grouped them into bundles of problems. Small groups of managers discussed the problems, came up with proposed solutions and handed them over to the executive planning committee (ibid., pp.7–10 and p.12).</p>
+<p>Another paper by Puyt and Lie with Madsen says that today's cross-shaped 2×2 format first appeared in Argenti's 1974 book and that there is no theoretical connection to the original SOFT (Puyt et al., 2025, pages 12 and 21 of the advance publication PDF).</p>
+</details>
+</div>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: <a href="https://doi.org/10.1016/j.lrp.2023.102304">Puyt, Lie and Wilderom (2023)</a> “The origins of SWOT analysis” <em>Long Range Planning</em> 56(3), 102304 (checked against the text of the <a href="https://ris.utwente.nl/ws/files/307255422/1_s2.0_S0024630123000110_main.pdf">publisher's version in the University of Twente repository</a>. CC BY 4.0. p.1, p.7, pp.7–10, p.12, p.15) / <a href="https://doi.org/10.1108/JMH-05-2023-0047">Puyt, Lie and Madsen (2025)</a> “From SOFT approach to SWOT analysis, a historical reconstruction” <em>Journal of Management History</em> 31(2), pp.333–373 (checked against the text of the <a href="https://hdl.handle.net/11250/3150357">advance publication version in Norway's national institutional repository</a>. CC BY 4.0. This version predates the addition of page numbers for the volume and issue, so the pages are counted from the start of the PDF. Pages 12 and 21)</p>
+</details>
+
+</div></details><details class="sec" id="put-the-current-state-alongside-where-one-wants-to-be" open><summary><h2 class="sec-h2">Put the current state alongside where one wants to be</h2></summary><div class="secbody">
+
+
+<p>Everything seen through the categories so far, including future opportunities and threats, is seen from the present.</p>
+<p>Even when the current state is known, what to change remains undecided without a destination. This chapter goes by the axis of time, not by where to look. It puts the current state and where one wants to be side by side and looks at the gap between them.</p>
+<p>This view maps directly onto the sequence of tasks in the flow diagram on HOME. Looking at the current state (As-Is) is “Analyze.” Depicting where one wants to be (To-Be) is “Conceive.” Putting together a path to close the gap is “Design.”</p>
+<p>This is how this page places As-Is/To-Be in the flow diagram.</p>
+<div id="sa-asis-tobe" data-peek-title="As-Is/To-Be (the current state and where one wants to be)">
+<p><b>As-Is/To-Be</b>: a method for depicting the current state (as-is) and where one wants to be (to-be), putting them side by side and coming up with actions based on the difference (gap). For business processes, it goes together with the As-Is analysis under “Look at work” above. The fifth step in Davenport and Short's procedure is to make a prototype of the new process (1990).</p>
+<details class="acc"><summary>More — Gap analysis in strategic planning</summary>
+<p>The idea of looking at the gap was also present in strategic planning. The 1967 report in which the four terms of SWOT first appeared together in the context of formal planning used the four alongside goals and performance forecasts to assess the company's future. The technique was called gap analysis (Puyt et al., 2025, page 17 of the PDF).</p>
+<p>The same paper presents Kami's 1969 gap analysis as five questions: where one is now, where one is heading, where one is really heading, where one wants to go, and how large the gap is (ibid., page 16 of the PDF).</p>
+</details>
+<p>One limitation noted is that many methods give no procedure for the step of actually creating the to-be and leave it to the creativity of those using them (Gross et al., 2021, section 2.2).</p>
+<p>The supplement on the page “<a href="asis-tobe-loops-en.html#atl-figure">How the Project Design Flow Is Made</a>” shows in a single diagram where to start fixing when a place that does not go as planned is found.</p>
+</div>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: <a href="https://doi.org/10.1108/BPMJ-03-2020-0116">Gross et al. (2021)</a> “The business process design space for exploring process redesign alternatives” <em>Business Process Management Journal</em> 27(8), pp.25–56 (checked against the <a href="https://research.wu.ac.at/ws/files/16972305/10-1108_BPMJ-03-2020-0116.pdf">publisher's version in the Vienna University of Economics and Business repository</a>. CC BY 4.0. Section 2.2) / <a href="https://doi.org/10.1108/JMH-05-2023-0047">Puyt, Lie and Madsen (2025)</a> (same source as for SWOT above. Pages 16 and 17 of the PDF) / Davenport and Short (1990) “<a href="https://sloanreview.mit.edu/article/the-new-industrial-engineering-information-technology-and-business-process-redesign/">The new industrial engineering</a>” (same source as for “Look at work” above)</p>
+</details>
+
+</div></details><details class="sec" id="what-to-watch-for-when-using-the-methods" open><summary><h2 class="sec-h2">What to watch for when using the methods</h2></summary><div class="secbody">
+
+
+<p>From the original sources covered so far, this page sets out three things to watch for when using the methods.</p>
+<ul>
+<li><strong>Don't try to see everything with one method</strong>: each method looks at part of the current state. Check which of the seven categories the current analysis leaves out.</li>
+<li><strong>Don't stop at filling in the table</strong>: in the original use of SWOT, people gathered to discuss the problems they had written down and came up with proposed solutions. PESTEL has also been criticized for turning into a checklist that simply lists factors.</li>
+<li><strong>Don't take the method's answer straight as the conclusion</strong>: there are cases in which the way a method grouped things led to mistaken judgments, as in the product portfolio experiment. Check the aspect the method brought into view against conditions on the ground.</li>
+</ul>
+</div></details><details class="sec" id="held-questions"><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+<ul>
+<li>Can methods that look at the effectiveness of a response (the outcome) be added to the methods that look at output, alongside those that look at a product's position?</li>
+<li>Are there any papers that have tested at the level of individual projects whether combining methods for analyzing the current state reduces oversights?</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="situation-analysis.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

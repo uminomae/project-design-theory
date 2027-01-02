@@ -1,6 +1,6 @@
 ---
 title: "What Is Design?"
-status: English edition of READER-design.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-design.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -9,8 +9,8 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="ds-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, looking into sources, answers a question from pjdhiro and explains the concept of design from dictionaries and original sources.</p>
 <p>Question: does the word design mean visible form?</p>
-<p>Answer for now: visible form is one side of design. Behind it, this page provisionally holds, is the work of conceiving something that does not yet exist and making decisions about it while considering what may happen further ahead.</p>
-<p>Outline: the page first places a provisional definition, looks at how design has been described, at the history of the word, at design research and at design thinking, and goes on to what the "design" of project design refers to.</p>
+<p>Answer for now: it is a word that points to both visible form (ishō, giving form) and the work of putting something together beforehand (planning). This page provisionally places it as the work of conceiving something that does not yet exist and making decisions about it while considering what may happen further ahead; also the proposal that results.</p>
+<p>Outline: the page first places a provisional definition, looks at how design has been described, at the history of the word, at design research and at design thinking, and goes on to which part of design this site deals with.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -18,10 +18,10 @@ date: 2026-12-29
 <p class="reader-lead"><span class="reader-lead__label">Question</span>Does the word design mean visible form?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-Visible form is one side of design. In Japanese dictionaries, both giving form to things (<em>ishō</em>, 意匠) and planning can be seen as meanings of <em>dezain</em> (デザイン, design). The <em>Sekai Daihyakka Jiten</em> encyclopedia gives these two as the meanings of the English design. Tracing the history of the word leads back to Latin designare (to mark out and set limits; to point to) and to Italian disegno, as an idea held in the mind that has appeared in visible form. Design research, too, has discussed design as the work of conceiving and planning what does not yet exist. This page provisionally defines design as the work that lies behind both visible form and detailed planning, that is, the work of coming up with something that does not yet exist, conceiving its shape and the path to it, and making decisions about it while considering, from many sides, what may happen further ahead. The "design" of project design is used in this sense too.
+It is not only visible form. In Japanese dictionaries, both giving form to things (<em>ishō</em>, 意匠) and planning can be seen as meanings of <em>dezain</em> (デザイン, design). The <em>Sekai Daihyakka Jiten</em> encyclopedia gives these two as the meanings of the English design. Tracing the history of the word leads back to Latin designare (to mark out and set limits; to point to) and to Italian disegno, as an idea held in the mind that has appeared in visible form. Design research, too, has discussed design as the work of conceiving and planning what does not yet exist. This page provisionally defines design, including both giving form and planning, as the work of coming up with something that does not yet exist, conceiving its shape and the path to it, and making decisions about it while considering, from many sides, what may happen further ahead; also the proposal that results. What this site deals with is, within this, the design of projects; it does not deal with giving form (<em>ishō</em>).
 </div>
 
-<details><summary>Key points — definition, viewpoint, conditions where it works</summary>
+<details><summary>Key points — definition, scope, conditions where it works</summary>
 
 <div class="tablefit cols-2">
 
@@ -29,8 +29,8 @@ Visible form is one side of design. In Japanese dictionaries, both giving form t
 |---|---|
 | Dictionary definitions | Devising the form of a visual or plastic work with practical and other aspects in mind. Devising motifs and patterns. Drawing up and designing something concretely, with a purpose (*Dejitaru Daijisen*). The plan or design of a visual or plastic work, or a preliminary sketch for it (*Seisenban Nihon Kokugo Daijiten*) |
 | This page's provisional definition | The work of coming up with something that does not yet exist, conceiving its shape and the path to it, and making decisions about it while considering, from many sides, what may happen further ahead; also the proposal that results |
-| This page's viewpoint | In conceiving a project, designing it and deciding how to carry it out, pjdhiro sees recognizing and creating value as design work. Visible form is treated as one side, in which the work behind it has come to the surface |
-| Conditions where it works | When people say "to design" or "design is needed", it gives a foothold for checking with one another whether they are talking about looks or about the work behind them. It does not mean making light of visible form |
+| Scope dealt with on this site | The design of projects. Giving form (*ishō*), such as color and shape, is included in the meaning of design, but this site does not deal with it |
+| Conditions where it works | When people say "to design" or "design is needed", it gives a foothold for checking with one another whether they are talking about giving form or about planning |
 
 </div>
 
@@ -45,8 +45,6 @@ Putting together the dictionaries, the history of the word and the research look
 <p class="reader-lead"><span class="reader-lead__label">Provisional definition</span>Design is the work of coming up with something that does not yet exist, conceiving its shape and the path to it, and making decisions about it while considering, from many sides, what may happen further ahead; it is also the proposal that results.</p>
 
 "Something that does not yet exist" was taken from the city not yet built in the example of designare, and from Buchanan's "particular that does not yet exist". "Coming up with" takes up the fact that Vasari placed disegno as starting from an idea held in the mind. "Conceiving its shape and the path to it" brings together two senses in the dictionaries: giving form (the shape) and planning (the path). "Considering, from many sides, what may happen further ahead" takes up, as this page reads them, the fact that Buchanan's four areas are connected with one another, and the fact that problems of social planning are wicked problems.
-
-The three, coming up with ideas, conceiving, and care for the future along many axes, are also terms that pjdhiro gave for the work at the source of design. Making these three the frame of the definition was this page's choice.
 
 The work and the resulting proposal are left together in one sentence. That is because the dictionary lines up thinking out a motif or pattern and that motif or pattern itself in one sense of the word. In this definition, visible form corresponds to one side of the proposal, in which the work of deciding has come to the surface.
 
@@ -133,7 +131,7 @@ Buchanan writes of design as the plan, project or working hypothesis that makes 
 
 These four, Buchanan writes, are not only a division by kinds of things but "places of invention" open to every designer. The four are connected with one another, and none of them comes first. The way it is written, the first area has widened from work in visual communication such as typesetting and advertising, and the second from concern with the form and look of everyday products.
 
-That design is directed toward what does not yet exist is also at the core of Buchanan's theory. Design problems are not settled, Buchanan writes, because design has no fixed subject matter apart from what the person who designs conceives. This point takes up the fact that Rittel, a design researcher, and Webber, a researcher in urban planning, called problems of social planning (policy) "wicked" problems ("[What Is a Plan?](plan.html#計画はなぜ外れるとされているか)", in Japanese). A note in the same paper writes that the person who designs is concerned with conceiving and planning a particular that does not yet exist. That professional designers should be recognized for the power not only to plan products but to conceive them is what another note on the same page argues.
+That design is directed toward what does not yet exist is also at the core of Buchanan's theory. Design problems are not settled, Buchanan writes, because design has no fixed subject matter apart from what the person who designs conceives. This point takes up the fact that Rittel, a design researcher, and Webber, a researcher in urban planning, called problems of social planning (policy) "wicked" problems ("[What Is a Plan?](plan-en.html#why-are-plans-said-to-miss)"). A note in the same paper writes that the person who designs is concerned with conceiving and planning a particular that does not yet exist. That professional designers should be recognized for the power not only to plan products but to conceive them is what another note on the same page argues.
 
 Buchanan also quotes a sentence that Simon, a researcher in decision-making, wrote in *The Sciences of the Artificial*: that the proper study of human beings is the science of design, not only as a part of technical education but as a core discipline for every educated person. Simon's own definition of design is looked at in the next chapter.
 
@@ -141,7 +139,7 @@ Japanese theories of design studies are 🚧 Under construction.
 
 <details><summary>Sources</summary>
 
-Sources: Buchanan (1992) "Wicked Problems in Design Thinking", *Design Issues* 8(2):5–21 ([DOI 10.2307/1511637](https://doi.org/10.2307/1511637). Checked in the text in a [copy of the journal pages placed on the page of an MIT faculty member](https://web.mit.edu/jrankin/www/engin_as_lib_art/Design_thinking.pdf). p.5 [not being covered by one definition; from the artisan's work to a new liberal art], p.8 ["the plan, project, or working hypothesis which constitutes the "intention" in intentional operations"], pp.9–10 [the four areas; "places of invention"], p.16 ["design has no special subject matter of its own apart from what a designer conceives it to be"], p.17 note 42 ["conceiving and planning a particular that does not yet exist"] and note 44 ["conceive products as well as plan them"], p.9 and note 11 [the note on Simon gives 1968, p.83. The first edition was published in 1969]). For Rittel and Webber, see the sources of "[What Is a Plan?](plan.html)" (in Japanese).
+Sources: Buchanan (1992) "Wicked Problems in Design Thinking", *Design Issues* 8(2):5–21 ([DOI 10.2307/1511637](https://doi.org/10.2307/1511637). Checked in the text in a [copy of the journal pages placed on the page of an MIT faculty member](https://web.mit.edu/jrankin/www/engin_as_lib_art/Design_thinking.pdf). p.5 [not being covered by one definition; from the artisan's work to a new liberal art], p.8 ["the plan, project, or working hypothesis which constitutes the "intention" in intentional operations"], pp.9–10 [the four areas; "places of invention"], p.16 ["design has no special subject matter of its own apart from what a designer conceives it to be"], p.17 note 42 ["conceiving and planning a particular that does not yet exist"] and note 44 ["conceive products as well as plan them"], p.9 and note 11 [the note on Simon gives 1968, p.83. The first edition was published in 1969]). For Rittel and Webber, see the sources of "[What Is a Plan?](plan-en.html)".
 
 </details>
 
@@ -205,7 +203,7 @@ The form in which only the value aimed at is known is called the second form of 
 
 Sources: Dorst (2010) "The Nature of Design Thinking", in Dorst, Stewart, Staudinger, Paton & Dong (eds.) *DTRS8 Interpreting Design Thinking: Design Thinking Research Symposium Proceedings*, DAB Documents, pp.131–139 (checked in the text in the [open PDF in OPUS, the institutional repository of the University of Technology Sydney](https://opus.lib.uts.edu.au/handle/10453/16590). [p.132](https://opus.lib.uts.edu.au/bitstream/10453/16590/1/2010000367OK.pdf#page=2), [p.133](https://opus.lib.uts.edu.au/bitstream/10453/16590/1/2010000367OK.pdf#page=3)).
 
-Schön (1992) is [Schön (1992)](https://doi.org/10.1007/BF01580516) "Designing as Reflective Conversation with the Materials of a Design Situation", *Research in Engineering Design* 3(3):131–147; the copy in which the text was checked, and the pages, are in the sources of "[What Is a Plan?](plan.html#計画どおりに進まないことはどう書かれてきたか)" (in Japanese).
+Schön (1992) is [Schön (1992)](https://doi.org/10.1007/BF01580516) "Designing as Reflective Conversation with the Materials of a Design Situation", *Research in Engineering Design* 3(3):131–147; the copy in which the text was checked, and the pages, are in the sources of "[What Is a Plan?](plan-en.html#what-has-been-written-about-things-not-going-according-to-plan)".
 
 </details>
 
@@ -241,15 +239,15 @@ This is the side of Vasari's disegno. The visible lines appear as an idea held i
 
 ### As the work of conceiving and planning what does not yet exist
 
-This is the side of the example of designare and of Buchanan's theory. As one draws beforehand the outline of a city not yet built, one puts together beforehand the shape of, and the path to, something that does not yet exist. On this side, conceiving and designing appear to overlap. How the Japanese word *kōsō* (conceiving) has been received is in "[What Is *Kōsō* (Conceiving)?](kousou.html)" (in Japanese). The work, in developing information systems, of writing out before design what the thing to be made has to satisfy is looked at in "[What Is Requirements Definition?](requirements-definition.html)" (in Japanese).
+This is the side of the example of designare and of Buchanan's theory. As one draws beforehand the outline of a city not yet built, one puts together beforehand the shape of, and the path to, something that does not yet exist. On this side, conceiving and designing appear to overlap. How the Japanese word *kōsō* (conceiving) has been received is in "[What Is *Kōsō* (Conceiving)?](kousou-en.html)". The work, in developing information systems, of writing out before design what the thing to be made has to satisfy is looked at in "[What Is Requirements Definition?](requirements-definition-en.html)".
 
 ### As caring for many sides, further ahead
 
-Buchanan wrote of the four areas that things, symbols, activities and environments are connected with one another. Even when only one side is decided, it may affect the other sides further ahead. On this side, design looks like the work of making decisions while seeing many axes at the same time: the people who will use a thing, the people who will make it, its surroundings, and what lies further on in time. pjdhiro, too, sees it as conceiving and designing not only what is happening but also what will probably happen and what might happen (the fold-out section in the chapter "Where does design come in?" of "[Arranging the Input](ldd-input-en.html#ldd-design-field)").
+Buchanan wrote of the four areas that things, symbols, activities and environments are connected with one another. Even when only one side is decided, it may affect the other sides further ahead. On this side, design looks like the work of making decisions while seeing many axes at the same time: the people who will use a thing, the people who will make it, its surroundings, and what lies further on in time.
 
 ### Lined up one side at a time
 
-This page's provisional definition takes the last three sides as its frame, and includes the first, the form visible to the eye, as their expression. Visible form, too, is within this definition. As in Beck's map of the London Underground lines, care for who will use a thing, and how, may show in the very way a visible form is decided (the same chapter of "[Arranging the Input](ldd-input-en.html#ldd-design-field)").
+This page's provisional definition takes the last three sides as its frame, and includes the first, the form visible to the eye, as their expression. Visible form, too, is within this definition. As in Beck's map of the London Underground lines, care for who will use a thing, and how, may show in the very way a visible form is decided (the chapter "Where does design come in?" of "[Arranging the Input](ldd-input-en.html#ldd-design-field)").
 
 ## Applied to the five stages of creation
 
@@ -261,13 +259,15 @@ The application is on hold. Whether design can be seen as one process of the fiv
 
 <!--OPEN-->
 
-Which side, then, does design refer to when one says project design?
+Which side, then, does design refer to when one says project design? Up to here the page has explained design in general. From here on, it is about the scope this site deals with.
 
-This site describes project design as the practice of conceiving and designing the form of a project and the very way of carrying it out, and of remaking both as the work goes forward ([What is project design, on HOME](../index.html?lang=en#overview)). Design here refers not to visible form but to the last three sides in the chapter "When these are held up against one another, what does design look like?", that is, to coming up with ideas, conceiving, and making decisions while considering many sides further ahead. pjdhiro sees it as follows.
+This site describes project design as the practice of conceiving and designing the form of a project and the very way of carrying it out, and of remaking both as the work goes forward ([What is project design, on HOME](../index.html?lang=en#overview)). What is dealt with here is the design of a standard project. It corresponds to the last three sides in the chapter "When these are held up against one another, what does design look like?", that is, to the work of coming up with ideas, conceiving, and making decisions while considering many sides further ahead. Giving form (*ishō*), such as color and shape, is included in the meaning of design, but this site does not deal with it. What design is concerned with is not limited to the thing that results, but extends to the very way a project proceeds.
 
-<strong>pjdhiro's view (translated by Claude):</strong> Regarding a project's vision, design and way of working, the recognition and creation of value is design work.
+Which academic fields project design stands on is in "[What Is Project Design?](what-is-project-design-en.html#ps-field)".
 
-In this view, what design is concerned with is not limited to the thing that results or to its looks, but extends to the very way a project proceeds (the chapter "Where does design come in?" of "[Arranging the Input](ldd-input-en.html#ldd-design-field)"). Which academic fields project design stands on is in "[What Is Project Design?](what-is-project-design.html#ps-field)" (in Japanese).
+Design whose object is the method of design itself is treated separately in "[What Is Metadesign?](metadesign-en.html)".
+
+Seen as a succession of decisions, design also becomes another way of saying judgment ("[What Is Judgment?](judgment-en.html#jd-definition)").
 
 ## How to do it
 
@@ -281,7 +281,7 @@ What to do in what order is 🚧 Under construction.
 
 <!--OPEN-->
 
-The same word "design" may sound like different things depending on the stage of development of the person who receives it. From here on is this page's inference. The statements of the developmental researcher Cook-Greuter that were used as its basis are placed row by row, one pair to a row. The features of each stage as a whole are in "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>"; how the word *kōsō* (conceiving) is received is in "[What Is *Kōsō* (Conceiving)?](kousou.html#自我の発達段階ごとに構想はどう受け取られうるか)" (in Japanese); and how the view that the same word is received differently at different stages bears on talk about projects is in the chapter "Why do people talk past each other with project words?" of "[Project Design Theory: Contents](susumekata-en.html#ps-words)".
+The same word "design" may sound like different things depending on the stage of development of the person who receives it. From here on is this page's inference. The statements of the developmental researcher Cook-Greuter that were used as its basis are placed row by row, one pair to a row. The features of each stage as a whole are in "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>"; how the word *kōsō* (conceiving) is received is in "[What Is *Kōsō* (Conceiving)?](kousou-en.html#how-might-kōsō-be-received-depending-on-the-stage-of-ego-development)"; and how the view that the same word is received differently at different stages bears on talk about projects is in the chapter "Why do people talk past each other with project words?" of "[Project Design Theory: Contents](susumekata-en.html#ps-words)".
 
 <div id="ds-stages" data-peek-title="How &quot;design&quot; is received">
 
@@ -293,7 +293,7 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http:/
 
 ## Held questions
 
-- How do giving form and planning overlap within one person, and which comes first? Does one sometimes start thinking from looks and return to the work at the source?
+- How do giving form and planning overlap within one person, and which comes first? Does one sometimes start thinking from giving form and return to planning?
 - Where do the three, coming up with ideas, conceiving, and care for the future along many axes, divide, and where do they overlap? In particular, are conceiving and design different sides of the same work?
 - Is the word design, like the word *kōsō* (conceiving), received as different things depending on the stage of development of the person who hears it?
 - What, and how many, need to be counted as the axes of the "many sides" for it to be enough? If they cannot be counted out, where does one decide?
@@ -301,7 +301,7 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http:/
 
 ## About this page
 
-It was pjdhiro who decided to treat design not as looks or decoration but as the work that lies behind both detailed planning and visible form. As for the title, the provisional definition, and the placing of the three terms made the frame of the definition (coming up with ideas, conceiving, care for the future along many axes), pjdhiro kept the form that Claude had put together as it now is. The chapter "Which aspects of design has 'design thinking' referred to?" was added following pjdhiro's judgment to add another reading while keeping the present arrangement. The table of stages was moved from the introduction to project design when its chapter on what design is was split off. Only originals whose text could be read were used. The dictionaries and the encyclopedia were checked on the pages of Kotobank. In the Japanese original, the Japanese translations of English, Latin and Italian are by Claude; in this edition, the English wording of the Japanese, Latin and Italian sources is by Claude too. The inference column of the table of stages is what Claude inferred from Cook-Greuter's statements.
+It was pjdhiro who decided to make this a standard page that explains the general meaning of design from dictionaries, the history of the word and research, and who decided that giving form is not dealt with on this site. The three terms coming up with ideas, conceiving, and care for the future along many axes are terms pjdhiro gave in dialogue, and Claude put them into the definition after checking them against the statements in the originals. As for the title, the provisional definition, and the placing of the three terms made the frame of the definition, pjdhiro kept the form that Claude had put together as it now is. The chapter "Which aspects of design has 'design thinking' referred to?" was added following pjdhiro's judgment to add another reading while keeping the present arrangement. The table of stages was moved from the introduction to project design when its chapter on what design is was split off. Only originals whose text could be read were used. The dictionaries and the encyclopedia were checked on the pages of Kotobank. In the Japanese original, the Japanese translations of English, Latin and Italian are by Claude; in this edition, the English wording of the Japanese, Latin and Italian sources is by Claude too. The inference column of the table of stages is what Claude inferred from Cook-Greuter's statements.
 
 ## Sources
 

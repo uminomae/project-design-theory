@@ -1,6 +1,6 @@
 ---
 title: "What Is Quantum Field Theory?"
-status: English edition of READER-quantum-field-theory.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-24. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-quantum-field-theory.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -54,7 +54,7 @@ date: 2026-12-29
 
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/zNVQfWC_evg" title="Video: Quantum Fields: The Real Building Blocks of the Universe - with David Tong (The Royal Institution, YouTube)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Video: “<a href="https://www.youtube.com/watch?v=zNVQfWC_evg">Quantum Fields: The Real Building Blocks of the Universe - with David Tong</a>” (The Royal Institution, YouTube)</figcaption></figure>
 
-The lecture notes begin from the difference between how electrons and light are treated in classical physics. In classical physics, electrons were postulated to be the smallest parts of nature. Light was something derived from a field, as a ripple of the electromagnetic field (chapter 0).
+The lecture notes begin from the difference between how electrons and light are treated in classical physics (physics before quantum theory). In classical physics, electrons were postulated to be the smallest parts of nature. Light was something derived from a field, as a ripple of the electromagnetic field (chapter 0).
 
 In the quantum world, both electrons and light behave like waves and also like particles. Which, then, should be taken as the starting point, the particle or the field? Tong asks this question (chapter 0). The answer of the lecture notes is that the view that takes the field as the starting point is the most useful (chapter 0).
 
@@ -74,7 +74,7 @@ As the name says, it is a theory that quantizes fields. Quantization is a proced
 
 <!--OPEN-->
 
-<a id="qft-why"></a>Tong gives two answers to the question of why quantum field theory (chapter 0).
+<a id="qft-why"></a>Tong gives, as a motive continuing from classical physics, that a force is passed on through a field from what is near (locality). On top of that, Tong adds two answers to the question of why quantum field theory (chapter 0).
 
 The first is that when quantum mechanics and special relativity are put together, the number of particles is no longer conserved. Particles are not things that were made at the beginning of the universe and have remained ever since. Particles are born and disappear. Attempts to rewrite the Schrödinger equation for a single particle so that it fits relativity all fail. A new framework was needed to handle states in which the number of particles is not fixed. That framework is quantum field theory (chapter 0).
 
@@ -84,13 +84,13 @@ The second is that particles of the same type are all exactly the same. Suppose 
 
 <!--OPEN-->
 
-<a id="qft-details"></a>Beneath the single phrase that particles appear from a field, there are fine distinctions. Here are five that were checked in the lecture notes.
+<a id="qft-details"></a>Beneath the single phrase that particles appear from a field, there are fine distinctions. Here are five that were checked in the lecture notes. The first and second below are about fields without interaction.
 
-- **A field can be written as a superposition of countless oscillations.** A field can be written as a superposition of countless simple harmonic oscillations, one for each momentum, whose frequency depends on that momentum. To quantize the field is to quantize those countless oscillations (section 2.1).
+- **A field can be written as a superposition of countless oscillations.** The simplest field, one without interaction (a free field), can be written as a superposition of countless simple harmonic oscillations, one for each momentum, whose frequency depends on that momentum. To quantize the field is to quantize those countless oscillations (section 2.1).
 - **The vacuum is the state of lowest energy, with not a single particle in it.** When an operator that creates one particle (a creation operator) is applied to it, it becomes a state with one particle. When the operator is applied many times, it becomes a state with several particles (sections 2.3–2.4).
 - **The spin of the field determines the nature of the particle.** When a field of spin 0 is quantized, particles of spin 0 appear (section 2.4). A field of spin 1/2 must be quantized as fermions. There is a theorem that fields of integer spin are quantized as bosons, and fields of half-integer spin as fermions (the spin-statistics theorem, section 5.2).
 - **If the wrong way of quantizing is used, the theory does not hold up.** When a field of spin 1/2 is quantized in the same way as a field of spin 0, the energy no longer has a lowest level (sections 5.1–5.2). When it is quantized as fermions, two particles of the same kind can no longer enter the same state (the Pauli exclusion principle, section 5.2.1). It can be confirmed that a particle of this field, even at rest, has an intrinsic angular momentum of 1/2 (same place). This 1/2 is the value in the units ħ = c = 1, which the lecture notes set in section 0.1.
-- **There is an unsolved question about the energy of the vacuum.** When it is calculated, the energy of the vacuum comes out infinite, and it is usually handled by resetting it to zero (section 2.3). But gravity should feel that energy too. The energy of the vacuum should show up as the cosmological constant; why does it not show up, or, if it does, what cancels it so very precisely? Tong writes that no one knows the answer (the cosmological constant problem, section 2.3.1). On the other hand, differences in the energy of vacuum fluctuations can be measured as a force between two plates (the Casimir force). It was predicted in 1948 and observed 10 years later (section 2.3.2).
+- **There is an unsolved question about the energy of the vacuum.** When it is calculated, the energy of the vacuum comes out infinite, and it is usually handled by resetting it to zero (section 2.3). But gravity should feel that energy too. The energy of the vacuum should show up as the cosmological constant. What corresponds to the observed cosmological constant is a value much smaller than the other scales of particle physics. Why does the zero-point energy of fields not act there, or, if it does, what cancels it so very precisely? Tong writes that no one knows the answer (the cosmological constant problem, section 2.3.1). On the other hand, differences in the energy of vacuum fluctuations can be measured as a force between two plates (the Casimir force). It was predicted in 1948 and observed 10 years later (section 2.3.2).
 
 🚧 Other fine points are under construction.
 
@@ -114,13 +114,15 @@ The second is that particles of the same type are all exactly the same. Suppose 
 
 <!--OPEN-->
 
-🚧 Under construction
+It can be inferred that the term quantum field theory may be received in different directions depending on the stage of development of the mind. The same explanation, "particles appear from a field", can sound like something that has nothing to do with daily life, like the territory of experts, or like a change in the way of seeing things. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:quantum-field-theory-en-->
 
 ## Held questions
 
 <!--OPEN-->
 
-- Why does the energy of the vacuum not show up in the cosmological constant?
+- Why does the energy of the vacuum not show up in the cosmological constant at the size estimated?
 - When the account that particles appear from a field is borrowed for looking at things outside physics, how far can one say the two are similar?
 
 ## How this page was made

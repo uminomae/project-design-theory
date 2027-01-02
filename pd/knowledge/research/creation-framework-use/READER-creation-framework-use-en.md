@@ -140,7 +140,7 @@ The plot of “The Bremen Town Musicians” was checked against an English trans
 
 <a id="cfu-ai"></a>You can also have an AI read this page and use it. For example, you may want to look at what is in front of you with the five words, while checking together how to set the scale and how to set down the insight. What the AI should keep to in that case is in the fold below.
 
-When you paste an instruction into an AI project's instruction field (system prompt), you can use the following.<!--出どころ:decisions 2026-12-22-->
+When you paste an instruction into an AI project's instruction field (system prompt), you can use the following.
 
 > Refer to How to Use the Current State Analysis Framework for Creation ([https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html](https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html)) as the steps for looking at what is happening now, and where, in what is in front of me, with five words: field, wave, edge, vortex and bundle. Use the five words as defined on the page that defines the framework ([https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html](https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html)), and do not rephrase them. First set one scale of time and space, and put what is seen at a different scale into a separate range. Leave what fits none of the five words as not fitting. Do not use this as a tool for predicting what will happen next, and do not return solutions or advice for improvement.
 
@@ -174,7 +174,7 @@ When you paste an instruction into an AI project's instruction field (system pro
 
 - Each reading in the table “[How this method might be read, depending on the reader's stage of development](#cfu-stages)” can be used as it is. Do not lean toward one reading and return it as the correct way to use the framework
 
-</details> <!--出どころ:発言 2026-12-21-->
+</details> 
 
 ## Where it is used
 
@@ -182,7 +182,7 @@ When you paste an instruction into an AI project's instruction field (system pro
 
 <a id="cfu-where"></a>Here are two examples of pages on this site that use this method.
 
-- [Connecting the twelve articles of service design to this site](service-design-12.html) (in Japanese): uses step 1 to set the range to look at.
+- [Connecting the 12 Principles of Service Design to This Site](service-design-12-en.html): uses step 1 to set the range to look at.
 - [What Is a Meeting?](meeting-en.html): sends readers here for the steps and the example.
 
 ## About this page

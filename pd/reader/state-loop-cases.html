@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 state-loop-cases-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="読む：一つだけ：モデルを二つの物語に当てた結果を、物語ごとに、場面の順にたどる">
     <title>二つの物語で、心の状態の移り変わりを見る | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/state-loop-cases-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="恐れと囚われの状態遷移モデルを、『走れメロス』の一日と『葬送のフリーレン』の何十年に当ててみた記録です。場面ごとに、恐れ・囚われ・耐性・圧・支えの五つの値と状態の名前を書き、現状と目標・成果の図（As-Is/To-Be 分析）に載せています。当てはめは Claude の読みです。">
@@ -90,6 +93,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="state-loop-cases.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="state-loop-cases-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -107,7 +114,7 @@
                 注記：まだ途中のページです。当てはめは Claude の読みです。
             </div>
             <header class="reader-hero">
-                <h1>二つの物語で、心の状態の移り変わりを見る <span class="reader-version" data-reader-version="1.006" title="版。直すたびに 0.001 上がります">ver. 1.006</span></h1>
+                <h1>二つの物語で、心の状態の移り変わりを見る <span class="reader-version" data-reader-version="1.007" title="版。直すたびに 0.001 上がります">ver. 1.007</span></h1>
                 <p class="reader-subtitle">『走れメロス』と『葬送のフリーレン』に、モデルを当ててみた</p>
             </header>
             <article class="reader-article prose-block">

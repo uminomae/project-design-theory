@@ -1,6 +1,6 @@
 ---
 title: "What Is Compassion?"
-status: English edition of READER-compassion.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-compassion.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -74,7 +74,7 @@ Where compassion fits in the flow of emotional processing is on the following pa
 <details id="cp-checked" data-peek hidden><summary>How far this was checked</summary>
 
 - The *Visuddhimagga* was read not in the original Pali but in the English translation by Ñāṇamoli, which Claude put into Japanese for the Japanese original of this page.
-- For the *Dà zhìdù lùn* and the *Tannishō*, the page uses what was checked against the original text for "[What Is Love](love-history.html#lh-karuna)" (in Japanese).
+- For the *Dà zhìdù lùn* and the *Tannishō*, the page uses what was checked against the original text for "[What Is Love?](love-history-en.html#lh-karuna)".
 - The papers by Goetz and colleagues and by Neff were read in the original.
 
 </details>
@@ -83,13 +83,15 @@ Where compassion fits in the flow of emotional processing is on the following pa
 
 <a id="cp-vism"></a>The *Visuddhimagga* is a treatise of the 5th century that brings together the practices of the Buddhism that was transmitted southward. This book explains the word *karuṇā* (悲, compassion) as what moves the hearts of good people when others are suffering. Compassion has the direction of allaying suffering, and it appears as being unable to stand by while others suffer, and as not being cruel.
 
+The order in which the four minds are cultivated is also written. First, one wishes for the happiness of living beings. This is *ji* (慈, loving-kindness). Next, on seeing or hearing that those whose happiness one wished for are suffering, one tries to remove the suffering. This is *hi* (悲, compassion).
+
 Compassion is also written of as something to be cultivated. First, one looks at a person who is in the midst of suffering and wishes that this person might be freed from it. From there it is extended in order to a dear person, a neutral person and a hostile person.
 
 </details>
 
 <details><summary>More — giving ease and removing suffering (<em>Dà zhìdù lùn</em>)</summary>
 
-<a id="cp-daichido"></a>The *Dà zhìdù lùn* is a treatise of Mahayana Buddhism. It divides the two in this way: great *ji* (大慈) gives ease to all sentient beings, and great *hi* (大悲) removes the suffering of all sentient beings. It also divides them into three by what they arise toward: that directed at living beings, that which arises when one knows that those beings have no substance of their own, and that which sets up no object to be directed at. The original text is in the chapter "[The compassion of Mahayana: giving ease and removing suffering](love-history.html#lh-karuna)" (in Japanese) of "What Is Love".
+<a id="cp-daichido"></a>The *Dà zhìdù lùn* is a treatise of Mahayana Buddhism. It divides the two in this way: great *ji* (大慈) gives ease to all sentient beings, and great *hi* (大悲) removes the suffering of all sentient beings. It also divides them into three by what they arise toward: that directed at living beings, that which arises when one knows that those beings have no substance of their own, and that which sets up no object to be directed at. The original text is in the chapter "[The compassion of Mahayana: giving ease and removing suffering](love-history-en.html#lh-karuna)" of "What Is Love".
 
 </details>
 
@@ -109,7 +111,7 @@ Compassion is also written of as something to be cultivated. First, one looks at
 
 <a id="cp-neff"></a>In 2003 the psychologist Neff discussed self-compassion. It is to open one's mind to one's own suffering without avoiding it or cutting it off, to wish to relieve it, and to be kind to oneself. Neff also writes that people are often harsher toward themselves than they are toward people who matter to them, or even toward strangers.
 
-Why directing compassion at oneself makes one able to see oneself clearly is looked at in the chapter "[Oneself recognizing oneself](self-realization.html#sr-recognition)" (in Japanese) of "What Is Self-Realization".
+Why directing compassion at oneself makes one able to see oneself clearly is looked at in the chapter "[Oneself recognizing oneself](self-realization-en.html#sr-recognition)" of "What Is Self-Realization".
 
 </details>
 
@@ -170,7 +172,7 @@ Looking only at how the words were formed, *ji* comes from being a friend, and c
 
 <details><summary>More — sharing the other person's suffering, and being concerned for them</summary>
 
-<a id="cp-distress"></a>In 2014 the neuroscientist Singer and the psychologist Klimecki described two ways of responding that can follow from empathy with another's suffering. One is a way of responding in which one takes in too much of the suffering, finds it painful, and wants to withdraw from the situation to protect oneself. The other is compassion, a way of responding in which one does not share the other person's suffering but is concerned for them and acts out of a wish for their well-being. Its relation to empathy is in the chapter "[Sympathy and compassion: feeling for the other person](empathy.html#em-compassion)" (in Japanese) of "What Is Empathy".
+<a id="cp-distress"></a>In 2014 the neuroscientist Singer and the psychologist Klimecki described two ways of responding that can follow from empathy with another's suffering. One is a way of responding in which one takes in too much of the suffering, finds it painful, and wants to withdraw from the situation to protect oneself. The other is compassion, a way of responding in which one does not share the other person's suffering but is concerned for them and acts out of a wish for their well-being. Its relation to empathy is in the chapter "[Sympathy and compassion: feeling for the other person](empathy-en.html#em-compassion)" of "What Is Empathy".
 
 </details>
 
@@ -183,7 +185,7 @@ Looking only at how the words were formed, *ji* comes from being a friend, and c
 ### <span class="toc-sec"></span>Where the views divide, depending on the theory
 
 - **Whether one shares the suffering**: there is also a way of speaking that calls the compassion of the Buddha *dōtai no daihi* (同体の大悲, "great compassion of one body"), in which the suffering of living beings is one's own suffering (*Nihon Dai-hyakka Zensho*).
-- **The barrier between oneself and the other**: the *Visuddhimagga* teaches [breaking down the barriers](#cp-boundary). In psychology, Goetz and colleagues write that the distinction between self and other ("[What is the self-other boundary?](self-other-boundary.html)" (in Japanese)) is indispensable. The two may be referring to different things.
+- **The barrier between oneself and the other**: the *Visuddhimagga* teaches [breaking down the barriers](#cp-boundary). In psychology, Goetz and colleagues write that the distinction between self and other ("[What Is the Self-Other Boundary?](self-other-boundary-en.html)") is indispensable. The two may be referring to different things.
 - **How far it can be extended**: Buddhist treatises write of [extending it to all living things](#cp-range). Goetz and colleagues see it as changing with such things as how close the other person is.
 
 <details><summary>More — breaking down barriers, and having a distinction</summary>
@@ -205,7 +207,32 @@ What is said to be broken down is the partiality over whose happiness one wishes
 
 <!--OPEN-->
 
-🚧 Under construction.
+<a id="cp-five"></a>How does compassion come into being? Let us line up what was written in [how it has been described](#cp-sayings) and in [feelings that are easily mistaken for it](#cp-grief) along the five stages of creation.
+
+Claude's reading: might compassion correspond to the "vortex"? The pain that has come to resound in one's own mind meets the other person who is suffering now, and from there the mind that tries to relieve the suffering is born.
+
+- **Field**: one is wishing for the happiness of living beings. The suffering of the other person has not yet come into view.
+- **Wave**: one sees that the person whose happiness one wished for is suffering. The mind is moved.
+- **Edge**: the pain that has come to resound in one's own mind meets the other person who is suffering now. If one takes in too much of the pain, one wants to withdraw from the situation.
+- **Vortex**: one wishes that this person might be freed from suffering. In this way it becomes the mind that is moved by suffering and tries to give ease and remove suffering, and the working of that mind. This is compassion.
+- **Bundle**: it is extended in order from the person who is suffering to a dear person, a neutral person and a hostile person.
+
+There are also times when it does not become a vortex. The *Visuddhimagga* writes that compassion fails when it produces sorrow. Even when compassion is born, to help all the way through as one would wish is, as the *Tannishō* writes, very difficult.
+
+When it is too painful to look, the clue may lie in trying to tell apart whether what one is feeling now is one's own pain or the other person's suffering. Goetz and colleagues hold the distinction between self and other to be indispensable for compassion.
+
+It is Claude who read the meeting of one's own pain and the other person as the edge.
+
+<details><summary>Sources — where the five stages were taken from</summary>
+
+- **Field**: the order of going from *ji* to *hi*, in [the paragraphs on the *Visuddhimagga*](#cp-vism). p.315
+- **Wave**: what moves people's hearts, in [the paragraphs on the *Visuddhimagga*](#cp-vism). p.311. That it arises on witnessing suffering, in [the paragraph on Goetz and colleagues](#cp-goetz). Author manuscript, p.2
+- **Edge**: the paragraph on [sharing the other person's suffering, and being concerned for them](#cp-distress). Singer and Klimecki, p.R875. The failure when sorrow is produced is in the paragraph on [the near enemy of compassion](#cp-grief). *Visuddhimagga*, p.312
+- **Vortex**: the sentence of the [provisional definition](#cp-definition). The words of the wish are from the *Visuddhimagga*, p.308
+- **Bundle**: the order in which it is extended, in [the paragraphs on the *Visuddhimagga*](#cp-vism). pp.308–309
+- **The distinction between self and other**: the paragraphs on [breaking down barriers, and having a distinction](#cp-boundary). Goetz and colleagues, author manuscript, p.8
+
+</details>
 
 ## What does compassion refer to within this site?
 
@@ -226,6 +253,7 @@ Its place in the flow of emotional processing is in the stage "[Output, and what
 
 <!--OPEN-->
 
+- **Have consideration and compassion**: toward both the other person and oneself, have the feeling of being moved by suffering and being concerned.
 - **Give ease**: as the side of *ji*, give ease.
 - **Remove suffering**: as the side of *hi*, remove suffering.
 
@@ -235,16 +263,18 @@ What to do in what order is 🚧 under construction.
 
 <!--OPEN-->
 
-🚧 Under construction.
+It can be inferred that the word compassion (*jihi*) may be received in different directions depending on the stage of development of the mind. The same remark, "with a compassionate heart", may be heard as an opening for taking advantage of someone soft, as the duty of a good person, or as charity handed down from above. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:compassion-en-->
 
 ## Held questions
 
 <!--OPEN-->
 
-- Where do compassion directed at oneself and accepting oneself ("[What Is Self-Acceptance?](self-acceptance.html)" (in Japanese)) part ways?
+- Where do compassion directed at oneself and accepting oneself ("[What Is Self-Acceptance?](self-acceptance-en.html)") part ways?
 - When one cannot help as one would wish, what becomes of compassion?
 
-## How this page was made
+## About this page
 
 This page started from the word "output" on the page about emotional processing on pjdhiro's blog (2025-01-14), and Claude put it together by reading Buddhist treatises and papers in psychology. The provisional definition and the other chapters were added on 2026-12-26.
 
@@ -252,7 +282,7 @@ This page started from the word "output" on the page about emotional processing 
 
 - pjdhiro, 「感情処理」 ("Emotional processing", 2025-01-14; in Japanese). [uminomae.github.io/pjdhiro/emotional-processing/](https://uminomae.github.io/pjdhiro/emotional-processing/)
 - Kotobank, 「慈悲」 (*jihi*) (*Dejitaru Daijisen*; *Seisen-ban Nihon Kokugo Daijiten*; *Nihon Dai-hyakka Zensho* [藤田宏達]; *Britannica Kokusai Daihyakka Jiten: Shō-kōmoku Jiten*; in Japanese). [kotobank.jp/word/慈悲-74800](https://kotobank.jp/word/%E6%85%88%E6%82%B2-74800)
-- Buddhaghosa. *The Path of Purification (Visuddhimagga)*. Translated by Bhikkhu Ñāṇamoli, third edition, Buddhist Publication Society (online edition, 2011). [PDF at Access to Insight](https://www.accesstoinsight.org/lib/authors/nanamoli/PathofPurification2011.pdf). Passages used: chapter 9, §§40–41 (pp.301–302; the barriers among the four people), §§78–81 (pp.308–309; how to cultivate compassion), §92 (p.311; the explanation of the word), §94 (p.312), §99 (p.313; the near enemy and the far enemy)
+- Buddhaghosa. *The Path of Purification (Visuddhimagga)*. Translated by Bhikkhu Ñāṇamoli, third edition, Buddhist Publication Society (online edition, 2011). [PDF at Access to Insight](https://www.accesstoinsight.org/lib/authors/nanamoli/PathofPurification2011.pdf). Passages used: chapter 9, §§40–41 (pp.301–302; the barriers among the four people), §§78–81 (pp.308–309; how to cultivate compassion), §92 (p.311; the explanation of the word), §94 (p.312), §99 (p.313; the near enemy and the far enemy), §109 (p.315; the order of going from *ji* to *hi*)
 - 『大智度論』 (*Dà zhìdù lùn*), fascicles 20, 27 and 40 (translated by Kumārajīva; Taishō vol. 25, No. 1509). CBETA: [fascicle 27](https://cbetaonline.dila.edu.tw/zh/T1509_027) (256b; great *ji* and great *hi*), [fascicle 20](https://cbetaonline.dila.edu.tw/zh/T1509_020) (209a–c), [fascicle 40](https://cbetaonline.dila.edu.tw/zh/T1509_040) (350b; the three kinds of *jihi*)
 - 『歎異抄』 (*Tannishō*), Article 4. The transcription of the manuscript copied by Rennyo, in [course material of the Center for Shin Buddhist Studies (親鸞仏教センター)](https://shinran-bc.higashihonganji.or.jp/site/wp-content/uploads/2025/12/kaimei20250218.pdf) (in Japanese)
 - Goetz, J. L., Keltner, D., & Simon-Thomas, E. (2010). Compassion: An evolutionary analysis and empirical review. *Psychological Bulletin*, 136(3), 351–374. [DOI 10.1037/a0018807](https://doi.org/10.1037/a0018807). Copy read: [the author manuscript at PubMed Central](https://web.archive.org/web/20250206185519/https://pmc.ncbi.nlm.nih.gov/articles/PMC2864937/pdf/nihms185240.pdf) (Internet Archive record). Passages used, in the author manuscript: p.2 (the definition and pity), p.3 (other views), pp.6–8 (the view that it is a distinct emotion, and the conditions under which it changes; the distinction between self and other is on p.8)

@@ -57,7 +57,7 @@ This is the place where emotion is received.
 
 | What happens | Concept |
 |---|---|
-| The mind comes back into its usual state, and changes become easier to tell apart | [What Is Shikan: bringing it to 0 and going to see 1](shikan.html#sk-pjdhiro) (in Japanese) |
+| The mind comes back into its usual state, and changes become easier to tell apart | [What Is Shikan: bringing it to 0 and going to see 1](shikan-en.html#sk-pjdhiro) |
 
 </div>
 
@@ -69,8 +69,8 @@ This is the place where emotion is received.
 
 | What happens | Concept |
 |---|---|
-| The body's reactions and a sense of something being off arrive as signals | [What Is a Signal](signal-en.html) |
-| One notices that an emotion is arising | [What Is Emotion](emotion.html) (in Japanese) |
+| The body's reactions and a sense of something being off arrive as signals | [What Is a Signal?](signal-en.html) |
+| One notices that an emotion is arising | [What Is Emotion?](emotion-en.html) |
 
 </div>
 
@@ -82,8 +82,8 @@ This is the place where emotion is received.
 
 | What happens | Concept |
 |---|---|
-| Another person's emotion passes over, mostly outside awareness | [What Is Emotional Contagion](emotional-contagion-en.html) |
-| One feels what the other person is feeling as if it were one's own | [What Is Empathy](empathy.html) (in Japanese) |
+| Another person's emotion passes over, mostly outside awareness | [What Is Emotional Contagion?](emotional-contagion-en.html) |
+| One feels what the other person is feeling as if it were one's own | [What Is Empathy](empathy-en.html) |
 
 </div>
 
@@ -101,9 +101,9 @@ This is the place where the emotion received changes form inside the mind.
 
 | What happens | Concept |
 |---|---|
-| One becomes able to see what has arisen as an object | [What Is Metacognition](metacognition.html) (in Japanese) |
-| The emotion is given a name | [Naming emotions, and how finely to tell them apart](metacognition.html#mc-labeling) (in Japanese) |
-| One's own emotion and the emotion that came from another person separate | [What is the self-other boundary?](self-other-boundary.html) (in Japanese) |
+| One becomes able to see what has arisen as an object | [What Is Metacognition](metacognition-en.html) |
+| The emotion is given a name | [Naming emotions, and how finely to tell them apart](metacognition-en.html#mc-labeling) |
+| One's own emotion and the emotion that came from another person separate | [What Is the Self-Other Boundary?](self-other-boundary-en.html) |
 
 </div>
 
@@ -115,9 +115,9 @@ This is the place where the emotion received changes form inside the mind.
 
 | What happens | Concept |
 |---|---|
-| The mind's protection loosens | [Defenses sometimes loosen](defense-mechanisms.html#防衛はゆるむことがある) (in Japanese) |
-| Weakness and badness, too, are accepted as things that are there | [What Is Acceptance?](acceptance.html) (in Japanese); [What Is Self-Acceptance?](self-acceptance.html) (in Japanese); [Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names.html) (in Japanese) |
-| One goes on holding the not-knowing and the discomfort, as they are | [What Is Holding (*hōji*)](holding.html) (in Japanese); [What Is Anxiety](anxiety.html) (in Japanese) |
+| The mind's protection loosens | [Defenses sometimes loosen](defense-mechanisms-en.html#defense-sometimes-loosens) |
+| Weakness and badness, too, are accepted as things that are there | [What Is Acceptance?](acceptance-en.html); [What Is Self-Acceptance?](self-acceptance-en.html); [Reading Kinds of Acceptance by Depth](acceptance-names-en.html) |
+| One goes on holding the not-knowing and the discomfort, as they are | [What Is Holding (Hōji)?](holding-en.html); [What Is Anxiety](anxiety-en.html) |
 | What was pointed at as "that" (ソレ, *sore*) and divided off is wrapped, as if bundled together, and becomes a concept | — |
 
 </div>
@@ -130,8 +130,8 @@ This is the place where the emotion received changes form inside the mind.
 
 | What happens | Concept |
 |---|---|
-| Badness is forgiven and weakness is saved | [What Are Forgiveness and Salvation](forgiveness-salvation.html) (in Japanese) |
-| Value is sensed from intricate movements of the mind | [What Is Value](value-en.html) |
+| Badness is forgiven and weakness is saved | [What Are Forgiveness and Salvation?](forgiveness-salvation-en.html) |
+| Value is sensed from intricate movements of the mind | [What Is Value?](value-en.html) |
 | 🚧 Under construction (where one can tell that it has been digested) | — |
 
 </div>
@@ -150,8 +150,8 @@ This is the place where the emotion that has been processed, and the emotion tha
 
 | What happens | Concept |
 |---|---|
-| It is passed on as interpretation | [What Is Interpretation](interpretation-en.html) (🚧 Under construction) |
-| It is passed on as compassion | [What Is Compassion](compassion-en.html) |
+| It is passed on as interpretation | [What Is Interpretation?](interpretation-en.html) (🚧 Under construction) |
+| It is passed on as compassion | [What Is Compassion?](compassion-en.html) |
 
 </div>
 
@@ -163,7 +163,7 @@ This is the place where the emotion that has been processed, and the emotion tha
 
 | What happens | Concept |
 |---|---|
-| It leaks out as projection and acting out | [What Are Psychological Defense Mechanisms](defense-mechanisms.html) (in Japanese) |
+| It leaks out as projection and acting out | [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html) |
 | It accumulates | 🚧 Under construction |
 
 </div>
@@ -200,8 +200,8 @@ The next table places, on the structure, the actions for which this site has a p
 | Merging into the other person, returning, and looking at the two separately | Receiving from the other person; dividing and knowing | [People Side of Current State Analysis: merging into the other](psyche-asis-en.html#pa-merge) (in pjdhiro's case) |
 | Thinking back over a dream | Accepting and holding | [Touching, in dreams, the side that does not go as one wishes](unconscious-en.html#ldd-dream) (in pjdhiro's case) |
 | Digesting, as if it were one's own, what was felt as if fusing with the other person | Accepting and holding; digesting | [People Side of Current State Analysis: pages useful for responding](psyche-asis-en.html#pa-response) (in pjdhiro's case) |
-| When talking does not get through, saying first what will not be lost | Passing on | [Say first what will not be lost](loss-first-en.html) |
-| Checking whether one's reaction is leaning toward protecting oneself | Accumulating, leaking | [Checks for using the map of fear](fear-stages-use.html#使うときの手がかり) (in Japanese) |
+| When talking does not get through, saying first what will not be lost | Passing on | [Say First What Will Not Be Lost](loss-first-en.html) |
+| Checking whether one's reaction is leaning toward protecting oneself | Accumulating, leaking | [Checks for Using the Map of Fear](fear-stages-use-en.html#clues-for-using-it) |
 
 </div>
 

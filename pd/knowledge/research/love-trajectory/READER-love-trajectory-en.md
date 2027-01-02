@@ -1,6 +1,6 @@
 ---
 title: "A Year of Making the App Called Me Readable — Putting One's Own Way of Working into Words, with AI"
-status: English edition of READER-love-trajectory.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-love-trajectory.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -61,7 +61,7 @@ What pjdhiro then asked for was a schematic diagram of the universe with the con
 
 While looking for the driving source, pjdhiro was seeing phenomena in which people's minds seem to act on one another unconsciously, and movements of emotion that proceed neither logically nor rationally. To deal with these, pjdhiro worked on something like a mechanism for processing emotions: the emotional processing of Project Design Theory. Its flow and pjdhiro's practice are in the chapter “[How does one train it, how does one practice?](ldd-practice-en.html#ldd-practice)” of “Training and Practice”.
 
-In that work, pjdhiro met what is not two (nonduality), and the yardsticks of good and bad gradually fell away. <a id="ldd-shingyo"></a>The clue was the Heart Sutra. The Heart Sutra says that all things are marked by emptiness (是諸法空相), and goes on: “不生不滅 不垢不浄 不増不減” (neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing). This page reads the passage as negating one by one the pairs of arising and ceasing, defiled and pure, increasing and decreasing. How the sutra has been read is gathered on the concept page “[What Is the Heart Sutra](heart-sutra-en.html#hs-pairs)”.
+In that work, pjdhiro met what is not two (nonduality), and the yardsticks of good and bad gradually fell away. <a id="ldd-shingyo"></a>The clue was the Heart Sutra. The Heart Sutra says that all things are marked by emptiness (是諸法空相), and goes on: “不生不滅 不垢不浄 不増不減” (neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing). This page reads the passage as negating one by one the pairs of arising and ceasing, defiled and pure, increasing and decreasing. How the sutra has been read is gathered on the concept page “[What Is the Heart Sutra?](heart-sutra-en.html#hs-pairs)”.
 
 The hypothesis “Might there be no good and bad, no rationality?” (in “[Open questions](ldd-love-en.html#ldd-love-good-evil)” of “What I Want to Call Love”) was not derived from the words of the sutra; it came out of this history of dealing with the movements of emotion.
 
@@ -265,9 +265,9 @@ When what was written in this way lined up, the name “Love-Driven Development�
 
 <strong>pjdhiro's look back (translated by Claude):</strong> I broke myself down with metacognition. I split myself into modules the way you split out functions, and also gathered things into lists like developmental stages. Because of that, my processing speed went up, and the amount I could hold in memory without going past my cognitive limits grew. As a result of being able to handle more, I became able to handle things broadly. There was that kind of refinement, or version upgrade, too. Even though it was supposed to be analysis. This happens a lot, doesn't it.
 
-In work done to make things readable, it was pjdhiro who changed. What pjdhiro pursued on purpose and what grew without being intended overlap within the same year. Love-Driven Development also uses the word “development” for things that change like this, without being intended (“[Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development)”). This year is one example of it.
+In work done to make things readable, it was pjdhiro who changed. What pjdhiro pursued on purpose and what grew without being intended overlap within the same year. Love-Driven Development also uses the word “development” for things that change like this, without being intended (“[Love-Driven Development: Connecting the Word “Development” to This Theory](ldd-development-en.html#ldd-development)”). This year is one example of it.
 
-The work after this, from the merging of four sites into one on 7 November 2026, is followed in “[The history of this site](../ai-collab/site-history.html)” (in Japanese).
+The work after this, from the merging of four sites into one on 7 November 2026, is followed in “[The history of this site](../ai-collab/site-history-en.html)”.
 
 ## The materials of this page
 

@@ -1,10 +1,10 @@
 ---
-title: "Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea"
-status: English edition of READER-stages-defense.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+title: "Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea"
+status: English edition of READER-stages-defense.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
-# Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea
+# Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea
 
 <div class="reader-lead glow-card" id="sd-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude sums up pjdhiro's view, and connects psychological defense mechanisms and the stages of ego development on a single image that likens the mind to the sea.</p>
@@ -17,7 +17,7 @@ date: 2026-12-29
 
 <p class="reader-lead"><span class="reader-lead__label">Question</span>When the stage of the mind's growth differs, what differences appear in the things the mind tries to protect, and in how it protects them?</p>
 
-This site has a page on the movements by which the mind protects itself, [What Are Psychological Defense Mechanisms](defense-mechanisms.html) (in Japanese), and a page on the stages of development after becoming an adult, [What Are Developmental Stages?](developmental-stages-en.html). This page looks at how the two combine. On where to start, pjdhiro, who makes this site, says the following.
+This site has a page on the movements by which the mind protects itself, [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html), and a page on the stages of development after becoming an adult, [What Are Developmental Stages?](developmental-stages-en.html). This page looks at how the two combine. On where to start, pjdhiro, who makes this site, says the following.
 
 <strong>pjdhiro's view (translated by Claude):</strong> If I were to take just one book with me to where a project is under way, I would choose the book that describes, for each type of Riso's Enneagram, the characteristic phenomena at nine levels of health.
 
@@ -28,7 +28,7 @@ Riso's Enneagram is a sketch that places nine levels of health within each of th
 In order to layer other theories on as well, this page sets as its frame a single image that likens the mind to the sea: the holes one wants to protect, the rocks of defense that protect the holes, and the vortices that arise when the water strikes the rocks.
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-No answer has been reached yet. That the same kind of hole may appear differently when the stage differs is a provisional reading of Claude's, a question that has not been checked. This question, and the kinds of holes one wants to protect, will be checked in "<a href="fear-stages-personality.html">Reading Ego Development Stages and Personality from Fear</a>" (in Japanese). 🚧 Under construction.
+No answer has been reached yet. That the same kind of hole may appear differently when the stage differs is a provisional reading of Claude's, a question that has not been checked. This question, and the kinds of holes one wants to protect, will be checked in "<a href="fear-stages-personality-en.html">Connecting Ego Development Stages and Personality to Fear</a>". 🚧 Under construction.
 </div>
 
 <!--PART:Part 1|Placing them on one image-->
@@ -75,13 +75,15 @@ The name of a disorder is read not as a diagnosis but as a name for the most pro
 
 ### The explanation of the kinds of holes is on the page on fear
 
-At first this page provisionally set up the kinds of holes one wants to protect, for the ten types of DSM-5, with the descriptions of fear and defense in the chapters of the medical textbook StatPearls as clues. How far a chapter writes what is being protected against differs from chapter to chapter, and the chapter on the antisocial type has no sentence on what is being protected against. The explanation of the kinds of holes has now been brought together in "[Reading Ego Development Stages and Personality from Fear](fear-stages-personality.html#四つの見方を恐れでつなぐと守りたい穴はこの種類にまとまる)" (in Japanese). There, the fears described for each stage of development, Enneagram type, personality disorder and level of defense are counted afresh, with those labels set aside. Both the kinds and the way of counting them are a provisional foothold for taking the theory forward. They are neither a division that has been checked nor a division settled in this field of study.
+At first this page provisionally set up the kinds of holes one wants to protect, for the ten types of DSM-5, with the descriptions of fear and defense in the chapters of the medical textbook StatPearls as clues. How far a chapter writes what is being protected against differs from chapter to chapter, and the chapter on the antisocial type has no sentence on what is being protected against.
+
+The explanation of the kinds of holes has now been brought together in "[Connecting Ego Development Stages and Personality to Fear](fear-stages-personality-en.html#when-the-four-views-are-connected-by-fear-the-holes-one-wants-to-protect-gather-into-these-kinds)". There, the fears described for each stage of development, Enneagram type, personality disorder and level of defense are counted afresh, with those labels set aside. Both the kinds and the way of counting them are a provisional foothold for taking the theory forward. They are neither a division that has been checked nor a division settled in this field of study.
 
 ## When the stage differs, does the same hole appear differently?
 
 Then how do the stages of development combine with this image? Claude has placed the reading that the same kinds of holes may be in the sea of a person at any stage, and that, when the stage differs, the way those holes appear may differ. This is a provisional reading of Claude's, not something that has been checked. The kinds of holes are also a provisional foothold, so it is an assumption laid on top of an assumption.
 
-This reading is placed as one of the questions to be checked in "[Reading Ego Development Stages and Personality from Fear](fear-stages-personality.html#このページが確かめずに置く見方仮説)" (in Japanese). The kinds of holes, and what the view by stages sees as a threat around them, are also lined up on that page. What the original source writes about what looks threatening at each stage, and how one protects oneself, is in [What Are Developmental Stages?](developmental-stages-en.html#what-looks-threatening-and-how-one-protects-oneself-changes-with-the-stage). The sketch that combines the stages and the defenses is 🚧 under construction.
+This reading is placed as one of the questions to be checked in "[Connecting Ego Development Stages and Personality to Fear](fear-stages-personality-en.html#views-this-page-sets-down-without-checking-hypotheses)". The kinds of holes, and what the view by stages sees as a threat around them, are also lined up on that page. What the original source writes about what looks threatening at each stage, and how one protects oneself, is in [What Are Developmental Stages?](developmental-stages-en.html#what-looks-threatening-and-how-one-protects-oneself-changes-with-the-stage). The sketch that combines the stages and the defenses is 🚧 under construction.
 
 ## Where things are still split within the image
 
@@ -99,7 +101,7 @@ What each of the five theories in the table in Part 1 writes is dealt with on ot
 
 ### Descriptions of personality disorders
 
-The fears and defenses written of in the chapters of the medical textbook StatPearls are lined up with their sources in the chapter "How does fear look under the names of personality disorders?" of "[Reading Ego Development Stages and Personality from Fear](fear-stages-personality.html#パーソナリティ障害の名では恐れはどう見えるか)" (in Japanese).
+The fears and defenses written of in the chapters of the medical textbook StatPearls are lined up with their sources in the chapter "How does fear look under the names of personality disorders?" of "[Connecting Ego Development Stages and Personality to Fear](fear-stages-personality-en.html#how-does-fear-look-under-the-names-of-personality-disorders)".
 
 ### Riso's Enneagram
 
@@ -107,11 +109,11 @@ The view of the levels of health placed within each of the nine types is in the 
 
 ### Kernberg and colleagues, and Shinya Nitta
 
-The levels of severity, judged from how the mind as a whole is put together, and the types placed along those levels, are in the chapter "Levels of severity, and the types placed along them" of [What Are Psychological Defense Mechanisms](defense-mechanisms.html#重さの水準とその上に並ぶ型) (in Japanese).
+The levels of severity, judged from how the mind as a whole is put together, and the types placed along those levels, are in the chapter "Levels of severity, and the types placed along them" of [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#levels-of-severity-and-the-types-lined-up-on-them).
 
 ### Perry and Vaillant
 
-The levels of defense are in the chapter "Kinds and levels of defense" of [What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛の種類と水準) (in Japanese).
+The levels of defense are in the chapter "Kinds and levels of defense" of [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#kinds-and-levels-of-defense).
 
 ### Cook-Greuter
 

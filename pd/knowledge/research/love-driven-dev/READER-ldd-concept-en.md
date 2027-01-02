@@ -43,15 +43,13 @@ date: 2026-12-23
 
 <a id="ldd-answer"></a>**Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love.**
 
-Love-Driven Development does not limit Love to romantic love, and for now places it in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field that people are in. pjdhiro sees both as right, and each as one aspect, like what each of the people who touched the elephant said in [the parable of the blind men and the elephant](ldd-drivers-en.html#ldd-blind-elephant) (people who touch different parts of one elephant give different answers: it is like a pot, it is like a pillar). The driving sources (what moves a project) that management studies has looked at were things of a size people can see with their eyes and talk about in words, like markets, goals, motivation and the entrepreneur's mind. What I want to call Love is placed, provisionally, as what moves those from behind them.
+Love-Driven Development does not limit Love to romantic love, and for now places it in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field that people are in. pjdhiro sees both as right, and each as one aspect, like what each of the people who touched the elephant said in [the parable of the blind men and the elephant](blind-men-elephant-en.html) (people who touch different parts of one elephant give different answers: it is like a pot, it is like a pillar). The driving sources (what moves a project) that management studies has looked at were things of a size people can see with their eyes and talk about in words, like markets, goals, motivation and the entrepreneur's mind. What I want to call Love is placed, provisionally, as what moves those from behind them.
 
 <details><summary>More — what moves behind, before a vision is put into words</summary>
 
 Something can seem to begin to be born while there is not yet a vision put into words or a shared intention.
 
-The chapter "[What aspects does what I want to call Love have?](ldd-love-en.html#ldd-love-faces)" of "What I Want to Call Love" looks at these two aspects alongside other aspects.
-
-</details>
+The chapter "[What aspects does what I want to call Love have?](ldd-love-en.html#ldd-love-faces)" of "Love-Driven Development: What I Want to Call Love" looks at these two aspects alongside other aspects. Where it differs from what the world has called Love is looked at in "[Connecting Love to What I Want to Call Love](love-adapter-en.html)".
 
 "[The answer of the second half](love-driven-dev-en.html#ldd-development-answer)" of the original reader places it this way: what moves the whole of what is called development may be the gap, the lack, between what I want to call Love and oneself.
 
@@ -75,7 +73,7 @@ The term has the same form as "X-driven development", the names of software deve
 
 <!--OPEN-->
 
-Management studies has seen markets, goals, motivation and the entrepreneur's mind as what moves a project (this page calls it the driving source; see "[What has management studies seen as the driving source?](ldd-drivers-en.html#ldd-management)"). What has been overlooked in that way of grouping?
+Management studies has seen markets, goals, motivation and the entrepreneur's mind as what moves a project (this page calls it the driving source; see "[Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory](ldd-drivers-en.html)"). What has been overlooked in that way of grouping?
 
 <a id="ldd-what"></a><strong>pjdhiro's view (translated by Claude):</strong> Until now, the concepts of a project have been grouped in ways like moving people by goals (management by objectives), by their motivation (motivation theory), or by a vision (vision-led management). I think I went one step further and looked for why those arise.
 
@@ -89,7 +87,7 @@ Love-Driven Development is a term for looking at this "something", further behin
 
 <details class="pd-column"><summary>When someone else decides the purpose</summary>
 
-It is sometimes thought that if someone else decides the purpose, people will move toward it. Child-rearing in which parents decide the path their child will take is one example. Charles Darwin's father had his son study medicine in Edinburgh to make him a doctor, and when he learned that it did not suit him, proposed that he become a clergyman. Darwin liked the thought of being a country clergyman, but had scruples about declaring his belief in all the dogmas of the Church of England, so he asked for time to consider, and then went on to Cambridge. In his autobiography, Darwin wrote that, except for Hope's lectures on chemistry, the medical lectures were intolerably dull, and also that his father scolded him for caring about nothing but shooting, dogs and rat-catching. What absorbed him at Cambridge was collecting beetles. He wrote that once, holding a rare beetle in each hand, he saw a third, new kind, and not wanting to lose it, put the one in his right hand into his mouth. The path to becoming a clergyman, Darwin wrote, died a natural death when he sailed on the Beagle as a naturalist after graduating. His father decided the path, but what absorbed Darwin was collecting beetles.
+It is sometimes thought that if someone else decides the purpose, people will move toward it. Child-rearing in which parents decide the path their child will take is one example. Charles Darwin's father had his son study medicine in Edinburgh to make him a doctor, and when he learned that it did not suit him, proposed that he become a clergyman. Darwin liked the thought of being a country clergyman, but had scruples about declaring his belief in all the dogmas of the Church of England, so he asked for time to consider, and then went on to Cambridge. In his autobiography, Darwin wrote that around the time he left school, his father scolded him for caring about nothing but shooting, dogs and rat-catching. He also wrote that the medical lectures in Edinburgh after that were, except for Hope's on chemistry, intolerably dull. What absorbed him at Cambridge was collecting beetles. He wrote that once, holding a rare beetle in each hand, he saw a third, new kind, and not wanting to lose it, put the one in his right hand into his mouth. The path to becoming a clergyman, Darwin wrote, died a natural death when he sailed on the Beagle as a naturalist after graduating. His father decided the path, but what absorbed Darwin was collecting beetles.
 
 </details>
 
@@ -103,13 +101,15 @@ Looking back, it seems as though something had begun to move before the vision w
 
 <details><summary>More — some forms of the movement before a vision</summary>
 
+Something begins to be born while there is not yet a vision put into words or a shared intention. Within one person, in a group of people, and in the flow of society, such movements happen before a vision is put into words.
+
 The movement before a vision is put into words takes several forms. Within one person, dots may connect afterward, as if preparation had already begun. Often the field itself is fluctuating, as with social movements and trends, and people start to move riding that fluctuation, or sometimes betting against it. People being drawn together and something beginning is one case among these.
 
 </details>
 
 <details><summary>More — the path management studies has written, and what is not yet known</summary>
 
-Management studies and project management have described in detail the path that follows once a vision has been put into words: set the purpose, make a plan, gather people and resources, check progress and correct course. Such descriptions work as they are in many situations. Which way of thinking has treated what as the driving source is listed in "[What has management studies seen as the driving source?](ldd-drivers-en.html#ldd-management)".
+Management studies and project management have described in detail the path that follows once a vision has been put into words: set the purpose, make a plan, gather people and resources, check progress and correct course. Such descriptions work as they are in many situations. Which way of thinking has treated what as the driving source is listed in "[Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory](ldd-drivers-en.html#ldr-seven)".
 
 Love-Driven Development asks about the 5W1H of the vision itself: why it arises, and where, in whom, when, from what and how. Whether business opportunities are discovered or created is still debated in entrepreneurship research (in 2000 Shane and Venkataraman framed the field around the discovery, evaluation and exploitation of opportunities, and in 2007 Alvarez and Barney set side by side two views, discovery and creation).
 
@@ -147,7 +147,7 @@ Love-Driven Development calls the "something" of the previous chapter what I wan
 
 <strong>pjdhiro's view (translated by Claude):</strong> You can't consciously, actively place it first, but sometimes it has already been placed first unconsciously, and from others' point of view, that is the person's own doing.
 
-Procedures are written on the premise that the person moving things can manipulate the other, so Love-Driven Development does not take the form of a procedure. Even so, people do not do nothing. Where not everything can be controlled, people deal with what is happening and with what may happen. What Love-Driven Development tries to write is the structure and process of that phenomenon. To this question, pjdhiro answers that Love-Driven Development is "both an analysis of the phenomenon and a way of dealing with it" (on how pjdhiro chose the word dealing, see "[Procedures, and the stance toward vision and planning](ldd-development-en.html#ldd-taisho)" in "How It Sees Development").
+Procedures are written on the premise that the person moving things can manipulate the other, so Love-Driven Development does not take the form of a procedure. Even so, people do not do nothing. Where not everything can be controlled, people deal with what is happening and with what may happen. What Love-Driven Development tries to write is the structure and process of that phenomenon. To the question of whether it is the name of a way of doing things, pjdhiro answers that Love-Driven Development is "both an analysis of the phenomenon and a way of dealing with it" (on how pjdhiro chose the word dealing, see "[Procedures, and the stance toward vision and planning](ldd-development-en.html#ldd-taisho)" in "Love-Driven Development: Connecting the Word “Development” to This Theory").
 
 This chapter saw that Love-Driven Development, though it has the same form as the names of methods, is not the name of a procedure, and points to both an analysis of the phenomenon and a way of dealing with it.
 
@@ -173,11 +173,11 @@ In a 1997 paper, Wilber looked at consciousness and its development from four as
 
 In excerpts from a book that he later put on the author's site, the same view is written moment by moment. The whole of the previous moment is handed to the present moment as something given. It exists before the present moment registers it. But it does not stay merely given. The present moment takes it up, includes and transcends it, and reworks it.
 
-Two places look close. One is pjdhiro's view in this chapter that "sometimes it has already been placed first unconsciously", alongside the point that the previous moment is given before one is aware of it. The other is that the inside and outside of one person and of a group unfold at the same time. This overlaps with Love-Driven Development seeing development as something that happens in one person, in a group of people, and in society ("Who" in [the table that lays out the breadth of development in six](ldd-development-en.html#ldd-development-scope)).
+Two places look close. One is pjdhiro's view in this chapter that "sometimes it has already been placed first unconsciously", alongside the point that the previous moment is given before one is aware of it. The other is that the inside and outside of one person and of a group unfold at the same time. This overlaps with Love-Driven Development seeing development as something that happens in one person, in a group of people, and in society ("Who" in [the table that lays out the breadth of development in six](ldd-development-en.html#ldd-development-scope) on the page "Love-Driven Development: Connecting the Word “Development” to This Theory").
 
 Wilber also writes of something corresponding to the driving source. In the excerpts, he gives it the name Eros, and restates it as a "tilt" or a "pull" toward greater depth, complexity, consciousness and care. Alongside Eros, which reaches up, he also writes of Agape, which embraces what came before and reaches down. The way of speaking of a tilt or a pull seems close, in the direction of its image, to the view that likens what I want to call Love to gravity ("[What comes into view when Love is laid over gravity?](love-driven-dev-en.html#ldd-well)"). The pairing of Eros and Agape also sits next to the view in which Peirce wrote of evolution by love ([Peirce's agapasm](love-driven-dev-en.html#ldd-agapasm)).
 
-There are also places that look different. Wilber gives Eros a direction toward greater depth, and lines up all the aspects and stages in one frame. Development as Love-Driven Development sees it searches assuming misses, includes going back, and does not place its direction as one ("[How It Sees Development](ldd-development-en.html#ldd-development)").
+There are also places that look different. Wilber gives Eros a direction toward greater depth, and lines up all the aspects and stages in one frame. Development as Love-Driven Development sees it searches assuming misses, includes going back, and does not place its direction as one ("[Love-Driven Development: Connecting the Word “Development” to This Theory](ldd-development-en.html#ldd-development)").
 
 Then what do Eros and Agape correspond to in the words of Love-Driven Development? pjdhiro restates them this way.
 
@@ -197,7 +197,7 @@ If only the upward direction is seen as the driving source, the movement of the 
 
 <a id="ldd-four"></a>Over this year, pjdhiro has continued "[Exploring Creation](https://uminomae.github.io/project-design-theory/cs/)", "[What Is Consciousness](https://uminomae.github.io/project-design-theory/as/)" and "[Kesson-Driven Thinking](https://uminomae.github.io/project-design-theory/ks/)", and the reader "[Isn't love like gravity?](gravity-love-en.html)". Each is an exploration that has described, from a different side, how the things being moved move. It is the same way of writing as the way gravity has been described by how the things it moves move (the fold below, "gravity has been described by the things it moves"). These are called the **four explorations**.
 
-Placed side by side, the things the four explorations have described do not fit into any single one of these. The driving source is close to the principle of why things are born and move. [The gravity well](gravity-well-en.html) (in Japanese; a picture of a gravitational field drawn as a hollow around a mass) is close to a structure, of what is where. [Field → wave → edge → vortex → bundle](ldd-creation-en.html#ldd-vortex) (the five stages of creation set out in "Exploring Creation") is close to a process, of how things proceed. [The work of dividing oneself](love-driven-dev-en.html#ldd-shikan) (observing one's own feelings and thoughts as objects through metacognition) is close to a viewpoint, of where one looks from.
+Placed side by side, the things the four explorations have described do not fit into any single one of these. The driving source is close to the principle of why things are born and move. [The gravity well](gravity-well-en.html) (a picture of a gravitational field drawn as a hollow around a mass) is close to a structure, of what is where. [Field → wave → edge → vortex → bundle](ldd-creation-en.html#ldd-vortex) (the five stages of creation set out in "Exploring Creation") is close to a process, of how things proceed. [The work of dividing oneself](love-driven-dev-en.html#ldd-shikan) (observing one's own feelings and thoughts as objects through metacognition) is close to a viewpoint, of where one looks from.
 
 They can be read as the same single thing seen from different sides: explorations that have touched, from different sides, something invisible that moves before a vision, and that keeps moving beneath it after it is put into words.
 
@@ -239,7 +239,7 @@ Then what kind of state is not breaking down while receiving outside voices?
 
 <strong>pjdhiro's view (translated by Claude):</strong> Keeping the general-purpose module called me open so that it accepts any input, and because of that my behavior gets busy with error handling — something like conditional branches grows for processing that fast, without bugs.
 
-If you narrow the input, what does not fit is rejected at the entrance, and processing becomes easier. In exchange, what can be received becomes narrow. If you keep the input open, what does not fit also comes in, so the work of handling it after receiving increases. Errors can also be read as material from which the way of handling grows, within the stages of checking and fixing. The patterns by which the mind protects itself ("[The mind has mechanisms to protect itself](love-driven-dev-en.html#ldd-defense)") can also be read as being rearranged in this way.
+If you narrow the input, what does not fit is rejected at the entrance, and processing becomes easier. In exchange, what can be received becomes narrow. If you keep the input open, what does not fit also comes in, so the work of handling it after receiving increases. Errors can also be read as material from which the way of handling grows, within the stages of checking and fixing. The patterns by which the mind protects itself ("[The mind has mechanisms to protect itself](defense-mechanisms-en.html#ldd-defense)") can also be read as being rearranged in this way.
 
 This chapter saw that the stages of checking and fixing are directed not only at what was made but also at the person making it.
 
@@ -251,7 +251,7 @@ In a climate that demands new, ambitious and creative things, where is creation 
 
 <strong>pjdhiro's view (translated by Claude):</strong> To do ambitious, creative things, I keep debugging. Myself. Like refactoring, like code aiming for consistent behavior of "the app called 'me'". Test-driven development too. You could also say it raises security. So nothing intrudes. So it doesn't get hacked. Reality, that is.
 
-The protection in the second remark points in a different direction from protection that closes the entrance. It is protection in which one's behavior does not break down because one keeps running the stages of checking and fixing. pjdhiro sees that fluctuations may be opposing within one person, and conflict may be producing something (the entry "Value creation" in "[Where are the words of business misunderstood?](business-words-en.html#ldd-creation)"). The stages of checking and fixing can also be read as work that repeatedly runs the receiving and handling of that opposition.
+The protection in the second remark points in a different direction from protection that closes the entrance. It is protection in which one's behavior does not break down because one keeps running the stages of checking and fixing. pjdhiro sees that fluctuations may be opposing within one person, and conflict may be producing something (the entry "Value creation" in "[Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html#ldd-creation)"). The stages of checking and fixing can also be read as work that repeatedly runs the receiving and handling of that opposition.
 
 </details>
 
@@ -336,7 +336,7 @@ The sources at the end, in the chapter "Sources", are only those checked against
 
 When a project moves, people are thinking and feeling something. That is looked at in light of how nerves work. Nerves, too, are made of the same matter as everything else in the universe and follow the same laws of physics. So when the way thinking and feeling move is set beside the behavior of gravity and quanta, there are places where the shapes look similar. Those similar shapes are used as clues to infer the invisible driving source.
 
-Much of the knowledge cited is what the four explorations have each researched. The papers and books cited are gathered in "[Sources and references](love-driven-dev-refs-en.html#ldd-refs)", and the pages of the four explorations in "[Links](love-driven-dev-en.html#ldd-links)".
+Much of the knowledge cited is what the four explorations have each researched. The papers and books cited are gathered in "[Contents: Sources for Love-Driven Development](love-driven-dev-refs-en.html#ldd-refs)" of the original reader, and the pages of the four explorations in "[Links](love-driven-dev-en.html#ldd-links)".
 
 Love-Driven Development also has the aspect of confirming, from the viewpoint of Western science, what has long been taught in Eastern thought, because that is how pjdhiro has thought.
 

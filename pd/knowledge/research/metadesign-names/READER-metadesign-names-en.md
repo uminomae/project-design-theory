@@ -1,6 +1,6 @@
 ---
 title: "Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What?"
-status: English edition of READER-metadesign-names.md, translated by Claude (2027-01-01) from the Japanese version last updated on 2027-01-01. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-metadesign-names.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2027-01-01. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2027-01-01
 ---
 
@@ -50,7 +50,7 @@ The terms were made on this site for telling the uses apart, and are not the wor
 
 Two things were adjusted.
 
-The first is that "of X" was added. "Metadesign" alone gets mixed up with the other uses, and does not say what the method is a method for. In place of X goes the name of what is being designed. What this site mainly deals with is "metadesign of projects": not the design method of a project itself, but the method for making that method and for reworking it. The page "[Project Design Methods: Contents](design-rules.html)" (in Japanese) gathers what is used for this.
+The first is that "of X" was added. "Metadesign" alone gets mixed up with the other uses, and does not say what the method is a method for. In place of X goes the name of what is being designed. What this site mainly deals with is "metadesign of projects": not the design method of a project itself, but the method for making that method and for reworking it. The page "[Project Design Methods: Contents](design-rules-en.html)" gathers what is used for this.
 
 The second is that what applied fields have called the "design of a design process" was included in it (Giaccardi, 2005, p. 7). This site uses "design method" in a broad sense. Which aspect of it comes into view changes with the kind of answer given, and process is one of those aspects.
 
@@ -96,7 +96,7 @@ What corresponds to 3 on this site is "[How the Project Design Flow Is Made](asi
 
 </div>
 
-The first differs from the other two in what one acts on. How they differ, and what one does when entrusting, is set out in "[How to Have Others Design](letting-design-en.html)".
+The first differs from the other two in what one acts on. How they differ, and what one does when entrusting, are in "[How to Have Others Design](letting-design-en.html#lt-differ)".
 
 The three topics (oneself, AI, readers) nest inside one another. Readers too, if they look again at how the method is made and rework the method they received to fit their own project, are doing metadesign themselves. If they design that method into a form that has the people who report to them, or AI, do it, then the readers are now on the side of having others do it. The table can be read once more with the reader put in place of "oneself".
 
@@ -114,7 +114,7 @@ In terms of the table of three levels for an event, this page sees it as increas
 
 This is based on Virilio's use. It is not that people design something; people are the ones who are shaped. Three things were adjusted.
 
-The first is that "information technology" was read as "AI". The original was written about information technology, in a book that came out in 1995. This site looks at "[the turn toward an AI society](ai-society.html)" (in Japanese) from two sides, that of the mechanisms being made and that of people. This term bears on the side of people.
+The first is that "information technology" was read as "AI". The original was written about information technology, in a book that came out in 1995. This site looks at "[the turn toward an AI society](ai-society-en.html)" from two sides, that of the mechanisms being made and that of people. This term bears on the side of people.
 
 The second is that fear was replaced with uncertainty. According to Giaccardi, Virilio feared the coming of a kind of design that would shape human perceptual and cognitive systems through information processing (2005, p. 5). This site does not set out from the premise that the future can be predicted. It is possible that, as people go on using AI, human cognition and information processing will change and the workings of the brain will be affected too. But neither how they will change, nor whether that is a good thing, is known yet.
 

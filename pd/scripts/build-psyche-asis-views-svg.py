@@ -62,7 +62,7 @@ T = {
         "desc": ("Inside the Self frame, vertical bands stand to the right of the head-heart-body circles for input, processing and output. "
                  "1 initialize covers input to processing, 4 split into factors covers processing, and 3 match and 5 look at the dynamics cover processing to output. "
                  "2 merge sits on the input arrow at the border between the Self and the environment, where the other person is. "
-                 "A thick arrow runs from the bands to Analyze in the work box. A dashed line around Envision to Execute is marked Responses "
+                 "A thick arrow runs from the bands to Analyze in the work box. A dashed line around Conceive to Execute is marked Responses "
                  "(related links): responses apply to the work, before the output."),
         "heading": "This figure shows where this page sits on the project design flow",
         "self_note": "All processing happens inside the Self; dealings with others belong to the environment",

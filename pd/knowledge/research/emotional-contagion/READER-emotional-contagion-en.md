@@ -1,6 +1,6 @@
 ---
 title: "What Is Emotional Contagion?"
-status: English edition of READER-emotional-contagion.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-emotional-contagion.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -49,7 +49,7 @@ Where emotional contagion fits in the flow of emotional processing is on the fol
 
 <a id="ec-definition"></a>On the basis of what pjdhiro wrote on the blog page "Emotional processing", this page provisionally places emotional contagion as follows.
 
-**Emotional contagion is one person's emotion passing to another person naturally, mostly outside awareness.**
+**Emotional contagion is one person's [emotion](emotion-en.html) passing to another person naturally, mostly outside awareness.**
 
 This stage receives emotional stimuli from the outside environment and from people. What it passes to the next stage is the emotion that has arisen in oneself and the body's reactions.
 
@@ -59,7 +59,7 @@ pjdhiro writes that what is important is not the strict definition of the term b
 
 <!--OPEN-->
 
-How emotional contagion has been defined in research (such as the 1993 definition by Hatfield and colleagues) is in "[Feelings passing from person to person: emotional contagion](empathy.html#em-contagion)" (in Japanese) of "What Is Empathy".
+How emotional contagion has been defined in research (such as the 1993 definition by Hatfield and colleagues) is in "[Feelings passing from person to person: emotional contagion](empathy-en.html#em-contagion)" of "What Is Empathy".
 
 🚧 Sorting this out on this page is under construction.
 
@@ -79,7 +79,7 @@ pjdhiro writes of having had, at the scene of recovery work after the Great East
 
 <!--OPEN-->
 
-pjdhiro writes on the blog that when emotional contagion overlaps with a state in which the boundary between self and others is vague (the two are not yet separate), workings of the mind such as empathy and value judgment arise. The boundary between self and others is in "[What Is the Self-Other Boundary?](self-other-boundary.html)" (in Japanese).
+pjdhiro writes on the blog that when emotional contagion overlaps with a state in which the boundary between self and others is vague (the two are not yet separate), workings of the mind such as empathy and value judgment arise. The boundary between self and others is in "[What Is the Self-Other Boundary?](self-other-boundary-en.html)".
 
 pjdhiro also writes that this process has something in common with projective identification in psychoanalysis (part of one's own emotion is pushed onto the other person, and the one who receives it feels it as their own).
 
@@ -89,7 +89,23 @@ pjdhiro also writes that this process has something in common with projective id
 
 <!--OPEN-->
 
-🚧 Under construction.
+<a id="ec-five"></a>Claude's reading: might emotional contagion be read as corresponding to the place where the "wave" in the five stages of creation passes from person to person? Where it has passed to, an edge and a vortex arise again. The stages are tentatively applied here to the closing scene of Osamu Dazai's *Run, Melos!*
+
+- **Field**: People who have come to see the execution are gathered at the execution ground. Even when Melos arrives, no one notices.
+- **Wave**: Melos clings to the feet of his friend, who is being hoisted up. The crowd stirs, and people shout one after another for him to be pardoned.
+- **Edge**: The friend, now untied, and Melos confess that each had doubted the other once, and strike each other on the cheek.
+- **Vortex**: The two embrace and weep aloud. Then sobbing is heard from among the crowd too.
+- **Bundle**: The king comes up to the two and says he would like to be made one of their company. A cheer rises from the crowd.
+
+The crowd probably did not decide to weep. Nor is it written that they knew everything about the circumstances of the two. Even so, the tears have passed across. The same may happen in a tense meeting, or beside someone in a bad mood. When a feeling one cannot account for wells up, asking "From whom did this wave come?" may become a clue.
+
+What passes across is not only tears and joy. The same crowd that shouts for a pardon could, at another time, join together in voices of blame. And the king gazes at the two for a while before he asks in words. It seems better to read what happened to the king as including not only something caught from others but also something he thought about.
+
+<details><summary>Sources</summary>
+
+Sources: Osamu Dazai, "走れメロス" (*Run, Melos!*) (checked in the text of [Aozora Bunko](https://www.aozora.gr.jp/cards/000035/files/1567_14913.html), in Japanese; the source text is *Dazai Osamu zenshū 3*, Chikuma Bunko, 1988). The paraphrases in English are by Claude.
+
+</details>
 
 ## What does emotional contagion refer to within this site?
 
@@ -109,7 +125,9 @@ This is not something one does by trying to do it, but something one ends up in 
 
 <!--OPEN-->
 
-🚧 Under construction.
+It can be inferred that the term emotional contagion may be received in different directions depending on the stage of development of the mind. The same phrase, "You have only caught the feeling from someone", can sound like having a weakness pointed out, like proof of being one of the group, or like a message from the body. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:emotional-contagion-en-->
 
 ## Held questions
 

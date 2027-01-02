@@ -1,10 +1,10 @@
 ---
-title: "Misreadings of Intrinsic Motivation, Read Through the Drive of Lack"
-status: English edition of READER-intrinsic-motivation-misreadings.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+title: "Connecting Misreadings of Intrinsic Motivation to the Drive of Lack"
+status: English edition of READER-intrinsic-motivation-misreadings.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
-# Misreadings of Intrinsic Motivation, Read Through the Drive of Lack
+# Connecting Misreadings of Intrinsic Motivation to the Drive of Lack
 
 <div class="reader-lead glow-card" id="imm-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, answering a question from pjdhiro, looks into the original sources and rereads seven common misreadings of intrinsic motivation through the drive of lack, as it is seen in what pjdhiro wants to call Love-Driven Development.</p>
@@ -70,7 +70,11 @@ This table was put together by this page, shortening the content of each chapter
 
 When speaking of the motivations by which people move, including even lies told to protect oneself, motivations outside the definition are needed too.
 
+<details><summary>Sources</summary>
+
 Sources: Ryan, R. M., & Deci, E. L. (2000a). [Intrinsic and extrinsic motivations: Classic definitions and new directions](https://doi.org/10.1006/ceps.1999.1020). *Contemporary Educational Psychology* 25(1):54–67 (pp. 56–58, 60) / Ryan, R. M., & Deci, E. L. (2000b). [Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being](https://doi.org/10.1037/0003-066X.55.1.68). *American Psychologist* 55(1):68–78 (p. 70) / Gerhart, B., & Fang, M. (2015). [Pay, intrinsic motivation, extrinsic motivation, performance, and creativity in the workplace: Revisiting long-held beliefs](https://doi.org/10.1146/annurev-orgpsych-032414-111418). *Annual Review of Organizational Psychology and Organizational Behavior* 2:489–521 (checked in the [Wayback record](https://web.archive.org/web/20231209064037/https://www.annualreviews.org/doi/pdf/10.1146/annurev-orgpsych-032414-111418) of the publisher's version; p. 495) / Reiss, S. (2005). [Extrinsic and intrinsic motivation at 30: Unresolved scientific issues](https://doi.org/10.1007/BF03392100). *The Behavior Analyst* 28(1):1–14 (checked in the journal pages on [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2755352/); pp. 1–2)
+
+</details>
 
 ## Lining up definitions and ways of telling apart, writer by writer
 
@@ -212,7 +216,11 @@ The evaluation "has intrinsic motivation" comes closer to a record that the pers
 - Superiors' estimates are not random. People whom superiors saw as high in motivation also tended to be more satisfied with their work. It cannot be settled whether the person's own answer or the superior's estimate is closer to the motivation
 - In a study of 164 hiring interviews, there was no clear relation between interviewers' estimates and applicants' own reports of how far the applicants had tried to make themselves look good. Made-up stories were in fact perceived more accurately than honest self-promotion. It is not a study that examined motivation itself
 
+<details><summary>Sources</summary>
+
 Sources: [Vallerand et al. (2003)](https://doi.org/10.1037/0022-3514.85.4.756) pp. 756–757, 760 (details in the sources of Misreading 2) / Crocker, J. (2002). [The costs of seeking self-esteem](https://doi.org/10.1111/1540-4560.00279). *Journal of Social Issues* 58(3):597–615 (p. 611; 4% of students scored 3 or lower out of 7 on all seven) / WHO [ICD-11](https://icd.who.int/browse/2024-01/mms/en#1456478153) (details in the sources of Misreading 3) / Oudeyer, P.-Y., & Kaplan, F. (2007). [What is intrinsic motivation? A typology of computational approaches](https://doi.org/10.3389/neuro.12.006.2007). *Frontiers in Neurorobotics* 1:6 (checked in the full text on [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2533589/); its arrangement of White, de Charms, Hunt, Berlyne and Csikszentmihalyi) / [Ryan & Deci (2000a)](https://doi.org/10.1006/ceps.1999.1020) pp. 56–58, 62, 65 / [Ryan & Deci (2000b)](https://doi.org/10.1037/0003-066X.55.1.68) p. 68 / [Kruglanski et al. (2018)](https://doi.org/10.1037/rev0000095) (checked in the manuscript the authors placed on PsyArXiv) / [Reiss (2005)](https://doi.org/10.1007/BF03392100) pp. 2, 5, 13 / Morris, L. S., et al. (2022). [On what motivates us: A detailed review of intrinsic v. extrinsic motivation](https://doi.org/10.1017/S0033291722001611). *Psychological Medicine* 52(10) p. 1803 / [Ryan, Koestner, & Deci (1991)](https://selfdeterminationtheory.org/SDT/documents/1991_RyanKoestnerDeci.pdf) pp. 185–203 (Tables I, II and IV; the remark that it is not a definitive means is on p. 202, and how to read the scale on p. 203; bibliographic details in the sources of Misreading 2) / Ryan, R. M., & Connell, J. P. (1989). [Perceived locus of causality and internalization: Examining reasons for acting in two domains](https://doi.org/10.1037/0022-3514.57.5.749). *Journal of Personality and Social Psychology* 57(5):749–761 (checked in the [copy of the journal pages](https://selfdeterminationtheory.org/SDT/documents/1989_RyanConnell.pdf) placed at the authors' center; pp. 750, 756) / [Items of the questionnaire](https://selfdeterminationtheory.org/wp-content/uploads/2022/02/SRQ_Complete.pdf) (made public by the same center) / [Derfler-Rozin & Pitesa (2020)](https://doi.org/10.5465/amj.2017.0617) (abstract and author's manuscript; bibliographic details in the sources of the chapter below, "Until it became a word of management and ended as a slogan") / [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) pp. 19–20, 34, 40–41, 45, 56, 64 / Hektner, J. M., & Csikszentmihalyi, M. (1996). [A longitudinal exploration of flow and intrinsic motivation in adolescents](https://files.eric.ed.gov/fulltext/ED395261.pdf) (presented at the American Educational Research Association; Appendix B) / Gruber, J., & Johnson, S. L. (2009). [Positive emotional traits and ambitious goals among people at risk for mania](https://doi.org/10.1521/ijct.2009.2.2.176). *International Journal of Cognitive Therapy* 2(2):176–187 (checked in the full text on [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2847735/)) / Ilardi, B. C., Leone, D., Kasser, T., & Ryan, R. M. (1993). [Employee and supervisor ratings of motivation](https://doi.org/10.1111/j.1559-1816.1993.tb01066.x). *Journal of Applied Social Psychology* 23(21):1789–1805 (checked in the [record of the copy of the journal pages](http://web.archive.org/web/20220204073243/http://selfdeterminationtheory.org/SDT/documents/1993_IlardiLeoneKasserRyan.pdf) placed at the authors' center; pp. 1795–1798) / Roulin, N., Bangerter, A., & Levashina, J. Do you see what I see? Interviewers’ perceptions of applicant impression management in high-stakes employment interviews (checked in the submitted manuscript included in Roulin's [doctoral dissertation](https://libra.unine.ch/bitstreams/e4ba1254-0add-4e43-a952-c81da93ae0eb/download) [University of Neuchâtel, 2011])
+
+</details>
 
 ## When it is stripped down, what remains?
 
@@ -302,7 +310,11 @@ If this is made a goal in hiring, one also has to ask whether the company has en
 
 On average, it cannot be said that they are less likely to stay. In a meta-analysis that gathered actual turnover, people with higher motivation from within were slightly less likely to quit (corrected correlation −.16). This "motivation from within" is a broad grouping that also includes such things as the belief that one's work matters.
 
+<details><summary>Sources</summary>
+
 Sources: Deci, E. L. (1971). [Effects of externally mediated rewards on intrinsic motivation](https://doi.org/10.1037/h0030644). *Journal of Personality and Social Psychology* 18(1):105–115 (p. 105) / Ryan, Ryan, & Di Domenico (2019), [commentary on Deci 1971](https://selfdeterminationtheory.org/wp-content/uploads/2019/03/2019_RyanRyanDiDomencio_Deci1971.pdf) (full text checked; its introduction of Harlow's 1950 paper and the bibliographic details) / Csikszentmihalyi, M., & Larson, R. (1978). [Intrinsic rewards in school crime](https://files.eric.ed.gov/fulltext/ED155822.pdf). *Theoretical Perspectives on School Crime* 1, Chapter 7 (pp. 253–264) / [Ryan & Deci (2000b)](https://doi.org/10.1037/0003-066X.55.1.68) p. 70 / Van den Broeck, A., Howard, J. L., Van Vaerenbergh, Y., Leroy, H., & Gagné, M. (2021). [Beyond intrinsic and extrinsic motivation](https://doi.org/10.1177/20413866211006173). *Organizational Psychology Review* 11(3):240–273 (full text checked in the [author's manuscript](https://lirias.kuleuven.be/retrieve/a4e314d7-81a1-45e7-aea8-d443d36c6e90) in KU Leuven's institutional repository; pp. 17, 21, 29 of the manuscript) / [Cerasoli, Nicklin, & Ford (2014)](https://doi.org/10.1037/a0035661) (full text checked in the [Wayback record](https://web.archive.org/web/20201021133405/http://selfdeterminationtheory.org/wp-content/uploads/2017/06/2014_Cerasoli_Intrinsic.pdf) of the advance online version that was on the site of the Center for Self-Determination Theory; pp. 8, 16–17 of the advance version) / Rubenstein, A. L., Eberly, M. B., Lee, T. W., & Mitchell, T. R. (2018). [Surveying the forest: A meta-analysis, moderator investigation, and future-oriented discussion of the antecedents of voluntary employee turnover](https://doi.org/10.1111/peps.12226). *Personnel Psychology* 71(1):23–65 (Tables 1 and 2; motivation from within: 17 samples, 5,960 people, with an 80% interval from −.36 to .05) / [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) p. 66
+
+</details>
 
 ## Misreading 1: Only good action that leads toward growth is intrinsic motivation
 
@@ -458,7 +470,11 @@ Because the theory writes of it as an inherent tendency in human nature.
 
 It can be read as a vortex that wells up between that person's lack and the activity in front of them. Even for the same person, what they are drawn to changes with the shape of the lack and with the workings of protection at the time.
 
+<details><summary>Sources</summary>
+
 Sources: [Ryan & Deci (2000a)](https://doi.org/10.1006/ceps.1999.1020) p. 56 / [Ryan & Deci (2000b)](https://doi.org/10.1037/0003-066X.55.1.68) p. 70 / [Deci & Ryan (2000)](https://doi.org/10.1207/S15327965PLI1104_01) pp. 232, 241
+
+</details>
 
 ## Misreading 6: It is settled as one of two, intrinsic or extrinsic
 
@@ -513,7 +529,11 @@ Because the conditions the theory shows are clear.
 
 Arranging conditions can be read as touching the direction in which the drive flows. The strength and leaning of the defenses also bear on which direction it flows in. For someone whose protection is strong, the drive may flow in another direction even when conditions are arranged.
 
+<details><summary>Sources</summary>
+
 Sources: [Ryan & Deci (2000b)](https://doi.org/10.1037/0003-066X.55.1.68) pp. 70–71 / [Deci & Ryan (2000)](https://doi.org/10.1207/S15327965PLI1104_01) pp. 229–230
+
+</details>
 
 ## Until it became a word of management and ended as a slogan
 
@@ -614,7 +634,11 @@ The ties with the stages are inferences. The studies of hiring cited here do not
 
 </details>
 
+<details><summary>Sources</summary>
+
 Sources: [Ryan & Deci (2000a)](https://doi.org/10.1006/ceps.1999.1020) pp. 56–58, 60–62 / [Gerhart & Fang (2015)](https://doi.org/10.1146/annurev-orgpsych-032414-111418) pp. 491, 495 / Derfler-Rozin, R., & Pitesa, M. (2020). [Motivation purity bias: Expression of extrinsic motivation undermines perceived intrinsic motivation and engenders bias in selection decisions](https://doi.org/10.5465/amj.2017.0617). *Academy of Management Journal* 63(6):1840–1864 (checked in the [Wayback record](https://web.archive.org/web/20200709055742/https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=7491&context=lkcsb_research) of the [author's manuscript in the university's repository](https://ink.library.smu.edu.sg/lkcsb_research/6492); pp. 3, 8–9, 11–14, 23, 39–40 of the manuscript) / Ryan, R. M., & Deci, E. L. (2019). [Research on intrinsic and extrinsic motivation is alive, well, and reshaping 21st-century management approaches](https://doi.org/10.1037/mot0000128). *Motivation Science* 5(4):291–294 (checked in the [authors' manuscript](https://selfdeterminationtheory.org/wp-content/uploads/2019/12/2019_RyanDeci_ResearchOnIMAndEM_PrePrint.pdf) placed at the authors' center) / [Reiss (2005)](https://doi.org/10.1007/BF03392100) p. 3 / Figures for "passion" in job postings: [article of Harvard Business School](https://www.library.hbs.edu/working-knowledge/passion-at-work-is-a-good-thing-but-only-if-bosses-know-how-to-manage-it) (2023; an introduction to research by Jachimowicz and Weisman) / Cerasoli, C. P., Nicklin, J. M., & Ford, M. T. (2014). [Intrinsic motivation and extrinsic incentives jointly predict performance: A 40-year meta-analysis](https://doi.org/10.1037/a0035661). *Psychological Bulletin* 140(4):980–1008 (full text checked in the [Wayback record](https://web.archive.org/web/20201021133405/http://selfdeterminationtheory.org/wp-content/uploads/2017/06/2014_Cerasoli_Intrinsic.pdf) of the advance online version that was on the site of the Center for Self-Determination Theory; pp. 8, 16–17 of the advance version) / [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) pp. 25, 34, 37–38, 41, 45 / Share of the terms in English-language books: [Google Books Ngram Viewer](https://books.google.com/ngrams/graph?content=intrinsic+motivation%2Cpassionate+about&year_start=1950&year_end=2019&corpus=en-2019&smoothing=0) (English 2019 corpus; checked on 2026-12-23)
+
+</details>
 
 ## In a company that is losing valued people, what works as a reward?
 
@@ -737,7 +761,11 @@ The conjecture that the hiring requirement may be about stages, and the conjectu
 
 </details>
 
+<details><summary>Sources</summary>
+
 Sources: Gerhart, B., Boudreau, J. W., & Trevor, C. O. (1995). Voluntary turnover and job performance: Curvilinearity and the moderating influences of salary growth, promotions, and labor demand. CAHRS Working Paper 95-33, Cornell University (full text checked in the [Wayback record](https://web.archive.org/web/20130521173922/http://digitalcommons.ilr.cornell.edu/cgi/viewcontent.cgi?article=1222&context=cahrswp); pp. 15, 24, 29, 41. This is the manuscript that later became the paper in [*Journal of Applied Psychology* 82(1):44–61 (1997)](https://doi.org/10.1037/0021-9010.82.1.44); the journal pages have not been read) / Sorkin, I. (2018). [Ranking firms using revealed preference](https://doi.org/10.1093/qje/qjy001). *Quarterly Journal of Economics* 133(3):1331–1393 (checked in the 2017 [manuscript](https://www2.census.gov/ces/wp/2017/CES-WP-17-61.pdf); abstract and §4.2) / Japan Institute of Labour [日本労働研究機構] (2002). [事業再構築と雇用に関する調査](https://www.jil.go.jp/press/koyo/documents/020617.pdf) [Survey on business restructuring and employment] (Figures 11 and 13 and their explanation) / Keidanren [日本経済団体連合会] (2018). [2018 年度 新卒採用に関するアンケート調査結果](https://www.keidanren.or.jp/policy/2018/110.pdf) [Results of the fiscal 2018 questionnaire survey on hiring new graduates] (p. 2; for those joining companies in April 2019) / Kooij, D. T. A. M., de Lange, A. H., Jansen, P. G. W., Kanfer, R., & Dikkers, J. S. E. (2011). [Age and work-related motives: Results of a meta-analysis](https://doi.org/10.1002/job.665). *Journal of Organizational Behavior* 32(2):197–225 (checked in the version made public by the authors' university; Table 4 and its explanation) / Ohkusa Yasushi [大日康史], Ohta Souichi [太田聰一] & Takehiro Ryoji [竹廣良司] (1994). [離職率と賃金構造](http://ritsumeikeizai.koj.jp/koj_pdfs/42603.pdf) [Turnover rates and wage structure]. *Ritsumeikan Keizaigaku* [立命館経済学] 42(6):838–880 (Section 5)
+
+</details>
 
 ## Background — negative psychology and positive psychology
 
@@ -753,7 +781,11 @@ Sources: Gerhart, B., Boudreau, J. W., & Trevor, C. O. (1995). Voluntary turnove
 
 Wong wrote of a "Positive Psychology 2.0", in which the positive and the negative work on each other and support a good life. Positive psychology is also briefly introduced in "[Theories and Books That Influenced pjdhiro](influences-en.html)".
 
+<details><summary>Sources</summary>
+
 Sources: [Seligman & Csikszentmihalyi (2000)](https://doi.org/10.1037/0003-066X.55.1.5) *American Psychologist* 55(1):5–14 (checked in the text of a copy placed at the center at Seligman's university; p. 5) / [Ryan & Deci (2000b)](https://doi.org/10.1037/0003-066X.55.1.68) pp. 69, 74 / [Wong (2011)](https://doi.org/10.1037/a0022511) *Canadian Psychology* 52(2):69–81 (checked in the full text placed on the author's site; abstract and introduction)
+
+</details>
 
 ## The source of the misreadings — judgments of good and bad, and the stages of development
 
@@ -797,7 +829,11 @@ What looks most threatening (the main anxiety), and how the mind protects itself
 
 This table is a table of anxieties and defenses; it does not write of intrinsic motivation stage by stage. Which state at which stage it corresponds to remains unknown.
 
+<details><summary>Sources</summary>
+
 Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) pp. 9–10, 24–27, 34, 39–40, 49–50, 53, 58, 71–72, 84–85 / Klein (1940), reprint pp. 317, 320 ([copy](https://archive.org/details/klein-1948-contributions)) / [Ryan & Deci (2000b)](https://doi.org/10.1037/0003-066X.55.1.68) p. 73
+
+</details>
 
 ## Held questions
 

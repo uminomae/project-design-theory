@@ -1,6 +1,6 @@
 ---
 title: "Breadth-of-View Screener — Checking Standpoint, Metacognition and Inclusion with 16 Questions"
-status: English edition of READER-stages-screener.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-23. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-stages-screener.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -53,21 +53,21 @@ There is also a version that you answer while talking with Claude (if you open i
 ## How to read the result
 
 - **Average score of the bands chosen**: the bands of the options you chose are averaged as up to 3.5 = 0, 4.0–4.5 = 1, 5.0–5.5 = 2, 6.0 = 3 and 6.5 = 4, and converted to a scale of 100. The screener was originally made to see how far the features of 6.5 are present, so this is used as the headline. The options other than 6.5 are placed as something to compare 6.5 with.
-- **Current position (for reference)**: the number of questions for which you chose each band is counted, and the band with the most is taken as the position. But there are no clear borders between the bands. Look at the distribution as a gradation, and read for yourself how your answers are spread over the bands. When there are fewer than 8 answers, no position is shown.
+- **Current position (for reference)**: the number of questions for which you chose each band is counted, and the band with the most is taken as the position (when there is a tie, they are shown side by side). But there are no clear borders between the bands. Look at the distribution as a gradation, and read for yourself how your answers are spread over the bands. When there are fewer than 8 answers, no position is shown.
 - **Answers and their bands**: after you finish, you can see which band the option you chose for each question belongs to, and which bands the other options belong to. Comparing with the answers you did not choose brings the differences between the bands into view.
 - The numbers do not mean better or worse. Every band is one place on the way to the next way of seeing.
 - If you feel that “I answered by a narrower standard than usual”, use that too as something to compare with your usual self. It does not settle anything.
 
 ## How the stages work
 
-A stage is determined by **how far one embraces** and **what one can take as an object**. In terms of the screener's three axes, embracing corresponds to inclusion, and what one can take as an object to standpoint and metacognition. The STAGES paper defines the stages by three questions: what arises as an object (the concrete, subtle and meta layers), whether one looks mainly from within oneself alone or from the relationships and systems between people, and where one is among receiving, choosing, seeing both, and interpenetrating (O p.18).
+A stage can be told apart by **how far one embraces** and **what one can take as an object**; that is how this page reads it. In terms of the screener's three axes, embracing corresponds to inclusion, and what one can take as an object to standpoint and metacognition. The STAGES paper defines the stages by three questions: what arises as an object (the concrete, subtle and meta layers), whether one looks mainly from within oneself alone or from the relationships and systems between people, and where one is among receiving, choosing, seeing both, and interpenetrating (O p.18).
 The names and definitions of the stages are borrowed from papers on Terri O'Fallon's STAGES model. The explanations of the bands are summaries of what the papers say, in this page's own words; the originals can be read in the materials at the end of the page. The numbers are signs used for convenience to show the stages.
 
 ### The five bands of the screener
 
 The result is shown in the following five bands.
 
-- **Up to 3.5: up to Achiever** (a view of rightness and goals): 3.0 Expert, 3.5 Achiever
+- **Up to 3.5: up to Achiever** (a view of rightness and goals): 3.0 Expert, 3.5 Achiever (the stages up to 2.5 have no separate answer options)
 - **4.0–4.5: Pluralist to Strategist** (a view that surveys relationships and systems)
 - **5.0–5.5: Construct Aware to Transpersonal** (a view that notices how meaning is made)
 - **6.0: Universal** (a view in which everyday life is not separate from what is limited neither by time nor by boundaries)
@@ -75,7 +75,7 @@ The result is shown in the following five bands.
 
 ### What one can take as an object, and how far one embraces
 
-What one can take as an object at each stage, what one still sees the world through, and how far one embraces are put together in the figures and tables of [What Are Developmental Stages?](developmental-stages-en.html#stages-can-be-told-apart-by-what-one-can-take-as-an-object-and-what-one-still-sees-the-world-through). There is a figure of the layers (concrete, subtle, meta) and the ways of relating (receiving, choosing, seeing both, interpenetrating), and a table that lines up, stage by stage, what “can” and “cannot” be taken as an object. The bands of this screener cover 3.0 to 6.5; for 1.0 to 2.5 only the names and the outline are checked, and 7.0 is not included because there is no data.
+What one can take as an object at each stage, what one still sees the world through, and how far one embraces are put together in the figures and tables of [What Are Developmental Stages?](developmental-stages-en.html#stages-can-be-told-apart-by-what-one-can-take-as-an-object-and-what-one-still-sees-the-world-through). There is a figure of the layers (concrete, subtle, meta) and the ways of relating (receiving, choosing, seeing both, interpenetrating), and a table that lines up, stage by stage, what “can” and “cannot” be taken as an object. The bands of this screener cover 3.0 to 6.5. Stages 1.0 to 2.5 appear only in the table of destinations, and 7.0 is in neither because there is no data.
 
 6.0 and 6.5 are “seeing both” and “interpenetrating” in the meta layer. This screener calls these two forms “a view not divided into two”, and makes it a condition of the options for 6.0 and 6.5.
 

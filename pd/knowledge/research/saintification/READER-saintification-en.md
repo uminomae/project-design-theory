@@ -30,7 +30,7 @@ date: 2027-01-01
 - **Now**: in a question-and-answer piece published by the university, the management scholar Kwon describes one of the studies behind this. When people were asked to imagine a coworker who emphasizes love for the work and one who does not, they were more willing to help the one who does, because that coworker was seen as "moral". Kwon also says that "In the U.S., loving your work has become a moral expectation."
 - **Back to the original meaning**: if someone breaks rules because breaking them is interesting in itself, that too belongs to intrinsic motivation.
 
-The road in between is set out in the chronology of "[Misreadings of Intrinsic Motivation, Read Through the Drive of Lack](intrinsic-motivation-misreadings-en.html#question-did-the-state-of-being-absorbed-turn-into-a-saint-at-some-point)".
+The road in between is set out in the chronology of "[Connecting Misreadings of Intrinsic Motivation to the Drive of Lack](intrinsic-motivation-misreadings-en.html#question-did-the-state-of-being-absorbed-turn-into-a-saint-at-some-point)".
 
 ## List — six saintified words, set beside the same questions
 
@@ -57,7 +57,7 @@ The same three questions are put to every word. The "originally" column is not a
 - **Now**: in an article in 2017 the psychologist Konrath writes that many of us "see empathy as morally good". The same article points out that the power to take another's perspective can also be used to manipulate people. It adds that in most people this power and concern for others are strongly tied together.
 - **Back to the original meaning**: "understanding another's feelings" and "acting for the other person" can be asked about separately.
 
-The history of the word is looked at in "[What Is Empathy](empathy.html#em-two-streams)" (in Japanese).
+The history of the word is looked at in "[What Is Empathy](empathy-en.html#em-two-streams)".
 
 ## Charisma
 
@@ -71,7 +71,7 @@ The history of the word is looked at in "[What Is Empathy](empathy.html#em-two-s
 - **Now**: as a word for enthusiasm, it appears often in the sales copy of companies. The share of job postings in the United States that contain the word passion rose from 2% in 2007 to 16% in 2019. In psychology, Vallerand and colleagues write of an obsessive passion, in which self-esteem or being accepted by others hangs on a loved activity and the person cannot stop.
 - **With the original meaning set beside it**: "Is this enthusiasm making the person suffer?" can be asked.
 
-The figures for job postings and the two kinds of passion are taken up in "[Misreadings of Intrinsic Motivation, Read Through the Drive of Lack](intrinsic-motivation-misreadings-en.html)".
+The figures for job postings and the two kinds of passion are taken up in "[Connecting Misreadings of Intrinsic Motivation to the Drive of Lack](intrinsic-motivation-misreadings-en.html)".
 
 ## Creativity
 
@@ -135,9 +135,9 @@ This page was written by Claude, taking up a question from pjdhiro. The choice o
 - Current use of creativity: Cropley, A. J. (2010). [The Dark Side of Creativity: What Is It?](https://www.cambridge.org/core/books/dark-side-of-creativity/dark-side-of-creativity-what-is-it/8DDAF93710E1135AB9DFC2D279FD8910) *The Dark Side of Creativity*, pp. 1–14 (checked against the text on pp. 1–3 of the [excerpt](https://assets.cambridge.org/97805211/39601/excerpt/9780521139601_excerpt.pdf) released by the publisher. That it is taken as almost self-evident, and the remark that it is overlooked, are on p. 1. The remark is cited from James, Clark, & Cropanzano (1999), p. 212, and that paper itself has not been read)
 - Original meaning of entrepreneur: Cantillon, R. (1755). [*Essai sur la nature du commerce en général*](https://fr.wikisource.org/wiki/Essai_sur_la_nature_du_commerce_en_g%C3%A9n%C3%A9ral/Texte_entier) (checked against the original text; Part One, Chapter 13: "les Gueux même & les Voleurs sont des Entrepreneurs de cette classe")
 - Current use of entrepreneur: Garmann Johnsen, C., & Sørensen, B. M. (2017). [Traversing the Fantasy of the Heroic Entrepreneur](https://research-api.cbs.dk/ws/files/57287236/christian_garmann_johnsen_traversing_the_fantasy_of_the_heroic_entrepreneur_acceptedversion.pdf). *International Journal of Entrepreneurial Behavior & Research* 23(2), 228–244 (checked against the authors' accepted version. Page numbers are those of the accepted version: that the idea remains widespread is on pp. 1–3 and 24, the religious story on p. 1)
-- Original meaning of empathy: the bibliographic details and original texts of Titchener (1909) and Lipps (1903) are in the sources of "[What Is Empathy](empathy.html)" (in Japanese).
+- Original meaning of empathy: the bibliographic details and original texts of Titchener (1909) and Lipps (1903) are in the sources of "[What Is Empathy](empathy-en.html)".
 - Current use of empathy: Konrath, S. (2017). [What's the Matter with Empathy?](https://greatergood.berkeley.edu/article/item/whats_the_matter_with_empathy) *Greater Good Magazine* (checked against the text: "we see empathy as morally good")
 - Passion: Trudgill, P. (2024). [The language suffering from excess passion](https://www.thenewworld.co.uk/peter-trudgill-the-language-suffering-from-excess-passion). *The New European* (checked against the text)
-- The bibliographic details of the papers by Deci, Csikszentmihalyi and Larson, and Vallerand and colleagues, and of the article reporting the analysis of job postings, are in the sources of "[Misreadings of Intrinsic Motivation, Read Through the Drive of Lack](intrinsic-motivation-misreadings-en.html)".
+- The bibliographic details of the papers by Deci, Csikszentmihalyi and Larson, and Vallerand and colleagues, and of the article reporting the analysis of job postings, are in the sources of "[Connecting Misreadings of Intrinsic Motivation to the Drive of Lack](intrinsic-motivation-misreadings-en.html)".
 
 </details>

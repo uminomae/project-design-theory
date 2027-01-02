@@ -11,6 +11,17 @@ const wide = (s) => [...s].reduce((n, c) => n + (/[ -~]/.test(c) ? 0.56 : 1), 0)
 /** 名を、幅 n 字までの行に分ける。助詞や中黒の後ろで切れる所を先に選ぶ */
 export function rows(name, n) {
   if (wide(name) <= n) return [name];
+  if (/^[A-Za-z]+(?:-[A-Za-z]+)*$/.test(name)) return [name]; // 英語の一語は割らず、字を小さくして一行に置く
+  if (/^[^ぁ-んァ-ヶ一-龥]+ [^ぁ-んァ-ヶ一-龥]+$/.test(name)) { // 英語の名：語の切れ目だけで、箱は三行まで・外の名は二行までに分ける
+    const parts = name.split(' '), most = Math.min(n < 6 ? 3 : 2, Math.ceil(wide(name) / n), parts.length), out = [];
+    for (let left = most; left > 1; left -= 1) {
+      const aim = wide(parts.join(' ')) / left, off = (k) => Math.abs(wide(parts.slice(0, k).join(' ')) - aim);
+      let k = 1;
+      while (k < parts.length - left + 1 && off(k + 1) < off(k)) k += 1;
+      out.push(parts.splice(0, k).join(' '));
+    }
+    return [...out, parts.join(' ')];
+  }
   const cs = [...name], mid = wide(name) / 2;
   let best = null;
   for (let i = 2; i < cs.length - 1; i += 1) {

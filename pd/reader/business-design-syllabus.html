@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 business-design-syllabus-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -43,6 +44,8 @@
     <meta name="robots" content="noindex">
     <title>Love駆動開発を、事業構想の授業につなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/business-design-syllabus.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/business-design-syllabus.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/business-design-syllabus-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="事業構想（Project Design）の授業を、プロジェクトデザイン論のトップページと読み物「Love駆動開発と呼びたいもの」で組むとしたらどうなるか、という pjdhiro の思案を Claude が書き起こした試案。総論「事業構想総論」は、学の輪郭と届く範囲を、見方の道具を持ってかんたんな順に一周する 15 回。特論「Love駆動開発」は、その中の一つの見方を読み物の順にたどる 15 回。現実に開講されている講義ではない。">
     <meta property="og:title" content="Love駆動開発を、事業構想の授業につなぐ">
@@ -94,6 +97,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="business-design-syllabus.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="business-design-syllabus-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -111,7 +118,7 @@
                 注記：これは pjdhiro の考えのたたき台で、本当に開かれている授業ではありません。2027 年末の完成を目標に、考えている途中です。
             </div>
             <header class="reader-hero">
-                <h1>Love駆動開発を、事業構想の授業につなぐ <span class="reader-version" data-reader-version="1.076" title="版。直すたびに 0.001 上がります">ver. 1.076</span></h1>
+                <h1>Love駆動開発を、事業構想の授業につなぐ <span class="reader-version" data-reader-version="1.077" title="版。直すたびに 0.001 上がります">ver. 1.077</span></h1>
                 <p class="reader-subtitle">事業構想の試案 — 総論と特論、それぞれ 15 回</p>
             </header>
             <article class="reader-article prose-block">

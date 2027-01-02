@@ -1,6 +1,6 @@
 ---
 title: "Thinking About Structural Similarity from the Fundamental Theorem of Algebra"
-status: English edition of READER-fundamental-theorem-of-algebra-analogy.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-fundamental-theorem-of-algebra-analogy.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -16,8 +16,8 @@ date: 2026-12-29
 The explanation of the mathematics itself is on the following page.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="fundamental-theorem-of-algebra.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">The fundamental theorem of algebra (in Japanese)</span><span class="reader-linkcard__sub">An equation of degree n, once widened to the plane of complex numbers, has exactly n answers, counting repeated ones.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra.html</span></span>
+<a class="reader-linkcard glow-link" href="fundamental-theorem-of-algebra-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is the Fundamental Theorem of Algebra?</span><span class="reader-linkcard__sub">An equation of degree n, once widened to the plane of complex numbers, has exactly n answers, counting repeated ones.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-en.html</span></span>
 </a>
 </div>
 
@@ -43,7 +43,7 @@ That reader places the z of the formula as the self in the entrepreneur's brain,
 
 <strong>pjdhiro's view (translated by Claude):</strong> The self is not single. If so, my image is that self and self collaborate creatively, as if squaring.
 
-On top of this view, let us apply the elements of the fundamental theorem of algebra one by one. The middle column is what is certain in the formula, and is explained on the separate page "[The fundamental theorem of algebra](fundamental-theorem-of-algebra.html)" (in Japanese). The right column is this page's hypothesis.
+On top of this view, let us apply the elements of the fundamental theorem of algebra one by one. The middle column is what is certain in the formula, and is explained on the separate page "[The fundamental theorem of algebra](fundamental-theorem-of-algebra-en.html)". The right column is this page's hypothesis.
 
 <div class="tablefit cols-3 ks-stack">
 
@@ -64,11 +64,21 @@ On top of this view, let us apply the elements of the fundamental theorem of alg
 
 <a id="fa-behave"></a>With the elements applied, let us see how the behavior of the formula can be read there. There are three behaviors.
 
-<b>First: searching only on the number line, there are not enough answers.</b> The answers of x² + 1 = 0 are not on the number line, because every number on the number line becomes 0 or more when squared. Once widened to the plane, two, i and −i, are the answers. i and −i are neither positive nor negative numbers. Measured on the horizontal axis, both of them are 0. Since what can be cognized was placed on the horizontal axis, it can be read that, searching only on the side that can be cognized, this question may come out as having no answer. The analogy of Kesson-Driven Thinking, "there is a value on the imaginary axis and, moreover, in cognition it is 0", appears to overlap with the form of these two answers. pjdhiro does not take the view that if something is not A, it is B. pjdhiro sees that there can also be something that is neither A nor B and yet can be called both A and B. i and −i, neither positive nor negative, look like a copy of the "neither A nor B" side of that form. These two do not go as far as copying the side of "can be called both A and B".
+<b>First: searching only on the number line, there are not enough answers.</b> The answers of x² + 1 = 0 are not on the number line, because every number on the number line becomes 0 or more when squared. Once widened to the plane, two, i and −i, are the answers.
 
-<b>Second: the answers line up with equal standing.</b> The n answers of z<sup>n</sup> = 1 are all at distance 1 from 0, and line up on the circle at equal angles. The formula has no ranking that decides which is the true answer. Applied to the self, it can be read that the self may not be one, but a number of selves lined up at the same size. The only answer out on the number line is 1 (1 and its opposite, −1, if n is even), and the others are off the number line. The self that can be cognized now may be no more than one of the selves lined up, and the other selves may be off the axis of what can be cognized.
+i and −i are neither positive nor negative numbers. Measured on the horizontal axis, both of them are 0. Since what can be cognized was placed on the horizontal axis, it can be read that, searching only on the side that can be cognized, this question may come out as having no answer. The analogy of Kesson-Driven Thinking, "there is a value on the imaginary axis and, moreover, in cognition it is 0", appears to overlap with the form of these two answers.
 
-<b>Third: going one step back, two exactly opposite ones remain.</b> The numbers that become the same number when squared are, if that number is not 0, two that are half a turn from each other around 0. From the squared number alone, one cannot decide which of them was squared (only for 0 is it decided that what was squared was also 0). The reader "[The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html#jp-back)" applies the appearance of these two square roots, when one step of the formula is reversed by one stage, to bringing out the self one before from the current self (in that formula, the square root is taken of the current value minus c, so the place to go back to is a single one only when the number after the subtraction is 0). The form is this: forward, two are sent to one and the same in one step; looking back, two remain. In the days when pjdhiro used to draw the yin-yang symbol (☯) and gaze at it, pjdhiro wrote the following on their blog.
+pjdhiro does not take the view that if something is not A, it is B. pjdhiro sees that there can also be something that is neither A nor B and yet can be called both A and B. i and −i, neither positive nor negative, look like a copy of the "neither A nor B" side of that form. These two do not go as far as copying the side of "can be called both A and B".
+
+<b>Second: the answers line up with equal standing.</b> The n answers of z<sup>n</sup> = 1 are all at distance 1 from 0, and line up on the circle at equal angles. The formula has no ranking that decides which is the true answer.
+
+Applied to the self, it can be read that the self may not be one, but a number of selves lined up at the same size. The only answer out on the number line is 1 (1 and its opposite, −1, if n is even), and the others are off the number line. The self that can be cognized now may be no more than one of the selves lined up, and the other selves may be off the axis of what can be cognized.
+
+<b>Third: going one step back, two exactly opposite ones remain.</b> The numbers that become the same number when squared are, if that number is not 0, two that are half a turn from each other around 0. From the squared number alone, one cannot decide which of them was squared (only for 0 is it decided that what was squared was also 0).
+
+The reader "[The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html#jp-back)" applies the appearance of these two square roots, when one step of the formula is reversed by one stage, to bringing out the self one before from the current self (in that formula, the square root is taken of the current value minus c, so the place to go back to is a single one only when the number after the subtraction is 0).
+
+The form is this: forward, two are sent to one and the same in one step; looking back, two remain. In the days when pjdhiro used to draw the yin-yang symbol (☯) and gaze at it, pjdhiro wrote the following on their blog.
 
 <strong>pjdhiro's view (translated by Claude):</strong> Square roots: the wonder that two exact opposites are born. (Blog post "[Dialogue: ‘trees of the forest’, the Wood Wide Web, and the yin-yang fractal of ‘the blue mountains are constantly walking’](https://uminomae.github.io/pjdhiro/20250612WoodWideWeb/)", in Japanese, 2025-06-12)
 
@@ -82,7 +92,9 @@ That there are two square roots happens on the number line as well. There are tw
 
 <!--OPEN-->
 
-<a id="fa-measure"></a>Before applying a formula to something in people, let us decide on three yardsticks. The first is whether the elements of the formula can each be applied to something, one by one. The second is whether the behavior of the formula, where it has been applied, points the same way as the words in the records of pjdhiro. The third is whether a structure particular to complex numbers (their multiplication, i, the special smoothness of functions of complex numbers) is at work. Points and rotations alone can also be written with pairs of two real numbers, so the third is the strictest question.
+<a id="fa-measure"></a>Before applying a formula to something in people, let us decide on three yardsticks. The first is whether the elements of the formula can each be applied to something, one by one. The second is whether the behavior of the formula, where it has been applied, points the same way as the words in the records of pjdhiro. The third is whether a structure particular to complex numbers (their multiplication, i, the special smoothness of functions of complex numbers) is at work.
+
+Points and rotations alone can also be written with pairs of two real numbers, so the third is the strictest question.
 
 <div class="tablefit cols-4 ks-stack">
 
@@ -129,4 +141,4 @@ Also, when one looks back on what one was driven by to come this far, the answer
 - When one goes back, two possible previous selves remain. What does it mean for a person that which of them it was cannot be decided?
 - Is there a working of the mind of which it can be said that three or more selves are multiplied together?
 
-The explanation of the mathematics is on the separate page "[The fundamental theorem of algebra](fundamental-theorem-of-algebra.html)" (in Japanese), and the other mathematics in which complex numbers are involved is in "[Contents: The Complex Plane](complex-plane.html)" (in Japanese).
+The explanation of the mathematics is on the separate page "[The fundamental theorem of algebra](fundamental-theorem-of-algebra-en.html)", and the other mathematics in which complex numbers are involved is in "[Contents: The Complex Plane](complex-plane-en.html)".

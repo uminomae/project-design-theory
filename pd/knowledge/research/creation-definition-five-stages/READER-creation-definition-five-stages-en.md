@@ -1,10 +1,10 @@
 ---
-title: "Telling Definitions of Creation and the Five Stages Apart by Name"
-status: English edition of READER-creation-definition-five-stages.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+title: "Connecting Definitions of Creation to the Five Stages of Creation"
+status: English edition of READER-creation-definition-five-stages.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
-# Telling Definitions of Creation and the Five Stages Apart by Name
+# Connecting Definitions of Creation to the Five Stages of Creation
 
 <div class="reader-lead glow-card" id="cdf-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, has looked into the original sources, connects general definitions of creation with this site's five-stage definition, and gives each definition a name so that they can be told apart.</p>
@@ -56,7 +56,9 @@ The table is ordered roughly from the broadest definition down. The upper rows i
 
 This is what this site calls creation. As a vortex forms between the waves of the sea, some whole rises. A vortex can be told apart, but it cannot be cut off from the sea and taken out. What has risen remains as a new form, and becomes the next field.
 
-It can also be called "creation that rises through opposition or collision". But the words opposition and collision may be metaphors too. They are how we put it at a large scale when we speak of what happens at a small scale. What is there at the small scale is a boundary, where phenomena that have crossed a threshold lie next to each other. That is how this site sees it.
+It can also be called "creation that rises through opposition or collision". But the words opposition and collision may be metaphors too.
+
+They are how we put it at a large scale when we speak of what happens at a small scale. What is there at the small scale is a boundary, where phenomena that have crossed a threshold lie next to each other. That is how this site sees it.
 
 For this reason this site puts "a vortex between the waves" first. It can say the form of what is happening without declaring that something collided with something. If one looks for a collision from the start, one may leave out creation that does not look like one.
 
@@ -64,7 +66,9 @@ It includes what happens anywhere in matter, life and mind, and it includes self
 
 ## Creation that runs on from the beginning of the universe
 
-Corazza and Lubart defined creation as a phenomenon that is embedded in a context and requires the potential for originality and effectiveness (p. 2). There is no creation out of nothing; materials, information and knowledge gathered from the past are used in ways they had not been used before. What comes out appears from the past and yet may not be reducible to the past (p. 3). Cooperation and competition among those engaged in similar efforts become the spread of creation. An outcome may become material for a later event of creation (p. 3).
+Corazza and Lubart defined creation as a phenomenon that is embedded in a context and requires the potential for originality and effectiveness (p. 2). There is no creation out of nothing; materials, information and knowledge gathered from the past are used in ways they had not been used before.
+
+What comes out appears from the past and yet may not be reducible to the past (p. 3). Cooperation and competition among those engaged in similar efforts become the spread of creation. An outcome may become material for a later event of creation (p. 3).
 
 Besides human creation, the two see creation in a broad sense, which does not necessarily require intention, in living things and in matter as well (pp. 4–5). They write that the balance of the universe was greatly disturbed by the first impact, and that stars and galaxies were born in what followed (p. 4).
 
@@ -72,19 +76,27 @@ From the perspective of the five stages, among the definitions that were read, t
 
 ## Creation that explores potential originality and effectiveness
 
-Corazza (2016) redefined the standard definition, that both originality and effectiveness are required, as saying that the potential for originality and effectiveness is required. Exploration that brought no outcome is also included in the activity of creation (p. 261). An outcome changes knowledge at once, and that in turn changes the evaluation of the outcome itself (p. 262). In the example given, Joyce's *Ulysses*, critics split into those who disliked and rejected it and those who praised the turn it made (p. 262).
+Corazza (2016) redefined the standard definition, that both originality and effectiveness are required, as saying that the potential for originality and effectiveness is required. Exploration that brought no outcome is also included in the activity of creation (p. 261). An outcome changes knowledge at once, and that in turn changes the evaluation of the outcome itself (p. 262).
 
-From the perspective of the five stages, the way a bundle becomes the next field can be seen where an outcome changes knowledge and becomes the ground for the next evaluation. In the split of evaluations, an aspect of the edge can be seen. Here, however, those who disagree are the people receiving the outcome, after it has come about. The part that includes exploration without an outcome in creation has not been applied to any stage. The definition of the five stages also has a sentence saying that it can end without reaching integration.
+In the example given, Joyce's *Ulysses*, critics split into those who disliked and rejected it and those who praised the turn it made (p. 262).
+
+From the perspective of the five stages, the way a bundle becomes the next field can be seen where an outcome changes knowledge and becomes the ground for the next evaluation. In the split of evaluations, an aspect of the edge can be seen.
+
+Here, however, those who disagree are the people receiving the outcome, after it has come about. The part that includes exploration without an outcome in creation has not been applied to any stage. The definition of the five stages also has a sentence saying that it can end without reaching integration.
 
 ## Creation that is meaningful to the learner
 
-Kaufman and Beghetto called the creation within learning mini-c, and at its core placed the interpretive process of building up one's own knowledge and understanding within a social and cultural context. They write that this view is in line with the idea that taking in cultural tools and involvement with people is not copying but remaking both the incoming information and the structures of the mind (p. 3). What has been built up within the mind and not yet expressed outwardly can also be regarded as creative (p. 4).
+Kaufman and Beghetto called the creation within learning mini-c, and at its core placed the interpretive process of building up one's own knowledge and understanding within a social and cultural context.
+
+They write that this view is in line with the idea that taking in cultural tools and involvement with people is not copying but remaking both the incoming information and the structures of the mind (p. 3). What has been built up within the mind and not yet expressed outwardly can also be regarded as creative (p. 4).
 
 From the perspective of the five stages, an aspect of the vortex can be seen where the knowledge one already has and the incoming information become one new understanding. It is not written that the two collide, so no aspect of the edge can be seen.
 
 ## Creation that emerges from the relation between a person and material
 
-Rogers defined the process of creation as the appearance, in action, of a new product, out of the person's uniqueness on the one side and the things, events, people and circumstances the person meets on the other. Rogers also writes that the product is neither the person as such nor the material as such, but bears the relation between the two (p. 139). The product has to be something that can be observed (p. 138).
+Rogers defined the process of creation as the appearance, in action, of a new product, out of the person's uniqueness on the one side and the things, events, people and circumstances the person meets on the other.
+
+Rogers also writes that the product is neither the person as such nor the material as such, but bears the relation between the two (p. 139). The product has to be something that can be observed (p. 138).
 
 The section that follows gives the conditions inside a person that tend to lead to constructive creation. One of them is being open to experience. Instead of settling that trees are green, one notices that this tree is lavender; in this way one notices experience that does not fit into the usual categories. It also includes being able to receive much conflicting information without forcing a conclusion (p. 143).
 
@@ -98,7 +110,9 @@ From the perspective of the five stages, the definition itself describes an idea
 
 ## Creation with both originality and effectiveness
 
-This is the definition that creation requires both originality and effectiveness. Corazza (2016) calls it the standard definition, and cites it from the paper by Runco and Jaeger (p. 259). That paper writes that, on who does the judging, the standard definition says nothing (as cited in Colin, 2017, p. 30). On top of this, Corazza states that all the definitions taken up set conditions for recognizing the finished outcome of creation, and do not write of a large part of the process (p. 260).
+This is the definition that creation requires both originality and effectiveness. Corazza (2016) calls it the standard definition, and cites it from the paper by Runco and Jaeger (p. 259).
+
+That paper writes that, on who does the judging, the standard definition says nothing (as cited in Colin, 2017, p. 30). On top of this, Corazza states that all the definitions taken up set conditions for recognizing the finished outcome of creation, and do not write of a large part of the process (p. 260).
 
 From the perspective of the five stages, what the standard definition looks at is the bundle. Where the outcome rose from, and how, is not in the sentence of the definition.
 
@@ -128,7 +142,9 @@ When the seven general definitions are compared with field, wave, edge, vortex a
 
 </div>
 
-Every definition touches the bundle, the stage that looks at what was made or what remained. In the column of the edge, four of the seven are empty. The three that are filled also differ in where they are placed: conditions inside a person, the people receiving an outcome after it has come about, and exchanges among those making similar efforts. Within the range that was read, no definition was found that makes collision a condition for calling something creation. The other way of saying it, "creation that rises through opposition or collision", was taken from this difference.
+Every definition touches the bundle, the stage that looks at what was made or what remained. In the column of the edge, four of the seven are empty.
+
+The three that are filled also differ in where they are placed: conditions inside a person, the people receiving an outcome after it has come about, and exchanges among those making similar efforts. Within the range that was read, no definition was found that makes collision a condition for calling something creation. The other way of saying it, "creation that rises through opposition or collision", was taken from this difference.
 
 ## Which creation are growth and self-renewal?
 

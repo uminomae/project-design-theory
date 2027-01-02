@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 personality-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>性格とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/personality.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/personality.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/personality-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="性格（パーソナリティ）を、心理学がどう言ってきたかで見る。持続する特徴と振る舞いのまとまりとしての定義、型で分ける見方と特性（ビッグファイブ）で測る見方、パーソナリティ障害の分け方（DSM-5 の十の型、ICD-11 の重さと特性の領域）。性格を心理防衛の強弱・傾向と見る pjdhiro の見方を引く。エニアグラム（九つの型・パーソナリティ障害との似かた・健全さのレベル）は「エニアグラムとは」に分けた。">
     <meta property="og:title" content="性格とは">
@@ -88,6 +91,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="personality.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="personality-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
