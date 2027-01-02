@@ -63,7 +63,7 @@
 | `shelf-joushiki.html` | 「私の常識を疑ってみる」の目次 — 当たり前だと思っていることを、一つの問いから見直す | 1.007 | = | 随時更新中（ベータ版） | ○ | 1.007・01-01 | - | - | 12-29・1.007（+1） | - | - |
 | `stage-descriptions.html` | クック＝グロイターの段階の記述 | 1.017 | 1.016 | 随時更新中（ベータ版） | ○ | 1.007・12-25（+10） | 1.007→1.016・01-01（+1） | - | - | 12-29・1.011（+6） | ○ |
 | `state-figure-stable.html` | 心の状態遷移を描く（安定版） | 1.003 | = | 随時更新中（ベータ版） | ○ | - | - | - | - | - | - |
-| `state-figure.html` | 心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ | 1.027 | 1.024 | 随時更新中（ベータ版） | ○ | 1.013・01-01（+14） | - | - | 01-01・1.013（+15） | - | - |
+| `state-figure.html` | 心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ | 1.028 | 1.024 | 随時更新中（ベータ版） | ○ | 1.013・01-01（+15） | - | - | 01-01・1.013（+16） | - | - |
 | `susumekata.html` | プロジェクトデザイン論の目次 | 1.194 | 1.193 | 随時更新中（ベータ版） | ○ | 1.166・12-25（+28） | 1.166→1.193・01-01（+1） | - | 12-13・1.134（+60） | - | ○ |
 | `think-and-decide.html` | 私は、考えて決めているのか — 直感で決めるとき、働いているもの | 1.007 | 1.006 | 随時更新中（ベータ版） | ○ | 1.006・01-01（+1） | - | - | 12-29・1.005（+3） | - | - |
 | `vibe-to-code.html` | Vibe to Code と並べて見る、pjdhiro のやり方 | 1.046 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+7） | - | - | 12-13・1.015（+31） | 12-30・1.044（+2） | ○ |
@@ -300,7 +300,7 @@
 | `structural-similarity.html` | 構造類似とは | 1.018 | = | 工事中 | × | - | - | - | - | 12-29・1.015（+3） | ○ |
 | `subtraction-kinds.html` | 引き算とは | 1.048 | 1.047 | 工事中 | × | 1.008・12-02（+40） | 1.036→1.037・12-22（+11） | - | - | 12-29・1.043（+5） | ○ |
 | `surrounding-power.html` | 「個人の能力と思われている周囲の力」とは | 1.018 | = | 工事中 | × | - | - | - | - | 12-30・1.012（+6） | ○ |
-| `survival-trust-signals.html` | 生存と信頼の信号とは | 1.026 | 1.024 | 工事中 | × | - | - | - | - | 12-29・1.020（+6） | ○ |
+| `survival-trust-signals.html` | 生存と信頼の信号とは | 1.027 | 1.024 | 工事中 | × | - | - | - | - | 12-29・1.020（+7） | ○ |
 | `symbolic-processing.html` | 記号情報処理とは | 1.024 | = | 工事中 | × | - | - | - | - | 12-29・1.020（+4） | ○ |
 | `talent-management.html` | 人材管理と、このサイトの読み物 | 1.031 | = | 工事中 | × | - | - | - | - | 12-29・1.029（+2） | ○ |
 | `tdd-guide.html` | プロジェクトデザインのテスト駆動開発の目次 | 1.003 | 1.002 | 工事中 | × | - | - | - | - | 12-29・1.002（+1） | ○ |
@@ -608,7 +608,7 @@
 | `structural-similarity-en.html` | What Is Structural Similarity? | ≠ | Under construction | × | - | - | 1.016 | ○ |
 | `subtraction-kinds-en.html` | What Is Subtraction? | - | Under construction | × | - | - | 1.048 | ○ |
 | `surrounding-power-en.html` | What Is the Power of the Surroundings Taken for Personal Ability? | ≠ | Under construction | × | - | - | 1.018 | ○ |
-| `survival-trust-signals-en.html` | Signals of Survival and Trust | ≠ | Under construction | × | - | - | 1.026 | ○ |
+| `survival-trust-signals-en.html` | Signals of Survival and Trust | ≠ | Under construction | × | - | - | 1.027 | ○ |
 | `susumekata-en.html` | Project Design Theory: Contents | ≠ | Updated over time (beta) | × | - | - | 1.194 | ○ |
 | `symbolic-processing-en.html` | What Is Symbolic Information Processing? | ≠ | Under construction | × | - | - | 1.024 | ○ |
 | `talent-management-en.html` | Talent Management, and the Readers of This Site | ≠ | Under construction | × | - | - | 1.031 | ○ |

@@ -63,7 +63,7 @@ pjdhiro had knowledge in the head from books on psychoanalysis, developmental ps
 
 The signals of survival have to do with keeping the physical body alive. Bodily danger and hunger are examples. In medical terms, they belong to areas outside psychiatry. pjdhiro provisionally places them as signals that arrive at the gate of consciousness. In the figures of "[Hypotheses on What Lies Between Mind and Body](consciousness-hypothesis-en.html#ch-rise)", of the signals from the body and from outside, those that pass the gate rise into consciousness.
 
-<a id="st-after-gate"></a>What dynamics move the mind after a signal passes the gate has not been worked out yet. This page writes them apart from psychological defense mechanisms for now. How the two connect is left open. The view that divides flight, fight and freeze from psychological defenses also appears in "[What Is Psychological Safety](psychological-safety-en.html#where-does-the-word-reptile-appear)".
+<a id="st-after-gate"></a>What dynamics move the mind once a signal arrives has not been worked out yet. This page writes the signals apart from psychological defense mechanisms for now. Yet [psychological defense mechanisms](defense-mechanisms-en.html) often work before anything rises into consciousness. They cannot be divided neatly into before and after the gate. The border between the conscious and the unconscious also remains unclear. The view that divides flight, fight and freeze from psychological defenses also appears in "[What Is Psychological Safety](psychological-safety-en.html#where-does-the-word-reptile-appear)".
 
 The signals of trust have to do with attachment, belonging, trust and intersubjectivity. Intersubjectivity is a word for experience and meaning being shared between people. This page also asks how consciousness arises within the relations between people.
 
@@ -148,6 +148,10 @@ Before the dull task, the students had written about how a person in a photograp
 The same direction has been measured within the home, too. For three weeks, 107 married couples measured their blood glucose every night before going to bed and stuck pins into a doll standing in for their spouse, according to how angry they were that day; the lower the blood glucose on a night, the more pins they stuck in.
 
 What was measured was the state of the body, not what the partner had done; part of the source of the irritation may have been hunger, a signal from inside the body. What feeling a signal from inside the body is, and toward whom, is read on the spot, and can also be misread.
+
+<a id="st-life-events"></a>pjdhiro sees the mind as an interpretation of events that concern life. People interpret, with the mind and the brain, events that concern the physical body. The hypothesis is that, in doing so, they may also process things unrelated to life as "fear". pjdhiro also sees attachment as a concept that should be related, by about half, to taking in nutrition.
+
+There are theories close to this, and also results that do not simply overlap with it. LeDoux distinguishes the activity of circuits that protect the body in response to a threat from the conscious feeling of fear ("[How Emotion Has Been Described](emotion-history-en.html#emo-words)"). In Harlow's experiment, infant monkeys spent their time clinging to a soft cloth mother rather than a wire mother that gave milk ("[What Is Love?](love-history-en.html#lh-k4)"). It seems difficult to explain attachment by nutrition alone.
 
 ["What Is Consciousness"](https://uminomae.github.io/project-design-theory/as/?lang=en), in its working framework (a view that describes consciousness in four layers), places the source of the signals in the sense by which the body receives its own internal state. This sense, receiving heartbeat, breathing and the condition of the internal organs, is called interoception.
 
@@ -263,7 +267,7 @@ It can be inferred that the term signals of survival and trust may be received i
 
 This question is being looked into with research in neurophenomenology (a view that sets descriptions of experience against findings on the workings of nerves) and psychology as material. The records of what was looked into are in "What has been explored" of "[What Is Consciousness](../as/?lang=en#as-records-en)".
 
-After the signals of survival and trust pass the gate of consciousness, by what dynamics do they move the mind? ([Why trust is placed separately from survival](#st-after-gate))
+By what dynamics do the signals of survival and trust move the mind, before and after the gate of consciousness? Where among these do psychological defense mechanisms work? ([Why trust is placed separately from survival](#st-after-gate))
 
 <details><summary>More — uncertainty and anxiety</summary>
 
