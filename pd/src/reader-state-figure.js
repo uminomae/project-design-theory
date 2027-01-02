@@ -3,7 +3,7 @@
 // 画面には文章を出さず、説明は i の窓（#sf-help）に置く。サイトは何も受け取らない。Claude を呼ぶのは、読む人が claude.ai で送ったときだけ。HTML は pd/scripts/state_figure_markup.py が組む。
 import { check, draw, drawNarrow, hasTouch, missingQuotes, tidy } from './state-figure.js';
 import { drawTouch } from './state-figure-touch.js';
-import { toCsv, toCjml } from './state-figure-export.js';
+import { toCsv, toXlsx, toCjml } from './state-figure-export.js';
 
 const $ = (id) => document.getElementById(`sf-${id}`);
 const story = $('story'), zoom = $('zoom'), help = $('help'), small = matchMedia('(max-width: 700px)');
@@ -165,6 +165,7 @@ document.addEventListener('click', (event) => { if (!event.target.closest('#sf-m
 menu.addEventListener('keydown', (event) => { if (event.key === 'Escape') { menu.open = false; menu.firstElementChild.focus(); } });
 $('png').addEventListener('click', async () => save(await png(fit(shown)), 'image/png', 'png'));
 $('save').addEventListener('click', () => save(fit(shown), 'image/svg+xml', 'svg'));
+$('xlsx').addEventListener('click', () => save(toXlsx(shown), 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'xlsx'));
 $('csv').addEventListener('click', () => save(toCsv(shown), 'text/csv', 'csv'));
 $('cjml').addEventListener('click', () => save(toCjml(shown), 'application/xml', 'xml'));
 $('reset').addEventListener('click', () => {
