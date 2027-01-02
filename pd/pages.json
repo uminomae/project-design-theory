@@ -61,6 +61,8 @@
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
     "https://uminomae.github.io/project-design-theory/reader/attention.html",
     "https://uminomae.github.io/project-design-theory/reader/beauty.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
@@ -900,7 +902,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.076",
+   "version": "1.077",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
@@ -2796,6 +2798,68 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html",
+   "path": "pd/reader/becoming-five-stages.html",
+   "title": "生成の論を、創造の5段階につなぐ | Project Design",
+   "lang": "ja",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-mind-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html"
+   ],
+   "adapts": {
+    "hub": "生まれる前から、生まれたあとまで",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/becoming.html",
+     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html"
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "物事が新しく生まれることを、先行の論と創造の5段階が、違う所から語っている、と仮に置いて並べる"
+    }
+   }
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/becoming.html",
+   "path": "pd/reader/becoming.html",
+   "title": "生成とは | Project Design",
+   "lang": "ja",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/glossary.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-mind-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-definition.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
    "path": "pd/reader/blind-men-elephant-en.html",
    "title": "The Blind Men and the Elephant | Project Design",
@@ -4217,12 +4281,14 @@
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/situation-analysis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/conflict-en.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html",
@@ -4321,7 +4387,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.059",
+   "version": "1.062",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -4329,12 +4395,14 @@
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/conflict.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
@@ -7352,7 +7420,7 @@
    "authorship": "claude-request",
    "ditaType": "glossgroup",
    "status": "draft",
-   "version": "1.104",
+   "version": "1.105",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -7365,6 +7433,7 @@
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/attention.html",
     "https://uminomae.github.io/project-design-theory/reader/beauty.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
     "https://uminomae.github.io/project-design-theory/reader/c4-model.html",
@@ -12824,7 +12893,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.053",
+   "version": "1.054",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
@@ -12879,6 +12948,8 @@
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
     "https://uminomae.github.io/project-design-theory/reader/attention.html",
     "https://uminomae.github.io/project-design-theory/reader/beauty.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
@@ -13231,7 +13302,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.064",
+   "version": "1.065",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/guide-charter.html",
@@ -17172,6 +17243,8 @@
     "https://uminomae.github.io/project-design-theory/reader/abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/anshin-en.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotion-en.html",
@@ -17221,7 +17294,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.085",
+   "version": "1.086",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -17237,6 +17310,8 @@
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/anshin.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/emotion-history.html",
@@ -18269,6 +18344,8 @@
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
     "https://uminomae.github.io/project-design-theory/reader/attention.html",
     "https://uminomae.github.io/project-design-theory/reader/beauty.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
@@ -18627,6 +18704,8 @@
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
     "https://uminomae.github.io/project-design-theory/reader/attention.html",
     "https://uminomae.github.io/project-design-theory/reader/beauty.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
@@ -19259,6 +19338,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
     "https://uminomae.github.io/project-design-theory/reader/breath-filter.html",
@@ -19410,6 +19490,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
     "https://uminomae.github.io/project-design-theory/reader/breath-filter.html",
@@ -19552,6 +19633,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow-en.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design-en.html",
     "https://uminomae.github.io/project-design-theory/reader/method-frameworks-en.html",
@@ -19568,7 +19650,7 @@
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.036",
+   "version": "1.038",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/guide-charter.html",
@@ -19582,6 +19664,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design.html",
     "https://uminomae.github.io/project-design-theory/reader/method-frameworks.html",
@@ -21373,6 +21456,7 @@
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops-en.html",
     "https://uminomae.github.io/project-design-theory/reader/attention-en.html",
     "https://uminomae.github.io/project-design-theory/reader/beauty-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-en.html",
     "https://uminomae.github.io/project-design-theory/reader/c4-model-en.html",
@@ -21554,6 +21638,7 @@
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
     "https://uminomae.github.io/project-design-theory/reader/attention.html",
     "https://uminomae.github.io/project-design-theory/reader/beauty.html",
+    "https://uminomae.github.io/project-design-theory/reader/becoming.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
     "https://uminomae.github.io/project-design-theory/reader/c4-model.html",

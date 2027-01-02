@@ -43,7 +43,7 @@ If you were looking for how to use the framework on something in front of you, t
 | Definition on this page | pjdhiro's framework of thinking. For the purpose of analysis, it holds five words, field, wave, edge, vortex and bundle, as a frame for looking at the movement by which things come into being, and applies them to what is in front of you, to grasp what is happening now, and where |
 | Viewpoint of this page | It sees a framework as a set of words for looking, not as a tool that gives fixed answers |
 | When to call it what | When the purpose is analysis, the current state analysis framework for creation. Otherwise, the structure of creation, or the stages of creation |
-| How firm it is | That pjdhiro looks at things with this frame is a fact from the records. Whether it fits everything is still being tried out in 30 fields |
+| How firm it is | That pjdhiro looks at things with this frame is a fact from the records. Whether it fits everything is not known yet. The search for theories that describe a similar shape, in 30 fields, is still going on |
 
 </div>
 
@@ -111,7 +111,7 @@ The present frame is built on the present interpretation of the structure of cre
 |---|---|
 | A tool for predicting what will happen next | The words are for looking at what is happening now, and where |
 | A path that runs in a fixed order, from field to bundle, or something that all runs in parallel | The five stages look like steps taken one after another, and they also look as if they happen at the same time. It cannot be said that they go in order, nor that they all run in parallel. |
-| A correct framework, because it fits everything | Fitting is not proof that the framework is correct. The study of 30 fields is there to look for where it does not fit |
+| A correct framework, because it fits everything | Fitting is not proof that the framework is correct. The study of 30 fields looked for theories that describe a similar shape. How many theories do not resemble it has not been studied yet. Whether it can rule out what does not fit has only been tried on a small scale with language models, and not yet with people |
 
 </div>
 
@@ -421,6 +421,7 @@ In the five stages, a fluctuation is where a wave rises in the field. (The defin
 - The chapter “Applied to the five stages of creation” on the concept pages: looks at one concept with the five words (for example, [What Is Conflict?](conflict-en.html#applied-to-the-five-stages-of-creation))
 - [People Side of Current State Analysis](psyche-asis-en.html): applies the edge stage to the part of a relationship between two people that involves intimacy or closeness
 - [Love-Driven Development](ldd-creation-en.html): describes the shape of development in the five words
+- [Connecting Theories of Becoming to the Five Stages of Creation](becoming-five-stages.html) (in Japanese, under construction): reads earlier theories of how things come into being with the five words, and compares them
 
 How to actually look with the framework is on the how-to page, “[How to Use the Current State Analysis Framework for Creation](creation-framework-use-en.html)”.
 

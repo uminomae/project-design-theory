@@ -64,6 +64,8 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `love-history-en.html` | `knowledge/research/love-history/READER-love-history-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `customer-journey.html` | `knowledge/research/customer-journey/READER-customer-journey.md`（カスタマージャーニーとは・標準ライブラリの概念ページ・2027-01-02・工事中・noindex・#304。HOME の「サービス設計12箇条とは」の下） | flow |
 | `journey-emotion-state.html` | `knowledge/research/customer-journey/READER-journey-emotion-state.md`（心の状態遷移を、カスタマージャーニーマップにつなぐ・アダプタ・2027-01-02・工事中・noindex・#304。HOME の「恐れと囚われの状態遷移モデルの目次」の下） | flow |
+| `becoming.html` | `knowledge/research/becoming/READER-becoming.md`（生成とは・標準ライブラリの概念ページ・2027-01-02・工事中・noindex・題は仮。HOME の「創造の現状分析フレームワークとは」の下） | flow |
+| `becoming-five-stages.html` | `knowledge/research/becoming/READER-becoming-five-stages.md`（生成の論を、創造の5段階につなぐ・アダプタ・2027-01-02・工事中・noindex。HOME の「創造の現状分析フレームワークとは」の下） | flow |
 | `love-adapter.html` | `knowledge/research/love-history/READER-love-adapter.md`（Love を、Love と呼びたいものにつなぐ・アダプタ・2026-12-31・工事中・noindex・#303。HOME の「Love と駆動源」の「Love とは」の下） | flow |
 | `love-adapter-en.html` | `knowledge/research/love-history/READER-love-adapter-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `anxiety.html` | `knowledge/research/anxiety/READER-anxiety.md`（不安とは・#135。新田信也の定義「不安こそ解離である」〔解離＝防衛と正反対の動き〕と、それを「心理防衛状態から現実直視に戻る時に起こる解離のようなもの」と読む pjdhiro の言葉を起点にし、理解に要る視点〔不安と恐怖・フロイトの流れ・新田の制御とシャインの学ぶ不安・恥の危険・発達段階ごとの主な不安〕だけを足す。照合の記録は同ディレクトリ `README.md`。どこから参照されてもよい独立した読み物） | flow（トップと同じ Menu。**工事中＝noindex**） |

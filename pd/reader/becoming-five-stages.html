@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/becoming-five-stages.html を直接編集しないでください。
+  正本:   knowledge/research/becoming/READER-becoming-five-stages.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「生成の論を、創造の5段階につなぐ」のページです。物事が生まれることを論じた五つの論（トロンカーレ・ヘイリゲン・シモンドン・ホワイトヘッド・ハーケン）を、創造の5段階（場・波・縁・渦・束）と照らすアダプタ（工事中）。縁に、論ごとの違いがよく見える。幅を決め、縁を手がかりに、入れ子に降りて戻るこのサイトの調べ方を、先行の論のやり方と並べて比べる。
+  五つの段での読みと、調べ方の比べは Claude が作ったもので、論者は五つの語をこの意味で使っていない。似た形で読めることを、同じ仕組みだという主張として扱わない。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：五つの論と五つの段の対応、調べ方の比べを並べる説明。読み手が何かを行う形ではない">
+    <meta name="pd-adapts-hub" content="生まれる前から、生まれたあとまで">
+    <meta name="pd-adapts-members" content="reader/becoming.html | cs/reader/five-stages.html">
+    <meta name="pd-adapts-ground" content="same-object | 物事が新しく生まれることを、先行の論と創造の5段階が、違う所から語っている、と仮に置いて並べる">
+    <title>生成の論を、創造の5段階につなぐ | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="物事が生まれることを論じた五つの論（トロンカーレ・ヘイリゲン・シモンドン・ホワイトヘッド・ハーケン）を、創造の5段階（場・波・縁・渦・束）と照らすアダプタ（工事中）。縁に、論ごとの違いがよく見える。幅を決め、縁を手がかりに、入れ子に降りて戻るこのサイトの調べ方を、先行の論のやり方と並べて比べる。">
+    <meta property="og:title" content="生成の論を、創造の5段階につなぐ">
+    <meta property="og:description" content="物事が生まれることを論じた五つの論（トロンカーレ・ヘイリゲン・シモンドン・ホワイトヘッド・ハーケン）を、創造の5段階（場・波・縁・渦・束）と照らすアダプタ（工事中）。縁に、論ごとの違いがよく見える。幅を決め、縁を手がかりに、入れ子に降りて戻るこのサイトの調べ方を、先行の論のやり方と並べて比べる。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/becoming-five-stages.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="「生成の論を、創造の5段階につなぐ」。形の違う二つの口を、間の部品がつなぐ図">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/becoming-five-stages.png">
+    <meta name="twitter:title" content="生成の論を、創造の5段階につなぐ">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2027-01-02">
+    <meta property="article:modified_time" content="2027-01-02">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "生成の論を、創造の5段階につなぐ",
+          "description": "物事が生まれることを論じた五つの論（トロンカーレ・ヘイリゲン・シモンドン・ホワイトヘッド・ハーケン）を、創造の5段階（場・波・縁・渦・束）と照らすアダプタ（工事中）。縁に、論ごとの違いがよく見える。幅を決め、縁を手がかりに、入れ子に降りて戻るこのサイトの調べ方を、先行の論のやり方と並べて比べる。",
+          "keywords": "生成, 創発, 創造の5段階, 場, 波, 縁, 渦, 束, シモンドン, ホワイトヘッド, ハーケン, トロンカーレ, ヘイリゲン, アダプタ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/becoming-five-stages.html",
+          "inLanguage": "ja",
+          "datePublished": "2027-01-02",
+          "dateModified": "2027-01-02",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "生成"}, {"@type": "Thing", "name": "創造の5段階"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="becoming-five-stages.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「生成の論を、創造の5段階につなぐ」のページです。物事が生まれることを論じた五つの論（トロンカーレ・ヘイリゲン・シモンドン・ホワイトヘッド・ハーケン）を、創造の5段階（場・波・縁・渦・束）と照らすアダプタ（工事中）。縁に、論ごとの違いがよく見える。幅を決め、縁を手がかりに、入れ子に降りて戻るこのサイトの調べ方を、先行の論のやり方と並べて比べる。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2027-01-02<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/becoming/READER-becoming-five-stages.md">GitHub の原稿</a><br>
+                注記：五つの段での読みは仮です。段の読み方の決まりが変われば、表も見直します。
+            </div>
+            <header class="reader-hero">
+                <h1>生成の論を、創造の5段階につなぐ <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">先行の論が書いた「生まれる過程」を、五つの語で読む</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="bf-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、物事が生まれることを論じた五つの論と、このサイトの創造の5段階を照らし、調べ方も比べています。</p>
+<p>問い：先行の論が書いた「生まれる過程」は、場・波・縁・渦・束の五つの語で読むと、どこが近く、どこが違うのでしょうか。</p>
+<p>今のところの答え：場と渦は、五つの論のどれにも読めます。違いがよく見えるのは、縁と束です。調べ方では、変わり目を手がかりにする所が近い論があります。</p>
+<p>骨格：五段階と五つの論を一つの表で並べ、一つずつ見てから、縁の違いをまとめ、調べ方を比べます。</p>
+</div>
+
+<p>つなぐ二つは、それぞれのページにあります。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="becoming.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/becoming.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">生成とは</span><span class="reader-linkcard__sub">物事が新しく生まれることを、先行の論はどう見て、どう分けてきたか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/becoming.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="../cs/reader/five-stages.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造の5段階 — 現在の定義</span><span class="reader-linkcard__sub">場・波・縁・渦・束の五つの段で書いた、このサイトの定義。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs/reader/five-stages.html</span></span>
+</a>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/becoming-five-stages.png" width="1200" height="630" alt="「生成の論を、創造の5段階につなぐ」。形の違う二つの口を、間の部品がつなぐ図" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>物質から言葉まで、いろいろなものの生まれ方を一つの見方で見ようとした論が、いくつもあります。このサイトの創造の5段階も、その一つです。互いに、どこが近く、どこが違うのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>段の並びがいちばん近いのは、トロンカーレの論です。分かれた二つが結び付き、まとまりになり、それが次の始まりになります。</p>
+<p>違いがよく見えるのは縁です。二つを出会わせるものを、引き合いと書く論も、偶然のぶつかりと書く論も、内にある緊張と書く論もあります（<a href="#bf-edge">縁の違い</a>）。</p>
+<p>調べ方では、安定の崩れる所を探すハーケンのやり方が、縁を手がかりにするこのサイトのやり方に近く見えます（<a href="#bf-methods">調べ方を比べる</a>）。</p>
+</div>
+
+<p><a id="bf-map"></a>「<a href="becoming.html#bc-four">生成とは</a>」では、八つの論を、はじめのありさま・動かすもの・生まれるもの・生まれたあと、の四つの所で並べました。五つの段とは、おおよそ次のように対応します。</p>
+<ul>
+<li>はじめのありさま：場</li>
+<li>動かすもの：波と縁</li>
+<li>生まれるもの：渦</li>
+<li>生まれたあと：束</li>
+</ul>
+<p>下の表は、八つのうち、生まれる過程を順に追っている五つを、五つの段で読んだものです。読んだのは Claude で、論を書いた人たちは、五つの語をこの意味では使っていません。「—」は、読んだ範囲では見えなかった所です。</p>
+<div class="tablefit cols-6 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>つなぐもの</th>
+<th>場</th>
+<th>波</th>
+<th>縁</th>
+<th>渦</th>
+<th>束</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="つなぐもの">創造の5段階</td>
+<td data-label="場">波が立つ前の、安定した海のような状態</td>
+<td data-label="波">差が生まれ、分かれて向かい合う</td>
+<td data-label="縁">異質なものが出会い、ぶつかる境目</td>
+<td data-label="渦">一つのまとまりとして立ち上がる</td>
+<td data-label="束">同じ時代に現れた、いくつもの渦の集まり。次の場になる</td>
+</tr>
+<tr>
+<td data-label="つなぐもの">トロンカーレのメタクレッセンス</td>
+<td data-label="場">可能性の広がり</td>
+<td data-label="波">ゆれの両端で、対になる二つに分かれる</td>
+<td data-label="縁">対の二つが引き合い、結び付く</td>
+<td data-label="渦">結び付いたまとまり</td>
+<td data-label="束">安定の違うまとまりが並び、次の対を生む</td>
+</tr>
+<tr>
+<td data-label="つなぐもの">ヘイリゲンの創発と自己組織化</td>
+<td data-label="場">結び付く前の、ばらばらの部品</td>
+<td data-label="波">当てのない動き</td>
+<td data-label="縁">部品がぶつかり、結び付く</td>
+<td data-label="渦">安定した一つの全体</td>
+<td data-label="束">全体どうしが合わさり、次の段の部品になる</td>
+</tr>
+<tr>
+<td data-label="つなぐもの">シモンドンの個体化</td>
+<td data-label="場">潜在に満ちた系</td>
+<td data-label="波">—</td>
+<td data-label="縁">相いれない二つが、系の中にある</td>
+<td data-label="渦">個体と、その環境</td>
+<td data-label="束">—</td>
+</tr>
+<tr>
+<td data-label="つなぐもの">ホワイトヘッドの多と一</td>
+<td data-label="場">離れた多くのもの</td>
+<td data-label="波">—</td>
+<td data-label="縁">相いれないものを、締め出すか、対比として包む</td>
+<td data-label="渦">新しい一つ</td>
+<td data-label="束">—</td>
+</tr>
+<tr>
+<td data-label="つなぐもの">ハーケンのシナジェティクス</td>
+<td data-label="場">安定したありさま</td>
+<td data-label="波">条件が変わり、ゆらぎが育つ</td>
+<td data-label="縁">—</td>
+<td data-label="渦">全体を決める、少数の変数が現れる</td>
+<td data-label="束">—</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details id="fig-becoming-five-stages-uml-props" data-peek hidden><summary>創造の5段階と、五つの論の図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
+<li>約束（«interface»）の名：「生まれる前から、生まれたあとまで」</li>
+<li>操作：「場」「波」「縁」「渦」「束」</li>
+<li>約束を満たすもの：「創造の5段階」「トロンカーレのメタクレッセンス」「ヘイリゲンの創発と自己組織化」「シモンドンの個体化」「ホワイトヘッドの多と一」「ハーケンのシナジェティクス」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>創造の5段階と、五つの論の図</b> <a class="info-i" href="#fig-becoming-five-stages-uml-props" aria-label="創造の5段階と、五つの論の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-becoming-five-stages-uml" data-zoom data-zoom-title="創造の5段階と、五つの論の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 626" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 生まれる前から、生まれたあとまで、の図。操作は五つ：場・波・縁・渦・束。創造の5段階と、トロンカーレのメタクレッセンス、ヘイリゲンの創発と自己組織化、シモンドンの個体化、ホワイトヘッドの多と一、ハーケンのシナジェティクスが、それぞれ点線と白い三角で、この約束につながる。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="380" y="20" width="440" height="256" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">生まれる前から、生まれたあとまで</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">場()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">波()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">縁()</text>
+<text x="398" y="224" font-size="18" text-anchor="start" fill="#0f172a">渦()</text>
+<text x="398" y="260" font-size="18" text-anchor="start" fill="#0f172a">束()</text>
+<path d="M600.0,292 L600.0,534.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M540.0,374.0 L600.0,374.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
+<rect x="210.0" y="346" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="375.0" y="381" font-size="18" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+</a>
+<path d="M660.0,374.0 L600.0,374.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#トロンカーレのメタクレッセンス" aria-label="「トロンカーレのメタクレッセンス」の章へ"><title>「トロンカーレのメタクレッセンス」の章へ</title>
+<rect x="660.0" y="346" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="825.0" y="381" font-size="18" text-anchor="middle" fill="#0f172a">トロンカーレのメタクレッセンス</text>
+</a>
+<path d="M540.0,454.0 L600.0,454.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#ヘイリゲンの創発と自己組織化" aria-label="「ヘイリゲンの創発と自己組織化」の章へ"><title>「ヘイリゲンの創発と自己組織化」の章へ</title>
+<rect x="210.0" y="426" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="375.0" y="461" font-size="18" text-anchor="middle" fill="#0f172a">ヘイリゲンの創発と自己組織化</text>
+</a>
+<path d="M660.0,454.0 L600.0,454.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#シモンドンの個体化" aria-label="「シモンドンの個体化」の章へ"><title>「シモンドンの個体化」の章へ</title>
+<rect x="660.0" y="426" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="825.0" y="461" font-size="18" text-anchor="middle" fill="#0f172a">シモンドンの個体化</text>
+</a>
+<path d="M540.0,534.0 L600.0,534.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#ホワイトヘッドの多と一" aria-label="「ホワイトヘッドの多と一」の章へ"><title>「ホワイトヘッドの多と一」の章へ</title>
+<rect x="210.0" y="506" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="375.0" y="541" font-size="18" text-anchor="middle" fill="#0f172a">ホワイトヘッドの多と一</text>
+</a>
+<path d="M660.0,534.0 L600.0,534.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#ハーケンのシナジェティクス" aria-label="「ハーケンのシナジェティクス」の章へ"><title>「ハーケンのシナジェティクス」の章へ</title>
+<rect x="660.0" y="506" width="330.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="825.0" y="541" font-size="18" text-anchor="middle" fill="#0f172a">ハーケンのシナジェティクス</text>
+</a>
+<path d="M590.0,292 L600.0,276 L610.0,292 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="606" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
+</svg>
+<figcaption>創造の5段階と、生成を論じた五つの論（表から描いた図）</figcaption>
+</figure>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="創造の5段階"><summary><h2 class="sec-h2">創造の5段階</h2></summary><div class="secbody">
+<p>このサイトの定義です。場に差が生まれて波が立ち、異質なものが縁で出会い、一つのまとまりが渦として立ち上がります。同じ場の揺らぎから現れた、いくつもの渦の集まりが束です。</p>
+<p>縁の「ぶつかる」は、たとえです。争いとして書かれていなくても、異質な二つが触れ合い、前には無かった働き合いが生まれれば、縁と読みます。下の五つの論も、この読み方で照らします。</p>
+<p>束は、渦が一つだけでは足りません。一つのまとまりが生まれて残っただけの論では、束の升を「—」にしています。</p>
+</div></details><details class="sec" id="トロンカーレのメタクレッセンス"><summary><h2 class="sec-h2">トロンカーレのメタクレッセンス</h2></summary><div class="secbody">
+<p>トロンカーレは、素粒子から生態系までの段のある構造が、どう生まれたかを、一つの過程で書こうとしました。</p>
+<p>物は、実現しない静止点のまわりでゆれています。そのゆれの両端が、対になる二つに分かれます（PDF pp.6–7）。二つは欠けた所を埋め合うように引き合い、結び付いて、安定の違うまとまりが並びます（p.8）。新しいまとまりは新しい対を生み、循環が続きます（p.9）。</p>
+<p>五段階の側から見ると、場から束まで、五つの段がすべて読めます。読んだ論の中で、段の並びがいちばん近い論です。</p>
+<p>違う所もあります。出会う二つは、同じ一つのものから分かれた対で、互いに似た大きさを持ちます（pp.4–5）。また、結び付く力には限りがあるので、段と段のあいだに空きができると書いています（p.9）。五段階には、段の大きさの限りを言う語がありません。</p>
+</div></details><details class="sec" id="ヘイリゲンの創発と自己組織化"><summary><h2 class="sec-h2">ヘイリゲンの創発と自己組織化</h2></summary><div class="secbody">
+<p>ヘイリゲンは、創発は神秘でなく、ごく普通に起きることだと説明します。部品が当てもなくぶつかり、安定した組み合わせが残ります。結び付いた部品は自由を失い、全体に新しい性質が生まれます（pp.6–7）。できた全体どうしがまた合わさり、段が重なります（p.8）。</p>
+<p>例は、物質だけではありません。遺伝の暗号、文法、規範も、同じ流れで見ています（pp.12–13）。</p>
+<p>五段階の側から見ると、部品のぶつかりと結び付きが縁に、できた全体が渦に当たります。ただし、出会う部品が異質であることは、条件に書かれていません。同じ種類のものどうしの出会いを、どこまで縁と読むかは、五段階の側でもまだ決まっていません。</p>
+</div></details><details class="sec" id="シモンドンの個体化"><summary><h2 class="sec-h2">シモンドンの個体化</h2></summary><div class="secbody">
+<p>シモンドンは、できあがった個体からでなく、個体になっていく働きの側から、個体を見ようとしました。はじめにあるのは、潜在に満ち、内に相いれなさを抱えた系です。それが部分的に解けて、個体とその環境が一緒に生まれます（訳 pp.5–6）。</p>
+<p>五段階の側から見ると、相いれなさに縁が、個体に渦が見えます。渦だけでなく、まわりの環境も同時に生まれると見る所は、五段階の一文の定義には出てこない見方です。</p>
+<p>置き場所も違います。五段階では、静かな場に差が生まれ、それから二つが出会います。シモンドンの系は、はじめから緊張を抱えています。同じことを、途中の一段として書くか、はじめの状態として書くかの違いかもしれません。</p>
+</div></details><details class="sec" id="ホワイトヘッドの多と一"><summary><h2 class="sec-h2">ホワイトヘッドの多と一</h2></summary><div class="secbody">
+<p>ホワイトヘッドは、離れた多くのものが新しい一つになることを、世界の究極の原理に置きました。できた一つは、次の多くのものの一つに加わります（pp.31–32）。</p>
+<p>相いれないものは、締め出すことも、対比として包むこともできます。どちらになるかで、できるものの深さが変わります。</p>
+<p>五段階の側から見ると、対比として包む所に、縁から渦への移りが見えます。二つの違いを消さずに一つにする所が近いからです。できた一つが次の材料になる所は、束が次の場になることに似ています。ただし、いくつもの渦が同じ時代に現れることは、読んだ範囲には見えないので、束の升は「—」にしました。</p>
+<p>もう一つ、時間の扱いが違います。ホワイトヘッドの一つが生まれるまでの移りは、物理の時間の前後の話ではありません。</p>
+</div></details><details class="sec" id="ハーケンのシナジェティクス"><summary><h2 class="sec-h2">ハーケンのシナジェティクス</h2></summary><div class="secbody">
+<p>ハーケンは、原子でも、神経の細胞でも、社会の中の一人ひとりでも、多くの部分が一緒に働くときに、同じ原理があるかを問いました。</p>
+<p>系の外や内の条件が変わり、ある値に届くと、それまでのありさまが安定しなくなります。その近くで、全体のありさまを決める少数の変数が現れます。変数は部分の動きを決め、部分は変数を支えます。ハーケンは、これを循環する因果と呼びました。</p>
+<p>五段階の側から見ると、安定したありさまが場に、条件が変わってゆらぎが育つ所が波に、全体を決める変数の現れが渦に当たります。</p>
+<p>縁の升は「—」にしました。安定の崩れる点は、ここを過ぎると変わるという境目です。五段階は、時間の上の境目も縁に含みます。けれど、そこで出会う異質な二つが何かは、読んだ範囲では名指されていません。境目だけで縁と読むなら、この升は埋まります。</p>
+</div></details><details class="sec" id="縁に違いがよく見える"><summary><h2 class="sec-h2">縁に、違いがよく見える</h2></summary><div class="secbody">
+<p><a id="bf-edge"></a>縁の列を縦に見ると、二つを出会わせるものが、論ごとに違います。</p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>論</th>
+<th>何が出会わせるか</th>
+<th>二つの違いは、どうなるか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="論">トロンカーレ</td>
+<td data-label="何が出会わせるか">欠けた所を埋め合う、引き合い</td>
+<td data-label="二つの違いは、どうなるか">対として、一つのまとまりの中に残る</td>
+</tr>
+<tr>
+<td data-label="論">ヘイリゲン</td>
+<td data-label="何が出会わせるか">当てのない、偶然のぶつかり</td>
+<td data-label="二つの違いは、どうなるか">部品は自由を失い、全体に縛られる</td>
+</tr>
+<tr>
+<td data-label="論">シモンドン</td>
+<td data-label="何が出会わせるか">系がはじめから抱えている、相いれなさ</td>
+<td data-label="二つの違いは、どうなるか">緊張は、構造の形で保たれる</td>
+</tr>
+<tr>
+<td data-label="論">ホワイトヘッド</td>
+<td data-label="何が出会わせるか">一つになろうとする中で出会う、相いれなさ</td>
+<td data-label="二つの違いは、どうなるか">締め出されるか、対比として包まれる</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>引き合いと、ぶつかりは、反対の言葉に見えます。五段階の縁は、どちらも含められます。異質な二つが触れ合い、前には無かった働き合いが生まれることを見るからです。</p>
+<p>そのぶん、縁の語だけでは、何が二つを出会わせたのかは言えません。縁を見つけたら、「引き合ったのか、ぶつかったのか、はじめから抱えていたのか」と問うと、もう一段くわしく見られるかもしれません。これは、五つの論から受け取れる問いです。</p>
+</div></details><details class="sec" id="調べ方をメソッドとして比べる"><summary><h2 class="sec-h2">調べ方を、メソッドとして比べる</h2></summary><div class="secbody">
+<p><a id="bf-methods"></a>論の中身だけでなく、調べ方も比べます。このサイトは、物事や文章の中から五つの段を探すとき、次のように進めています。</p>
+<ol type="1">
+<li><strong>幅を決める。</strong> 時間と空間の、どのスケールで見るかを先に決めます。</li>
+<li><strong>縁を探す。</strong> その幅の中で、異質な二つが出会う所を探し、そこから何が立ち上がったかを見ます。</li>
+<li><strong>降りる。</strong> 幅の中の小さな出来事へ、幅を狭めて降り、そこでも同じことをします。</li>
+<li><strong>戻る。</strong> 小さい幅で何が起きたかだけを持ち帰り、もとの幅で見直します。</li>
+</ol>
+<p>同じ手順を、自分の中からもう一度呼び出すので、プログラムでいう再帰の形をしています。骨格を、疑似コードで書きます（コードは Claude が書きました）。</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> 見る(出来事, 幅, 深さ<span class="op">=</span><span class="dv">0</span>):</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    縁 <span class="op">=</span> 異質な二つの出会いを探す(出来事, 幅)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    持ち帰り <span class="op">=</span> []</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> 深さ <span class="op">&lt;</span> <span class="dv">2</span>:                          <span class="co"># 降りるのは二段まで</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> 小さな出来事 <span class="kw">in</span> 中を並べる(出来事, 幅):</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>            結果 <span class="op">=</span> 見る(小さな出来事, 狭める(幅), 深さ <span class="op">+</span> <span class="dv">1</span>)</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>            持ち帰り.append(結果[<span class="st">&quot;起きたこと&quot;</span>])   <span class="co"># 段の名は持ち帰らない</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> もとの幅で見直す(出来事, 幅, 縁, 持ち帰り)</span></code></pre></div>
+<p>段の名を持ち帰らないのは、同じものが、幅によって違う段に見えるからです。小さい幅で渦だったものが、大きい幅では縁の片方になることもあります。</p>
+<p>先行の論のやり方と並べます。</p>
+<div class="tablefit cols-4 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>やり方</th>
+<th>何を手がかりにするか</th>
+<th>大きさ（スケール）をどう扱うか</th>
+<th>いつ終わるか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="やり方">このサイト</td>
+<td data-label="何を手がかりにするか">幅の中の縁</td>
+<td data-label="大きさ（スケール）をどう扱うか">先に決め、入れ子に降りて、戻る。どの幅が正しいかは決めない</td>
+<td data-label="いつ終わるか">二段まで降りたとき</td>
+</tr>
+<tr>
+<td data-label="やり方">ハーケン</td>
+<td data-label="何を手がかりにするか">安定の崩れる所</td>
+<td data-label="大きさ（スケール）をどう扱うか">部分より大きなスケールで、質の変わる所を見る</td>
+<td data-label="いつ終わるか">少数の変数の式が残ったとき</td>
+</tr>
+<tr>
+<td data-label="やり方">ホエル</td>
+<td data-label="何を手がかりにするか">まとめ方の大きさ</td>
+<td data-label="大きさ（スケール）をどう扱うか">さまざまなまとめ方を全部試し、いちばん良い一つを選ぶ</td>
+<td data-label="いつ終わるか">全部を試し終えたとき</td>
+</tr>
+<tr>
+<td data-label="やり方">シモンドン</td>
+<td data-label="何を手がかりにするか">領域の中の緊張</td>
+<td data-label="大きさ（スケール）をどう扱うか">物理から、生命、心、集まりへと渡っていく</td>
+<td data-label="いつ終わるか">書かれていない</td>
+</tr>
+<tr>
+<td data-label="やり方">コーニング</td>
+<td data-label="何を手がかりにするか">大事な部分</td>
+<td data-label="大きさ（スケール）をどう扱うか">書かれていない</td>
+<td data-label="いつ終わるか">一つ抜いて、働きが残るかが分かったとき</td>
+</tr>
+<tr>
+<td data-label="やり方">フレンドシューとトロンカーレ</td>
+<td data-label="何を手がかりにするか">多くの分野に出てくる過程</td>
+<td data-label="大きさ（スケール）をどう扱うか">多くの大きさのシステムを見比べる。上のほうでしか見つからない過程もありうる</td>
+<td data-label="いつ終わるか">候補を、物差しで絞り終えたとき</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>近い所と、違う所が見えます。</p>
+<ul>
+<li><strong>変わり目を手がかりにする所は、ハーケンが近い。</strong>違うのは、読む相手です。ハーケンは動きを式にして、安定を計算します。このサイトは、出来事や文章を読みます。</li>
+<li><strong>答えを外から持ち込まない所は、シモンドンが近い。</strong>シモンドンは、緊張を解く構造を、その領域の中から見つけると書いています（訳 pp.11–12）。</li>
+<li><strong>スケールを替える所は、ホエルが近い。</strong>違うのは、選ぶかどうかです。ホエルは一つを選びます。このサイトは、幅ごとの見え方を並べて残します。</li>
+<li><strong>入れ子に降りて戻る形は、上の六つの行のうち、このサイトにだけありました。</strong>ほかの論にも無いとは言えません。</li>
+</ul>
+<p>コーニングの「一つ抜く」は、このサイトの手順に無い確かめ方です。渦と呼んだものが本当に一つのまとまりなのかを、部分を一つ抜いて試せるかもしれません。</p>
+<p>目の前の物事で五つの語を使う手順は、「<a href="creation-framework-use.html">創造の現状分析フレームワーク（やり方）</a>」にあります。</p>
+</div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+<ul>
+<li>縁と読むには、出会う二つが、どこまで異質でなければならないのか。</li>
+<li>安定の崩れる点のように、出会う二つを名指せない境目は、縁なのか。</li>
+<li>生まれたものだけでなく、まわりの環境も同時に生まれると見ると、渦の見え方は変わるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページの文責は Claude です。五つの段での読み、四つの所との対応、縁の比べ、調べ方の比べは、Claude が作ったものです。論の書き方は、本文の当たる所を読んだ範囲で書きました。シモンドンは英訳の序論だけを、ハーケンは本人が書いた事典の項だけを読んでいます。段の読み方は、2027 年 1 月 2 日の決まりによります。</p>
+<p>似た形で読めることは、同じ仕組みだということではありません。同じ読み手が五つの語で読めば、似て見えやすくもなります。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<ul>
+<li>Whitehead, A. N. (1929). <a href="https://archive.org/details/processrealityes0000alfr_z8u0"><em>Process and Reality</em></a>. Macmillan。引いた所：pp.31–32・170・434</li>
+<li>Simondon, G. (2009). <a href="http://parrhesiajournal.org/parrhesia07/parrhesia07_simondon1.pdf">The Position of the Problem of Ontogenesis</a>（G. Flanders 訳）. <em>Parrhesia</em>, 7, 4–16。引いた所：pp.4–6・11–12</li>
+<li>Troncale, L. R. (1978). <a href="https://lentroncale.com/wp-content/uploads/Len_Troncale_Media_Library/Science_Papers/Duality-Theory-II-Metacrescence.pdf">Metacrescence: Origins of Hierarchical Levels</a>. <em>Proceedings of the 22nd Annual Meeting of the SGSR</em>, 84–94（著者のサイトの走査で読んだ。本文の頁は PDF の頁）。引いた所：PDF pp.1・4–9</li>
+<li>Corning, P. A. (2002). <a href="https://doi.org/10.1002/cplx.10043">The Re-emergence of "Emergence": A Venerable Concept in Search of a Theory</a>. <em>Complexity</em>, 7(6), 18–30（<a href="https://complexsystems.org/publications/the-re-emergence-of-emergence-a-venerable-concept-in-search-of-a-theory/">著者の研究所のサイトの全文</a>で読んだ）。引いた所：部分を抜く試しの段</li>
+<li>Haken, H. (2007). <a href="https://doi.org/10.4249/scholarpedia.1400">Synergetics</a>. <em>Scholarpedia</em>, 2(1), 1400。引いた所：原理の節、解き方の節</li>
+<li>Friendshuh, L., &amp; Troncale, L. (2012). <a href="https://journals.isss.org/index.php/proceedings56th/article/download/2145/676/8124">SoSPT I: Identifying Fundamental Systems Processes for a General Theory of Systems</a>. <em>Proceedings of the 56th Annual Conference, ISSS</em>。引いた所：PDF pp.1–2・6・10–13</li>
+<li>Hoel, E. P. (2017). <a href="https://doi.org/10.3390/e19050188">When the Map Is Better Than the Territory</a>. <em>Entropy</em>, 19(5), 188（<a href="https://arxiv.org/abs/1612.09592">著者が公開した稿</a>で読んだ）。引いた所：稿の pp.5–6</li>
+<li>Heylighen, F. (2026). <a href="https://doi.org/10.3390/complexities2010006">Why Emergence and Self-Organization Are Conceptually Simple, Common and Natural</a>. <em>Complexities</em>, 2(1), 6。引いた所：pp.6–8・12–13</li>
+</ul>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-mind-en.html">Contents: Movements of the Mind</a><a class="reader-trail__prev" rel="prev" href="becoming.html">← 前へ：What Is Becoming?</a></p><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-mind.html">心の動きの目次</a><a class="reader-trail__prev" rel="prev" href="becoming.html">← 前へ：生成とは</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="becoming.html">生成とは</a> ・
+                <a href="creation-framework.html">創造の現状分析フレームワークとは</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

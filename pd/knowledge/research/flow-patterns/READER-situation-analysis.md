@@ -3,8 +3,8 @@
 <div class="reader-lead glow-card" id="sa-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が手法の原典を調べて答え、現状分析の手法を、何を見るかで分けて並べています。</p>
 <p>問い：現状を分析するとき、どの手法で、どこを見ればよいのでしょうか。</p>
-<p>今のところの答え：どの手法も現状の一部を見るもので、人の心の状態はどれも見ないため、見る所で分けて並べ、見ていない所を確かめます。</p>
-<p>骨格：手法を、環境・入力・組織・人の心・作業・出力を見るものと突き合わせるものに分けて並べ、今の姿とありたい姿を並べる使い方へと進みます。</p>
+<p>今のところの答え：どの手法も現状の一部を見るもので、環境や組織を見る手法は人の心の状態を見ないため、見る所で分けて並べ、見ていない所を確かめます。</p>
+<p>骨格：手法を、環境・入力・組織・人の心・作業・出力を見るものと突き合わせるものに分けて並べ、今の姿とありたい姿を並べる使い方、状態の移り変わりを見る分析へと進みます。</p>
 </div>
 
 人の心の、いまの状態を見るやり方を探していた方には、別のページがあります。
@@ -30,9 +30,11 @@
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 照らした手法は、どれも、現状の一部を見るためのものでした。PESTEL は環境の形（ファイブフォースは工事中）、7S は組織の中、業務の流れの As-Is 分析は今の作業の流れ、BCG のプロダクト・ポートフォリオは出した製品が市場でどうなっているか、SWOT は自分の側と環境を突き合わせたものを見ます。
 
-人の心の状態は、どれも見ません。そこで、手法を見る所で分けて並べ、今の分析がどこを見ていないかを確かめる案を、このページは置きます。
+ここに挙げた手法は、人の心の状態を見ません。人の心は、適応型リーダーシップや変化への免疫など、別の論が見ています。そこで、手法を見る所で分けて並べ、今の分析がどこを見ていないかを確かめる案を、このページは置きます。
 
 見た今の姿は、As-Is/To-Be のように、ありたい姿と並べて差を見ると、構想へ渡せます。流れの図の作業に当てれば、As-Is が現状の分析、To-Be が構想、差を埋めるのが設計です。
+
+状態が生まれ、移っていく動きを見たいときは、創造の現状分析フレームワークなどの、状態を見る分析を使います。
 
 この使い方そのものを確かめた論文は、まだ見つけていません。
 </div>
@@ -109,7 +111,20 @@
 
 <!--OPEN-->
 
-プロジェクトを動かすのは人で、人の心の状態は、同じ計画を違うものに見せます。ここまでの手法は、業界・組織・製品を見るもので、人の心の状態は見ません。この分類には、手法の教科書ではなく、pjdhiro が現場で心を見るときのやり方を、一つの事例として置きます。
+プロジェクトを動かすのは人で、人の心の状態は、同じ計画を違うものに見せます。ここまでの手法は、環境や組織を見るもので、人の心の状態は見ません。この分類には、経営や組織の分野で人の恐れや圧を見てきた論を四つと、pjdhiro のやり方を一つ置きます。
+
+- **適応型リーダーシップ**：難しい課題に向き合う人や組織の、落ち着かなさの度合いを見ます。ハイフェッツたちは、これを不均衡と呼び、火加減にたとえました。低すぎると人は今のやり方に留まり、高すぎると圧倒されて、課題を避ける動きが出やすくなります。その間に、課題に取り組める幅がある、と見ます（2009 年、pp.17–18・pp.32–33）。
+- **変化への免疫**：変わりたいのに変われない人の、恐れと、恐れから自分を守る働きを見ます。キーガンとレイヒーは、人は恐れを抱くだけでなく、恐れていることが起きないように動いている、と書いています。その守りは理にかなっていますが、本人の目標を進みにくくもします（2009 年、pp.240–241）。
+- **システムズ・サイコダイナミクス**：集団や組織の硬い仕組みの下にある、恐れ・欲求・願いを見ます。ペトリグリエリたちは、不安から身を守る仕組みが、人を縛り、組織を硬くもすると書いています。扱いにくい感情を受けとめる場があると、人はその感情に向き合いやすくなる、とも見ています（2022 年、p.1・p.8・pp.10–11）。
+- **仕事の要求と資源のモデル**：働く人にかかる要求と、それを支える資源を見ます。バッカーとデメルーティは、同僚の支えや裁量などの資源が、要求による負担をやわらげうる、という研究をまとめました。質問紙で測る使い方も紹介しています（2017 年、pp.274–275・p.281）。
+
+<details><summary>出典</summary>
+
+出典：Heifetz, Grashow and Linsky (2009) *The Practice of Adaptive Leadership*, Harvard Business Press（[第 2 章と用語集の抜粋](https://www.giarts.org/sites/default/files/workshop/ch-2-theory-behind-the-practice.pdf)で確認。研修の主催団体が配っている抜粋。図 2-4 は p.18）／Kegan and Lahey (2009) *Immunity to Change*, Harvard Business Press（[著者たちの講座で配られた抜粋](https://courses.edx.org/c4x/HarvardX/GSE1x/asset/ImmunityToChange.pdf)で確認）／[Petriglieri and Petriglieri (2022)](https://doi.org/10.1177/00187267221089208)「The work is alive! Systems psychodynamics and the pursuit of pluralism without polarization in human relations」*Human Relations*（[この分野の学びの団体が置く出版社の版](https://csgss.app.neoncrm.com/neon/resource/csgss/files/HR2022-The-Work-is-Alive.pdf)で確認。先行公開の版の頁）／[Bakker and Demerouti (2017)](https://doi.org/10.1037/ocp0000056)「Job demands–resources theory: Taking stock and looking forward」*Journal of Occupational Health Psychology* 22(3), pp.273–285（[エラスムス大学のリポジトリにある出版社の版](https://pure.eur.nl/ws/files/176689432/Job_Demands-Resources_theory.pdf)で確認）
+
+</details>
+
+pjdhiro が現場で心を見るときのやり方は、次のページにあります。一つの事例として置きます。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-asis.html">
@@ -119,6 +134,10 @@
 </div>
 
 あくまで pjdhiro のやり方で、診断の手引きでも、人を判定する手順でもありません。照らし合わせは手がかりまでにとどめる、とそのページは書いています。
+
+四つの論と、このやり方には、重なる所が多くあります。恐れと守り、圧と支え、守りを悪いものと決めつけない見方は、どちらにもあります。四つの論は、課題を率いる・自分を変える・組織を理解する・仕事を設計する、とそれぞれの目的から心を見ます。pjdhiro のやり方は、見る側の心を整えることから始め、五つの見方を一つの手順につなぎます。
+
+どれも、人の心という一つのものを、違う所から照らしています。組織にかかる圧を見たいのか、目の前の一人の恐れを見たいのかで、使い分けたり重ねたりできます。
 
 ## 作業を見る：今の作業の流れ
 
@@ -212,6 +231,39 @@
 出典：[Gross ほか (2021)](https://doi.org/10.1108/BPMJ-03-2020-0116)「The business process design space for exploring process redesign alternatives」*Business Process Management Journal* 27(8), pp.25–56（[ウィーン経済大学のリポジトリにある出版社の版](https://research.wu.ac.at/ws/files/16972305/10-1108_BPMJ-03-2020-0116.pdf)で確認。CC BY 4.0。2.2 節）／[Puyt, Lie and Madsen (2025)](https://doi.org/10.1108/JMH-05-2023-0047)（上の SWOT の出典と同じ。PDF の 16 枚目・17 枚目）／Davenport and Short (1990)「[The new industrial engineering](https://sloanreview.mit.edu/article/the-new-industrial-engineering-information-technology-and-business-process-redesign/)」（上の「作業を見る」の出典と同じ）
 
 </details>
+
+## 状態を見る：状態が生まれ、移っていく動き
+
+<!--OPEN-->
+
+今の姿も、ありたい姿も、ある時点での状態です。その状態がどう生まれ、どう移っていくかを見ると、いま何が起きているかをつかみやすくなります。この章も、時間の軸で見ます。
+
+組織の状態の移り変わりや、状況の見分け方を扱ってきた論を、三つ置きます。
+
+- **組織の変化の弁証法の型**：相反するもののぶつかりから、状態が変わる動きを見ます。ファン・デ・フェンとプールは、力がつり合う間は今の状態が保たれ、対立する側が十分な力を持つと変化が起きる、とまとめました。ぶつかりから生まれたものは、次の出発点になりえます。新しいものが生まれず、一方が倒されて終わることもあります（1995 年、p.517）。
+- **パラドックスの論**：相反するものが、長く続いている状態を見ます。スミスとルイスは、守りに入ると悪い循環に、緊張を受け入れると良い循環に向かいうる、と見ています（2011 年、pp.391–392）。
+- **クネビン（Cynefin）**：いまの状況の性質を、原因と結果がどう見えるかで見分けます。カーツとスノーデンは、これを、分類のためでなく、集まった人が状況の意味をつかむための枠組みだと書いています（2003 年、p.468）。
+
+<details><summary>出典</summary>
+
+出典：[Van de Ven and Poole (1995)](https://doi.org/10.2307/258786)「Explaining development and change in organizations」*Academy of Management Review* 20(3), pp.510–540（[大学の授業で配られた出版社の版](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Organizational_Learning_and_Change/Ven_de_Ven_Pool_Explaining_Development_and_Change_in_Orgs.pdf)で確認）／[Smith and Lewis (2011)](https://doi.org/10.5465/amr.2009.0223)「Toward a theory of paradox: A dynamic equilibrium model of organizing」*Academy of Management Review* 36(2), pp.381–403（[デラウェア大学のリポジトリにある版](https://udspace.udel.edu/bitstreams/fcc8b283-9ae0-462c-b416-fd6514b5b13c/download)で確認）／[Kurtz and Snowden (2003)](https://doi.org/10.1147/sj.423.0462)「The new dynamics of strategy: Sense-making in a complex and complicated world」*IBM Systems Journal* 42(3), pp.462–483（[学校のサイトにある出版社の版の写し](https://vdc.edu.au/wp-content/uploads/2018/02/Sense-making-in-a-complex-and-complicated-world.pdf)で確認。写しの権利は未確認）
+
+</details>
+
+pjdhiro が状態を見るときに使う分析は、次のページにあります。一つの事例として置きます。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="creation-framework.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/creation-framework.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造の現状分析フレームワークとは</span><span class="reader-linkcard__sub">pjdhiro の実践の一事例。物事が生まれる動きを、場・波・縁・渦・束の五つの語で見て、いまどこで何が起きているかを捉える</span><span class="reader-linkcard__url">project-design-theory/reader/creation-framework.html</span></span>
+</a>
+</div>
+
+見る範囲を先に決めてから、五つの語に当てはめます。先を予測する道具ではない、とそのページは書いています。
+
+三つの論と、この分析には、重なる所が多くあります。ぶつかりから新しいものが生まれること、それが次の出発点になること、語を当てて状況の意味をつかむことは、どれかの論にもあります。三つの論は、主に組織の変化や意思決定を見ます。pjdhiro の分析は、ぶつかる前の安定や揺らぎから見始め、組織に限らず、生まれる途中の物事に同じ五つの語を当てます。
+
+人の心の状態は、上の「人の心を見る」の手法で見ます。二つを重ねると、物事に起きている動きと、そこにいる人の心を、合わせて見られます。
 
 ## 使うときに気をつけること
 

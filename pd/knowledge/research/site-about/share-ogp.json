@@ -16,6 +16,8 @@
 "asis-tobe-loops-en": ["own-lib", "How the Project Design Flow Is Made", "How to Make a Design Method, and When to Review It", 0],
 "attention": ["concept", "注意", ["一旦の定義", "辞書の定義", "向き方", "保ち方"], []],
 "beauty": ["concept", "美", ["ありか", "脳の働き", "考えへの働き", "基準", "語られ方"], []],
+"becoming": ["concept", "生成", ["はじめのありさま", "動かすもの", "生まれるもの", "生まれたあと"], ["生成を調べる"]],
+"becoming-five-stages": ["adapter", "生成の論を、創造の5段階につなぐ", "先行の論が書いた「生まれる過程」を、五つの語で読む", 0],
 "blind-men-elephant": ["concept", "群盲象を評す", ["対象と見方の対応", "成り立つ条件", "成果物"], ["群盲象を評す", "食い違う答えを、並べる"]],
 "boundary-objects": ["concept", "境界物", ["住む所", "満たすもの", "柔らかさ", "丈夫さ", "形", "訳す手立て", "生まれ方"], []],
 "boundary-objects-ai": ["adapter", "境界物の論を、AI と働く場につなぐ", "博物館を、研究機関・Wikipedia・AI のチームに読み替える", 0],
