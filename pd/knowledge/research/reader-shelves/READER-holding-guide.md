@@ -27,7 +27,7 @@
 
 - どの考え方や場面につながる抱持かで選ぶ：同じページに、場合ごとの表があります。
 
-<div class="reader-branch"><b>抱持を、「〇〇の抱持」につなぐ</b><a href="holding-names.html#hon-kesson">欠損駆動思考の場合</a><span>気になることを、問いのまま持つ</span><a href="holding-names.html#hon-empathy">共感の場合</a><span>話を聞いて、感情や分からなさが湧く</span><a href="holding-names.html#hon-stance">外からも、自分でも、見分けにくい</a><span>黙っている人は、抱えているのか</span></div>
+<div class="reader-branch"><b>抱持を、「〇〇の抱持」につなぐ</b><a href="holding-names.html#hon-kesson">欠損駆動思考の場合</a><span>気になることを、問いのまま持つ</span><a href="holding-names.html#hon-empathy">共感の場合</a><span>話を聞いて、感情や分からなさが湧く</span><a href="holding-names.html#hon-decision">意思決定の場合</a><span>条件では決まるのに、まだ引っかかる</span><a href="holding-names.html#hon-emotion">感情処理の場合</a><span>悔しさが、まだ残っている</span><a href="holding-names.html#hon-state">恐れと囚われの状態遷移モデルの場合</a><span>揺れたまま、守りに戻らずにいる</span><a href="holding-names.html#hon-stance">外からも、自分でも、見分けにくい</a><span>黙っている人は、抱えているのか</span></div>
 
 - 一人では持っていられない：同じページの、支えの章を見ます。
 
