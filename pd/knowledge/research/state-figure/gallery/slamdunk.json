@@ -1,11 +1,14 @@
 {
  "作品": "SLAM DUNK",
  "範囲": "アニメ 第1〜5話",
+ "選んだ理由": [
+  {
+   "種類": "映画化",
+   "名": "THE FIRST SLAM DUNK",
+   "url": "https://slamdunk-movie.jp/"
+  }
+ ],
  "読んだ日": "2027-01-02",
- "映画化": {
-  "名": "THE FIRST SLAM DUNK",
-  "url": "https://slamdunk-movie.jp/"
- },
  "参照": [
   {
    "名": "第1話（バンダイチャンネル）",

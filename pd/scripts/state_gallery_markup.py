@@ -1,6 +1,7 @@
 """雛形の印 <!--STATE-GALLERY--> を、作品のカードの一覧に替える（2027-01-02・#304）。
 正本は knowledge/research/state-figure/gallery/<id>.json（一作一ファイル）。並びは ORDER。図の値だけを content/state-gallery/<id>.json に写し、
 ページの JS（src/reader-state-gallery.js）が、カードが画面に近づいたときに読んで描く。題・範囲・参照は、JS なしで読めるよう HTML に置く。
+「選んだ理由」は正本にだけ持ち、ページには出さない。
 """
 import html
 import json
@@ -10,7 +11,7 @@ MARK = "<!--STATE-GALLERY-->"
 ROOT = Path(__file__).resolve().parents[1]
 DIR = ROOT / "knowledge/research/state-figure/gallery"
 OUT = ROOT / "content/state-gallery"
-ORDER = ["slamdunk", "dokidoki-precure", "kiminitodoke", "aquarion", "bocchi", "kimetsu"]
+ORDER = ["slamdunk", "dokidoki-precure", "kiminitodoke", "aquarion", "bocchi", "chi", "frieren"]
 
 
 def load():
@@ -46,7 +47,6 @@ def cases(w):
 def card(name, w):
     e = html.escape
     d = w["読み"]
-    film = w["映画化"]
     links = "".join(f'<li><a href="{e(r["url"])}" target="_blank" rel="noopener">{e(r["名"])}</a></li>' for r in w["参照"])
     return (f'<article class="sg-card" id="{name}" data-src="../content/state-gallery/{name}.json">\n'
             f'<header><h2>{e(w["作品"])}</h2><p class="sg-who">{e(d["人"])}</p><p class="sg-range">{e(w["範囲"])}の内容に触れます</p></header>\n'
@@ -54,7 +54,6 @@ def card(name, w):
             f'<p class="sg-states"></p>\n'
             f'{cases(w)}'
             f'<div class="sg-src"><b>参照</b><ul>{links}</ul></div>\n'
-            f'<div class="sg-src"><b>映画化</b><ul><li><a href="{e(film["url"])}" target="_blank" rel="noopener">{e(film["名"])}</a></li></ul></div>\n'
             f'</article>')
 
 

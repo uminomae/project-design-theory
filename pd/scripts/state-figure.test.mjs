@@ -413,16 +413,17 @@ test('受容の深さは、添えるだけで、五つの値・状態の名前�
   for (const f of ['ask-figure-link.txt', 'ask-touch-link.txt']) assert.ok((await read(`${DIR}${f}`)).includes('"受容"'), f);
 });
 
-test('ギャラリーの読みは、どれも検査と字数と接点の数を通り、参照と映画化のページを持つ', async () => {
+test('ギャラリーの読みは、どれも検査と字数と接点の数を通り、参照のページと選んだ理由を持つ', async () => {
   const files = (await readdir(at(`${DIR}gallery/`))).filter(f => f.endsWith('.json'));
   assert.ok(files.length);
   for (const f of files) {
-    const { 参照, 映画化, 範囲, 例 = [], 読み: d } = await json(`${DIR}gallery/${f}`);
+    const { 参照, 選んだ理由, 範囲, 例 = [], 読み: d } = await json(`${DIR}gallery/${f}`);
     assert.deepEqual(check(d), [], f);
     assert.deepEqual(tidy(structuredClone(d)).notes, [], f);
     assert.equal(overlap(d), 0, f);
     assert.ok(touchesOf(d).length <= MOST_TOUCH, f);
-    assert.ok(範囲 && 参照.length && [...参照, 映画化].every(r => r.名 && r.url.startsWith('https://')), f);
+    assert.ok(範囲 && 参照.length && 参照.every(r => r.名 && r.url.startsWith('https://')), f);
+    assert.ok(選んだ理由.length && 選んだ理由.every(r => r.種類 === '好きな作品' || (r.種類 === '映画化' && r.名 && r.url.startsWith('https://'))), `${f}：選んだ理由`);
     for (const { 場, 場面, 文 } of 例) {   // 現実の場面の例：「たとえば」で始め、140 字程度まで。図の続いた場面に当たる
       assert.ok(場 && 文.startsWith('たとえば、') && [...文].length <= 150, `${f} ${場}`);
       assert.ok(場面.length > 1 && 場面.every((n, i) => d.場面[n - 1] && (!i || n === 場面[i - 1] + 1)), `${f} ${場}`);
