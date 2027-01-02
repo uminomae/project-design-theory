@@ -175,7 +175,7 @@ small.addEventListener('change', () => { if (shown) $('fig').innerHTML = fit(sho
 for (const { label, title, data } of JSON.parse($('data').textContent)) {
     const b = Object.assign(document.createElement('button'), { type: 'button', className: 'sf-thumb', title: `${label}。${title}` });
     b.innerHTML = `<i aria-hidden="true">${draw(data)}</i><span></span>`;
-    b.querySelector('svg').setAttribute('viewBox', '496 120 760 480');   // 小さくても形が見えるよう、帯の所だけを切り取る
+    b.querySelector('svg').setAttribute('viewBox', '228 64 1040 657');   // 小さくても形が見えるよう、波から束までの上の所だけを切り取る
     b.lastChild.textContent = label;
     b.setAttribute('aria-label', `見本：${label}`);
     b.addEventListener('click', () => open(data, `見本：${label}`));
