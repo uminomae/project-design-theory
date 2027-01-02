@@ -124,14 +124,14 @@
 <div><div class="tablefit ks-stack"><table><thead><tr><th>選ぶもの</th><th>中身</th><th>取り込める道具</th></tr></thead><tbody>
 <tr><td>画像（PNG）</td><td>図を、そのまま画像にしたもの</td><td>スライド・文書など、画像を貼れる道具</td></tr>
 <tr><td>図（SVG）</td><td>拡大しても粗くならない図</td><td>SVG を開ける道具</td></tr>
-<tr><td>表（Excel）</td><td>1 行目が場面、1 列目が行の名（接点・心の状態・五つの値など）。終わりに、人・問い・時間の幅</td><td><a href="https://helpdesk.smaply.app/migration/how-to-import-from-excel">Smaply</a>（Repository プラン以上か、始めの試用の間）、<a href="https://help.uxpressia.com/en/articles/6956148-how-to-import-customer-journey-maps-as-table-data-to-uxpressia">UXPressia</a>、表計算ソフト</td></tr>
+<tr><td>表（Excel）</td><td>1 行目が場面、1 列目が行の名（接点・心の状態・五つの値など）。終わりに、人・問い・時間の幅</td><td><a href="https://helpdesk.smaply.app/migration/how-to-import-from-excel">Smaply</a>（Repository プラン以上か、始めの試用の間）、<a href="https://help.uxpressia.com/en/articles/6956148-how-to-import-customer-journey-maps-as-table-data-to-uxpressia">UXPressia</a>（無料でも使えた）、表計算ソフト</td></tr>
 <tr><td>表（CSV）</td><td>中身は、表（Excel）と同じ</td><td>CSV を読む道具。Smaply には、表（Excel）を使う</td></tr>
 <tr><td>CJML形式（XML）</td><td>xCJML（CJML v2.0 の XML）。接点が二つ以上ある図のときだけ出る</td><td><a href="https://cjml.netlify.app/">CJML Editor</a>（ブラウザで使える公式の道具）</td></tr>
 </tbody></table></div></div>
 
 CJML形式のファイルは、公式のスキーマ（XSD）に合うことと、CJML Editor で開けることを、見本で確かめました（2027-01-01）。CJML Editor に出るのは接点の並びです。心の状態は、ファイルの中の説明に入ります。CJML v3.0 のデータ形式は、公式サイトで準備中です。
 
-表は、二つのサービスの公式の説明に合わせて、一マスに一つのことを入れ、本人の言葉は接点のすぐ下の行に分けました。Smaply には、表（Excel）の見本を取り込んで、場面と行の名と中身がそのまま入ることを確かめました（2027-01-02）。CSV は、Smaply に断られました。UXPressia への取り込みは、まだ試していません。
+表は、二つのサービスの公式の説明に合わせて、一マスに一つのことを入れ、本人の言葉は接点のすぐ下の行に分けました。Smaply と UXPressia には、表（Excel）の見本を取り込んで、場面と行の名と中身がそのまま入ることを確かめました（2027-01-02）。CSV は、Smaply に断られました。
 
 CJML形式では、言葉のない動作も、やりとりとして入ります。形式の「動作」には日時が要り、物語からは読めないためです。本人から始めたやりとりの受け手は、いつも、いちばん多くやりとりする「相手」になります。違うときは、取り込んだあとに直してください。
 
