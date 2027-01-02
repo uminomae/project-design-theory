@@ -34,7 +34,7 @@ The steps are put together on one page, "[Seeing Movements of the Mind as State 
 <a href="psyche-asis-loop-en.html#pal-draw">Six steps for drawing a movement of the mind as a diagram</a><span>Draw the shifts of one case as a diagram</span></div>
 
 - You want to paste a story you like and see only the diagram: [Drawing the State Transitions of the Mind](state-figure.html) (in Japanese). It is a tool that draws one diagram from the values your own Claude has read out of the story.
-- You know service design and want to start from there: [カスタマージャーニーの感情の欄を、心の状態遷移につなぐ](journey-emotion-state.html) (Connecting the emotion row of a customer journey to state transitions of the mind; in Japanese, under construction). It sets side by side the line of emotional ups and downs and the five values, and shows what the values add.
+- You know service design and want to start from there: [心の状態遷移を、カスタマージャーニーマップにつなぐ](journey-emotion-state.html) (Connecting state transitions of the mind to a customer journey map; in Japanese, under construction). It lays out what goes into a customer journey map to which the state transitions of the mind have been added.
 
 ## Seeing it through examples from stories
 

@@ -4462,7 +4462,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -9319,14 +9319,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/journey-emotion-state.html",
    "path": "pd/reader/journey-emotion-state.html",
-   "title": "カスタマージャーニーの感情の欄を、心の状態遷移につなぐ | Project Design",
+   "title": "心の状態遷移を、カスタマージャーニーマップにつなぐ | Project Design",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.003",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide-en.html",
@@ -17428,7 +17428,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.067",
+   "version": "1.068",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -20016,7 +20016,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.023",
+   "version": "1.024",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide.html",

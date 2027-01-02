@@ -361,9 +361,9 @@
 <rect x="1010" y="1510.0" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
 <text class="uml-link__name" x="1017" y="1523.2" font-size="13" fill="#0f172a">メタ認知とは</text>
 </a>
-<a class="uml-link" href="journey-emotion-state.html" aria-label="「カスタマージャーニーの感情の欄を、心の状態遷移につなぐ」のページへ"><title>「カスタマージャーニーの感情の欄を、心の状態遷移につなぐ」のページへ</title>
+<a class="uml-link" href="journey-emotion-state.html" aria-label="「心の状態遷移を、カスタマージャーニーマップにつなぐ」のページへ"><title>「心の状態遷移を、カスタマージャーニーマップにつなぐ」のページへ</title>
 <rect x="1340" y="1541.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
-<text class="uml-link__name" x="1347" y="1553.3" font-size="9.2" fill="#0f172a">カスタマージャーニーの感情の欄を、心の状態遷移につなぐ</text>
+<text class="uml-link__name" x="1347" y="1553.6" font-size="9.9" fill="#0f172a">心の状態遷移を、カスタマージャーニーマップにつなぐ</text>
 </a>
 <a class="uml-link" href="state-figure-stable.html" aria-label="「心の状態遷移を描く（安定版）」のページへ"><title>「心の状態遷移を描く（安定版）」のページへ</title>
 <rect x="1340" y="1562.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
