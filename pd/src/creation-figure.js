@@ -156,11 +156,11 @@ function lane(k, name, a, c, x, y, w, h, up = 0, down = 0) {
   return [box(x, y - up, w, h + up + down, c[1], c[0]), t(x + PAD, y + 27, name, { size: 16.5, bold: true, fill: c[0] }), para(x + PAD, y + 51, a.中身, w - PAD * 2 - (k === '縁' ? 20 : 0), 15.5).svg, k === '波' ? ICON.波(x + w - 64, y + 12, c[0]) : ''].join('');
 }
 const laneH = (k, a, w) => 51 + Math.round(15.5 * 1.42) * wrap(a.中身, w - PAD * 2 - (k === '縁' ? 20 : 0), 15.5).length - 6;
-/** 縁の印。二者は向かい合う矢印、三者からは全員を一本で結ぶ */
-function meeting(side, tops, x, w) {
+/** 縁の印。隣り合う二者は向かい合う矢印、離れた二者と三者からは、全員を一本で結ぶ */
+function meeting(side, tops, x, w, near) {
   const c = i => LANES[side[i].だれ - 1][0];
   if (side.length < 2) return '';
-  if (side.length === 2) { const cx = x + w - 32, cy = tops[1] - GAP / 2; return `<circle cx="${cx}" cy="${cy}" r="17" fill="${PAPER}" stroke="${DEEP}" stroke-width="2"/>${line(`M${cx - 6},${cy - 9} l6,6 l6,-6`, c(0), 2.5)}${line(`M${cx - 6},${cy + 9} l6,-6 l6,6`, c(1), 2.5)}`; }
+  if (side.length === 2 && near) { const cx = x + w - 32, cy = tops[1] - GAP / 2; return `<circle cx="${cx}" cy="${cy}" r="17" fill="${PAPER}" stroke="${DEEP}" stroke-width="2"/>${line(`M${cx - 6},${cy - 9} l6,6 l6,-6`, c(0), 2.5)}${line(`M${cx - 6},${cy + 9} l6,-6 l6,6`, c(1), 2.5)}`; }
   const cx = x + w - 22;
   return line(`M${cx},${tops[0] + 21} V${tops.at(-1) + 21}`, DEEP, 2.5) + side.map((_, i) => `<circle cx="${cx}" cy="${tops[i] + 21}" r="8" fill="${c(i)}" stroke="${PAPER}" stroke-width="2.5"/>`).join('');
 }
@@ -208,7 +208,7 @@ function range(r, top, L, open, next) {
     const s = r.段[k]; ends[k] = bottom;
     if (off(k)) { out.push(box(X[c], y, CW[c], bottom - y, PAPER, FAINT, s.読み), para(X[c] + PAD, mid - 4, noteOf(s), CW[c] - PAD * 2, 14, { fill: OFF }).svg); continue; }
     for (const a of side[k]) { const i = a.だれ - 1, touch = k === '縁' ? GAP / 2 - 1 : 0; out.push(lane(k, r.だれ[i], a, LANES[i], X[c], tops[i], CW[c], hs[i], of(k, i - 1) ? touch : 0, of(k, i + 1) ? touch : 0)); }
-    if (k === '縁') out.push(meeting(side.縁, side.縁.map(a => tops[a.だれ - 1]), X[c], CW[c]));
+    if (k === '縁') out.push(meeting(side.縁, side.縁.map(a => tops[a.だれ - 1]), X[c], CW[c], side.縁.at(-1).だれ - side.縁[0].だれ === 1));
     if (s.読み === '一部') { const q = para(X[c] + 4, bottom + 22, noteOf(s), CW[c] - 8, 14, { fill: WARM }); out.push(q.svg); low = Math.max(low, q.y - 14); }
   }
   if (!isBlank(r.収まらない所)) { low += 24; out.push(t(L.left, low, `どの段にも収まらない所：${r.収まらない所}`, { size: 14, fill: MID })); low += 4; }
@@ -231,7 +231,7 @@ function rangeNarrow(r, top, L) {
       const side = sidesOf(r, k), tops = [], touch = k === '縁' ? GAP / 2 - 1 : 0;
       side.forEach((a, i) => { const h = laneH(k, a, L.cw); tops.push(y); out.push(lane(k, r.だれ[a.だれ - 1], a, LANES[a.だれ - 1], L.x, y, L.cw, h, i ? touch : 0, i < side.length - 1 ? touch : 0)); y += h + GAP; });
       y -= GAP;
-      if (k === '縁') out.push(meeting(side, tops, L.x, L.cw));
+      if (k === '縁') out.push(meeting(side, tops, L.x, L.cw, true));
       if (s.読み === '一部') text14(noteOf(s), { fill: WARM });
     }
     out.push(t(L.left + 4, start + 32, k, { size: 25, bold: true, fill: s.読み === '読めない' ? FAINT : DEEP }));

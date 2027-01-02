@@ -88,6 +88,13 @@ test('広い図も狭い図も、全部の範囲・読めない段・気づき�
   assert.ok(titleOf(samples.club).endsWith('どう生まれてきたか'));
 });
 
+test('縁で出会う二つの行が離れているときは、矢印でなく、一本の線で結ぶ', () => {
+  const d = copy(samples.mitsui), r = middle(d), dots = s => (s.match(/r="8"/g) ?? []).length, before = dots(draw(d));
+  r.段.縁.側 = r.段.縁.側.filter(a => a.だれ !== 2);
+  assert.deepEqual(check(d), []);
+  assert.equal(dots(draw(d)), before - 1);
+});
+
 test('受け取った字の中のタグは、字のまま出す', () => {
   const d = copy(samples.club);
   d.気づき = middle(d).生まれるもの = '<img src=x onerror=alert(1)>';
