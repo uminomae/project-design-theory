@@ -1448,7 +1448,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 心の状態遷移を描く（道具・随時更新中・検索に出す・題は仮・2027-01-01）。印 <!--STATE-FIGURE--> は state_figure_markup.py が組む
+        # 心の状態遷移を描く（道具・随時更新中・検索に出す・2027-01-01。題は「カスタマージャーニーの感情を、心の状態遷移で描く」・2027-01-02）。印 <!--STATE-FIGURE--> は state_figure_markup.py が組む
         ROOT / "knowledge/research/state-figure/READER-state-figure.md",
         ROOT / "scripts/reader-state-figure-template.html",
         ROOT / "reader/state-figure.html",

@@ -19841,14 +19841,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/state-figure.html",
    "path": "pd/reader/state-figure.html",
-   "title": "心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ | Project Design",
+   "title": "カスタマージャーニーの感情を、心の状態遷移で描くアプリ | Project Design",
    "lang": "ja",
    "knowledgeType": "other",
    "knowledgePlace": "bin",
    "authorship": "claude-request",
    "ditaType": "task",
    "status": "beta",
-   "version": "1.032",
+   "version": "1.033",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide-en.html",
