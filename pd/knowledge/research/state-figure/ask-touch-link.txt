@@ -46,7 +46,8 @@ Start a new scene wherever the way of responding to the question changes: about 
 {"人":"<8>","相手":"<6>","問い":"<20>","幅":"一日","目標":{"はじめ":"<9>","あと":"<9> or null","変わる場面":4,"変わり方":"<10>"},
 "場面":[{"名":"<10>","添え":"how it is then <10>","恐れ":"<24>","囚われ":["中くらい","grounds <22>"],"耐性":["足りている","<22>"],"圧":["小さい","<22>"],"支え":"<22>","接点":[{"名":"<10>","から":"相手","形":"<2>","予定":"planned","言葉":"<16>"}]}],
 "矢印":[{"能動":["did <7>","<9>"],"静か":false,"動き":"変わっている","なる":["<7>","<10>"],"値":{}}]}
-Repeat for every scene and arrow. 値: all five, shaped as in 場面; Falling has none.
-変わる場面: number of the first scene toward the new goal (from 1). Unchanged: あと and 変わる場面 are null.
+Add "受容" to scenes per [DETAIL].
+Repeat per scene and arrow. 値: all five, shaped as in 場面; Falling has none.
+変わる場面: the first scene toward the new goal (from 1). Unchanged: null, as is あと.
 
 [STORY]

@@ -10,7 +10,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { PROPS, LEVELS, MAX_SCENES, MAX_TOUCH, MOST_TOUCH, tidy, FROM, PLAN, CREDIT, judge, nameOf, check, draw, drawNarrow, hasTouch, touchesOf, overlap, wrap, widthOf, missingQuotes } from '../src/state-figure.js';
+import { PROPS, LEVELS, ACCEPT, MAX_SCENES, MAX_TOUCH, MOST_TOUCH, tidy, FROM, PLAN, CREDIT, judge, nameOf, check, draw, drawNarrow, hasTouch, touchesOf, overlap, wrap, widthOf, missingQuotes } from '../src/state-figure.js';
 import { drawTouch } from '../src/state-figure-touch.js';
 import { toCsv, toCjml } from '../src/state-figure-export.js';
 
@@ -360,4 +360,29 @@ test('文章に URL が混じっても、文章を捨てない。題と URL だ�
 test('入れた文章の入ったリンクを、アクセス解析に渡さない（開発版・安定版）', async () => {
     for (const f of ['src/reader-state-figure.js', 'src/state-figure-stable/reader-state-figure.js'])
         assert.match(await read(f), /\$\('ask'\)\.addEventListener\('click', \(event\) => \{\n\s+event\.stopPropagation\(\);/, f);
+});
+
+test('受容の深さは、添えるだけで、五つの値・状態の名前・矢印を変えない', async () => {
+  const S = [scene('一', 'ゆるい', '続くが、収まる'), scene('二', 'ゆるい', '小さい')], plainD = story(S, [fall()]);
+  const d = structuredClone(plainD);
+  d.場面[0].受容 = ['感情が動いている・腹に落ちている', '悲しみと共にいる'];
+  assert.equal(PROPS.length, 5);
+  assert.deepEqual(check(d), []);
+  assert.deepEqual(d.場面.map(nameOf), plainD.場面.map(nameOf));
+  const joined = svg => texts(svg).join('');
+  for (const f of [draw, drawNarrow]) {
+    assert.ok(texts(f(d)).includes('受容') && joined(f(d)).includes('悲しみと共にいる'));
+    assert.ok(!texts(f(plainD)).includes('受容'));
+  }
+  assert.ok(toCsv(d).includes('受容の深さ') && !toCsv(plainD).includes('受容の深さ'));
+  for (const bad of [['受け入れた', ''], ['否認・現実逃避・読めない', ''], '否認']) {
+    const b = structuredClone(d); b.場面[0].受容 = bad;
+    assert.ok(check(b).some(s => s.includes('受容')));
+    const { d: fixed, notes } = tidy(b);                                          // 図は止めずに、外して知らせる
+    assert.ok(!('受容' in fixed.場面[0]) && notes.some(s => s.includes('受容')));
+    assert.deepEqual(check(fixed), []);
+  }
+  const detail = await read(`${DIR}ask-detail.txt`), ja = await read(`${DIR}ask-figure.txt`), names = await page('acceptance-names');
+  for (const w of ACCEPT) { assert.ok(detail.includes(`  ${w}：`), w); assert.ok(ja.includes(w), w); if (w !== '読めない') says(names, w); }
+  for (const f of ['ask-figure-link.txt', 'ask-touch-link.txt']) assert.ok((await read(`${DIR}${f}`)).includes('"受容"'), f);
 });
