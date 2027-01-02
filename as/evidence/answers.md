@@ -695,7 +695,7 @@ Seth（2013）と Barrett & Simmons（2015）は、体の内側の感じを、�
 - 見知らぬ場面と静止顔の原典：Ainsworth & Bell（1970）と Tronick ら（1978）の本文（有料）。
 - 乳児期の間主観性の原典：Trevarthen & Aitken（2001）の本文（要旨まで）、Trevarthen の章と Stern（1985）（書籍）。
 - 臨床の間主観性：Stolorow（2013）の本文（要旨まで）、Bion（1962）（書籍）と Ogden（2004）の本文（要旨まで）。
-- 現象学の間主観性：Zahavi（2001）の本文（読めていない）、Zahavi（2014）。
+- 現象学の間主観性：Zahavi（2001）の本文の pp.153–154 のほかの所、Zahavi（2014）。
 
 </details>
 
@@ -1430,7 +1430,7 @@ interoception は、Chen ら（2021）では感じる・解釈する・まとめ
 - Fuchs & De Jaegher（2009）：やり取りで生まれた意味のパターンを、それぞれが「implicitly experiences or explicitly realises」と書き分けます（p.472）。Fuchs（2017）は、身体のやり取りから生まれる一次の共感と、その上に視点取得で広げられる共感を分けます（pp.31・37）。
 - Froese & Fuchs（2012）：身体どうしのやり取りは、ふつう反省以前に経験され、「hides them from direct observation and rational scrutiny」が、気分と感じに跡を残す、と書きます（p.212）。
 - Lavelle（2012）：「The weak version is silent on the processes facilitating our conscious experiences」と書き（著者稿 p.11）、心の理論の説は弱い読みと両立する、とします（著者稿 p.2）。同じ向きの Herschbach（2008）は、要旨までしか読めていません。
-- de Vignemont & Singer（2006）：共感の応答が必ず意識されるかには争いがあり、哲学者は意識された経験とし、神経科学者は自動的で意識されない共有とする、と書きます（p.436 の囲み 1）。
+- de Vignemont & Singer（2006）：共感の応答が必ず意識されるかには争いがあり、一部の哲学者は意識された経験とし、神経科学者は自動的で意識されない共有とする、と書きます（p.436 の囲み 1）。
 
 他者とのかかわりの研究の分け方を、三つの水準に当てると（当て方はこの文書のもの）：
 
