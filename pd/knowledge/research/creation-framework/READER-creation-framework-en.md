@@ -79,7 +79,7 @@ Most of the points for telling the words apart are taken from the same page. Thr
 | Wave | Differences arise in the field and rise as a sway. The situation changes; the differences part and face each other | Rotation does not belong to the vortex alone. It can be seen in every stage, the wave included |
 | Edge | The border where different things meet and collide. New relations and rules arise there | Ask what faces what, and collides with it. “Collide” also covers two opposites facing each other. What collides is not only what is good. Being involved with something, in general, is not an edge. Forms in which something new arises without passing through opposition or collision do not resemble these five stages |
 | Vortex | Rises as one whole. The two remain distinguishable, yet it is as if they were one | When things mix and the difference disappears, that is not a vortex. The two stay distinguishable and become inseparable. Seeing a swirling shape is not enough to call something a vortex |
-| Bundle | Vortices affect one another and remain together as a new form. It becomes the next field | Even if all five stages seem to be there, it is not a bundle when the end is a breaking up. In a bundle, the form remains and becomes the next field |
+| Bundle | A gathering of several vortices that appear in the same era as the field sways. When they affect one another and remain as a new form, it becomes the next field | A single whole alone is not a bundle. Even if several vortices appear, they do not become the next field when the end is a breaking up and no form remains |
 
 </div>
 
